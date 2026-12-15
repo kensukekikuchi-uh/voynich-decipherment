@@ -1,0 +1,6 @@
+## f108v.40: inventory of the overlap, not another prediction
+After the original screening: two independent agent readers saw only Yale MS 408 picture 1006265, rectangle x=888:1717 y=2448:2580 (exclusive right and bottom), at the central baseline, and were asked to omit fragmentary words on both sides. They did not receive the candidate strings or the test interpretation. These are same-family model readers, not additional manuscripts or human specialists.
+1. Source: qoke?dy.qokeedy.qokeedy.qoteey. The first '?' could be i/e; the first d has a faint lower loop. Fourth high form may have a left loop; last arc touches the tail. No specific prior location knowledge recalled.
+2. Cipher: qokeedy.qokeedy.qokeedy.qokeey. All four pillars looked like right-loop k; the short upper left extension of the fourth and its terminal tail were qualified. Q20 aggregate shape checks done previously, no particular string or claim recalled for this region.
+Conclusion limited to the third cluster resembling the second and not consisting of a short non-pillar group. Full graphic identity and the fourth spelling not established visually. IT2a, VT0e and ZL3b agree on the third A, but have qotey for the fourth.
+Known f77v earlier image-only records are in ../round14-pahlavi-transfer/reader.txt and reader2.txt. Neither that example nor f77r.19 was independently reserved.
