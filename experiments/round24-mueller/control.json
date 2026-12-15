@@ -1,0 +1,82 @@
+{
+ "toy": {
+  "decisions": 1800,
+  "injective_counts": 256
+ },
+ "real": {
+  "id": "Dante, Inferno I, lines 1\u201312; modern edited excerpt",
+  "actual": {
+   "NOSTRA": [
+    [
+     1,
+     6
+    ]
+   ],
+   "VITA": [
+    [
+     1,
+     7
+    ]
+   ],
+   "FORTE": [
+    [
+     5,
+     7
+    ]
+   ],
+   "MORTE": [
+    [
+     7,
+     8
+    ]
+   ],
+   "ALTRE": [
+    [
+     9,
+     4
+    ]
+   ],
+   "SELVA": [
+    [
+     2,
+     5
+    ],
+    [
+     5,
+     2
+    ]
+   ]
+  },
+  "words": 90,
+  "counts": {
+   "tuples": 2,
+   "keys_per": 1,
+   "keys": 2,
+   "example": [
+    "dfmtwy",
+    "fgmx",
+    "bfktw",
+    "bfrtw",
+    "bfmnw",
+    "bdgmn"
+   ]
+  },
+  "true_key_survives": true
+ },
+ "planted": {
+  "six_words_planted": {
+   "tuples": 1,
+   "keys_per": 2,
+   "keys": 2,
+   "example": [
+    "bdjlpt",
+    "jkpqt",
+    "kpqv",
+    "klpqv",
+    "dijpy",
+    "djlqv"
+   ]
+  },
+  "corrupted_ALITO_zero_injective": true
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "path": [
+  "calendar/RF1b-er.txt",
+  "eb857a1f353b18983fbc25b954e1bbce227a26d99cefabfda9206ff9b57644d2"
+ ],
+ "observations": {
+  "split": {
+   "f78r": {
+    "counts": {
+     "tuples": 0,
+     "keys_per": 2,
+     "keys": 0,
+     "example": []
+    }
+   },
+   "bath": {
+    "counts": {
+     "tuples": 16,
+     "keys_per": 2,
+     "keys": 32,
+     "example": [
+      "dekoqy",
+      "adloq",
+      "alor",
+      "aklor",
+      "dhosy",
+      "adkry"
+     ]
+    }
+   },
+   "rank": {
+    "top": [
+     [
+      "daiin",
+      834
+     ],
+     [
+      "ol",
+      577
+     ],
+     [
+      "aiin",
+      529
+     ],
+     [
+      "chedy",
+      517
+     ],
+     [
+      "ar",
+      442
+     ]
+    ],
+    "q_count": 270,
+    "q_rank": 16,
+    "N": 38437
+   }
+  },
+  "join": {
+   "f78r": {
+    "counts": {
+     "tuples": 0,
+     "keys_per": 2,
+     "keys": 0,
+     "example": []
+    }
+   },
+   "bath": {
+    "counts": {
+     "tuples": 10,
+     "keys_per": 2,
+     "keys": 20,
+     "example": [
+      "dekoqy",
+      "adloq",
+      "alor",
+      "aklor",
+      "eoqst",
+      "aekqr"
+     ]
+    }
+   },
+   "rank": {
+    "top": [
+     [
+      "daiin",
+      820
+     ],
+     [
+      "ol",
+      504
+     ],
+     [
+      "chedy",
+      496
+     ],
+     [
+      "aiin",
+      463
+     ],
+     [
+      "shedy",
+      421
+     ]
+    ],
+    "q_count": 270,
+    "q_rank": 15,
+    "N": 37760
+   }
+  },
+  "envelope": {
+   "f78r": {
+    "unknown": {
+     "visited": 12,
+     "feasible": false
+    }
+   },
+   "bath": {
+    "unknown": {
+     "visited": 38,
+     "feasible": true,
+     "x": [
+      "dekoqy",
+      "akloq",
+      "alor",
+      "alory",
+      "cdhko",
+      "adkry",
+      "adkry"
+     ],
+     "witness": [
+      [
+       "f103r.32",
+       3,
+       "qokedy"
+      ],
+      [
+       "f104r.33",
+       4,
+       "qokal"
+      ],
+      [
+       "f75r.46",
+       9,
+       "olar"
+      ],
+      [
+       "f78r.16",
+       6,
+       "alory"
+      ],
+      [
+       "f79r.29",
+       6,
+       "okchd"
+      ],
+      [
+       "f66r.60",
+       9,
+       "kardy"
+      ],
+      [
+       "f89v2.13",
+       1,
+       "dykar"
+      ]
+     ],
+     "mapping": {
+      "a": "O",
+      "c": "G",
+      "d": "B",
+      "e": "D",
+      "h": "M",
+      "k": "E",
+      "l": "T",
+      "o": "A",
+      "q": "C",
+      "r": "L",
+      "y": "I"
+     }
+    }
+   }
+  },
+  "loci": [
+   {
+    "locus": "f104r.45",
+    "unknown": "ched?",
+    "extended": "daiin.olcheeo.l.s.aiin.otain.ar.ched@222;.qokaiin.otaiin.otaiin",
+    "reduced": "daiin.olcheeo.l.s.aiin.otain.ar.chedy.qokaiin.otaiin.otaiin"
+   },
+   {
+    "locus": "f78r.26",
+    "unknown": "che?y",
+    "extended": "sol.{ch'}ey.tary.@221;r.{ch'}e@152;y.qee@152;ar.ain.anl",
+    "reduced": "sol.shey.tary.ar.shedy.qeedar.ain.anl"
+   },
+   {
+    "locus": "f78r.13",
+    "unknown": "oke??",
+    "extended": "qokedy.olke@152;y.qokain.oke@152;@222;.ke@152;y.tol.@152;y.qotee@152;y.dy",
+    "reduced": "qokedy.olkedy.qokain.okedy.kedy.tol.dy.qoteedy.dy"
+   },
+   {
+    "locus": "f103r.5",
+    "unknown": "yk???",
+    "extended": "pocharal.okedar.shedy.oteey.qokey.lkar.sheeky.okalor.shedy.yk???.rkar.otae.okdy",
+    "reduced": "pocharal.okedar.shedy.oteey.qokey.lkar.sheeky.okalor.shedy.yk???.rkar.otae.okdy"
+   },
+   {
+    "locus": "f116r.43",
+    "unknown": "os???",
+    "extended": "os???.ar.al.shear.teey.chcphy.rain.cphan.@221;dar.aty.shey.qokam",
+    "reduced": "os???.ar.al.shear.teey.chcphy.rain.cphan.adar.aty.shey.qokam"
+   }
+  ]
+ }
+}
