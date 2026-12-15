@@ -1,0 +1,83 @@
+{
+  "catalog": "https://digitalcollections.library.upenn.edu/items/ea81b0ca-6e55-46e1-a19c-0febd6a98c00",
+  "manifest": "https://digitalrepository.library.upenn.edu/iiif/items/ea81b0ca-6e55-46e1-a19c-0febd6a98c00/manifest",
+  "manifest_sha256": "b5fda78514db0ed30df5a4fdb62ff214cb3d789731f93f36dedddf96bbe44765",
+  "thumbnails": {
+    "m26p117.jpg": {
+      "url": "https://iiif-images.library.upenn.edu/iiif/3/49017249-3238-4a4c-9daf-08d6f4c6f03e/full/!200,200/0/default.jpg",
+      "sha256": "62d4473e29df86eaff7d740af99c6a6f9a9361cb368aa99f9df04ba1c5ce5c95",
+      "label": {
+        "none": [
+          "p. 118"
+        ]
+      }
+    },
+    "m26p118.jpg": {
+      "url": "https://iiif-images.library.upenn.edu/iiif/3/af9e9f5e-f403-43df-a02e-fe76e55bd8a8/full/!200,200/0/default.jpg",
+      "sha256": "829caf9a90063cef64dbb89352649b22ee10eae08dbc0471964df97ae4cf3d3c",
+      "label": {
+        "none": [
+          "p. 119"
+        ]
+      }
+    },
+    "m26p119.jpg": {
+      "url": "https://iiif-images.library.upenn.edu/iiif/3/97fc240b-23ed-48c0-ab29-464fb703305b/full/!200,200/0/default.jpg",
+      "sha256": "6b1b9f556a4b5b215a16f23228da3e0bb23d437923bd1341fe9bc4dd7811fccd",
+      "label": {
+        "none": [
+          "p. 120"
+        ]
+      }
+    },
+    "m26p120.jpg": {
+      "url": "https://iiif-images.library.upenn.edu/iiif/3/852d4240-56ae-4668-bc5f-12ec43059014/full/!200,200/0/default.jpg",
+      "sha256": "6295db15c6692d5eda40beb456f4441f93355ce6926bc94f5bf3c2aece73158a",
+      "label": {
+        "none": [
+          "p. 121"
+        ]
+      }
+    }
+  },
+  "IA_Penn": [
+    {
+      "IA_n": 118,
+      "correlation": {
+        "m26p117.jpg": 0.996623,
+        "m26p118.jpg": 0.118452,
+        "m26p119.jpg": 0.938549,
+        "m26p120.jpg": 0.11698
+      },
+      "highest": "m26p117.jpg",
+      "canvas": "https://digitalrepository.library.upenn.edu/iiif/assets/49017249-3238-4a4c-9daf-08d6f4c6f03e/canvas",
+      "crop_url": "https://iiif-images.library.upenn.edu/iiif/3/49017249-3238-4a4c-9daf-08d6f4c6f03e/225,3835,2660,895/max/0/default.jpg",
+      "crop_filename": "m26penn118-frag.jpg",
+      "crop_sha256": "278c937730575b05d1bfcf2c1d7050ab4cc18281056b3028c2f06ef1abe2e021"
+    },
+    {
+      "IA_n": 119,
+      "correlation": {
+        "m26p117.jpg": 0.118373,
+        "m26p118.jpg": 0.996778,
+        "m26p119.jpg": 0.145607,
+        "m26p120.jpg": 0.962193
+      },
+      "highest": "m26p118.jpg",
+      "canvas": "https://digitalrepository.library.upenn.edu/iiif/assets/af9e9f5e-f403-43df-a02e-fe76e55bd8a8/canvas",
+      "crop_url": "https://iiif-images.library.upenn.edu/iiif/3/af9e9f5e-f403-43df-a02e-fe76e55bd8a8/1110,548,2610,885/max/0/default.jpg",
+      "crop_filename": "m26penn119-frag.jpg",
+      "crop_sha256": "669ed7b45f13d54e60baae392485286e33ade854e2af40ed11aafe79997b2e4f"
+    }
+  ],
+  "ocr_helpers": {
+    "m26canonh.json.gz": {
+      "sha256": "1eda857e9315e6738cbc2e8d702684551f2f7645ccde8179dcc60552b88867eb",
+      "url": "https://archive.org/download/bub_gb_KFbsVhOVfasC/bub_gb_KFbsVhOVfasC_hocr_pageindex.json.gz"
+    },
+    "m26canonh.txt.gz": {
+      "sha256": "2eec435eb6c0b359ca7de2669b7ff4039a0618a518f76c0ea5194ddff9be3db3",
+      "url": "https://archive.org/download/bub_gb_KFbsVhOVfasC/bub_gb_KFbsVhOVfasC_hocr_searchtext.txt.gz"
+    }
+  }
+}
