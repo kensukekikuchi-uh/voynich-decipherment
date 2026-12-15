@@ -1,0 +1,58 @@
+{
+  "calibration": {
+    "calendar_roundels_on_100r": 1,
+    "eligible_known_aspect_figures_on_100r": 0,
+    "f100r_to_f110r_independent_calibration_transfer": false
+  },
+  "f110r": {
+    "A_D12_frames_uniform": 24,
+    "A_boundary_following_names": [
+      "Aries",
+      "Leo",
+      "Sagittarius"
+    ],
+    "A_boundary_preceding_names": [
+      "Pisces",
+      "Cancer",
+      "Scorpio"
+    ],
+    "A_endpoint_steps": [
+      4,
+      4,
+      4
+    ],
+    "B_D12_frames_uniform": 0,
+    "B_endpoint_steps": [
+      4,
+      3,
+      3,
+      2
+    ],
+    "no_positive_confirmed_under_literal_mode_does_not_resolve_unclear_C": true,
+    "positive_if_grouped_by_rim_boundary": [
+      "BAV110r-A"
+    ],
+    "positive_if_literal_colored_continuity_required": [],
+    "sign_roundels": 5
+  },
+  "near_neighbor_control": {
+    "eligible": 0,
+    "f51r": 1
+  },
+  "source_frozen_sha256_of_manifest": "8a538ad6aaec1ab660efdaef75b1937946a9e37900fc674b0634a8ebd2b20d34",
+  "vms": {
+    "distinct_bifolia": 1,
+    "distinct_folio_numbers": 2,
+    "eligible_chorded_rim_panels": [],
+    "f68v2_radial_text_loci_not_outer_cells": 12,
+    "lexical_accuracy": null,
+    "lexical_status": "not attempted; precondition unmet",
+    "lexical_tests_executed": 0,
+    "outer_section_counts": [
+      12,
+      16,
+      8
+    ],
+    "target_panels": 3
+  }
+}
