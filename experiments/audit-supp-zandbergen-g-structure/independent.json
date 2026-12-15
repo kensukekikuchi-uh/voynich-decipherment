@@ -1,0 +1,1858 @@
+{
+  "RF_extra": {
+    "all4": {
+      "both_pools": 15,
+      "direction": {
+        "dy": 5,
+        "tie": 8,
+        "y": 2
+      },
+      "expected": [
+        4.045270343603828,
+        7.991102517205507
+      ],
+      "n": 19,
+      "presence": {
+        "++": 5,
+        "+-": 1,
+        "-+": 3,
+        "--": 10
+      }
+    },
+    "alternate_slots": {
+      "IT/bothAvailable": {
+        "aligned": 66,
+        "different_prefix_ends_m": [
+          [
+            [
+              "f57r",
+              7,
+              8
+            ],
+            "okaldg",
+            "okoldm"
+          ],
+          [
+            [
+              "f68v2",
+              5,
+              8
+            ],
+            "oallchdg",
+            "oalchdm"
+          ]
+        ],
+        "ends_m": 28,
+        "exact_group": 30,
+        "otherwise_same_ends_m": 26
+      },
+      "IT/one": {
+        "aligned": 69,
+        "different_prefix_ends_m": [
+          [
+            [
+              "f57r",
+              7,
+              8
+            ],
+            "okaldg",
+            "okoldm"
+          ],
+          [
+            [
+              "f68v2",
+              5,
+              8
+            ],
+            "oallchdg",
+            "oalchdm"
+          ]
+        ],
+        "ends_m": 29,
+        "exact_group": 31,
+        "otherwise_same_ends_m": 27
+      },
+      "VT/bothAvailable": {
+        "aligned": 66,
+        "different_prefix_ends_m": [
+          [
+            [
+              "f57r",
+              7,
+              8
+            ],
+            "okaldg",
+            "okoldm"
+          ],
+          [
+            [
+              "f68v2",
+              5,
+              8
+            ],
+            "oallchdg",
+            "oalchdm"
+          ]
+        ],
+        "ends_m": 28,
+        "exact_group": 30,
+        "otherwise_same_ends_m": 26
+      },
+      "VT/one": {
+        "aligned": 69,
+        "different_prefix_ends_m": [
+          [
+            [
+              "f57r",
+              7,
+              8
+            ],
+            "okaldg",
+            "okoldm"
+          ],
+          [
+            [
+              "f68v2",
+              5,
+              8
+            ],
+            "oallchdg",
+            "oalchdm"
+          ]
+        ],
+        "ends_m": 29,
+        "exact_group": 31,
+        "otherwise_same_ends_m": 27
+      },
+      "ZL/bothAvailable": {
+        "aligned": 66,
+        "different_prefix_ends_m": [],
+        "ends_m": 6,
+        "exact_group": 40,
+        "otherwise_same_ends_m": 6
+      },
+      "ZL/one": {
+        "aligned": 71,
+        "different_prefix_ends_m": [],
+        "ends_m": 8,
+        "exact_group": 42,
+        "otherwise_same_ends_m": 8
+      }
+    },
+    "at_same_position": {
+      "both_pools": 1,
+      "direction": {
+        "tie": 1
+      },
+      "expected": [
+        0.0,
+        0.0
+      ],
+      "n": 9,
+      "pool_nonempty_dy_locations": [
+        [
+          "f18v",
+          1,
+          7
+        ]
+      ],
+      "presence": {
+        "+-": 2,
+        "--": 7
+      },
+      "raw_y_hits_with_empty_dy_pool": 2
+    },
+    "clusters_with_multiple": 4,
+    "dedup_word_currier_quire": {
+      "both_pools": 93,
+      "direction": {
+        "dy": 19,
+        "tie": 63,
+        "y": 11
+      },
+      "expected": [
+        16.197519456295883,
+        24.16257318194224
+      ],
+      "n": 99,
+      "presence": {
+        "++": 13,
+        "+-": 12,
+        "-+": 12,
+        "--": 62
+      }
+    },
+    "dg_cases": [
+      {
+        "at_same_position": {
+          "N": [
+            4,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            0,
+            0
+          ],
+          "score": null
+        },
+        "currier": "A",
+        "hand": "1",
+        "line_position": "terminal",
+        "loc": [
+          "f5v",
+          2,
+          8
+        ],
+        "main": {
+          "N": [
+            18,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            0,
+            0
+          ],
+          "score": null
+        },
+        "quire": "A",
+        "word": "ychopordg"
+      },
+      {
+        "at_same_position": {
+          "N": [
+            22,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            0,
+            0
+          ],
+          "score": null
+        },
+        "currier": "A",
+        "hand": "1",
+        "line_position": "terminal",
+        "loc": [
+          "f5v",
+          6,
+          3
+        ],
+        "main": {
+          "N": [
+            149,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            0,
+            0
+          ],
+          "score": null
+        },
+        "quire": "A",
+        "word": "dairodg"
+      },
+      {
+        "at_same_position": {
+          "N": [
+            129,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            1,
+            0
+          ],
+          "score": null
+        },
+        "currier": "A",
+        "hand": "1",
+        "line_position": "internal",
+        "loc": [
+          "f14v",
+          9,
+          2
+        ],
+        "main": {
+          "N": [
+            154,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            2,
+            0
+          ],
+          "score": null
+        },
+        "quire": "B",
+        "word": "ctholdg"
+      },
+      {
+        "at_same_position": {
+          "N": [
+            85,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            0,
+            0
+          ],
+          "score": null
+        },
+        "currier": "A",
+        "hand": "1",
+        "line_position": "internal",
+        "loc": [
+          "f17r",
+          4,
+          6
+        ],
+        "main": {
+          "N": [
+            110,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            0,
+            0
+          ],
+          "score": null
+        },
+        "quire": "C",
+        "word": "opydg"
+      },
+      {
+        "at_same_position": {
+          "N": [
+            10,
+            1
+          ],
+          "draw": 1,
+          "matching": [
+            0,
+            0
+          ],
+          "score": [
+            0.0,
+            0.0
+          ]
+        },
+        "currier": "A",
+        "hand": "1",
+        "line_position": "terminal",
+        "loc": [
+          "f18v",
+          1,
+          7
+        ],
+        "main": {
+          "N": [
+            43,
+            1
+          ],
+          "draw": 1,
+          "matching": [
+            0,
+            0
+          ],
+          "score": [
+            0.0,
+            0.0
+          ]
+        },
+        "quire": "C",
+        "word": "ytdg"
+      },
+      {
+        "at_same_position": {
+          "N": [
+            40,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            1,
+            0
+          ],
+          "score": null
+        },
+        "currier": "A",
+        "hand": "1",
+        "line_position": "terminal",
+        "loc": [
+          "f42v",
+          4,
+          7
+        ],
+        "main": {
+          "N": [
+            184,
+            1
+          ],
+          "draw": 1,
+          "matching": [
+            3,
+            0
+          ],
+          "score": [
+            0.016304347826086956,
+            0.0
+          ]
+        },
+        "quire": "F",
+        "word": "okoldg"
+      },
+      {
+        "at_same_position": {
+          "N": [
+            109,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            0,
+            0
+          ],
+          "score": null
+        },
+        "currier": "B",
+        "hand": "5",
+        "line_position": "terminal",
+        "loc": [
+          "f57r",
+          7,
+          8
+        ],
+        "main": {
+          "N": [
+            1502,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            4,
+            0
+          ],
+          "score": null
+        },
+        "quire": "H",
+        "word": "okaldg"
+      },
+      {
+        "at_same_position": null,
+        "currier": "?",
+        "hand": "4",
+        "line_position": "terminal",
+        "loc": [
+          "f68v2",
+          5,
+          8
+        ],
+        "main": null,
+        "quire": "I",
+        "word": "oallchdg"
+      },
+      {
+        "at_same_position": {
+          "N": [
+            24,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            0,
+            0
+          ],
+          "score": null
+        },
+        "currier": "A",
+        "hand": "1",
+        "line_position": "terminal",
+        "loc": [
+          "f88r",
+          21,
+          8
+        ],
+        "main": {
+          "N": [
+            133,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            2,
+            0
+          ],
+          "score": null
+        },
+        "quire": "O",
+        "word": "sheoldg"
+      },
+      {
+        "at_same_position": {
+          "N": [
+            42,
+            0
+          ],
+          "draw": 0,
+          "matching": [
+            0,
+            0
+          ],
+          "score": null
+        },
+        "currier": "A",
+        "hand": "1",
+        "line_position": "terminal",
+        "loc": [
+          "f93r",
+          4,
+          8
+        ],
+        "main": {
+          "N": [
+            183,
+            1
+          ],
+          "draw": 1,
+          "matching": [
+            2,
+            0
+          ],
+          "score": [
+            0.01092896174863388,
+            0.0
+          ]
+        },
+        "quire": "Q",
+        "word": "ykchdg"
+      }
+    ],
+    "known_quire_count": 14,
+    "main": {
+      "both_pools": 3,
+      "direction": {
+        "tie": 1,
+        "y": 2
+      },
+      "expected": [
+        0.027233309574720838,
+        0.0
+      ],
+      "n": 9,
+      "pool_nonempty_dy_locations": [
+        [
+          "f18v",
+          1,
+          7
+        ],
+        [
+          "f42v",
+          4,
+          7
+        ],
+        [
+          "f93r",
+          4,
+          8
+        ]
+      ],
+      "presence": {
+        "+-": 5,
+        "--": 4
+      },
+      "raw_y_hits_with_empty_dy_pool": 3
+    }
+  },
+  "anchors": {
+    "f112r": "f59b3420ff3fdbe6f360c12993304a12b11acdef1a2978784efcd77541c0d9b3",
+    "f14v": "97dbdbe273597957d62db2cf3a6d9769a0121cba1d0bb682c8008a6d2de622a6",
+    "f30v": "ae150e15efebe8339f2e4f3d7ee09ed78a9a5c04337ae21e4c6e17e6fb43cd3a",
+    "f90v2": "f315895bc403e9b78bdda4d207789ed7b5a38654a47715e4571fdfc140c619c6"
+  },
+  "canonical_88_with_qmark": 88,
+  "cthold_anchor_matches": [
+    [
+      "f14v",
+      9,
+      2,
+      3,
+      "P0",
+      "B",
+      "1",
+      "A",
+      "ctholdg"
+    ],
+    [
+      "f30v",
+      2,
+      10,
+      10,
+      "P0",
+      "D",
+      "1",
+      "A",
+      "ctholdy"
+    ],
+    [
+      "f37r",
+      3,
+      4,
+      7,
+      "P0",
+      "E",
+      "1",
+      "A",
+      "ctholdy"
+    ]
+  ],
+  "currier_and_quire": {
+    "IT": {
+      "cases": 55,
+      "condition_same_pos": {
+        "both_pools": 47,
+        "direction": {
+          "dy": 11,
+          "tie": 29,
+          "y": 7
+        },
+        "expected": [
+          12.024586357010817,
+          15.998419721871048
+        ],
+        "n": 53,
+        "presence": {
+          "++": 9,
+          "+-": 7,
+          "-+": 7,
+          "--": 30
+        }
+      },
+      "masked": {
+        "dy": {
+          "at_same_position": {
+            "balanced": {
+              "dy": 754,
+              "tie": 2179,
+              "y": 374
+            },
+            "demonstrated_source_absent": 509,
+            "n": 3308,
+            "n_length_balanced": 3307,
+            "raw": {
+              "dy": 2366,
+              "tie": 482,
+              "y": 460
+            }
+          },
+          "main": {
+            "balanced": {
+              "dy": 815,
+              "tie": 2115,
+              "y": 377
+            },
+            "demonstrated_source_absent": 385,
+            "n": 3308,
+            "n_length_balanced": 3307,
+            "raw": {
+              "dy": 2479,
+              "tie": 378,
+              "y": 451
+            }
+          }
+        },
+        "y": {
+          "at_same_position": {
+            "balanced": {
+              "dy": 768,
+              "tie": 1954,
+              "y": 1532
+            },
+            "demonstrated_source_absent": 895,
+            "n": 4254,
+            "n_length_balanced": 4254,
+            "raw": {
+              "dy": 1103,
+              "tie": 856,
+              "y": 2295
+            }
+          },
+          "main": {
+            "balanced": {
+              "dy": 843,
+              "tie": 1885,
+              "y": 1526
+            },
+            "demonstrated_source_absent": 771,
+            "n": 4254,
+            "n_length_balanced": 4254,
+            "raw": {
+              "dy": 1127,
+              "tie": 725,
+              "y": 2402
+            }
+          }
+        }
+      },
+      "raw_comparison": {
+        "both_pools": 48,
+        "direction": {
+          "dy": 13,
+          "tie": 24,
+          "y": 11
+        },
+        "expected": [
+          17.411604177136546,
+          22.701220540477408
+        ],
+        "n": 53,
+        "presence": {
+          "++": 14,
+          "+-": 10,
+          "-+": 9,
+          "--": 20
+        }
+      },
+      "spelling_types": 51
+    },
+    "RF": {
+      "cases": 104,
+      "condition_same_pos": {
+        "both_pools": 95,
+        "direction": {
+          "dy": 14,
+          "tie": 72,
+          "y": 9
+        },
+        "expected": [
+          10.814522882066886,
+          17.90625
+        ],
+        "n": 103,
+        "presence": {
+          "++": 8,
+          "+-": 11,
+          "-+": 10,
+          "--": 74
+        }
+      },
+      "masked": {
+        "dy": {
+          "at_same_position": {
+            "balanced": {
+              "dy": 978,
+              "tie": 3267,
+              "y": 947
+            },
+            "demonstrated_source_absent": 798,
+            "n": 5193,
+            "n_length_balanced": 5192,
+            "raw": {
+              "dy": 3688,
+              "tie": 800,
+              "y": 705
+            }
+          },
+          "main": {
+            "balanced": {
+              "dy": 1043,
+              "tie": 3272,
+              "y": 877
+            },
+            "demonstrated_source_absent": 674,
+            "n": 5193,
+            "n_length_balanced": 5192,
+            "raw": {
+              "dy": 3830,
+              "tie": 650,
+              "y": 713
+            }
+          }
+        },
+        "y": {
+          "at_same_position": {
+            "balanced": {
+              "dy": 902,
+              "tie": 2722,
+              "y": 2668
+            },
+            "demonstrated_source_absent": 1320,
+            "n": 6292,
+            "n_length_balanced": 6292,
+            "raw": {
+              "dy": 1717,
+              "tie": 1297,
+              "y": 3278
+            }
+          },
+          "main": {
+            "balanced": {
+              "dy": 1021,
+              "tie": 2748,
+              "y": 2523
+            },
+            "demonstrated_source_absent": 1162,
+            "n": 6292,
+            "n_length_balanced": 6292,
+            "raw": {
+              "dy": 1751,
+              "tie": 1135,
+              "y": 3406
+            }
+          }
+        }
+      },
+      "raw_comparison": {
+        "both_pools": 97,
+        "direction": {
+          "dy": 20,
+          "tie": 65,
+          "y": 12
+        },
+        "expected": [
+          17.197519456295883,
+          26.15367569968756
+        ],
+        "n": 103,
+        "presence": {
+          "++": 14,
+          "+-": 12,
+          "-+": 13,
+          "--": 64
+        }
+      },
+      "spelling_types": 90
+    },
+    "VT": {
+      "cases": 55,
+      "condition_same_pos": {
+        "both_pools": 47,
+        "direction": {
+          "dy": 11,
+          "tie": 29,
+          "y": 7
+        },
+        "expected": [
+          12.023449418005407,
+          15.998419721871048
+        ],
+        "n": 53,
+        "presence": {
+          "++": 9,
+          "+-": 7,
+          "-+": 7,
+          "--": 30
+        }
+      },
+      "masked": {
+        "dy": {
+          "at_same_position": {
+            "balanced": {
+              "dy": 755,
+              "tie": 2179,
+              "y": 374
+            },
+            "demonstrated_source_absent": 509,
+            "n": 3309,
+            "n_length_balanced": 3308,
+            "raw": {
+              "dy": 2367,
+              "tie": 482,
+              "y": 460
+            }
+          },
+          "main": {
+            "balanced": {
+              "dy": 815,
+              "tie": 2116,
+              "y": 377
+            },
+            "demonstrated_source_absent": 385,
+            "n": 3309,
+            "n_length_balanced": 3308,
+            "raw": {
+              "dy": 2480,
+              "tie": 378,
+              "y": 451
+            }
+          }
+        },
+        "y": {
+          "at_same_position": {
+            "balanced": {
+              "dy": 769,
+              "tie": 1954,
+              "y": 1536
+            },
+            "demonstrated_source_absent": 896,
+            "n": 4259,
+            "n_length_balanced": 4259,
+            "raw": {
+              "dy": 1103,
+              "tie": 857,
+              "y": 2299
+            }
+          },
+          "main": {
+            "balanced": {
+              "dy": 843,
+              "tie": 1886,
+              "y": 1530
+            },
+            "demonstrated_source_absent": 772,
+            "n": 4259,
+            "n_length_balanced": 4259,
+            "raw": {
+              "dy": 1127,
+              "tie": 726,
+              "y": 2406
+            }
+          }
+        }
+      },
+      "raw_comparison": {
+        "both_pools": 48,
+        "direction": {
+          "dy": 13,
+          "tie": 24,
+          "y": 11
+        },
+        "expected": [
+          17.40248408741117,
+          22.718798098828877
+        ],
+        "n": 53,
+        "presence": {
+          "++": 14,
+          "+-": 10,
+          "-+": 9,
+          "--": 20
+        }
+      },
+      "spelling_types": 51
+    },
+    "ZL": {
+      "cases": 64,
+      "condition_same_pos": {
+        "both_pools": 56,
+        "direction": {
+          "dy": 8,
+          "tie": 40,
+          "y": 8
+        },
+        "expected": [
+          8.542581229852974,
+          10.866666627182042
+        ],
+        "n": 64,
+        "presence": {
+          "++": 6,
+          "+-": 7,
+          "-+": 5,
+          "--": 46
+        }
+      },
+      "masked": {
+        "dy": {
+          "at_same_position": {
+            "balanced": {
+              "dy": 466,
+              "tie": 540,
+              "y": 113
+            },
+            "demonstrated_source_absent": 398,
+            "n": 1121,
+            "n_length_balanced": 1119,
+            "raw": {
+              "dy": 610,
+              "tie": 389,
+              "y": 122
+            }
+          },
+          "main": {
+            "balanced": {
+              "dy": 443,
+              "tie": 540,
+              "y": 137
+            },
+            "demonstrated_source_absent": 291,
+            "n": 1121,
+            "n_length_balanced": 1120,
+            "raw": {
+              "dy": 711,
+              "tie": 275,
+              "y": 135
+            }
+          }
+        },
+        "y": {
+          "at_same_position": {
+            "balanced": {
+              "dy": 627,
+              "tie": 643,
+              "y": 1406
+            },
+            "demonstrated_source_absent": 641,
+            "n": 2678,
+            "n_length_balanced": 2676,
+            "raw": {
+              "dy": 197,
+              "tie": 620,
+              "y": 1861
+            }
+          },
+          "main": {
+            "balanced": {
+              "dy": 664,
+              "tie": 617,
+              "y": 1397
+            },
+            "demonstrated_source_absent": 523,
+            "n": 2678,
+            "n_length_balanced": 2678,
+            "raw": {
+              "dy": 233,
+              "tie": 482,
+              "y": 1963
+            }
+          }
+        }
+      },
+      "raw_comparison": {
+        "both_pools": 56,
+        "direction": {
+          "dy": 12,
+          "tie": 34,
+          "y": 10
+        },
+        "expected": [
+          13.980393588468429,
+          17.98018407289932
+        ],
+        "n": 64,
+        "presence": {
+          "++": 14,
+          "+-": 10,
+          "-+": 4,
+          "--": 36
+        }
+      },
+      "spelling_types": 61
+    }
+  },
+  "editions": {
+    "IT/P0": {
+      "all_g": 72,
+      "dd": [
+        2,
+        2,
+        19
+      ],
+      "ddy": [
+        10,
+        1,
+        11
+      ],
+      "dg": [
+        7,
+        5,
+        7
+      ],
+      "dy": [
+        6074,
+        608,
+        6187
+      ],
+      "g": [
+        66,
+        53,
+        72
+      ],
+      "gg": [
+        0,
+        0,
+        0
+      ],
+      "internal_g": 6,
+      "m": [
+        908,
+        637,
+        946
+      ],
+      "n_clean_slots": 33383,
+      "n_raw_slots": 33455,
+      "terminal_g": 66,
+      "whole_g": 11,
+      "y": [
+        13673,
+        1507,
+        15513
+      ]
+    },
+    "IT/P_all": {
+      "all_g": 74,
+      "dd": [
+        2,
+        2,
+        21
+      ],
+      "ddy": [
+        11,
+        2,
+        12
+      ],
+      "dg": [
+        7,
+        5,
+        7
+      ],
+      "dy": [
+        6292,
+        656,
+        6408
+      ],
+      "g": [
+        68,
+        55,
+        74
+      ],
+      "gg": [
+        0,
+        0,
+        0
+      ],
+      "internal_g": 6,
+      "m": [
+        958,
+        676,
+        999
+      ],
+      "n_clean_slots": 34411,
+      "n_raw_slots": 34491,
+      "terminal_g": 68,
+      "whole_g": 11,
+      "y": [
+        14128,
+        1610,
+        16081
+      ]
+    },
+    "IT/all": {
+      "all_g": 95,
+      "dd": [
+        2,
+        2,
+        22
+      ],
+      "ddy": [
+        11,
+        2,
+        12
+      ],
+      "dg": [
+        8,
+        6,
+        9
+      ],
+      "dy": [
+        6710,
+        814,
+        6842
+      ],
+      "g": [
+        84,
+        66,
+        95
+      ],
+      "gg": [
+        0,
+        0,
+        0
+      ],
+      "internal_g": 11,
+      "m": [
+        1059,
+        746,
+        1114
+      ],
+      "n_clean_slots": 37759,
+      "n_raw_slots": 37919,
+      "terminal_g": 84,
+      "whole_g": 11,
+      "y": [
+        15383,
+        2066,
+        17611
+      ]
+    },
+    "RF/P0": {
+      "all_g": 117,
+      "dd": [
+        1,
+        1,
+        19
+      ],
+      "ddy": [
+        11,
+        1,
+        12
+      ],
+      "dg": [
+        10,
+        8,
+        10
+      ],
+      "dy": [
+        5938,
+        581,
+        6089
+      ],
+      "g": [
+        112,
+        88,
+        117
+      ],
+      "gg": [
+        0,
+        0,
+        0
+      ],
+      "internal_g": 5,
+      "m": [
+        830,
+        575,
+        861
+      ],
+      "n_clean_slots": 32425,
+      "n_raw_slots": 33002,
+      "terminal_g": 112,
+      "whole_g": 8,
+      "y": [
+        13356,
+        1461,
+        15284
+      ]
+    },
+    "RF/P_all": {
+      "all_g": 127,
+      "dd": [
+        1,
+        1,
+        21
+      ],
+      "ddy": [
+        12,
+        2,
+        13
+      ],
+      "dg": [
+        11,
+        9,
+        11
+      ],
+      "dy": [
+        6157,
+        630,
+        6312
+      ],
+      "g": [
+        122,
+        96,
+        127
+      ],
+      "gg": [
+        0,
+        0,
+        0
+      ],
+      "internal_g": 5,
+      "m": [
+        875,
+        609,
+        908
+      ],
+      "n_clean_slots": 33470,
+      "n_raw_slots": 34067,
+      "terminal_g": 122,
+      "whole_g": 9,
+      "y": [
+        13817,
+        1568,
+        15858
+      ]
+    },
+    "RF/all": {
+      "all_g": 158,
+      "dd": [
+        2,
+        2,
+        27
+      ],
+      "ddy": [
+        13,
+        3,
+        14
+      ],
+      "dg": [
+        14,
+        12,
+        14
+      ],
+      "dy": [
+        6661,
+        827,
+        6834
+      ],
+      "g": [
+        151,
+        116,
+        158
+      ],
+      "gg": [
+        0,
+        0,
+        0
+      ],
+      "internal_g": 7,
+      "m": [
+        991,
+        685,
+        1036
+      ],
+      "n_clean_slots": 37125,
+      "n_raw_slots": 37848,
+      "terminal_g": 151,
+      "whole_g": 10,
+      "y": [
+        15227,
+        2105,
+        17574
+      ]
+    },
+    "RF_canonical/all": {
+      "all_g": 165,
+      "dd": [
+        2,
+        2,
+        27
+      ],
+      "ddy": [
+        13,
+        3,
+        14
+      ],
+      "dg": [
+        14,
+        12,
+        14
+      ],
+      "dy": [
+        6773,
+        859,
+        6962
+      ],
+      "g": [
+        156,
+        120,
+        165
+      ],
+      "gg": [
+        0,
+        0,
+        0
+      ],
+      "internal_g": 9,
+      "m": [
+        1017,
+        707,
+        1064
+      ],
+      "n_clean_slots": 37760,
+      "n_raw_slots": 37848,
+      "terminal_g": 156,
+      "whole_g": 10,
+      "y": [
+        15456,
+        2161,
+        17897
+      ]
+    },
+    "VT/P0": {
+      "all_g": 72,
+      "dd": [
+        2,
+        2,
+        19
+      ],
+      "ddy": [
+        10,
+        1,
+        11
+      ],
+      "dg": [
+        7,
+        5,
+        7
+      ],
+      "dy": [
+        6077,
+        608,
+        6190
+      ],
+      "g": [
+        66,
+        53,
+        72
+      ],
+      "gg": [
+        0,
+        0,
+        0
+      ],
+      "internal_g": 6,
+      "m": [
+        908,
+        637,
+        946
+      ],
+      "n_clean_slots": 33450,
+      "n_raw_slots": 33450,
+      "terminal_g": 66,
+      "whole_g": 11,
+      "y": [
+        13687,
+        1508,
+        15533
+      ]
+    },
+    "VT/P_all": {
+      "all_g": 74,
+      "dd": [
+        2,
+        2,
+        21
+      ],
+      "ddy": [
+        11,
+        2,
+        12
+      ],
+      "dg": [
+        7,
+        5,
+        7
+      ],
+      "dy": [
+        6295,
+        656,
+        6411
+      ],
+      "g": [
+        68,
+        55,
+        74
+      ],
+      "gg": [
+        0,
+        0,
+        0
+      ],
+      "internal_g": 6,
+      "m": [
+        958,
+        676,
+        999
+      ],
+      "n_clean_slots": 34486,
+      "n_raw_slots": 34486,
+      "terminal_g": 68,
+      "whole_g": 11,
+      "y": [
+        14143,
+        1612,
+        16104
+      ]
+    },
+    "VT/all": {
+      "all_g": 96,
+      "dd": [
+        2,
+        2,
+        23
+      ],
+      "ddy": [
+        12,
+        3,
+        13
+      ],
+      "dg": [
+        8,
+        6,
+        9
+      ],
+      "dy": [
+        6718,
+        815,
+        6850
+      ],
+      "g": [
+        84,
+        66,
+        96
+      ],
+      "gg": [
+        0,
+        0,
+        0
+      ],
+      "internal_g": 12,
+      "m": [
+        1061,
+        746,
+        1116
+      ],
+      "n_clean_slots": 37886,
+      "n_raw_slots": 37886,
+      "terminal_g": 84,
+      "whole_g": 11,
+      "y": [
+        15414,
+        2073,
+        17655
+      ]
+    },
+    "ZL/P0": {
+      "all_g": 73,
+      "dd": [
+        1,
+        1,
+        16
+      ],
+      "ddy": [
+        9,
+        1,
+        10
+      ],
+      "dg": [
+        9,
+        7,
+        9
+      ],
+      "dy": [
+        5490,
+        524,
+        5590
+      ],
+      "g": [
+        70,
+        59,
+        73
+      ],
+      "gg": [
+        0,
+        0,
+        0
+      ],
+      "internal_g": 3,
+      "m": [
+        714,
+        494,
+        734
+      ],
+      "n_clean_slots": 28491,
+      "n_raw_slots": 31585,
+      "terminal_g": 70,
+      "whole_g": 6,
+      "y": [
+        12081,
+        1265,
+        13681
+      ]
+    },
+    "ZL/P_all": {
+      "all_g": 79,
+      "dd": [
+        1,
+        1,
+        17
+      ],
+      "ddy": [
+        10,
+        2,
+        11
+      ],
+      "dg": [
+        10,
+        8,
+        10
+      ],
+      "dy": [
+        5695,
+        572,
+        5797
+      ],
+      "g": [
+        76,
+        63,
+        79
+      ],
+      "gg": [
+        0,
+        0,
+        0
+      ],
+      "internal_g": 3,
+      "m": [
+        756,
+        525,
+        777
+      ],
+      "n_clean_slots": 29407,
+      "n_raw_slots": 32612,
+      "terminal_g": 76,
+      "whole_g": 6,
+      "y": [
+        12493,
+        1359,
+        14185
+      ]
+    },
+    "ZL/all": {
+      "all_g": 101,
+      "dd": [
+        2,
+        2,
+        21
+      ],
+      "ddy": [
+        10,
+        2,
+        11
+      ],
+      "dg": [
+        13,
+        11,
+        14
+      ],
+      "dy": [
+        6147,
+        744,
+        6262
+      ],
+      "g": [
+        94,
+        76,
+        101
+      ],
+      "gg": [
+        0,
+        0,
+        0
+      ],
+      "internal_g": 7,
+      "m": [
+        858,
+        593,
+        887
+      ],
+      "n_clean_slots": 32557,
+      "n_raw_slots": 36278,
+      "terminal_g": 94,
+      "whole_g": 6,
+      "y": [
+        13726,
+        1827,
+        15671
+      ]
+    }
+  },
+  "primary_html": {
+    "AUTHOR_A2": "7c61369eee0c29fba12d442f5ab554ba2a9a4ea7259efba2e6cf6e1f6f849f51",
+    "AUTHOR_DEV": "cc8d9d2bbf89f6b182f08427f5153bba30c7f8262feb0955a24b12191c6f1cc8"
+  },
+  "public_table_4_y_g": {
+    "g": [
+      165,
+      156
+    ],
+    "y": [
+      17897,
+      15456
+    ]
+  },
+  "transcribed_anchors": {
+    "IT": {
+      "f112r.39": [
+        "palkeedy",
+        "qopal",
+        "otedy",
+        "opal",
+        "aiin",
+        "okaiiin",
+        "sheody",
+        "yteokar",
+        "ogom"
+      ],
+      "f14v.9": [
+        "dykchy",
+        "ctholdg",
+        "dchckhy"
+      ],
+      "f30v.2": [
+        "qotchor",
+        "chy",
+        "she",
+        "kchor",
+        "chory",
+        "keor",
+        "ol",
+        "chy",
+        "daiin",
+        "ctholdy"
+      ],
+      "f90v2.7": [
+        "shey",
+        "s",
+        "sheeyl",
+        "sheol",
+        "sheody",
+        "tol",
+        "sheocty",
+        "oteey",
+        "chodar",
+        "choy"
+      ]
+    },
+    "RF": {
+      "f112r.39": [
+        "palkeedy",
+        "qopal",
+        "otedy",
+        "opal",
+        "aiin",
+        "okaiiin",
+        "sheody",
+        "yteokar",
+        "ogom"
+      ],
+      "f14v.9": [
+        "dykchy",
+        "ctholdg",
+        "dchckhy"
+      ],
+      "f30v.2": [
+        "qotchor",
+        "chy",
+        "she",
+        "kchor",
+        "chory",
+        "keor",
+        "ol",
+        "chy",
+        "daiin",
+        "ctholdy"
+      ],
+      "f90v2.7": [
+        "shey",
+        "s",
+        "sheeal",
+        "sheol",
+        "sheody",
+        "tol",
+        "sheocty",
+        "oteey",
+        "chodar",
+        "chog"
+      ]
+    },
+    "VT": {
+      "f112r.39": [
+        "palkeedy",
+        "qopal",
+        "otedy",
+        "opal",
+        "aiin",
+        "okaiiin",
+        "sheody",
+        "yteokar",
+        "ogom"
+      ],
+      "f14v.9": [
+        "dykchy",
+        "ctholdg",
+        "dchckhy"
+      ],
+      "f30v.2": [
+        "qotchor",
+        "chy",
+        "she",
+        "kchor",
+        "chory",
+        "keor",
+        "ol",
+        "chy",
+        "daiin",
+        "ctholdy"
+      ],
+      "f90v2.7": [
+        "shey",
+        "s",
+        "sheeyl",
+        "sheol",
+        "sheody",
+        "tol",
+        "sheocty",
+        "oteey",
+        "chodar",
+        "choy"
+      ]
+    },
+    "ZL": {
+      "f112r.39": [
+        "polkeedy",
+        "qopal",
+        "otedy",
+        "opal",
+        "aiin",
+        "okaiiin",
+        "sheody",
+        "yteokar",
+        "ogom"
+      ],
+      "f14v.9": [
+        "dykchy",
+        "ctholdg",
+        "dchckhy"
+      ],
+      "f30v.2": [
+        "qotchor",
+        "chy",
+        "she",
+        "kchor",
+        "chory",
+        "keor,ol",
+        "chy",
+        "daiin",
+        "ctholdy"
+      ],
+      "f90v2.7": [
+        "shey",
+        "s",
+        "shee[y:a]l",
+        "sheol",
+        "sheody",
+        "tol",
+        "sheo{cty}",
+        "oteey",
+        "chodar",
+        "chog"
+      ]
+    }
+  }
+}
