@@ -1,0 +1,444 @@
+{
+  "inputs": {
+    "db": "947e429d384fa17022fc3ac370d559a7b17650890972bad0b37959ea865251cd",
+    "txt": "988cc8193bbe444032f585b145f970ef0a37d7f270265de5532effa94ab60e9c",
+    "py0": "3f031dd0b0e15fcf725177c8741cca530e518cb5ec40efcd03b7f780f59cf9d1",
+    "out0": "a4544682600f8d9c1e65e3f3c881abfcd6a472136177072528a2f1a382aa3b1c",
+    "py1": "f8056c33a86cc6ce3ad4193ce133ca1a94d8d422bbae6e3fd10559542bd820bc",
+    "out1": "0a2388c2b65316bbf2692adb4424d784396d1cfed1dfffbaa644cdbc465c5f18"
+  },
+  "pairs": [
+    [
+      [
+        "BOSWELLIA",
+        0
+      ],
+      [
+        "RED_OCHRE",
+        0
+      ]
+    ],
+    [
+      [
+        "GRASS",
+        3
+      ],
+      [
+        "POWDER",
+        11
+      ]
+    ],
+    [
+      [
+        "COPPER",
+        13
+      ],
+      [
+        "SENNA",
+        14
+      ]
+    ],
+    [
+      [
+        "ENEMA",
+        19
+      ],
+      [
+        "CARDAMOM_LEAF",
+        22
+      ]
+    ],
+    [
+      [
+        "ROOT",
+        23
+      ],
+      [
+        "MUNG",
+        24
+      ]
+    ],
+    [
+      [
+        "EYE",
+        33
+      ],
+      [
+        "PATIENT",
+        33
+      ]
+    ],
+    [
+      [
+        "MORINGA",
+        50
+      ],
+      [
+        "DISEASE",
+        59
+      ]
+    ],
+    [
+      [
+        "BARLEY",
+        67
+      ],
+      [
+        "SALT",
+        94
+      ]
+    ],
+    [
+      [
+        "ANTIDOTE",
+        96
+      ],
+      [
+        "TRIPHALA",
+        114
+      ]
+    ],
+    [
+      [
+        "DECOCTION",
+        120
+      ],
+      [
+        "GINGER",
+        135
+      ]
+    ],
+    [
+      [
+        "OIL",
+        160
+      ],
+      [
+        "SPIRIT_MED",
+        189
+      ]
+    ],
+    [
+      [
+        "HONEY",
+        235
+      ],
+      [
+        "GHEE",
+        243
+      ]
+    ]
+  ],
+  "modes": {
+    "archive": {
+      "V_all": 4345,
+      "V_ge2": 2794,
+      "V_seq3": 2073,
+      "W_ge2": 795,
+      "W_seq3": 162,
+      "U3": {
+        "lines": 779,
+        "strict_slots": 2,
+        "common_motifs": 65,
+        "historical": {
+          "lines": 789,
+          "iterations": 120,
+          "null_same_n": 1,
+          "published_p": 0.06611570247933884,
+          "computed_p": 0.05785123966942149
+        },
+        "paired": {
+          "n": 4096,
+          "min": 682,
+          "max": 1044,
+          "mean": 837.2890625,
+          "at_least_observed": 2888,
+          "fraction": 0.705078125
+        }
+      },
+      "U4": {
+        "lines": 72,
+        "strict_slots": 0,
+        "common_motifs": 9,
+        "historical": {
+          "lines": 63,
+          "iterations": 120,
+          "null_same_n": 41,
+          "published_p": 0.08264462809917356,
+          "computed_p": 0.05785123966942149
+        },
+        "paired": {
+          "n": 4096,
+          "min": 20,
+          "max": 251,
+          "mean": 109.4921875,
+          "at_least_observed": 2632,
+          "fraction": 0.642578125
+        }
+      },
+      "U5": {
+        "lines": 1,
+        "strict_slots": 0,
+        "common_motifs": 1,
+        "paired": {
+          "n": 4096,
+          "min": 0,
+          "max": 23,
+          "mean": 4.53125,
+          "at_least_observed": 2624,
+          "fraction": 0.640625
+        }
+      },
+      "O3": {
+        "lines": 133,
+        "strict_slots": 1,
+        "common_motifs": 20,
+        "historical": {
+          "lines": 137,
+          "iterations": 120,
+          "null_same_n": 43,
+          "published_p": 0.0743801652892562,
+          "computed_p": 0.08264462809917356
+        },
+        "paired": {
+          "n": 4096,
+          "min": 28,
+          "max": 173,
+          "mean": 95.59375,
+          "at_least_observed": 1276,
+          "fraction": 0.3115234375
+        }
+      },
+      "O4": {
+        "lines": 0,
+        "strict_slots": 0,
+        "common_motifs": 0,
+        "historical": {
+          "lines": 0,
+          "iterations": 120,
+          "null_same_n": 120,
+          "published_p": 1.0,
+          "computed_p": 1.0
+        },
+        "paired": {
+          "n": 4096,
+          "min": 0,
+          "max": 1,
+          "mean": 0.1875,
+          "at_least_observed": 4096,
+          "fraction": 1.0
+        }
+      }
+    },
+    "decode": {
+      "V_all": 4345,
+      "V_ge2": 1731,
+      "V_seq3": 889,
+      "W_ge2": 795,
+      "W_seq3": 162,
+      "U3": {
+        "lines": 228,
+        "strict_slots": 0,
+        "common_motifs": 40,
+        "paired": {
+          "n": 4096,
+          "min": 106,
+          "max": 332,
+          "mean": 208.78125,
+          "at_least_observed": 986,
+          "fraction": 0.24072265625
+        }
+      },
+      "U4": {
+        "lines": 11,
+        "strict_slots": 0,
+        "common_motifs": 3,
+        "paired": {
+          "n": 4096,
+          "min": 0,
+          "max": 39,
+          "mean": 8.78125,
+          "at_least_observed": 1424,
+          "fraction": 0.34765625
+        }
+      },
+      "U5": {
+        "lines": 0,
+        "strict_slots": 0,
+        "common_motifs": 0,
+        "paired": {
+          "n": 4096,
+          "min": 0,
+          "max": 1,
+          "mean": 0.15625,
+          "at_least_observed": 4096,
+          "fraction": 1.0
+        }
+      },
+      "O3": {
+        "lines": 31,
+        "strict_slots": 0,
+        "common_motifs": 12,
+        "paired": {
+          "n": 4096,
+          "min": 7,
+          "max": 71,
+          "mean": 30.1875,
+          "at_least_observed": 1712,
+          "fraction": 0.41796875
+        }
+      },
+      "O4": {
+        "lines": 0,
+        "strict_slots": 0,
+        "common_motifs": 0,
+        "paired": {
+          "n": 4096,
+          "min": 0,
+          "max": 1,
+          "mean": 0.0625,
+          "at_least_observed": 4096,
+          "fraction": 1.0
+        }
+      }
+    },
+    "v17": {
+      "V_all": 4345,
+      "V_ge2": 1267,
+      "V_seq3": 570,
+      "W_ge2": 795,
+      "W_seq3": 162,
+      "U3": {
+        "lines": 155,
+        "strict_slots": 0,
+        "common_motifs": 27,
+        "paired": {
+          "n": 4096,
+          "min": 39,
+          "max": 194,
+          "mean": 127.40625,
+          "at_least_observed": 1280,
+          "fraction": 0.3125
+        }
+      },
+      "U4": {
+        "lines": 1,
+        "strict_slots": 0,
+        "common_motifs": 1,
+        "paired": {
+          "n": 4096,
+          "min": 0,
+          "max": 10,
+          "mean": 1.75,
+          "at_least_observed": 2816,
+          "fraction": 0.6875
+        }
+      },
+      "U5": {
+        "lines": 0,
+        "strict_slots": 0,
+        "common_motifs": 0,
+        "paired": {
+          "n": 4096,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "at_least_observed": 4096,
+          "fraction": 1.0
+        }
+      },
+      "O3": {
+        "lines": 21,
+        "strict_slots": 0,
+        "common_motifs": 11,
+        "paired": {
+          "n": 4096,
+          "min": 4,
+          "max": 73,
+          "mean": 28.53125,
+          "at_least_observed": 2496,
+          "fraction": 0.609375
+        }
+      },
+      "O4": {
+        "lines": 0,
+        "strict_slots": 0,
+        "common_motifs": 0,
+        "paired": {
+          "n": 4096,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "at_least_observed": 4096,
+          "fraction": 1.0
+        }
+      }
+    },
+    "gloss": {
+      "V_all": 4345,
+      "V_ge2": 2573,
+      "V_seq3": 1751,
+      "W_ge2": 795,
+      "W_seq3": 162,
+      "U3": {
+        "lines": 475,
+        "strict_slots": 1,
+        "common_motifs": 45
+      },
+      "U4": {
+        "lines": 31,
+        "strict_slots": 0,
+        "common_motifs": 8
+      },
+      "U5": {
+        "lines": 1,
+        "strict_slots": 0,
+        "common_motifs": 1
+      },
+      "O3": {
+        "lines": 56,
+        "strict_slots": 1,
+        "common_motifs": 13
+      },
+      "O4": {
+        "lines": 0,
+        "strict_slots": 0,
+        "common_motifs": 0
+      }
+    }
+  },
+  "examples": {
+    "U5": [
+      [
+        [
+          "f55r",
+          11,
+          "HERBAL"
+        ],
+        3092,
+        [
+          "DISEASE",
+          "ENEMA",
+          "GHEE",
+          "HONEY",
+          "OIL"
+        ]
+      ]
+    ],
+    "O3": [
+      [
+        [
+          "f103r",
+          10,
+          "RECIPE"
+        ],
+        29634,
+        [
+          "OIL",
+          "DECOCTION",
+          "GHEE"
+        ]
+      ]
+    ]
+  }
+}
