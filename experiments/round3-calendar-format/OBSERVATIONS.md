@@ -1,0 +1,19 @@
+# Freeze observations before matching
+
+2026-12-15 06:26 UTC. Wellcome p.52 primary scan reduced to 1050 px width, separately inspected at 1700. A polar unwrap centred near (609,783) lets one follow the ruler marks. **28 written cells and one broad blank spacer immediately before the cross**, not 29 year values. The blank is left blank. Clockwise starting immediately after the cross, the observer's 28 outer slots are:
+
+~~~text
+g e d c b g f e d b a g f d c b a f e d c a g f e c b a
+~~~
+
+Seven red inward marks appear at indices 1,5,9,13,17,21,25 (1-indexed). Read at those spots: f a c e g b d. On p.52, black applies first, the inner red letter after the named feast in a leap year; this is read with independent conventional Sunday-letter derivation, not assumed from a circular appearance. One can count rulers by sight even if one cannot read the German text. This operational rule is narrowly about a Julian solar cycle.
+
+External controls frozen: [Heidelberg Cod. Pal. germ. 832 f.103r](https://digi.ub.uni-heidelberg.de/diglit/cpg832/0214), ca.1491 or later, has **12 zodiac pictograms and 12 panel captions**, plus concentric planetary-hours apparatus. The zodiac-caption ring is the negative control, not the separate hours dial. It is not a 28-year chart; none of the 12 sites can be called a reserved leap-year twin under the test. Its physically labelled twelve positions may not be digitized as 28. The Wellcome p.53 golden-number wheel (19 active numeral cells and start marks) is auxiliary: the labels are unique values from 1 to 19. The near-contemporary [BnF Français 565 f.69r](https://commons.wikimedia.org/wiki/File:Oresme_Spheres_%28detail%29.jpg), around 1410, labels seven planetary bands (Saturnus, Jupiter, Mars, Sol, Venus, Mercurius, Luna); grouped star forms are **not** individual year labels. No angular match to either is attempted.
+
+The [Yale f57v](https://collections.library.yale.edu/iiif/2/1006187/full/800,/0/default.jpg) ring differs before decoding: no 28 drawn cells, no four-year inner red lane, and no basis to single out 28 annual marks. The later Saturn-like lower right marginal symbol stays out. We apply the frozen contiguous-window stress test, not an asserted physical 28-year subset. Numerically joining/splitting special composite EVA marks is a transcription sensitivity, not justification for selecting new positions. The outside word and other rings are not relabelled as year cells.
+
+## Corrections and independent controls
+
+The direct large image of Heidelberg f.103r (catalog position 214) corrected the first-pass thumbnail description above: it is a **seven-part planetary hours wheel** by Berthold Furtmeyr, with seven distinct green caption fields (one per planetary deity), not a twelve-caption zodiac circle. The tiny submedallions in illustrations are separate motifs, not one set of year labels. On the visibly drawn Greek-type circles from the public Cod. Pal. germ. 832 catalogue images, it matters which letter lane is compared: the septenary here labels different entities once each, rather than repeatedly recycling the same seven signs across 28 years. The auxiliary Oresme witness above remains a different genre; neither external negative is padded with invented cells.
+
+In the selected Wellcome slot order, comparison with the independently computed Julian calendar anchored via Julian Day Numbers verifies the first cell is congruent to **1420**, not 1408 (my first scratch calculation omitted the Jan/Feb year adjustment). This does not date the copying or the creation. The exact starting year is unidentifiable up to 28-year congruence, and an equality-only comparison with arbitrary relettering has 14 equivalent phases/directions even for the complete 28 labels. The seven ink-colour twin sites and the cross supply extra contextual indexing not present in the Voynich ring test.

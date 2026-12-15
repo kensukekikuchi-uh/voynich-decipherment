@@ -1,0 +1,2295 @@
+{
+  "caution": "All 28-site target windows fictitious possibilities, no physically marked period; conditional pairs are not independent.",
+  "controls": {
+    "historical_fixed_order": {
+      "covered_pairs": 42,
+      "decode_edits": 0,
+      "encode_edits": 0,
+      "known": 28,
+      "matching_pairs": 42,
+      "strict_identity": true
+    },
+    "julian_start_equivalent": 1420,
+    "model_28_letter_counts": {
+      "a": 4,
+      "b": 4,
+      "c": 4,
+      "d": 4,
+      "e": 4,
+      "f": 4,
+      "g": 4
+    },
+    "nine_extra_gold_slots_fake": {
+      "covered_pairs": 42,
+      "decode_edits": 9,
+      "encode_edits": 21,
+      "known": 28,
+      "matching_pairs": 0,
+      "strict_identity": false
+    },
+    "planted_bijective": {
+      "covered_pairs": 42,
+      "decode_edits": 0,
+      "encode_edits": 0,
+      "known": 28,
+      "matching_pairs": 42,
+      "strict_identity": true
+    },
+    "positive_allow_missing": [
+      {
+        "any": 100,
+        "distinct_phases_min_max": [
+          14,
+          14
+        ],
+        "masked": 0,
+        "n": 100,
+        "pair_count_min_max": [
+          42,
+          42
+        ],
+        "unique_per_direction_phase": 0
+      },
+      {
+        "any": 100,
+        "distinct_phases_min_max": [
+          14,
+          14
+        ],
+        "masked": 3,
+        "n": 100,
+        "pair_count_min_max": [
+          33,
+          36
+        ],
+        "unique_per_direction_phase": 0
+      },
+      {
+        "any": 100,
+        "distinct_phases_min_max": [
+          14,
+          14
+        ],
+        "masked": 7,
+        "n": 100,
+        "pair_count_min_max": [
+          21,
+          28
+        ],
+        "unique_per_direction_phase": 0
+      },
+      {
+        "any": 100,
+        "distinct_phases_min_max": [
+          14,
+          28
+        ],
+        "masked": 14,
+        "n": 100,
+        "pair_count_min_max": [
+          8,
+          14
+        ],
+        "unique_per_direction_phase": 0
+      },
+      {
+        "any": 100,
+        "distinct_phases_min_max": [
+          14,
+          42
+        ],
+        "masked": 21,
+        "n": 100,
+        "pair_count_min_max": [
+          0,
+          6
+        ],
+        "unique_per_direction_phase": 0
+      }
+    ],
+    "strength_notes": "28 annual values and seven leap markings are required by this specific format; 19-cell gold diagram is different.",
+    "visual_non_year_comparators": {
+      "BnF fr.565 f.69r planet-name bands": 7,
+      "Heidelberg Cpg 832 f.103r green planetary captions": 7,
+      "Wellcome MS.438 p.53 unique Golden Number labels": 19
+    },
+    "wellcome_black": "gedcbgfedbagfdcbafedcagfecba",
+    "wellcome_inner": "facegbd"
+  },
+  "evidence": "Most broadly, at least one same-symbol/different-weekday contradiction defeats any deterministic decode. Different-symbol/same-weekday alone defeats a one-to-one equivalent notation, not a homophonic code.",
+  "voynich": {
+    "GC2a-n.txt/first/join": {
+      "red_f67r2_lengths": [
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 0,
+            "fit_details": [
+              15,
+              0,
+              8,
+              42
+            ],
+            "n_ties": 14,
+            "placement": [
+              63,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 14,
+            "fit_details": [
+              14,
+              3,
+              7,
+              42
+            ],
+            "n_ties": 308,
+            "placement": [
+              4,
+              1,
+              3
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.21428571,
+            "fit_details": [
+              14,
+              3,
+              9,
+              42
+            ],
+            "n_ties": 28,
+            "placement": [
+              19,
+              1,
+              1
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 15,
+            "fit_details": [
+              15,
+              0,
+              8,
+              42
+            ],
+            "n_ties": 14,
+            "placement": [
+              63,
+              1,
+              1
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3752,
+        "n_decode_only": 14,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            12,
+            17
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            0,
+            16
+          ]
+        ],
+        "known": 67,
+        "lag17_no_wrap": [
+          28,
+          50
+        ],
+        "lag17_with_wrap": [
+          38,
+          67
+        ],
+        "last_cycle_vs_previous": null,
+        "n": 67,
+        "other_lags": {
+          "4": [
+            0,
+            63
+          ],
+          "7": [
+            0,
+            60
+          ],
+          "14": [
+            0,
+            53
+          ],
+          "19": [
+            0,
+            48
+          ],
+          "28": [
+            0,
+            39
+          ]
+        },
+        "types": 23
+      }
+    },
+    "GC2a-n.txt/first/split": {
+      "red_f67r2_lengths": [
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 0,
+            "fit_details": [
+              15,
+              0,
+              8,
+              42
+            ],
+            "n_ties": 14,
+            "placement": [
+              63,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 14,
+            "fit_details": [
+              14,
+              3,
+              7,
+              42
+            ],
+            "n_ties": 308,
+            "placement": [
+              4,
+              1,
+              3
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.21428571,
+            "fit_details": [
+              14,
+              3,
+              9,
+              42
+            ],
+            "n_ties": 28,
+            "placement": [
+              19,
+              1,
+              1
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 15,
+            "fit_details": [
+              15,
+              0,
+              8,
+              42
+            ],
+            "n_ties": 14,
+            "placement": [
+              63,
+              1,
+              1
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3752,
+        "n_decode_only": 14,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            12,
+            17
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            0,
+            16
+          ]
+        ],
+        "known": 67,
+        "lag17_no_wrap": [
+          28,
+          50
+        ],
+        "lag17_with_wrap": [
+          38,
+          67
+        ],
+        "last_cycle_vs_previous": null,
+        "n": 67,
+        "other_lags": {
+          "4": [
+            0,
+            63
+          ],
+          "7": [
+            0,
+            60
+          ],
+          "14": [
+            0,
+            53
+          ],
+          "19": [
+            0,
+            48
+          ],
+          "28": [
+            0,
+            39
+          ]
+        },
+        "types": 23
+      }
+    },
+    "IT2a-n.txt/first/join": {
+      "red_f67r2_lengths": [
+        2,
+        3,
+        3,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 1,
+            "fit_details": [
+              6,
+              1,
+              7,
+              20
+            ],
+            "n_ties": 14,
+            "placement": [
+              10,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 6,
+            "fit_details": [
+              6,
+              1,
+              7,
+              20
+            ],
+            "n_ties": 28,
+            "placement": [
+              10,
+              1,
+              1
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.35,
+            "fit_details": [
+              6,
+              1,
+              7,
+              20
+            ],
+            "n_ties": 28,
+            "placement": [
+              10,
+              1,
+              1
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 7,
+            "fit_details": [
+              6,
+              1,
+              7,
+              20
+            ],
+            "n_ties": 14,
+            "placement": [
+              10,
+              1,
+              1
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3864,
+        "n_decode_only": 0,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            12,
+            13
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            12,
+            13
+          ]
+        ],
+        "known": 54,
+        "lag17_no_wrap": [
+          36,
+          40
+        ],
+        "lag17_with_wrap": [
+          37,
+          51
+        ],
+        "last_cycle_vs_previous": {
+          "covered_pairs": 2,
+          "decode_edits": 1,
+          "encode_edits": 0,
+          "known": 14,
+          "matching_pairs": 2,
+          "strict_identity": false
+        },
+        "n": 69,
+        "other_lags": {
+          "4": [
+            0,
+            42
+          ],
+          "7": [
+            0,
+            37
+          ],
+          "14": [
+            0,
+            37
+          ],
+          "19": [
+            0,
+            28
+          ],
+          "28": [
+            0,
+            23
+          ]
+        },
+        "types": 14
+      }
+    },
+    "IT2a-n.txt/first/split": {
+      "red_f67r2_lengths": [
+        2,
+        3,
+        3,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "repeat_permutation_reference": {
+        "at_least_as_high": 0,
+        "max": 8,
+        "mean": 2.39038086,
+        "n": 4096,
+        "real": 36
+      },
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 1,
+            "fit_details": [
+              6,
+              1,
+              7,
+              20
+            ],
+            "n_ties": 14,
+            "placement": [
+              10,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 6,
+            "fit_details": [
+              6,
+              1,
+              7,
+              20
+            ],
+            "n_ties": 28,
+            "placement": [
+              10,
+              1,
+              1
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.35,
+            "fit_details": [
+              6,
+              1,
+              7,
+              20
+            ],
+            "n_ties": 28,
+            "placement": [
+              10,
+              1,
+              1
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 7,
+            "fit_details": [
+              6,
+              1,
+              7,
+              20
+            ],
+            "n_ties": 14,
+            "placement": [
+              10,
+              1,
+              1
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3864,
+        "n_decode_only": 0,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            12,
+            13
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            12,
+            13
+          ]
+        ],
+        "known": 54,
+        "lag17_no_wrap": [
+          36,
+          40
+        ],
+        "lag17_with_wrap": [
+          37,
+          51
+        ],
+        "last_cycle_vs_previous": {
+          "covered_pairs": 2,
+          "decode_edits": 1,
+          "encode_edits": 0,
+          "known": 14,
+          "matching_pairs": 2,
+          "strict_identity": false
+        },
+        "n": 69,
+        "other_lags": {
+          "4": [
+            0,
+            42
+          ],
+          "7": [
+            0,
+            37
+          ],
+          "14": [
+            0,
+            37
+          ],
+          "19": [
+            0,
+            28
+          ],
+          "28": [
+            0,
+            23
+          ]
+        },
+        "types": 14
+      }
+    },
+    "RF1b-e.txt/first/join": {
+      "red_f67r2_lengths": [
+        2,
+        2,
+        3,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 1,
+            "fit_details": [
+              15,
+              1,
+              8,
+              42
+            ],
+            "n_ties": 14,
+            "placement": [
+              63,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 14,
+            "fit_details": [
+              14,
+              3,
+              8,
+              42
+            ],
+            "n_ties": 574,
+            "placement": [
+              1,
+              1,
+              2
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.21428571,
+            "fit_details": [
+              14,
+              4,
+              9,
+              42
+            ],
+            "n_ties": 56,
+            "placement": [
+              4,
+              1,
+              1
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 16,
+            "fit_details": [
+              14,
+              2,
+              8,
+              42
+            ],
+            "n_ties": 70,
+            "placement": [
+              9,
+              1,
+              1
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3752,
+        "n_decode_only": 0,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            14,
+            17
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            0,
+            16
+          ]
+        ],
+        "known": 67,
+        "lag17_no_wrap": [
+          30,
+          50
+        ],
+        "lag17_with_wrap": [
+          41,
+          67
+        ],
+        "last_cycle_vs_previous": null,
+        "n": 67,
+        "other_lags": {
+          "4": [
+            0,
+            63
+          ],
+          "7": [
+            0,
+            60
+          ],
+          "14": [
+            0,
+            53
+          ],
+          "19": [
+            0,
+            48
+          ],
+          "28": [
+            0,
+            39
+          ]
+        },
+        "types": 21
+      }
+    },
+    "RF1b-e.txt/first/split": {
+      "red_f67r2_lengths": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "repeat_permutation_reference": {
+        "at_least_as_high": 0,
+        "max": 10,
+        "mean": 2.30126953,
+        "n": 4096,
+        "real": 47
+      },
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 1,
+            "fit_details": [
+              15,
+              1,
+              8,
+              42
+            ],
+            "n_ties": 14,
+            "placement": [
+              64,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 14,
+            "fit_details": [
+              14,
+              3,
+              8,
+              42
+            ],
+            "n_ties": 1736,
+            "placement": [
+              1,
+              1,
+              2
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.21428571,
+            "fit_details": [
+              14,
+              4,
+              9,
+              42
+            ],
+            "n_ties": 308,
+            "placement": [
+              4,
+              1,
+              1
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 16,
+            "fit_details": [
+              14,
+              2,
+              8,
+              42
+            ],
+            "n_ties": 84,
+            "placement": [
+              9,
+              1,
+              1
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3808,
+        "n_decode_only": 0,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            14,
+            17
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            13,
+            17
+          ]
+        ],
+        "known": 68,
+        "lag17_no_wrap": [
+          47,
+          51
+        ],
+        "lag17_with_wrap": [
+          60,
+          68
+        ],
+        "last_cycle_vs_previous": {
+          "covered_pairs": 1,
+          "decode_edits": 0,
+          "encode_edits": 0,
+          "known": 17,
+          "matching_pairs": 1,
+          "strict_identity": true
+        },
+        "n": 68,
+        "other_lags": {
+          "4": [
+            0,
+            64
+          ],
+          "7": [
+            0,
+            61
+          ],
+          "14": [
+            0,
+            54
+          ],
+          "19": [
+            0,
+            49
+          ],
+          "28": [
+            0,
+            40
+          ]
+        },
+        "types": 20
+      }
+    },
+    "RF1b-er.txt/first/join": {
+      "red_f67r2_lengths": [
+        2,
+        2,
+        3,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 1,
+            "fit_details": [
+              8,
+              1,
+              10,
+              28
+            ],
+            "n_ties": 42,
+            "placement": [
+              23,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 7,
+            "fit_details": [
+              7,
+              1,
+              9,
+              25
+            ],
+            "n_ties": 14,
+            "placement": [
+              24,
+              1,
+              2
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.36,
+            "fit_details": [
+              7,
+              1,
+              9,
+              25
+            ],
+            "n_ties": 14,
+            "placement": [
+              24,
+              1,
+              2
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 8,
+            "fit_details": [
+              7,
+              1,
+              9,
+              25
+            ],
+            "n_ties": 14,
+            "placement": [
+              24,
+              1,
+              2
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3752,
+        "n_decode_only": 0,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            12,
+            14
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            0,
+            11
+          ]
+        ],
+        "known": 55,
+        "lag17_no_wrap": [
+          25,
+          39
+        ],
+        "lag17_with_wrap": [
+          34,
+          52
+        ],
+        "last_cycle_vs_previous": null,
+        "n": 67,
+        "other_lags": {
+          "4": [
+            0,
+            44
+          ],
+          "7": [
+            0,
+            42
+          ],
+          "14": [
+            0,
+            36
+          ],
+          "19": [
+            0,
+            32
+          ],
+          "28": [
+            0,
+            25
+          ]
+        },
+        "types": 16
+      }
+    },
+    "RF1b-er.txt/first/split": {
+      "red_f67r2_lengths": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 1,
+            "fit_details": [
+              8,
+              1,
+              10,
+              28
+            ],
+            "n_ties": 84,
+            "placement": [
+              23,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 7,
+            "fit_details": [
+              7,
+              1,
+              9,
+              25
+            ],
+            "n_ties": 42,
+            "placement": [
+              24,
+              1,
+              2
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.36,
+            "fit_details": [
+              7,
+              1,
+              9,
+              25
+            ],
+            "n_ties": 42,
+            "placement": [
+              24,
+              1,
+              2
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 8,
+            "fit_details": [
+              7,
+              1,
+              9,
+              25
+            ],
+            "n_ties": 42,
+            "placement": [
+              24,
+              1,
+              2
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3808,
+        "n_decode_only": 0,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            12,
+            14
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            11,
+            14
+          ]
+        ],
+        "known": 56,
+        "lag17_no_wrap": [
+          39,
+          42
+        ],
+        "lag17_with_wrap": [
+          50,
+          56
+        ],
+        "last_cycle_vs_previous": {
+          "covered_pairs": 1,
+          "decode_edits": 0,
+          "encode_edits": 0,
+          "known": 14,
+          "matching_pairs": 1,
+          "strict_identity": true
+        },
+        "n": 68,
+        "other_lags": {
+          "4": [
+            0,
+            45
+          ],
+          "7": [
+            0,
+            43
+          ],
+          "14": [
+            0,
+            38
+          ],
+          "19": [
+            0,
+            32
+          ],
+          "28": [
+            0,
+            26
+          ]
+        },
+        "types": 15
+      }
+    },
+    "ZL3b-n.txt/first/join": {
+      "red_f67r2_lengths": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 2,
+            "fit_details": [
+              14,
+              2,
+              9,
+              42
+            ],
+            "n_ties": 84,
+            "placement": [
+              9,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 14,
+            "fit_details": [
+              14,
+              4,
+              8,
+              42
+            ],
+            "n_ties": 2646,
+            "placement": [
+              1,
+              1,
+              0
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.21428571,
+            "fit_details": [
+              14,
+              3,
+              9,
+              42
+            ],
+            "n_ties": 490,
+            "placement": [
+              1,
+              1,
+              1
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 16,
+            "fit_details": [
+              14,
+              2,
+              9,
+              42
+            ],
+            "n_ties": 84,
+            "placement": [
+              9,
+              1,
+              1
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3808,
+        "n_decode_only": 0,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            16,
+            17
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            15,
+            17
+          ]
+        ],
+        "known": 68,
+        "lag17_no_wrap": [
+          49,
+          51
+        ],
+        "lag17_with_wrap": [
+          64,
+          68
+        ],
+        "last_cycle_vs_previous": {
+          "covered_pairs": 1,
+          "decode_edits": 0,
+          "encode_edits": 0,
+          "known": 17,
+          "matching_pairs": 1,
+          "strict_identity": true
+        },
+        "n": 68,
+        "other_lags": {
+          "4": [
+            0,
+            64
+          ],
+          "7": [
+            0,
+            61
+          ],
+          "14": [
+            0,
+            54
+          ],
+          "19": [
+            0,
+            49
+          ],
+          "28": [
+            0,
+            40
+          ]
+        },
+        "types": 18
+      }
+    },
+    "ZL3b-n.txt/first/split": {
+      "red_f67r2_lengths": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        3,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "repeat_permutation_reference": {
+        "at_least_as_high": 0,
+        "max": 10,
+        "mean": 2.43823242,
+        "n": 4096,
+        "real": 49
+      },
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 2,
+            "fit_details": [
+              14,
+              2,
+              9,
+              42
+            ],
+            "n_ties": 84,
+            "placement": [
+              9,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 14,
+            "fit_details": [
+              14,
+              4,
+              8,
+              42
+            ],
+            "n_ties": 2646,
+            "placement": [
+              1,
+              1,
+              0
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.21428571,
+            "fit_details": [
+              14,
+              3,
+              9,
+              42
+            ],
+            "n_ties": 490,
+            "placement": [
+              1,
+              1,
+              1
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 16,
+            "fit_details": [
+              14,
+              2,
+              9,
+              42
+            ],
+            "n_ties": 84,
+            "placement": [
+              9,
+              1,
+              1
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3808,
+        "n_decode_only": 0,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            16,
+            17
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            15,
+            17
+          ]
+        ],
+        "known": 68,
+        "lag17_no_wrap": [
+          49,
+          51
+        ],
+        "lag17_with_wrap": [
+          64,
+          68
+        ],
+        "last_cycle_vs_previous": {
+          "covered_pairs": 1,
+          "decode_edits": 0,
+          "encode_edits": 0,
+          "known": 17,
+          "matching_pairs": 1,
+          "strict_identity": true
+        },
+        "n": 68,
+        "other_lags": {
+          "4": [
+            0,
+            64
+          ],
+          "7": [
+            0,
+            61
+          ],
+          "14": [
+            0,
+            54
+          ],
+          "19": [
+            0,
+            49
+          ],
+          "28": [
+            0,
+            40
+          ]
+        },
+        "types": 18
+      }
+    },
+    "ZL3b-n.txt/last/join": {
+      "red_f67r2_lengths": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 1,
+            "fit_details": [
+              14,
+              1,
+              9,
+              42
+            ],
+            "n_ties": 14,
+            "placement": [
+              64,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 14,
+            "fit_details": [
+              14,
+              3,
+              8,
+              42
+            ],
+            "n_ties": 2156,
+            "placement": [
+              1,
+              1,
+              2
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.21428571,
+            "fit_details": [
+              14,
+              4,
+              9,
+              42
+            ],
+            "n_ties": 364,
+            "placement": [
+              4,
+              1,
+              1
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 15,
+            "fit_details": [
+              14,
+              1,
+              9,
+              42
+            ],
+            "n_ties": 14,
+            "placement": [
+              64,
+              1,
+              1
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3808,
+        "n_decode_only": 0,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            15,
+            17
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "known": 68,
+        "lag17_no_wrap": [
+          48,
+          51
+        ],
+        "lag17_with_wrap": [
+          62,
+          68
+        ],
+        "last_cycle_vs_previous": {
+          "covered_pairs": 1,
+          "decode_edits": 0,
+          "encode_edits": 0,
+          "known": 17,
+          "matching_pairs": 1,
+          "strict_identity": true
+        },
+        "n": 68,
+        "other_lags": {
+          "4": [
+            0,
+            64
+          ],
+          "7": [
+            0,
+            61
+          ],
+          "14": [
+            0,
+            54
+          ],
+          "19": [
+            0,
+            49
+          ],
+          "28": [
+            0,
+            40
+          ]
+        },
+        "types": 19
+      }
+    },
+    "ZL3b-n.txt/last/split": {
+      "red_f67r2_lengths": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        3,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 1,
+            "fit_details": [
+              14,
+              1,
+              9,
+              42
+            ],
+            "n_ties": 14,
+            "placement": [
+              64,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 14,
+            "fit_details": [
+              14,
+              3,
+              8,
+              42
+            ],
+            "n_ties": 2156,
+            "placement": [
+              1,
+              1,
+              2
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.21428571,
+            "fit_details": [
+              14,
+              4,
+              9,
+              42
+            ],
+            "n_ties": 364,
+            "placement": [
+              4,
+              1,
+              1
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 15,
+            "fit_details": [
+              14,
+              1,
+              9,
+              42
+            ],
+            "n_ties": 14,
+            "placement": [
+              64,
+              1,
+              1
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3808,
+        "n_decode_only": 0,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            15,
+            17
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "known": 68,
+        "lag17_no_wrap": [
+          48,
+          51
+        ],
+        "lag17_with_wrap": [
+          62,
+          68
+        ],
+        "last_cycle_vs_previous": {
+          "covered_pairs": 1,
+          "decode_edits": 0,
+          "encode_edits": 0,
+          "known": 17,
+          "matching_pairs": 1,
+          "strict_identity": true
+        },
+        "n": 68,
+        "other_lags": {
+          "4": [
+            0,
+            64
+          ],
+          "7": [
+            0,
+            61
+          ],
+          "14": [
+            0,
+            54
+          ],
+          "19": [
+            0,
+            49
+          ],
+          "28": [
+            0,
+            40
+          ]
+        },
+        "types": 19
+      }
+    },
+    "ZL3b-n.txt/masked/join": {
+      "red_f67r2_lengths": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 1,
+            "fit_details": [
+              13,
+              1,
+              9,
+              39
+            ],
+            "n_ties": 14,
+            "placement": [
+              64,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 13,
+            "fit_details": [
+              13,
+              3,
+              8,
+              39
+            ],
+            "n_ties": 546,
+            "placement": [
+              1,
+              1,
+              2
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.23076923,
+            "fit_details": [
+              13,
+              2,
+              9,
+              39
+            ],
+            "n_ties": 42,
+            "placement": [
+              47,
+              1,
+              1
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 14,
+            "fit_details": [
+              13,
+              1,
+              9,
+              39
+            ],
+            "n_ties": 14,
+            "placement": [
+              64,
+              1,
+              1
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3808,
+        "n_decode_only": 0,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            15,
+            16
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            14,
+            16
+          ]
+        ],
+        "known": 67,
+        "lag17_no_wrap": [
+          48,
+          50
+        ],
+        "lag17_with_wrap": [
+          62,
+          66
+        ],
+        "last_cycle_vs_previous": {
+          "covered_pairs": 1,
+          "decode_edits": 0,
+          "encode_edits": 0,
+          "known": 17,
+          "matching_pairs": 1,
+          "strict_identity": true
+        },
+        "n": 68,
+        "other_lags": {
+          "4": [
+            0,
+            63
+          ],
+          "7": [
+            0,
+            60
+          ],
+          "14": [
+            0,
+            53
+          ],
+          "19": [
+            0,
+            48
+          ],
+          "28": [
+            0,
+            39
+          ]
+        },
+        "types": 18
+      }
+    },
+    "ZL3b-n.txt/masked/split": {
+      "red_f67r2_lengths": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        3,
+        3,
+        2
+      ],
+      "red_f67r2_loci": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "stress_test_allow_all_window_placements": {
+        "best": {
+          "decode": {
+            "error_or_negative_match_fraction": 1,
+            "fit_details": [
+              13,
+              1,
+              9,
+              39
+            ],
+            "n_ties": 14,
+            "placement": [
+              64,
+              1,
+              1
+            ]
+          },
+          "encode": {
+            "error_or_negative_match_fraction": 13,
+            "fit_details": [
+              13,
+              3,
+              8,
+              39
+            ],
+            "n_ties": 546,
+            "placement": [
+              1,
+              1,
+              2
+            ]
+          },
+          "equality_rate": {
+            "error_or_negative_match_fraction": -0.23076923,
+            "fit_details": [
+              13,
+              2,
+              9,
+              39
+            ],
+            "n_ties": 42,
+            "placement": [
+              47,
+              1,
+              1
+            ]
+          },
+          "joint": {
+            "error_or_negative_match_fraction": 14,
+            "fit_details": [
+              13,
+              1,
+              9,
+              39
+            ],
+            "n_ties": 14,
+            "placement": [
+              64,
+              1,
+              1
+            ]
+          }
+        },
+        "fixed_order_if_native28": null,
+        "n_calls": 3808,
+        "n_decode_only": 0,
+        "n_encode_only": 0,
+        "n_strict": 0
+      },
+      "whole_second_ring_repeat": {
+        "block0_vs_later_blind": [
+          [
+            15,
+            16
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            14,
+            16
+          ]
+        ],
+        "known": 67,
+        "lag17_no_wrap": [
+          48,
+          50
+        ],
+        "lag17_with_wrap": [
+          62,
+          66
+        ],
+        "last_cycle_vs_previous": {
+          "covered_pairs": 1,
+          "decode_edits": 0,
+          "encode_edits": 0,
+          "known": 17,
+          "matching_pairs": 1,
+          "strict_identity": true
+        },
+        "n": 68,
+        "other_lags": {
+          "4": [
+            0,
+            63
+          ],
+          "7": [
+            0,
+            60
+          ],
+          "14": [
+            0,
+            53
+          ],
+          "19": [
+            0,
+            48
+          ],
+          "28": [
+            0,
+            39
+          ]
+        },
+        "types": 18
+      }
+    }
+  }
+}
