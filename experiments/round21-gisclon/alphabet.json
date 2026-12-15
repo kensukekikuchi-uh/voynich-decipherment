@@ -1,0 +1,658 @@
+{
+ "calibration": {
+  "full": {
+   "kodalchy": {
+    "target": "centaurium",
+    "criterion": "centaurium",
+    "paths": [
+     [
+      "k",
+      "o",
+      "d",
+      "al",
+      "ch",
+      "y"
+     ]
+    ],
+    "all": [
+     "centauran",
+     "centauri",
+     "centaurium",
+     "cetauran",
+     "cetauri",
+     "cetaurium",
+     "qentauran",
+     "qentauri",
+     "qentaurium",
+     "qetauran",
+     "qetauri",
+     "qetaurium"
+    ],
+    "matching": [
+     "centaurium"
+    ]
+   },
+   "kydainy": {
+    "target": "cantarion",
+    "criterion": "cantarion",
+    "paths": [
+     [
+      "k",
+      "y",
+      "d",
+      "ain",
+      "y"
+     ]
+    ],
+    "all": [
+     "cantaran",
+     "cantari",
+     "cantarium",
+     "citaran",
+     "citari",
+     "citarium",
+     "ciumtaran",
+     "ciumtari",
+     "ciumtarium",
+     "qantaran",
+     "qantari",
+     "qantarium",
+     "qitaran",
+     "qitari",
+     "qitarium",
+     "qiumtaran",
+     "qiumtari",
+     "qiumtarium"
+    ],
+    "matching": []
+   },
+   "fixed_assignments": {
+    "total": 12,
+    "matched": {
+     "kodalchy": [
+      {
+       "k": "c",
+       "d": "t",
+       "ch": "r",
+       "al": "au",
+       "ain": "ar",
+       "o": "en",
+       "y": "ium"
+      }
+     ],
+     "kydainy": []
+    },
+    "jointly_matching": []
+   }
+  },
+  "skeleton": {
+   "kodalchy": {
+    "target": "centaurium",
+    "criterion": "cntrm",
+    "paths": [
+     [
+      "k",
+      "o",
+      "d",
+      "al",
+      "ch",
+      "y"
+     ]
+    ],
+    "all": [
+     "centauran",
+     "centauri",
+     "centaurium",
+     "cetauran",
+     "cetauri",
+     "cetaurium",
+     "qentauran",
+     "qentauri",
+     "qentaurium",
+     "qetauran",
+     "qetauri",
+     "qetaurium"
+    ],
+    "matching": [
+     "centaurium"
+    ]
+   },
+   "kydainy": {
+    "target": "cantarion",
+    "criterion": "cntrn",
+    "paths": [
+     [
+      "k",
+      "y",
+      "d",
+      "ain",
+      "y"
+     ]
+    ],
+    "all": [
+     "cantaran",
+     "cantari",
+     "cantarium",
+     "citaran",
+     "citari",
+     "citarium",
+     "ciumtaran",
+     "ciumtari",
+     "ciumtarium",
+     "qantaran",
+     "qantari",
+     "qantarium",
+     "qitaran",
+     "qitari",
+     "qitarium",
+     "qiumtaran",
+     "qiumtari",
+     "qiumtarium"
+    ],
+    "matching": [
+     "cantaran"
+    ]
+   },
+   "fixed_assignments": {
+    "total": 12,
+    "matched": {
+     "kodalchy": [
+      {
+       "k": "c",
+       "d": "t",
+       "ch": "r",
+       "al": "au",
+       "ain": "ar",
+       "o": "en",
+       "y": "ium"
+      }
+     ],
+     "kydainy": [
+      {
+       "k": "c",
+       "d": "t",
+       "ch": "r",
+       "al": "au",
+       "ain": "ar",
+       "o": "e",
+       "y": "an"
+      },
+      {
+       "k": "c",
+       "d": "t",
+       "ch": "r",
+       "al": "au",
+       "ain": "ar",
+       "o": "en",
+       "y": "an"
+      }
+     ]
+    },
+    "jointly_matching": []
+   }
+  }
+ },
+ "unresolved": [
+  "e",
+  "r"
+ ],
+ "florio": {
+  "sha256": "68ea7c5636a97216b9747c473a649f951c8344cb6df0bf09e4102946d5380847",
+  "headwords": 61796,
+  "gloss_rows": {
+   "purslane": [
+    [
+     "anagallide",
+     3182
+    ],
+    [
+     "arachnen",
+     4335
+    ],
+    [
+     "cepea",
+     11624
+    ],
+    [
+     "dattilo",
+     17263
+    ],
+    [
+     "illecebra",
+     29269
+    ],
+    [
+     "lattaccinij",
+     35452
+    ],
+    [
+     "maiorica",
+     37341
+    ],
+    [
+     "pepilio",
+     45261
+    ],
+    [
+     "poracchia",
+     48036
+    ],
+    [
+     "porcacchia",
+     48040
+    ],
+    [
+     "porcellana",
+     48049
+    ],
+    [
+     "porcinaia",
+     48069
+    ],
+    [
+     "porto",
+     48244
+    ],
+    [
+     "portulaca",
+     48249
+    ],
+    [
+     "pozzolana",
+     48446
+    ],
+    [
+     "procacchia",
+     49158
+    ],
+    [
+     "veneria",
+     69226
+    ]
+   ],
+   "mallow": [
+    [
+     "althea",
+     2599
+    ],
+    [
+     "bismalua",
+     7923
+    ],
+    [
+     "ferulacea",
+     23534
+    ],
+    [
+     "malbauisco",
+     37404
+    ],
+    [
+     "malopeno",
+     37543
+    ],
+    [
+     "malua",
+     37564
+    ],
+    [
+     "maluaceo",
+     37565
+    ],
+    [
+     "maluaresca",
+     37569
+    ],
+    [
+     "molobatro",
+     40048
+    ],
+    [
+     "molochino",
+     40050
+    ],
+    [
+     "molochite",
+     40051
+    ],
+    [
+     "molocuccia",
+     40052
+    ],
+    [
+     "simeonia",
+     59822
+    ]
+   ],
+   "centaury": [
+    [
+     "centauro",
+     11573
+    ],
+    [
+     "essacone",
+     22032
+    ],
+    [
+     "leptone",
+     35872
+    ],
+    [
+     "libadio",
+     36070
+    ],
+    [
+     "libadione",
+     36071
+    ],
+    [
+     "nebbigenio",
+     41162
+    ]
+   ]
+  },
+  "excluded": {
+   "purslane": 0,
+   "mallow": 0,
+   "centaury": 3
+  },
+  "full": {
+   "kodalchy": {
+    "pattern": "(?:centauran|centauri|centaurium|cetauran|cetauri|cetaurium|qentauran|qentauri|qentaurium|qetauran|qetauri|qetaurium)",
+    "all_matching_headwords": 0,
+    "sample": [],
+    "homonyms": {
+     "purslane": [],
+     "mallow": [],
+     "centaury": []
+    }
+   },
+   "kydainy": {
+    "pattern": "(?:cantaran|cantari|cantarium|citaran|citari|citarium|ciumtaran|ciumtari|ciumtarium|qantaran|qantari|qantarium|qitaran|qitari|qitarium|qiumtaran|qiumtari|qiumtarium)",
+    "all_matching_headwords": 0,
+    "sample": [],
+    "homonyms": {
+     "purslane": [],
+     "mallow": [],
+     "centaury": []
+    }
+   },
+   "kocheor": {
+    "pattern": "(?:c|q)(?:e|en)(?:r).*(?:e|en).*",
+    "all_matching_headwords": 73,
+    "sample": [
+     "cerachate",
+     "ceramella",
+     "ceramento",
+     "cerare",
+     "cerase",
+     "cerbione",
+     "cercamento",
+     "cercare"
+    ],
+    "homonyms": {
+     "purslane": [],
+     "mallow": [],
+     "centaury": []
+    }
+   }
+  },
+  "skeleton": {
+   "kodalchy": {
+    "pattern": "(?:cntr|cntrm|cntrn|ctr|ctrm|ctrn|qntr|qntrm|qntrn|qtr|qtrm|qtrn)",
+    "all_matching_headwords": 84,
+    "sample": [
+     "acetare",
+     "acetarie",
+     "aciauatare",
+     "acutare",
+     "aquetare",
+     "auocatore",
+     "canatero",
+     "cantara"
+    ],
+    "homonyms": {
+     "purslane": [],
+     "mallow": [],
+     "centaury": [
+      "centauro"
+     ]
+    }
+   },
+   "kydainy": {
+    "pattern": "(?:cmtr|cmtrm|cmtrn|cntr|cntrm|cntrn|ctr|ctrm|ctrn|qmtr|qmtrm|qmtrn|qntr|qntrm|qntrn|qtr|qtrm|qtrn)",
+    "all_matching_headwords": 93,
+    "sample": [
+     "acetare",
+     "acetarie",
+     "aciauatare",
+     "acutare",
+     "aquetare",
+     "auocatore",
+     "camaitare",
+     "camatare"
+    ],
+    "homonyms": {
+     "purslane": [],
+     "mallow": [],
+     "centaury": [
+      "centauro"
+     ]
+    }
+   },
+   "kocheor": {
+    "pattern": "(?:c|q)(?:|n)(?:r).*(?:|n).*",
+    "all_matching_headwords": 1715,
+    "sample": [
+     "acaremonde",
+     "acarionagrio",
+     "acarone",
+     "acerate",
+     "acerbamente",
+     "acerbare",
+     "acerbezza",
+     "acerbire"
+    ],
+    "homonyms": {
+     "purslane": [],
+     "mallow": [],
+     "centaury": []
+    }
+   }
+  }
+ },
+ "locations": {
+  "IT": {
+   "source": [
+    "structure/IT2a-n.txt",
+    "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5"
+   ],
+   "terms": {
+    "kodalchy": {
+     "unspaced_all": [
+      "f4r.1"
+     ],
+     "unspaced_named": [
+      "f4r.1"
+     ],
+     "fused": [
+      [
+       "f4r.1",
+       1
+      ]
+     ],
+     "split": [
+      [
+       "f4r.1",
+       1
+      ]
+     ]
+    },
+    "kydainy": {
+     "unspaced_all": [
+      "f2r.1"
+     ],
+     "unspaced_named": [
+      "f2r.1"
+     ],
+     "fused": [
+      [
+       "f2r.1",
+       1
+      ]
+     ],
+     "split": [
+      [
+       "f2r.1",
+       1
+      ]
+     ]
+    },
+    "kocheor": {
+     "unspaced_all": [
+      "f5v.1"
+     ],
+     "unspaced_named": [
+      "f5v.1"
+     ],
+     "fused": [
+      [
+       "f5v.1",
+       1
+      ]
+     ],
+     "split": [
+      [
+       "f5v.1",
+       1
+      ]
+     ]
+    }
+   },
+   "opening5v": "kocheor"
+  },
+  "ZL": {
+   "source": [
+    "ZL3b-n.txt",
+    "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+   ],
+   "terms": {
+    "kodalchy": {
+     "unspaced_all": [
+      "f4r.1"
+     ],
+     "unspaced_named": [
+      "f4r.1"
+     ],
+     "fused": [
+      [
+       "f4r.1",
+       1
+      ]
+     ],
+     "split": [
+      [
+       "f4r.1",
+       1
+      ]
+     ]
+    },
+    "kydainy": {
+     "unspaced_all": [
+      "f2r.1"
+     ],
+     "unspaced_named": [
+      "f2r.1"
+     ],
+     "fused": [
+      [
+       "f2r.1",
+       1
+      ]
+     ],
+     "split": [
+      [
+       "f2r.1",
+       1
+      ]
+     ]
+    },
+    "kocheor": {
+     "unspaced_all": [
+      "f101v.28",
+      "f5v.1"
+     ],
+     "unspaced_named": [
+      "f5v.1"
+     ],
+     "fused": [
+      [
+       "f5v.1",
+       1
+      ]
+     ],
+     "split": []
+    }
+   },
+   "opening5v": "k,o,cheor"
+  },
+  "RF": {
+   "source": [
+    "structure/RF1b-e.txt",
+    "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782"
+   ],
+   "terms": {
+    "kodalchy": {
+     "unspaced_all": [
+      "f4r.1"
+     ],
+     "unspaced_named": [
+      "f4r.1"
+     ],
+     "fused": [
+      [
+       "f4r.1",
+       1
+      ]
+     ],
+     "split": [
+      [
+       "f4r.1",
+       1
+      ]
+     ]
+    },
+    "kydainy": {
+     "unspaced_all": [
+      "f2r.1"
+     ],
+     "unspaced_named": [
+      "f2r.1"
+     ],
+     "fused": [
+      [
+       "f2r.1",
+       1
+      ]
+     ],
+     "split": [
+      [
+       "f2r.1",
+       1
+      ]
+     ]
+    },
+    "kocheor": {
+     "unspaced_all": [
+      "f101v.28",
+      "f5v.1"
+     ],
+     "unspaced_named": [],
+     "fused": [],
+     "split": []
+    }
+   },
+   "opening5v": "k@221;cheor"
+  }
+ }
+}
