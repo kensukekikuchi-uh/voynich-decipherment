@@ -1,0 +1,376 @@
+{
+  "author_public_assignments": 20,
+  "frozen_sources_checked_files": 9,
+  "manifest_checked_files": 7,
+  "ref_diagnostics": {
+    "JokK": {
+      "fixed_exact": {
+        "aiin": 0,
+        "ar": 0,
+        "chedy": 0,
+        "chol": 0,
+        "daiin": 0,
+        "ol": 0,
+        "qokeey": 0
+      },
+      "records": 22449,
+      "spanning_literal": [
+        4250,
+        0.59938295
+      ],
+      "spanning_two_classes": [
+        4250,
+        0.39469211
+      ],
+      "supp_fold_aliases": {
+        "aiin": {},
+        "ar": {},
+        "chedy": {},
+        "chol": {},
+        "daiin": {},
+        "ol": {},
+        "qokeey": {}
+      }
+    },
+    "JordK": {
+      "fixed_exact": {
+        "aiin": 0,
+        "ar": 0,
+        "chedy": 0,
+        "chol": 0,
+        "daiin": 0,
+        "ol": 0,
+        "qokeey": 0
+      },
+      "records": 102104,
+      "spanning_literal": [
+        4568,
+        0.64290514
+      ],
+      "spanning_two_classes": [
+        4568,
+        0.33970319
+      ],
+      "supp_fold_aliases": {
+        "aiin": {},
+        "ar": {},
+        "chedy": {},
+        "chol": {},
+        "daiin": {},
+        "ol": {},
+        "qokeey": {}
+      }
+    },
+    "MunchK": {
+      "fixed_exact": {
+        "aiin": 0,
+        "ar": 0,
+        "chedy": 0,
+        "chol": 0,
+        "daiin": 0,
+        "ol": 0,
+        "qokeey": 0
+      },
+      "records": 59618,
+      "spanning_literal": [
+        4174,
+        0.65978228
+      ],
+      "spanning_two_classes": [
+        4174,
+        0.37812591
+      ],
+      "supp_fold_aliases": {
+        "aiin": {},
+        "ar": {},
+        "chedy": {},
+        "chol": {},
+        "daiin": {},
+        "ol": {},
+        "qokeey": {}
+      }
+    }
+  },
+  "sites": {
+    "IT": {
+      "f22_fraction_of_scored_edges": 0.08444037,
+      "fixed_apparent_vowel_MI": {
+        "adjacent": [
+          19049,
+          0.95398066
+        ],
+        "ai_bits_counts": [
+          6080,
+          74
+        ],
+        "spans": [
+          12787,
+          0.03545703
+        ]
+      },
+      "fixed_strict_reproduced": {
+        "all_P0": {
+          "all_edges": 119632,
+          "groups": 33383,
+          "rank": {
+            "JokK": 288,
+            "JordK": 544,
+            "MunchK": 205,
+            "Vulgate_Matthew": 6879
+          },
+          "scored_edges": 113452
+        },
+        "held_all": {
+          "all_edges": 6889,
+          "groups": 1830,
+          "rank": {
+            "JokK": 279,
+            "JordK": 262,
+            "MunchK": 97,
+            "Vulgate_Matthew": 8182
+          },
+          "scored_edges": 6549
+        },
+        "held_f111": {
+          "all_edges": 4434,
+          "groups": 1175,
+          "rank": {
+            "JokK": 335,
+            "JordK": 276,
+            "MunchK": 113,
+            "Vulgate_Matthew": 8350
+          },
+          "scored_edges": 4240
+        },
+        "held_f22": {
+          "all_edges": 596,
+          "groups": 179,
+          "rank": {
+            "JokK": 988,
+            "JordK": 3024,
+            "MunchK": 1805,
+            "Vulgate_Matthew": 3600
+          },
+          "scored_edges": 553
+        },
+        "held_f83": {
+          "all_edges": 1859,
+          "groups": 476,
+          "rank": {
+            "JokK": 233,
+            "JordK": 209,
+            "MunchK": 84,
+            "Vulgate_Matthew": 8235
+          },
+          "scored_edges": 1756
+        }
+      },
+      "supp_equal_edge_weight_without_f111": {
+        "JokK": {
+          "null_at_least": 246,
+          "rank_add1": 0.02469753,
+          "score": -4.68770846
+        },
+        "JordK": {
+          "null_at_least": 341,
+          "rank_add1": 0.03419658,
+          "score": -4.60209606
+        },
+        "MunchK": {
+          "null_at_least": 138,
+          "rank_add1": 0.01389861,
+          "score": -4.4441934
+        },
+        "Vulgate_Matthew": {
+          "null_at_least": 7475,
+          "rank_add1": 0.74752525,
+          "score": -5.85688608
+        }
+      },
+      "supp_equal_leaf_site_ranks": {
+        "JokK": {
+          "null_at_least": 314,
+          "rank_add1": 0.03149685,
+          "score": -4.94518054
+        },
+        "JordK": {
+          "null_at_least": 509,
+          "rank_add1": 0.0509949,
+          "score": -4.85792429
+        },
+        "MunchK": {
+          "null_at_least": 164,
+          "rank_add1": 0.01649835,
+          "score": -4.67838374
+        },
+        "Vulgate_Matthew": {
+          "null_at_least": 7160,
+          "rank_add1": 0.7160284,
+          "score": -5.86039193
+        }
+      },
+      "supp_two_classes_pooled": {
+        "adjacent": [
+          1135,
+          0.08877949
+        ],
+        "ai_bits_counts": null,
+        "spans": [
+          751,
+          0.02427634
+        ]
+      },
+      "supp_two_classes_whole": {
+        "adjacent": [
+          19049,
+          0.06696368
+        ],
+        "ai_bits_counts": null,
+        "spans": [
+          12787,
+          0.0065318
+        ]
+      }
+    },
+    "ZL": {
+      "f22_fraction_of_scored_edges": 0.08003442,
+      "fixed_apparent_vowel_MI": {
+        "adjacent": [
+          16658,
+          0.96367277
+        ],
+        "ai_bits_counts": [
+          5330,
+          63
+        ],
+        "spans": [
+          11730,
+          0.03837858
+        ]
+      },
+      "fixed_strict_reproduced": {
+        "all_P0": {
+          "all_edges": 105394,
+          "groups": 28491,
+          "rank": {
+            "JokK": 290,
+            "JordK": 530,
+            "MunchK": 188,
+            "Vulgate_Matthew": 7173
+          },
+          "scored_edges": 100199
+        },
+        "held_all": {
+          "all_edges": 6110,
+          "groups": 1569,
+          "rank": {
+            "JokK": 281,
+            "JordK": 251,
+            "MunchK": 93,
+            "Vulgate_Matthew": 8221
+          },
+          "scored_edges": 5810
+        },
+        "held_f111": {
+          "all_edges": 3896,
+          "groups": 988,
+          "rank": {
+            "JokK": 346,
+            "JordK": 280,
+            "MunchK": 122,
+            "Vulgate_Matthew": 8383
+          },
+          "scored_edges": 3724
+        },
+        "held_f22": {
+          "all_edges": 504,
+          "groups": 155,
+          "rank": {
+            "JokK": 937,
+            "JordK": 2766,
+            "MunchK": 1517,
+            "Vulgate_Matthew": 3916
+          },
+          "scored_edges": 465
+        },
+        "held_f83": {
+          "all_edges": 1710,
+          "groups": 426,
+          "rank": {
+            "JokK": 223,
+            "JordK": 184,
+            "MunchK": 66,
+            "Vulgate_Matthew": 8194
+          },
+          "scored_edges": 1621
+        }
+      },
+      "supp_equal_edge_weight_without_f111": {
+        "JokK": {
+          "null_at_least": 238,
+          "rank_add1": 0.02389761,
+          "score": -4.65535399
+        },
+        "JordK": {
+          "null_at_least": 294,
+          "rank_add1": 0.02949705,
+          "score": -4.55817503
+        },
+        "MunchK": {
+          "null_at_least": 103,
+          "rank_add1": 0.01039896,
+          "score": -4.38869646
+        },
+        "Vulgate_Matthew": {
+          "null_at_least": 7541,
+          "rank_add1": 0.75412459,
+          "score": -5.86278961
+        }
+      },
+      "supp_equal_leaf_site_ranks": {
+        "JokK": {
+          "null_at_least": 301,
+          "rank_add1": 0.03019698,
+          "score": -4.90517203
+        },
+        "JordK": {
+          "null_at_least": 468,
+          "rank_add1": 0.04689531,
+          "score": -4.81389219
+        },
+        "MunchK": {
+          "null_at_least": 133,
+          "rank_add1": 0.01339866,
+          "score": -4.62563247
+        },
+        "Vulgate_Matthew": {
+          "null_at_least": 7277,
+          "rank_add1": 0.72772723,
+          "score": -5.86796852
+        }
+      },
+      "supp_two_classes_pooled": {
+        "adjacent": [
+          988,
+          0.08765516
+        ],
+        "ai_bits_counts": null,
+        "spans": [
+          711,
+          0.02204441
+        ]
+      },
+      "supp_two_classes_whole": {
+        "adjacent": [
+          16658,
+          0.06642885
+        ],
+        "ai_bits_counts": null,
+        "spans": [
+          11730,
+          0.00839606
+        ]
+      }
+    }
+  }
+}
