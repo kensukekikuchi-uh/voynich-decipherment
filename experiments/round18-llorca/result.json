@@ -1,0 +1,2192 @@
+{
+  "Reddy_Knight_Currier": {
+    "5k_percent": 91.78776,
+    "loose_5k_limit": 34805,
+    "n": 37919,
+    "optimistic_5k": 34805,
+    "sha256": "a3a1fb64a8f227e0fb0b81e7fe6aecec719888a4efeb5c1f7df5e2539c91d1d4",
+    "singletons": 5601,
+    "types": 8114
+  },
+  "check": {
+    "distinct": 53282,
+    "maxlen": 12,
+    "prod": 53352
+  },
+  "code": {
+    "12345": {
+      "accepted": false,
+      "events": [],
+      "reason": "alphabet",
+      "tall_count": 0,
+      "unassigned": [],
+      "word": "12345"
+    },
+    "ar": {
+      "accepted": true,
+      "events": [
+        "end:ar"
+      ],
+      "reason": null,
+      "tall_count": 0,
+      "unassigned": [],
+      "word": "ar"
+    },
+    "ataiin": {
+      "accepted": true,
+      "events": [
+        "gate:t",
+        "end:aiin"
+      ],
+      "reason": null,
+      "tall_count": 1,
+      "unassigned": [
+        [
+          1,
+          "a"
+        ]
+      ],
+      "word": "ataiin"
+    },
+    "balneum": {
+      "accepted": false,
+      "events": [],
+      "reason": "alphabet",
+      "tall_count": 0,
+      "unassigned": [],
+      "word": "balneum"
+    },
+    "chedyqotol": {
+      "accepted": false,
+      "events": [],
+      "reason": "internal prefix",
+      "tall_count": 1,
+      "unassigned": [],
+      "word": "chedyqotol"
+    },
+    "cheolkeeol": {
+      "accepted": true,
+      "events": [
+        "paired-carrier",
+        "gate:k"
+      ],
+      "reason": null,
+      "tall_count": 1,
+      "unassigned": [
+        [
+          5,
+          "l"
+        ]
+      ],
+      "word": "cheolkeeol"
+    },
+    "cthres": {
+      "accepted": true,
+      "events": [
+        "gate:t"
+      ],
+      "reason": null,
+      "tall_count": 1,
+      "unassigned": [
+        [
+          1,
+          "c"
+        ],
+        [
+          3,
+          "h"
+        ],
+        [
+          4,
+          "r"
+        ],
+        [
+          5,
+          "e"
+        ],
+        [
+          6,
+          "s"
+        ]
+      ],
+      "word": "cthres"
+    },
+    "fachys": {
+      "accepted": true,
+      "events": [
+        "gate:f",
+        "core:ch",
+        "end:ys"
+      ],
+      "reason": null,
+      "tall_count": 1,
+      "unassigned": [
+        [
+          2,
+          "a"
+        ]
+      ],
+      "word": "fachys"
+    },
+    "fchys": {
+      "accepted": true,
+      "events": [
+        "gate:f",
+        "core:ch",
+        "end:ys"
+      ],
+      "reason": null,
+      "tall_count": 1,
+      "unassigned": [],
+      "word": "fchys"
+    },
+    "fechys": {
+      "accepted": true,
+      "events": [
+        "gate:f",
+        "core:ch",
+        "end:ys"
+      ],
+      "reason": null,
+      "tall_count": 1,
+      "unassigned": [
+        [
+          2,
+          "e"
+        ]
+      ],
+      "word": "fechys"
+    },
+    "fichys": {
+      "accepted": true,
+      "events": [
+        "gate:f",
+        "core:ch",
+        "end:ys"
+      ],
+      "reason": null,
+      "tall_count": 1,
+      "unassigned": [
+        [
+          2,
+          "i"
+        ]
+      ],
+      "word": "fichys"
+    },
+    "fochys": {
+      "accepted": true,
+      "events": [
+        "gate:f",
+        "core:ch",
+        "end:ys"
+      ],
+      "reason": null,
+      "tall_count": 1,
+      "unassigned": [
+        [
+          2,
+          "o"
+        ]
+      ],
+      "word": "fochys"
+    },
+    "kcheolp": {
+      "accepted": false,
+      "events": [],
+      "reason": "terminal",
+      "tall_count": 2,
+      "unassigned": [],
+      "word": "kcheolp"
+    },
+    "kor": {
+      "accepted": true,
+      "events": [
+        "gate:k",
+        "end:or"
+      ],
+      "reason": null,
+      "tall_count": 1,
+      "unassigned": [],
+      "word": "kor"
+    },
+    "okcheolkeedy": {
+      "accepted": true,
+      "events": [
+        "start:o",
+        "gate:k",
+        "core:ch",
+        "edge:ee",
+        "carrier:ol",
+        "gate:k",
+        "edge:ee",
+        "end:edy"
+      ],
+      "reason": null,
+      "tall_count": 2,
+      "unassigned": [],
+      "word": "okcheolkeedy"
+    },
+    "oleum": {
+      "accepted": false,
+      "events": [],
+      "reason": "alphabet",
+      "tall_count": 0,
+      "unassigned": [],
+      "word": "oleum"
+    },
+    "olkeeolkeedy": {
+      "accepted": true,
+      "events": [
+        "start:o",
+        "gate:k",
+        "carrier:ee",
+        "carrier:ol",
+        "gate:k",
+        "edge:ee",
+        "end:edy"
+      ],
+      "reason": null,
+      "tall_count": 2,
+      "unassigned": [
+        [
+          2,
+          "l"
+        ]
+      ],
+      "word": "olkeeolkeedy"
+    },
+    "pftkch": {
+      "accepted": false,
+      "events": [],
+      "reason": "no vowel",
+      "tall_count": 4,
+      "unassigned": [],
+      "word": "pftkch"
+    },
+    "q": {
+      "accepted": false,
+      "events": [],
+      "reason": "singleton",
+      "tall_count": 0,
+      "unassigned": [],
+      "word": "q"
+    },
+    "qokcholkeolkeolkeedy": {
+      "accepted": false,
+      "events": [],
+      "reason": "talls>2",
+      "tall_count": 4,
+      "unassigned": [],
+      "word": "qokcholkeolkeolkeedy"
+    },
+    "qokcholkeolkeolky": {
+      "accepted": false,
+      "events": [],
+      "reason": "talls>2",
+      "tall_count": 4,
+      "unassigned": [],
+      "word": "qokcholkeolkeolky"
+    },
+    "qotolkeedy": {
+      "accepted": true,
+      "events": [
+        "start:qo",
+        "gate:t",
+        "carrier:ol",
+        "gate:k",
+        "edge:ee",
+        "end:edy"
+      ],
+      "reason": null,
+      "tall_count": 2,
+      "unassigned": [],
+      "word": "qotolkeedy"
+    },
+    "qotolkeolkeedaiin": {
+      "accepted": false,
+      "events": [],
+      "reason": "talls>2",
+      "tall_count": 3,
+      "unassigned": [],
+      "word": "qotolkeolkeedaiin"
+    },
+    "shol": {
+      "accepted": true,
+      "events": [
+        "core:sh",
+        "end:ol"
+      ],
+      "reason": null,
+      "tall_count": 0,
+      "unassigned": [],
+      "word": "shol"
+    },
+    "sholdy": {
+      "accepted": true,
+      "events": [
+        "core:sh",
+        "carrier:ol",
+        "end:dy"
+      ],
+      "reason": null,
+      "tall_count": 0,
+      "unassigned": [],
+      "word": "sholdy"
+    },
+    "shory": {
+      "accepted": true,
+      "events": [
+        "core:sh",
+        "end:y"
+      ],
+      "reason": null,
+      "tall_count": 0,
+      "unassigned": [
+        [
+          3,
+          "o"
+        ],
+        [
+          4,
+          "r"
+        ]
+      ],
+      "word": "shory"
+    },
+    "tata": {
+      "accepted": false,
+      "events": [],
+      "reason": "ABAB",
+      "tall_count": 2,
+      "unassigned": [],
+      "word": "tata"
+    },
+    "terra": {
+      "accepted": false,
+      "events": [],
+      "reason": "double",
+      "tall_count": 1,
+      "unassigned": [],
+      "word": "terra"
+    },
+    "water": {
+      "accepted": false,
+      "events": [],
+      "reason": "alphabet",
+      "tall_count": 1,
+      "unassigned": [],
+      "word": "water"
+    },
+    "y": {
+      "accepted": true,
+      "events": [
+        "particle:y"
+      ],
+      "reason": null,
+      "tall_count": 0,
+      "unassigned": [],
+      "word": "y"
+    },
+    "ykal": {
+      "accepted": true,
+      "events": [
+        "gate:k",
+        "end:al"
+      ],
+      "reason": null,
+      "tall_count": 1,
+      "unassigned": [
+        [
+          1,
+          "y"
+        ]
+      ],
+      "word": "ykal"
+    },
+    "zzzzz": {
+      "accepted": false,
+      "events": [],
+      "reason": "alphabet",
+      "tall_count": 0,
+      "unassigned": [],
+      "word": "zzzzz"
+    }
+  },
+  "editions": {
+    "IT": {
+      "join": {
+        "5k_percent": 91.98602,
+        "all_rows": {
+          "5k_percent": 91.69018,
+          "loose_5k_limit": 34768,
+          "n": 37919,
+          "optimistic_5k": 34768,
+          "singletons": 5647,
+          "types": 8151
+        },
+        "first_ten_readable": [
+          [
+            "f1r.1",
+            "fachys",
+            true
+          ],
+          [
+            "f1r.1",
+            "ykal",
+            true
+          ],
+          [
+            "f1r.1",
+            "ar",
+            true
+          ],
+          [
+            "f1r.1",
+            "ataiin",
+            true
+          ],
+          [
+            "f1r.1",
+            "shol",
+            true
+          ],
+          [
+            "f1r.1",
+            "shory",
+            true
+          ],
+          [
+            "f1r.1",
+            "cthres",
+            true
+          ],
+          [
+            "f1r.1",
+            "y",
+            true
+          ],
+          [
+            "f1r.1",
+            "kor",
+            true
+          ],
+          [
+            "f1r.1",
+            "sholdy",
+            true
+          ]
+        ],
+        "incipit_exact": true,
+        "incipit_hard": [
+          [
+            "f1r.1",
+            "fachys"
+          ],
+          [
+            "f1r.1",
+            "ykal"
+          ],
+          [
+            "f1r.1",
+            "ar"
+          ],
+          [
+            "f1r.1",
+            "ataiin"
+          ],
+          [
+            "f1r.1",
+            "shol"
+          ],
+          [
+            "f1r.1",
+            "shory"
+          ],
+          [
+            "f1r.1",
+            "cthres"
+          ],
+          [
+            "f1r.1",
+            "y"
+          ],
+          [
+            "f1r.1",
+            "kor"
+          ],
+          [
+            "f1r.1",
+            "sholdy"
+          ]
+        ],
+        "incipit_with_alternative": true,
+        "loose_5k_limit": 34733,
+        "n": 37759,
+        "n_uncertain": 160,
+        "optimistic_5k": 34733,
+        "singletons": 5527,
+        "status": {
+          "S3_any_EVA_string": {
+            "matched": 37713,
+            "percent_incl_all_unsure_as_match": 99.87869,
+            "percent_of_readable": 99.87817
+          },
+          "S3_one_plus_optional_bridge": {
+            "matched": 13959,
+            "percent_incl_all_unsure_as_match": 37.23463,
+            "percent_of_readable": 36.96867
+          },
+          "assigned": {
+            "matched": 18721,
+            "percent_incl_all_unsure_as_match": 49.79298,
+            "percent_of_readable": 49.58023
+          },
+          "engine": {
+            "matched": 34804,
+            "percent_incl_all_unsure_as_match": 92.20707,
+            "percent_of_readable": 92.17405
+          }
+        },
+        "targets": {
+          "cheolkeeol": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fachys": {
+            "all": 1,
+            "claimed": 1,
+            "hits": [
+              "f1r.1"
+            ],
+            "loci_in_scope": 1
+          },
+          "fchys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fechys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fichys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fochys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "okcheolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 1
+          },
+          "olkeeolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 47
+          },
+          "qokcholkeolkeolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 1083
+          },
+          "qokcholkeolkeolky": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 878
+          },
+          "qotolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 9
+          },
+          "qotolkeolkeedaiin": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 45
+          }
+        },
+        "types": 8026,
+        "upper_5k_all_uncertain_correct": 34893,
+        "upper_5k_pct": 92.01983
+      },
+      "lines": 5215,
+      "sensitivity": {
+        "cheolkeeol": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": [
+            "f101v.22"
+          ]
+        },
+        "fachys": {
+          "expanded_word": [
+            "f1r.1"
+          ],
+          "run": [
+            "f1r.1"
+          ],
+          "run_with_single_wildcard": [
+            "f1r.1",
+            "f71v.1",
+            "f101v.19",
+            "f101v.20",
+            "f101v.21",
+            "f101v.22",
+            "f101v.23",
+            "f101v.26",
+            "f101v.27"
+          ]
+        },
+        "fchys": {
+          "expanded_word": [],
+          "run": [
+            "f34v.1",
+            "f66r.50"
+          ],
+          "run_with_single_wildcard": [
+            "f34v.1",
+            "f66r.50",
+            "f71v.1",
+            "f101v.19",
+            "f101v.20",
+            "f101v.21",
+            "f101v.22",
+            "f101v.23",
+            "f101v.25",
+            "f101v.26",
+            "f101v.27"
+          ]
+        },
+        "fechys": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": [
+            "f71v.1",
+            "f101v.19",
+            "f101v.20",
+            "f101v.21",
+            "f101v.22",
+            "f101v.23",
+            "f101v.26",
+            "f101v.27"
+          ]
+        },
+        "fichys": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": [
+            "f71v.1",
+            "f101v.19",
+            "f101v.20",
+            "f101v.21",
+            "f101v.22",
+            "f101v.23",
+            "f101v.26",
+            "f101v.27"
+          ]
+        },
+        "fochys": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": [
+            "f71v.1",
+            "f101v.19",
+            "f101v.20",
+            "f101v.21",
+            "f101v.22",
+            "f101v.23",
+            "f101v.26",
+            "f101v.27"
+          ]
+        },
+        "okcheolkeedy": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "olkeeolkeedy": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "qokcholkeolkeolkeedy": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "qokcholkeolkeolky": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "qotolkeedy": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "qotolkeolkeedaiin": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        }
+      },
+      "split": {
+        "5k_percent": 91.98602,
+        "all_rows": {
+          "5k_percent": 91.69018,
+          "loose_5k_limit": 34768,
+          "n": 37919,
+          "optimistic_5k": 34768,
+          "singletons": 5647,
+          "types": 8151
+        },
+        "first_ten_readable": [
+          [
+            "f1r.1",
+            "fachys",
+            true
+          ],
+          [
+            "f1r.1",
+            "ykal",
+            true
+          ],
+          [
+            "f1r.1",
+            "ar",
+            true
+          ],
+          [
+            "f1r.1",
+            "ataiin",
+            true
+          ],
+          [
+            "f1r.1",
+            "shol",
+            true
+          ],
+          [
+            "f1r.1",
+            "shory",
+            true
+          ],
+          [
+            "f1r.1",
+            "cthres",
+            true
+          ],
+          [
+            "f1r.1",
+            "y",
+            true
+          ],
+          [
+            "f1r.1",
+            "kor",
+            true
+          ],
+          [
+            "f1r.1",
+            "sholdy",
+            true
+          ]
+        ],
+        "incipit_exact": true,
+        "incipit_hard": [
+          [
+            "f1r.1",
+            "fachys"
+          ],
+          [
+            "f1r.1",
+            "ykal"
+          ],
+          [
+            "f1r.1",
+            "ar"
+          ],
+          [
+            "f1r.1",
+            "ataiin"
+          ],
+          [
+            "f1r.1",
+            "shol"
+          ],
+          [
+            "f1r.1",
+            "shory"
+          ],
+          [
+            "f1r.1",
+            "cthres"
+          ],
+          [
+            "f1r.1",
+            "y"
+          ],
+          [
+            "f1r.1",
+            "kor"
+          ],
+          [
+            "f1r.1",
+            "sholdy"
+          ]
+        ],
+        "incipit_with_alternative": true,
+        "loose_5k_limit": 34733,
+        "n": 37759,
+        "n_uncertain": 160,
+        "optimistic_5k": 34733,
+        "singletons": 5527,
+        "status": {
+          "S3_any_EVA_string": {
+            "matched": 37713,
+            "percent_incl_all_unsure_as_match": 99.87869,
+            "percent_of_readable": 99.87817
+          },
+          "S3_one_plus_optional_bridge": {
+            "matched": 13959,
+            "percent_incl_all_unsure_as_match": 37.23463,
+            "percent_of_readable": 36.96867
+          },
+          "assigned": {
+            "matched": 18721,
+            "percent_incl_all_unsure_as_match": 49.79298,
+            "percent_of_readable": 49.58023
+          },
+          "engine": {
+            "matched": 34804,
+            "percent_incl_all_unsure_as_match": 92.20707,
+            "percent_of_readable": 92.17405
+          }
+        },
+        "targets": {
+          "cheolkeeol": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fachys": {
+            "all": 1,
+            "claimed": 1,
+            "hits": [
+              "f1r.1"
+            ],
+            "loci_in_scope": 1
+          },
+          "fchys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fechys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fichys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fochys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "okcheolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 1
+          },
+          "olkeeolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 47
+          },
+          "qokcholkeolkeolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 1083
+          },
+          "qokcholkeolkeolky": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 878
+          },
+          "qotolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 9
+          },
+          "qotolkeolkeedaiin": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 45
+          }
+        },
+        "types": 8026,
+        "upper_5k_all_uncertain_correct": 34893,
+        "upper_5k_pct": 92.01983
+      }
+    },
+    "RF": {
+      "join": {
+        "5k_percent": 92.63876,
+        "all_rows": {
+          "5k_percent": 87.29655,
+          "loose_5k_limit": 33040,
+          "n": 37848,
+          "optimistic_5k": 33040,
+          "singletons": 7080,
+          "types": 9808
+        },
+        "first_ten_readable": [
+          [
+            "f1r.1",
+            "fachys",
+            true
+          ],
+          [
+            "f1r.1",
+            "ykal",
+            true
+          ],
+          [
+            "f1r.1",
+            "ar",
+            true
+          ],
+          [
+            "f1r.1",
+            "shol",
+            true
+          ],
+          [
+            "f1r.1",
+            "shory",
+            true
+          ],
+          [
+            "f1r.1",
+            "y",
+            true
+          ],
+          [
+            "f1r.1",
+            "kor",
+            true
+          ],
+          [
+            "f1r.1",
+            "sholdy",
+            true
+          ],
+          [
+            "f1r.2",
+            "sory",
+            true
+          ],
+          [
+            "f1r.2",
+            "ckhar",
+            true
+          ]
+        ],
+        "incipit_exact": false,
+        "incipit_hard": [
+          [
+            "f1r.1",
+            "fachys"
+          ],
+          [
+            "f1r.1",
+            "ykal"
+          ],
+          [
+            "f1r.1",
+            "ar"
+          ],
+          [
+            "f1r.1",
+            "@221;taiin"
+          ],
+          [
+            "f1r.1",
+            "shol"
+          ],
+          [
+            "f1r.1",
+            "shory"
+          ],
+          [
+            "f1r.1",
+            "{cto}ses"
+          ],
+          [
+            "f1r.1",
+            "y"
+          ],
+          [
+            "f1r.1",
+            "kor"
+          ],
+          [
+            "f1r.1",
+            "sholdy"
+          ]
+        ],
+        "incipit_with_alternative": false,
+        "loose_5k_limit": 30694,
+        "n": 33133,
+        "n_uncertain": 4715,
+        "optimistic_5k": 30694,
+        "singletons": 5165,
+        "status": {
+          "S3_any_EVA_string": {
+            "matched": 33026,
+            "percent_incl_all_unsure_as_match": 99.71729,
+            "percent_of_readable": 99.67706
+          },
+          "S3_one_plus_optional_bridge": {
+            "matched": 12241,
+            "percent_incl_all_unsure_as_match": 44.80025,
+            "percent_of_readable": 36.94504
+          },
+          "assigned": {
+            "matched": 16120,
+            "percent_incl_all_unsure_as_match": 55.04914,
+            "percent_of_readable": 48.6524
+          },
+          "engine": {
+            "matched": 30311,
+            "percent_incl_all_unsure_as_match": 92.54386,
+            "percent_of_readable": 91.48281
+          }
+        },
+        "targets": {
+          "cheolkeeol": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fachys": {
+            "all": 1,
+            "claimed": 1,
+            "hits": [
+              "f1r.1"
+            ],
+            "loci_in_scope": 1
+          },
+          "fchys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fechys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fichys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fochys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "okcheolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 1
+          },
+          "olkeeolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 47
+          },
+          "qokcholkeolkeolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 1085
+          },
+          "qokcholkeolkeolky": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 878
+          },
+          "qotolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 9
+          },
+          "qotolkeolkeedaiin": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 45
+          }
+        },
+        "types": 7439,
+        "upper_5k_all_uncertain_correct": 35409,
+        "upper_5k_pct": 93.5558
+      },
+      "lines": 5385,
+      "sensitivity": {
+        "cheolkeeol": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "fachys": {
+          "expanded_word": [
+            "f1r.1"
+          ],
+          "run": [
+            "f1r.1"
+          ],
+          "run_with_single_wildcard": [
+            "f1r.1"
+          ]
+        },
+        "fchys": {
+          "expanded_word": [],
+          "run": [
+            "f66r.50"
+          ],
+          "run_with_single_wildcard": [
+            "f1r.19",
+            "f43r.13",
+            "f66r.50",
+            "f67r2.18",
+            "f68r2.31",
+            "fRos.87",
+            "f95r2.1"
+          ]
+        },
+        "fechys": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "fichys": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "fochys": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "okcheolkeedy": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": [
+            "f85r1.10"
+          ]
+        },
+        "olkeeolkeedy": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "qokcholkeolkeolkeedy": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "qokcholkeolkeolky": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "qotolkeedy": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "qotolkeolkeedaiin": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        }
+      },
+      "split": {
+        "5k_percent": 93.26687,
+        "all_rows": {
+          "5k_percent": 88.08825,
+          "loose_5k_limit": 33936,
+          "n": 38525,
+          "optimistic_5k": 33936,
+          "singletons": 6870,
+          "types": 9589
+        },
+        "first_ten_readable": [
+          [
+            "f1r.1",
+            "fachys",
+            true
+          ],
+          [
+            "f1r.1",
+            "ykal",
+            true
+          ],
+          [
+            "f1r.1",
+            "ar",
+            true
+          ],
+          [
+            "f1r.1",
+            "shol",
+            true
+          ],
+          [
+            "f1r.1",
+            "shory",
+            true
+          ],
+          [
+            "f1r.1",
+            "y",
+            true
+          ],
+          [
+            "f1r.1",
+            "kor",
+            true
+          ],
+          [
+            "f1r.1",
+            "sholdy",
+            true
+          ],
+          [
+            "f1r.2",
+            "sory",
+            true
+          ],
+          [
+            "f1r.2",
+            "ckhar",
+            true
+          ]
+        ],
+        "incipit_exact": false,
+        "incipit_hard": [
+          [
+            "f1r.1",
+            "fachys"
+          ],
+          [
+            "f1r.1",
+            "ykal"
+          ],
+          [
+            "f1r.1",
+            "ar"
+          ],
+          [
+            "f1r.1",
+            "@221;taiin"
+          ],
+          [
+            "f1r.1",
+            "shol"
+          ],
+          [
+            "f1r.1",
+            "shory"
+          ],
+          [
+            "f1r.1",
+            "{cto}ses"
+          ],
+          [
+            "f1r.1",
+            "y"
+          ],
+          [
+            "f1r.1",
+            "kor"
+          ],
+          [
+            "f1r.1",
+            "sholdy"
+          ]
+        ],
+        "incipit_with_alternative": false,
+        "loose_5k_limit": 31527,
+        "n": 33803,
+        "n_uncertain": 4722,
+        "optimistic_5k": 31527,
+        "singletons": 5017,
+        "status": {
+          "S3_any_EVA_string": {
+            "matched": 33696,
+            "percent_incl_all_unsure_as_match": 99.72226,
+            "percent_of_readable": 99.68346
+          },
+          "S3_one_plus_optional_bridge": {
+            "matched": 12723,
+            "percent_incl_all_unsure_as_match": 45.28228,
+            "percent_of_readable": 37.63867
+          },
+          "assigned": {
+            "matched": 16669,
+            "percent_incl_all_unsure_as_match": 55.52498,
+            "percent_of_readable": 49.31219
+          },
+          "engine": {
+            "matched": 30797,
+            "percent_incl_all_unsure_as_match": 92.19727,
+            "percent_of_readable": 91.1073
+          }
+        },
+        "targets": {
+          "cheolkeeol": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fachys": {
+            "all": 1,
+            "claimed": 1,
+            "hits": [
+              "f1r.1"
+            ],
+            "loci_in_scope": 1
+          },
+          "fchys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fechys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fichys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fochys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "okcheolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 1
+          },
+          "olkeeolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 47
+          },
+          "qokcholkeolkeolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 1085
+          },
+          "qokcholkeolkeolky": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 878
+          },
+          "qotolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 9
+          },
+          "qotolkeolkeedaiin": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 45
+          }
+        },
+        "types": 7276,
+        "upper_5k_all_uncertain_correct": 36249,
+        "upper_5k_pct": 94.09215
+      }
+    },
+    "ZL": {
+      "join": {
+        "5k_percent": 89.96214,
+        "all_rows": {
+          "5k_percent": 86.78538,
+          "loose_5k_limit": 31484,
+          "n": 36278,
+          "optimistic_5k": 31484,
+          "singletons": 7286,
+          "types": 9794
+        },
+        "first_ten_readable": [
+          [
+            "f1r.1",
+            "fachys",
+            true
+          ],
+          [
+            "f1r.1",
+            "ykal",
+            true
+          ],
+          [
+            "f1r.1",
+            "ar",
+            true
+          ],
+          [
+            "f1r.1",
+            "ataiin",
+            true
+          ],
+          [
+            "f1r.1",
+            "shol",
+            true
+          ],
+          [
+            "f1r.1",
+            "shory",
+            true
+          ],
+          [
+            "f1r.1",
+            "y",
+            true
+          ],
+          [
+            "f1r.1",
+            "kor",
+            true
+          ],
+          [
+            "f1r.1",
+            "sholdy",
+            true
+          ],
+          [
+            "f1r.2",
+            "sory",
+            true
+          ]
+        ],
+        "incipit_exact": false,
+        "incipit_hard": [
+          [
+            "f1r.1",
+            "fachys"
+          ],
+          [
+            "f1r.1",
+            "ykal"
+          ],
+          [
+            "f1r.1",
+            "ar"
+          ],
+          [
+            "f1r.1",
+            "ataiin"
+          ],
+          [
+            "f1r.1",
+            "shol"
+          ],
+          [
+            "f1r.1",
+            "shory"
+          ],
+          [
+            "f1r.1",
+            "[cth:oto]res"
+          ],
+          [
+            "f1r.1",
+            "y"
+          ],
+          [
+            "f1r.1",
+            "kor"
+          ],
+          [
+            "f1r.1",
+            "sholdy"
+          ]
+        ],
+        "incipit_with_alternative": true,
+        "loose_5k_limit": 31368,
+        "n": 34868,
+        "n_uncertain": 1410,
+        "optimistic_5k": 31368,
+        "singletons": 6061,
+        "status": {
+          "S3_any_EVA_string": {
+            "matched": 34787,
+            "percent_incl_all_unsure_as_match": 99.77672,
+            "percent_of_readable": 99.7677
+          },
+          "S3_one_plus_optional_bridge": {
+            "matched": 12271,
+            "percent_incl_all_unsure_as_match": 37.71156,
+            "percent_of_readable": 35.19273
+          },
+          "assigned": {
+            "matched": 16664,
+            "percent_incl_all_unsure_as_match": 49.82083,
+            "percent_of_readable": 47.79167
+          },
+          "engine": {
+            "matched": 32284,
+            "percent_incl_all_unsure_as_match": 92.87723,
+            "percent_of_readable": 92.58919
+          }
+        },
+        "targets": {
+          "cheolkeeol": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fachys": {
+            "all": 1,
+            "claimed": 1,
+            "hits": [
+              "f1r.1"
+            ],
+            "loci_in_scope": 1
+          },
+          "fchys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fechys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fichys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fochys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "okcheolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 1
+          },
+          "olkeeolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 47
+          },
+          "qokcholkeolkeolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 1085
+          },
+          "qokcholkeolkeolky": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 878
+          },
+          "qotolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 9
+          },
+          "qotolkeolkeedaiin": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 45
+          }
+        },
+        "types": 8500,
+        "upper_5k_all_uncertain_correct": 32778,
+        "upper_5k_pct": 90.35228
+      },
+      "lines": 5385,
+      "sensitivity": {
+        "cheolkeeol": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "fachys": {
+          "expanded_word": [
+            "f1r.1"
+          ],
+          "run": [
+            "f1r.1"
+          ],
+          "run_with_single_wildcard": [
+            "f1r.1",
+            "f72r3.1"
+          ]
+        },
+        "fchys": {
+          "expanded_word": [],
+          "run": [
+            "f34v.1",
+            "f66r.50"
+          ],
+          "run_with_single_wildcard": [
+            "f1r.19",
+            "f15v.7",
+            "f34v.1",
+            "f66r.50",
+            "f72r3.1"
+          ]
+        },
+        "fechys": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": [
+            "f72r3.1"
+          ]
+        },
+        "fichys": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": [
+            "f72r3.1"
+          ]
+        },
+        "fochys": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": [
+            "f72r3.1"
+          ]
+        },
+        "okcheolkeedy": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "olkeeolkeedy": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "qokcholkeolkeolkeedy": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "qokcholkeolkeolky": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "qotolkeedy": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        },
+        "qotolkeolkeedaiin": {
+          "expanded_word": [],
+          "run": [],
+          "run_with_single_wildcard": []
+        }
+      },
+      "split": {
+        "5k_percent": 93.46433,
+        "all_rows": {
+          "5k_percent": 90.42177,
+          "loose_5k_limit": 35288,
+          "n": 39026,
+          "optimistic_5k": 35288,
+          "singletons": 6258,
+          "types": 8738
+        },
+        "first_ten_readable": [
+          [
+            "f1r.1",
+            "fachys",
+            true
+          ],
+          [
+            "f1r.1",
+            "ykal",
+            true
+          ],
+          [
+            "f1r.1",
+            "ar",
+            true
+          ],
+          [
+            "f1r.1",
+            "ataiin",
+            true
+          ],
+          [
+            "f1r.1",
+            "shol",
+            true
+          ],
+          [
+            "f1r.1",
+            "shory",
+            true
+          ],
+          [
+            "f1r.1",
+            "y",
+            true
+          ],
+          [
+            "f1r.1",
+            "kor",
+            true
+          ],
+          [
+            "f1r.1",
+            "sholdy",
+            true
+          ],
+          [
+            "f1r.2",
+            "sory",
+            true
+          ]
+        ],
+        "incipit_exact": false,
+        "incipit_hard": [
+          [
+            "f1r.1",
+            "fachys"
+          ],
+          [
+            "f1r.1",
+            "ykal"
+          ],
+          [
+            "f1r.1",
+            "ar"
+          ],
+          [
+            "f1r.1",
+            "ataiin"
+          ],
+          [
+            "f1r.1",
+            "shol"
+          ],
+          [
+            "f1r.1",
+            "shory"
+          ],
+          [
+            "f1r.1",
+            "[cth:oto]res"
+          ],
+          [
+            "f1r.1",
+            "y"
+          ],
+          [
+            "f1r.1",
+            "kor"
+          ],
+          [
+            "f1r.1",
+            "sholdy"
+          ]
+        ],
+        "incipit_with_alternative": true,
+        "loose_5k_limit": 35151,
+        "n": 37609,
+        "n_uncertain": 1417,
+        "optimistic_5k": 35151,
+        "singletons": 5057,
+        "status": {
+          "S3_any_EVA_string": {
+            "matched": 37526,
+            "percent_incl_all_unsure_as_match": 99.78732,
+            "percent_of_readable": 99.77931
+          },
+          "S3_one_plus_optional_bridge": {
+            "matched": 14497,
+            "percent_incl_all_unsure_as_match": 40.77794,
+            "percent_of_readable": 38.54662
+          },
+          "assigned": {
+            "matched": 19213,
+            "percent_incl_all_unsure_as_match": 52.86219,
+            "percent_of_readable": 51.08618
+          },
+          "engine": {
+            "matched": 34529,
+            "percent_incl_all_unsure_as_match": 92.10783,
+            "percent_of_readable": 91.81047
+          }
+        },
+        "targets": {
+          "cheolkeeol": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fachys": {
+            "all": 1,
+            "claimed": 1,
+            "hits": [
+              "f1r.1"
+            ],
+            "loci_in_scope": 1
+          },
+          "fchys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fechys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fichys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "fochys": {
+            "all": 0,
+            "claimed": null,
+            "hits": [],
+            "loci_in_scope": null
+          },
+          "okcheolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 1
+          },
+          "olkeeolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 47
+          },
+          "qokcholkeolkeolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 1085
+          },
+          "qokcholkeolkeolky": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 878
+          },
+          "qotolkeedy": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 9
+          },
+          "qotolkeolkeedaiin": {
+            "all": 0,
+            "claimed": 0,
+            "hits": [],
+            "loci_in_scope": 45
+          }
+        },
+        "types": 7458,
+        "upper_5k_all_uncertain_correct": 36568,
+        "upper_5k_pct": 93.70163
+      }
+    }
+  },
+  "family": [
+    "fachys",
+    "fechys",
+    "fichys",
+    "fochys",
+    "fchys"
+  ],
+  "math": {
+    "cheolkeeol": {
+      "concatenated": "chkeoleeol",
+      "gate": false,
+      "loose_n": 2,
+      "loose_routing_sets": [
+        [
+          2,
+          3
+        ]
+      ],
+      "narrow": [],
+      "prefix": true,
+      "printed": [
+        "",
+        "ch/k",
+        "eol-ee",
+        "ol"
+      ],
+      "printed_tuple_in_envelope": false,
+      "same": false,
+      "terminal": true
+    },
+    "fachys": {
+      "concatenated": "fachys",
+      "gate": true,
+      "loose_n": 2,
+      "loose_routing_sets": [
+        [],
+        [
+          1
+        ]
+      ],
+      "narrow": [],
+      "prefix": true,
+      "printed": [
+        "",
+        "f",
+        "ach",
+        "ys"
+      ],
+      "printed_tuple_in_envelope": false,
+      "same": true,
+      "terminal": false
+    },
+    "okcheolkeedy": {
+      "loose_n": 9,
+      "loose_routing_sets": [
+        [
+          2,
+          3
+        ]
+      ],
+      "narrow": []
+    },
+    "olkeeolkeedy": {
+      "loose_n": 6,
+      "loose_routing_sets": [
+        [
+          2,
+          3
+        ]
+      ],
+      "narrow": []
+    },
+    "qokcholkeolkeolkeedy": {
+      "concatenated": "qokcholkeolkeolkeedy",
+      "gate": false,
+      "loose_n": 9,
+      "loose_routing_sets": [
+        [
+          2,
+          3
+        ]
+      ],
+      "narrow": [],
+      "prefix": true,
+      "printed": [
+        "qo",
+        "k/ch",
+        "olkeolkeolk-ee",
+        "dy"
+      ],
+      "printed_tuple_in_envelope": false,
+      "same": true,
+      "terminal": true
+    },
+    "qokcholkeolkeolky": {
+      "loose_n": 6,
+      "loose_routing_sets": [
+        [
+          2,
+          3
+        ]
+      ],
+      "narrow": []
+    },
+    "qotolkeedy": {
+      "concatenated": "qotolkeedy",
+      "gate": true,
+      "loose_n": 9,
+      "loose_routing_sets": [
+        [
+          2,
+          3
+        ]
+      ],
+      "narrow": [],
+      "prefix": true,
+      "printed": [
+        "qo",
+        "t",
+        "olk-ee",
+        "dy"
+      ],
+      "printed_tuple_in_envelope": true,
+      "same": true,
+      "terminal": true
+    },
+    "qotolkeolkeedaiin": {
+      "loose_n": 6,
+      "loose_routing_sets": [
+        [
+          2,
+          3
+        ]
+      ],
+      "narrow": []
+    }
+  },
+  "milestones": {
+    "fachys": {
+      "idx": 1,
+      "scope": "f1r.1"
+    },
+    "okcheolkeedy": {
+      "idx": 4057,
+      "scope": "f76r.13"
+    },
+    "olkeeolkeedy": {
+      "idx": 4463,
+      "scope": "f112v"
+    },
+    "qokcholkeolkeolkeedy": {
+      "idx": 5000,
+      "scope": "f103r-f116v"
+    },
+    "qokcholkeolkeolky": {
+      "idx": 4869,
+      "scope": "f33r-f66v"
+    },
+    "qotolkeedy": {
+      "idx": 2029,
+      "scope": "f90r1"
+    },
+    "qotolkeolkeedaiin": {
+      "idx": 4544,
+      "scope": "f115r"
+    }
+  },
+  "negatives": [
+    "chedyqotol",
+    "pftkch",
+    "kcheolp",
+    "zzzzz",
+    "12345",
+    "tata",
+    "q",
+    "water",
+    "oleum",
+    "balneum",
+    "terra"
+  ],
+  "opening": [
+    "fachys",
+    "ykal",
+    "ar",
+    "ataiin",
+    "shol",
+    "shory",
+    "cthres",
+    "y",
+    "kor",
+    "sholdy"
+  ],
+  "scalar_bound": {
+    "K": 5000,
+    "M": 8114,
+    "N": 37919,
+    "max_percent": 91.78775811598408,
+    "min_N_for_exactly_976_or_more": 129750,
+    "min_extra_for_atleast_976": 2204,
+    "min_extra_rounded": 2185,
+    "min_total_types_for_atleast_976": 7204,
+    "top": 34805
+  }
+}
