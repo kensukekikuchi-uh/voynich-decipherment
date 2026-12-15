@@ -1,0 +1,319 @@
+{
+  "folio_order": [
+    "f73r",
+    "f73v"
+  ],
+  "locus_counts_zl_it": {
+    "f73r": [
+      30,
+      30
+    ],
+    "f73v": [
+      30,
+      30
+    ]
+  },
+  "modes": {
+    "census": {
+      "features": {
+        "final2": {
+          "any_across_pages": {
+            "feature": "l.y",
+            "neg": [
+              1,
+              0
+            ],
+            "pos": [
+              1,
+              1
+            ]
+          },
+          "any_crown_feature_max": {
+            "feature": "l.y",
+            "neg": [
+              1,
+              0
+            ],
+            "pos": [
+              1,
+              1
+            ]
+          },
+          "test_of_registered_feature": null,
+          "top_two_noncrown": {
+            "f73r": [
+              [
+                "d.y",
+                5
+              ],
+              [
+                "a.l",
+                2
+              ]
+            ],
+            "f73v": [
+              [
+                "d.y",
+                7
+              ],
+              [
+                "a.l",
+                2
+              ]
+            ]
+          }
+        },
+        "initial2": {
+          "any_across_pages": null,
+          "any_crown_feature_max": {
+            "feature": "o.t",
+            "neg": [
+              5,
+              3
+            ],
+            "pos": [
+              2,
+              0
+            ]
+          },
+          "test_of_registered_feature": null,
+          "top_two_noncrown": {
+            "f73r": [
+              [
+                "o.k",
+                7
+              ],
+              [
+                "o.t",
+                5
+              ]
+            ],
+            "f73v": [
+              [
+                "o.k",
+                6
+              ],
+              [
+                "y.k",
+                6
+              ]
+            ]
+          }
+        },
+        "word": {
+          "any_across_pages": null,
+          "any_crown_feature_max": {
+            "feature": "odees",
+            "neg": [
+              0,
+              0
+            ],
+            "pos": [
+              0,
+              1
+            ]
+          },
+          "test_of_registered_feature": null,
+          "top_two_noncrown": {
+            "f73r": [
+              [
+                "chdy",
+                1
+              ],
+              [
+                "chefy",
+                1
+              ]
+            ],
+            "f73v": [
+              [
+                "ykey",
+                2
+              ],
+              [
+                "ofcheesy",
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "modes_description": "original broad published census kept fixed",
+      "totals": {
+        "final2": {
+          "f73r": {
+            "eligible_census_negatives": 22,
+            "eligible_crowns": 2,
+            "geometry_unknown": 0,
+            "no_feature_agreement": 6
+          },
+          "f73v": {
+            "eligible_census_negatives": 22,
+            "eligible_crowns": 4,
+            "geometry_unknown": 0,
+            "no_feature_agreement": 4
+          }
+        },
+        "initial2": {
+          "f73r": {
+            "eligible_census_negatives": 21,
+            "eligible_crowns": 2,
+            "geometry_unknown": 0,
+            "no_feature_agreement": 7
+          },
+          "f73v": {
+            "eligible_census_negatives": 20,
+            "eligible_crowns": 2,
+            "geometry_unknown": 0,
+            "no_feature_agreement": 8
+          }
+        },
+        "word": {
+          "f73r": {
+            "eligible_census_negatives": 16,
+            "eligible_crowns": 0,
+            "geometry_unknown": 0,
+            "no_feature_agreement": 14
+          },
+          "f73v": {
+            "eligible_census_negatives": 17,
+            "eligible_crowns": 2,
+            "geometry_unknown": 0,
+            "no_feature_agreement": 11
+          }
+        }
+      }
+    },
+    "strict": {
+      "features": {
+        "final2": {
+          "any_across_pages": null,
+          "any_crown_feature_max": null,
+          "test_of_registered_feature": null,
+          "top_two_noncrown": {
+            "f73r": [
+              [
+                "d.y",
+                5
+              ],
+              [
+                "a.l",
+                2
+              ]
+            ],
+            "f73v": [
+              [
+                "d.y",
+                7
+              ],
+              [
+                "a.l",
+                2
+              ]
+            ]
+          }
+        },
+        "initial2": {
+          "any_across_pages": null,
+          "any_crown_feature_max": null,
+          "test_of_registered_feature": null,
+          "top_two_noncrown": {
+            "f73r": [
+              [
+                "o.k",
+                7
+              ],
+              [
+                "o.t",
+                5
+              ]
+            ],
+            "f73v": [
+              [
+                "o.k",
+                6
+              ],
+              [
+                "y.k",
+                6
+              ]
+            ]
+          }
+        },
+        "word": {
+          "any_across_pages": null,
+          "any_crown_feature_max": null,
+          "test_of_registered_feature": null,
+          "top_two_noncrown": {
+            "f73r": [
+              [
+                "chdy",
+                1
+              ],
+              [
+                "chefy",
+                1
+              ]
+            ],
+            "f73v": [
+              [
+                "ykey",
+                2
+              ],
+              [
+                "ofcheesy",
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "modes_description": "angulated visual subset",
+      "totals": {
+        "final2": {
+          "f73r": {
+            "eligible_census_negatives": 22,
+            "eligible_crowns": 0,
+            "geometry_unknown": 3,
+            "no_feature_agreement": 5
+          },
+          "f73v": {
+            "eligible_census_negatives": 22,
+            "eligible_crowns": 0,
+            "geometry_unknown": 4,
+            "no_feature_agreement": 4
+          }
+        },
+        "initial2": {
+          "f73r": {
+            "eligible_census_negatives": 21,
+            "eligible_crowns": 0,
+            "geometry_unknown": 3,
+            "no_feature_agreement": 6
+          },
+          "f73v": {
+            "eligible_census_negatives": 20,
+            "eligible_crowns": 0,
+            "geometry_unknown": 4,
+            "no_feature_agreement": 6
+          }
+        },
+        "word": {
+          "f73r": {
+            "eligible_census_negatives": 16,
+            "eligible_crowns": 0,
+            "geometry_unknown": 3,
+            "no_feature_agreement": 11
+          },
+          "f73v": {
+            "eligible_census_negatives": 17,
+            "eligible_crowns": 0,
+            "geometry_unknown": 4,
+            "no_feature_agreement": 9
+          }
+        }
+      }
+    }
+  },
+  "paired_Ls_or_Lz_locus_total": 60
+}

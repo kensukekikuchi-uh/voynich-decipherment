@@ -1,0 +1,373 @@
+{
+  "folio_order": [
+    "f72v1",
+    "f72v2"
+  ],
+  "locus_counts_zl_it": {
+    "f72v1": [
+      30,
+      30
+    ],
+    "f72v2": [
+      30,
+      30
+    ]
+  },
+  "modes": {
+    "census": {
+      "features": {
+        "final2": {
+          "any_across_pages": {
+            "feature": "d.y",
+            "neg": [
+              2,
+              2
+            ],
+            "pos": [
+              2,
+              3
+            ]
+          },
+          "any_crown_feature_max": {
+            "feature": "d.y",
+            "neg": [
+              2,
+              2
+            ],
+            "pos": [
+              2,
+              3
+            ]
+          },
+          "fixed_feature": null,
+          "repeated_across_both_training_faces_before_negative_filter": [
+            {
+              "feature": "d.y",
+              "neg": [
+                2,
+                2
+              ],
+              "pos": [
+                2,
+                3
+              ]
+            }
+          ],
+          "top_two_noncrown": {
+            "f72v1": [
+              [
+                "l.y",
+                5
+              ],
+              [
+                "o.d",
+                3
+              ]
+            ],
+            "f72v2": [
+              [
+                "d.y",
+                2
+              ],
+              [
+                "a.r",
+                1
+              ]
+            ]
+          },
+          "trained": false
+        },
+        "initial2": {
+          "any_across_pages": null,
+          "any_crown_feature_max": {
+            "feature": "y.t",
+            "neg": [
+              2,
+              0
+            ],
+            "pos": [
+              0,
+              2
+            ]
+          },
+          "fixed_feature": null,
+          "repeated_across_both_training_faces_before_negative_filter": [],
+          "top_two_noncrown": {
+            "f72v1": [
+              [
+                "o.k",
+                8
+              ],
+              [
+                "o.e",
+                4
+              ]
+            ],
+            "f72v2": [
+              [
+                "o.e",
+                3
+              ],
+              [
+                "o.f",
+                2
+              ]
+            ]
+          },
+          "trained": false
+        },
+        "word": {
+          "any_across_pages": null,
+          "any_crown_feature_max": {
+            "feature": "cheoepy",
+            "neg": [
+              0,
+              0
+            ],
+            "pos": [
+              1,
+              0
+            ]
+          },
+          "fixed_feature": null,
+          "repeated_across_both_training_faces_before_negative_filter": [],
+          "top_two_noncrown": {
+            "f72v1": [
+              [
+                "aiinod",
+                1
+              ],
+              [
+                "octhy",
+                1
+              ]
+            ],
+            "f72v2": [
+              [
+                "oeedaly",
+                1
+              ],
+              [
+                "oeedey",
+                1
+              ]
+            ]
+          },
+          "trained": false
+        }
+      },
+      "modes_description": "original broad published census kept fixed",
+      "totals": {
+        "final2": {
+          "f72v1": {
+            "eligible_census_negatives": 21,
+            "eligible_crowns": 4,
+            "geometry_unknown": 0,
+            "no_feature_agreement": 5
+          },
+          "f72v2": {
+            "eligible_census_negatives": 12,
+            "eligible_crowns": 5,
+            "geometry_unknown": 0,
+            "no_feature_agreement": 13
+          }
+        },
+        "initial2": {
+          "f72v1": {
+            "eligible_census_negatives": 21,
+            "eligible_crowns": 5,
+            "geometry_unknown": 0,
+            "no_feature_agreement": 4
+          },
+          "f72v2": {
+            "eligible_census_negatives": 13,
+            "eligible_crowns": 5,
+            "geometry_unknown": 0,
+            "no_feature_agreement": 12
+          }
+        },
+        "word": {
+          "f72v1": {
+            "eligible_census_negatives": 19,
+            "eligible_crowns": 4,
+            "geometry_unknown": 0,
+            "no_feature_agreement": 7
+          },
+          "f72v2": {
+            "eligible_census_negatives": 11,
+            "eligible_crowns": 5,
+            "geometry_unknown": 0,
+            "no_feature_agreement": 14
+          }
+        }
+      }
+    },
+    "strict": {
+      "features": {
+        "final2": {
+          "any_across_pages": null,
+          "any_crown_feature_max": {
+            "feature": "e.s",
+            "neg": [
+              1,
+              0
+            ],
+            "pos": [
+              1,
+              0
+            ]
+          },
+          "fixed_feature": null,
+          "repeated_across_both_training_faces_before_negative_filter": [],
+          "top_two_noncrown": {
+            "f72v1": [
+              [
+                "l.y",
+                5
+              ],
+              [
+                "o.d",
+                3
+              ]
+            ],
+            "f72v2": [
+              [
+                "d.y",
+                2
+              ],
+              [
+                "a.r",
+                1
+              ]
+            ]
+          },
+          "trained": false
+        },
+        "initial2": {
+          "any_across_pages": null,
+          "any_crown_feature_max": {
+            "feature": "o.e",
+            "neg": [
+              4,
+              3
+            ],
+            "pos": [
+              1,
+              0
+            ]
+          },
+          "fixed_feature": null,
+          "repeated_across_both_training_faces_before_negative_filter": [],
+          "top_two_noncrown": {
+            "f72v1": [
+              [
+                "o.k",
+                8
+              ],
+              [
+                "o.e",
+                4
+              ]
+            ],
+            "f72v2": [
+              [
+                "o.e",
+                3
+              ],
+              [
+                "o.f",
+                2
+              ]
+            ]
+          },
+          "trained": false
+        },
+        "word": {
+          "any_across_pages": null,
+          "any_crown_feature_max": {
+            "feature": "oees",
+            "neg": [
+              0,
+              0
+            ],
+            "pos": [
+              1,
+              0
+            ]
+          },
+          "fixed_feature": null,
+          "repeated_across_both_training_faces_before_negative_filter": [],
+          "top_two_noncrown": {
+            "f72v1": [
+              [
+                "aiinod",
+                1
+              ],
+              [
+                "octhy",
+                1
+              ]
+            ],
+            "f72v2": [
+              [
+                "oeedaly",
+                1
+              ],
+              [
+                "oeedey",
+                1
+              ]
+            ]
+          },
+          "trained": false
+        }
+      },
+      "modes_description": "angulated visual subset",
+      "totals": {
+        "final2": {
+          "f72v1": {
+            "eligible_census_negatives": 21,
+            "eligible_crowns": 1,
+            "geometry_unknown": 4,
+            "no_feature_agreement": 4
+          },
+          "f72v2": {
+            "eligible_census_negatives": 12,
+            "eligible_crowns": 0,
+            "geometry_unknown": 5,
+            "no_feature_agreement": 13
+          }
+        },
+        "initial2": {
+          "f72v1": {
+            "eligible_census_negatives": 21,
+            "eligible_crowns": 1,
+            "geometry_unknown": 4,
+            "no_feature_agreement": 4
+          },
+          "f72v2": {
+            "eligible_census_negatives": 13,
+            "eligible_crowns": 0,
+            "geometry_unknown": 5,
+            "no_feature_agreement": 12
+          }
+        },
+        "word": {
+          "f72v1": {
+            "eligible_census_negatives": 19,
+            "eligible_crowns": 1,
+            "geometry_unknown": 4,
+            "no_feature_agreement": 6
+          },
+          "f72v2": {
+            "eligible_census_negatives": 11,
+            "eligible_crowns": 0,
+            "geometry_unknown": 5,
+            "no_feature_agreement": 14
+          }
+        }
+      }
+    }
+  },
+  "paired_Ls_or_Lz_locus_total": 60
+}
