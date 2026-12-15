@@ -1,0 +1,399 @@
+{
+ "cases": {
+  "13": {
+   "input": "kchoy",
+   "figure": "liroa",
+   "isolated_full_group": true,
+   "direct_table": {
+    "output": [],
+    "unassigned": [
+     "ch"
+    ]
+   },
+   "conditional": {
+    "output": [
+     "liroa"
+    ],
+    "unassigned": [],
+    "contains": true,
+    "unique": true
+   }
+  },
+  "17": {
+   "input": "koair",
+   "figure": "lũair",
+   "isolated_full_group": true,
+   "direct_table": {
+    "output": [
+     "loair",
+     "loanr"
+    ],
+    "unassigned": []
+   },
+   "conditional": {
+    "output": [
+     "loair",
+     "loanr"
+    ],
+    "unassigned": [],
+    "contains": false,
+    "unique": false
+   },
+   "unattested_sensitivity": {
+    "allow_o_u": true,
+    "ignore_nasal_mark": true,
+    "outputs": [
+     "loair",
+     "loanr",
+     "luair",
+     "luanr"
+    ],
+    "normal_form": true
+   }
+  },
+  "18": {
+   "input": "kchod",
+   "figure": "liros",
+   "isolated_full_group": true,
+   "direct_table": {
+    "output": [],
+    "unassigned": [
+     "ch"
+    ]
+   },
+   "conditional": {
+    "output": [
+     "lirob",
+     "liros",
+     "lirou",
+     "lirov"
+    ],
+    "unassigned": [],
+    "contains": true,
+    "unique": false
+   }
+  },
+  "14": {
+   "input": "kcheod",
+   "figure": "lirios",
+   "isolated_full_group": false,
+   "direct_table": {
+    "output": [],
+    "unassigned": [
+     "ch"
+    ]
+   },
+   "conditional": {
+    "output": [
+     "lircob",
+     "lircos",
+     "lircou",
+     "lircov",
+     "lireob",
+     "lireos",
+     "lireou",
+     "lireov",
+     "liriob",
+     "lirios",
+     "liriou",
+     "liriov"
+    ],
+    "unassigned": [],
+    "contains": true,
+    "unique": false
+   },
+   "rest": {
+    "input": "kcheodaiin",
+    "unassigned": [
+     "n"
+    ],
+    "minimum_characters": 10,
+    "literal": false
+   }
+  },
+  "15": {
+   "input": "kechy",
+   "figure": "liera",
+   "isolated_full_group": false,
+   "direct_table": {
+    "output": [],
+    "unassigned": [
+     "ch"
+    ]
+   },
+   "conditional": {
+    "output": [
+     "lcira",
+     "leira",
+     "liira"
+    ],
+    "unassigned": [],
+    "contains": false,
+    "unique": false
+   }
+  }
+ },
+ "comparison": {
+  "ZL_join": {
+   "same_2_leaves": {
+    "all_clear": 119,
+    "head_clear": 20,
+    "start_k": 7,
+    "head_k": 1,
+    "start_k_controls": 4
+   },
+   "rest_prefix": {
+    "count": 62,
+    "folios": 51,
+    "types": {
+     "kchor": 18,
+     "kchom": 1,
+     "kchoy": 2,
+     "kchody": 4,
+     "kchos": 2,
+     "kchod": 3,
+     "kchoan": 1,
+     "kchol": 20,
+     "kchochaiin": 1,
+     "kchorl": 1,
+     "kchoror": 1,
+     "kchodan": 1,
+     "kcho": 2,
+     "kcholol": 1,
+     "kcholy": 1,
+     "kchoar": 1,
+     "kchokchy": 1,
+     "kcholchdar": 1
+    }
+   },
+   "exact_loci": {
+    "kchoy": [
+     [
+      "f4v.1",
+      3
+     ],
+     [
+      "f55r.5",
+      6
+     ]
+    ],
+    "kchod": [
+     [
+      "f7r.9",
+      7
+     ],
+     [
+      "f13v.1",
+      4
+     ],
+     [
+      "f24v.15",
+      2
+     ]
+    ],
+    "koair": [
+     [
+      "f13v.1",
+      1
+     ]
+    ]
+   }
+  },
+  "ZL_split": {
+   "same_2_leaves": {
+    "all_clear": 149,
+    "head_clear": 23,
+    "start_k": 10,
+    "head_k": 1,
+    "start_k_controls": 7
+   },
+   "rest_prefix": {
+    "count": 76,
+    "folios": 58,
+    "types": {
+     "kcho": 8,
+     "kchor": 20,
+     "kchom": 1,
+     "kchoy": 2,
+     "kchody": 4,
+     "kchos": 2,
+     "kchod": 3,
+     "kchoan": 1,
+     "kchol": 25,
+     "kchochaiin": 1,
+     "kchorl": 1,
+     "kchoror": 1,
+     "kchochor": 1,
+     "kchodan": 1,
+     "kcholol": 1,
+     "kcholy": 1,
+     "kchoar": 1,
+     "kchokchy": 1,
+     "kcholchdar": 1
+    }
+   },
+   "exact_loci": {
+    "kchoy": [
+     [
+      "f4v.1",
+      3
+     ],
+     [
+      "f55r.5",
+      6
+     ]
+    ],
+    "kchod": [
+     [
+      "f7r.9",
+      8
+     ],
+     [
+      "f13v.1",
+      4
+     ],
+     [
+      "f24v.15",
+      2
+     ]
+    ],
+    "koair": [
+     [
+      "f13v.1",
+      1
+     ]
+    ]
+   }
+  },
+  "IT_join": {
+   "same_2_leaves": {
+    "all_clear": 150,
+    "head_clear": 24,
+    "start_k": 9,
+    "head_k": 1,
+    "start_k_controls": 6
+   },
+   "rest_prefix": {
+    "count": 73,
+    "folios": 55,
+    "types": {
+     "kchom": 2,
+     "kcho": 5,
+     "kchor": 20,
+     "kchoy": 2,
+     "kchos": 3,
+     "kchod": 3,
+     "kchoan": 1,
+     "kchokchy": 2,
+     "kchol": 21,
+     "kchochaiin": 1,
+     "kchorl": 1,
+     "kchorchor": 1,
+     "kchoror": 1,
+     "kchody": 6,
+     "kchodan": 1,
+     "kcholy": 1,
+     "kchoar": 1,
+     "kcholchdar": 1
+    }
+   },
+   "exact_loci": {
+    "kchoy": [
+     [
+      "f4v.1",
+      3
+     ],
+     [
+      "f55r.5",
+      6
+     ]
+    ],
+    "kchod": [
+     [
+      "f7r.9",
+      7
+     ],
+     [
+      "f13v.1",
+      4
+     ],
+     [
+      "f24v.15",
+      2
+     ]
+    ],
+    "koair": [
+     [
+      "f13v.1",
+      1
+     ]
+    ]
+   }
+  },
+  "IT_split": {
+   "same_2_leaves": {
+    "all_clear": 150,
+    "head_clear": 24,
+    "start_k": 9,
+    "head_k": 1,
+    "start_k_controls": 6
+   },
+   "rest_prefix": {
+    "count": 73,
+    "folios": 55,
+    "types": {
+     "kchom": 2,
+     "kcho": 5,
+     "kchor": 20,
+     "kchoy": 2,
+     "kchos": 3,
+     "kchod": 3,
+     "kchoan": 1,
+     "kchokchy": 2,
+     "kchol": 21,
+     "kchochaiin": 1,
+     "kchorl": 1,
+     "kchorchor": 1,
+     "kchoror": 1,
+     "kchody": 6,
+     "kchodan": 1,
+     "kcholy": 1,
+     "kchoar": 1,
+     "kcholchdar": 1
+    }
+   },
+   "exact_loci": {
+    "kchoy": [
+     [
+      "f4v.1",
+      3
+     ],
+     [
+      "f55r.5",
+      6
+     ]
+    ],
+    "kchod": [
+     [
+      "f7r.9",
+      7
+     ],
+     [
+      "f13v.1",
+      4
+     ],
+     [
+      "f24v.15",
+      2
+     ]
+    ],
+    "koair": [
+     [
+      "f13v.1",
+      1
+     ]
+    ]
+   }
+  }
+ }
+}
