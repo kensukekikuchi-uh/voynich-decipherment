@@ -1,0 +1,1322 @@
+{
+  "positive_control": {
+    "cycle": {
+      "F167": {
+        "K": 2,
+        "altered": {
+          "0": 8113,
+          "1": 914
+        },
+        "change": [
+          -0.085001005,
+          0.134665
+        ],
+        "n_trials": 84
+      },
+      "F292": {
+        "K": 2,
+        "altered": {
+          "0": 10044,
+          "1": 1749
+        },
+        "change": [
+          -0.037432516,
+          0.172161276
+        ],
+        "n_trials": 84
+      }
+    },
+    "normal": {
+      "F167": {
+        "K": 2,
+        "altered": {
+          "0": 178,
+          "1": 126
+        },
+        "change": [
+          -0.036214037,
+          0.0
+        ],
+        "n_trials": 84
+      },
+      "F292": {
+        "K": 2,
+        "altered": {
+          "0": 320,
+          "1": 644
+        },
+        "change": [
+          -0.053470049,
+          0.0
+        ],
+        "n_trials": 84
+      }
+    }
+  },
+  "primary_and_sensitivity": {
+    "00": {
+      "M": {
+        "all_draw_max": 4.15286665,
+        "allowed_context": [],
+        "allowed_generic": [],
+        "any": 4.102511201,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 1569,
+            "minimum_edits": 1569,
+            "necessary_states": 6,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 1989,
+            "minimum_edits": 1989,
+            "necessary_states": 9,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 1475,
+            "minimum_edits": 1475,
+            "necessary_states": 6,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 2503,
+            "minimum_edits": 2503,
+            "necessary_states": 12,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 2968,
+            "minimum_edits": 2968,
+            "necessary_states": 17,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 2376,
+            "minimum_edits": 2376,
+            "necessary_states": 12,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 1895,
+            "minimum_edits": 1895,
+            "necessary_states": 12,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 2625,
+            "minimum_edits": 2625,
+            "necessary_states": 16,
+            "reverse": 0
+          }
+        },
+        "empirical": 3.102511201,
+        "min_deficit": 1475,
+        "min_states": 6,
+        "n": 7500,
+        "switch": 3.826028548,
+        "top10": 2788,
+        "top10range": [
+          2717,
+          2865
+        ]
+      },
+      "T": {
+        "all_draw_max": 4.538193271,
+        "allowed_context": [],
+        "allowed_generic": [],
+        "any": 4.538193271,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 1202,
+            "minimum_edits": 1202,
+            "necessary_states": 5,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 1619,
+            "minimum_edits": 1619,
+            "necessary_states": 6,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 1101,
+            "minimum_edits": 1101,
+            "necessary_states": 4,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 2133,
+            "minimum_edits": 2133,
+            "necessary_states": 8,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 2605,
+            "minimum_edits": 2605,
+            "necessary_states": 11,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 2010,
+            "minimum_edits": 2010,
+            "necessary_states": 7,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 1502,
+            "minimum_edits": 1502,
+            "necessary_states": 6,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 2255,
+            "minimum_edits": 2255,
+            "necessary_states": 9,
+            "reverse": 0
+          }
+        },
+        "empirical": 3.538193271,
+        "min_deficit": 1101,
+        "min_states": 4,
+        "n": 7500,
+        "switch": 4.199348901,
+        "top10": 2455,
+        "top10range": [
+          2434,
+          2553
+        ]
+      },
+      "ref_range": [
+        4.705606261,
+        5.651525463
+      ],
+      "ref_top20": {
+        "F001-mark": 1779,
+        "F167-mark": 1417,
+        "F292-mark": 1735,
+        "French-mark": 1115,
+        "PPEA-F-mark": 884,
+        "PPEA-L-mark": 1169,
+        "ittb": 1259,
+        "udante": 937
+      },
+      "reference_main": {
+        "F001-mark": 4.915282669,
+        "F167-mark": 5.038729028,
+        "F292-mark": 4.705606261,
+        "French-mark": 5.448070993,
+        "PPEA-F-mark": 5.651525463,
+        "PPEA-L-mark": 5.335088606,
+        "ittb": 4.90643993,
+        "udante": 5.477001768
+      },
+      "sensitivity": {
+        "all10": [
+          2369,
+          3193
+        ],
+        "all20": [
+          861,
+          1843
+        ],
+        "n_cipher": 144,
+        "n_reference": 168,
+        "reference_all_range": [
+          4.620758402,
+          5.679934454
+        ],
+        "vms_any_max": 4.583386629,
+        "vms_switch_max": 4.25725155
+      }
+    },
+    "000": {
+      "M": {
+        "all_draw_max": 5.049857609,
+        "allowed_context": [],
+        "allowed_generic": [],
+        "any": 5.037323242,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 2271,
+            "minimum_edits": 2271,
+            "necessary_states": 11,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 2355,
+            "minimum_edits": 2355,
+            "necessary_states": 12,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 1888,
+            "minimum_edits": 1888,
+            "necessary_states": 8,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 3042,
+            "minimum_edits": 3042,
+            "necessary_states": 20,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 3339,
+            "minimum_edits": 3339,
+            "necessary_states": 25,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 2959,
+            "minimum_edits": 2959,
+            "necessary_states": 18,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 1708,
+            "minimum_edits": 1708,
+            "necessary_states": 8,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 3109,
+            "minimum_edits": 3109,
+            "necessary_states": 20,
+            "reverse": 0
+          }
+        },
+        "empirical": 4.037323242,
+        "min_deficit": 1708,
+        "min_states": 8,
+        "n": 7500,
+        "switch": 4.780018413,
+        "top10": 2368,
+        "top10range": [
+          2362,
+          2418
+        ]
+      },
+      "T": {
+        "all_draw_max": 5.666735067,
+        "allowed_context": [],
+        "allowed_generic": [],
+        "any": 5.610939743,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 1506,
+            "minimum_edits": 1506,
+            "necessary_states": 9,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 1589,
+            "minimum_edits": 1589,
+            "necessary_states": 10,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 1122,
+            "minimum_edits": 1122,
+            "necessary_states": 7,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 2334,
+            "minimum_edits": 2334,
+            "necessary_states": 17,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 2664,
+            "minimum_edits": 2664,
+            "necessary_states": 17,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 2218,
+            "minimum_edits": 2218,
+            "necessary_states": 14,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 971,
+            "minimum_edits": 971,
+            "necessary_states": 8,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 2352,
+            "minimum_edits": 2352,
+            "necessary_states": 19,
+            "reverse": 0
+          }
+        },
+        "empirical": 4.610939743,
+        "min_deficit": 971,
+        "min_states": 7,
+        "n": 7500,
+        "switch": 5.310930004,
+        "top10": 1899,
+        "top10range": [
+          1800,
+          1929
+        ]
+      },
+      "ref_range": [
+        5.702399499,
+        6.954489918
+      ],
+      "ref_top20": {
+        "F001-mark": 906,
+        "F167-mark": 830,
+        "F292-mark": 1029,
+        "French-mark": 566,
+        "PPEA-F-mark": 554,
+        "PPEA-L-mark": 633,
+        "ittb": 1081,
+        "udante": 515
+      },
+      "reference_main": {
+        "F001-mark": 6.233550131,
+        "F167-mark": 6.213500713,
+        "F292-mark": 5.797249532,
+        "French-mark": 6.815902662,
+        "PPEA-F-mark": 6.954489918,
+        "PPEA-L-mark": 6.716281759,
+        "ittb": 5.702399499,
+        "udante": 6.78140013
+      },
+      "sensitivity": {
+        "all10": [
+          1708,
+          2479
+        ],
+        "all20": [
+          489,
+          1101
+        ],
+        "n_cipher": 144,
+        "n_reference": 168,
+        "reference_all_range": [
+          5.66956527,
+          6.969365026
+        ],
+        "vms_any_max": 5.741088449,
+        "vms_switch_max": 5.448951518
+      }
+    },
+    "001": {
+      "M": {
+        "all_draw_max": 5.036862431,
+        "allowed_context": [],
+        "allowed_generic": [],
+        "any": 4.996831736,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 942,
+            "minimum_edits": 942,
+            "necessary_states": 22,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 962,
+            "minimum_edits": 962,
+            "necessary_states": 22,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 986,
+            "minimum_edits": 986,
+            "necessary_states": 25,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 1326,
+            "minimum_edits": 1326,
+            "necessary_states": 51,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 1482,
+            "minimum_edits": 1482,
+            "necessary_states": 74,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 1248,
+            "minimum_edits": 1248,
+            "necessary_states": 41,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 1033,
+            "minimum_edits": 1033,
+            "necessary_states": 27,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 1361,
+            "minimum_edits": 1361,
+            "necessary_states": 57,
+            "reverse": 0
+          }
+        },
+        "empirical": 3.996831736,
+        "min_deficit": 942,
+        "min_states": 22,
+        "n": 3000,
+        "switch": 4.294951103,
+        "top10": 1176,
+        "top10range": [
+          1169,
+          1202
+        ]
+      },
+      "T": {
+        "all_draw_max": 5.586870644,
+        "allowed_context": [],
+        "allowed_generic": [],
+        "any": 5.496104541,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 745,
+            "minimum_edits": 745,
+            "necessary_states": 11,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 769,
+            "minimum_edits": 769,
+            "necessary_states": 12,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 788,
+            "minimum_edits": 788,
+            "necessary_states": 12,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 1131,
+            "minimum_edits": 1131,
+            "necessary_states": 25,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 1285,
+            "minimum_edits": 1285,
+            "necessary_states": 35,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 1053,
+            "minimum_edits": 1053,
+            "necessary_states": 21,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 840,
+            "minimum_edits": 840,
+            "necessary_states": 14,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 1166,
+            "minimum_edits": 1166,
+            "necessary_states": 27,
+            "reverse": 0
+          }
+        },
+        "empirical": 4.496104541,
+        "min_deficit": 745,
+        "min_states": 11,
+        "n": 3000,
+        "switch": 4.760362384,
+        "top10": 1060,
+        "top10range": [
+          988,
+          1060
+        ]
+      },
+      "ref_range": [
+        5.851696687,
+        6.539203427
+      ],
+      "ref_top20": {
+        "F001-mark": 414,
+        "F167-mark": 419,
+        "F292-mark": 390,
+        "French-mark": 239,
+        "PPEA-F-mark": 184,
+        "PPEA-L-mark": 276,
+        "ittb": 365,
+        "udante": 212
+      },
+      "reference_main": {
+        "F001-mark": 6.096689467,
+        "F167-mark": 5.851696687,
+        "F292-mark": 5.95028751,
+        "French-mark": 6.463098674,
+        "PPEA-F-mark": 6.539203427,
+        "PPEA-L-mark": 6.150895826,
+        "ittb": 6.095111347,
+        "udante": 6.527954734
+      },
+      "sensitivity": {
+        "all10": [
+          887,
+          1242
+        ],
+        "all20": [
+          158,
+          462
+        ],
+        "n_cipher": 144,
+        "n_reference": 168,
+        "reference_all_range": [
+          5.769788716,
+          6.582386992
+        ],
+        "vms_any_max": 5.693222961,
+        "vms_switch_max": 4.990293799
+      }
+    },
+    "01": {
+      "M": {
+        "all_draw_max": 4.059475531,
+        "allowed_context": [],
+        "allowed_generic": [],
+        "any": 4.05602796,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 1016,
+            "minimum_edits": 1016,
+            "necessary_states": 12,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 1037,
+            "minimum_edits": 1037,
+            "necessary_states": 12,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 988,
+            "minimum_edits": 988,
+            "necessary_states": 10,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 1307,
+            "minimum_edits": 1307,
+            "necessary_states": 21,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 1590,
+            "minimum_edits": 1590,
+            "necessary_states": 32,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 1410,
+            "minimum_edits": 1410,
+            "necessary_states": 27,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 1201,
+            "minimum_edits": 1201,
+            "necessary_states": 18,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 1376,
+            "minimum_edits": 1376,
+            "necessary_states": 21,
+            "reverse": 0
+          }
+        },
+        "empirical": 3.05602796,
+        "min_deficit": 988,
+        "min_states": 10,
+        "n": 3000,
+        "switch": 3.262697392,
+        "top10": 1465,
+        "top10range": [
+          1447,
+          1499
+        ]
+      },
+      "T": {
+        "all_draw_max": 4.538923959,
+        "allowed_context": [],
+        "allowed_generic": [],
+        "any": 4.538923959,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 846,
+            "minimum_edits": 846,
+            "necessary_states": 9,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 864,
+            "minimum_edits": 864,
+            "necessary_states": 9,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 809,
+            "minimum_edits": 809,
+            "necessary_states": 8,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 1128,
+            "minimum_edits": 1128,
+            "necessary_states": 14,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 1412,
+            "minimum_edits": 1412,
+            "necessary_states": 22,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 1231,
+            "minimum_edits": 1231,
+            "necessary_states": 16,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 1036,
+            "minimum_edits": 1036,
+            "necessary_states": 12,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 1200,
+            "minimum_edits": 1200,
+            "necessary_states": 15,
+            "reverse": 0
+          }
+        },
+        "empirical": 3.538923959,
+        "min_deficit": 809,
+        "min_states": 8,
+        "n": 3000,
+        "switch": 3.762104567,
+        "top10": 1365,
+        "top10range": [
+          1336,
+          1416
+        ]
+      },
+      "ref_range": [
+        5.090228873,
+        5.914726686
+      ],
+      "ref_top20": {
+        "F001-mark": 638,
+        "F167-mark": 638,
+        "F292-mark": 709,
+        "French-mark": 430,
+        "PPEA-F-mark": 310,
+        "PPEA-L-mark": 351,
+        "ittb": 477,
+        "udante": 428
+      },
+      "reference_main": {
+        "F001-mark": 5.262132987,
+        "F167-mark": 5.29663878,
+        "F292-mark": 5.090228873,
+        "French-mark": 5.558325234,
+        "PPEA-F-mark": 5.664795765,
+        "PPEA-L-mark": 5.352291653,
+        "ittb": 5.705944546,
+        "udante": 5.914726686
+      },
+      "sensitivity": {
+        "all10": [
+          1216,
+          1550
+        ],
+        "all20": [
+          295,
+          812
+        ],
+        "n_cipher": 144,
+        "n_reference": 168,
+        "reference_all_range": [
+          5.01187135,
+          5.967857506
+        ],
+        "vms_any_max": 4.680036846,
+        "vms_switch_max": 3.918820597
+      }
+    },
+    "010": {
+      "M": {
+        "all_draw_max": 5.531483895,
+        "allowed_context": [],
+        "allowed_generic": [],
+        "any": 5.489202429,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 1044,
+            "minimum_edits": 1044,
+            "necessary_states": 20,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 1017,
+            "minimum_edits": 1017,
+            "necessary_states": 16,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 1080,
+            "minimum_edits": 1080,
+            "necessary_states": 22,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 1268,
+            "minimum_edits": 1268,
+            "necessary_states": 30,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 1508,
+            "minimum_edits": 1508,
+            "necessary_states": 54,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 1320,
+            "minimum_edits": 1320,
+            "necessary_states": 37,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 1048,
+            "minimum_edits": 1048,
+            "necessary_states": 20,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 1321,
+            "minimum_edits": 1321,
+            "necessary_states": 31,
+            "reverse": 0
+          }
+        },
+        "empirical": 4.489202429,
+        "min_deficit": 1017,
+        "min_states": 16,
+        "n": 3000,
+        "switch": 4.647263165,
+        "top10": 955,
+        "top10range": [
+          925,
+          997
+        ]
+      },
+      "T": {
+        "all_draw_max": 6.211988089,
+        "allowed_context": [],
+        "allowed_generic": [],
+        "any": 6.174944958,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 719,
+            "minimum_edits": 719,
+            "necessary_states": 9,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 699,
+            "minimum_edits": 699,
+            "necessary_states": 8,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 763,
+            "minimum_edits": 763,
+            "necessary_states": 9,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 955,
+            "minimum_edits": 955,
+            "necessary_states": 13,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 1223,
+            "minimum_edits": 1223,
+            "necessary_states": 22,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 1016,
+            "minimum_edits": 1016,
+            "necessary_states": 15,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 723,
+            "minimum_edits": 723,
+            "necessary_states": 9,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 1017,
+            "minimum_edits": 1017,
+            "necessary_states": 14,
+            "reverse": 0
+          }
+        },
+        "empirical": 5.174944958,
+        "min_deficit": 699,
+        "min_states": 8,
+        "n": 3000,
+        "switch": 5.349816507,
+        "top10": 796,
+        "top10range": [
+          785,
+          825
+        ]
+      },
+      "ref_range": [
+        6.494644174,
+        7.093383874
+      ],
+      "ref_top20": {
+        "F001-mark": 325,
+        "F167-mark": 369,
+        "F292-mark": 306,
+        "French-mark": 240,
+        "PPEA-F-mark": 153,
+        "PPEA-L-mark": 203,
+        "ittb": 322,
+        "udante": 239
+      },
+      "reference_main": {
+        "F001-mark": 6.552071833,
+        "F167-mark": 6.494644174,
+        "F292-mark": 6.514890664,
+        "French-mark": 6.716761139,
+        "PPEA-F-mark": 6.733884692,
+        "PPEA-L-mark": 6.630928195,
+        "ittb": 6.780958774,
+        "udante": 7.093383874
+      },
+      "sensitivity": {
+        "all10": [
+          662,
+          1271
+        ],
+        "all20": [
+          145,
+          472
+        ],
+        "n_cipher": 144,
+        "n_reference": 168,
+        "reference_all_range": [
+          6.249511159,
+          7.206028401
+        ],
+        "vms_any_max": 6.37576274,
+        "vms_switch_max": 5.556542551
+      }
+    },
+    "10": {
+      "M": {
+        "all_draw_max": 5.319664178,
+        "allowed_context": [],
+        "allowed_generic": [
+          "ittb"
+        ],
+        "any": 5.217025791,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 1061,
+            "minimum_edits": 1061,
+            "necessary_states": 13,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 1033,
+            "minimum_edits": 1033,
+            "necessary_states": 14,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 1184,
+            "minimum_edits": 1184,
+            "necessary_states": 19,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 1080,
+            "minimum_edits": 1080,
+            "necessary_states": 16,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 1289,
+            "minimum_edits": 1289,
+            "necessary_states": 21,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 1145,
+            "minimum_edits": 1145,
+            "necessary_states": 15,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 985,
+            "minimum_edits": 985,
+            "necessary_states": 15,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 1229,
+            "minimum_edits": 1229,
+            "necessary_states": 20,
+            "reverse": 0
+          }
+        },
+        "empirical": 4.217025791,
+        "min_deficit": 985,
+        "min_states": 13,
+        "n": 3000,
+        "switch": 4.675902587,
+        "top10": 1296,
+        "top10range": [
+          1270,
+          1319
+        ]
+      },
+      "T": {
+        "all_draw_max": 5.694586075,
+        "allowed_context": [],
+        "allowed_generic": [
+          "F001-mark",
+          "F167-mark",
+          "F292-mark",
+          "ittb"
+        ],
+        "any": 5.621306909,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 707,
+            "minimum_edits": 707,
+            "necessary_states": 6,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 681,
+            "minimum_edits": 681,
+            "necessary_states": 7,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 833,
+            "minimum_edits": 833,
+            "necessary_states": 9,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 723,
+            "minimum_edits": 723,
+            "necessary_states": 8,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 943,
+            "minimum_edits": 943,
+            "necessary_states": 10,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 796,
+            "minimum_edits": 796,
+            "necessary_states": 7,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 603,
+            "minimum_edits": 603,
+            "necessary_states": 7,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 878,
+            "minimum_edits": 878,
+            "necessary_states": 10,
+            "reverse": 0
+          }
+        },
+        "empirical": 4.621306909,
+        "min_deficit": 603,
+        "min_states": 6,
+        "n": 3000,
+        "switch": 5.045141019,
+        "top10": 1102,
+        "top10range": [
+          1027,
+          1109
+        ]
+      },
+      "ref_range": [
+        5.208856965,
+        5.900323707
+      ],
+      "ref_top20": {
+        "F001-mark": 629,
+        "F167-mark": 608,
+        "F292-mark": 508,
+        "French-mark": 579,
+        "PPEA-F-mark": 461,
+        "PPEA-L-mark": 576,
+        "ittb": 592,
+        "udante": 479
+      },
+      "reference_main": {
+        "F001-mark": 5.328654237,
+        "F167-mark": 5.237698333,
+        "F292-mark": 5.459726889,
+        "French-mark": 5.669414868,
+        "PPEA-F-mark": 5.900323707,
+        "PPEA-L-mark": 5.776456802,
+        "ittb": 5.208856965,
+        "udante": 5.774492163
+      },
+      "sensitivity": {
+        "all10": [
+          934,
+          1637
+        ],
+        "all20": [
+          430,
+          730
+        ],
+        "n_cipher": 144,
+        "n_reference": 168,
+        "reference_all_range": [
+          5.208856965,
+          5.969311689
+        ],
+        "vms_any_max": 5.795036452,
+        "vms_switch_max": 5.243487188
+      }
+    },
+    "100": {
+      "M": {
+        "all_draw_max": 6.86458806,
+        "allowed_context": [
+          "F001-mark",
+          "F167-mark",
+          "F292-mark",
+          "ittb"
+        ],
+        "allowed_generic": [
+          "F001-mark",
+          "F167-mark",
+          "F292-mark",
+          "PPEA-L-mark",
+          "ittb"
+        ],
+        "any": 6.796163831,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 662,
+            "minimum_edits": 662,
+            "necessary_states": 9,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 689,
+            "minimum_edits": 689,
+            "necessary_states": 11,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 686,
+            "minimum_edits": 686,
+            "necessary_states": 12,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 947,
+            "minimum_edits": 947,
+            "necessary_states": 18,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 1151,
+            "minimum_edits": 1151,
+            "necessary_states": 26,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 974,
+            "minimum_edits": 974,
+            "necessary_states": 14,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 582,
+            "minimum_edits": 582,
+            "necessary_states": 13,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 1019,
+            "minimum_edits": 1019,
+            "necessary_states": 25,
+            "reverse": 0
+          }
+        },
+        "empirical": 5.796163831,
+        "min_deficit": 582,
+        "min_states": 9,
+        "n": 3000,
+        "switch": 6.231053664,
+        "top10": 844,
+        "top10range": [
+          813,
+          844
+        ]
+      },
+      "T": {
+        "all_draw_max": 7.156367179,
+        "allowed_context": [
+          "F001-mark",
+          "F167-mark",
+          "F292-mark",
+          "ittb"
+        ],
+        "allowed_generic": [
+          "F001-mark",
+          "F167-mark",
+          "F292-mark",
+          "French-mark",
+          "PPEA-F-mark",
+          "PPEA-L-mark",
+          "ittb",
+          "udante"
+        ],
+        "any": 7.101473473,
+        "by_ref": {
+          "F001-mark": {
+            "forward": 377,
+            "minimum_edits": 377,
+            "necessary_states": 4,
+            "reverse": 0
+          },
+          "F167-mark": {
+            "forward": 404,
+            "minimum_edits": 404,
+            "necessary_states": 4,
+            "reverse": 0
+          },
+          "F292-mark": {
+            "forward": 409,
+            "minimum_edits": 409,
+            "necessary_states": 5,
+            "reverse": 0
+          },
+          "French-mark": {
+            "forward": 676,
+            "minimum_edits": 676,
+            "necessary_states": 8,
+            "reverse": 0
+          },
+          "PPEA-F-mark": {
+            "forward": 880,
+            "minimum_edits": 880,
+            "necessary_states": 11,
+            "reverse": 0
+          },
+          "PPEA-L-mark": {
+            "forward": 703,
+            "minimum_edits": 703,
+            "necessary_states": 7,
+            "reverse": 0
+          },
+          "ittb": {
+            "forward": 321,
+            "minimum_edits": 321,
+            "necessary_states": 6,
+            "reverse": 0
+          },
+          "udante": {
+            "forward": 734,
+            "minimum_edits": 734,
+            "necessary_states": 11,
+            "reverse": 0
+          }
+        },
+        "empirical": 6.101473473,
+        "min_deficit": 321,
+        "min_states": 4,
+        "n": 3000,
+        "switch": 6.462607908,
+        "top10": 603,
+        "top10range": [
+          595,
+          635
+        ]
+      },
+      "ref_range": [
+        6.092557861,
+        7.051409714
+      ],
+      "ref_top20": {
+        "F001-mark": 488,
+        "F167-mark": 456,
+        "F292-mark": 425,
+        "French-mark": 324,
+        "PPEA-F-mark": 253,
+        "PPEA-L-mark": 389,
+        "ittb": 386,
+        "udante": 238
+      },
+      "reference_main": {
+        "F001-mark": 6.18486368,
+        "F167-mark": 6.12785258,
+        "F292-mark": 6.170536132,
+        "French-mark": 6.972365147,
+        "PPEA-F-mark": 7.051409714,
+        "PPEA-L-mark": 6.714199608,
+        "ittb": 6.092557861,
+        "udante": 6.868504644
+      },
+      "sensitivity": {
+        "all10": [
+          529,
+          1326
+        ],
+        "all20": [
+          234,
+          529
+        ],
+        "n_cipher": 144,
+        "n_reference": 168,
+        "reference_all_range": [
+          6.072425006,
+          7.093457967
+        ],
+        "vms_any_max": 7.273133914,
+        "vms_switch_max": 6.656762093
+      }
+    }
+  }
+}
