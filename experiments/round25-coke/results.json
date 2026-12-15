@@ -1,0 +1,2706 @@
+{
+ "pdf_matrix_sections_and_rows_consistent_after_formatting": true,
+ "published_prose_sha256_one_blank_no_braces": {
+  "A": [
+   "61c7b30c0da0e8c2e0465cff7fa8b1edb5770fccfc68f02cf6042ccc92513c9a",
+   "f40fe15726910765cc88131a9465ed9a66bd12c001da8aadb2bb1d224fc3b70d",
+   "489f2bdb2b6de355391b6390c4566efb3acbada79046720b07fdffefc38d5eba",
+   "65f9ea9c7780f87252371677b5430e5cbdc8173a1e3bdc89bdb57dd3001baec0",
+   "0d9402dee74d5380f35503bbcb66050a7563a44ae5ef89b5f71f89db5ed343f2"
+  ],
+  "B": [
+   "5c9a8d8350a12db11c289e86e351ab16e0731c748c4a2f6061313dda90a1199e",
+   "41efc381e39d160a83a5c4d25f2a4b697a7da2e3a46f42015c59454bc512cbcf"
+  ],
+  "C": [
+   "ca4e0e324d75de0d9d51e4733e0f24eae64bc601abc2f2deac859b2419fabfab"
+  ],
+  "D": [
+   "86c426926d1be0978b78625ef645554f7cd8b30f0a9424e67a9c8979c7beb7c0",
+   "2a73dcf7f7ddbd88b0786b96b671caa41ef512111e8cbec3880dc7376c731e0d"
+  ],
+  "E": [
+   "a2dba9814a982c5583a36a74b59422023560d6407f67891c9db50d145e6cf248"
+  ],
+  "G": [
+   "27e248692704b41bf3737c31f3c55806bf8efb1b464c377cc9c400443703e7d1"
+  ]
+ },
+ "transfer": {
+  "assigned_counts": {
+   "A": 44,
+   "B": 17,
+   "C": 8,
+   "D": 19,
+   "E": 11,
+   "F": 8,
+   "G": 8
+  },
+  "multiword_not_used": [
+   "7:291"
+  ],
+  "A_distinct_singletons": 39,
+  "p5_macros": {
+   "pchedar": [
+    [
+     "10:430",
+     true
+    ]
+   ],
+   "qokedy": [
+    [
+     "10:486",
+     true
+    ]
+   ],
+   "shedy": [
+    [
+     "11:740",
+     true
+    ]
+   ]
+  },
+  "verbatim_pedestal_prefixes_not_inflection": {
+   "cth": [
+    [
+     "6:710",
+     false
+    ],
+    [
+     "7:458",
+     false
+    ],
+    [
+     "7:481",
+     false
+    ],
+    [
+     "7:635",
+     false
+    ],
+    [
+     "8:114",
+     false
+    ],
+    [
+     "9:634",
+     false
+    ]
+   ],
+   "ckh": [
+    [
+     "7:136",
+     false
+    ]
+   ],
+   "cph": [
+    [
+     "8:136",
+     true
+    ]
+   ],
+   "cfh": [
+    [
+     "8:171",
+     false
+    ]
+   ]
+  },
+  "Latin": {
+   "ambiguous_in_A": [],
+   "comparison": [
+    {
+     "w": "otaiin",
+     "source": "7:680",
+     "test": "8:656",
+     "test_sample": "B",
+     "same_hand": true,
+     "ok": false
+    },
+    {
+     "w": "shol",
+     "source": "6:665",
+     "test": "9:158",
+     "test_sample": "B",
+     "same_hand": true,
+     "ok": true
+    },
+    {
+     "w": "daiin",
+     "source": "7:658",
+     "test": "9:281",
+     "test_sample": "B",
+     "same_hand": true,
+     "ok": true
+    },
+    {
+     "w": "sheky",
+     "source": "7:370",
+     "test": "10:722",
+     "test_sample": "D",
+     "same_hand": false,
+     "ok": true
+    },
+    {
+     "w": "daiin",
+     "source": "7:658",
+     "test": "11:158",
+     "test_sample": "D",
+     "same_hand": false,
+     "ok": true
+    },
+    {
+     "w": "otaiin",
+     "source": "7:680",
+     "test": "12:665",
+     "test_sample": "F",
+     "same_hand": false,
+     "ok": false
+    }
+   ],
+   "exact": 4,
+   "tests": 6,
+   "types_exact_all_test_rows": {
+    "daiin": true,
+    "otaiin": false,
+    "sheky": true,
+    "shol": true
+   },
+   "global_multireading_by_row": {
+    "otaiin": [
+     "7:680",
+     "8:656",
+     "12:665"
+    ],
+    "okal": [
+     "10:778",
+     "12:114",
+     "12:562"
+    ]
+   }
+  },
+  "Arabic": {
+   "ambiguous_in_A": [],
+   "comparison": [
+    {
+     "w": "otaiin",
+     "source": "7:680",
+     "test": "8:656",
+     "test_sample": "B",
+     "same_hand": true,
+     "ok": false
+    },
+    {
+     "w": "shol",
+     "source": "6:665",
+     "test": "9:158",
+     "test_sample": "B",
+     "same_hand": true,
+     "ok": true
+    },
+    {
+     "w": "daiin",
+     "source": "7:658",
+     "test": "9:281",
+     "test_sample": "B",
+     "same_hand": true,
+     "ok": true
+    },
+    {
+     "w": "sheky",
+     "source": "7:370",
+     "test": "10:722",
+     "test_sample": "D",
+     "same_hand": false,
+     "ok": true
+    },
+    {
+     "w": "daiin",
+     "source": "7:658",
+     "test": "11:158",
+     "test_sample": "D",
+     "same_hand": false,
+     "ok": true
+    },
+    {
+     "w": "otaiin",
+     "source": "7:680",
+     "test": "12:665",
+     "test_sample": "F",
+     "same_hand": false,
+     "ok": true
+    }
+   ],
+   "exact": 5,
+   "tests": 6,
+   "types_exact_all_test_rows": {
+    "daiin": true,
+    "otaiin": false,
+    "sheky": true,
+    "shol": true
+   },
+   "global_multireading_by_row": {
+    "otaiin": [
+     "7:680",
+     "8:656",
+     "12:665"
+    ],
+    "okal": [
+     "10:778",
+     "12:114",
+     "12:562"
+    ]
+   }
+  }
+ },
+ "ZL_attested_word_sites_after_correcting_B": [
+  [
+   "shol",
+   [
+    [
+     "f1r",
+     1,
+     5
+    ],
+    [
+     "f2v",
+     2,
+     4
+    ]
+   ]
+  ],
+  [
+   "sheky",
+   [
+    [
+     "f1r",
+     3,
+     2
+    ],
+    [
+     "f75v",
+     3,
+     2
+    ]
+   ]
+  ],
+  [
+   "daiin",
+   [
+    [
+     "f1r",
+     4,
+     6
+    ],
+    [
+     "f2v",
+     2,
+     9
+    ],
+    [
+     "f75v",
+     3,
+     7
+    ]
+   ]
+  ],
+  [
+   "pchedar",
+   [
+    [
+     "f75v",
+     1,
+     1
+    ]
+   ]
+  ],
+  [
+   "qokedy",
+   [
+    [
+     "f75v",
+     1,
+     3
+    ]
+   ]
+  ],
+  [
+   "shedy",
+   [
+    [
+     "f103r",
+     1,
+     8
+    ]
+   ]
+  ]
+ ],
+ "anonymous_readings": {
+  "review_A": {
+   "targets_f2v_f1r": "t?",
+   "controls_n": 10,
+   "correct": 9,
+   "uncertain": [
+    3
+   ],
+   "opposite": []
+  },
+  "review_B": {
+   "targets_f2v_f1r": "tk",
+   "controls_n": 10,
+   "correct": 9,
+   "uncertain": [],
+   "opposite": [
+    3
+   ]
+  }
+ },
+ "transcriptions": {
+  "ZL_ivtff_2b": {
+   "rows": 5389,
+   "texts": {
+    "A": {
+     "lines": [
+      {
+       "locus": "f1r.1",
+       "exact": 9,
+       "paper": 10,
+       "witness": 10,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        7
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.2",
+       "exact": 10,
+       "paper": 11,
+       "witness": 11,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        8
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.3",
+       "exact": 8,
+       "paper": 9,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        9
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.4",
+       "exact": 5,
+       "paper": 9,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        3,
+        5,
+        7
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.5",
+       "exact": 6,
+       "paper": 6,
+       "witness": 6,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f1r"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "B": {
+     "lines": [
+      {
+       "locus": "f1v.1",
+       "exact": 0,
+       "paper": 8,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "line_alone_all_faces": [
+        "f2v"
+       ]
+      },
+      {
+       "locus": "f1v.2",
+       "exact": 0,
+       "paper": 9,
+       "witness": 8,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "line_alone_all_faces": [
+        "f2v"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [
+      "f2v"
+     ],
+     "single_face_spaces_removed": [
+      "f2v"
+     ]
+    },
+    "C": {
+     "lines": [
+      {
+       "locus": "f88r.7",
+       "exact": 8,
+       "paper": 8,
+       "witness": 8,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f88r"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": true,
+     "single_face_any_locus": [
+      "f88r"
+     ],
+     "single_face_spaces_removed": [
+      "f88r"
+     ]
+    },
+    "D": {
+     "lines": [
+      {
+       "locus": "f75v.1",
+       "exact": 9,
+       "paper": 10,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        10
+       ],
+       "line_alone_all_faces": [
+        "f75v"
+       ]
+      },
+      {
+       "locus": "f75v.3",
+       "exact": 9,
+       "paper": 9,
+       "witness": 11,
+       "full": false,
+       "prefix": true,
+       "mismatch_positions": [
+        10,
+        11
+       ],
+       "line_alone_all_faces": [
+        "f75v"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [
+      "f75v"
+     ],
+     "single_face_spaces_removed": [
+      "f75v"
+     ]
+    },
+    "E": {
+     "lines": [
+      {
+       "locus": "f103r.1",
+       "exact": 10,
+       "paper": 11,
+       "witness": 12,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        5,
+        12
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "G": {
+     "lines": [
+      {
+       "locus": "f41r.1",
+       "exact": 3,
+       "paper": 8,
+       "witness": 8,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        4,
+        6,
+        7
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    }
+   },
+   "zodiac": {
+    "Lz": 269,
+    "all_single": {
+     "n": 229,
+     "o": 181,
+     "other_o": 40
+    },
+    "unambiguous_single": {
+     "n": 212,
+     "o": 167,
+     "other_o": 35
+    },
+    "panel_matches": {
+     "otar": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [
+        "22",
+        "23"
+       ],
+       "Cc": [
+        "21"
+       ]
+      }
+     },
+     "okar": {
+      "f71r": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "otaly": {
+      "f70v2": {
+       "Lz_single": [
+        "15"
+       ],
+       "Lz_multi": [],
+       "Cc": []
+      },
+      "f72v3": {
+       "Lz_single": [
+        "31"
+       ],
+       "Lz_multi": [
+        "32"
+       ],
+       "Cc": []
+      }
+     },
+     "okal": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "okeody": {
+      "f72v3": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "oteody": {
+      "f73r": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "otaiin": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": [
+        "32"
+       ]
+      }
+     },
+     "dary": {
+      "f71v": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     }
+    },
+    "exact_single_pairs": 2,
+    "possible_on_any_panel": {
+     "otar": [],
+     "okar": [],
+     "otaly": [
+      "f70v2.15",
+      "f70v1.6",
+      "f72v3.31",
+      "f73r.1",
+      "f73r.6"
+     ],
+     "okal": [
+      "f72r2.9",
+      "f72r2.11",
+      "f72v1.16"
+     ],
+     "okeody": [
+      "f72v2.15",
+      "f73r.7"
+     ],
+     "oteody": [],
+     "otaiin": [
+      "f71v.7"
+     ],
+     "dary": []
+    },
+    "sequence_ZL_order_cyclic": []
+   },
+   "comma_joined": {
+    "exact_physical_lines": [
+     "C1"
+    ],
+    "zodiac_n": {
+     "n": 238,
+     "o": 188,
+     "other_o": 43
+    },
+    "zodiac_exact": 2
+   }
+  },
+  "ZL3b-n": {
+   "rows": 5385,
+   "texts": {
+    "A": {
+     "lines": [
+      {
+       "locus": "f1r.1",
+       "exact": 9,
+       "paper": 10,
+       "witness": 10,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        7
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.2",
+       "exact": 10,
+       "paper": 11,
+       "witness": 11,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        8
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.3",
+       "exact": 8,
+       "paper": 9,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        9
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.4",
+       "exact": 5,
+       "paper": 9,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        3,
+        5,
+        7
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.5",
+       "exact": 6,
+       "paper": 6,
+       "witness": 6,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f1r"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "B": {
+     "lines": [
+      {
+       "locus": "f1v.1",
+       "exact": 0,
+       "paper": 8,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "line_alone_all_faces": [
+        "f2v"
+       ]
+      },
+      {
+       "locus": "f1v.2",
+       "exact": 0,
+       "paper": 9,
+       "witness": 8,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "line_alone_all_faces": [
+        "f2v"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [
+      "f2v"
+     ],
+     "single_face_spaces_removed": [
+      "f2v"
+     ]
+    },
+    "C": {
+     "lines": [
+      {
+       "locus": "f88r.7",
+       "exact": 8,
+       "paper": 8,
+       "witness": 8,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f88r"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": true,
+     "single_face_any_locus": [
+      "f88r"
+     ],
+     "single_face_spaces_removed": [
+      "f88r"
+     ]
+    },
+    "D": {
+     "lines": [
+      {
+       "locus": "f75v.1",
+       "exact": 9,
+       "paper": 10,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        10
+       ],
+       "line_alone_all_faces": [
+        "f75v"
+       ]
+      },
+      {
+       "locus": "f75v.3",
+       "exact": 9,
+       "paper": 9,
+       "witness": 11,
+       "full": false,
+       "prefix": true,
+       "mismatch_positions": [
+        10,
+        11
+       ],
+       "line_alone_all_faces": [
+        "f75v"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [
+      "f75v"
+     ],
+     "single_face_spaces_removed": [
+      "f75v"
+     ]
+    },
+    "E": {
+     "lines": [
+      {
+       "locus": "f103r.1",
+       "exact": 10,
+       "paper": 11,
+       "witness": 12,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        5,
+        12
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "G": {
+     "lines": [
+      {
+       "locus": "f41r.1",
+       "exact": 3,
+       "paper": 8,
+       "witness": 8,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        4,
+        6,
+        7
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    }
+   },
+   "zodiac": {
+    "Lz": 269,
+    "all_single": {
+     "n": 229,
+     "o": 181,
+     "other_o": 40
+    },
+    "unambiguous_single": {
+     "n": 212,
+     "o": 167,
+     "other_o": 35
+    },
+    "panel_matches": {
+     "otar": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [
+        "22",
+        "23"
+       ],
+       "Cc": [
+        "21"
+       ]
+      }
+     },
+     "okar": {
+      "f71r": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "otaly": {
+      "f70v2": {
+       "Lz_single": [
+        "15"
+       ],
+       "Lz_multi": [],
+       "Cc": []
+      },
+      "f72v3": {
+       "Lz_single": [
+        "31"
+       ],
+       "Lz_multi": [
+        "32"
+       ],
+       "Cc": []
+      }
+     },
+     "okal": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "okeody": {
+      "f72v3": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "oteody": {
+      "f73r": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "otaiin": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": [
+        "32"
+       ]
+      }
+     },
+     "dary": {
+      "f71v": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     }
+    },
+    "exact_single_pairs": 2,
+    "possible_on_any_panel": {
+     "otar": [],
+     "okar": [],
+     "otaly": [
+      "f70v2.15",
+      "f70v1.6",
+      "f72v3.31",
+      "f73r.1",
+      "f73r.6"
+     ],
+     "okal": [
+      "f72r2.9",
+      "f72r2.11",
+      "f72v1.16"
+     ],
+     "okeody": [
+      "f72v2.15",
+      "f73r.7"
+     ],
+     "oteody": [],
+     "otaiin": [
+      "f71v.7"
+     ],
+     "dary": []
+    },
+    "sequence_ZL_order_cyclic": []
+   },
+   "comma_joined": {
+    "exact_physical_lines": [
+     "C1"
+    ],
+    "zodiac_n": {
+     "n": 238,
+     "o": 188,
+     "other_o": 43
+    },
+    "zodiac_exact": 2
+   }
+  },
+  "IT2a-n": {
+   "rows": 5215,
+   "texts": {
+    "A": {
+     "lines": [
+      {
+       "locus": "f1r.1",
+       "exact": 10,
+       "paper": 10,
+       "witness": 10,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f1r"
+       ]
+      },
+      {
+       "locus": "f1r.2",
+       "exact": 11,
+       "paper": 11,
+       "witness": 11,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f1r"
+       ]
+      },
+      {
+       "locus": "f1r.3",
+       "exact": 9,
+       "paper": 9,
+       "witness": 9,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f1r"
+       ]
+      },
+      {
+       "locus": "f1r.4",
+       "exact": 8,
+       "paper": 9,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        5
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.5",
+       "exact": 5,
+       "paper": 6,
+       "witness": 6,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "B": {
+     "lines": [
+      {
+       "locus": "f1v.1",
+       "exact": 0,
+       "paper": 8,
+       "witness": 7,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1v.2",
+       "exact": 0,
+       "paper": 9,
+       "witness": 8,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "line_alone_all_faces": [
+        "f2v"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": [
+      "f2v"
+     ]
+    },
+    "C": {
+     "lines": [
+      {
+       "locus": "f88r.7",
+       "exact": 7,
+       "paper": 8,
+       "witness": 8,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        8
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "D": {
+     "lines": [
+      {
+       "locus": "f75v.1",
+       "exact": 9,
+       "paper": 10,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        10
+       ],
+       "line_alone_all_faces": [
+        "f75v"
+       ]
+      },
+      {
+       "locus": "f75v.3",
+       "exact": 9,
+       "paper": 9,
+       "witness": 11,
+       "full": false,
+       "prefix": true,
+       "mismatch_positions": [
+        10,
+        11
+       ],
+       "line_alone_all_faces": [
+        "f75v"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [
+      "f75v"
+     ],
+     "single_face_spaces_removed": [
+      "f75v"
+     ]
+    },
+    "E": {
+     "lines": [
+      {
+       "locus": "f103r.1",
+       "exact": 8,
+       "paper": 11,
+       "witness": 13,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        3,
+        5,
+        11,
+        12,
+        13
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "G": {
+     "lines": [
+      {
+       "locus": "f41r.1",
+       "exact": 8,
+       "paper": 8,
+       "witness": 8,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f41r"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": true,
+     "single_face_any_locus": [
+      "f41r"
+     ],
+     "single_face_spaces_removed": [
+      "f41r"
+     ]
+    }
+   },
+   "zodiac": {
+    "Lz": 269,
+    "all_single": {
+     "n": 215,
+     "o": 171,
+     "other_o": 35
+    },
+    "unambiguous_single": {
+     "n": 212,
+     "o": 169,
+     "other_o": 35
+    },
+    "panel_matches": {
+     "otar": {
+      "f70v2": {
+       "Lz_single": [
+        "4"
+       ],
+       "Lz_multi": [],
+       "Cc": [
+        "21"
+       ]
+      }
+     },
+     "okar": {
+      "f71r": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "otaly": {
+      "f70v2": {
+       "Lz_single": [
+        "15"
+       ],
+       "Lz_multi": [],
+       "Cc": []
+      },
+      "f72v3": {
+       "Lz_single": [
+        "31"
+       ],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "okal": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "okeody": {
+      "f72v3": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "oteody": {
+      "f73r": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "otaiin": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": [
+        "32"
+       ]
+      }
+     },
+     "dary": {
+      "f71v": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     }
+    },
+    "exact_single_pairs": 3,
+    "possible_on_any_panel": {
+     "otar": [
+      "f70v2.4"
+     ],
+     "okar": [],
+     "otaly": [
+      "f70v2.15",
+      "f72v3.31",
+      "f73r.6"
+     ],
+     "okal": [
+      "f72r2.9",
+      "f72r2.11"
+     ],
+     "okeody": [
+      "f72v2.15",
+      "f73r.7"
+     ],
+     "oteody": [],
+     "otaiin": [
+      "f71v.7"
+     ],
+     "dary": []
+    },
+    "sequence_ZL_order_cyclic": []
+   },
+   "comma_joined": {
+    "exact_physical_lines": [
+     "A1",
+     "A2",
+     "A3",
+     "G1"
+    ],
+    "zodiac_n": {
+     "n": 215,
+     "o": 171,
+     "other_o": 35
+    },
+    "zodiac_exact": 3
+   }
+  },
+  "VT0e-n": {
+   "rows": 5207,
+   "texts": {
+    "A": {
+     "lines": [
+      {
+       "locus": "f1r.1",
+       "exact": 10,
+       "paper": 10,
+       "witness": 10,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f1r"
+       ]
+      },
+      {
+       "locus": "f1r.2",
+       "exact": 11,
+       "paper": 11,
+       "witness": 11,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f1r"
+       ]
+      },
+      {
+       "locus": "f1r.3",
+       "exact": 9,
+       "paper": 9,
+       "witness": 9,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f1r"
+       ]
+      },
+      {
+       "locus": "f1r.4",
+       "exact": 9,
+       "paper": 9,
+       "witness": 9,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f1r"
+       ]
+      },
+      {
+       "locus": "f1r.5",
+       "exact": 5,
+       "paper": 6,
+       "witness": 6,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "B": {
+     "lines": [
+      {
+       "locus": "f1v.1",
+       "exact": 0,
+       "paper": 8,
+       "witness": 7,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1v.2",
+       "exact": 0,
+       "paper": 9,
+       "witness": 8,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "line_alone_all_faces": [
+        "f2v"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": [
+      "f2v"
+     ]
+    },
+    "C": {
+     "lines": [
+      {
+       "locus": "f88r.7",
+       "exact": 7,
+       "paper": 8,
+       "witness": 8,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        8
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "D": {
+     "lines": [
+      {
+       "locus": "f75v.1",
+       "exact": 9,
+       "paper": 10,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        10
+       ],
+       "line_alone_all_faces": [
+        "f75v"
+       ]
+      },
+      {
+       "locus": "f75v.3",
+       "exact": 9,
+       "paper": 9,
+       "witness": 11,
+       "full": false,
+       "prefix": true,
+       "mismatch_positions": [
+        10,
+        11
+       ],
+       "line_alone_all_faces": [
+        "f75v"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [
+      "f75v"
+     ],
+     "single_face_spaces_removed": [
+      "f75v"
+     ]
+    },
+    "E": {
+     "lines": [
+      {
+       "locus": "f103r.1",
+       "exact": 8,
+       "paper": 11,
+       "witness": 13,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        3,
+        5,
+        11,
+        12,
+        13
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "G": {
+     "lines": [
+      {
+       "locus": "f41r.1",
+       "exact": 8,
+       "paper": 8,
+       "witness": 8,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f41r"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": true,
+     "single_face_any_locus": [
+      "f41r"
+     ],
+     "single_face_spaces_removed": [
+      "f41r"
+     ]
+    }
+   },
+   "zodiac": {
+    "Lz": 269,
+    "all_single": {
+     "n": 215,
+     "o": 172,
+     "other_o": 36
+    },
+    "unambiguous_single": {
+     "n": 215,
+     "o": 172,
+     "other_o": 36
+    },
+    "panel_matches": {
+     "otar": {
+      "f70v2": {
+       "Lz_single": [
+        "4"
+       ],
+       "Lz_multi": [],
+       "Cc": [
+        "21"
+       ]
+      }
+     },
+     "okar": {
+      "f71r": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "otaly": {
+      "f70v2": {
+       "Lz_single": [
+        "15"
+       ],
+       "Lz_multi": [],
+       "Cc": []
+      },
+      "f72v3": {
+       "Lz_single": [
+        "31"
+       ],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "okal": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "okeody": {
+      "f72v3": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "oteody": {
+      "f73r": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "otaiin": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": [
+        "32"
+       ]
+      }
+     },
+     "dary": {
+      "f71v": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     }
+    },
+    "exact_single_pairs": 3,
+    "possible_on_any_panel": {
+     "otar": [
+      "f70v2.4"
+     ],
+     "okar": [],
+     "otaly": [
+      "f70v2.15",
+      "f72v3.31",
+      "f73r.6"
+     ],
+     "okal": [
+      "f72r2.9",
+      "f72r2.11"
+     ],
+     "okeody": [
+      "f72v2.15",
+      "f73r.7"
+     ],
+     "oteody": [],
+     "otaiin": [
+      "f71v.7"
+     ],
+     "dary": []
+    },
+    "sequence_ZL_order_cyclic": []
+   },
+   "comma_joined": {
+    "exact_physical_lines": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "G1"
+    ],
+    "zodiac_n": {
+     "n": 215,
+     "o": 172,
+     "other_o": 36
+    },
+    "zodiac_exact": 3
+   }
+  },
+  "RF1b-e": {
+   "rows": 5385,
+   "texts": {
+    "A": {
+     "lines": [
+      {
+       "locus": "f1r.1",
+       "exact": 8,
+       "paper": 10,
+       "witness": 10,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        4,
+        7
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.2",
+       "exact": 3,
+       "paper": 11,
+       "witness": 10,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.3",
+       "exact": 8,
+       "paper": 9,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        9
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.4",
+       "exact": 5,
+       "paper": 9,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        3,
+        5,
+        7
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.5",
+       "exact": 0,
+       "paper": 6,
+       "witness": 5,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "B": {
+     "lines": [
+      {
+       "locus": "f1v.1",
+       "exact": 0,
+       "paper": 8,
+       "witness": 7,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1v.2",
+       "exact": 0,
+       "paper": 9,
+       "witness": 8,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "C": {
+     "lines": [
+      {
+       "locus": "f88r.7",
+       "exact": 7,
+       "paper": 8,
+       "witness": 8,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "D": {
+     "lines": [
+      {
+       "locus": "f75v.1",
+       "exact": 8,
+       "paper": 10,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        8,
+        10
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f75v.3",
+       "exact": 4,
+       "paper": 9,
+       "witness": 12,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        2,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "E": {
+     "lines": [
+      {
+       "locus": "f103r.1",
+       "exact": 9,
+       "paper": 11,
+       "witness": 13,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        2,
+        10,
+        12,
+        13
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "G": {
+     "lines": [
+      {
+       "locus": "f41r.1",
+       "exact": 0,
+       "paper": 8,
+       "witness": 7,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    }
+   },
+   "zodiac": {
+    "Lz": 269,
+    "all_single": {
+     "n": 232,
+     "o": 181,
+     "other_o": 45
+    },
+    "unambiguous_single": {
+     "n": 191,
+     "o": 153,
+     "other_o": 38
+    },
+    "panel_matches": {
+     "otar": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": [
+        "21"
+       ]
+      }
+     },
+     "okar": {
+      "f71r": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "otaly": {
+      "f70v2": {
+       "Lz_single": [
+        "15"
+       ],
+       "Lz_multi": [],
+       "Cc": []
+      },
+      "f72v3": {
+       "Lz_single": [
+        "31"
+       ],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "okal": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "okeody": {
+      "f72v3": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "oteody": {
+      "f73r": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "otaiin": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": [
+        "32"
+       ]
+      }
+     },
+     "dary": {
+      "f71v": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     }
+    },
+    "exact_single_pairs": 2,
+    "possible_on_any_panel": {
+     "otar": [],
+     "okar": [],
+     "otaly": [
+      "f70v2.15",
+      "f70v1.6",
+      "f72v3.31",
+      "f73r.1",
+      "f73r.6"
+     ],
+     "okal": [
+      "f72r2.9",
+      "f72r2.11"
+     ],
+     "okeody": [
+      "f72v2.15",
+      "f73r.7"
+     ],
+     "oteody": [],
+     "otaiin": [
+      "f71v.7"
+     ],
+     "dary": []
+    },
+    "sequence_ZL_order_cyclic": []
+   },
+   "comma_joined": {
+    "exact_physical_lines": [],
+    "zodiac_n": {
+     "n": 234,
+     "o": 183,
+     "other_o": 45
+    },
+    "zodiac_exact": 2
+   }
+  },
+  "IT_ivtff_1a": {
+   "rows": 5215,
+   "texts": {
+    "A": {
+     "lines": [
+      {
+       "locus": "f1r.1",
+       "exact": 10,
+       "paper": 10,
+       "witness": 10,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f1r"
+       ]
+      },
+      {
+       "locus": "f1r.2",
+       "exact": 11,
+       "paper": 11,
+       "witness": 11,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f1r"
+       ]
+      },
+      {
+       "locus": "f1r.3",
+       "exact": 9,
+       "paper": 9,
+       "witness": 9,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f1r"
+       ]
+      },
+      {
+       "locus": "f1r.4",
+       "exact": 8,
+       "paper": 9,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        5
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1r.5",
+       "exact": 5,
+       "paper": 6,
+       "witness": 6,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "B": {
+     "lines": [
+      {
+       "locus": "f1v.1",
+       "exact": 0,
+       "paper": 8,
+       "witness": 7,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "line_alone_all_faces": []
+      },
+      {
+       "locus": "f1v.2",
+       "exact": 0,
+       "paper": 9,
+       "witness": 8,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "line_alone_all_faces": [
+        "f2v"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": [
+      "f2v"
+     ]
+    },
+    "C": {
+     "lines": [
+      {
+       "locus": "f88r.7",
+       "exact": 7,
+       "paper": 8,
+       "witness": 8,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        8
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "D": {
+     "lines": [
+      {
+       "locus": "f75v.1",
+       "exact": 9,
+       "paper": 10,
+       "witness": 9,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        10
+       ],
+       "line_alone_all_faces": [
+        "f75v"
+       ]
+      },
+      {
+       "locus": "f75v.3",
+       "exact": 9,
+       "paper": 9,
+       "witness": 11,
+       "full": false,
+       "prefix": true,
+       "mismatch_positions": [
+        10,
+        11
+       ],
+       "line_alone_all_faces": [
+        "f75v"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [
+      "f75v"
+     ],
+     "single_face_spaces_removed": [
+      "f75v"
+     ]
+    },
+    "E": {
+     "lines": [
+      {
+       "locus": "f103r.1",
+       "exact": 8,
+       "paper": 11,
+       "witness": 13,
+       "full": false,
+       "prefix": false,
+       "mismatch_positions": [
+        3,
+        5,
+        11,
+        12,
+        13
+       ],
+       "line_alone_all_faces": []
+      }
+     ],
+     "source_starts_at_first_P0": false,
+     "single_face_any_locus": [],
+     "single_face_spaces_removed": []
+    },
+    "G": {
+     "lines": [
+      {
+       "locus": "f41r.1",
+       "exact": 8,
+       "paper": 8,
+       "witness": 8,
+       "full": true,
+       "prefix": true,
+       "mismatch_positions": [],
+       "line_alone_all_faces": [
+        "f41r"
+       ]
+      }
+     ],
+     "source_starts_at_first_P0": true,
+     "single_face_any_locus": [
+      "f41r"
+     ],
+     "single_face_spaces_removed": [
+      "f41r"
+     ]
+    }
+   },
+   "zodiac": {
+    "Lz": 269,
+    "all_single": {
+     "n": 215,
+     "o": 171,
+     "other_o": 35
+    },
+    "unambiguous_single": {
+     "n": 212,
+     "o": 169,
+     "other_o": 35
+    },
+    "panel_matches": {
+     "otar": {
+      "f70v2": {
+       "Lz_single": [
+        "4"
+       ],
+       "Lz_multi": [],
+       "Cc": [
+        "21"
+       ]
+      }
+     },
+     "okar": {
+      "f71r": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "otaly": {
+      "f70v2": {
+       "Lz_single": [
+        "15"
+       ],
+       "Lz_multi": [],
+       "Cc": []
+      },
+      "f72v3": {
+       "Lz_single": [
+        "31"
+       ],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "okal": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "okeody": {
+      "f72v3": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "oteody": {
+      "f73r": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     },
+     "otaiin": {
+      "f70v2": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": [
+        "32"
+       ]
+      }
+     },
+     "dary": {
+      "f71v": {
+       "Lz_single": [],
+       "Lz_multi": [],
+       "Cc": []
+      }
+     }
+    },
+    "exact_single_pairs": 3,
+    "possible_on_any_panel": {
+     "otar": [
+      "f70v2.4"
+     ],
+     "okar": [],
+     "otaly": [
+      "f70v2.15",
+      "f72v3.31",
+      "f73r.6"
+     ],
+     "okal": [
+      "f72r2.9",
+      "f72r2.11"
+     ],
+     "okeody": [
+      "f72v2.15",
+      "f73r.7"
+     ],
+     "oteody": [],
+     "otaiin": [
+      "f71v.7"
+     ],
+     "dary": []
+    },
+    "sequence_ZL_order_cyclic": []
+   },
+   "comma_joined": {
+    "exact_physical_lines": [
+     "A1",
+     "A2",
+     "A3",
+     "G1"
+    ],
+    "zodiac_n": {
+     "n": 215,
+     "o": 171,
+     "other_o": 35
+    },
+    "zodiac_exact": 3
+   }
+  },
+  "LSI_ivtff_0d:H": {
+   "rows": 5216,
+   "exact_physical_lines": [
+    "A1",
+    "A2",
+    "A3",
+    "G1"
+   ],
+   "any_full_sample": {
+    "G": [
+     "f41r"
+    ]
+   },
+   "flat_full_sample": {
+    "B": [
+     "f2v"
+    ],
+    "G": [
+     "f41r"
+    ]
+   },
+   "zodiac_pairs": [
+    [
+     "otar",
+     "f70v2"
+    ],
+    [
+     "otaly",
+     "f70v2"
+    ],
+    [
+     "otaly",
+     "f72v3"
+    ]
+   ]
+  },
+  "LSI_ivtff_0d:C": {
+   "rows": 2550,
+   "exact_physical_lines": [
+    "A5"
+   ],
+   "any_full_sample": {},
+   "flat_full_sample": {
+    "B": [
+     "f2v"
+    ]
+   },
+   "zodiac_pairs": [
+    [
+     "otar",
+     "f70v2"
+    ],
+    [
+     "otaly",
+     "f70v2"
+    ]
+   ]
+  },
+  "LSI_ivtff_0d:F": {
+   "rows": 4074,
+   "exact_physical_lines": [],
+   "any_full_sample": {
+    "B": [
+     "f2v"
+    ]
+   },
+   "flat_full_sample": {
+    "B": [
+     "f2v"
+    ]
+   },
+   "zodiac_pairs": []
+  },
+  "LSI_ivtff_0d:N": {
+   "rows": 28,
+   "exact_physical_lines": [
+    "A1",
+    "A2",
+    "A3",
+    "A5"
+   ],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": []
+  },
+  "LSI_ivtff_0d:U": {
+   "rows": 1990,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": [
+    [
+     "otar",
+     "f70v2"
+    ],
+    [
+     "otaly",
+     "f70v2"
+    ]
+   ]
+  },
+  "LSI_ivtff_0d:D": {
+   "rows": 42,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": []
+  },
+  "LSI_ivtff_0d:X": {
+   "rows": 37,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": [
+    [
+     "otar",
+     "f70v2"
+    ],
+    [
+     "otaly",
+     "f70v2"
+    ]
+   ]
+  },
+  "LSI_ivtff_0d:J": {
+   "rows": 15,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": []
+  },
+  "LSI_ivtff_0d:G": {
+   "rows": 446,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": []
+  },
+  "LSI_ivtff_0d:V": {
+   "rows": 1918,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": []
+  },
+  "LSI_ivtff_0d:Z": {
+   "rows": 7,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": []
+  },
+  "LSI_ivtff_0d:R": {
+   "rows": 31,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": []
+  },
+  "LSI_ivtff_0d:K": {
+   "rows": 209,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": []
+  },
+  "LSI_ivtff_0d:Q": {
+   "rows": 5,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": []
+  },
+  "LSI_ivtff_0d:L": {
+   "rows": 205,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": []
+  },
+  "LSI_ivtff_0d:P": {
+   "rows": 2,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": []
+  },
+  "LSI_ivtff_0d:I": {
+   "rows": 1,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": []
+  },
+  "LSI_ivtff_0d:T": {
+   "rows": 568,
+   "exact_physical_lines": [],
+   "any_full_sample": {},
+   "flat_full_sample": {},
+   "zodiac_pairs": []
+  }
+ }
+}
