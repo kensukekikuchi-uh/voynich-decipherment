@@ -1,0 +1,158 @@
+{
+ "coverage": {
+  "inspected": 354,
+  "eligible": 8,
+  "chosen": {
+   "loc": "f13r.1",
+   "start": 6,
+   "w": [
+    "shol",
+    "opchor",
+    "dypchy"
+   ],
+   "fresh": [
+    false,
+    true,
+    true
+   ],
+   "prediction": [
+    "ПДВЛ",
+    "ВЩПВР",
+    "КСЩПС"
+   ],
+   "d": 3
+  }
+ },
+ "unavailable_in_rule": {
+  "short": [],
+  "long": [
+   "М"
+  ]
+ },
+ "reader1": {
+  "A": {
+   "type": "shuffled_native",
+   "confidence": "?",
+   "offered": false
+  },
+  "B": {
+   "type": "shuffled_long",
+   "confidence": "?",
+   "offered": false
+  },
+  "C": {
+   "type": "long",
+   "confidence": "low",
+   "offered": true,
+   "valid_groups": [
+    true,
+    true,
+    true
+   ],
+   "literal": [
+    false,
+    false,
+    false
+   ],
+   "orthographic": [
+    false,
+    false,
+    false
+   ]
+  },
+  "D": {
+   "type": "native",
+   "confidence": "?",
+   "offered": false
+  },
+  "E": {
+   "type": "short",
+   "confidence": "medium",
+   "offered": true,
+   "valid_groups": [
+    true,
+    true,
+    true
+   ],
+   "literal": [
+    false,
+    false,
+    false
+   ],
+   "orthographic": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "reader2": {
+  "A": {
+   "type": "shuffled_native",
+   "confidence": "?",
+   "offered": false
+  },
+  "B": {
+   "type": "shuffled_long",
+   "confidence": "low",
+   "offered": true,
+   "valid_groups": [
+    true,
+    true,
+    true
+   ]
+  },
+  "C": {
+   "type": "long",
+   "confidence": "low",
+   "offered": true,
+   "valid_groups": [
+    true,
+    true,
+    true
+   ],
+   "literal": [
+    false,
+    false,
+    false
+   ],
+   "orthographic": [
+    false,
+    true,
+    false
+   ]
+  },
+  "D": {
+   "type": "native",
+   "confidence": "?",
+   "offered": false
+  },
+  "E": {
+   "type": "short",
+   "confidence": "medium",
+   "offered": true,
+   "valid_groups": [
+    true,
+    true,
+    true
+   ],
+   "literal": [
+    false,
+    false,
+    false
+   ],
+   "orthographic": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "same_full_restoration": {
+  "A": false,
+  "B": false,
+  "C": false,
+  "D": false,
+  "E": false
+ }
+}

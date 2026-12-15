@@ -1,0 +1,88 @@
+{
+ "control": {
+  "12": {
+   "word": 13,
+   "sha256": "bb12595be02f4fdb2240f1fe67a584b5da1123c3ca6bd3e92a22805183670ead",
+   "consonants": [
+    "ДЛСМ",
+    "СЛЗСВМ",
+    "ВНВ"
+   ]
+  },
+  "20": {
+   "word": 25,
+   "sha256": "296f0e63bc84385875be0d99cee7cebbe64b2c310084335f4ac09edc6fed0201",
+   "consonants": [
+    "КПЛ",
+    "ПН",
+    "ПТР"
+   ]
+  }
+ },
+ "target": {
+  "inspected": 354,
+  "eligible": 8,
+  "chosen": {
+   "loc": "f13r.1",
+   "start": 6,
+   "w": [
+    "shol",
+    "opchor",
+    "dypchy"
+   ],
+   "fresh": [
+    false,
+    true,
+    true
+   ],
+   "prediction": [
+    "ПДВЛ",
+    "ВЩПВР",
+    "КСЩПС"
+   ],
+   "d": 3
+  }
+ },
+ "masks": {
+  "A": {
+   "group": "shuffled_native",
+   "shown": [
+    "КРЩЛ",
+    "ПСВВП",
+    "ПЩДВС"
+   ]
+  },
+  "B": {
+   "group": "shuffled_long",
+   "shown": [
+    "ССДН",
+    "МСВВЗВ",
+    "ЛЛМ"
+   ]
+  },
+  "C": {
+   "group": "long",
+   "shown": [
+    "ДЛСМ",
+    "СЛЗСВМ",
+    "ВНВ"
+   ]
+  },
+  "D": {
+   "group": "native",
+   "shown": [
+    "ПДВЛ",
+    "ВЩПВР",
+    "КСЩПС"
+   ]
+  },
+  "E": {
+   "group": "short",
+   "shown": [
+    "КПЛ",
+    "ПН",
+    "ПТР"
+   ]
+  }
+ }
+}

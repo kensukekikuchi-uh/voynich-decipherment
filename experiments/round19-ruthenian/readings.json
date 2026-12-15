@@ -1,0 +1,18 @@
+{
+  "prompt":"他資料や辞書参照せず、以下を1例ずつ独立に、旧東スラヴ語～ウクライナ語の連続句に復元できるか判定してください（大きな文の一部で可）。記された子音（й含む）を順に全て、追加・削除・入替なしで保存。各「/」を越えて子音を動かさず、欄内に母音、ь/ъ、空白、句読点を補うのは可。各例につき最も自然な1案だけ、文法と意味、確信度（高・中・低・不明）を。文にならなければ不明でよく、他例に合わせる必要もありません。各匿名3群はmasked.jsonのA〜Eのshown順に同じ文字列で提示。",
+  "prior":"Two different AI sessions, not independent human speakers. Both had previously seen a chart of Cyrillic and manuscript marks but did not recall example sequences. One knew of the vowel-drop proposal. To avoid overlapping other work they separately knew broad subject matter or a small possible folio range, but neither saw the historical text, case source, assignment of masks, or the raw target reproduction during testing.",
+  "reader1":{
+    "A":[null,"?","No complete proposal. Last group alone suggested пощади вас."],
+    "B":[null,"?","No complete proposal. Initial two groups only: Сусід не / м’ясо вивіз в."],
+    "C":[["Дала сама","сльози своєму","воїнові."],"low","Elliptical feminine past subject with emphatic herself, accusative tears, dative her warrior. She herself gave her tears to her warrior; rather metaphorical."],
+    "D":[null,"?","No complete proposal."],
+    "E":[["Купали","пана","Петра."],"medium","Elliptical plural subject, past tense, animate accusative. They bathed Mr Petro."]
+  },
+  "reader2":{
+    "A":[null,"?","No complete proposal."],
+    "B":[["Сусід не","м’ясо вивозив,","а лілії мої."],"low","Past masculine, contrast. What the neighbor carried away was not meat but my lilies."],
+    "C":[["Дала сама","слузі своєму","воїнів."],"low","Feminine past subject with dative her servant and animate plural accusative. She herself gave soldiers to her servant."],
+    "D":[null,"?","No complete proposal."],
+    "E":[["Купала","пана","Петра."],"medium","Elliptical feminine past subject, animate accusative and apposition. She bathed Mr Petro."]
+  }
+}
