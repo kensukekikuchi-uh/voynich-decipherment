@@ -1,0 +1,246 @@
+{
+  "supplement_1412": {
+    "paired_rows": 3,
+    "role_checks": {
+      "field_ids": {
+        "reference": [
+          "time",
+          "mean-sun-moon",
+          "lunar-anomaly",
+          "latitude-argument"
+        ],
+        "held": [
+          "time",
+          "mean-sun-moon",
+          "lunar-anomaly",
+          "latitude-argument"
+        ],
+        "exact_positions": 4,
+        "n": 4
+      },
+      "unit_slots": {
+        "reference": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "held": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "exact_positions": 4,
+        "n": 4
+      },
+      "quantity_colors": {
+        "reference": [
+          "red",
+          "dark",
+          "red",
+          "dark"
+        ],
+        "held": [
+          "red",
+          "dark",
+          "red",
+          "dark"
+        ],
+        "exact_positions": 4,
+        "n": 4
+      },
+      "unit_colors": {
+        "reference": [
+          "dark",
+          "red",
+          "dark",
+          "red"
+        ],
+        "held": [
+          "dark",
+          "red",
+          "dark",
+          "red"
+        ],
+        "exact_positions": 4,
+        "n": 4
+      },
+      "annual_held": {
+        "reference_years": [
+          1384,
+          1385,
+          1386
+        ],
+        "held_years": [
+          1408,
+          1432,
+          1456
+        ],
+        "matches_24yr_prediction": true,
+        "reference_day_values": [
+          23,
+          11,
+          0
+        ],
+        "new_day_values": [
+          8,
+          9,
+          13
+        ]
+      }
+    },
+    "mechanical_controls_not_p_values": {
+      "fixed_role_order": 1,
+      "mechanical_permutations": 24,
+      "preserving_color_alone": 4
+    }
+  },
+  "copy_1354": {
+    "paired_rows": 3,
+    "role_checks": {
+      "field_ids": {
+        "reference": [
+          "solar-equation",
+          "solar-diversity",
+          "proportional-minutes",
+          "lunar-equation",
+          "lunar-diversity"
+        ],
+        "held": [
+          "solar-equation",
+          "solar-diversity",
+          "proportional-minutes",
+          "lunar-equation",
+          "lunar-diversity"
+        ],
+        "exact_positions": 5,
+        "n": 5
+      },
+      "unit_slots": {
+        "reference": [
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "held": [
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "exact_positions": 5,
+        "n": 5
+      },
+      "value_check_lunar_equation_minutes": {
+        "reference": [
+          11,
+          22,
+          33
+        ],
+        "held": [
+          11,
+          22,
+          33
+        ],
+        "exact_positions": 3,
+        "n": 3
+      },
+      "reference_degree_complements": [
+        360,
+        360,
+        360
+      ],
+      "held_degree_complements": [
+        360,
+        360,
+        360
+      ]
+    },
+    "mechanical_controls_not_p_values": {
+      "fixed_role_order": 1,
+      "mechanical_permutations": 120,
+      "preserves_complement_when_mispairing_three_rows": 1,
+      "three_row_repairings": 6
+    }
+  },
+  "all_regions": {
+    "BAV_1412_upper": {
+      "role_eligible": true,
+      "key_lane": true,
+      "value_lanes": 4,
+      "header_band": true,
+      "ruled_through_three_rows": true
+    },
+    "BAV_1412_hold_lower": {
+      "role_eligible": true,
+      "key_lane": true,
+      "value_lanes": 4,
+      "header_band": true,
+      "ruled_through_three_rows": true
+    },
+    "BAV_1354_discovery": {
+      "role_eligible": true,
+      "key_lane": true,
+      "value_lanes": 5,
+      "header_band": true,
+      "ruled_through_three_rows": true
+    },
+    "BAV_1354_hold_copy": {
+      "role_eligible": true,
+      "key_lane": true,
+      "value_lanes": 5,
+      "header_band": true,
+      "ruled_through_three_rows": true
+    },
+    "VMS_f49v_initial": {
+      "role_eligible": false,
+      "key_lane": true,
+      "value_lanes": 0,
+      "header_band": false,
+      "ruled_through_three_rows": false
+    },
+    "VMS_f76r_held": {
+      "role_eligible": false,
+      "key_lane": true,
+      "value_lanes": 0,
+      "header_band": false,
+      "ruled_through_three_rows": false
+    },
+    "VMS_f49r_negative": {
+      "role_eligible": false,
+      "key_lane": false,
+      "value_lanes": 0,
+      "header_band": false,
+      "ruled_through_three_rows": false
+    }
+  },
+  "f49v_digit_alignment": {
+    "observed_digit_count": 5,
+    "digit_row_aligned_deltas_px": [
+      6,
+      1,
+      10,
+      8,
+      6
+    ],
+    "note": "Hand selected mark centroids in f49v-detail crop; approximate, not a dating test."
+  },
+  "crosscheck_ZL": {
+    "49v": {
+      "body_lines": 26,
+      "detached_marks": 26
+    },
+    "76r": {
+      "body_lines": 47,
+      "detached_marks": 9
+    },
+    "49r": {
+      "body_lines": 21,
+      "detached_marks": 0
+    }
+  }
+}

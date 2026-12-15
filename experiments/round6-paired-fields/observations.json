@@ -1,0 +1,13 @@
+{
+ "regions": {
+  "BAV_1412_upper": {"file":"1412_0116r.jpg","crop":[225,290,1640,857],"keys":[1384,1385,1386],"days":[23,11,0],"field_ids":["time","mean-sun-moon","lunar-anomaly","latitude-argument"],"quantity_colors":["red","dark","red","dark"],"unit_colors":["dark","red","dark","red"],"unit_slots":[5,5,5,5],"key_lane":true,"value_lanes":4,"header_band":true,"ruled_through_three_rows":true},
+  "BAV_1412_hold_lower": {"file":"1412_0116r.jpg","crop":[220,1727,1620,2260],"keys":[1408,1432,1456],"days":[8,9,13],"field_ids":["time","mean-sun-moon","lunar-anomaly","latitude-argument"],"quantity_colors":["red","dark","red","dark"],"unit_colors":["dark","red","dark","red"],"unit_slots":[5,5,5,5],"key_lane":true,"value_lanes":4,"header_band":true,"ruled_through_three_rows":true},
+  "BAV_1354_discovery": {"file":"1354_0046v.jpg","crop":[170,285,1080,870],"numeric_crop":[200,685,1028,875],"keys_ascending":[1,2,3],"keys_descending":[359,358,357],"value_check_lunar_equation_minutes":[11,22,33],"field_ids":["solar-equation","solar-diversity","proportional-minutes","lunar-equation","lunar-diversity"],"unit_slots":[2,2,1,2,2],"key_lane":true,"value_lanes":5,"header_band":true,"ruled_through_three_rows":true},
+  "BAV_1354_hold_copy": {"file":"1354_0049r.jpg","crop":[295,130,1168,535],"numeric_crop":[336,407,1155,528],"keys_ascending":[1,2,3],"keys_descending":[359,358,357],"value_check_lunar_equation_minutes":[11,22,33],"field_ids":["solar-equation","solar-diversity","proportional-minutes","lunar-equation","lunar-diversity"],"unit_slots":[2,2,1,2,2],"key_lane":true,"value_lanes":5,"header_band":true,"ruled_through_three_rows":true},
+  "VMS_f49v_initial": {"file":"Yale_49v.jpg","crop":[610,420,1780,1430],"key_lane":true,"value_lanes":0,"header_band":false,"ruled_through_three_rows":false,"marginal_decimal_like":[1,2,3,4,5],"observed_on_first_paragraph_lines":[2,3,4,5,6],"local_recheck_y_pairs_px":[[217,211],[293,292],[384,374],[474,466],[545,539]]},
+  "VMS_f76r_held": {"file":"Yale_76r.jpg","crop":[150,350,1380,1780],"key_lane":true,"value_lanes":0,"header_band":false,"ruled_through_three_rows":false,"marginal_decimal_like":[]},
+  "VMS_f49r_negative": {"file":"Yale_49r.jpg","crop":[400,120,2200,650],"key_lane":false,"value_lanes":0,"header_band":false,"ruled_through_three_rows":false,"marginal_decimal_like":[]}
+ },
+ "native_geometry_labels_manual":true,
+ "table_dates": {"BAV_1412":"Paris, 1453–1454 (catalogue; compilation and computation date distinct)", "BAV_1354":"Regensburg, 1463–1464 (catalogue; copied older table)"}
+}
