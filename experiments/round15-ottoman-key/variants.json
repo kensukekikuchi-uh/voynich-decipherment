@@ -1,0 +1,377 @@
+{
+ "f1r1_first": [
+  "fachys",
+  "[NONE]-fachy-s",
+  "[[NONE]+[UNKNOWN / Hapax: fachy]+s]"
+ ],
+ "immutable_examples": {
+  "f103r": {
+   "source_id": "26936",
+   "source_no": [
+    4510
+   ]
+  },
+  "f1r": {
+   "source_id": "1",
+   "source_no": [
+    3
+   ]
+  },
+  "f57r": {
+   "source_id": "9255",
+   "source_no": [
+    1558
+   ]
+  },
+  "f57v": {
+   "source_id": "9338",
+   "source_no": [
+    1570
+   ]
+  },
+  "f86v4": {
+   "source_id": "21680",
+   "source_no": [
+    3691
+   ]
+  }
+ },
+ "locations": {
+  "f103r": {
+   "join_skip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": true,
+    "lcs": 9,
+    "n": 12
+   },
+   "join_strip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": true,
+    "lcs": 9,
+    "n": 12
+   },
+   "split_skip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": false,
+    "lcs": 8,
+    "n": 13
+   },
+   "split_strip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": false,
+    "lcs": 8,
+    "n": 13
+   }
+  },
+  "f1r": {
+   "join_skip": {
+    "contiguous_on_leaf": true,
+    "is_subseq": true,
+    "lcs": 10,
+    "n": 10
+   },
+   "join_strip": {
+    "contiguous_on_leaf": true,
+    "is_subseq": true,
+    "lcs": 10,
+    "n": 10
+   },
+   "split_skip": {
+    "contiguous_on_leaf": true,
+    "is_subseq": true,
+    "lcs": 10,
+    "n": 10
+   },
+   "split_strip": {
+    "contiguous_on_leaf": true,
+    "is_subseq": true,
+    "lcs": 10,
+    "n": 10
+   }
+  },
+  "f57r": {
+   "join_skip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": false,
+    "lcs": 0,
+    "n": 9
+   },
+   "join_strip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": false,
+    "lcs": 0,
+    "n": 9
+   },
+   "split_skip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": false,
+    "lcs": 0,
+    "n": 9
+   },
+   "split_strip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": false,
+    "lcs": 0,
+    "n": 9
+   }
+  },
+  "f57v": {
+   "join_skip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": false,
+    "lcs": 0,
+    "n": 1
+   },
+   "join_strip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": false,
+    "lcs": 0,
+    "n": 1
+   },
+   "split_skip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": false,
+    "lcs": 0,
+    "n": 1
+   },
+   "split_strip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": false,
+    "lcs": 0,
+    "n": 1
+   }
+  },
+  "f86v4": {
+   "join_skip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": false,
+    "lcs": 9,
+    "n": 37
+   },
+   "join_strip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": true,
+    "lcs": 10,
+    "n": 39
+   },
+   "split_skip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": false,
+    "lcs": 9,
+    "n": 39
+   },
+   "split_strip": {
+    "contiguous_on_leaf": false,
+    "is_subseq": true,
+    "lcs": 10,
+    "n": 41
+   }
+  }
+ },
+ "other_editions": {
+  "IT": {
+   "f103r": {
+    "equal": false,
+    "initial": "pchedal",
+    "lcs": 7,
+    "locus": "f103r.1,@P0",
+    "n": 13
+   },
+   "f1r": {
+    "equal": false,
+    "initial": "fachys",
+    "lcs": 9,
+    "locus": "f1r.1,@P0",
+    "n": 10
+   },
+   "f57r": {
+    "equal": false,
+    "initial": "poeeo",
+    "lcs": 0,
+    "locus": "f57r.1,@P0",
+    "n": 10
+   },
+   "f57v": {
+    "equal": false,
+    "initial": "dairol",
+    "lcs": 0,
+    "locus": "f57v.1,@L0",
+    "n": 1
+   },
+   "f86v4": {
+    "equal": false,
+    "initial": "opor",
+    "lcs": 7,
+    "locus": "f86v4.1,@Cc",
+    "n": 39
+   }
+  },
+  "RF": {
+   "f103r": {
+    "equal": false,
+    "initial": "pchedal",
+    "lcs": 6,
+    "locus": "f103r.1,@P0",
+    "n": 12
+   },
+   "f1r": {
+    "equal": false,
+    "initial": "fachys",
+    "lcs": 9,
+    "locus": "f1r.1,@P0",
+    "n": 10
+   },
+   "f57r": {
+    "equal": false,
+    "initial": "poeeockhey",
+    "lcs": 0,
+    "locus": "f57r.1,@P0",
+    "n": 9
+   },
+   "f57v": {
+    "equal": false,
+    "initial": "dairol",
+    "lcs": 0,
+    "locus": "f57v.1,@L0",
+    "n": 1
+   },
+   "f86v4": {
+    "equal": false,
+    "initial": "opos",
+    "lcs": 8,
+    "locus": "f86v4.1,@Cc",
+    "n": 39
+   }
+  },
+  "VT": {
+   "f103r": {
+    "equal": false,
+    "initial": "pchedal",
+    "lcs": 7,
+    "locus": "f103r.1,@P0",
+    "n": 13
+   },
+   "f1r": {
+    "equal": false,
+    "initial": "fachys",
+    "lcs": 9,
+    "locus": "f1r.1,@P0",
+    "n": 10
+   },
+   "f57r": {
+    "equal": false,
+    "initial": "poeeo",
+    "lcs": 0,
+    "locus": "f57r.1,@P0",
+    "n": 10
+   },
+   "f57v": {
+    "equal": false,
+    "initial": "dairol",
+    "lcs": 0,
+    "locus": "f57v.1,@L0",
+    "n": 1
+   },
+   "f86v4": {
+    "equal": false,
+    "initial": "opor",
+    "lcs": 7,
+    "locus": "f86v4.1,@Cc",
+    "n": 39
+   }
+  },
+  "ZL": {
+   "f103r": {
+    "equal": false,
+    "initial": "pchedal",
+    "lcs": 9,
+    "locus": "f103r.1,@P0",
+    "n": 12
+   },
+   "f1r": {
+    "equal": false,
+    "initial": "fachys",
+    "lcs": 9,
+    "locus": "f1r.1,@P0",
+    "n": 10
+   },
+   "f57r": {
+    "equal": false,
+    "initial": "poeeockhey",
+    "lcs": 0,
+    "locus": "f57r.1,@P0",
+    "n": 9
+   },
+   "f57v": {
+    "equal": false,
+    "initial": "dairal",
+    "lcs": 0,
+    "locus": "f57v.1,@L0",
+    "n": 1
+   },
+   "f86v4": {
+    "equal": false,
+    "initial": "opos",
+    "lcs": 8,
+    "locus": "f86v4.1,@Cc",
+    "n": 37
+   }
+  }
+ },
+ "synonym_hits": [
+  [
+   "f103r",
+   "qotal"
+  ],
+  [
+   "f1r",
+   "y"
+  ],
+  [
+   "f57r",
+   "kee"
+  ]
+ ],
+ "variants": {
+  "join_skip": {
+   "hit": 31517,
+   "matches": {
+    "ach": 2,
+    "fachy": 1
+   },
+   "n": 37003,
+   "stems": 3389,
+   "types": 8974
+  },
+  "join_strip": {
+   "hit": 31570,
+   "matches": {
+    "ach": 2,
+    "fachy": 1
+   },
+   "n": 37068,
+   "stems": 3396,
+   "types": 9003
+  },
+  "split_skip": {
+   "hit": 32387,
+   "matches": {
+    "ach": 2,
+    "fachy": 1
+   },
+   "n": 37680,
+   "stems": 3255,
+   "types": 8790
+  },
+  "split_strip": {
+   "hit": 32439,
+   "matches": {
+    "ach": 2,
+    "fachy": 1
+   },
+   "n": 37740,
+   "stems": 3261,
+   "types": 8813
+  }
+ }
+}

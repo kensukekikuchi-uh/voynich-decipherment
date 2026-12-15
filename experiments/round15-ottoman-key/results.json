@@ -1,0 +1,574 @@
+{
+ "all": {
+  "dict_hit": 32439,
+  "loci": 5385,
+  "n": 37740,
+  "no_entry": 5301,
+  "non_template": 29948,
+  "template": 2491,
+  "types": 3261
+ },
+ "changed": [
+  "CITATION.cff",
+  "README.md",
+  "paper/voynich_executive_summary_ja.pdf",
+  "paper/voynich_executive_summary_ja.tex",
+  "paper/voynich_paper_en.pdf",
+  "paper/voynich_paper_en.tex",
+  "paper/voynich_paper_ja.pdf",
+  "paper/voynich_paper_ja.tex"
+ ],
+ "code03": {
+  "dict_hit": 874,
+  "loci": 109,
+  "n": 1007,
+  "no_entry": 133,
+  "non_template": 809,
+  "template": 65,
+  "types": 237
+ },
+ "counts": {
+  "coupled": {
+   "che_y": 0,
+   "qo_iin": 0
+  },
+  "prefix": {
+   "che": {
+    "edges": 2847,
+    "rule": false,
+    "slots": 0
+   },
+   "da": {
+    "edges": 2234,
+    "rule": true,
+    "slots": 2228
+   },
+   "ot": {
+    "edges": 2445,
+    "rule": true,
+    "slots": 2432
+   },
+   "pche": {
+    "edges": 133,
+    "rule": false,
+    "slots": 0
+   },
+   "qo": {
+    "edges": 5244,
+    "rule": true,
+    "slots": 5188
+   },
+   "she": {
+    "edges": 1876,
+    "rule": false,
+    "slots": 0
+   }
+  },
+  "suffix": {
+   "al": {
+    "edges": 2150,
+    "rule": true,
+    "slots": 1106
+   },
+   "dain": {
+    "edges": 383,
+    "rule": false,
+    "slots": 0
+   },
+   "dy": {
+    "edges": 6646,
+    "rule": true,
+    "slots": 3309
+   },
+   "eey": {
+    "edges": 1914,
+    "rule": false,
+    "slots": 0
+   },
+   "ey": {
+    "edges": 3953,
+    "rule": true,
+    "slots": 3183
+   },
+   "iin": {
+    "edges": 4214,
+    "rule": false,
+    "slots": 0
+   },
+   "y": {
+    "edges": 15187,
+    "rule": true,
+    "slots": 1741
+   }
+  }
+ },
+ "cumulative": {
+  "10": {
+   "frequency_top": 19486,
+   "listed": 14646,
+   "listed_unique": 10,
+   "sum_field": 16068
+  },
+  "25": {
+   "frequency_top": 25399,
+   "listed": 20648,
+   "listed_unique": 25,
+   "sum_field": 24025
+  },
+  "50": {
+   "frequency_top": 28515,
+   "listed": 23718,
+   "listed_unique": 50,
+   "sum_field": 27217
+  },
+  "100": {
+   "frequency_top": 30904,
+   "listed": 28779,
+   "listed_unique": 100,
+   "sum_field": 29771
+  },
+  "200": {
+   "frequency_top": 32651,
+   "listed": 30359,
+   "listed_unique": 200,
+   "sum_field": 31665
+  },
+  "500": {
+   "frequency_top": 34441,
+   "listed": 32439,
+   "listed_unique": 500,
+   "sum_field": 33439
+  }
+ },
+ "current_sha": "e4be0946a8b28bc6bf8bffe662cb1ed11e38f3a8",
+ "examples": {
+  "rows": {
+   "f103r": {
+    "also_at": [],
+    "exact": false,
+    "paper_line_no": 234,
+    "scoring": {
+     "entry": 8,
+     "gloss_component": 0,
+     "same_position": 2,
+     "slot_exact": 0,
+     "specific": 8,
+     "words": 9
+    },
+    "source_locus": [
+     "f103r.1,@P0"
+    ],
+    "source_words": 13,
+    "word_distance": 5
+   },
+   "f1r": {
+    "also_at": [
+     "f1r.1,@P0"
+    ],
+    "exact": true,
+    "paper_line_no": 207,
+    "scoring": {
+     "entry": 7,
+     "gloss_component": 0,
+     "same_position": 10,
+     "slot_exact": 0,
+     "specific": 7,
+     "words": 10
+    },
+    "source_locus": [
+     "f1r.1,@P0"
+    ],
+    "source_words": 10,
+    "word_distance": 0
+   },
+   "f57r": {
+    "also_at": [],
+    "exact": false,
+    "paper_line_no": 215,
+    "scoring": {
+     "entry": 4,
+     "gloss_component": 0,
+     "same_position": 0,
+     "slot_exact": 0,
+     "specific": 4,
+     "words": 4
+    },
+    "source_locus": [
+     "f57r.1,@P0"
+    ],
+    "source_words": 9,
+    "word_distance": 9
+   },
+   "f57v": {
+    "also_at": [],
+    "exact": false,
+    "paper_line_no": 218,
+    "scoring": {
+     "entry": 4,
+     "gloss_component": 0,
+     "same_position": 0,
+     "slot_exact": 0,
+     "specific": 4,
+     "words": 4
+    },
+    "source_locus": [
+     "f57v.1,@L0"
+    ],
+    "source_words": 1,
+    "word_distance": 4
+   },
+   "f86v4": {
+    "also_at": [],
+    "exact": false,
+    "paper_line_no": 226,
+    "scoring": {
+     "entry": 9,
+     "gloss_component": 0,
+     "same_position": 4,
+     "slot_exact": 0,
+     "specific": 7,
+     "words": 10
+    },
+    "source_locus": [
+     "f86v4.1,@Cc"
+    ],
+    "source_words": 41,
+    "word_distance": 31
+   }
+  },
+  "total": {
+   "entry": 32,
+   "same_position": 16,
+   "specific": 30,
+   "words": 37
+  }
+ },
+ "hashes": {
+  ".gitignore": "a998d0c1fa0afc23d357279956c6c86d416c5bd01d174c23724d6b66da6f74af",
+  "CITATION.cff": "e48237c32f86ca6241495b49239ccf8e97fa606aac4a66ab78ee61e5971011c2",
+  "LICENSE": "33f6be78a1685a5bc41b6d2ad94025b231eebb5cce868952595e5332fabf07b7",
+  "README.md": "77eaa432af60e5fca6f7c5f3a1e6398aadaf49139711630cb95f7b6cba7a8e7e",
+  "data/voynich_raw.txt": "4aca4978d7e3c7ddb6401ecc558f35e6f5f84d1eda930b3ec89ee3a6958fa7b6",
+  "lexicon/voynich_grammar_matrix.json": "81cf0d7e4c15527138ac75597d2fa0e15ba3d4e2de36141a8b865108f3df3a68",
+  "lexicon/voynich_ottoman_lexicon_top500.json": "239ff88a76cf117b0cf8abfb1a15ad70be981000bb52f3308bfa8e444c487753",
+  "paper/compile_pdf.py": "f3169165ba7476d45e0fa5b4fbafc4ccb94b82755d89c7d3b9656389916e16bd",
+  "paper/sn-jnl.cls": "f3c2cec03a7341e5edb7fb66c90163debea858e5d7d15ee991858a5461815c8a",
+  "paper/voynich_paper_en.pdf": "a168f0ad6f6ee5b38bdc7a3580670f081e173ae159f851362f55eab9391e0378",
+  "paper/voynich_paper_en.tex": "29d4c7b0fdbc2f0cb44af5c64644bf4f4d1a116feb50b89c5dac6e7822ee5174",
+  "paper/voynich_paper_ja.pdf": "b87c35e2180f1ac804eb20624b96be38498db55a1585c2de161b1b38bbe23465",
+  "paper/voynich_paper_ja.tex": "fc4c7fd8b8cc6bb7821eec3a1049232dad76d8b44d3950239ac5898805f2cc50",
+  "results/tda_topology/voynich_tda_analysis_results.json": "a40e9a72c67ce26cd404f914c8f1847eb1a4c852386a380975eaf0b5a8c557ab",
+  "results/voynich_full_sequence.csv": "c289eb212745bd18416f3bb0d1d4c511ac4f0dea6eca52180b6c2a241761f462",
+  "scripts/01_morphological_parsing.py": "5ab82feeeaf41128637e7d4e6185da5688543f035d183e80fe05bb45914665bd",
+  "scripts/02_quantitative_benchmarks.py": "33a100a0cee8cf6c3a9a8c0301def5b894512c85e8e897eb78a983a26326e969",
+  "scripts/03_generate_leipzig_gloss.py": "50159cdc508c55a3fb95dd718ffd36c63ff9c6df07a1145dc01a7560f113c878",
+  "scripts/04_networkx_topology_analysis.py": "9320976e6abfa15bed8c64d19de475846ae709491a6488a2819554f175343446"
+ },
+ "initial_sha": "9b52d8918c4d97873e1e18ed4d44b77db2832542",
+ "lexicon": {
+  "by_template": {
+   "specialized": 284,
+   "specific": 48
+  },
+  "different_counts": 476,
+  "n_absent": 100,
+  "n_entries": 500,
+  "n_keys": 500,
+  "n_not_top500": 208,
+  "n_template": 332
+ },
+ "literal_void_uses": {
+  "prefix": 6254,
+  "suffix": 5892
+ },
+ "nonmatching_csv": 0,
+ "parsed_rows": 37740,
+ "prefix_slots_key": false,
+ "rotated_meanings": {
+  "changed_keys": 500,
+  "hits": 32439,
+  "token_meanings_changed": 32439
+ },
+ "sample": {
+  "absent": [],
+  "by_name": {
+   "f100r": {
+    "dict_hit": 82,
+    "loci": 27,
+    "n": 108,
+    "no_entry": 26,
+    "non_template": 77,
+    "template": 5,
+    "types": 65
+   },
+   "f103r": {
+    "dict_hit": 476,
+    "loci": 54,
+    "n": 531,
+    "no_entry": 55,
+    "non_template": 449,
+    "template": 27,
+    "types": 126
+   },
+   "f107r": {
+    "dict_hit": 436,
+    "loci": 51,
+    "n": 499,
+    "no_entry": 63,
+    "non_template": 392,
+    "template": 44,
+    "types": 131
+   },
+   "f111r": {
+    "dict_hit": 541,
+    "loci": 54,
+    "n": 616,
+    "no_entry": 75,
+    "non_template": 505,
+    "template": 36,
+    "types": 144
+   },
+   "f1r": {
+    "dict_hit": 172,
+    "loci": 31,
+    "n": 213,
+    "no_entry": 41,
+    "non_template": 164,
+    "template": 8,
+    "types": 84
+   },
+   "f26r": {
+    "dict_hit": 48,
+    "loci": 10,
+    "n": 66,
+    "no_entry": 18,
+    "non_template": 44,
+    "template": 4,
+    "types": 37
+   },
+   "f2r": {
+    "dict_hit": 55,
+    "loci": 15,
+    "n": 80,
+    "no_entry": 25,
+    "non_template": 54,
+    "template": 1,
+    "types": 48
+   },
+   "f57r": {
+    "dict_hit": 62,
+    "loci": 11,
+    "n": 83,
+    "no_entry": 21,
+    "non_template": 52,
+    "template": 10,
+    "types": 57
+   },
+   "f57v": {
+    "dict_hit": 164,
+    "loci": 13,
+    "n": 180,
+    "no_entry": 16,
+    "non_template": 144,
+    "template": 20,
+    "types": 56
+   },
+   "f70v1": {
+    "dict_hit": 61,
+    "loci": 17,
+    "n": 82,
+    "no_entry": 21,
+    "non_template": 56,
+    "template": 5,
+    "types": 53
+   },
+   "f73r": {
+    "dict_hit": 69,
+    "loci": 33,
+    "n": 91,
+    "no_entry": 22,
+    "non_template": 59,
+    "template": 10,
+    "types": 51
+   },
+   "f75r": {
+    "dict_hit": 331,
+    "loci": 53,
+    "n": 381,
+    "no_entry": 50,
+    "non_template": 325,
+    "template": 6,
+    "types": 89
+   },
+   "f78r": {
+    "dict_hit": 275,
+    "loci": 47,
+    "n": 296,
+    "no_entry": 21,
+    "non_template": 264,
+    "template": 11,
+    "types": 62
+   },
+   "f82r": {
+    "dict_hit": 252,
+    "loci": 45,
+    "n": 284,
+    "no_entry": 32,
+    "non_template": 224,
+    "template": 28,
+    "types": 86
+   },
+   "f86v3": {
+    "dict_hit": 246,
+    "loci": 36,
+    "n": 278,
+    "no_entry": 32,
+    "non_template": 224,
+    "template": 22,
+    "types": 86
+   },
+   "f86v4": {
+    "dict_hit": 163,
+    "loci": 9,
+    "n": 194,
+    "no_entry": 31,
+    "non_template": 150,
+    "template": 13,
+    "types": 74
+   },
+   "f86v5": {
+    "dict_hit": 359,
+    "loci": 39,
+    "n": 390,
+    "no_entry": 31,
+    "non_template": 339,
+    "template": 20,
+    "types": 86
+   },
+   "f86v6": {
+    "dict_hit": 433,
+    "loci": 45,
+    "n": 493,
+    "no_entry": 60,
+    "non_template": 387,
+    "template": 46,
+    "types": 129
+   },
+   "f88r": {
+    "dict_hit": 136,
+    "loci": 31,
+    "n": 149,
+    "no_entry": 13,
+    "non_template": 129,
+    "template": 7,
+    "types": 52
+   },
+   "f99r": {
+    "dict_hit": 173,
+    "loci": 52,
+    "n": 195,
+    "no_entry": 22,
+    "non_template": 164,
+    "template": 9,
+    "types": 76
+   },
+   "f9v": {
+    "dict_hit": 57,
+    "loci": 12,
+    "n": 71,
+    "no_entry": 14,
+    "non_template": 51,
+    "template": 6,
+    "types": 41
+   }
+  },
+  "by_row": [
+   {
+    "dict_hit": 332,
+    "loci": 68,
+    "n": 430,
+    "no_entry": 98,
+    "non_template": 313,
+    "template": 19,
+    "types": 159
+   },
+   {
+    "dict_hit": 356,
+    "loci": 74,
+    "n": 436,
+    "no_entry": 80,
+    "non_template": 311,
+    "template": 45,
+    "types": 156
+   },
+   {
+    "dict_hit": 858,
+    "loci": 145,
+    "n": 961,
+    "no_entry": 103,
+    "non_template": 813,
+    "template": 45,
+    "types": 174
+   },
+   {
+    "dict_hit": 1201,
+    "loci": 129,
+    "n": 1355,
+    "no_entry": 154,
+    "non_template": 1100,
+    "template": 101,
+    "types": 247
+   },
+   {
+    "dict_hit": 391,
+    "loci": 110,
+    "n": 452,
+    "no_entry": 61,
+    "non_template": 370,
+    "template": 21,
+    "types": 139
+   },
+   {
+    "dict_hit": 1453,
+    "loci": 159,
+    "n": 1646,
+    "no_entry": 193,
+    "non_template": 1346,
+    "template": 107,
+    "types": 279
+   }
+  ],
+  "exclude_all_rows_train": {
+   "hit": 4794,
+   "never_in_train": 325,
+   "overlap_with_pub": 288,
+   "test": 5280,
+   "train": 32460,
+   "train_types": 2949
+  },
+  "n_names": 21,
+  "total": {
+   "dict_hit": 4591,
+   "loci": 685,
+   "n": 5280,
+   "no_entry": 689,
+   "non_template": 4253,
+   "template": 338,
+   "types": 750
+  }
+ },
+ "source_header": "#=IVTFF Eva- 2.0 D 9",
+ "stems": {
+  "H": 6.815120548684495,
+  "IC": 0.03636458613257463,
+  "n": 37740,
+  "types": 3261
+ },
+ "suffix_slots_key": false,
+ "words": {
+  "H": 10.573454101829737,
+  "IC": 0.0030224876063866158,
+  "n": 37740,
+  "types": 8813
+ }
+}

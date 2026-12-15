@@ -1,0 +1,275 @@
+{
+ "source": {
+  "data/voynich_raw.txt": "4aca4978d7e3c7ddb6401ecc558f35e6f5f84d1eda930b3ec89ee3a6958fa7b6",
+  "lexicon/voynich_grammar_matrix.json": "81cf0d7e4c15527138ac75597d2fa0e15ba3d4e2de36141a8b865108f3df3a68",
+  "lexicon/voynich_ottoman_lexicon_top500.json": "239ff88a76cf117b0cf8abfb1a15ad70be981000bb52f3308bfa8e444c487753",
+  "scripts/01_morphological_parsing.py": "5ab82feeeaf41128637e7d4e6185da5688543f035d183e80fe05bb45914665bd",
+  "scripts/03_generate_leipzig_gloss.py": "50159cdc508c55a3fb95dd718ffd36c63ff9c6df07a1145dc01a7560f113c878"
+ },
+ "matrix_keys": [
+  "meta",
+  "single_char_roots_profile",
+  "prefix_grammar_matrix",
+  "suffix_grammar_matrix"
+ ],
+ "n_lex": 500,
+ "first": {
+  "row": [
+   "f1r",
+   "f1r.1,@P0",
+   "fachys",
+   "[NONE]",
+   "fachy",
+   "s"
+  ],
+  "root_frequency": 1,
+  "morph": "[NONE]-fachy-s",
+  "gloss": "[[NONE]+[UNKNOWN / Hapax: fachy]+s]",
+  "literal": "【[UNKNOWN / Hapax: fachy]】"
+ },
+ "all": {
+  "n": 37740,
+  "lookup": 32439,
+  "miss": 5301,
+  "lookup_pct": 85.953895,
+  "lines": 5385,
+  "root_types": 3261,
+  "miss_types": 2861,
+  "miss_tokens_nonhapax_in_full": 3022,
+  "prefix_bracketed_NONE": 6254,
+  "suffix_bracketed_NONE": 5892,
+  "either_bracketed_NONE": 10898,
+  "most_frequent_missing": [
+   [
+    "dai",
+    198
+   ],
+   [
+    "rai",
+    114
+   ],
+   [
+    "odai",
+    86
+   ],
+   [
+    "eck",
+    79
+   ],
+   [
+    "edai",
+    71
+   ],
+   [
+    "lkai",
+    55
+   ]
+  ]
+ },
+ "four": {
+  "n": 1007,
+  "lookup": 874,
+  "miss": 133,
+  "lookup_pct": 86.792453,
+  "lines": 109,
+  "root_types": 237,
+  "miss_types": 118,
+  "miss_tokens_nonhapax_in_full": 72,
+  "prefix_bracketed_NONE": 263,
+  "suffix_bracketed_NONE": 227,
+  "either_bracketed_NONE": 353,
+  "most_frequent_missing": [
+   [
+    "dai",
+    4
+   ],
+   [
+    "eck",
+    4
+   ],
+   [
+    "rai",
+    2
+   ],
+   [
+    "cthai",
+    2
+   ],
+   [
+    "cpho",
+    2
+   ],
+   [
+    "odai",
+    2
+   ]
+  ]
+ },
+ "by_folio": {
+  "f103r": {
+   "n": 531,
+   "lookup": 476,
+   "miss": 55,
+   "lookup_pct": 89.642185,
+   "lines": 54,
+   "root_types": 126,
+   "miss_types": 49,
+   "miss_tokens_nonhapax_in_full": 32,
+   "prefix_bracketed_NONE": 74,
+   "suffix_bracketed_NONE": 52,
+   "either_bracketed_NONE": 113,
+   "most_frequent_missing": [
+    [
+     "eck",
+     4
+    ],
+    [
+     "pched",
+     2
+    ],
+    [
+     "lkai",
+     2
+    ],
+    [
+     "eols",
+     2
+    ],
+    [
+     "echypc",
+     1
+    ],
+    [
+     "cphh",
+     1
+    ]
+   ]
+  },
+  "f1r": {
+   "n": 213,
+   "lookup": 172,
+   "miss": 41,
+   "lookup_pct": 80.751174,
+   "lines": 31,
+   "root_types": 84,
+   "miss_types": 38,
+   "miss_tokens_nonhapax_in_full": 22,
+   "prefix_bracketed_NONE": 53,
+   "suffix_bracketed_NONE": 43,
+   "either_bracketed_NONE": 84,
+   "most_frequent_missing": [
+    [
+     "cthai",
+     2
+    ],
+    [
+     "cpho",
+     2
+    ],
+    [
+     "odai",
+     2
+    ],
+    [
+     "fachy",
+     1
+    ],
+    [
+     "atai",
+     1
+    ],
+    [
+     "ctose",
+     1
+    ]
+   ]
+  },
+  "f57r": {
+   "n": 83,
+   "lookup": 62,
+   "miss": 21,
+   "lookup_pct": 74.698795,
+   "lines": 11,
+   "root_types": 57,
+   "miss_types": 20,
+   "miss_tokens_nonhapax_in_full": 10,
+   "prefix_bracketed_NONE": 14,
+   "suffix_bracketed_NONE": 12,
+   "either_bracketed_NONE": 24,
+   "most_frequent_missing": [
+    [
+     "dai",
+     2
+    ],
+    [
+     "eeockh",
+     1
+    ],
+    [
+     "eop",
+     1
+    ],
+    [
+     "eep",
+     1
+    ],
+    [
+     "qyteeo",
+     1
+    ],
+    [
+     "eoo",
+     1
+    ]
+   ]
+  },
+  "f57v": {
+   "n": 180,
+   "lookup": 164,
+   "miss": 16,
+   "lookup_pct": 91.111111,
+   "lines": 13,
+   "root_types": 56,
+   "miss_types": 16,
+   "miss_tokens_nonhapax_in_full": 8,
+   "prefix_bracketed_NONE": 122,
+   "suffix_bracketed_NONE": 120,
+   "either_bracketed_NONE": 132,
+   "most_frequent_missing": [
+    [
+     "efchee",
+     1
+    ],
+    [
+     "efo",
+     1
+    ],
+    [
+     "rked",
+     1
+    ],
+    [
+     "pchc",
+     1
+    ],
+    [
+     "pai",
+     1
+    ],
+    [
+     "yda",
+     1
+    ]
+   ]
+  }
+ },
+ "lexicon_unseen_roots": 100,
+ "literal_prefixes_outside_inventory": [
+  "che",
+  "pche",
+  "she"
+ ],
+ "literal_suffixes_outside_inventory": [
+  "dain"
+ ]
+}
