@@ -1,0 +1,415 @@
+{
+ "fixed_from_any_type_list": [
+  1,
+  {
+   "cheok": [
+    0,
+    2,
+    0
+   ],
+   "cheokam": [
+    0,
+    2,
+    0
+   ],
+   "cheokchy": [
+    0,
+    1,
+    0
+   ],
+   "cheoky": [
+    0,
+    9,
+    0
+   ],
+   "cheooky": [
+    0,
+    1,
+    0
+   ],
+   "chok": [
+    5,
+    5,
+    0
+   ],
+   "chokam": [
+    0,
+    4,
+    0
+   ],
+   "chokcho": [
+    0,
+    2,
+    0
+   ],
+   "chokchy": [
+    14,
+    14,
+    0
+   ],
+   "choko": [
+    0,
+    2,
+    0
+   ],
+   "choky": [
+    38,
+    39,
+    1
+   ]
+  }
+ ],
+ "fixed_meets_topic_and_folio": false,
+ "free_lookup_reduction": {
+  "BALNEO": {
+   "cheoky": 2
+  },
+  "all": {
+   "cheok": 2,
+   "cheokam": 2,
+   "cheokchy": 1,
+   "cheoky": 9,
+   "cheooky": 1,
+   "chok": 5,
+   "chokam": 4,
+   "chokcho": 2,
+   "chokchy": 14,
+   "choko": 2,
+   "choky": 39
+  },
+  "f29r": {
+   "choky": 1
+  },
+  "f49v": {
+   "chokam": 1,
+   "chokchy": 2,
+   "choky": 2
+  },
+  "f88v": {
+   "cheokam": 1,
+   "choky": 1
+  }
+ },
+ "main": {
+  "fixed_minimum_changes_preserve_57": {
+   "additions": 1,
+   "drops": 1,
+   "ways": 104
+  },
+  "no_B": {
+   "eligible_at_n": 10,
+   "free_row_subsets": 59459013947096945055,
+   "min_exceptions": 0,
+   "minimum_with_topic_and_folio_only": 53,
+   "must_include": [
+    "ASTRO",
+    "COSMO",
+    "HERBAL",
+    "PHARMA",
+    "RECIPE"
+   ],
+   "n": 57,
+   "qualified_by_size": {
+    "53": 1,
+    "54": 2,
+    "55": 5,
+    "56": 8,
+    "57": 10,
+    "58": 13,
+    "59": 12,
+    "60": 13,
+    "61": 13,
+    "62": 13,
+    "63": 15,
+    "64": 15,
+    "65": 16,
+    "66": 15,
+    "67": 15,
+    "68": 13,
+    "69": 13,
+    "70": 13,
+    "71": 12,
+    "72": 13,
+    "73": 10,
+    "74": 8,
+    "75": 5,
+    "76": 2,
+    "77": 1
+   },
+   "require_f88v_x2": false,
+   "type_subsets": 2048
+  },
+  "no_topic_count": {
+   "eligible_at_n": 10,
+   "free_row_subsets": 59489306720756667000,
+   "min_exceptions": 0,
+   "minimum_with_topic_and_folio_only": 53,
+   "must_include": [],
+   "n": 57,
+   "qualified_by_size": {
+    "53": 1,
+    "54": 2,
+    "55": 5,
+    "56": 8,
+    "57": 10,
+    "58": 13,
+    "59": 12,
+    "60": 13,
+    "61": 13,
+    "62": 13,
+    "63": 15,
+    "64": 15,
+    "65": 16,
+    "66": 15,
+    "67": 15,
+    "68": 13,
+    "69": 13,
+    "70": 13,
+    "71": 12,
+    "72": 13,
+    "73": 10,
+    "74": 8,
+    "75": 5,
+    "76": 2,
+    "77": 1
+   },
+   "require_f88v_x2": false,
+   "type_subsets": 2048
+  },
+  "sensitivity_plant": {
+   "eligible_at_n": 0,
+   "free_row_subsets": 1560952639747088895840,
+   "minimum_with_topic_and_folio_only": null,
+   "must_include": [
+    "ASTRO",
+    "BALNEO",
+    "COSMO",
+    "HERBAL",
+    "PHARMA",
+    "RECIPE"
+   ],
+   "n": 57,
+   "qualified_by_size": {},
+   "require_f88v_x2": false,
+   "type_subsets": 2048
+  },
+  "strict": {
+   "eligible_at_n": 0,
+   "free_row_subsets": 54037052585662786600,
+   "min_exceptions": 1,
+   "minimum_with_topic_and_folio_only": 62,
+   "must_include": [
+    "ASTRO",
+    "BALNEO",
+    "COSMO",
+    "HERBAL",
+    "PHARMA",
+    "RECIPE"
+   ],
+   "n": 57,
+   "one_exception_distinct_selections": 36,
+   "one_exception_type_flip_pairs": 36,
+   "one_exception_which_ids": {
+    "8055": 10,
+    "8095": 10,
+    "17734": 8,
+    "18786": 8
+   },
+   "qualified_by_size": {
+    "62": 1,
+    "63": 2,
+    "64": 5,
+    "65": 8,
+    "66": 10,
+    "67": 13,
+    "68": 12,
+    "69": 13,
+    "70": 13,
+    "71": 12,
+    "72": 13,
+    "73": 10,
+    "74": 8,
+    "75": 5,
+    "76": 2,
+    "77": 1
+   },
+   "require_f88v_x2": false,
+   "type_subsets": 2048
+  }
+ },
+ "main_plus_f88v": {
+  "fixed_minimum_changes_preserve_57": {
+   "additions": 2,
+   "drops": 2,
+   "ways": 2550
+  },
+  "no_B": {
+   "eligible_at_n": 4,
+   "free_row_subsets": 28409093269723847655,
+   "min_exceptions": 0,
+   "minimum_with_topic_and_folio_only": 55,
+   "must_include": [
+    "ASTRO",
+    "COSMO",
+    "HERBAL",
+    "PHARMA",
+    "RECIPE"
+   ],
+   "n": 57,
+   "qualified_by_size": {
+    "55": 1,
+    "56": 2,
+    "57": 4,
+    "58": 6,
+    "59": 6,
+    "60": 7,
+    "61": 6,
+    "62": 6,
+    "63": 7,
+    "64": 7,
+    "65": 8,
+    "66": 8,
+    "67": 8,
+    "68": 7,
+    "69": 7,
+    "70": 6,
+    "71": 6,
+    "72": 7,
+    "73": 6,
+    "74": 6,
+    "75": 4,
+    "76": 2,
+    "77": 1
+   },
+   "require_f88v_x2": true,
+   "type_subsets": 2048
+  },
+  "no_topic_count": {
+   "eligible_at_n": 4,
+   "free_row_subsets": 28426241697918320880,
+   "min_exceptions": 0,
+   "minimum_with_topic_and_folio_only": 55,
+   "must_include": [],
+   "n": 57,
+   "qualified_by_size": {
+    "55": 1,
+    "56": 2,
+    "57": 4,
+    "58": 6,
+    "59": 6,
+    "60": 7,
+    "61": 6,
+    "62": 6,
+    "63": 7,
+    "64": 7,
+    "65": 8,
+    "66": 8,
+    "67": 8,
+    "68": 7,
+    "69": 7,
+    "70": 6,
+    "71": 6,
+    "72": 7,
+    "73": 6,
+    "74": 6,
+    "75": 4,
+    "76": 2,
+    "77": 1
+   },
+   "require_f88v_x2": true,
+   "type_subsets": 2048
+  },
+  "sensitivity_plant": {
+   "eligible_at_n": 0,
+   "free_row_subsets": 702891195539341341765,
+   "minimum_with_topic_and_folio_only": null,
+   "must_include": [
+    "ASTRO",
+    "BALNEO",
+    "COSMO",
+    "HERBAL",
+    "PHARMA",
+    "RECIPE"
+   ],
+   "n": 57,
+   "qualified_by_size": {},
+   "require_f88v_x2": true,
+   "type_subsets": 2048
+  },
+  "strict": {
+   "eligible_at_n": 0,
+   "free_row_subsets": 25673522353315614375,
+   "min_exceptions": 1,
+   "minimum_with_topic_and_folio_only": 64,
+   "must_include": [
+    "ASTRO",
+    "BALNEO",
+    "COSMO",
+    "HERBAL",
+    "PHARMA",
+    "RECIPE"
+   ],
+   "n": 57,
+   "one_exception_distinct_selections": 12,
+   "one_exception_type_flip_pairs": 12,
+   "one_exception_which_ids": {
+    "8055": 4,
+    "8095": 4,
+    "17734": 2,
+    "18786": 2
+   },
+   "qualified_by_size": {
+    "64": 1,
+    "65": 2,
+    "66": 4,
+    "67": 6,
+    "68": 6,
+    "69": 7,
+    "70": 6,
+    "71": 6,
+    "72": 7,
+    "73": 6,
+    "74": 6,
+    "75": 4,
+    "76": 2,
+    "77": 1
+   },
+   "require_f88v_x2": true,
+   "type_subsets": 2048
+  }
+ },
+ "n_fixed": 57,
+ "positive_selector": {
+  "eligible_at_n": 1,
+  "free_row_subsets": 25153979210336235,
+  "min_exceptions": 0,
+  "minimum_with_topic_and_folio_only": 64,
+  "must_include": [
+   "ASTRO",
+   "BALNEO",
+   "COSMO",
+   "HERBAL",
+   "PHARMA",
+   "RECIPE"
+  ],
+  "n": 64,
+  "qualified_by_size": {
+   "64": 1,
+   "65": 2,
+   "66": 4,
+   "67": 6,
+   "68": 6,
+   "69": 7,
+   "70": 6,
+   "71": 6,
+   "72": 7,
+   "73": 6,
+   "74": 6,
+   "75": 4,
+   "76": 2,
+   "77": 1
+  },
+  "require_f88v_x2": true,
+  "type_subsets": 2048
+ }
+}
