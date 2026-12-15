@@ -1,0 +1,20 @@
+jac_nap {'count': 6, 'wins': [584, 586, 595, 597, 598, 599], 'shares': 7.5, 'target_closer': {593: True, 594: True}, 'passed': True, 'permutation': {'rank_sum': 21.5, 'expected': 78.0, 'lt_eq': 112, 'all': 479001600, 'p': 2.338196782641227e-07}}
+nap_jac {'count': 4, 'wins': [584, 595, 597, 599], 'shares': 5.833333333333333, 'target_closer': {593: True, 594: True}, 'passed': False, 'permutation': {'rank_sum': 26.0, 'expected': 78.0, 'lt_eq': 244, 'all': 479001600, 'p': 5.093928705039817e-07}}
+jac {'d': {'f33r': 4, 'f33v': 4.5, 'f34r': 5, 'f34v': 3.0, 'f35r': None, 'f35v': 4, 'f36r': 4.5, 'f36v': 3.5, 'f37r': 4, 'f37v': 4.5, 'f38r': 3.5, 'f38v': 3.0, 'f39r': 5, 'f39v': 5, 'f40r': 5, 'f40v': None}, 'f37v': {'known': 14, 'dist': 4.5, 'better': 7, 'tied_inc': 3, 'rank': 9.0, 'first': False, 'share': 0}, 'inverse': False, 'passed': False} []
+nap {'d': {'f33r': 4, 'f33v': 4.5, 'f34r': 5, 'f34v': 3.0, 'f35r': None, 'f35v': 4, 'f36r': 4.5, 'f36v': 3.5, 'f37r': 4, 'f37v': 4.5, 'f38r': 3.5, 'f38v': 3.0, 'f39r': 5, 'f39v': 5, 'f40r': 5, 'f40v': None}, 'f37v': {'known': 14, 'dist': 4.5, 'better': 7, 'tied_inc': 3, 'rank': 9.0, 'first': False, 'share': 0}, 'inverse': False, 'passed': False} []
+all False
+a0ca79a7fa47cd7b34cdc27fd5faca738c8a1251f305aa858440ded01e41c428
+Greek.py: OK
+PLAN.md: OK
+README.md: OK
+V.txt: OK
+X.txt: OK
+historical.json: OK
+plan.lock: OK
+readers.lock: OK
+recordsV.json: OK
+recordsX.json: OK
+report.json: OK
+rubric.txt: OK
+score.py: OK
+sheets.py: OK

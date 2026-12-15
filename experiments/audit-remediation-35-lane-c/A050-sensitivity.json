@@ -1,0 +1,206 @@
+{
+ "n_masks": 93,
+ "comparable_masks": 58,
+ "by_size": {
+  "5": 21,
+  "6": 28,
+  "7": 8,
+  "8": 1
+ },
+ "both_control_at_least_six": 0,
+ "best_worse_direction_control": 5,
+ "single_first": 0,
+ "joint_first_masks": [
+  {
+   "features": [
+    1,
+    2,
+    3,
+    6,
+    8
+   ],
+   "cross": [
+    1,
+    1
+   ],
+   "ranks": [
+    {
+     "rank_first_in_tie": 1,
+     "rank_last_in_tie": 5,
+     "total_comparable": 10,
+     "distance": 2.0,
+     "ties": [
+      "f33r",
+      "f36v",
+      "f37r",
+      "f37v",
+      "f39v"
+     ]
+    },
+    {
+     "rank_first_in_tie": 1,
+     "rank_last_in_tie": 5,
+     "total_comparable": 10,
+     "distance": 2.0,
+     "ties": [
+      "f33r",
+      "f36v",
+      "f37r",
+      "f37v",
+      "f39v"
+     ]
+    }
+   ]
+  },
+  {
+   "features": [
+    1,
+    3,
+    6,
+    7,
+    8
+   ],
+   "cross": [
+    4,
+    1
+   ],
+   "ranks": [
+    {
+     "rank_first_in_tie": 1,
+     "rank_last_in_tie": 5,
+     "total_comparable": 9,
+     "distance": 2.0,
+     "ties": [
+      "f33r",
+      "f36v",
+      "f37r",
+      "f37v",
+      "f39v"
+     ]
+    },
+    {
+     "rank_first_in_tie": 1,
+     "rank_last_in_tie": 5,
+     "total_comparable": 9,
+     "distance": 2.0,
+     "ties": [
+      "f33r",
+      "f36v",
+      "f37r",
+      "f37v",
+      "f39v"
+     ]
+    }
+   ]
+  },
+  {
+   "features": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    8
+   ],
+   "cross": [
+    2,
+    2
+   ],
+   "ranks": [
+    {
+     "rank_first_in_tie": 1,
+     "rank_last_in_tie": 3,
+     "total_comparable": 11,
+     "distance": 2.5,
+     "ties": [
+      "f33v",
+      "f36v",
+      "f37v"
+     ]
+    },
+    {
+     "rank_first_in_tie": 1,
+     "rank_last_in_tie": 3,
+     "total_comparable": 11,
+     "distance": 2.5,
+     "ties": [
+      "f33v",
+      "f36v",
+      "f37v"
+     ]
+    }
+   ]
+  },
+  {
+   "features": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "cross": [
+    4,
+    2
+   ],
+   "ranks": [
+    {
+     "rank_first_in_tie": 1,
+     "rank_last_in_tie": 4,
+     "total_comparable": 12,
+     "distance": 2.5,
+     "ties": [
+      "f33v",
+      "f36v",
+      "f37v",
+      "f38v"
+     ]
+    },
+    {
+     "rank_first_in_tie": 1,
+     "rank_last_in_tie": 4,
+     "total_comparable": 12,
+     "distance": 2.5,
+     "ties": [
+      "f33v",
+      "f36v",
+      "f37v",
+      "f38v"
+     ]
+    }
+   ]
+  }
+ ],
+ "full": {
+  "cross": [
+   6,
+   4
+  ],
+  "ranks": [
+   {
+    "rank_first_in_tie": 8,
+    "rank_last_in_tie": 10,
+    "total_comparable": 14,
+    "distance": 4.5,
+    "ties": [
+     "f33v",
+     "f36r",
+     "f37v"
+    ]
+   },
+   {
+    "rank_first_in_tie": 8,
+    "rank_last_in_tie": 10,
+    "total_comparable": 14,
+    "distance": 4.5,
+    "ties": [
+     "f33v",
+     "f36r",
+     "f37v"
+    ]
+   }
+  ]
+ },
+ "scope": "Post-hoc; same fixed ordinal ratings. Neither controls nor features are independent replications."
+}
