@@ -1,0 +1,537 @@
+{
+  "counts": {
+    "IT2a-n.txt": {
+      "f70v1": 15,
+      "f71r": 15,
+      "f71v": 15,
+      "f72r1": 15,
+      "f72r3": 30,
+      "f72v3": 30
+    },
+    "ZL3b-n.txt": {
+      "f70v1": 15,
+      "f71r": 15,
+      "f71v": 15,
+      "f72r1": 15,
+      "f72r3": 30,
+      "f72v3": 30
+    }
+  },
+  "earlier_comparator_manifest": "ae6f98a1718a1394c4615c2ed4e7609fc84f9c9721f5c217bf10b8fed92fef89",
+  "files": 16,
+  "geometry": {
+    "earlier_visual_opportunities": {
+      "f70v1": [
+        10,
+        5
+      ],
+      "f71r": [
+        10,
+        5
+      ],
+      "f71v": [
+        10,
+        5
+      ],
+      "f72r1": [
+        10,
+        5
+      ]
+    },
+    "secondary_leo_pointed_to_same_low_confidence_drawing_count": 4,
+    "secondary_off_image_in_geometry_index": [
+      "f72r3.13",
+      "f72r3.25",
+      "f72r3.32"
+    ],
+    "secondary_scope": "catalogue and two physical panels; not blind re-identification of all label-to-figure placements",
+    "secondary_suspect_leo_boxes": {
+      "f72v3.17": [
+        3276,
+        1469,
+        3329,
+        1590
+      ],
+      "f72v3.19": [
+        1917,
+        1556,
+        2017,
+        1807
+      ],
+      "f72v3.32": [
+        1946,
+        1699,
+        1967,
+        1722
+      ],
+      "f72v3.9": [
+        1229,
+        1883,
+        1306,
+        2039
+      ]
+    }
+  },
+  "independent_controls": {
+    "historical_order_invariant": [
+      30,
+      30
+    ],
+    "repeat_same_mark": [
+      1,
+      30
+    ],
+    "synthetic_badge_attached": [
+      0,
+      0
+    ],
+    "synthetic_badge_known_normalization": [
+      30,
+      30
+    ],
+    "synthetic_badge_separate": [
+      30,
+      30
+    ],
+    "synthetic_sign_specific_alphabet": [
+      0,
+      0
+    ],
+    "synthetic_sign_specific_known_inverse": [
+      30,
+      30
+    ]
+  },
+  "independent_scores": {
+    "IT2a-n.txt": {
+      "join": {
+        "Aries/Taurus": {
+          "known_distinct": 2,
+          "no_token_type_cap_upper": 2,
+          "one_witness": [
+            [
+              "f70v1.2",
+              "am",
+              "f71v.10"
+            ],
+            [
+              "f70v1.16",
+              "ar",
+              "f71v.9"
+            ]
+          ],
+          "shared_token_types": 2,
+          "standalone_upper": 2,
+          "unknown_a": [],
+          "unknown_b": [],
+          "whole_known_distinct": 0,
+          "whole_multiplicity_exact_choices": 0
+        },
+        "Cancer/Leo": {
+          "known_distinct": 2,
+          "no_token_type_cap_upper": 10,
+          "one_witness": [
+            [
+              "f72r3.9",
+              "daiin",
+              "f72v3.13"
+            ],
+            [
+              "f72r3.4",
+              "aiin",
+              "f72v3.28"
+            ]
+          ],
+          "shared_token_types": 3,
+          "standalone_upper": 10,
+          "unknown_a": [
+            "f72r3.13",
+            "f72r3.25",
+            "f72r3.32"
+          ],
+          "unknown_b": [
+            "f72v3.17",
+            "f72v3.19",
+            "f72v3.32",
+            "f72v3.8",
+            "f72v3.9"
+          ],
+          "whole_known_distinct": 0,
+          "whole_multiplicity_exact_choices": 0
+        }
+      },
+      "mixed": {
+        "Aries/Taurus": {
+          "known_distinct": 2,
+          "no_token_type_cap_upper": 2,
+          "one_witness": [
+            [
+              "f70v1.2",
+              "am",
+              "f71v.10"
+            ],
+            [
+              "f70v1.16",
+              "ar",
+              "f71v.9"
+            ]
+          ],
+          "shared_token_types": 2,
+          "standalone_upper": 2,
+          "unknown_a": [],
+          "unknown_b": [],
+          "whole_known_distinct": 0,
+          "whole_multiplicity_exact_choices": 0
+        },
+        "Cancer/Leo": {
+          "known_distinct": 2,
+          "no_token_type_cap_upper": 10,
+          "one_witness": [
+            [
+              "f72r3.9",
+              "daiin",
+              "f72v3.13"
+            ],
+            [
+              "f72r3.4",
+              "aiin",
+              "f72v3.28"
+            ]
+          ],
+          "shared_token_types": 3,
+          "standalone_upper": 10,
+          "unknown_a": [
+            "f72r3.13",
+            "f72r3.25",
+            "f72r3.32"
+          ],
+          "unknown_b": [
+            "f72v3.17",
+            "f72v3.19",
+            "f72v3.32",
+            "f72v3.8",
+            "f72v3.9"
+          ],
+          "whole_known_distinct": 0,
+          "whole_multiplicity_exact_choices": 0
+        }
+      },
+      "split": {
+        "Aries/Taurus": {
+          "known_distinct": 2,
+          "no_token_type_cap_upper": 2,
+          "one_witness": [
+            [
+              "f70v1.2",
+              "am",
+              "f71v.10"
+            ],
+            [
+              "f70v1.16",
+              "ar",
+              "f71v.9"
+            ]
+          ],
+          "shared_token_types": 2,
+          "standalone_upper": 2,
+          "unknown_a": [],
+          "unknown_b": [],
+          "whole_known_distinct": 0,
+          "whole_multiplicity_exact_choices": 0
+        },
+        "Cancer/Leo": {
+          "known_distinct": 2,
+          "no_token_type_cap_upper": 10,
+          "one_witness": [
+            [
+              "f72r3.9",
+              "daiin",
+              "f72v3.13"
+            ],
+            [
+              "f72r3.4",
+              "aiin",
+              "f72v3.28"
+            ]
+          ],
+          "shared_token_types": 3,
+          "standalone_upper": 10,
+          "unknown_a": [
+            "f72r3.13",
+            "f72r3.25",
+            "f72r3.32"
+          ],
+          "unknown_b": [
+            "f72v3.17",
+            "f72v3.19",
+            "f72v3.32",
+            "f72v3.8",
+            "f72v3.9"
+          ],
+          "whole_known_distinct": 0,
+          "whole_multiplicity_exact_choices": 0
+        }
+      }
+    },
+    "ZL3b-n.txt": {
+      "join": {
+        "Aries/Taurus": {
+          "known_distinct": 3,
+          "no_token_type_cap_upper": 5,
+          "one_witness": [
+            [
+              "f70v1.2",
+              "am",
+              "f71v.10"
+            ],
+            [
+              "f70v1.15",
+              "araly",
+              "f71v.9"
+            ],
+            [
+              "f70v1.14",
+              "otalaiin",
+              "f71v.15"
+            ]
+          ],
+          "shared_token_types": 3,
+          "standalone_upper": 5,
+          "unknown_a": [],
+          "unknown_b": [
+            "f71v.16",
+            "f72r1.2"
+          ],
+          "whole_known_distinct": 1,
+          "whole_multiplicity_exact_choices": 1
+        },
+        "Cancer/Leo": {
+          "known_distinct": 0,
+          "no_token_type_cap_upper": 13,
+          "one_witness": [],
+          "shared_token_types": 0,
+          "standalone_upper": 13,
+          "unknown_a": [
+            "f72r3.13",
+            "f72r3.17",
+            "f72r3.20",
+            "f72r3.25",
+            "f72r3.32",
+            "f72r3.6",
+            "f72r3.7"
+          ],
+          "unknown_b": [
+            "f72v3.10",
+            "f72v3.17",
+            "f72v3.19",
+            "f72v3.32",
+            "f72v3.8",
+            "f72v3.9"
+          ],
+          "whole_known_distinct": 0,
+          "whole_multiplicity_exact_choices": 0
+        }
+      },
+      "mixed": {
+        "Aries/Taurus": {
+          "known_distinct": 3,
+          "no_token_type_cap_upper": 5,
+          "one_witness": [
+            [
+              "f70v1.2",
+              "am",
+              "f71v.10"
+            ],
+            [
+              "f70v1.15",
+              "araly",
+              "f71v.9"
+            ],
+            [
+              "f70v1.14",
+              "otalaiin",
+              "f71v.15"
+            ]
+          ],
+          "shared_token_types": 3,
+          "standalone_upper": 5,
+          "unknown_a": [],
+          "unknown_b": [
+            "f71v.16",
+            "f72r1.2"
+          ],
+          "whole_known_distinct": 1,
+          "whole_multiplicity_exact_choices": 1
+        },
+        "Cancer/Leo": {
+          "known_distinct": 1,
+          "no_token_type_cap_upper": 14,
+          "one_witness": [
+            [
+              "f72r3.9",
+              "daiin",
+              "f72v3.13"
+            ]
+          ],
+          "shared_token_types": 2,
+          "standalone_upper": 14,
+          "unknown_a": [
+            "f72r3.13",
+            "f72r3.17",
+            "f72r3.20",
+            "f72r3.25",
+            "f72r3.32",
+            "f72r3.6",
+            "f72r3.7"
+          ],
+          "unknown_b": [
+            "f72v3.10",
+            "f72v3.17",
+            "f72v3.19",
+            "f72v3.32",
+            "f72v3.8",
+            "f72v3.9"
+          ],
+          "whole_known_distinct": 0,
+          "whole_multiplicity_exact_choices": 0
+        }
+      },
+      "split": {
+        "Aries/Taurus": {
+          "known_distinct": 2,
+          "no_token_type_cap_upper": 4,
+          "one_witness": [
+            [
+              "f70v1.2",
+              "am",
+              "f71v.10"
+            ],
+            [
+              "f70v1.14",
+              "otalaiin",
+              "f71v.15"
+            ]
+          ],
+          "shared_token_types": 2,
+          "standalone_upper": 4,
+          "unknown_a": [],
+          "unknown_b": [
+            "f71v.16",
+            "f72r1.2"
+          ],
+          "whole_known_distinct": 1,
+          "whole_multiplicity_exact_choices": 1
+        },
+        "Cancer/Leo": {
+          "known_distinct": 1,
+          "no_token_type_cap_upper": 14,
+          "one_witness": [
+            [
+              "f72r3.9",
+              "daiin",
+              "f72v3.13"
+            ]
+          ],
+          "shared_token_types": 2,
+          "standalone_upper": 14,
+          "unknown_a": [
+            "f72r3.13",
+            "f72r3.17",
+            "f72r3.20",
+            "f72r3.25",
+            "f72r3.32",
+            "f72r3.6",
+            "f72r3.7"
+          ],
+          "unknown_b": [
+            "f72v3.10",
+            "f72v3.17",
+            "f72v3.19",
+            "f72v3.32",
+            "f72v3.8",
+            "f72v3.9"
+          ],
+          "whole_known_distinct": 0,
+          "whole_multiplicity_exact_choices": 0
+        }
+      }
+    }
+  },
+  "manifest": "441c61d1a18d44802c2d1f56b81c209f0d7c131f69b4329ebf1eb74953a07bbb",
+  "pinned_primary_or_geometry_files": 11,
+  "posthoc_cross_edition_and_space_envelope": {
+    "Aries/Taurus": {
+      "known_distinct": 4,
+      "no_token_type_cap_upper": 6,
+      "one_witness": [
+        [
+          "f70v1.2",
+          "am",
+          "f71v.10"
+        ],
+        [
+          "f70v1.15",
+          "araly",
+          "f71v.9"
+        ],
+        [
+          "f70v1.14",
+          "otalaiin",
+          "f71v.15"
+        ],
+        [
+          "f70v1.16",
+          "ar",
+          "f71v.11"
+        ]
+      ],
+      "shared_token_types": 4,
+      "standalone_upper": 6,
+      "unknown_a": [],
+      "unknown_b": [
+        "f71v.16",
+        "f72r1.2"
+      ],
+      "whole_known_distinct": 1,
+      "whole_multiplicity_exact_choices": 1
+    },
+    "Cancer/Leo": {
+      "known_distinct": 2,
+      "no_token_type_cap_upper": 15,
+      "one_witness": [
+        [
+          "f72r3.4",
+          "aiin",
+          "f72v3.28"
+        ],
+        [
+          "f72r3.9",
+          "daiin",
+          "f72v3.13"
+        ]
+      ],
+      "shared_token_types": 3,
+      "standalone_upper": 15,
+      "unknown_a": [
+        "f72r3.13",
+        "f72r3.17",
+        "f72r3.20",
+        "f72r3.25",
+        "f72r3.32",
+        "f72r3.6",
+        "f72r3.7"
+      ],
+      "unknown_b": [
+        "f72v3.10",
+        "f72v3.17",
+        "f72v3.19",
+        "f72v3.32",
+        "f72v3.8",
+        "f72v3.9"
+      ],
+      "whole_known_distinct": 0,
+      "whole_multiplicity_exact_choices": 0
+    }
+  },
+  "published_z_or_detection_reproduced": false
+}
