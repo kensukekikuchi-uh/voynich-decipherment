@@ -1,0 +1,2009 @@
+{
+ "atlas_geometry": {
+  "f72v1": {
+   "labels": 30,
+   "with_box": 30,
+   "off_image_lines": []
+  },
+  "f72v2": {
+   "labels": 30,
+   "with_box": 30,
+   "off_image_lines": []
+  },
+  "f73r": {
+   "labels": 30,
+   "with_box": 29,
+   "off_image_lines": [
+    "f73r.32"
+   ]
+  },
+  "f73v": {
+   "labels": 30,
+   "with_box": 30,
+   "off_image_lines": []
+  }
+ },
+ "atlas_candidate_links": {
+  "f72v1": {
+   "8": [
+    "f72v1.drawing2",
+    "medium"
+   ],
+   "20": [
+    "f72v1.drawing28",
+    "high"
+   ],
+   "21": [
+    "f72v1.drawing17",
+    "medium"
+   ],
+   "29": [
+    "f72v1.drawing27",
+    "medium"
+   ],
+   "31": [
+    "f72v1.drawing21",
+    "high"
+   ]
+  },
+  "f72v2": {
+   "4": [
+    "f72v2.drawing3",
+    "low"
+   ],
+   "14": [
+    "f72v2.drawing3",
+    "low"
+   ],
+   "16": [
+    "f72v2.drawing3",
+    "low"
+   ],
+   "26": [
+    "f72v2.drawing3",
+    "medium"
+   ],
+   "30": [
+    "f72v2.drawing3",
+    "low"
+   ]
+  },
+  "f73r": {
+   "1": [
+    "f73r.drawing1",
+    "low"
+   ],
+   "3": [
+    "f73r.drawing1",
+    "high"
+   ],
+   "15": [
+    "f73r.drawing7",
+    "low"
+   ]
+  },
+  "f73v": {
+   "8": [
+    "f73v.drawing5",
+    "low"
+   ],
+   "10": [
+    "f73v.drawing5",
+    "low"
+   ],
+   "13": [
+    "f73v.drawing5",
+    "low"
+   ],
+   "21": [
+    "f73v.drawing5",
+    "medium"
+   ]
+  }
+ },
+ "sensitivity_cases_not_new_preregistrations": {
+  "original_census": {
+   "omitted": [],
+   "by_face": {
+    "f72v1": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 4,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 19,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 21,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 4,
+       "ending_d_y_loci": [
+        21,
+        31
+       ]
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 21,
+       "ending_d_y_loci": [
+        24,
+        28
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     }
+    },
+    "f72v2": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 11,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 13,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": [
+        14,
+        16,
+        30
+       ]
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 12,
+       "ending_d_y_loci": [
+        15,
+        23
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     }
+    },
+    "f73r": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 3,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 27,
+       "eligible": 16,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 3,
+       "eligible": 2,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 27,
+       "eligible": 21,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 3,
+       "eligible": 2,
+       "ending_d_y_loci": [
+        3
+       ]
+      },
+      "census_complement": {
+       "total": 27,
+       "eligible": 22,
+       "ending_d_y_loci": [
+        4,
+        7,
+        11,
+        17,
+        25
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     }
+    },
+    "f73v": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 4,
+       "eligible": 2,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 26,
+       "eligible": 17,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 4,
+       "eligible": 2,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 26,
+       "eligible": 20,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 4,
+       "eligible": 4,
+       "ending_d_y_loci": [
+        13
+       ]
+      },
+      "census_complement": {
+       "total": 26,
+       "eligible": 22,
+       "ending_d_y_loci": [
+        2,
+        3,
+        4,
+        6,
+        12,
+        18,
+        23
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     }
+    }
+   },
+   "discovery": {
+    "word": {
+     "eligible_positive": [
+      4,
+      5
+     ],
+     "eligible_complement": [
+      19,
+      11
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": []
+    },
+    "initial2": {
+     "eligible_positive": [
+      5,
+      5
+     ],
+     "eligible_complement": [
+      21,
+      13
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": []
+    },
+    "final2": {
+     "eligible_positive": [
+      4,
+      5
+     ],
+     "eligible_complement": [
+      21,
+      12
+     ],
+     "seen_in_every_positive_panel": [
+      {
+       "feature": "d.y",
+       "positives": [
+        2,
+        3
+       ],
+       "complement": [
+        2,
+        2
+       ]
+      }
+     ],
+     "qualifying_training_features": []
+    }
+   },
+   "held_descriptive": {
+    "word": {
+     "eligible_positive": [
+      0,
+      2
+     ],
+     "eligible_complement": [
+      16,
+      17
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "initial2": {
+     "eligible_positive": [
+      2,
+      2
+     ],
+     "eligible_complement": [
+      21,
+      20
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "final2": {
+     "eligible_positive": [
+      2,
+      4
+     ],
+     "eligible_complement": [
+      22,
+      22
+     ],
+     "seen_in_every_positive_panel": [
+      {
+       "feature": "d.y",
+       "positives": [
+        1,
+        1
+       ],
+       "complement": [
+        5,
+        7
+       ]
+      },
+      {
+       "feature": "l.y",
+       "positives": [
+        1,
+        1
+       ],
+       "complement": [
+        1,
+        0
+       ]
+      }
+     ],
+     "qualifying_training_features": null
+    }
+   },
+   "four_panels_descriptive": {
+    "word": {
+     "eligible_positive": [
+      4,
+      5,
+      0,
+      2
+     ],
+     "eligible_complement": [
+      19,
+      11,
+      16,
+      17
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "initial2": {
+     "eligible_positive": [
+      5,
+      5,
+      2,
+      2
+     ],
+     "eligible_complement": [
+      21,
+      13,
+      21,
+      20
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "final2": {
+     "eligible_positive": [
+      4,
+      5,
+      2,
+      4
+     ],
+     "eligible_complement": [
+      21,
+      12,
+      22,
+      22
+     ],
+     "seen_in_every_positive_panel": [
+      {
+       "feature": "d.y",
+       "positives": [
+        2,
+        3,
+        1,
+        1
+       ],
+       "complement": [
+        2,
+        2,
+        5,
+        7
+       ]
+      }
+     ],
+     "qualifying_training_features": null
+    }
+   },
+   "d_y_and_missing_bounds": {
+    "discovery": {
+     "census_or_strict_positive": {
+      "observed": [
+       5,
+       9
+      ],
+      "possible_full_numerator_bounds": [
+       5,
+       6
+      ],
+      "full_n": 10
+     },
+     "census_complement": {
+      "observed": [
+       4,
+       33
+      ],
+      "possible_full_numerator_bounds": [
+       4,
+       21
+      ],
+      "full_n": 50
+     }
+    },
+    "separate_leaf": {
+     "census_or_strict_positive": {
+      "observed": [
+       2,
+       6
+      ],
+      "possible_full_numerator_bounds": [
+       2,
+       3
+      ],
+      "full_n": 7
+     },
+     "census_complement": {
+      "observed": [
+       12,
+       44
+      ],
+      "possible_full_numerator_bounds": [
+       12,
+       21
+      ],
+      "full_n": 53
+     }
+    }
+   },
+   "fixed_predictions": 0,
+   "confirmatory_trials": 0
+  },
+  "strict_angular": {
+   "omitted": [],
+   "by_face": {
+    "f72v1": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 1,
+       "eligible": 1,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 19,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 4,
+       "eligible": 3,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 1,
+       "eligible": 1,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 21,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 4,
+       "eligible": 4,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 1,
+       "eligible": 1,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 21,
+       "ending_d_y_loci": [
+        24,
+        28
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 4,
+       "eligible": 3,
+       "ending_d_y_loci": [
+        21,
+        31
+       ]
+      }
+     }
+    },
+    "f72v2": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 11,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 13,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 12,
+       "ending_d_y_loci": [
+        15,
+        23
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": [
+        14,
+        16,
+        30
+       ]
+      }
+     }
+    },
+    "f73r": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 27,
+       "eligible": 16,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 3,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 27,
+       "eligible": 21,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 3,
+       "eligible": 2,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 27,
+       "eligible": 22,
+       "ending_d_y_loci": [
+        4,
+        7,
+        11,
+        17,
+        25
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 3,
+       "eligible": 2,
+       "ending_d_y_loci": [
+        3
+       ]
+      }
+     }
+    },
+    "f73v": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 26,
+       "eligible": 17,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 4,
+       "eligible": 2,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 26,
+       "eligible": 20,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 4,
+       "eligible": 2,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 26,
+       "eligible": 22,
+       "ending_d_y_loci": [
+        2,
+        3,
+        4,
+        6,
+        12,
+        18,
+        23
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 4,
+       "eligible": 4,
+       "ending_d_y_loci": [
+        13
+       ]
+      }
+     }
+    }
+   },
+   "discovery": {
+    "word": {
+     "eligible_positive": [
+      1,
+      0
+     ],
+     "eligible_complement": [
+      19,
+      11
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": []
+    },
+    "initial2": {
+     "eligible_positive": [
+      1,
+      0
+     ],
+     "eligible_complement": [
+      21,
+      13
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": []
+    },
+    "final2": {
+     "eligible_positive": [
+      1,
+      0
+     ],
+     "eligible_complement": [
+      21,
+      12
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": []
+    }
+   },
+   "held_descriptive": {
+    "word": {
+     "eligible_positive": [
+      0,
+      0
+     ],
+     "eligible_complement": [
+      16,
+      17
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "initial2": {
+     "eligible_positive": [
+      0,
+      0
+     ],
+     "eligible_complement": [
+      21,
+      20
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "final2": {
+     "eligible_positive": [
+      0,
+      0
+     ],
+     "eligible_complement": [
+      22,
+      22
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    }
+   },
+   "four_panels_descriptive": {
+    "word": {
+     "eligible_positive": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "eligible_complement": [
+      19,
+      11,
+      16,
+      17
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "initial2": {
+     "eligible_positive": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "eligible_complement": [
+      21,
+      13,
+      21,
+      20
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "final2": {
+     "eligible_positive": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "eligible_complement": [
+      21,
+      12,
+      22,
+      22
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    }
+   },
+   "d_y_and_missing_bounds": {
+    "discovery": {
+     "census_or_strict_positive": {
+      "observed": [
+       0,
+       1
+      ],
+      "possible_full_numerator_bounds": [
+       0,
+       0
+      ],
+      "full_n": 1
+     },
+     "census_complement": {
+      "observed": [
+       4,
+       33
+      ],
+      "possible_full_numerator_bounds": [
+       4,
+       21
+      ],
+      "full_n": 50
+     }
+    },
+    "separate_leaf": {
+     "census_or_strict_positive": {
+      "observed": [
+       0,
+       0
+      ],
+      "possible_full_numerator_bounds": [
+       0,
+       0
+      ],
+      "full_n": 0
+     },
+     "census_complement": {
+      "observed": [
+       12,
+       44
+      ],
+      "possible_full_numerator_bounds": [
+       12,
+       21
+      ],
+      "full_n": 53
+     }
+    }
+   },
+   "fixed_predictions": 0,
+   "confirmatory_trials": 0
+  },
+  "without_two_known_starless": {
+   "omitted": [
+    [
+     "f72v2",
+     24
+    ],
+    [
+     "f73v",
+     19
+    ]
+   ],
+   "by_face": {
+    "f72v1": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 4,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 19,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 21,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 4,
+       "ending_d_y_loci": [
+        21,
+        31
+       ]
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 21,
+       "ending_d_y_loci": [
+        24,
+        28
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     }
+    },
+    "f72v2": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 24,
+       "eligible": 10,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 24,
+       "eligible": 12,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": [
+        14,
+        16,
+        30
+       ]
+      },
+      "census_complement": {
+       "total": 24,
+       "eligible": 11,
+       "ending_d_y_loci": [
+        15,
+        23
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     }
+    },
+    "f73r": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 3,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 27,
+       "eligible": 16,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 3,
+       "eligible": 2,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 27,
+       "eligible": 21,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 3,
+       "eligible": 2,
+       "ending_d_y_loci": [
+        3
+       ]
+      },
+      "census_complement": {
+       "total": 27,
+       "eligible": 22,
+       "ending_d_y_loci": [
+        4,
+        7,
+        11,
+        17,
+        25
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     }
+    },
+    "f73v": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 4,
+       "eligible": 2,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 16,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 4,
+       "eligible": 2,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 19,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 4,
+       "eligible": 4,
+       "ending_d_y_loci": [
+        13
+       ]
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 21,
+       "ending_d_y_loci": [
+        2,
+        3,
+        4,
+        6,
+        12,
+        18,
+        23
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     }
+    }
+   },
+   "discovery": {
+    "word": {
+     "eligible_positive": [
+      4,
+      5
+     ],
+     "eligible_complement": [
+      19,
+      10
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": []
+    },
+    "initial2": {
+     "eligible_positive": [
+      5,
+      5
+     ],
+     "eligible_complement": [
+      21,
+      12
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": []
+    },
+    "final2": {
+     "eligible_positive": [
+      4,
+      5
+     ],
+     "eligible_complement": [
+      21,
+      11
+     ],
+     "seen_in_every_positive_panel": [
+      {
+       "feature": "d.y",
+       "positives": [
+        2,
+        3
+       ],
+       "complement": [
+        2,
+        2
+       ]
+      }
+     ],
+     "qualifying_training_features": []
+    }
+   },
+   "held_descriptive": {
+    "word": {
+     "eligible_positive": [
+      0,
+      2
+     ],
+     "eligible_complement": [
+      16,
+      16
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "initial2": {
+     "eligible_positive": [
+      2,
+      2
+     ],
+     "eligible_complement": [
+      21,
+      19
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "final2": {
+     "eligible_positive": [
+      2,
+      4
+     ],
+     "eligible_complement": [
+      22,
+      21
+     ],
+     "seen_in_every_positive_panel": [
+      {
+       "feature": "d.y",
+       "positives": [
+        1,
+        1
+       ],
+       "complement": [
+        5,
+        7
+       ]
+      },
+      {
+       "feature": "l.y",
+       "positives": [
+        1,
+        1
+       ],
+       "complement": [
+        1,
+        0
+       ]
+      }
+     ],
+     "qualifying_training_features": null
+    }
+   },
+   "four_panels_descriptive": {
+    "word": {
+     "eligible_positive": [
+      4,
+      5,
+      0,
+      2
+     ],
+     "eligible_complement": [
+      19,
+      10,
+      16,
+      16
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "initial2": {
+     "eligible_positive": [
+      5,
+      5,
+      2,
+      2
+     ],
+     "eligible_complement": [
+      21,
+      12,
+      21,
+      19
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "final2": {
+     "eligible_positive": [
+      4,
+      5,
+      2,
+      4
+     ],
+     "eligible_complement": [
+      21,
+      11,
+      22,
+      21
+     ],
+     "seen_in_every_positive_panel": [
+      {
+       "feature": "d.y",
+       "positives": [
+        2,
+        3,
+        1,
+        1
+       ],
+       "complement": [
+        2,
+        2,
+        5,
+        7
+       ]
+      }
+     ],
+     "qualifying_training_features": null
+    }
+   },
+   "d_y_and_missing_bounds": {
+    "discovery": {
+     "census_or_strict_positive": {
+      "observed": [
+       5,
+       9
+      ],
+      "possible_full_numerator_bounds": [
+       5,
+       6
+      ],
+      "full_n": 10
+     },
+     "census_complement": {
+      "observed": [
+       4,
+       32
+      ],
+      "possible_full_numerator_bounds": [
+       4,
+       21
+      ],
+      "full_n": 49
+     }
+    },
+    "separate_leaf": {
+     "census_or_strict_positive": {
+      "observed": [
+       2,
+       6
+      ],
+      "possible_full_numerator_bounds": [
+       2,
+       3
+      ],
+      "full_n": 7
+     },
+     "census_complement": {
+      "observed": [
+       12,
+       43
+      ],
+      "possible_full_numerator_bounds": [
+       12,
+       21
+      ],
+      "full_n": 52
+     }
+    }
+   },
+   "fixed_predictions": 0,
+   "confirmatory_trials": 0
+  },
+  "without_known_starless_one_unseen_star_one_unboxed_label": {
+   "omitted": [
+    [
+     "f72v2",
+     24
+    ],
+    [
+     "f73r",
+     32
+    ],
+    [
+     "f73v",
+     18
+    ],
+    [
+     "f73v",
+     19
+    ]
+   ],
+   "by_face": {
+    "f72v1": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 4,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 19,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 21,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 4,
+       "ending_d_y_loci": [
+        21,
+        31
+       ]
+      },
+      "census_complement": {
+       "total": 25,
+       "eligible": 21,
+       "ending_d_y_loci": [
+        24,
+        28
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     }
+    },
+    "f72v2": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 24,
+       "eligible": 10,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 24,
+       "eligible": 12,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 5,
+       "eligible": 5,
+       "ending_d_y_loci": [
+        14,
+        16,
+        30
+       ]
+      },
+      "census_complement": {
+       "total": 24,
+       "eligible": 11,
+       "ending_d_y_loci": [
+        15,
+        23
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     }
+    },
+    "f73r": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 3,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 26,
+       "eligible": 16,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 3,
+       "eligible": 2,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 26,
+       "eligible": 20,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 3,
+       "eligible": 2,
+       "ending_d_y_loci": [
+        3
+       ]
+      },
+      "census_complement": {
+       "total": 26,
+       "eligible": 21,
+       "ending_d_y_loci": [
+        4,
+        7,
+        11,
+        17,
+        25
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     }
+    },
+    "f73v": {
+     "word": {
+      "census_or_strict_positive": {
+       "total": 4,
+       "eligible": 2,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 24,
+       "eligible": 15,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "initial2": {
+      "census_or_strict_positive": {
+       "total": 4,
+       "eligible": 2,
+       "ending_d_y_loci": []
+      },
+      "census_complement": {
+       "total": 24,
+       "eligible": 18,
+       "ending_d_y_loci": []
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     },
+     "final2": {
+      "census_or_strict_positive": {
+       "total": 4,
+       "eligible": 4,
+       "ending_d_y_loci": [
+        13
+       ]
+      },
+      "census_complement": {
+       "total": 24,
+       "eligible": 20,
+       "ending_d_y_loci": [
+        2,
+        3,
+        4,
+        6,
+        12,
+        23
+       ]
+      },
+      "strict_geometry_unknown": {
+       "total": 0,
+       "eligible": 0,
+       "ending_d_y_loci": []
+      }
+     }
+    }
+   },
+   "discovery": {
+    "word": {
+     "eligible_positive": [
+      4,
+      5
+     ],
+     "eligible_complement": [
+      19,
+      10
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": []
+    },
+    "initial2": {
+     "eligible_positive": [
+      5,
+      5
+     ],
+     "eligible_complement": [
+      21,
+      12
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": []
+    },
+    "final2": {
+     "eligible_positive": [
+      4,
+      5
+     ],
+     "eligible_complement": [
+      21,
+      11
+     ],
+     "seen_in_every_positive_panel": [
+      {
+       "feature": "d.y",
+       "positives": [
+        2,
+        3
+       ],
+       "complement": [
+        2,
+        2
+       ]
+      }
+     ],
+     "qualifying_training_features": []
+    }
+   },
+   "held_descriptive": {
+    "word": {
+     "eligible_positive": [
+      0,
+      2
+     ],
+     "eligible_complement": [
+      16,
+      15
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "initial2": {
+     "eligible_positive": [
+      2,
+      2
+     ],
+     "eligible_complement": [
+      20,
+      18
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "final2": {
+     "eligible_positive": [
+      2,
+      4
+     ],
+     "eligible_complement": [
+      21,
+      20
+     ],
+     "seen_in_every_positive_panel": [
+      {
+       "feature": "d.y",
+       "positives": [
+        1,
+        1
+       ],
+       "complement": [
+        5,
+        6
+       ]
+      },
+      {
+       "feature": "l.y",
+       "positives": [
+        1,
+        1
+       ],
+       "complement": [
+        1,
+        0
+       ]
+      }
+     ],
+     "qualifying_training_features": null
+    }
+   },
+   "four_panels_descriptive": {
+    "word": {
+     "eligible_positive": [
+      4,
+      5,
+      0,
+      2
+     ],
+     "eligible_complement": [
+      19,
+      10,
+      16,
+      15
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "initial2": {
+     "eligible_positive": [
+      5,
+      5,
+      2,
+      2
+     ],
+     "eligible_complement": [
+      21,
+      12,
+      20,
+      18
+     ],
+     "seen_in_every_positive_panel": [],
+     "qualifying_training_features": null
+    },
+    "final2": {
+     "eligible_positive": [
+      4,
+      5,
+      2,
+      4
+     ],
+     "eligible_complement": [
+      21,
+      11,
+      21,
+      20
+     ],
+     "seen_in_every_positive_panel": [
+      {
+       "feature": "d.y",
+       "positives": [
+        2,
+        3,
+        1,
+        1
+       ],
+       "complement": [
+        2,
+        2,
+        5,
+        6
+       ]
+      }
+     ],
+     "qualifying_training_features": null
+    }
+   },
+   "d_y_and_missing_bounds": {
+    "discovery": {
+     "census_or_strict_positive": {
+      "observed": [
+       5,
+       9
+      ],
+      "possible_full_numerator_bounds": [
+       5,
+       6
+      ],
+      "full_n": 10
+     },
+     "census_complement": {
+      "observed": [
+       4,
+       32
+      ],
+      "possible_full_numerator_bounds": [
+       4,
+       21
+      ],
+      "full_n": 49
+     }
+    },
+    "separate_leaf": {
+     "census_or_strict_positive": {
+      "observed": [
+       2,
+       6
+      ],
+      "possible_full_numerator_bounds": [
+       2,
+       3
+      ],
+      "full_n": 7
+     },
+     "census_complement": {
+      "observed": [
+       11,
+       41
+      ],
+      "possible_full_numerator_bounds": [
+       11,
+       20
+      ],
+      "full_n": 50
+     }
+    }
+   },
+   "fixed_predictions": 0,
+   "confirmatory_trials": 0
+  }
+ },
+ "conservative_exclusions_feature_agreement": {
+  "f72v2.24": {
+   "word": "opalg",
+   "initial2": "o.p",
+   "final2": "l.g"
+  },
+  "f73r.32": {
+   "initial2": "o.k",
+   "final2": "o.s"
+  },
+  "f73v.18": {
+   "word": "ykeeody",
+   "initial2": "y.k",
+   "final2": "d.y"
+  },
+  "f73v.19": {
+   "word": "okeos",
+   "initial2": "o.k",
+   "final2": "o.s"
+  }
+ }
+}
