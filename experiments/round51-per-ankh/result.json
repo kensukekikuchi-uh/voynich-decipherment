@@ -1,0 +1,889 @@
+{
+  "examples": {
+    "f1r": [
+      [
+        "fachys",
+        "ФАСХИС",
+        "ФАСъХИСъ"
+      ],
+      [
+        "ykal",
+        "ИКАЛ",
+        "ИКАЛъ"
+      ],
+      [
+        "ar",
+        "АР",
+        "АРъ"
+      ],
+      [
+        "ataiin",
+        "АТАИИН",
+        "АТАИИНъ"
+      ],
+      [
+        "shol",
+        "СХОЛ",
+        "СъХОЛъ"
+      ],
+      [
+        "shory",
+        "СХОРИ",
+        "СъХОРИ"
+      ],
+      [
+        "cthorys",
+        "СТХОРИС",
+        "СТъХОРИСъ"
+      ],
+      [
+        "y",
+        "И",
+        "И"
+      ],
+      [
+        "kor",
+        "КОР",
+        "КОРъ"
+      ],
+      [
+        "sholdy",
+        "СХОЛДИ",
+        "СъХОЛъДИ"
+      ]
+    ],
+    "f1v": [
+      [
+        "kchsy",
+        "КСХСИ",
+        "КъСъХъСИ"
+      ],
+      [
+        "chadaiin",
+        "СХАДАИИН",
+        "СъХАДАИИНъ"
+      ],
+      [
+        "ol",
+        "ОЛ",
+        "ОЛъ"
+      ],
+      [
+        "oltchey",
+        "ОЛТСХЕИ",
+        "ОЛъТъСъХЕИ"
+      ],
+      [
+        "char",
+        "СХАР",
+        "СъХАРъ"
+      ],
+      [
+        "cfhar",
+        "СФХАР",
+        "СъФъХАРъ"
+      ],
+      [
+        "aj",
+        "АЙ",
+        "АЙъ"
+      ]
+    ],
+    "f2r": [
+      [
+        "kydainy",
+        "КИДАИНИ",
+        "КИДАИНИ"
+      ],
+      [
+        "ypchol",
+        "ИПСХОЛ",
+        "ИПъСъХОЛъ"
+      ],
+      [
+        "daiin",
+        "ДАИИН",
+        "ДАИИНъ"
+      ],
+      [
+        "otchalypchaiin",
+        "ОТСХАЛИПСХАИИН",
+        "ОТъСъХАЛИПъСъХАИИНъ"
+      ],
+      [
+        "ckholsy",
+        "СКХОЛСИ",
+        "СъКъХОЛъСИ"
+      ]
+    ],
+    "joined_codes": {
+      "cth": [
+        "СТХ",
+        "СТъХъ"
+      ],
+      "cfh": [
+        "СФХ",
+        "СъФъХъ"
+      ],
+      "cfhar": [
+        "СФХАР",
+        "СъФъХАРъ"
+      ],
+      "ch": [
+        "СХ",
+        "СъХъ"
+      ],
+      "sh": [
+        "СХ",
+        "СъХъ"
+      ]
+    }
+  },
+  "attainable": {
+    "values": "АБВГДЕЗИЙКЛМНОПРСТУФХЦЧШ",
+    "alphabetic_only": "АБВГДЕЗИЙКЛМНОПРСТУФХЧШ",
+    "missing_for_kositsy_any_key": [
+      "Ы"
+    ],
+    "missing_for_kositsy_from_letters": [
+      "Ц",
+      "Ы"
+    ]
+  },
+  "OCS": {
+    "train": {
+      "all": 159710,
+      "too_short": 24381,
+      "eligible": 35853,
+      "out_of_alphabet": 99476
+    },
+    "test": {
+      "all": 20149,
+      "too_short": 3044,
+      "out_of_alphabet": 12821,
+      "eligible": 4284
+    },
+    "train_distinct": 6783,
+    "source_train": {
+      "Kiev Missal": 282,
+      "Psalterium Sinaiticum": 6986,
+      "Codex Suprasliensis": 12702,
+      "Codex Marianus": 13545,
+      "Codex Zographensis": 2338
+    },
+    "source_test": {
+      "Kiev Missal": 29,
+      "Psalterium Sinaiticum": 795,
+      "Codex Suprasliensis": 1310,
+      "Codex Marianus": 1854,
+      "Codex Zographensis": 296
+    },
+    "kositsa_train": {},
+    "kositsa_test": {},
+    "test_all": {
+      "N": 4284,
+      "unchanged": 2194,
+      "last_only": 3130,
+      "restored": 2776,
+      "before_loss_in_train": 3704,
+      "after_restore_in_train": 2875
+    },
+    "test_with_yers": {
+      "N": 2090,
+      "unchanged": 0,
+      "last_only": 955,
+      "restored": 1102,
+      "before_loss_in_train": 1719,
+      "after_restore_in_train": 1245
+    },
+    "test_distinct_forms": {
+      "N": 1752,
+      "unchanged": 722,
+      "last_only": 1081,
+      "restored": 967,
+      "before_loss_in_train": 1218,
+      "after_restore_in_train": 854
+    },
+    "distinct_bases": 1651,
+    "ambiguous_bases": 92,
+    "unavoidable_errors_for_one_output_per_base": 164,
+    "examples": {
+      "ЧТО": {
+        "ЧТО": [
+          17,
+          [
+            "Codex Suprasliensis",
+            "245925",
+            "10",
+            "что"
+          ],
+          "ЧъТО"
+        ],
+        "ЧЬТО": [
+          9,
+          [
+            "Codex Marianus",
+            "41479",
+            "1",
+            "чьто"
+          ],
+          "ЧъТО"
+        ],
+        "ЧЪТО": [
+          8,
+          [
+            "Psalterium Sinaiticum",
+            "307353",
+            "1",
+            "Чъто"
+          ],
+          "ЧъТО"
+        ]
+      },
+      "СТВОРИ": {
+        "СЪТВОРИ": [
+          28,
+          [
+            "Psalterium Sinaiticum",
+            "306078",
+            "6",
+            "сътвори"
+          ],
+          "СТъВОРИ"
+        ],
+        "СТВОРИ": [
+          2,
+          [
+            "Psalterium Sinaiticum",
+            "306177",
+            "9",
+            "створи"
+          ],
+          "СТъВОРИ"
+        ],
+        "СЬТВОРИ": [
+          1,
+          [
+            "Codex Suprasliensis",
+            "245997",
+            "7",
+            "сьтвори"
+          ],
+          "СТъВОРИ"
+        ]
+      },
+      "НИМ": {
+        "НИМЪ": [
+          15,
+          [
+            "Codex Suprasliensis",
+            "254389",
+            "5",
+            "нимъ"
+          ],
+          "НИМъ"
+        ],
+        "НИМЬ": [
+          11,
+          [
+            "Codex Marianus",
+            "39558",
+            "5",
+            "нимь"
+          ],
+          "НИМъ"
+        ]
+      }
+    }
+  },
+  "examples_in_train": [],
+  "ZL": {
+    "joined": {
+      "f1r": {
+        "line": 24,
+        "opening": [
+          "fachys",
+          "ykal",
+          "ar",
+          "ataiin",
+          "shol",
+          "shory",
+          "cthres",
+          "y",
+          "kor",
+          "sholdy"
+        ],
+        "prefix": 6,
+        "other_occurrences": []
+      },
+      "f1v": {
+        "line": 66,
+        "opening": [
+          "kchsy",
+          "chydaiin",
+          "ol",
+          "oltchey",
+          "char",
+          "cfharam"
+        ],
+        "prefix": 1,
+        "other_occurrences": []
+      },
+      "f2r": {
+        "line": 86,
+        "opening": [
+          "kydainy",
+          "ypchol",
+          "daiin",
+          "otchal",
+          "ypchaiin",
+          "ckholsy"
+        ],
+        "prefix": 3,
+        "other_occurrences": []
+      }
+    },
+    "f2r_nonopening": {
+      "before_filter": 89,
+      "score": {
+        "n": 82,
+        "n_types": 69,
+        "hits": {
+          "ydy": 1,
+          "dan": 2,
+          "kol": 1,
+          "dal": 1
+        },
+        "total_hits": 5,
+        "n_type_hits": 4,
+        "null_hist": [
+          [
+            0,
+            1152
+          ],
+          [
+            1,
+            506
+          ],
+          [
+            2,
+            210
+          ],
+          [
+            3,
+            91
+          ],
+          [
+            4,
+            30
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "p": 0.0055
+      }
+    },
+    "separate": {
+      "f1r": {
+        "line": 24,
+        "opening": [
+          "fachys",
+          "ykal",
+          "ar",
+          "ataiin",
+          "shol",
+          "shory",
+          "cthres",
+          "y",
+          "kor",
+          "sholdy"
+        ],
+        "prefix": 6,
+        "other_occurrences": []
+      },
+      "f1v": {
+        "line": 66,
+        "opening": [
+          "kchsy",
+          "chydaiin",
+          "ol",
+          "o",
+          "l",
+          "tchey",
+          "char",
+          "cfhar",
+          "am"
+        ],
+        "prefix": 1,
+        "other_occurrences": []
+      },
+      "f2r": {
+        "line": 86,
+        "opening": [
+          "kydainy",
+          "ypchol",
+          "daiin",
+          "otchal",
+          "ypchaiin",
+          "ckholsy"
+        ],
+        "prefix": 3,
+        "other_occurrences": []
+      }
+    }
+  },
+  "IT": {
+    "joined": {
+      "f1r": {
+        "line": 6,
+        "opening": [
+          "fachys",
+          "ykal",
+          "ar",
+          "ataiin",
+          "shol",
+          "shory",
+          "cthres",
+          "y",
+          "kor",
+          "sholdy"
+        ],
+        "prefix": 6,
+        "other_occurrences": []
+      },
+      "f1v": {
+        "line": 35,
+        "opening": [
+          "kchsy",
+          "chadaiin",
+          "ol",
+          "oltchey",
+          "char",
+          "cfhar",
+          "am"
+        ],
+        "prefix": 6,
+        "other_occurrences": []
+      },
+      "f2r": {
+        "line": 46,
+        "opening": [
+          "kydainy",
+          "ypchol",
+          "daiin",
+          "otchal",
+          "ypchaiin",
+          "ckholsy"
+        ],
+        "prefix": 3,
+        "other_occurrences": []
+      }
+    },
+    "f2r_nonopening": {
+      "before_filter": 93,
+      "score": {
+        "n": 85,
+        "n_types": 68,
+        "hits": {
+          "ydy": 1,
+          "dan": 4,
+          "kol": 1,
+          "dal": 1
+        },
+        "total_hits": 7,
+        "n_type_hits": 4,
+        "null_hist": [
+          [
+            0,
+            1046
+          ],
+          [
+            1,
+            560
+          ],
+          [
+            2,
+            173
+          ],
+          [
+            3,
+            59
+          ],
+          [
+            4,
+            87
+          ],
+          [
+            5,
+            50
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "p": 0.0045
+      }
+    },
+    "separate": {
+      "f1r": {
+        "line": 6,
+        "opening": [
+          "fachys",
+          "ykal",
+          "ar",
+          "ataiin",
+          "shol",
+          "shory",
+          "cthres",
+          "y",
+          "kor",
+          "sholdy"
+        ],
+        "prefix": 6,
+        "other_occurrences": []
+      },
+      "f1v": {
+        "line": 35,
+        "opening": [
+          "kchsy",
+          "chadaiin",
+          "ol",
+          "oltchey",
+          "char",
+          "cfhar",
+          "am"
+        ],
+        "prefix": 6,
+        "other_occurrences": []
+      },
+      "f2r": {
+        "line": 46,
+        "opening": [
+          "kydainy",
+          "ypchol",
+          "daiin",
+          "otchal",
+          "ypchaiin",
+          "ckholsy"
+        ],
+        "prefix": 3,
+        "other_occurrences": []
+      }
+    }
+  },
+  "RF": {
+    "joined": {
+      "f1r": {
+        "line": 3,
+        "opening": [
+          "fachys",
+          "ykal",
+          "ar",
+          "@221;taiin",
+          "shol",
+          "shory",
+          "ctoses",
+          "y",
+          "kor",
+          "sholdy"
+        ],
+        "prefix": 3,
+        "other_occurrences": []
+      },
+      "f1v": {
+        "line": 32,
+        "opening": [
+          "kchsy",
+          "chodaiin",
+          "ol",
+          "oltchey",
+          "char",
+          "cfhar",
+          "am"
+        ],
+        "prefix": 1,
+        "other_occurrences": []
+      },
+      "f2r": {
+        "line": 43,
+        "opening": [
+          "kydainy",
+          "ypchol",
+          "daiin",
+          "otchal",
+          "ypchaiin",
+          "ckholsy"
+        ],
+        "prefix": 3,
+        "other_occurrences": []
+      }
+    },
+    "f2r_nonopening": {
+      "before_filter": 91,
+      "score": {
+        "n": 84,
+        "n_types": 69,
+        "hits": {
+          "ydy": 1,
+          "dan": 4,
+          "kol": 1,
+          "dal": 1
+        },
+        "total_hits": 7,
+        "n_type_hits": 4,
+        "null_hist": [
+          [
+            0,
+            1152
+          ],
+          [
+            1,
+            506
+          ],
+          [
+            2,
+            137
+          ],
+          [
+            3,
+            44
+          ],
+          [
+            4,
+            92
+          ],
+          [
+            5,
+            53
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "p": 0.002
+      }
+    },
+    "separate": {
+      "f1r": {
+        "line": 3,
+        "opening": [
+          "fachys",
+          "ykal",
+          "ar",
+          "@221;taiin",
+          "shol",
+          "shory",
+          "ctoses",
+          "y",
+          "kor",
+          "sholdy"
+        ],
+        "prefix": 3,
+        "other_occurrences": []
+      },
+      "f1v": {
+        "line": 32,
+        "opening": [
+          "kchsy",
+          "chodaiin",
+          "ol",
+          "oltchey",
+          "char",
+          "cfhar",
+          "am"
+        ],
+        "prefix": 1,
+        "other_occurrences": []
+      },
+      "f2r": {
+        "line": 43,
+        "opening": [
+          "kydainy",
+          "ypchol",
+          "daiin",
+          "otchal",
+          "ypchaiin",
+          "ckholsy"
+        ],
+        "prefix": 3,
+        "other_occurrences": []
+      }
+    }
+  },
+  "VT": {
+    "joined": {
+      "f1r": {
+        "line": 3,
+        "opening": [
+          "fachys",
+          "ykal",
+          "ar",
+          "ataiin",
+          "shol",
+          "shory",
+          "cthres",
+          "y",
+          "kor",
+          "sholdy"
+        ],
+        "prefix": 6,
+        "other_occurrences": []
+      },
+      "f1v": {
+        "line": 32,
+        "opening": [
+          "kchsy",
+          "chadaiin",
+          "ol",
+          "oltchey",
+          "char",
+          "cfhar",
+          "am"
+        ],
+        "prefix": 6,
+        "other_occurrences": []
+      },
+      "f2r": {
+        "line": 43,
+        "opening": [
+          "kydainy",
+          "ypchol",
+          "daiin",
+          "otchal",
+          "ypchaiin",
+          "ckholsy"
+        ],
+        "prefix": 3,
+        "other_occurrences": []
+      }
+    },
+    "f2r_nonopening": {
+      "before_filter": 93,
+      "score": {
+        "n": 85,
+        "n_types": 68,
+        "hits": {
+          "ydy": 1,
+          "dan": 4,
+          "kol": 1,
+          "dal": 1
+        },
+        "total_hits": 7,
+        "n_type_hits": 4,
+        "null_hist": [
+          [
+            0,
+            1046
+          ],
+          [
+            1,
+            560
+          ],
+          [
+            2,
+            173
+          ],
+          [
+            3,
+            59
+          ],
+          [
+            4,
+            87
+          ],
+          [
+            5,
+            50
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "p": 0.0045
+      }
+    },
+    "separate": {
+      "f1r": {
+        "line": 3,
+        "opening": [
+          "fachys",
+          "ykal",
+          "ar",
+          "ataiin",
+          "shol",
+          "shory",
+          "cthres",
+          "y",
+          "kor",
+          "sholdy"
+        ],
+        "prefix": 6,
+        "other_occurrences": []
+      },
+      "f1v": {
+        "line": 32,
+        "opening": [
+          "kchsy",
+          "chadaiin",
+          "ol",
+          "oltchey",
+          "char",
+          "cfhar",
+          "am"
+        ],
+        "prefix": 6,
+        "other_occurrences": []
+      },
+      "f2r": {
+        "line": 43,
+        "opening": [
+          "kydainy",
+          "ypchol",
+          "daiin",
+          "otchal",
+          "ypchaiin",
+          "ckholsy"
+        ],
+        "prefix": 3,
+        "other_occurrences": []
+      }
+    }
+  }
+}
