@@ -1,0 +1,183 @@
+{
+  "assumption": "13 independent possible vessel recoveries, discordant plant controls never hit; optimistic power for paired test alone; no actual estimated success probability.",
+  "paired_power": {
+    "0.05": {
+      "at_least_one": 0.4866579,
+      "at_least_five": 0.0002866
+    },
+    "0.1": {
+      "at_least_one": 0.7458134,
+      "at_least_five": 0.0064602
+    },
+    "0.2": {
+      "at_least_one": 0.9450244,
+      "at_least_five": 0.0991306
+    },
+    "0.25": {
+      "at_least_one": 0.9762427,
+      "at_least_five": 0.2060381
+    },
+    "0.5": {
+      "at_least_one": 0.9998779,
+      "at_least_five": 0.8665771
+    },
+    "0.75": {
+      "at_least_one": 1.0,
+      "at_least_five": 0.9990109
+    },
+    "1": {
+      "at_least_one": 1,
+      "at_least_five": 1
+    }
+  },
+  "any_location_diagnostic": {
+    "ZL": {
+      "background_zero": {
+        "inside": 13,
+        "expanded": 28,
+        "plant": 101
+      },
+      "pair_and_any": {
+        "inside": {
+          "pairs": 13,
+          "vessel_only": 0,
+          "plant_only": 0,
+          "both": 0,
+          "p_right": 1.0
+        },
+        "expanded": {
+          "pairs": 28,
+          "vessel_only": 0,
+          "plant_only": 0,
+          "both": 0,
+          "p_right": 1.0
+        }
+      }
+    },
+    "IT": {
+      "background_zero": {
+        "inside": 12,
+        "expanded": 26,
+        "plant": 99
+      },
+      "pair_and_any": {
+        "inside": {
+          "pairs": 12,
+          "vessel_only": 0,
+          "plant_only": 0,
+          "both": 0,
+          "p_right": 1.0
+        },
+        "expanded": {
+          "pairs": 28,
+          "vessel_only": 1,
+          "plant_only": 2,
+          "both": 0,
+          "p_right": 0.875
+        }
+      }
+    },
+    "VT": {
+      "background_zero": {
+        "inside": 12,
+        "expanded": 26,
+        "plant": 101
+      },
+      "pair_and_any": {
+        "inside": {
+          "pairs": 12,
+          "vessel_only": 0,
+          "plant_only": 0,
+          "both": 0,
+          "p_right": 1.0
+        },
+        "expanded": {
+          "pairs": 28,
+          "vessel_only": 1,
+          "plant_only": 2,
+          "both": 0,
+          "p_right": 0.875
+        }
+      }
+    },
+    "RF": {
+      "background_zero": {
+        "inside": 8,
+        "expanded": 20,
+        "plant": 95
+      },
+      "pair_and_any": {
+        "inside": {
+          "pairs": 8,
+          "vessel_only": 0,
+          "plant_only": 0,
+          "both": 0,
+          "p_right": 1.0
+        },
+        "expanded": {
+          "pairs": 21,
+          "vessel_only": 1,
+          "plant_only": 1,
+          "both": 0,
+          "p_right": 0.75
+        }
+      }
+    }
+  },
+  "injected": {
+    "1": {
+      "found": 1,
+      "paired": {
+        "pairs": 13,
+        "vessel_only": 1,
+        "plant_only": 0,
+        "both": 0,
+        "p_right": 0.5
+      },
+      "strata": {
+        "n_heads_observed": 1,
+        "expected": 1.0,
+        "n_exchangeable_heads": 31,
+        "n_exchangeable_line_starts": 79,
+        "informative_strata": 0,
+        "p_right": 1.0
+      }
+    },
+    "5": {
+      "found": 5,
+      "paired": {
+        "pairs": 13,
+        "vessel_only": 5,
+        "plant_only": 0,
+        "both": 0,
+        "p_right": 0.03125
+      },
+      "strata": {
+        "n_heads_observed": 5,
+        "expected": 3.5,
+        "n_exchangeable_heads": 32,
+        "n_exchangeable_line_starts": 80,
+        "informative_strata": 2,
+        "p_right": 0.08333333
+      }
+    },
+    "13": {
+      "found": 13,
+      "paired": {
+        "pairs": 13,
+        "vessel_only": 13,
+        "plant_only": 0,
+        "both": 0,
+        "p_right": 0.00012207
+      },
+      "strata": {
+        "n_heads_observed": 13,
+        "expected": 10.07142857,
+        "n_exchangeable_heads": 36,
+        "n_exchangeable_line_starts": 86,
+        "informative_strata": 3,
+        "p_right": 0.00396825
+      }
+    }
+  }
+}
