@@ -1,0 +1,6746 @@
+{
+ "IT": {
+  "input": [
+   "structure/IT2a-n.txt",
+   "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5"
+  ],
+  "control": {
+   "positions_1_based": [
+    17,
+    34,
+    51,
+    68,
+    85
+   ],
+   "positive": true,
+   "reverse": false,
+   "all_orders_passing": 1,
+   "all_orders": 120,
+   "exhaustive_toys": 4372
+  },
+  "bundles": {
+   "f31r": {
+    "per_word": {
+     "slots": 101,
+     "clear": 100,
+     "support": {
+      "T": 4,
+      "P": 3,
+      "R": 9,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 3,
+      "PRAM": 2,
+      "TPRA": 3,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       37,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       40,
+       "f31r.6",
+       5,
+       "chedy"
+      ],
+      [
+       48,
+       "f31r.7",
+       5,
+       "qokedy"
+      ]
+     ]
+    },
+    "per_word_join_comma": {
+     "slots": 101,
+     "clear": 100,
+     "support": {
+      "T": 4,
+      "P": 3,
+      "R": 9,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 3,
+      "PRAM": 2,
+      "TPRA": 3,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       37,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       40,
+       "f31r.6",
+       5,
+       "chedy"
+      ],
+      [
+       48,
+       "f31r.7",
+       5,
+       "qokedy"
+      ]
+     ]
+    },
+    "per_word_wide": {
+     "slots": 101,
+     "clear": 100,
+     "support": {
+      "T": 4,
+      "P": 3,
+      "R": 10,
+      "A": 1,
+      "M": 10
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       37,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       40,
+       "f31r.6",
+       5,
+       "chedy"
+      ],
+      [
+       48,
+       "f31r.7",
+       5,
+       "qokedy"
+      ],
+      [
+       100,
+       "f31r.16",
+       1,
+       "oteor"
+      ]
+     ]
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 4,
+      "P": 6,
+      "R": 11,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 3,
+      "PRAM": 3,
+      "TPRA": 3,
+      "T": 1
+     },
+     "witness": [
+      [
+       184,
+       178,
+       "qokedy"
+      ],
+      [
+       201,
+       196,
+       "chedy"
+      ],
+      [
+       240,
+       234,
+       "qokedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 4,
+      "P": 7,
+      "R": 12,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 3,
+      "PRAM": 3,
+      "TPRA": 3,
+      "T": 1
+     },
+     "witness": [
+      [
+       184,
+       178,
+       "qokedy"
+      ],
+      [
+       201,
+       196,
+       "chedy"
+      ],
+      [
+       240,
+       234,
+       "qokedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 4,
+      "P": 7,
+      "R": 14,
+      "A": 5,
+      "M": 26
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 4,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       184,
+       178,
+       "qokedy"
+      ],
+      [
+       201,
+       196,
+       "chedy"
+      ],
+      [
+       240,
+       234,
+       "qokedy"
+      ],
+      [
+       509,
+       507,
+       "ot"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "f1r": {
+    "per_word": {
+     "slots": 212,
+     "clear": 202,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 2,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 212,
+     "clear": 202,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 2,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 212,
+     "clear": 202,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 9,
+      "A": 7,
+      "M": 18
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 12,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 5,
+      "A": 0,
+      "M": 1
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 12,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 5,
+      "A": 0,
+      "M": 2
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 12,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 4,
+      "R": 21,
+      "A": 16,
+      "M": 35
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "f1v": {
+    "per_word": {
+     "slots": 90,
+     "clear": 90,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 90,
+     "clear": 90,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 90,
+     "clear": 90,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 3,
+      "A": 2,
+      "M": 6
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 0,
+      "R": 5,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 0,
+      "R": 5,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 0,
+      "R": 10,
+      "A": 5,
+      "M": 12
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "f2r": {
+    "per_word": {
+     "slots": 99,
+     "clear": 99,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 99,
+     "clear": 99,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 99,
+     "clear": 99,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 3,
+      "A": 2,
+      "M": 3
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 4,
+      "A": 3,
+      "M": 8
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "f2v": {
+    "per_word": {
+     "slots": 61,
+     "clear": 61,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 0,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 61,
+     "clear": 61,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 0,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 61,
+     "clear": 61,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 3,
+      "A": 3,
+      "M": 3
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 8,
+      "A": 7,
+      "M": 10
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "f3r": {
+    "per_word": {
+     "slots": 115,
+     "clear": 114,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 115,
+     "clear": 114,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 115,
+     "clear": 114,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 7,
+      "A": 8,
+      "M": 12
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 2,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 4,
+      "R": 2,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 4,
+      "R": 14,
+      "A": 15,
+      "M": 26
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "31": {
+    "per_word": {
+     "slots": 209,
+     "clear": 208,
+     "support": {
+      "T": 5,
+      "P": 7,
+      "R": 12,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ],
+      [
+       "f31v.4",
+       3
+      ]
+     ],
+     "first_path": [
+      [
+       37,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       40,
+       "f31r.6",
+       5,
+       "chedy"
+      ],
+      [
+       48,
+       "f31r.7",
+       5,
+       "qokedy"
+      ],
+      [
+       104,
+       "f31v.1",
+       3,
+       "otedy"
+      ]
+     ]
+    },
+    "per_word_join_comma": {
+     "slots": 209,
+     "clear": 208,
+     "support": {
+      "T": 5,
+      "P": 7,
+      "R": 12,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ],
+      [
+       "f31v.4",
+       3
+      ]
+     ],
+     "first_path": [
+      [
+       37,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       40,
+       "f31r.6",
+       5,
+       "chedy"
+      ],
+      [
+       48,
+       "f31r.7",
+       5,
+       "qokedy"
+      ],
+      [
+       104,
+       "f31v.1",
+       3,
+       "otedy"
+      ]
+     ]
+    },
+    "per_word_wide": {
+     "slots": 209,
+     "clear": 208,
+     "support": {
+      "T": 5,
+      "P": 7,
+      "R": 18,
+      "A": 9,
+      "M": 35
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 5,
+      "PRAM": 4,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ],
+      [
+       "f31v.4",
+       3
+      ]
+     ],
+     "first_path": [
+      [
+       37,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       40,
+       "f31r.6",
+       5,
+       "chedy"
+      ],
+      [
+       48,
+       "f31r.7",
+       5,
+       "qokedy"
+      ],
+      [
+       100,
+       "f31r.16",
+       1,
+       "oteor"
+      ],
+      [
+       104,
+       "f31v.1",
+       3,
+       "otedy"
+      ]
+     ],
+     "permuted_complete_of_999": 985
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 5,
+      "P": 12,
+      "R": 17,
+      "A": 6,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       184,
+       178,
+       "qokedy"
+      ],
+      [
+       201,
+       196,
+       "chedy"
+      ],
+      [
+       240,
+       234,
+       "qokedy"
+      ],
+      [
+       536,
+       531,
+       "otedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 5,
+      "P": 13,
+      "R": 18,
+      "A": 6,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       184,
+       178,
+       "qokedy"
+      ],
+      [
+       201,
+       196,
+       "chedy"
+      ],
+      [
+       240,
+       234,
+       "qokedy"
+      ],
+      [
+       536,
+       531,
+       "otedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 5,
+      "P": 13,
+      "R": 26,
+      "A": 14,
+      "M": 56
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 5,
+      "PRAM": 4,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       184,
+       178,
+       "qokedy"
+      ],
+      [
+       201,
+       196,
+       "chedy"
+      ],
+      [
+       240,
+       234,
+       "qokedy"
+      ],
+      [
+       509,
+       507,
+       "ot"
+      ],
+      [
+       533,
+       531,
+       "ot"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "1": {
+    "per_word": {
+     "slots": 302,
+     "clear": 292,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 3,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 302,
+     "clear": 292,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 3,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 302,
+     "clear": 292,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 12,
+      "A": 9,
+      "M": 24
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 12,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 10,
+      "A": 0,
+      "M": 1
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 12,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 10,
+      "A": 0,
+      "M": 2
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 12,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 4,
+      "R": 31,
+      "A": 21,
+      "M": 47
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "2": {
+    "per_word": {
+     "slots": 160,
+     "clear": 160,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 160,
+     "clear": 160,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 160,
+     "clear": 160,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 6,
+      "A": 5,
+      "M": 6
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 2,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 2,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 12,
+      "A": 10,
+      "M": 18
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "3": {
+    "per_word": {
+     "slots": 198,
+     "clear": 197,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 198,
+     "clear": 197,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 198,
+     "clear": 197,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 9,
+      "A": 10,
+      "M": 22
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 5,
+      "R": 2,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 6,
+      "R": 2,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 6,
+      "R": 18,
+      "A": 19,
+      "M": 40
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "f1r_to_f3r": {
+    "per_word": {
+     "slots": 577,
+     "clear": 566,
+     "support": {
+      "T": 0,
+      "P": 3,
+      "R": 4,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 577,
+     "clear": 566,
+     "support": {
+      "T": 0,
+      "P": 3,
+      "R": 4,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 577,
+     "clear": 566,
+     "support": {
+      "T": 0,
+      "P": 4,
+      "R": 25,
+      "A": 22,
+      "M": 42
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 13,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 6,
+      "R": 14,
+      "A": 3,
+      "M": 1
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 13,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 9,
+      "R": 14,
+      "A": 3,
+      "M": 2
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 13,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 10,
+      "R": 57,
+      "A": 46,
+      "M": 91
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   }
+  }
+ },
+ "ZL": {
+  "input": [
+   "ZL3b-n.txt",
+   "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+  ],
+  "control": {
+   "positions_1_based": [
+    18,
+    35,
+    52,
+    69,
+    86
+   ],
+   "positive": true,
+   "reverse": false,
+   "all_orders_passing": 1,
+   "all_orders": 120,
+   "exhaustive_toys": 4372
+  },
+  "bundles": {
+   "f31r": {
+    "per_word": {
+     "slots": 103,
+     "clear": 97,
+     "support": {
+      "T": 4,
+      "P": 3,
+      "R": 10,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       39,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       52,
+       "f31r.7",
+       7,
+       "chedy"
+      ],
+      [
+       55,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       90,
+       "f31r.13",
+       3,
+       "otedy"
+      ]
+     ]
+    },
+    "per_word_join_comma": {
+     "slots": 94,
+     "clear": 88,
+     "support": {
+      "T": 4,
+      "P": 2,
+      "R": 8,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       4
+      ]
+     ],
+     "first_path": [
+      [
+       34,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       46,
+       "f31r.7",
+       7,
+       "chedy"
+      ],
+      [
+       49,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       82,
+       "f31r.13",
+       3,
+       "otedy"
+      ]
+     ]
+    },
+    "per_word_wide": {
+     "slots": 103,
+     "clear": 97,
+     "support": {
+      "T": 4,
+      "P": 3,
+      "R": 11,
+      "A": 2,
+      "M": 10
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 5,
+      "PRAM": 4,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       39,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       52,
+       "f31r.7",
+       7,
+       "chedy"
+      ],
+      [
+       55,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       90,
+       "f31r.13",
+       3,
+       "otedy"
+      ],
+      [
+       97,
+       "f31r.14",
+       5,
+       "okeedy"
+      ]
+     ],
+     "permuted_complete_of_999": 567
+    },
+    "through_all_breaks": {
+     "variants": 16,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 4,
+      "P": 6,
+      "R": 12,
+      "A": 4,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       183,
+       177,
+       "qokedy"
+      ],
+      [
+       250,
+       245,
+       "chedy"
+      ],
+      [
+       264,
+       258,
+       "qokedy"
+      ],
+      [
+       451,
+       446,
+       "otedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 16,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 4,
+      "P": 7,
+      "R": 12,
+      "A": 5,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       183,
+       177,
+       "qokedy"
+      ],
+      [
+       250,
+       245,
+       "chedy"
+      ],
+      [
+       264,
+       258,
+       "qokedy"
+      ],
+      [
+       451,
+       446,
+       "otedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 16,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 4,
+      "P": 7,
+      "R": 14,
+      "A": 7,
+      "M": 26
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 5,
+      "PRAM": 4,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       183,
+       177,
+       "qokedy"
+      ],
+      [
+       250,
+       245,
+       "chedy"
+      ],
+      [
+       264,
+       258,
+       "qokedy"
+      ],
+      [
+       448,
+       446,
+       "ot"
+      ],
+      [
+       479,
+       477,
+       "ok"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "f1r": {
+    "per_word": {
+     "slots": 215,
+     "clear": 201,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 3,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 203,
+     "clear": 189,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 2,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 215,
+     "clear": 201,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 9,
+      "A": 7,
+      "M": 18
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 16,
+     "max_unknown": 9,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 5,
+      "A": 1,
+      "M": 2
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 16,
+     "max_unknown": 9,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 4,
+      "R": 5,
+      "A": 1,
+      "M": 3
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 16,
+     "max_unknown": 9,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 5,
+      "R": 20,
+      "A": 16,
+      "M": 34
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "f1v": {
+    "per_word": {
+     "slots": 92,
+     "clear": 91,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 81,
+     "clear": 80,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 92,
+     "clear": 91,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 2,
+      "A": 1,
+      "M": 5
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 2,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 0,
+      "R": 5,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 2,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 0,
+      "R": 5,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 2,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 0,
+      "R": 10,
+      "A": 5,
+      "M": 12
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "f2r": {
+    "per_word": {
+     "slots": 105,
+     "clear": 101,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 99,
+     "clear": 95,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 105,
+     "clear": 101,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 3,
+      "A": 2,
+      "M": 3
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 4,
+      "A": 3,
+      "M": 8
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "f2v": {
+    "per_word": {
+     "slots": 61,
+     "clear": 60,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 0,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 54,
+     "clear": 53,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 0,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 61,
+     "clear": 60,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 2,
+      "A": 2,
+      "M": 2
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 8,
+      "A": 7,
+      "M": 10
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "f3r": {
+    "per_word": {
+     "slots": 114,
+     "clear": 114,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 109,
+     "clear": 109,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 114,
+     "clear": 114,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 7,
+      "A": 8,
+      "M": 12
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 1,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 1,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 12,
+      "A": 14,
+      "M": 25
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "31": {
+    "per_word": {
+     "slots": 213,
+     "clear": 203,
+     "support": {
+      "T": 5,
+      "P": 7,
+      "R": 13,
+      "A": 4,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ],
+      [
+       "f31v.4",
+       3
+      ]
+     ],
+     "first_path": [
+      [
+       39,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       52,
+       "f31r.7",
+       7,
+       "chedy"
+      ],
+      [
+       55,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       90,
+       "f31r.13",
+       3,
+       "otedy"
+      ]
+     ]
+    },
+    "per_word_join_comma": {
+     "slots": 194,
+     "clear": 184,
+     "support": {
+      "T": 5,
+      "P": 6,
+      "R": 11,
+      "A": 4,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       4
+      ],
+      [
+       "f31v.4",
+       3
+      ]
+     ],
+     "first_path": [
+      [
+       34,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       46,
+       "f31r.7",
+       7,
+       "chedy"
+      ],
+      [
+       49,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       82,
+       "f31r.13",
+       3,
+       "otedy"
+      ]
+     ]
+    },
+    "per_word_wide": {
+     "slots": 213,
+     "clear": 203,
+     "support": {
+      "T": 5,
+      "P": 7,
+      "R": 18,
+      "A": 9,
+      "M": 35
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 5,
+      "PRAM": 4,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ],
+      [
+       "f31v.4",
+       3
+      ]
+     ],
+     "first_path": [
+      [
+       39,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       52,
+       "f31r.7",
+       7,
+       "chedy"
+      ],
+      [
+       55,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       90,
+       "f31r.13",
+       3,
+       "otedy"
+      ],
+      [
+       97,
+       "f31r.14",
+       5,
+       "okeedy"
+      ]
+     ],
+     "permuted_complete_of_999": 988
+    },
+    "through_all_breaks": {
+     "variants": 256,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 5,
+      "P": 12,
+      "R": 18,
+      "A": 7,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       183,
+       177,
+       "qokedy"
+      ],
+      [
+       250,
+       245,
+       "chedy"
+      ],
+      [
+       264,
+       258,
+       "qokedy"
+      ],
+      [
+       451,
+       446,
+       "otedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 256,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 5,
+      "P": 13,
+      "R": 18,
+      "A": 8,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       183,
+       177,
+       "qokedy"
+      ],
+      [
+       250,
+       245,
+       "chedy"
+      ],
+      [
+       264,
+       258,
+       "qokedy"
+      ],
+      [
+       451,
+       446,
+       "otedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 256,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 5,
+      "P": 13,
+      "R": 25,
+      "A": 15,
+      "M": 56
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 5,
+      "PRAM": 4,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       183,
+       177,
+       "qokedy"
+      ],
+      [
+       250,
+       245,
+       "chedy"
+      ],
+      [
+       264,
+       258,
+       "qokedy"
+      ],
+      [
+       448,
+       446,
+       "ot"
+      ],
+      [
+       479,
+       477,
+       "ok"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "1": {
+    "per_word": {
+     "slots": 307,
+     "clear": 292,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 4,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 284,
+     "clear": 269,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 3,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 307,
+     "clear": 292,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 11,
+      "A": 8,
+      "M": 23
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 32,
+     "max_unknown": 10,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 10,
+      "A": 1,
+      "M": 2
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 32,
+     "max_unknown": 10,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 4,
+      "R": 10,
+      "A": 1,
+      "M": 3
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 32,
+     "max_unknown": 10,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 5,
+      "R": 30,
+      "A": 21,
+      "M": 46
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "2": {
+    "per_word": {
+     "slots": 166,
+     "clear": 161,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 153,
+     "clear": 148,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 166,
+     "clear": 161,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 5,
+      "A": 4,
+      "M": 5
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 2,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 2,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 12,
+      "A": 10,
+      "M": 18
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "3": {
+    "per_word": {
+     "slots": 199,
+     "clear": 198,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 190,
+     "clear": 189,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 199,
+     "clear": 198,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 9,
+      "A": 10,
+      "M": 22
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 2,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 5,
+      "R": 1,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 2,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 5,
+      "R": 1,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 2,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 5,
+      "R": 16,
+      "A": 18,
+      "M": 39
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "f1r_to_f3r": {
+    "per_word": {
+     "slots": 587,
+     "clear": 567,
+     "support": {
+      "T": 0,
+      "P": 3,
+      "R": 5,
+      "A": 2,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 546,
+     "clear": 526,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 4,
+      "A": 2,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 587,
+     "clear": 567,
+     "support": {
+      "T": 0,
+      "P": 4,
+      "R": 23,
+      "A": 20,
+      "M": 40
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 32,
+     "max_unknown": 10,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 7,
+      "R": 13,
+      "A": 4,
+      "M": 2
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 32,
+     "max_unknown": 10,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 9,
+      "R": 13,
+      "A": 4,
+      "M": 3
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 32,
+     "max_unknown": 10,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 10,
+      "R": 54,
+      "A": 45,
+      "M": 89
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   }
+  }
+ },
+ "RF": {
+  "input": [
+   "structure/RF1b-e.txt",
+   "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782"
+  ],
+  "control": {
+   "positions_1_based": [
+    17,
+    34,
+    51,
+    68,
+    85
+   ],
+   "positive": true,
+   "reverse": false,
+   "all_orders_passing": 1,
+   "all_orders": 120,
+   "exhaustive_toys": 4372
+  },
+  "bundles": {
+   "f31r": {
+    "per_word": {
+     "slots": 101,
+     "clear": 89,
+     "support": {
+      "T": 4,
+      "P": 3,
+      "R": 9,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 3,
+      "PRAM": 2,
+      "TPRA": 3,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       6
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       38,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       51,
+       "f31r.7",
+       8,
+       "chedy"
+      ],
+      [
+       54,
+       "f31r.8",
+       2,
+       "qokedy"
+      ]
+     ]
+    },
+    "per_word_join_comma": {
+     "slots": 100,
+     "clear": 88,
+     "support": {
+      "T": 4,
+      "P": 3,
+      "R": 9,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 3,
+      "PRAM": 2,
+      "TPRA": 3,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       38,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       50,
+       "f31r.7",
+       7,
+       "chedy"
+      ],
+      [
+       53,
+       "f31r.8",
+       2,
+       "qokedy"
+      ]
+     ]
+    },
+    "per_word_wide": {
+     "slots": 101,
+     "clear": 89,
+     "support": {
+      "T": 4,
+      "P": 3,
+      "R": 10,
+      "A": 1,
+      "M": 9
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       6
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       38,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       51,
+       "f31r.7",
+       8,
+       "chedy"
+      ],
+      [
+       54,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       100,
+       "f31r.16",
+       1,
+       "oteor"
+      ]
+     ]
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 12,
+     "max_support_by_role": {
+      "T": 4,
+      "P": 6,
+      "R": 11,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 3,
+      "PRAM": 3,
+      "TPRA": 3,
+      "T": 1
+     },
+     "witness": [
+      [
+       185,
+       179,
+       "qokedy"
+      ],
+      [
+       252,
+       247,
+       "chedy"
+      ],
+      [
+       266,
+       260,
+       "qokedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 12,
+     "max_support_by_role": {
+      "T": 4,
+      "P": 9,
+      "R": 12,
+      "A": 5,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       185,
+       179,
+       "qokedy"
+      ],
+      [
+       202,
+       197,
+       "ched?"
+      ],
+      [
+       241,
+       235,
+       "qokedy"
+      ],
+      [
+       329,
+       324,
+       "oke?y"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 12,
+     "max_support_by_role": {
+      "T": 4,
+      "P": 9,
+      "R": 14,
+      "A": 7,
+      "M": 27
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 5,
+      "PRAM": 4,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       185,
+       179,
+       "qokedy"
+      ],
+      [
+       202,
+       197,
+       "ched?"
+      ],
+      [
+       241,
+       235,
+       "qokedy"
+      ],
+      [
+       329,
+       324,
+       "oke?y"
+      ],
+      [
+       331,
+       329,
+       "ok"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "f1r": {
+    "per_word": {
+     "slots": 210,
+     "clear": 187,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 2,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 206,
+     "clear": 183,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 2,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 210,
+     "clear": 187,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 8,
+      "A": 7,
+      "M": 18
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 17,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 6,
+      "A": 1,
+      "M": 2
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 17,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 6,
+      "R": 6,
+      "A": 1,
+      "M": 4
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 17,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 8,
+      "R": 24,
+      "A": 19,
+      "M": 36
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "f1v": {
+    "per_word": {
+     "slots": 86,
+     "clear": 83,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 85,
+     "clear": 82,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 86,
+     "clear": 83,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 3,
+      "A": 2,
+      "M": 5
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 0,
+      "R": 5,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 0,
+      "R": 5,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 2,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 0,
+      "R": 10,
+      "A": 5,
+      "M": 12
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "f2r": {
+    "per_word": {
+     "slots": 101,
+     "clear": 97,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 101,
+     "clear": 97,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 101,
+     "clear": 97,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 3,
+      "A": 2,
+      "M": 3
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 5,
+      "A": 4,
+      "M": 8
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "f2v": {
+    "per_word": {
+     "slots": 56,
+     "clear": 53,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 0,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 56,
+     "clear": 53,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 0,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 56,
+     "clear": 53,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 3,
+      "A": 3,
+      "M": 3
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 8,
+      "A": 7,
+      "M": 10
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "f3r": {
+    "per_word": {
+     "slots": 112,
+     "clear": 106,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 111,
+     "clear": 105,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 112,
+     "clear": 106,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 7,
+      "A": 8,
+      "M": 12
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 5,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 1,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 5,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 4,
+      "R": 1,
+      "A": 3,
+      "M": 1
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 5,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 5,
+      "R": 14,
+      "A": 16,
+      "M": 27
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "31": {
+    "per_word": {
+     "slots": 206,
+     "clear": 180,
+     "support": {
+      "T": 4,
+      "P": 7,
+      "R": 11,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       6
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       38,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       51,
+       "f31r.7",
+       8,
+       "chedy"
+      ],
+      [
+       54,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       104,
+       "f31v.1",
+       3,
+       "otedy"
+      ]
+     ]
+    },
+    "per_word_join_comma": {
+     "slots": 205,
+     "clear": 179,
+     "support": {
+      "T": 4,
+      "P": 7,
+      "R": 11,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       38,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       50,
+       "f31r.7",
+       7,
+       "chedy"
+      ],
+      [
+       53,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       103,
+       "f31v.1",
+       3,
+       "otedy"
+      ]
+     ]
+    },
+    "per_word_wide": {
+     "slots": 206,
+     "clear": 180,
+     "support": {
+      "T": 4,
+      "P": 7,
+      "R": 16,
+      "A": 8,
+      "M": 34
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 5,
+      "PRAM": 4,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       6
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       38,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       51,
+       "f31r.7",
+       8,
+       "chedy"
+      ],
+      [
+       54,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       100,
+       "f31r.16",
+       1,
+       "oteor"
+      ],
+      [
+       104,
+       "f31v.1",
+       3,
+       "otedy"
+      ]
+     ],
+     "permuted_complete_of_999": 970
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 25,
+     "max_support_by_role": {
+      "T": 4,
+      "P": 12,
+      "R": 16,
+      "A": 6,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       185,
+       179,
+       "qokedy"
+      ],
+      [
+       252,
+       247,
+       "chedy"
+      ],
+      [
+       266,
+       260,
+       "qokedy"
+      ],
+      [
+       538,
+       533,
+       "otedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 25,
+     "max_support_by_role": {
+      "T": 5,
+      "P": 17,
+      "R": 20,
+      "A": 10,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       185,
+       179,
+       "qokedy"
+      ],
+      [
+       202,
+       197,
+       "ched?"
+      ],
+      [
+       241,
+       235,
+       "qokedy"
+      ],
+      [
+       329,
+       324,
+       "oke?y"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 25,
+     "max_support_by_role": {
+      "T": 5,
+      "P": 17,
+      "R": 28,
+      "A": 18,
+      "M": 59
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 5,
+      "PRAM": 4,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       185,
+       179,
+       "qokedy"
+      ],
+      [
+       202,
+       197,
+       "ched?"
+      ],
+      [
+       241,
+       235,
+       "qokedy"
+      ],
+      [
+       329,
+       324,
+       "oke?y"
+      ],
+      [
+       331,
+       329,
+       "ok"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "1": {
+    "per_word": {
+     "slots": 296,
+     "clear": 270,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 3,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 291,
+     "clear": 265,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 3,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 296,
+     "clear": 270,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 11,
+      "A": 9,
+      "M": 23
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 19,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 11,
+      "A": 1,
+      "M": 2
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 19,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 6,
+      "R": 11,
+      "A": 1,
+      "M": 4
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 19,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 8,
+      "R": 34,
+      "A": 24,
+      "M": 48
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "2": {
+    "per_word": {
+     "slots": 157,
+     "clear": 150,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 157,
+     "clear": 150,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 157,
+     "clear": 150,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 6,
+      "A": 5,
+      "M": 6
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 2,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 2,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 13,
+      "A": 11,
+      "M": 18
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "3": {
+    "per_word": {
+     "slots": 195,
+     "clear": 187,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 194,
+     "clear": 186,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 195,
+     "clear": 187,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 9,
+      "A": 10,
+      "M": 22
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 7,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 5,
+      "R": 1,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 7,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 6,
+      "R": 2,
+      "A": 3,
+      "M": 1
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 7,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 7,
+      "R": 19,
+      "A": 20,
+      "M": 41
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "f1r_to_f3r": {
+    "per_word": {
+     "slots": 565,
+     "clear": 526,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 4,
+      "A": 2,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 559,
+     "clear": 520,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 4,
+      "A": 2,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 565,
+     "clear": 526,
+     "support": {
+      "T": 0,
+      "P": 4,
+      "R": 24,
+      "A": 22,
+      "M": 41
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 25,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 8,
+      "R": 14,
+      "A": 4,
+      "M": 2
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 25,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 13,
+      "R": 14,
+      "A": 4,
+      "M": 5
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 25,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 16,
+      "R": 61,
+      "A": 51,
+      "M": 93
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   }
+  }
+ },
+ "RFred": {
+  "input": [
+   "calendar/RF1b-er.txt",
+   "eb857a1f353b18983fbc25b954e1bbce227a26d99cefabfda9206ff9b57644d2"
+  ],
+  "control": {
+   "positions_1_based": [
+    17,
+    34,
+    51,
+    68,
+    85
+   ],
+   "positive": true,
+   "reverse": false,
+   "all_orders_passing": 1,
+   "all_orders": 120,
+   "exhaustive_toys": 4372
+  },
+  "bundles": {
+   "f31r": {
+    "per_word": {
+     "slots": 101,
+     "clear": 101,
+     "support": {
+      "T": 4,
+      "P": 3,
+      "R": 9,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 3,
+      "PRAM": 2,
+      "TPRA": 3,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       6
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       38,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       51,
+       "f31r.7",
+       8,
+       "chedy"
+      ],
+      [
+       54,
+       "f31r.8",
+       2,
+       "qokedy"
+      ]
+     ]
+    },
+    "per_word_join_comma": {
+     "slots": 100,
+     "clear": 100,
+     "support": {
+      "T": 4,
+      "P": 3,
+      "R": 9,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 3,
+      "PRAM": 2,
+      "TPRA": 3,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       38,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       50,
+       "f31r.7",
+       7,
+       "chedy"
+      ],
+      [
+       53,
+       "f31r.8",
+       2,
+       "qokedy"
+      ]
+     ]
+    },
+    "per_word_wide": {
+     "slots": 101,
+     "clear": 101,
+     "support": {
+      "T": 4,
+      "P": 3,
+      "R": 10,
+      "A": 1,
+      "M": 9
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       6
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ]
+     ],
+     "first_path": [
+      [
+       38,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       51,
+       "f31r.7",
+       8,
+       "chedy"
+      ],
+      [
+       54,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       100,
+       "f31r.16",
+       1,
+       "oteor"
+      ]
+     ]
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 4,
+      "P": 6,
+      "R": 11,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 3,
+      "PRAM": 3,
+      "TPRA": 3,
+      "T": 1
+     },
+     "witness": [
+      [
+       185,
+       179,
+       "qokedy"
+      ],
+      [
+       252,
+       247,
+       "chedy"
+      ],
+      [
+       266,
+       260,
+       "qokedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 4,
+      "P": 6,
+      "R": 11,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 3,
+      "PRAM": 3,
+      "TPRA": 3,
+      "T": 1
+     },
+     "witness": [
+      [
+       185,
+       179,
+       "qokedy"
+      ],
+      [
+       252,
+       247,
+       "chedy"
+      ],
+      [
+       266,
+       260,
+       "qokedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 4,
+      "P": 6,
+      "R": 13,
+      "A": 5,
+      "M": 25
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 4,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       185,
+       179,
+       "qokedy"
+      ],
+      [
+       252,
+       247,
+       "chedy"
+      ],
+      [
+       266,
+       260,
+       "qokedy"
+      ],
+      [
+       511,
+       509,
+       "ot"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "f1r": {
+    "per_word": {
+     "slots": 210,
+     "clear": 207,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 2,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 206,
+     "clear": 203,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 2,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 210,
+     "clear": 207,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 8,
+      "A": 7,
+      "M": 18
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 3,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 5,
+      "A": 1,
+      "M": 2
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 3,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 4,
+      "R": 5,
+      "A": 1,
+      "M": 3
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 3,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 5,
+      "R": 19,
+      "A": 15,
+      "M": 32
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "f1v": {
+    "per_word": {
+     "slots": 86,
+     "clear": 86,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 85,
+     "clear": 85,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 86,
+     "clear": 86,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 3,
+      "A": 2,
+      "M": 5
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 0,
+      "R": 5,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 0,
+      "R": 5,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 0,
+      "R": 10,
+      "A": 5,
+      "M": 11
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "f2r": {
+    "per_word": {
+     "slots": 101,
+     "clear": 101,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 101,
+     "clear": 101,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 101,
+     "clear": 101,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 3,
+      "A": 2,
+      "M": 3
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 5,
+      "A": 4,
+      "M": 8
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "f2v": {
+    "per_word": {
+     "slots": 56,
+     "clear": 56,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 0,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 56,
+     "clear": 56,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 0,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 56,
+     "clear": 56,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 3,
+      "A": 3,
+      "M": 3
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 1,
+      "R": 8,
+      "A": 7,
+      "M": 9
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "f3r": {
+    "per_word": {
+     "slots": 112,
+     "clear": 111,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 111,
+     "clear": 110,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 112,
+     "clear": 111,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 7,
+      "A": 8,
+      "M": 12
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 1,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 4,
+      "R": 1,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 4,
+      "R": 13,
+      "A": 15,
+      "M": 26
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "31": {
+    "per_word": {
+     "slots": 206,
+     "clear": 206,
+     "support": {
+      "T": 5,
+      "P": 7,
+      "R": 12,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       6
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ],
+      [
+       "f31v.4",
+       3
+      ]
+     ],
+     "first_path": [
+      [
+       38,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       51,
+       "f31r.7",
+       8,
+       "chedy"
+      ],
+      [
+       54,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       104,
+       "f31v.1",
+       3,
+       "otedy"
+      ]
+     ]
+    },
+    "per_word_join_comma": {
+     "slots": 205,
+     "clear": 205,
+     "support": {
+      "T": 5,
+      "P": 7,
+      "R": 12,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       5
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ],
+      [
+       "f31v.4",
+       3
+      ]
+     ],
+     "first_path": [
+      [
+       38,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       50,
+       "f31r.7",
+       7,
+       "chedy"
+      ],
+      [
+       53,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       103,
+       "f31v.1",
+       3,
+       "otedy"
+      ]
+     ]
+    },
+    "per_word_wide": {
+     "slots": 206,
+     "clear": 206,
+     "support": {
+      "T": 5,
+      "P": 7,
+      "R": 17,
+      "A": 8,
+      "M": 34
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 5,
+      "PRAM": 4,
+      "TPRA": 4,
+      "T": 1
+     },
+     "first_T": [
+      [
+       "f31r.6",
+       2
+      ],
+      [
+       "f31r.7",
+       6
+      ],
+      [
+       "f31r.8",
+       2
+      ],
+      [
+       "f31r.10",
+       5
+      ],
+      [
+       "f31v.4",
+       3
+      ]
+     ],
+     "first_path": [
+      [
+       38,
+       "f31r.6",
+       2,
+       "qokedy"
+      ],
+      [
+       51,
+       "f31r.7",
+       8,
+       "chedy"
+      ],
+      [
+       54,
+       "f31r.8",
+       2,
+       "qokedy"
+      ],
+      [
+       100,
+       "f31r.16",
+       1,
+       "oteor"
+      ],
+      [
+       104,
+       "f31v.1",
+       3,
+       "otedy"
+      ]
+     ],
+     "permuted_complete_of_999": 981
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 5,
+      "P": 12,
+      "R": 17,
+      "A": 6,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       185,
+       179,
+       "qokedy"
+      ],
+      [
+       252,
+       247,
+       "chedy"
+      ],
+      [
+       266,
+       260,
+       "qokedy"
+      ],
+      [
+       538,
+       533,
+       "otedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 5,
+      "P": 12,
+      "R": 17,
+      "A": 6,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 4,
+      "PRAM": 3,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       185,
+       179,
+       "qokedy"
+      ],
+      [
+       252,
+       247,
+       "chedy"
+      ],
+      [
+       266,
+       260,
+       "qokedy"
+      ],
+      [
+       538,
+       533,
+       "otedy"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 5,
+      "P": 12,
+      "R": 24,
+      "A": 13,
+      "M": 55
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 5,
+      "PRAM": 4,
+      "TPRA": 4,
+      "T": 1
+     },
+     "witness": [
+      [
+       185,
+       179,
+       "qokedy"
+      ],
+      [
+       252,
+       247,
+       "chedy"
+      ],
+      [
+       266,
+       260,
+       "qokedy"
+      ],
+      [
+       511,
+       509,
+       "ot"
+      ],
+      [
+       535,
+       533,
+       "ot"
+      ]
+     ],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "1": {
+    "per_word": {
+     "slots": 296,
+     "clear": 293,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 3,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 291,
+     "clear": 288,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 3,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 296,
+     "clear": 293,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 11,
+      "A": 9,
+      "M": 23
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 3,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 2,
+      "R": 10,
+      "A": 1,
+      "M": 2
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 3,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 4,
+      "R": 10,
+      "A": 1,
+      "M": 3
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 3,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 5,
+      "R": 29,
+      "A": 20,
+      "M": 43
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "2": {
+    "per_word": {
+     "slots": 157,
+     "clear": 157,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 157,
+     "clear": 157,
+     "support": {
+      "T": 0,
+      "P": 0,
+      "R": 1,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 0,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 157,
+     "clear": 157,
+     "support": {
+      "T": 0,
+      "P": 1,
+      "R": 6,
+      "A": 5,
+      "M": 6
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 2,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 2,
+      "A": 0,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 2,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 0,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 3,
+      "R": 13,
+      "A": 11,
+      "M": 17
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": false
+    }
+   },
+   "3": {
+    "per_word": {
+     "slots": 195,
+     "clear": 194,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 194,
+     "clear": 193,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 0,
+      "A": 1,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 195,
+     "clear": 194,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 9,
+      "A": 10,
+      "M": 22
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 5,
+      "R": 1,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 6,
+      "R": 1,
+      "A": 3,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 1,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 1,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 6,
+      "R": 17,
+      "A": 19,
+      "M": 40
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   },
+   "f1r_to_f3r": {
+    "per_word": {
+     "slots": 565,
+     "clear": 561,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 4,
+      "A": 2,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_join_comma": {
+     "slots": 559,
+     "clear": 555,
+     "support": {
+      "T": 0,
+      "P": 2,
+      "R": 4,
+      "A": 2,
+      "M": 0
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "per_word_wide": {
+     "slots": 565,
+     "clear": 561,
+     "support": {
+      "T": 0,
+      "P": 4,
+      "R": 24,
+      "A": 22,
+      "M": 41
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "first_T": [],
+     "first_path": []
+    },
+    "through_all_breaks": {
+     "variants": 1,
+     "max_unknown": 4,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 8,
+      "R": 13,
+      "A": 4,
+      "M": 2
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 3,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter": {
+     "variants": 1,
+     "max_unknown": 4,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 11,
+      "R": 13,
+      "A": 4,
+      "M": 3
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    },
+    "any_one_letter_wide": {
+     "variants": 1,
+     "max_unknown": 4,
+     "max_support_by_role": {
+      "T": 0,
+      "P": 12,
+      "R": 55,
+      "A": 46,
+      "M": 86
+     },
+     "path_prefix_lengths": {
+      "TPRAM": 0,
+      "PRAM": 4,
+      "TPRA": 0,
+      "T": 0
+     },
+     "witness": [],
+     "unrestricted_unknown_TRIVIALLY_admits_any_sequence": true
+    }
+   }
+  }
+ }
+}
