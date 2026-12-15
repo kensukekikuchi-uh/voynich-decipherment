@@ -1,0 +1,911 @@
+{
+ "IT/planted": {
+  "expectedCuts": [
+   [
+    0,
+    4,
+    10,
+    15,
+    21,
+    24,
+    28,
+    34
+   ],
+   [
+    0,
+    5,
+    12,
+    18,
+    24,
+    27,
+    31,
+    35
+   ],
+   [
+    35,
+    41,
+    45,
+    51,
+    55,
+    60,
+    66,
+    69
+   ]
+  ],
+  "score": {
+   "distinctStarts": 1,
+   "example": {
+    "Astarts_2_517_6": [
+     0,
+     10,
+     28
+    ],
+    "Bstart_6374": 12,
+    "Ccuts": [
+     35,
+     41,
+     45,
+     51,
+     55,
+     60,
+     66,
+     69
+    ],
+    "words": [
+     "fachys",
+     "ykal",
+     "ataiin",
+     "shol",
+     "shory",
+     "cthres",
+     "kor"
+    ]
+   },
+   "longest": {
+    "Astarts_2_517_6": [
+     0,
+     10,
+     28
+    ],
+    "Bstart_6374": 12,
+    "Ccuts": [
+     35,
+     41,
+     45,
+     51,
+     55,
+     60,
+     66,
+     69
+    ],
+    "words": [
+     "fachys",
+     "ykal",
+     "ataiin",
+     "shol",
+     "shory",
+     "cthres",
+     "kor"
+    ]
+   },
+   "m": 3,
+   "nCHist": {
+    "34": 3
+   },
+   "segmentations": 3
+  }
+ },
+ "IT/strict": {
+  "gaps": [
+   40,
+   0,
+   0
+  ],
+  "lengths": [
+   998,
+   589,
+   815
+  ],
+  "scores": [
+   {
+    "distinctStarts": 0,
+    "example": null,
+    "longest": null,
+    "m": 3,
+    "nCHist": {},
+    "segmentations": 0
+   },
+   {
+    "distinctStarts": 0,
+    "example": null,
+    "longest": null,
+    "m": 2,
+    "nCHist": {},
+    "segmentations": 0
+   },
+   {
+    "distinctStarts": 9,
+    "example": {
+     "Astarts_2_517_6": [
+      271,
+      756,
+      979
+     ],
+     "Bstart_6374": 466,
+     "Ccuts": [
+      102,
+      103,
+      107,
+      108,
+      109,
+      111,
+      112,
+      113
+     ],
+     "words": [
+      "e",
+      "olch",
+      "e",
+      "y",
+      "ch",
+      "k",
+      "e"
+     ]
+    },
+    "longest": {
+     "Astarts_2_517_6": [
+      31,
+      407,
+      939
+     ],
+     "Bstart_6374": 454,
+     "Ccuts": [
+      691,
+      693,
+      694,
+      695,
+      696,
+      702,
+      704,
+      705
+     ],
+     "words": [
+      "sh",
+      "e",
+      "e",
+      "d",
+      "ydaiin",
+      "sh",
+      "o"
+     ]
+    },
+    "m": 1,
+    "nCHist": {
+     "8": 1,
+     "9": 1,
+     "11": 7,
+     "12": 1,
+     "13": 2,
+     "14": 2
+    },
+    "segmentations": 14
+   }
+  ],
+  "wild": [
+   0,
+   0,
+   0
+  ]
+ },
+ "IT/wildA": {
+  "gaps": [
+   0,
+   0,
+   0
+  ],
+  "lengths": [
+   998,
+   589,
+   815
+  ],
+  "scores": [
+   {
+    "distinctStarts": 0,
+    "example": null,
+    "longest": null,
+    "m": 3,
+    "nCHist": {},
+    "segmentations": 0
+   },
+   {
+    "distinctStarts": 0,
+    "example": null,
+    "longest": null,
+    "m": 2,
+    "nCHist": {},
+    "segmentations": 0
+   },
+   {
+    "distinctStarts": 29,
+    "example": {
+     "Astarts_2_517_6": [
+      142,
+      916,
+      992
+     ],
+     "Bstart_6374": 306,
+     "Ccuts": [
+      94,
+      95,
+      97,
+      102,
+      103,
+      105,
+      107,
+      108
+     ],
+     "words": [
+      "k",
+      "eo",
+      "dyqok",
+      "e",
+      "ol",
+      "ch",
+      "e"
+     ]
+    },
+    "longest": {
+     "Astarts_2_517_6": [
+      31,
+      906,
+      939
+     ],
+     "Bstart_6374": 564,
+     "Ccuts": [
+      260,
+      262,
+      263,
+      265,
+      267,
+      275,
+      277,
+      278
+     ],
+     "words": [
+      "ch",
+      "e",
+      "os",
+      "dy",
+      "okaiinko",
+      "sh",
+      "o"
+     ]
+    },
+    "m": 1,
+    "nCHist": {
+     "7": 3,
+     "8": 7,
+     "9": 8,
+     "10": 6,
+     "11": 11,
+     "12": 6,
+     "13": 6,
+     "14": 6,
+     "18": 1
+    },
+    "segmentations": 54
+   }
+  ],
+  "wild": [
+   12,
+   0,
+   0
+  ]
+ },
+ "RF/planted": {
+  "expectedCuts": [
+   [
+    0,
+    4,
+    10,
+    15,
+    21,
+    24,
+    28,
+    34
+   ],
+   [
+    0,
+    5,
+    8,
+    14,
+    20,
+    23,
+    27,
+    34
+   ],
+   [
+    35,
+    41,
+    45,
+    51,
+    55,
+    60,
+    66,
+    69
+   ]
+  ],
+  "score": {
+   "distinctStarts": 1,
+   "example": {
+    "Astarts_2_517_6": [
+     0,
+     10,
+     28
+    ],
+    "Bstart_6374": 8,
+    "Ccuts": [
+     35,
+     41,
+     45,
+     51,
+     55,
+     60,
+     66,
+     69
+    ],
+    "words": [
+     "fachys",
+     "ykal",
+     "ataiin",
+     "shol",
+     "shory",
+     "ctoses",
+     "kor"
+    ]
+   },
+   "longest": {
+    "Astarts_2_517_6": [
+     0,
+     10,
+     28
+    ],
+    "Bstart_6374": 8,
+    "Ccuts": [
+     35,
+     41,
+     45,
+     51,
+     55,
+     60,
+     66,
+     69
+    ],
+    "words": [
+     "fachys",
+     "ykal",
+     "ataiin",
+     "shol",
+     "shory",
+     "ctoses",
+     "kor"
+    ]
+   },
+   "m": 3,
+   "nCHist": {
+    "34": 1
+   },
+   "segmentations": 1
+  }
+ },
+ "RF/strict": {
+  "gaps": [
+   12,
+   0,
+   0
+  ],
+  "lengths": [
+   999,
+   589,
+   816
+  ],
+  "scores": [
+   {
+    "distinctStarts": 0,
+    "example": null,
+    "longest": null,
+    "m": 3,
+    "nCHist": {},
+    "segmentations": 0
+   },
+   {
+    "distinctStarts": 0,
+    "example": null,
+    "longest": null,
+    "m": 2,
+    "nCHist": {},
+    "segmentations": 0
+   },
+   {
+    "distinctStarts": 11,
+    "example": {
+     "Astarts_2_517_6": [
+      269,
+      753,
+      979
+     ],
+     "Bstart_6374": 466,
+     "Ccuts": [
+      102,
+      103,
+      107,
+      108,
+      109,
+      111,
+      112,
+      113
+     ],
+     "words": [
+      "e",
+      "olch",
+      "e",
+      "y",
+      "ch",
+      "k",
+      "e"
+     ]
+    },
+    "longest": {
+     "Astarts_2_517_6": [
+      31,
+      404,
+      931
+     ],
+     "Bstart_6374": 454,
+     "Ccuts": [
+      691,
+      693,
+      694,
+      695,
+      696,
+      702,
+      704,
+      705
+     ],
+     "words": [
+      "sh",
+      "e",
+      "e",
+      "d",
+      "ydaiin",
+      "sh",
+      "o"
+     ]
+    },
+    "m": 1,
+    "nCHist": {
+     "8": 2,
+     "9": 3,
+     "11": 7,
+     "12": 1,
+     "13": 2,
+     "14": 2
+    },
+    "segmentations": 17
+   }
+  ],
+  "wild": [
+   0,
+   0,
+   0
+  ]
+ },
+ "RF/wildA": {
+  "gaps": [
+   0,
+   0,
+   0
+  ],
+  "lengths": [
+   999,
+   589,
+   816
+  ],
+  "scores": [
+   {
+    "distinctStarts": 0,
+    "example": null,
+    "longest": null,
+    "m": 3,
+    "nCHist": {},
+    "segmentations": 0
+   },
+   {
+    "distinctStarts": 0,
+    "example": null,
+    "longest": null,
+    "m": 2,
+    "nCHist": {},
+    "segmentations": 0
+   },
+   {
+    "distinctStarts": 12,
+    "example": {
+     "Astarts_2_517_6": [
+      269,
+      753,
+      979
+     ],
+     "Bstart_6374": 466,
+     "Ccuts": [
+      102,
+      103,
+      107,
+      108,
+      109,
+      111,
+      112,
+      113
+     ],
+     "words": [
+      "e",
+      "olch",
+      "e",
+      "y",
+      "ch",
+      "k",
+      "e"
+     ]
+    },
+    "longest": {
+     "Astarts_2_517_6": [
+      31,
+      404,
+      968
+     ],
+     "Bstart_6374": 454,
+     "Ccuts": [
+      691,
+      693,
+      694,
+      695,
+      696,
+      702,
+      704,
+      705
+     ],
+     "words": [
+      "sh",
+      "e",
+      "e",
+      "d",
+      "ydaiin",
+      "sh",
+      "o"
+     ]
+    },
+    "m": 1,
+    "nCHist": {
+     "7": 1,
+     "8": 3,
+     "9": 5,
+     "10": 1,
+     "11": 7,
+     "12": 1,
+     "13": 2,
+     "14": 2
+    },
+    "segmentations": 22
+   }
+  ],
+  "wild": [
+   3,
+   0,
+   0
+  ]
+ },
+ "ZL/first": {
+  "gaps": [
+   9,
+   1,
+   2
+  ],
+  "lengths": [
+   999,
+   590,
+   817
+  ],
+  "scores": [
+   {
+    "distinctStarts": 0,
+    "example": null,
+    "longest": null,
+    "m": 3,
+    "nCHist": {},
+    "segmentations": 0
+   },
+   {
+    "distinctStarts": 0,
+    "example": null,
+    "longest": null,
+    "m": 2,
+    "nCHist": {},
+    "segmentations": 0
+   },
+   {
+    "distinctStarts": 13,
+    "example": {
+     "Astarts_2_517_6": [
+      271,
+      754,
+      980
+     ],
+     "Bstart_6374": 467,
+     "Ccuts": [
+      102,
+      103,
+      107,
+      108,
+      109,
+      111,
+      112,
+      113
+     ],
+     "words": [
+      "e",
+      "olch",
+      "e",
+      "y",
+      "ch",
+      "k",
+      "e"
+     ]
+    },
+    "longest": {
+     "Astarts_2_517_6": [
+      31,
+      406,
+      939
+     ],
+     "Bstart_6374": 455,
+     "Ccuts": [
+      692,
+      694,
+      695,
+      696,
+      697,
+      703,
+      705,
+      706
+     ],
+     "words": [
+      "sh",
+      "e",
+      "e",
+      "d",
+      "ydaiin",
+      "sh",
+      "o"
+     ]
+    },
+    "m": 1,
+    "nCHist": {
+     "8": 4,
+     "9": 3,
+     "11": 5,
+     "12": 1,
+     "13": 3,
+     "14": 2
+    },
+    "segmentations": 18
+   }
+  ],
+  "wild": [
+   0,
+   0,
+   0
+  ]
+ },
+ "ZL/planted": {
+  "expectedCuts": [
+   [
+    0,
+    4,
+    8,
+    13,
+    19,
+    25,
+    30,
+    33
+   ],
+   [
+    0,
+    7,
+    11,
+    14,
+    20,
+    26,
+    30,
+    33
+   ],
+   [
+    35,
+    41,
+    45,
+    51,
+    55,
+    60,
+    63,
+    69
+   ]
+  ],
+  "score": {
+   "distinctStarts": 1,
+   "example": {
+    "Astarts_2_517_6": [
+     0,
+     8,
+     522
+    ],
+    "Bstart_6374": 11,
+    "Ccuts": [
+     35,
+     41,
+     45,
+     51,
+     55,
+     60,
+     63,
+     69
+    ],
+    "words": [
+     "fachys",
+     "ykal",
+     "ataiin",
+     "shol",
+     "shory",
+     "kor",
+     "sholdy"
+    ]
+   },
+   "longest": {
+    "Astarts_2_517_6": [
+     0,
+     8,
+     522
+    ],
+    "Bstart_6374": 11,
+    "Ccuts": [
+     35,
+     41,
+     45,
+     51,
+     55,
+     60,
+     63,
+     69
+    ],
+    "words": [
+     "fachys",
+     "ykal",
+     "ataiin",
+     "shol",
+     "shory",
+     "kor",
+     "sholdy"
+    ]
+   },
+   "m": 3,
+   "nCHist": {
+    "34": 1
+   },
+   "segmentations": 1
+  }
+ },
+ "ZL/strict": {
+  "gaps": [
+   65,
+   20,
+   57
+  ],
+  "lengths": [
+   999,
+   590,
+   817
+  ],
+  "scores": [
+   {
+    "distinctStarts": 0,
+    "example": null,
+    "longest": null,
+    "m": 3,
+    "nCHist": {},
+    "segmentations": 0
+   },
+   {
+    "distinctStarts": 0,
+    "example": null,
+    "longest": null,
+    "m": 2,
+    "nCHist": {},
+    "segmentations": 0
+   },
+   {
+    "distinctStarts": 11,
+    "example": {
+     "Astarts_2_517_6": [
+      271,
+      754,
+      980
+     ],
+     "Bstart_6374": 467,
+     "Ccuts": [
+      102,
+      103,
+      107,
+      108,
+      109,
+      111,
+      112,
+      113
+     ],
+     "words": [
+      "e",
+      "olch",
+      "e",
+      "y",
+      "ch",
+      "k",
+      "e"
+     ]
+    },
+    "longest": {
+     "Astarts_2_517_6": [
+      651,
+      791,
+      995
+     ],
+     "Bstart_6374": 239,
+     "Ccuts": [
+      586,
+      587,
+      593,
+      594,
+      596,
+      597,
+      598,
+      599
+     ],
+     "words": [
+      "o",
+      "rainda",
+      "i",
+      "ro",
+      "d",
+      "a",
+      "i"
+     ]
+    },
+    "m": 1,
+    "nCHist": {
+     "8": 4,
+     "9": 3,
+     "11": 5,
+     "12": 1,
+     "13": 1
+    },
+    "segmentations": 14
+   }
+  ],
+  "wild": [
+   0,
+   0,
+   0
+  ]
+ },
+ "control": {
+  "atLeastOneSolution": 23,
+  "independentBruteToys": 33,
+  "validCuts": 23
+ }
+}

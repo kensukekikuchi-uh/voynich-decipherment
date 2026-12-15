@@ -1,0 +1,327 @@
+{
+ "IT": {
+  "groups": {
+   "bestCount": 1,
+   "bestScore": 9,
+   "compared": 3143560,
+   "histogramByScore": {
+    "0": 3062346,
+    "1": 79608,
+    "2": 1281,
+    "3": 11,
+    "4": 203,
+    "5": 110,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 1
+   },
+   "minChanges": 0,
+   "pairs": {
+    "AB": {
+     "bestScore": 2,
+     "compared": 22454,
+     "perfect": 1
+    },
+    "AC": {
+     "bestScore": 5,
+     "compared": 28840,
+     "perfect": 1
+    },
+    "BC": {
+     "bestScore": 4,
+     "compared": 15260,
+     "perfect": 1
+    }
+   },
+   "perfect": 1,
+   "windows": [
+    206,
+    109,
+    140
+   ],
+   "witness": [
+    [
+     "IT",
+     "f1r.1:1..f1r.1:7",
+     "forward",
+     "ykal sholdy shory fachys kor sory cthres"
+    ],
+    [
+     "IT",
+     "f34v.1:1..f34v.1:7",
+     "forward",
+     "ckhar chtaiin cthres ataiin kor shol shar"
+    ],
+    [
+     "IT",
+     "f88v.6:1..f88v.6:7",
+     "forward",
+     "fachys ykal ataiin shol shory cthres kor"
+    ]
+   ]
+  },
+  "locations": [
+   [
+    "IT",
+    "f1r.1:1..f1r.1:7",
+    "forward",
+    "ykal sholdy shory fachys kor sory cthres"
+   ],
+   [
+    "IT",
+    "f34v.1:1..f34v.1:7",
+    "forward",
+    "ckhar chtaiin cthres ataiin kor shol shar"
+   ],
+   [
+    "IT",
+    "f88v.6:1..f88v.6:7",
+    "forward",
+    "fachys ykal ataiin shol shory cthres kor"
+   ]
+  ],
+  "orders": {
+   "alignmentsByOrder": {
+    "1234567": 1
+   },
+   "consistentAB": 1,
+   "consistentABwithAtLeastOnePermutation": 1,
+   "multisetABC": 1,
+   "ordersPassing": 1,
+   "totalOrders": 5040,
+   "trueOrderCount": 1
+  },
+  "seed": [
+   "fachys",
+   "ykal",
+   "ataiin",
+   "shol",
+   "shory",
+   "cthres",
+   "kor",
+   "sholdy",
+   "sory",
+   "ckhar",
+   "chtaiin",
+   "shar"
+  ]
+ },
+ "RF": {
+  "groups": {
+   "bestCount": 1,
+   "bestScore": 9,
+   "compared": 3147516,
+   "histogramByScore": {
+    "0": 3069024,
+    "1": 76970,
+    "2": 1198,
+    "3": 10,
+    "4": 201,
+    "5": 112,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 1
+   },
+   "minChanges": 0,
+   "pairs": {
+    "AB": {
+     "bestScore": 2,
+     "compared": 22644,
+     "perfect": 1
+    },
+    "AC": {
+     "bestScore": 5,
+     "compared": 28356,
+     "perfect": 1
+    },
+    "BC": {
+     "bestScore": 4,
+     "compared": 15429,
+     "perfect": 1
+    }
+   },
+   "perfect": 1,
+   "windows": [
+    204,
+    111,
+    139
+   ],
+   "witness": [
+    [
+     "RF",
+     "f1r.1:1..f1r.1:7",
+     "forward",
+     "ykal sholdy shory fachys kor sory ctoses"
+    ],
+    [
+     "RF",
+     "f34v.1:1..f34v.1:7",
+     "forward",
+     "ckhar ory ctoses ataiin kor shol chtaiin"
+    ],
+    [
+     "RF",
+     "f88v.6:1..f88v.6:7",
+     "forward",
+     "fachys ykal ataiin shol shory ctoses kor"
+    ]
+   ]
+  },
+  "locations": [
+   [
+    "RF",
+    "f1r.1:1..f1r.1:7",
+    "forward",
+    "ykal sholdy shory fachys kor sory ctoses"
+   ],
+   [
+    "RF",
+    "f34v.1:1..f34v.1:7",
+    "forward",
+    "ckhar ory ctoses ataiin kor shol chtaiin"
+   ],
+   [
+    "RF",
+    "f88v.6:1..f88v.6:7",
+    "forward",
+    "fachys ykal ataiin shol shory ctoses kor"
+   ]
+  ],
+  "orders": {
+   "alignmentsByOrder": {
+    "1234567": 1
+   },
+   "consistentAB": 1,
+   "consistentABwithAtLeastOnePermutation": 1,
+   "multisetABC": 1,
+   "ordersPassing": 1,
+   "totalOrders": 5040,
+   "trueOrderCount": 1
+  },
+  "seed": [
+   "fachys",
+   "ykal",
+   "ataiin",
+   "shol",
+   "shory",
+   "ctoses",
+   "kor",
+   "sholdy",
+   "sory",
+   "ckhar",
+   "ory",
+   "chtaiin"
+  ]
+ },
+ "ZL": {
+  "groups": {
+   "bestCount": 1,
+   "bestScore": 9,
+   "compared": 3224661,
+   "histogramByScore": {
+    "0": 3150547,
+    "1": 72545,
+    "2": 1239,
+    "3": 11,
+    "4": 205,
+    "5": 113,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 1
+   },
+   "minChanges": 0,
+   "pairs": {
+    "AB": {
+     "bestScore": 2,
+     "compared": 23199,
+     "perfect": 1
+    },
+    "AC": {
+     "bestScore": 5,
+     "compared": 29051,
+     "perfect": 1
+    },
+    "BC": {
+     "bestScore": 4,
+     "compared": 15429,
+     "perfect": 1
+    }
+   },
+   "perfect": 1,
+   "windows": [
+    209,
+    111,
+    139
+   ],
+   "witness": [
+    [
+     "ZL",
+     "f1r.1:1..f1r.1:7",
+     "forward",
+     "ykal sory shory fachys sholdy ckhar kor"
+    ],
+    [
+     "ZL",
+     "f34v.1:1..f34v.1:7",
+     "forward",
+     "chtaiin shar kor ataiin sholdy shol ase"
+    ],
+    [
+     "ZL",
+     "f88v.6:1..f88v.6:7",
+     "forward",
+     "fachys ykal ataiin shol shory kor sholdy"
+    ]
+   ]
+  },
+  "locations": [
+   [
+    "ZL",
+    "f1r.1:1..f1r.1:7",
+    "forward",
+    "ykal sory shory fachys sholdy ckhar kor"
+   ],
+   [
+    "ZL",
+    "f34v.1:1..f34v.1:7",
+    "forward",
+    "chtaiin shar kor ataiin sholdy shol ase"
+   ],
+   [
+    "ZL",
+    "f88v.6:1..f88v.6:7",
+    "forward",
+    "fachys ykal ataiin shol shory kor sholdy"
+   ]
+  ],
+  "orders": {
+   "alignmentsByOrder": {
+    "1234567": 1
+   },
+   "consistentAB": 1,
+   "consistentABwithAtLeastOnePermutation": 1,
+   "multisetABC": 1,
+   "ordersPassing": 1,
+   "totalOrders": 5040,
+   "trueOrderCount": 1
+  },
+  "seed": [
+   "fachys",
+   "ykal",
+   "ataiin",
+   "shol",
+   "shory",
+   "kor",
+   "sholdy",
+   "sory",
+   "ckhar",
+   "chtaiin",
+   "shar",
+   "ase"
+  ]
+ },
+ "toyCounts": "30 x 60 triples enumerated independently, true and corrupted triply repeated ID, all-equal and distinct shuffles, four binary commas"
+}
