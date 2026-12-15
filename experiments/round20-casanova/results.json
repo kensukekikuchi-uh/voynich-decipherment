@@ -1,0 +1,782 @@
+{
+ "FSG_66_top": {
+  "match": 10,
+  "mismatches": [
+   [
+    10,
+    "2AIR",
+    "RAIR"
+   ]
+  ],
+  "n": 11
+ },
+ "T4_lexeme_and_grammar": [
+  {
+   "code": "OH",
+   "note": "The table 4 reading puts the final s in parentheses; not a literal match to tables 1–2.",
+   "row": 1
+  },
+  {
+   "code": "8AM",
+   "note": "Written form repeats; grammatical parsing changes from a participle to an accusative noun.",
+   "row": 2
+  }
+ ],
+ "boundary": {
+  "T2": {
+   "actual": [
+    {
+     "L": true,
+     "R": false,
+     "gap": 1,
+     "group": 1,
+     "pair": "P|8AM"
+    },
+    {
+     "L": true,
+     "R": false,
+     "gap": 1,
+     "group": 2,
+     "pair": "OH|CC8G"
+    },
+    {
+     "L": true,
+     "R": false,
+     "gap": 1,
+     "group": 3,
+     "pair": "OP|T"
+    },
+    {
+     "L": false,
+     "R": false,
+     "gap": 2,
+     "group": 3,
+     "pair": "T|C8G"
+    },
+    {
+     "L": false,
+     "R": false,
+     "gap": 1,
+     "group": 4,
+     "pair": "T|GP"
+    },
+    {
+     "L": false,
+     "R": true,
+     "gap": 1,
+     "group": 5,
+     "pair": "TC|FcG"
+    },
+    {
+     "L": true,
+     "R": false,
+     "gap": 1,
+     "group": 7,
+     "pair": "GP|TCR"
+    },
+    {
+     "L": false,
+     "R": false,
+     "gap": 1,
+     "group": 8,
+     "pair": "T|OE"
+    },
+    {
+     "L": false,
+     "R": true,
+     "gap": 2,
+     "group": 8,
+     "pair": "OE|Pd8"
+    },
+    {
+     "L": true,
+     "R": false,
+     "gap": 1,
+     "group": 9,
+     "pair": "OD|CAE2"
+    },
+    {
+     "L": false,
+     "R": true,
+     "gap": 1,
+     "group": 11,
+     "pair": "SC|D"
+    },
+    {
+     "L": true,
+     "R": false,
+     "gap": 2,
+     "group": 11,
+     "pair": "D|CG"
+    }
+   ],
+   "all_positions": 43,
+   "all_touching": 20,
+   "n_actual": 12,
+   "not_touching": [
+    "T|C8G",
+    "T|GP",
+    "T|OE"
+   ],
+   "touch_large": 9
+  },
+  "T3": {
+   "actual": [
+    {
+     "L": false,
+     "R": false,
+     "gap": 1,
+     "group": 1,
+     "pair": "OR|OEO"
+    },
+    {
+     "L": false,
+     "R": false,
+     "gap": 1,
+     "group": 2,
+     "pair": "OE|T8G"
+    },
+    {
+     "L": true,
+     "R": false,
+     "gap": 1,
+     "group": 3,
+     "pair": "OD|AEG"
+    },
+    {
+     "L": true,
+     "R": false,
+     "gap": 1,
+     "group": 4,
+     "pair": "OD|OEO"
+    },
+    {
+     "L": true,
+     "R": false,
+     "gap": 1,
+     "group": 5,
+     "pair": "OD|ARG"
+    },
+    {
+     "L": true,
+     "R": false,
+     "gap": 1,
+     "group": 6,
+     "pair": "OP|OR"
+    },
+    {
+     "L": false,
+     "R": true,
+     "gap": 1,
+     "group": 7,
+     "pair": "OE|DG"
+    },
+    {
+     "L": false,
+     "R": true,
+     "gap": 1,
+     "group": 8,
+     "pair": "OHAE|SC8G"
+    },
+    {
+     "L": true,
+     "R": false,
+     "gap": 1,
+     "group": 9,
+     "pair": "OD|AR"
+    },
+    {
+     "L": true,
+     "R": false,
+     "gap": 1,
+     "group": 10,
+     "pair": "OD|AL"
+    }
+   ],
+   "all_positions": 39,
+   "all_touching": 18,
+   "n_actual": 10,
+   "not_touching": [
+    "OR|OEO",
+    "OE|T8G"
+   ],
+   "touch_large": 8
+  },
+  "T4": {
+   "actual": [
+    {
+     "L": true,
+     "R": false,
+     "gap": 1,
+     "group": 1,
+     "pair": "OH|TCO"
+    },
+    {
+     "L": false,
+     "R": true,
+     "gap": 1,
+     "group": 3,
+     "pair": "T|HG"
+    },
+    {
+     "L": true,
+     "R": false,
+     "gap": 1,
+     "group": 4,
+     "pair": "GD|C(t)2"
+    }
+   ],
+   "all_positions": 14,
+   "all_touching": 7,
+   "n_actual": 3,
+   "not_touching": [],
+   "touch_large": 3
+  }
+ },
+ "reused_lexical_surface": {
+  "T1+T2+T3->T4": 4,
+  "T1->T3": 17,
+  "T2->T3": 8,
+  "bracket_sensitivity": 5
+ },
+ "table_EVA": {
+  "T1": [
+   "ar",
+   "eedy",
+   "ey",
+   "k",
+   "aly",
+   "olo",
+   "ol",
+   "al",
+   "f",
+   "ary",
+   "yp",
+   "ot",
+   "lt",
+   "ty",
+   "air",
+   "aiin",
+   "an",
+   "daiin",
+   "dain",
+   "ok",
+   "p",
+   "op",
+   "or",
+   "rary",
+   "shedy",
+   "chey",
+   "fchy",
+   "pchd",
+   "syly",
+   "dan"
+  ],
+  "T2": [
+   "pdaiin",
+   "oteedy",
+   "opchedy",
+   "chyp",
+   "chefchy",
+   "shddy",
+   "ypcher",
+   "cholpchd",
+   "okeals",
+   "sair",
+   "shekey"
+  ],
+  "T3": [
+   "orolo",
+   "olchdy",
+   "okaly",
+   "okolo",
+   "okary",
+   "opor",
+   "olky",
+   "otalshedy",
+   "okar",
+   "okan"
+  ],
+  "T4": [
+   "otcheo",
+   "daiin",
+   "chty",
+   "yke□s",
+   "chey"
+  ]
+ },
+ "transcriptions": {
+  "IT": {
+   "T2": {
+    "match": 8,
+    "mismatches": [
+     [
+      4,
+      "chyp",
+      "chap"
+     ],
+     [
+      9,
+      "okeals",
+      "okedals"
+     ],
+     [
+      10,
+      "sair",
+      "rair"
+     ]
+    ],
+    "n": 11
+   },
+   "T3": {
+    "match": 7,
+    "mismatches": [
+     [
+      1,
+      "orolo",
+      "yoraly"
+     ],
+     [
+      5,
+      "okary",
+      "okory"
+     ],
+     [
+      10,
+      "okan",
+      "otan"
+     ]
+    ],
+    "n": 10
+   },
+   "T4_continuous_equal": false,
+   "T4_provisional_groups": null,
+   "T4_raw": "otcheo.chty.ykchscheg"
+  },
+  "RF": {
+   "T2": {
+    "match": 8,
+    "mismatches": [
+     [
+      6,
+      "shddy",
+      "shd@152;y"
+     ],
+     [
+      7,
+      "ypcher",
+      "ypches"
+     ],
+     [
+      9,
+      "okeals",
+      "oke@152;als"
+     ]
+    ],
+    "n": 11
+   },
+   "T3": {
+    "match": 5,
+    "mismatches": [
+     [
+      1,
+      "orolo",
+      "tor@221;ly"
+     ],
+     [
+      2,
+      "olchdy",
+      "olch@152;y"
+     ],
+     [
+      5,
+      "okary",
+      "okory"
+     ],
+     [
+      9,
+      "okar",
+      "@221;kar"
+     ],
+     [
+      10,
+      "okan",
+      "okein"
+     ]
+    ],
+    "n": 10
+   },
+   "T4_continuous_equal": false,
+   "T4_provisional_groups": null,
+   "T4_raw": "otcheo.daiin.chty.ykeescheg"
+  },
+  "VT": {
+   "T2": {
+    "match": 8,
+    "mismatches": [
+     [
+      4,
+      "chyp",
+      "chap"
+     ],
+     [
+      9,
+      "okeals",
+      "okedals"
+     ],
+     [
+      10,
+      "sair",
+      "rair"
+     ]
+    ],
+    "n": 11
+   },
+   "T3": {
+    "match": 7,
+    "mismatches": [
+     [
+      1,
+      "orolo",
+      "yoraly"
+     ],
+     [
+      5,
+      "okary",
+      "okory"
+     ],
+     [
+      10,
+      "okan",
+      "otan"
+     ]
+    ],
+    "n": 10
+   },
+   "T4_continuous_equal": false,
+   "T4_provisional_groups": null,
+   "T4_raw": "otcheo.chty.ykchscheg"
+  },
+  "ZL": {
+   "T2": {
+    "match": 8,
+    "mismatches": [
+     [
+      4,
+      "chyp",
+      "chap"
+     ],
+     [
+      7,
+      "ypcher",
+      "ypches"
+     ],
+     [
+      9,
+      "okeals",
+      "okedals"
+     ]
+    ],
+    "n": 11
+   },
+   "T3": {
+    "match": 9,
+    "mismatches": [
+     [
+      1,
+      "orolo",
+      "toroly"
+     ]
+    ],
+    "n": 10
+   },
+   "T4_continuous_equal": false,
+   "T4_provisional_groups": {
+    "match": 3,
+    "mismatches": [
+     [
+      4,
+      "yke□s",
+      "ykees"
+     ],
+     [
+      5,
+      "chey",
+      "cheg"
+     ]
+    ],
+    "n": 5
+   },
+   "T4_raw": "otcheo,daiin.chty.ykees,cheg"
+  }
+ },
+ "transfer": {
+  "T1+T2+T3->T4": {
+   "eva_sensitivity": [
+    [],
+    [
+     "daiin"
+    ],
+    [
+     "ch ty"
+    ],
+    [],
+    [
+     "ch ey",
+     "chey"
+    ]
+   ],
+   "n_groups": 5,
+   "n_types": 8,
+   "n_units": 8,
+   "new_types": [
+    "C(t)2",
+    "GD",
+    "TCO"
+   ],
+   "partial_segmentation": [
+    [],
+    [
+     "8AM"
+    ],
+    [
+     "T HG"
+    ],
+    [],
+    [
+     "T CG",
+     "TCG"
+    ]
+   ],
+   "printed_full": 3,
+   "reused_occurrences": 5,
+   "reused_types": [
+    "8AM",
+    "HG",
+    "OH",
+    "T",
+    "TCG"
+   ],
+   "some_full": 3,
+   "unique_full": 2,
+   "unique_printed_full": 2
+  },
+  "T1+T2->T3": {
+   "eva_sensitivity": [
+    [
+     "or olo"
+    ],
+    [],
+    [
+     "ok aly"
+    ],
+    [
+     "ok olo"
+    ],
+    [
+     "ok ary"
+    ],
+    [
+     "op or"
+    ],
+    [],
+    [
+     "ot al shedy"
+    ],
+    [
+     "ok ar"
+    ],
+    [
+     "ok an"
+    ]
+   ],
+   "n_groups": 10,
+   "n_types": 13,
+   "n_units": 20,
+   "new_types": [
+    "DG",
+    "OHAE",
+    "T8G"
+   ],
+   "partial_segmentation": [
+    [
+     "OR OEO"
+    ],
+    [],
+    [
+     "OD AEG"
+    ],
+    [
+     "OD OEO"
+    ],
+    [
+     "OD ARG"
+    ],
+    [
+     "OP OR"
+    ],
+    [],
+    [
+     "OH AE SC8G"
+    ],
+    [
+     "OD AR"
+    ],
+    [
+     "OD AL"
+    ]
+   ],
+   "printed_full": 7,
+   "reused_occurrences": 17,
+   "reused_types": [
+    "AEG",
+    "AL",
+    "AR",
+    "ARG",
+    "OD",
+    "OE",
+    "OEO",
+    "OP",
+    "OR",
+    "SC8G"
+   ],
+   "some_full": 8,
+   "unique_full": 8,
+   "unique_printed_full": 7
+  },
+  "T1->T3": {
+   "eva_sensitivity": [
+    [
+     "or olo"
+    ],
+    [],
+    [
+     "ok aly"
+    ],
+    [
+     "ok olo"
+    ],
+    [
+     "ok ary"
+    ],
+    [
+     "op or"
+    ],
+    [],
+    [
+     "ot al shedy"
+    ],
+    [
+     "ok ar"
+    ],
+    [
+     "ok an"
+    ]
+   ],
+   "n_groups": 10,
+   "n_types": 13,
+   "n_units": 20,
+   "new_types": [
+    "DG",
+    "OHAE",
+    "T8G"
+   ],
+   "partial_segmentation": [
+    [
+     "OR OEO"
+    ],
+    [],
+    [
+     "OD AEG"
+    ],
+    [
+     "OD OEO"
+    ],
+    [
+     "OD ARG"
+    ],
+    [
+     "OP OR"
+    ],
+    [],
+    [
+     "OH AE SC8G"
+    ],
+    [
+     "OD AR"
+    ],
+    [
+     "OD AL"
+    ]
+   ],
+   "printed_full": 7,
+   "reused_occurrences": 17,
+   "reused_types": [
+    "AEG",
+    "AL",
+    "AR",
+    "ARG",
+    "OD",
+    "OE",
+    "OEO",
+    "OP",
+    "OR",
+    "SC8G"
+   ],
+   "some_full": 8,
+   "unique_full": 8,
+   "unique_printed_full": 7
+  },
+  "T2->T3": {
+   "eva_sensitivity": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "n_groups": 10,
+   "n_types": 13,
+   "n_units": 20,
+   "new_types": [
+    "AEG",
+    "AL",
+    "AR",
+    "ARG",
+    "DG",
+    "OEO",
+    "OHAE",
+    "OR",
+    "SC8G",
+    "T8G"
+   ],
+   "partial_segmentation": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "printed_full": 0,
+   "reused_occurrences": 8,
+   "reused_types": [
+    "OD",
+    "OE",
+    "OP"
+   ],
+   "some_full": 0,
+   "unique_full": 0,
+   "unique_printed_full": 0
+  }
+ }
+}
