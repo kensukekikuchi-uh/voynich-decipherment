@@ -1,0 +1,645 @@
+{
+  "edition": "Wells-Bennett 1.0.1",
+  "distance_order": [
+    "basic",
+    "basic_without_spaces",
+    "expanded",
+    "expanded_without_spaces"
+  ],
+  "totals": {
+    "calibration": {
+      "blocks": 2,
+      "H_letters": 104,
+      "H_graph": {
+        "א": [
+          1,
+          27
+        ],
+        "ר": [
+          0,
+          0
+        ],
+        "ת": [
+          0,
+          3
+        ],
+        "ט": [
+          0,
+          0
+        ]
+      },
+      "exact": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": [
+        11,
+        8,
+        7,
+        4
+      ]
+    },
+    "all_check": {
+      "blocks": 29,
+      "H_letters": 1806,
+      "H_graph": {
+        "א": [
+          5,
+          239
+        ],
+        "ר": [
+          21,
+          108
+        ],
+        "ת": [
+          29,
+          143
+        ],
+        "ט": [
+          2,
+          8
+        ]
+      },
+      "exact": [
+        1,
+        5,
+        1,
+        5
+      ],
+      "cost": [
+        451,
+        366,
+        438,
+        356
+      ]
+    },
+    "long": {
+      "blocks": 18,
+      "H_letters": 1718,
+      "H_graph": {
+        "א": [
+          5,
+          228
+        ],
+        "ר": [
+          18,
+          101
+        ],
+        "ת": [
+          27,
+          136
+        ],
+        "ט": [
+          2,
+          7
+        ]
+      },
+      "exact": [
+        0,
+        3,
+        0,
+        3
+      ],
+      "cost": [
+        421,
+        344,
+        410,
+        334
+      ]
+    },
+    "stellar_in_prose": {
+      "blocks": 11,
+      "H_letters": 88,
+      "H_graph": {
+        "א": [
+          0,
+          11
+        ],
+        "ר": [
+          3,
+          7
+        ],
+        "ת": [
+          2,
+          7
+        ],
+        "ט": [
+          0,
+          1
+        ]
+      },
+      "exact": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "cost": [
+        30,
+        22,
+        28,
+        22
+      ]
+    }
+  },
+  "rows": {
+    "moon0": {
+      "folio": "68r2",
+      "V_words": 8,
+      "H_words": 9,
+      "V_sha256": "dd58045a016f73ff1fa281ac7cfc4e4c2a3384b792125c5e7d725c08627ec058",
+      "H_sha256": "72f80bd88921c23c65354c869a8f532f19a82dcdc79b175bff4eee0e92b59c85",
+      "V_unregistered": 0,
+      "H_letters": 49,
+      "H_violations": 1,
+      "distance": [
+        4,
+        3,
+        4,
+        3
+      ]
+    },
+    "sun0": {
+      "folio": "68r2",
+      "V_words": 11,
+      "H_words": 13,
+      "V_sha256": "9f57a43753fe7126c04567e4f927065f0906680f7a3b6f22366da515bc814fdb",
+      "H_sha256": "47b7256ff3f45ca33cc74a483c834f060ab2f564a4e7744bc33e377888dea23c",
+      "V_unregistered": 4,
+      "H_letters": 55,
+      "H_violations": 0,
+      "distance": [
+        7,
+        5,
+        3,
+        1
+      ]
+    },
+    "top2": {
+      "folio": "68r2",
+      "V_words": 37,
+      "H_words": 36,
+      "V_sha256": "7b222fc09355d34182c998dcd2e582dfca98865173492b191f66b0e7f00b9925",
+      "H_sha256": "77a8df76e3cd6696ae424bad5a0102da56731b9acf9af074604b02dfc578e028",
+      "V_unregistered": 6,
+      "H_letters": 244,
+      "H_violations": 4,
+      "distance": [
+        39,
+        35,
+        39,
+        35
+      ]
+    },
+    "stars2": {
+      "folio": "68r2",
+      "V_words": 25,
+      "H_words": 40,
+      "V_sha256": "3e5d6ba6de8ad2cde14fd91d2c7b6bc21a739e4088cb2f34101cc14498278ade",
+      "H_sha256": "4a4c5207df4bfe14ab896ffb8b96687d31e19f737b81a98873841a8f7ce5397c",
+      "V_unregistered": 4,
+      "H_letters": 210,
+      "H_violations": 3,
+      "distance": [
+        35,
+        22,
+        34,
+        21
+      ]
+    },
+    "top1": {
+      "folio": "68r1",
+      "V_words": 28,
+      "H_words": 44,
+      "V_sha256": "766a2eba5963f0a09188379024ac2f577267dee887183240037914c54f41143b",
+      "H_sha256": "cf1657485eedd1ac922d4a5de08565cb0998dd99172118542118ae19e4b89e72",
+      "V_unregistered": 7,
+      "H_letters": 166,
+      "H_violations": 3,
+      "distance": [
+        77,
+        54,
+        76,
+        53
+      ]
+    },
+    "sun1": {
+      "folio": "68r1",
+      "V_words": 3,
+      "H_words": 4,
+      "V_sha256": "67c350adbdb6a268de2001ea1db4f9611dcfef67ef0dd0720d5475ad23c767a1",
+      "H_sha256": "751fe29b27106a3f055d992a7654b0cdde76186776fad04f589a6b0ba5e56770",
+      "V_unregistered": 0,
+      "H_letters": 19,
+      "H_violations": 0,
+      "distance": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "stars1": {
+      "folio": "68r1",
+      "V_words": 29,
+      "H_words": 32,
+      "V_sha256": "30c2b49752c4013cbdf889e088fb97d5c956becbc2299ff7b7373818c710f54f",
+      "H_sha256": "49e2c6488ae5f5cd4c2326d66fed31e50e5a326a23704b6b9f15aca088172292",
+      "V_unregistered": 18,
+      "H_letters": 165,
+      "H_violations": 10,
+      "distance": [
+        138,
+        130,
+        135,
+        125
+      ]
+    },
+    "moon1": {
+      "folio": "68r1",
+      "V_words": 5,
+      "H_words": 6,
+      "V_sha256": "fb0822cf7ebb89d60bbf0822214f2e0abbe50a7b422c8fc6d90ee9603eba00c5",
+      "H_sha256": "fd5714a4c28230684971aa53dbd17dc958da9926ae49f191162b032aad7c71a5",
+      "V_unregistered": 0,
+      "H_letters": 30,
+      "H_violations": 0,
+      "distance": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "outer": {
+      "folio": "68r3",
+      "V_words": 38,
+      "H_words": 55,
+      "V_sha256": "89148d32f1f514084802f621f7c5c4f8ded3389d6ac7b8975bc36f5bc7393ad7",
+      "H_sha256": "221f0311aac94fb3863016582a3cf48247007e16cefeaa96563c2ab701cf5cee",
+      "V_unregistered": 4,
+      "H_letters": 293,
+      "H_violations": 12,
+      "distance": [
+        43,
+        30,
+        41,
+        29
+      ]
+    },
+    "rad12": {
+      "folio": "68r3",
+      "V_words": 5,
+      "H_words": 6,
+      "V_sha256": "1ecb16d049d5abdfdf80075787176114112e661fe89ff032dc9757a4b0cab05e",
+      "H_sha256": "34c520d0eb988cfbcf60c9e8df208eedc66e56c9d40878f469fdb677e532db2e",
+      "V_unregistered": 2,
+      "H_letters": 29,
+      "H_violations": 2,
+      "distance": [
+        8,
+        7,
+        8,
+        7
+      ]
+    },
+    "rad02": {
+      "folio": "68r3",
+      "V_words": 4,
+      "H_words": 5,
+      "V_sha256": "4b27d4ebc898bc2769f4cfd336f83d22d5685239fa87100ff948c9d55b994661",
+      "H_sha256": "903292369c38742737c6b4a4cfa115a3fffee92bba120a12c4fe7a64fcc1b2ce",
+      "V_unregistered": 2,
+      "H_letters": 30,
+      "H_violations": 3,
+      "distance": [
+        8,
+        7,
+        6,
+        6
+      ]
+    },
+    "rad03": {
+      "folio": "68r3",
+      "V_words": 5,
+      "H_words": 5,
+      "V_sha256": "9444de20024e232547d2ecfe08969cc7a1286a68b22aaf7a95233ab7af7be097",
+      "H_sha256": "7d99941537e2f467d0a933b61e3c3b93529458ff6a1f9b4f4bf35bfe4dfdc923",
+      "V_unregistered": 0,
+      "H_letters": 36,
+      "H_violations": 1,
+      "distance": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "rad05": {
+      "folio": "68r3",
+      "V_words": 5,
+      "H_words": 6,
+      "V_sha256": "6ff0fbf2d21d0f75018362c228a6eb7a09f2c26384b345f34cce9a897cf38e1f",
+      "H_sha256": "34e75ba8a79dfb86e5cd1e9506a4bc0c3de5b9873c8723d4924590adb43a4bca",
+      "V_unregistered": 1,
+      "H_letters": 31,
+      "H_violations": 2,
+      "distance": [
+        6,
+        5,
+        6,
+        5
+      ]
+    },
+    "rad06": {
+      "folio": "68r3",
+      "V_words": 5,
+      "H_words": 5,
+      "V_sha256": "affad498ec252c40ece474332ec6f919734c020a2ea659d9a2d5b895d10674f5",
+      "H_sha256": "25f96aa1e4b974cfae297ba6415b0f856d870b76f88a478c221ce035e34ee81a",
+      "V_unregistered": 1,
+      "H_letters": 34,
+      "H_violations": 0,
+      "distance": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "rad08": {
+      "folio": "68r3",
+      "V_words": 5,
+      "H_words": 6,
+      "V_sha256": "f1783d17dcda144b99ab7cbedc13e05709906aff0fc32222f754b15480313e77",
+      "H_sha256": "8e98ab07251b5467d26ed1b7d3c408ffdfcb1180f0653e61e13259935ca55940",
+      "V_unregistered": 0,
+      "H_letters": 36,
+      "H_violations": 0,
+      "distance": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "rad09": {
+      "folio": "68r3",
+      "V_words": 5,
+      "H_words": 6,
+      "V_sha256": "4b8229a942ccfc8edab1e2dbc2ba705f4ccedfec33936438b3c080032ed64964",
+      "H_sha256": "8ea05c926f6bdda6112f97319a71403ef2bcb0bb6073151966c3cd311f3bf480",
+      "V_unregistered": 0,
+      "H_letters": 32,
+      "H_violations": 1,
+      "distance": [
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    "rad10": {
+      "folio": "68r3",
+      "V_words": 4,
+      "H_words": 4,
+      "V_sha256": "bd4157b00d25b5b89cc53d2cea7ced02c5cf8fc0d38731d095751891f1da8833",
+      "H_sha256": "eeae0033a5a2dc30f8f8187e283a7ccc353ce5d58d26409729ca421bdf467bbc",
+      "V_unregistered": 0,
+      "H_letters": 35,
+      "H_violations": 1,
+      "distance": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "inner": {
+      "folio": "68r3",
+      "V_words": 10,
+      "H_words": 12,
+      "V_sha256": "3251fd68ba3edcfd71242ca7ec07e3a906ee2565e143703404e86769d7b15236",
+      "H_sha256": "60bab9ed42e87e7ff38fa5eafc91f3064ec61fd63ab48653f210155416b5a408",
+      "V_unregistered": 0,
+      "H_letters": 60,
+      "H_violations": 1,
+      "distance": [
+        7,
+        5,
+        7,
+        5
+      ]
+    },
+    "inside7": {
+      "folio": "68r3",
+      "V_words": 1,
+      "H_words": 2,
+      "V_sha256": "aa35d06e6ad99f5a409cfd24e0864f610e26c3c007f5e14877207cb453be5fd9",
+      "H_sha256": "615c3b58f1d4031b0c0b5b7e54d2239e02b182d61993eafde7f498d8295f9dcb",
+      "V_unregistered": 0,
+      "H_letters": 10,
+      "H_violations": 0,
+      "distance": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "NW": {
+      "folio": "68r3",
+      "V_words": 2,
+      "H_words": 1,
+      "V_sha256": "8b94c7d20340aa2a7bead76475a695fa7a6d972d787846cbd66b0d8f0ccb8dd0",
+      "H_sha256": "4149681dbe686f2198c6224a14f565a4a27e77924d574bb179692396fd40f47e",
+      "V_unregistered": 0,
+      "H_letters": 8,
+      "H_violations": 0,
+      "distance": [
+        7,
+        6,
+        7,
+        6
+      ]
+    },
+    "left7": {
+      "folio": "68r3",
+      "V_words": 1,
+      "H_words": 3,
+      "V_sha256": "3e33eb91c2c669a8a2b98c62709148c5e84a5ed0ca5fed9af40bc21e5ed59bf1",
+      "H_sha256": "85e162009f128407ab51e8edd425be42e0e7023dcde1797264f0ff198330d01c",
+      "V_unregistered": 0,
+      "H_letters": 9,
+      "H_violations": 2,
+      "distance": [
+        7,
+        5,
+        7,
+        5
+      ]
+    },
+    "NE": {
+      "folio": "68r3",
+      "V_words": 1,
+      "H_words": 1,
+      "V_sha256": "3359b0ba6bd7ca2da2db04f7ad84a381d19c764deaf6fb1a9750c2deaeb752d7",
+      "H_sha256": "aca78bdf106289b6fc19fa1e15378c0b2a56ced246aae933754e92cd00dffcde",
+      "V_unregistered": 0,
+      "H_letters": 5,
+      "H_violations": 0,
+      "distance": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "SE1": {
+      "folio": "68r3",
+      "V_words": 2,
+      "H_words": 2,
+      "V_sha256": "8c372a572c79e437c7b901ddf3ae4ad752c5c3f4a9a5eb4fe5661e81e4536b06",
+      "H_sha256": "8c8137d198462fec7c04608bfb46a8b513bf21c7ddcacd8cde0b17788c8932d8",
+      "V_unregistered": 0,
+      "H_letters": 11,
+      "H_violations": 0,
+      "distance": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "SE2": {
+      "folio": "68r3",
+      "V_words": 2,
+      "H_words": 1,
+      "V_sha256": "bbdfa4ba44bbd6e9c85af54674d9f4370a9d228e0aa5289f9993aa8592694abb",
+      "H_sha256": "6712df6b09896a1991da541bf31a8b2cf0379d0a8f8af99371cbd821f9bcaacb",
+      "V_unregistered": 2,
+      "H_letters": 5,
+      "H_violations": 1,
+      "distance": [
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    "SE3": {
+      "folio": "68r3",
+      "V_words": 1,
+      "H_words": 1,
+      "V_sha256": "79b364c06fd33aa31817a9cff6c806a0e940e6f44418bb9bcd57b5e0df3e1885",
+      "H_sha256": "d86dbc9031fc57dfd6b75328caf586fd18e9db9ee94bfe0af13649edacbd80e0",
+      "V_unregistered": 0,
+      "H_letters": 9,
+      "H_violations": 0,
+      "distance": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "SW1": {
+      "folio": "68r3",
+      "V_words": 1,
+      "H_words": 1,
+      "V_sha256": "d7a83055ff9e8c9030be79206fd20e744a78e037519c70f2c8219a9272163ffb",
+      "H_sha256": "27b2f69216c2d3489a591048ee4a28ce16e6ca19e7b5bbadadde714346903de6",
+      "V_unregistered": 0,
+      "H_letters": 10,
+      "H_violations": 0,
+      "distance": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "SW2": {
+      "folio": "68r3",
+      "V_words": 1,
+      "H_words": 2,
+      "V_sha256": "b61e7f4cccc57ff5c58e464f0f7faf09513e398857b599fc52ff86af6a267a5b",
+      "H_sha256": "cb26043939cbb2dbe20d773b66123652875c09da5df9267750c15114da02a423",
+      "V_unregistered": 0,
+      "H_letters": 6,
+      "H_violations": 1,
+      "distance": [
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    "SW3": {
+      "folio": "68r3",
+      "V_words": 1,
+      "H_words": 1,
+      "V_sha256": "b85cd3b1af6ef10d5ee9ef91f7d7cfaf456be041d26261bc5167bb25ed798a82",
+      "H_sha256": "f95a8f05891a49969567f09767e0cbb5d2eb42834084cbbff6fd8a7d9a33aa12",
+      "V_unregistered": 0,
+      "H_letters": 6,
+      "H_violations": 0,
+      "distance": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "SW4": {
+      "folio": "68r3",
+      "V_words": 1,
+      "H_words": 3,
+      "V_sha256": "cb36c3d44e4a29fd803995d34b5ff2d9f3be1f5df4215d002f97ca3712f7d317",
+      "H_sha256": "3d8b444fbf852440babdebafdbd40d69a888b416a4534e3964883a289010f3c6",
+      "V_unregistered": 2,
+      "H_letters": 9,
+      "H_violations": 1,
+      "distance": [
+        4,
+        2,
+        3,
+        2
+      ]
+    },
+    "first": {
+      "folio": "1r",
+      "V_words": 45,
+      "H_words": 44,
+      "V_sha256": "6d1f6c6b524298129172be9d70d42d299d1eac79537e2660928858694eeec660",
+      "H_sha256": "994e8f95e91fb03f48fd173ff6bb6a3bdfe279f7359b272af1da4bcadd145fb6",
+      "V_unregistered": 20,
+      "H_letters": 221,
+      "H_violations": 9,
+      "distance": [
+        44,
+        38,
+        42,
+        37
+      ]
+    },
+    "bathing": {
+      "folio": "84v",
+      "V_words": 9,
+      "H_words": 10,
+      "V_sha256": "53cfbaba3714d96066d46a2f1fa856e947adca2552d290ce819260c194e45580",
+      "H_sha256": "a848d0ac944858cb2370178d7d23b00c90d057f697b0c56ea19fafe6d0c0ebaf",
+      "V_unregistered": 0,
+      "H_letters": 47,
+      "H_violations": 0,
+      "distance": [
+        2,
+        1,
+        2,
+        1
+      ]
+    }
+  }
+}

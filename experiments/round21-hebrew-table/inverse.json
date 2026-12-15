@@ -1,0 +1,646 @@
+{
+  "all_except_calibration": {
+    "n": 29,
+    "equal_class": 8,
+    "equal_class_and_he": 7,
+    "unknown": 2,
+    "missing_signs_if_free_order": 161,
+    "nonHE_source_signs": 1381
+  },
+  "without_compound_or_stray_c": {
+    "n": 19,
+    "equal_class": 6,
+    "equal_class_and_he": 5,
+    "unknown": 2,
+    "missing_signs_if_free_order": 23,
+    "nonHE_source_signs": 273
+  },
+  "inverse": {
+    "א": "o",
+    "ע": "a",
+    "ס": "sh",
+    "ז": "sh",
+    "צ": "sh",
+    "ת": "ch",
+    "ט": "ch",
+    "מ": "r",
+    "ם": "r",
+    "ד": "s",
+    "ש": "l",
+    "ג": "m",
+    "ן": "n",
+    "ח": "t",
+    "ו": "y",
+    "ל": "k",
+    "ב": "q",
+    "פ": "p",
+    "ף": "p",
+    "י": "i",
+    "נ": "f",
+    "ר": "d",
+    "כ": "e",
+    "ך": "e",
+    "ק": "e"
+  },
+  "targets": {
+    "בר המג": "qdrm",
+    "בר הימג": "qdirm",
+    "המג": "rm",
+    "הימג": "irm",
+    "האמעג": "oram",
+    "בר": "qd",
+    "האחכך כו": "oteeey",
+    "תהרהו": "chdy"
+  },
+  "counts": {
+    "moon0": {
+      "source_classes": 35,
+      "target_classes": 35,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 16,
+      "max_HE": 18,
+      "actual_HE": 14,
+      "class_missing": {
+        "e": 1
+      },
+      "class_extra": {
+        "o": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 1,
+      "possible_HE": false
+    },
+    "sun0": {
+      "source_classes": 41,
+      "target_classes": 40,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 15,
+      "max_HE": 17,
+      "actual_HE": 15,
+      "class_missing": {},
+      "class_extra": {
+        "k": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 1,
+      "possible_HE": true
+    },
+    "top2": {
+      "source_classes": 192,
+      "target_classes": 176,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 75,
+      "max_HE": 89,
+      "actual_HE": 68,
+      "class_missing": {
+        "p": 1,
+        "r": 2,
+        "t": 2
+      },
+      "class_extra": {
+        "C": 2,
+        "a": 1,
+        "e": 4,
+        "i": 1,
+        "k": 3,
+        "l": 2,
+        "o": 3,
+        "q": 2,
+        "s": 1,
+        "y": 2
+      },
+      "bag_equal": false,
+      "bag_lower": 21,
+      "possible_HE": false
+    },
+    "stars2": {
+      "source_classes": 149,
+      "target_classes": 143,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 70,
+      "max_HE": 82,
+      "actual_HE": 67,
+      "class_missing": {
+        "C": 2,
+        "n": 1,
+        "r": 2
+      },
+      "class_extra": {
+        "a": 1,
+        "d": 1,
+        "o": 5,
+        "s": 2,
+        "y": 2
+      },
+      "bag_equal": false,
+      "bag_lower": 11,
+      "possible_HE": false
+    },
+    "top1": {
+      "source_classes": 146,
+      "target_classes": 120,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 54,
+      "max_HE": 60,
+      "actual_HE": 46,
+      "class_missing": {
+        "n": 2
+      },
+      "class_extra": {
+        "C": 1,
+        "a": 1,
+        "d": 1,
+        "e": 9,
+        "k": 3,
+        "l": 2,
+        "o": 7,
+        "q": 1,
+        "r": 2,
+        "t": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 28,
+      "possible_HE": false
+    },
+    "sun1": {
+      "source_classes": 15,
+      "target_classes": 15,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 4,
+      "max_HE": 5,
+      "actual_HE": 4,
+      "class_missing": {},
+      "class_extra": {},
+      "bag_equal": true,
+      "bag_lower": 0,
+      "possible_HE": true
+    },
+    "stars1": {
+      "source_classes": 167,
+      "target_classes": 119,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 73,
+      "max_HE": 84,
+      "actual_HE": 46,
+      "class_missing": {
+        "i": 1,
+        "n": 1,
+        "p": 1,
+        "r": 2
+      },
+      "class_extra": {
+        "C": 7,
+        "d": 4,
+        "e": 4,
+        "f": 1,
+        "k": 2,
+        "l": 2,
+        "o": 14,
+        "s": 4,
+        "t": 8,
+        "y": 7
+      },
+      "bag_equal": false,
+      "bag_lower": 53,
+      "possible_HE": false
+    },
+    "moon1": {
+      "source_classes": 23,
+      "target_classes": 23,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 7,
+      "max_HE": 8,
+      "actual_HE": 7,
+      "class_missing": {},
+      "class_extra": {},
+      "bag_equal": true,
+      "bag_lower": 0,
+      "possible_HE": true
+    },
+    "outer": {
+      "source_classes": 208,
+      "target_classes": 204,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 95,
+      "max_HE": 109,
+      "actual_HE": 89,
+      "class_missing": {
+        "i": 1,
+        "n": 1,
+        "t": 1,
+        "y": 2
+      },
+      "class_extra": {
+        "d": 1,
+        "e": 1,
+        "k": 1,
+        "o": 5,
+        "s": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 9,
+      "possible_HE": false
+    },
+    "rad12": {
+      "source_classes": 23,
+      "target_classes": 22,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 10,
+      "max_HE": 13,
+      "actual_HE": 7,
+      "class_missing": {
+        "y": 1
+      },
+      "class_extra": {
+        "d": 1,
+        "k": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 2,
+      "possible_HE": false
+    },
+    "rad02": {
+      "source_classes": 21,
+      "target_classes": 21,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 10,
+      "max_HE": 10,
+      "actual_HE": 9,
+      "class_missing": {
+        "o": 1,
+        "t": 1
+      },
+      "class_extra": {
+        "a": 1,
+        "k": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 2,
+      "possible_HE": false
+    },
+    "rad03": {
+      "source_classes": 27,
+      "target_classes": 25,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 12,
+      "max_HE": 14,
+      "actual_HE": 11,
+      "class_missing": {},
+      "class_extra": {
+        "C": 1,
+        "q": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 2,
+      "possible_HE": false
+    },
+    "rad05": {
+      "source_classes": 24,
+      "target_classes": 22,
+      "unmapped_V": true,
+      "unmapped_H": 0,
+      "min_HE": 9,
+      "max_HE": 11,
+      "actual_HE": 9,
+      "class_missing": {
+        "d": 1,
+        "r": 1
+      },
+      "class_extra": {
+        "h": 1,
+        "o": 1,
+        "s": 1,
+        "y": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 4,
+      "possible_HE": true
+    },
+    "rad06": {
+      "source_classes": 24,
+      "target_classes": 23,
+      "unmapped_V": true,
+      "unmapped_H": 0,
+      "min_HE": 11,
+      "max_HE": 15,
+      "actual_HE": 11,
+      "class_missing": {
+        "r": 1
+      },
+      "class_extra": {
+        "g": 1,
+        "s": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 2,
+      "possible_HE": true
+    },
+    "rad08": {
+      "source_classes": 27,
+      "target_classes": 27,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 9,
+      "max_HE": 9,
+      "actual_HE": 9,
+      "class_missing": {},
+      "class_extra": {},
+      "bag_equal": true,
+      "bag_lower": 0,
+      "possible_HE": true
+    },
+    "rad09": {
+      "source_classes": 25,
+      "target_classes": 25,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 8,
+      "max_HE": 9,
+      "actual_HE": 7,
+      "class_missing": {
+        "n": 1
+      },
+      "class_extra": {
+        "r": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 1,
+      "possible_HE": false
+    },
+    "rad10": {
+      "source_classes": 25,
+      "target_classes": 26,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 8,
+      "max_HE": 10,
+      "actual_HE": 9,
+      "class_missing": {
+        "m": 1,
+        "o": 1,
+        "t": 1
+      },
+      "class_extra": {
+        "k": 1,
+        "q": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 3,
+      "possible_HE": true
+    },
+    "inner": {
+      "source_classes": 43,
+      "target_classes": 42,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 20,
+      "max_HE": 26,
+      "actual_HE": 18,
+      "class_missing": {
+        "q": 1
+      },
+      "class_extra": {
+        "d": 1,
+        "e": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 2,
+      "possible_HE": false
+    },
+    "inside7": {
+      "source_classes": 7,
+      "target_classes": 7,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 3,
+      "max_HE": 5,
+      "actual_HE": 3,
+      "class_missing": {},
+      "class_extra": {},
+      "bag_equal": true,
+      "bag_lower": 0,
+      "possible_HE": true
+    },
+    "NW": {
+      "source_classes": 7,
+      "target_classes": 5,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 4,
+      "max_HE": 6,
+      "actual_HE": 3,
+      "class_missing": {
+        "o": 1,
+        "r": 1
+      },
+      "class_extra": {
+        "C": 1,
+        "d": 1,
+        "l": 2
+      },
+      "bag_equal": false,
+      "bag_lower": 4,
+      "possible_HE": false
+    },
+    "left7": {
+      "source_classes": 5,
+      "target_classes": 7,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 3,
+      "max_HE": 3,
+      "actual_HE": 2,
+      "class_missing": {
+        "C": 1,
+        "d": 1,
+        "l": 1,
+        "n": 1
+      },
+      "class_extra": {
+        "o": 1,
+        "r": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 4,
+      "possible_HE": false
+    },
+    "NE": {
+      "source_classes": 4,
+      "target_classes": 3,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 2,
+      "max_HE": 3,
+      "actual_HE": 2,
+      "class_missing": {},
+      "class_extra": {
+        "o": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 1,
+      "possible_HE": true
+    },
+    "SE1": {
+      "source_classes": 6,
+      "target_classes": 9,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 2,
+      "max_HE": 2,
+      "actual_HE": 2,
+      "class_missing": {
+        "k": 1,
+        "y": 2
+      },
+      "class_extra": {},
+      "bag_equal": false,
+      "bag_lower": 3,
+      "possible_HE": true
+    },
+    "SE2": {
+      "source_classes": 4,
+      "target_classes": 4,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 1,
+      "max_HE": 1,
+      "actual_HE": 1,
+      "class_missing": {},
+      "class_extra": {},
+      "bag_equal": true,
+      "bag_lower": 0,
+      "possible_HE": true
+    },
+    "SE3": {
+      "source_classes": 6,
+      "target_classes": 6,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 3,
+      "max_HE": 4,
+      "actual_HE": 3,
+      "class_missing": {},
+      "class_extra": {},
+      "bag_equal": true,
+      "bag_lower": 0,
+      "possible_HE": true
+    },
+    "SW1": {
+      "source_classes": 6,
+      "target_classes": 6,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 4,
+      "max_HE": 4,
+      "actual_HE": 4,
+      "class_missing": {
+        "y": 1
+      },
+      "class_extra": {
+        "a": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 1,
+      "possible_HE": true
+    },
+    "SW2": {
+      "source_classes": 6,
+      "target_classes": 6,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 1,
+      "max_HE": 3,
+      "actual_HE": 0,
+      "class_missing": {},
+      "class_extra": {},
+      "bag_equal": true,
+      "bag_lower": 0,
+      "possible_HE": false
+    },
+    "SW3": {
+      "source_classes": 5,
+      "target_classes": 4,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 2,
+      "max_HE": 2,
+      "actual_HE": 2,
+      "class_missing": {},
+      "class_extra": {
+        "o": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 1,
+      "possible_HE": true
+    },
+    "SW4": {
+      "source_classes": 6,
+      "target_classes": 6,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 3,
+      "max_HE": 4,
+      "actual_HE": 3,
+      "class_missing": {},
+      "class_extra": {},
+      "bag_equal": true,
+      "bag_lower": 0,
+      "possible_HE": true
+    },
+    "first": {
+      "source_classes": 192,
+      "target_classes": 182,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 40,
+      "max_HE": 52,
+      "actual_HE": 39,
+      "class_missing": {
+        "i": 2
+      },
+      "class_extra": {
+        "C": 1,
+        "a": 2,
+        "d": 2,
+        "e": 1,
+        "k": 1,
+        "o": 1,
+        "s": 2,
+        "y": 2
+      },
+      "bag_equal": false,
+      "bag_lower": 12,
+      "possible_HE": false
+    },
+    "bathing": {
+      "source_classes": 36,
+      "target_classes": 36,
+      "unmapped_V": false,
+      "unmapped_H": 0,
+      "min_HE": 11,
+      "max_HE": 15,
+      "actual_HE": 11,
+      "class_missing": {
+        "t": 1
+      },
+      "class_extra": {
+        "k": 1
+      },
+      "bag_equal": false,
+      "bag_lower": 1,
+      "possible_HE": true
+    }
+  }
+}
