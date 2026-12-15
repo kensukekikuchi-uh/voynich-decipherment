@@ -1,0 +1,159 @@
+{
+ "source": {
+  "face": "f88v",
+  "xyxy": [
+   255,
+   0,
+   2840,
+   980
+  ],
+  "data": {
+   "url": "https://simoneresearch.com/research/voynich/explorer/data/v1/folio/f88v.json",
+   "sha256": "f4273db9ae2326e83e12d288e66e9db46bbc8947b84e8f011256781640184586"
+  },
+  "image": {
+   "url": "https://collections.library.yale.edu/iiif/2/1006233/255,0,2585,980/full/0/default.jpg",
+   "sha256": "6def008233012ff2dd2f9245c1d5e945aaf57a6530ffbae4aa61961e0d1f3207"
+  },
+  "positions": {
+   "f88v.2": [
+    803,
+    378,
+    1011,
+    446
+   ],
+   "f88v.3": [
+    1229,
+    365,
+    1400,
+    463
+   ],
+   "f88v.4": [
+    1676,
+    396,
+    1979,
+    517
+   ],
+   "f88v.5": [
+    2007,
+    223,
+    2176,
+    322
+   ]
+  }
+ },
+ "limits_and_join_xy": [
+  [
+   598,
+   154,
+   1016,
+   852,
+   718,
+   463
+  ],
+  [
+   897,
+   157,
+   1424,
+   811,
+   1124,
+   449
+  ],
+  [
+   1251,
+   184,
+   1894,
+   819,
+   1550,
+   472
+  ],
+  [
+   1500,
+   225,
+   2558,
+   852,
+   2152,
+   454
+  ]
+ ],
+ "height": 98.5,
+ "contrasts": [
+  {
+   "ordinal": 1,
+   "site": "f88v.2",
+   "center": [
+    907.0,
+    412.0
+   ],
+   "horizontal": {
+    "winner": 1,
+    "margin": 153.5,
+    "distance": 100.0
+   },
+   "attachment": {
+    "winner": 1,
+    "margin": 24.37,
+    "distance": 195.76
+   },
+   "eligible": false
+  },
+  {
+   "ordinal": 2,
+   "site": "f88v.3",
+   "center": [
+    1314.5,
+    414.0
+   ],
+   "horizontal": {
+    "winner": 2,
+    "margin": 104.0,
+    "distance": 154.0
+   },
+   "attachment": {
+    "winner": 2,
+    "margin": 48.85,
+    "distance": 193.69
+   },
+   "eligible": false
+  },
+  {
+   "ordinal": 3,
+   "site": "f88v.4",
+   "center": [
+    1827.5,
+    456.5
+   ],
+   "horizontal": {
+    "winner": 4,
+    "margin": 53.5,
+    "distance": 201.5
+   },
+   "attachment": {
+    "winner": 3,
+    "margin": 46.58,
+    "distance": 277.93
+   },
+   "eligible": false
+  },
+  {
+   "ordinal": 4,
+   "site": "f88v.5",
+   "center": [
+    2091.5,
+    272.5
+   ],
+   "horizontal": {
+    "winner": 4,
+    "margin": 456.5,
+    "distance": 62.5
+   },
+   "attachment": {
+    "winner": 4,
+    "margin": 385.76,
+    "distance": 191.32
+   },
+   "eligible": true
+  }
+ ],
+ "notes": "The 255,200 preview clipped the shoots and was superseded by y=0 before marking. Visible bounds in masked crop: bottom tips of 1 and 4 may project into the P0 text box. The isolated Lc left of plant 1 extends left of own data box but is not Lf. Nothing visible between Lf and plants is an unambiguous callout. Plant 4 combines a long lateral root below #3 and a recurved stem ending near the right edge."
+}
