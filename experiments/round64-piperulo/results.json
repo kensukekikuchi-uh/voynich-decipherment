@@ -1,0 +1,2094 @@
+{
+  "UD": {
+    "by_file": {
+      "la_ittb-ud-test.conllu": {
+        "NOUN_VERB": 921,
+        "NOUN_compatible": {},
+        "VERB_compatible": {},
+        "compatible_pairs": [],
+        "controls_sid_id_form_lemma_POS_feats_head_rel": [],
+        "exact_pairs": [],
+        "fold_uv_secondary": {},
+        "surface_exact": {},
+        "tokens": 29842
+      },
+      "la_ittb-ud-train.conllu": {
+        "NOUN_VERB": 14732,
+        "NOUN_compatible": {},
+        "VERB_compatible": {},
+        "compatible_pairs": [],
+        "controls_sid_id_form_lemma_POS_feats_head_rel": [],
+        "exact_pairs": [],
+        "fold_uv_secondary": {},
+        "surface_exact": {},
+        "tokens": 390787
+      },
+      "la_llct-ud-test.conllu": {
+        "NOUN_VERB": 712,
+        "NOUN_compatible": {},
+        "VERB_compatible": {},
+        "compatible_pairs": [],
+        "controls_sid_id_form_lemma_POS_feats_head_rel": [],
+        "exact_pairs": [],
+        "fold_uv_secondary": {},
+        "surface_exact": {},
+        "tokens": 24079
+      },
+      "la_llct-ud-train.conllu": {
+        "NOUN_VERB": 6153,
+        "NOUN_compatible": {},
+        "VERB_compatible": {},
+        "compatible_pairs": [],
+        "controls_sid_id_form_lemma_POS_feats_head_rel": [],
+        "exact_pairs": [],
+        "fold_uv_secondary": {},
+        "surface_exact": {},
+        "tokens": 194143
+      },
+      "la_perseus-ud-test.conllu": {
+        "NOUN_VERB": 647,
+        "NOUN_compatible": {},
+        "VERB_compatible": {},
+        "compatible_pairs": [],
+        "controls_sid_id_form_lemma_POS_feats_head_rel": [
+          [
+            "phi0972.phi001.perseus-lat1.xml@136",
+            "5",
+            "piper",
+            "piper",
+            "NOUN",
+            "Case=Acc|Gender=Neut|Number=Sing",
+            "1",
+            "conj"
+          ],
+          [
+            "phi0972.phi001.perseus-lat1.xml@999",
+            "11",
+            "piper",
+            "piper",
+            "NOUN",
+            "Case=Acc|Gender=Neut|Number=Sing",
+            "12",
+            "obj"
+          ],
+          [
+            "phi0972.phi001.perseus-lat1.xml@999",
+            "12",
+            "trivit",
+            "tero",
+            "VERB",
+            "Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act",
+            "0",
+            "root"
+          ]
+        ],
+        "exact_pairs": [],
+        "fold_uv_secondary": {
+          "piper": 2,
+          "trivit": 1
+        },
+        "surface_exact": {
+          "piper": 2,
+          "trivit": 1
+        },
+        "tokens": 10964
+      },
+      "la_perseus-ud-train.conllu": {
+        "NOUN_VERB": 1062,
+        "NOUN_compatible": {},
+        "VERB_compatible": {},
+        "compatible_pairs": [],
+        "controls_sid_id_form_lemma_POS_feats_head_rel": [],
+        "exact_pairs": [],
+        "fold_uv_secondary": {},
+        "surface_exact": {},
+        "tokens": 18259
+      },
+      "la_proiel-ud-test.conllu": {
+        "NOUN_VERB": 625,
+        "NOUN_compatible": {},
+        "VERB_compatible": {},
+        "compatible_pairs": [],
+        "controls_sid_id_form_lemma_POS_feats_head_rel": [],
+        "exact_pairs": [],
+        "fold_uv_secondary": {},
+        "surface_exact": {},
+        "tokens": 14091
+      },
+      "la_proiel-ud-train.conllu": {
+        "NOUN_VERB": 7855,
+        "NOUN_compatible": {},
+        "VERB_compatible": {},
+        "compatible_pairs": [],
+        "controls_sid_id_form_lemma_POS_feats_head_rel": [
+          [
+            "160203",
+            "9",
+            "cauatae",
+            "cavo",
+            "VERB",
+            "Aspect=Perf|Case=Gen|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass",
+            "10",
+            "acl"
+          ],
+          [
+            "160364",
+            "12",
+            "excauaris",
+            "excavo",
+            "VERB",
+            "Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Fut|VerbForm=Fin|Voice=Act",
+            "5",
+            "advcl"
+          ]
+        ],
+        "exact_pairs": [],
+        "fold_uv_secondary": {},
+        "surface_exact": {},
+        "tokens": 177558
+      },
+      "la_udante-ud-test.conllu": {
+        "NOUN_VERB": 470,
+        "NOUN_compatible": {},
+        "VERB_compatible": {},
+        "compatible_pairs": [],
+        "controls_sid_id_form_lemma_POS_feats_head_rel": [],
+        "exact_pairs": [],
+        "fold_uv_secondary": {},
+        "surface_exact": {},
+        "tokens": 13476
+      },
+      "la_udante-ud-train.conllu": {
+        "NOUN_VERB": 1106,
+        "NOUN_compatible": {},
+        "VERB_compatible": {},
+        "compatible_pairs": [],
+        "controls_sid_id_form_lemma_POS_feats_head_rel": [],
+        "exact_pairs": [],
+        "fold_uv_secondary": {},
+        "surface_exact": {},
+        "tokens": 30463
+      }
+    },
+    "combined": {
+      "NOUN_VERB": 34283,
+      "NOUN_compatible": {},
+      "VERB_compatible": {},
+      "compatible_pairs": 0,
+      "exact_pairs": 0,
+      "fold_uv_secondary": {
+        "piper": 2,
+        "trivit": 1
+      },
+      "surface_exact": {
+        "piper": 2,
+        "trivit": 1
+      },
+      "tokens": 903662
+    }
+  },
+  "WW_2016": {
+    "routes": {
+      "ar_ADJ": {
+        "compatible_ending_tags": [
+          "ABL S X POS",
+          "ACC P N POS",
+          "ACC S N POS",
+          "DAT S X POS",
+          "NOM P N POS",
+          "NOM S N POS",
+          "VOC P N POS",
+          "VOC S N POS"
+        ],
+        "compatible_lex_rows": 1,
+        "compatible_surfaces": [
+          "cybiariare",
+          "cybiariari",
+          "cybiariaria"
+        ],
+        "compatible_types": 3,
+        "control_traces": [
+          [
+            "cavare",
+            8763,
+            "cav",
+            "N 1 1 F",
+            909,
+            827,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 0 ABL S X POS"
+          ],
+          [
+            "cavare",
+            8763,
+            "cav",
+            "N 1 1 F",
+            909,
+            864,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 NOM S N POS"
+          ],
+          [
+            "cavare",
+            8763,
+            "cav",
+            "N 1 1 F",
+            909,
+            865,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 ACC S N POS"
+          ],
+          [
+            "cavare",
+            8763,
+            "cav",
+            "N 1 1 F",
+            909,
+            866,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 VOC S N POS"
+          ],
+          [
+            "cavare",
+            8764,
+            "cav",
+            "N 2 1 M",
+            909,
+            827,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 0 ABL S X POS"
+          ],
+          [
+            "cavare",
+            8764,
+            "cav",
+            "N 2 1 M",
+            909,
+            864,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 NOM S N POS"
+          ],
+          [
+            "cavare",
+            8764,
+            "cav",
+            "N 2 1 M",
+            909,
+            865,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 ACC S N POS"
+          ],
+          [
+            "cavare",
+            8764,
+            "cav",
+            "N 2 1 M",
+            909,
+            866,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 VOC S N POS"
+          ],
+          [
+            "cavare",
+            8765,
+            "cav",
+            "N 2 2 N",
+            909,
+            827,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 0 ABL S X POS"
+          ],
+          [
+            "cavare",
+            8765,
+            "cav",
+            "N 2 2 N",
+            909,
+            864,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 NOM S N POS"
+          ],
+          [
+            "cavare",
+            8765,
+            "cav",
+            "N 2 2 N",
+            909,
+            865,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 ACC S N POS"
+          ],
+          [
+            "cavare",
+            8765,
+            "cav",
+            "N 2 2 N",
+            909,
+            866,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 VOC S N POS"
+          ]
+        ],
+        "slot": "qoorar",
+        "vocab": 166390
+      },
+      "ar_N": {
+        "compatible_ending_tags": [
+          "ABL S N",
+          "ACC P N",
+          "ACC S N",
+          "DAT S X",
+          "LOC S X",
+          "NOM P N",
+          "NOM S X",
+          "VOC P N",
+          "VOC S X"
+        ],
+        "compatible_lex_rows": 1,
+        "compatible_surfaces": [
+          "cybiariar",
+          "cybiariare",
+          "cybiariari",
+          "cybiariaria"
+        ],
+        "compatible_types": 4,
+        "control_traces": [
+          [
+            "cavare",
+            8763,
+            "cav",
+            "N 1 1 F",
+            906,
+            285,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8763,
+            "cav",
+            "N 1 1 F",
+            906,
+            287,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ],
+          [
+            "cavare",
+            8764,
+            "cav",
+            "N 2 1 M",
+            906,
+            285,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8764,
+            "cav",
+            "N 2 1 M",
+            906,
+            287,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ],
+          [
+            "cavare",
+            8765,
+            "cav",
+            "N 2 2 N",
+            906,
+            285,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8765,
+            "cav",
+            "N 2 2 N",
+            906,
+            287,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ],
+          [
+            "cavare",
+            8766,
+            "cav",
+            "ADJ 1 1 POS",
+            906,
+            285,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8766,
+            "cav",
+            "ADJ 1 1 POS",
+            906,
+            287,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ],
+          [
+            "cavare",
+            8767,
+            "cav",
+            "ADJ 1 1 POS",
+            906,
+            285,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8767,
+            "cav",
+            "ADJ 1 1 POS",
+            906,
+            287,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ],
+          [
+            "cavare",
+            8768,
+            "cav",
+            "V 2 1 X",
+            906,
+            285,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8768,
+            "cav",
+            "V 2 1 X",
+            906,
+            287,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ],
+          [
+            "cavare",
+            8769,
+            "cav",
+            "V 1 1 TRANS",
+            906,
+            285,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8769,
+            "cav",
+            "V 1 1 TRANS",
+            906,
+            287,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ]
+        ],
+        "slot": "qoorar",
+        "vocab": 226608
+      },
+      "diminutive_gen": {
+        "compatible_ending_tags": [
+          "ABL S X",
+          "DAT S X"
+        ],
+        "compatible_lex_rows": 2,
+        "compatible_surfaces": [
+          "piperulo"
+        ],
+        "compatible_types": 1,
+        "control_traces": [
+          [
+            "piperulo",
+            30590,
+            "piper",
+            "N 3 1 M",
+            762,
+            144,
+            2,
+            "o",
+            "N 2 1 M x",
+            "N 2 0 DAT S X"
+          ],
+          [
+            "piperulo",
+            30590,
+            "piper",
+            "N 3 1 M",
+            762,
+            145,
+            2,
+            "o",
+            "N 2 1 M x",
+            "N 2 0 ABL S X"
+          ],
+          [
+            "piperulo",
+            30591,
+            "piper",
+            "N 3 2 N",
+            765,
+            144,
+            2,
+            "o",
+            "N 2 2 N x",
+            "N 2 0 DAT S X"
+          ],
+          [
+            "piperulo",
+            30591,
+            "piper",
+            "N 3 2 N",
+            765,
+            145,
+            2,
+            "o",
+            "N 2 2 N x",
+            "N 2 0 ABL S X"
+          ]
+        ],
+        "slot": "pshodaiin",
+        "vocab": 314862
+      },
+      "ordinary_N": {
+        "compatible_ending_tags": [],
+        "compatible_lex_rows": 0,
+        "compatible_surfaces": [],
+        "compatible_types": 0,
+        "control_traces": [
+          [
+            "piper",
+            30590,
+            "piper",
+            "N 3 1 M",
+            null,
+            280,
+            1,
+            "",
+            "N 3 1 M",
+            "N 3 0 NOM S X"
+          ],
+          [
+            "piper",
+            30590,
+            "piper",
+            "N 3 1 M",
+            null,
+            281,
+            1,
+            "",
+            "N 3 1 M",
+            "N 3 0 VOC S X"
+          ],
+          [
+            "piper",
+            30591,
+            "piper",
+            "N 3 2 N",
+            null,
+            280,
+            1,
+            "",
+            "N 3 2 N",
+            "N 3 0 NOM S X"
+          ],
+          [
+            "piper",
+            30591,
+            "piper",
+            "N 3 2 N",
+            null,
+            281,
+            1,
+            "",
+            "N 3 2 N",
+            "N 3 0 VOC S X"
+          ],
+          [
+            "piper",
+            30591,
+            "piper",
+            "N 3 2 N",
+            null,
+            309,
+            1,
+            "",
+            "N 3 2 N",
+            "N 3 2 ACC S N"
+          ]
+        ],
+        "slot": "pshodaiin",
+        "vocab": 156554
+      },
+      "ordinary_V": {
+        "cavav_3pl": [
+          [
+            "cavavere",
+            8769,
+            949
+          ],
+          [
+            "cavaverunt",
+            8769,
+            947
+          ]
+        ],
+        "compatible_ending_tags": [],
+        "compatible_lex_rows": 0,
+        "compatible_surfaces": [],
+        "compatible_types": 0,
+        "control_traces": [
+          [
+            "cavare",
+            8769,
+            "cav",
+            "V 1 1 TRANS",
+            null,
+            972,
+            2,
+            "are",
+            "V 1 1 TRANS",
+            "V 1 1 PRES PASSIVE IND 2 S"
+          ],
+          [
+            "cavare",
+            8769,
+            "cav",
+            "V 1 1 TRANS",
+            null,
+            1070,
+            2,
+            "are",
+            "V 1 1 TRANS",
+            "V 1 1 PRES PASSIVE IMP 2 S"
+          ],
+          [
+            "cavare",
+            8769,
+            "cav",
+            "V 1 1 TRANS",
+            null,
+            1080,
+            2,
+            "are",
+            "V 1 1 TRANS",
+            "V 1 1 PRES ACTIVE INF 0 X"
+          ],
+          [
+            "cavavere",
+            8769,
+            "cavav",
+            "V 1 1 TRANS",
+            null,
+            949,
+            3,
+            "ere",
+            "V 1 1 TRANS",
+            "V 0 0 PERF ACTIVE IND 3 P"
+          ],
+          [
+            "cavaverunt",
+            8769,
+            "cavav",
+            "V 1 1 TRANS",
+            null,
+            947,
+            3,
+            "erunt",
+            "V 1 1 TRANS",
+            "V 0 0 PERF ACTIVE IND 3 P"
+          ],
+          [
+            "excavavere",
+            19650,
+            "excavav",
+            "V 1 1 TRANS",
+            null,
+            949,
+            3,
+            "ere",
+            "V 1 1 TRANS",
+            "V 0 0 PERF ACTIVE IND 3 P"
+          ],
+          [
+            "trivit",
+            37067,
+            "triv",
+            "V 3 1 X",
+            null,
+            943,
+            3,
+            "it",
+            "V 3 1 X",
+            "V 0 0 PERF ACTIVE IND 3 S"
+          ]
+        ],
+        "slot": "qoorar",
+        "vocab": 634202
+      },
+      "ul_ADJ": {
+        "compatible_ending_tags": [
+          "ABL S M POS",
+          "ABL S N POS",
+          "DAT S M POS",
+          "DAT S N POS"
+        ],
+        "compatible_lex_rows": 3,
+        "compatible_surfaces": [
+          "epiphorulo",
+          "piperulo"
+        ],
+        "compatible_types": 2,
+        "control_traces": [
+          [
+            "piperulo",
+            30590,
+            "piper",
+            "N 3 1 M",
+            768,
+            534,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 1 DAT S M POS"
+          ],
+          [
+            "piperulo",
+            30590,
+            "piper",
+            "N 3 1 M",
+            768,
+            536,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 0 ABL S M POS"
+          ],
+          [
+            "piperulo",
+            30590,
+            "piper",
+            "N 3 1 M",
+            768,
+            560,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 1 DAT S N POS"
+          ],
+          [
+            "piperulo",
+            30590,
+            "piper",
+            "N 3 1 M",
+            768,
+            562,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 0 ABL S N POS"
+          ],
+          [
+            "piperulo",
+            30591,
+            "piper",
+            "N 3 2 N",
+            768,
+            534,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 1 DAT S M POS"
+          ],
+          [
+            "piperulo",
+            30591,
+            "piper",
+            "N 3 2 N",
+            768,
+            536,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 0 ABL S M POS"
+          ],
+          [
+            "piperulo",
+            30591,
+            "piper",
+            "N 3 2 N",
+            768,
+            560,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 1 DAT S N POS"
+          ],
+          [
+            "piperulo",
+            30591,
+            "piper",
+            "N 3 2 N",
+            768,
+            562,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 0 ABL S N POS"
+          ]
+        ],
+        "slot": "pshodaiin",
+        "vocab": 216307
+      }
+    },
+    "stems": {
+      "ADJ": 9158,
+      "N": 19622,
+      "V": 7791
+    },
+    "trace_order": "surface, dict row, stem, root, suffix row, ending row, ending key, suffix of final inflection, paradigm, inflection"
+  },
+  "WW_later": {
+    "routes": {
+      "ar_ADJ": {
+        "compatible_ending_tags": [
+          "ABL S X POS",
+          "ACC P N POS",
+          "ACC S N POS",
+          "DAT S X POS",
+          "NOM P N POS",
+          "NOM S N POS",
+          "VOC P N POS",
+          "VOC S N POS"
+        ],
+        "compatible_lex_rows": 1,
+        "compatible_surfaces": [
+          "cybiariare",
+          "cybiariari",
+          "cybiariaria"
+        ],
+        "compatible_types": 3,
+        "control_traces": [
+          [
+            "cavare",
+            8764,
+            "cav",
+            "N 1 1 F",
+            909,
+            848,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 0 ABL S X POS"
+          ],
+          [
+            "cavare",
+            8764,
+            "cav",
+            "N 1 1 F",
+            909,
+            885,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 NOM S N POS"
+          ],
+          [
+            "cavare",
+            8764,
+            "cav",
+            "N 1 1 F",
+            909,
+            886,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 ACC S N POS"
+          ],
+          [
+            "cavare",
+            8764,
+            "cav",
+            "N 1 1 F",
+            909,
+            887,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 VOC S N POS"
+          ],
+          [
+            "cavare",
+            8765,
+            "cav",
+            "N 2 1 M",
+            909,
+            848,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 0 ABL S X POS"
+          ],
+          [
+            "cavare",
+            8765,
+            "cav",
+            "N 2 1 M",
+            909,
+            885,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 NOM S N POS"
+          ],
+          [
+            "cavare",
+            8765,
+            "cav",
+            "N 2 1 M",
+            909,
+            886,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 ACC S N POS"
+          ],
+          [
+            "cavare",
+            8765,
+            "cav",
+            "N 2 1 M",
+            909,
+            887,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 VOC S N POS"
+          ],
+          [
+            "cavare",
+            8766,
+            "cav",
+            "N 2 2 N",
+            909,
+            848,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 0 ABL S X POS"
+          ],
+          [
+            "cavare",
+            8766,
+            "cav",
+            "N 2 2 N",
+            909,
+            885,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 NOM S N POS"
+          ],
+          [
+            "cavare",
+            8766,
+            "cav",
+            "N 2 2 N",
+            909,
+            886,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 ACC S N POS"
+          ],
+          [
+            "cavare",
+            8766,
+            "cav",
+            "N 2 2 N",
+            909,
+            887,
+            2,
+            "e",
+            "ADJ 3 2 POS",
+            "ADJ 3 2 VOC S N POS"
+          ]
+        ],
+        "slot": "qoorar",
+        "vocab": 166370
+      },
+      "ar_N": {
+        "compatible_ending_tags": [
+          "ABL S N",
+          "ACC P N",
+          "ACC S N",
+          "DAT S X",
+          "LOC S X",
+          "NOM P N",
+          "NOM S X",
+          "VOC P N",
+          "VOC S X"
+        ],
+        "compatible_lex_rows": 1,
+        "compatible_surfaces": [
+          "cybiariar",
+          "cybiariare",
+          "cybiariari",
+          "cybiariaria"
+        ],
+        "compatible_types": 4,
+        "control_traces": [
+          [
+            "cavare",
+            8764,
+            "cav",
+            "N 1 1 F",
+            906,
+            293,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8764,
+            "cav",
+            "N 1 1 F",
+            906,
+            295,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ],
+          [
+            "cavare",
+            8765,
+            "cav",
+            "N 2 1 M",
+            906,
+            293,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8765,
+            "cav",
+            "N 2 1 M",
+            906,
+            295,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ],
+          [
+            "cavare",
+            8766,
+            "cav",
+            "N 2 2 N",
+            906,
+            293,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8766,
+            "cav",
+            "N 2 2 N",
+            906,
+            295,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ],
+          [
+            "cavare",
+            8767,
+            "cav",
+            "ADJ 1 1 POS",
+            906,
+            293,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8767,
+            "cav",
+            "ADJ 1 1 POS",
+            906,
+            295,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ],
+          [
+            "cavare",
+            8768,
+            "cav",
+            "ADJ 1 1 POS",
+            906,
+            293,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8768,
+            "cav",
+            "ADJ 1 1 POS",
+            906,
+            295,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ],
+          [
+            "cavare",
+            8769,
+            "cav",
+            "V 2 1 X",
+            906,
+            293,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8769,
+            "cav",
+            "V 2 1 X",
+            906,
+            295,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ],
+          [
+            "cavare",
+            8770,
+            "cav",
+            "V 1 1 TRANS",
+            906,
+            293,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 LOC S X"
+          ],
+          [
+            "cavare",
+            8770,
+            "cav",
+            "V 1 1 TRANS",
+            906,
+            295,
+            2,
+            "e",
+            "N 3 4 N t",
+            "N 3 0 DAT S X"
+          ]
+        ],
+        "slot": "qoorar",
+        "vocab": 226600
+      },
+      "diminutive_gen": {
+        "compatible_ending_tags": [
+          "ABL S X",
+          "DAT S X"
+        ],
+        "compatible_lex_rows": 2,
+        "compatible_surfaces": [
+          "piperulo"
+        ],
+        "compatible_types": 1,
+        "control_traces": [
+          [
+            "piperulo",
+            30590,
+            "piper",
+            "N 3 1 M",
+            762,
+            144,
+            2,
+            "o",
+            "N 2 1 M x",
+            "N 2 0 DAT S X"
+          ],
+          [
+            "piperulo",
+            30590,
+            "piper",
+            "N 3 1 M",
+            762,
+            145,
+            2,
+            "o",
+            "N 2 1 M x",
+            "N 2 0 ABL S X"
+          ],
+          [
+            "piperulo",
+            30591,
+            "piper",
+            "N 3 2 N",
+            765,
+            144,
+            2,
+            "o",
+            "N 2 2 N x",
+            "N 2 0 DAT S X"
+          ],
+          [
+            "piperulo",
+            30591,
+            "piper",
+            "N 3 2 N",
+            765,
+            145,
+            2,
+            "o",
+            "N 2 2 N x",
+            "N 2 0 ABL S X"
+          ]
+        ],
+        "slot": "pshodaiin",
+        "vocab": 314812
+      },
+      "ordinary_N": {
+        "compatible_ending_tags": [],
+        "compatible_lex_rows": 0,
+        "compatible_surfaces": [],
+        "compatible_types": 0,
+        "control_traces": [
+          [
+            "piper",
+            30590,
+            "piper",
+            "N 3 1 M",
+            null,
+            288,
+            1,
+            "",
+            "N 3 1 M",
+            "N 3 0 NOM S X"
+          ],
+          [
+            "piper",
+            30590,
+            "piper",
+            "N 3 1 M",
+            null,
+            289,
+            1,
+            "",
+            "N 3 1 M",
+            "N 3 0 VOC S X"
+          ],
+          [
+            "piper",
+            30591,
+            "piper",
+            "N 3 2 N",
+            null,
+            288,
+            1,
+            "",
+            "N 3 2 N",
+            "N 3 0 NOM S X"
+          ],
+          [
+            "piper",
+            30591,
+            "piper",
+            "N 3 2 N",
+            null,
+            289,
+            1,
+            "",
+            "N 3 2 N",
+            "N 3 0 VOC S X"
+          ],
+          [
+            "piper",
+            30591,
+            "piper",
+            "N 3 2 N",
+            null,
+            317,
+            1,
+            "",
+            "N 3 2 N",
+            "N 3 2 ACC S N"
+          ]
+        ],
+        "slot": "pshodaiin",
+        "vocab": 156556
+      },
+      "ordinary_V": {
+        "cavav_3pl": [
+          [
+            "cavavere",
+            8770,
+            970
+          ],
+          [
+            "cavaverunt",
+            8770,
+            968
+          ]
+        ],
+        "compatible_ending_tags": [],
+        "compatible_lex_rows": 0,
+        "compatible_surfaces": [],
+        "compatible_types": 0,
+        "control_traces": [
+          [
+            "cavare",
+            8770,
+            "cav",
+            "V 1 1 TRANS",
+            null,
+            993,
+            2,
+            "are",
+            "V 1 1 TRANS",
+            "V 1 1 PRES PASSIVE IND 2 S"
+          ],
+          [
+            "cavare",
+            8770,
+            "cav",
+            "V 1 1 TRANS",
+            null,
+            1091,
+            2,
+            "are",
+            "V 1 1 TRANS",
+            "V 1 1 PRES PASSIVE IMP 2 S"
+          ],
+          [
+            "cavare",
+            8770,
+            "cav",
+            "V 1 1 TRANS",
+            null,
+            1101,
+            2,
+            "are",
+            "V 1 1 TRANS",
+            "V 1 1 PRES ACTIVE INF 0 X"
+          ],
+          [
+            "cavavere",
+            8770,
+            "cavav",
+            "V 1 1 TRANS",
+            null,
+            970,
+            3,
+            "ere",
+            "V 1 1 TRANS",
+            "V 0 0 PERF ACTIVE IND 3 P"
+          ],
+          [
+            "cavaverunt",
+            8770,
+            "cavav",
+            "V 1 1 TRANS",
+            null,
+            968,
+            3,
+            "erunt",
+            "V 1 1 TRANS",
+            "V 0 0 PERF ACTIVE IND 3 P"
+          ],
+          [
+            "excavavere",
+            19649,
+            "excavav",
+            "V 1 1 TRANS",
+            null,
+            970,
+            3,
+            "ere",
+            "V 1 1 TRANS",
+            "V 0 0 PERF ACTIVE IND 3 P"
+          ],
+          [
+            "trivit",
+            37066,
+            "triv",
+            "V 3 1 X",
+            null,
+            964,
+            3,
+            "it",
+            "V 3 1 X",
+            "V 0 0 PERF ACTIVE IND 3 S"
+          ]
+        ],
+        "slot": "qoorar",
+        "vocab": 634202
+      },
+      "ul_ADJ": {
+        "compatible_ending_tags": [
+          "ABL S M POS",
+          "ABL S N POS",
+          "DAT S M POS",
+          "DAT S N POS"
+        ],
+        "compatible_lex_rows": 3,
+        "compatible_surfaces": [
+          "epiphorulo",
+          "piperulo"
+        ],
+        "compatible_types": 2,
+        "control_traces": [
+          [
+            "piperulo",
+            30590,
+            "piper",
+            "N 3 1 M",
+            768,
+            555,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 1 DAT S M POS"
+          ],
+          [
+            "piperulo",
+            30590,
+            "piper",
+            "N 3 1 M",
+            768,
+            557,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 0 ABL S M POS"
+          ],
+          [
+            "piperulo",
+            30590,
+            "piper",
+            "N 3 1 M",
+            768,
+            581,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 1 DAT S N POS"
+          ],
+          [
+            "piperulo",
+            30590,
+            "piper",
+            "N 3 1 M",
+            768,
+            583,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 0 ABL S N POS"
+          ],
+          [
+            "piperulo",
+            30591,
+            "piper",
+            "N 3 2 N",
+            768,
+            555,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 1 DAT S M POS"
+          ],
+          [
+            "piperulo",
+            30591,
+            "piper",
+            "N 3 2 N",
+            768,
+            557,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 0 ABL S M POS"
+          ],
+          [
+            "piperulo",
+            30591,
+            "piper",
+            "N 3 2 N",
+            768,
+            581,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 1 DAT S N POS"
+          ],
+          [
+            "piperulo",
+            30591,
+            "piper",
+            "N 3 2 N",
+            768,
+            583,
+            2,
+            "o",
+            "ADJ 1 1 POS",
+            "ADJ 1 0 ABL S N POS"
+          ]
+        ],
+        "slot": "pshodaiin",
+        "vocab": 216281
+      }
+    },
+    "stems": {
+      "ADJ": 9159,
+      "N": 19619,
+      "V": 7791
+    },
+    "trace_order": "surface, dict row, stem, root, suffix row, ending row, ending key, suffix of final inflection, paradigm, inflection"
+  },
+  "controls_first_second": {
+    "cavare": [
+      false,
+      false
+    ],
+    "cavaverare": [
+      false,
+      true
+    ],
+    "cavavere": [
+      false,
+      false
+    ],
+    "cavaverunt": [
+      false,
+      false
+    ],
+    "excavavere": [
+      false,
+      false
+    ],
+    "piper": [
+      false,
+      false
+    ],
+    "piperque": [
+      false,
+      false
+    ],
+    "piperulo": [
+      true,
+      false
+    ],
+    "trivit": [
+      false,
+      false
+    ]
+  },
+  "printed_controls": {
+    "bsb_canvas": 338,
+    "fabri_P125_B_exact_clause": 1,
+    "jonston_s152_typed_split": 1,
+    "printed_word_images": "see OBSERVATIONS.md; image bytes checked, no OCR inferred"
+  },
+  "relaxed_patterns": [
+    "[aeio]*[fp][aeio]*[fp][aeio]+r{1,2}[aeio]*[vbuy][aeio]*l{1,2}[aeio]*o[aeio]*",
+    "[aeio]*[kqc][aeio]*[vbuy][aeio]*[vbuy][aeio]*r{1,2}[aeio]*a[aeio]*r{1,2}[aeio]*"
+  ],
+  "witness_schema": "counts = first, second, exact adjacent pair. Hit: row, 1-based field, form, intervening separator, right neighbor for first / left for second.",
+  "witnesses": {
+    "IT2a-n.txt": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "hits": [
+        [
+          "f102r1.8",
+          1,
+          "pshodaiin",
+          ".",
+          "qoorar"
+        ],
+        [
+          "f102r1.8",
+          2,
+          "qoorar",
+          ".",
+          "pshodaiin"
+        ],
+        [
+          "f106r.38",
+          1,
+          "pshodaiin",
+          ".",
+          "opchy"
+        ]
+      ],
+      "nonempty_fields": 37919,
+      "rows": 5215
+    },
+    "RF1b-e.txt": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "hits": [
+        [
+          "f102r1.8",
+          1,
+          "pshodaiin",
+          ".",
+          "qoorar"
+        ],
+        [
+          "f102r1.8",
+          2,
+          "qoorar",
+          ".",
+          "pshodaiin"
+        ],
+        [
+          "f106r.38",
+          1,
+          "pshodaiin",
+          ".",
+          "opchy"
+        ]
+      ],
+      "nonempty_fields": 37982,
+      "rows": 5225
+    },
+    "RF1b-er.txt": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "hits": [
+        [
+          "f102r1.8",
+          1,
+          "pshodaiin",
+          ".",
+          "qoorar"
+        ],
+        [
+          "f102r1.8",
+          2,
+          "qoorar",
+          ".",
+          "pshodaiin"
+        ],
+        [
+          "f106r.38",
+          1,
+          "pshodaiin",
+          ".",
+          "opchy"
+        ]
+      ],
+      "nonempty_fields": 37982,
+      "rows": 5225
+    },
+    "Stolfi-C": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 17982,
+      "rows": 2531
+    },
+    "Stolfi-D": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 284,
+      "rows": 42
+    },
+    "Stolfi-F": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "hits": [
+        [
+          "f102r1.P.4",
+          1,
+          "pshodaiin",
+          ".",
+          "qoorar"
+        ],
+        [
+          "f102r1.P.4",
+          2,
+          "qoorar",
+          ".",
+          "pshodaiin"
+        ],
+        [
+          "f106r.P.38",
+          1,
+          "pshodaiin",
+          ".",
+          "opchy"
+        ]
+      ],
+      "nonempty_fields": 33034,
+      "rows": 4035
+    },
+    "Stolfi-G": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 4155,
+      "rows": 442
+    },
+    "Stolfi-H": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "hits": [
+        [
+          "f102r1.P.4",
+          1,
+          "pshodaiin",
+          ".",
+          "qoorar"
+        ],
+        [
+          "f102r1.P.4",
+          2,
+          "qoorar",
+          ".",
+          "pshodaiin"
+        ],
+        [
+          "f106r.P.38",
+          1,
+          "pshodaiin",
+          ".",
+          "opchy"
+        ]
+      ],
+      "nonempty_fields": 37350,
+      "rows": 5118
+    },
+    "Stolfi-I": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 5,
+      "rows": 1
+    },
+    "Stolfi-J": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 134,
+      "rows": 37
+    },
+    "Stolfi-K": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 255,
+      "rows": 206
+    },
+    "Stolfi-L": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 1219,
+      "rows": 200
+    },
+    "Stolfi-N": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 216,
+      "rows": 28
+    },
+    "Stolfi-P": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 2,
+      "rows": 2
+    },
+    "Stolfi-Q": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 7,
+      "rows": 5
+    },
+    "Stolfi-R": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 72,
+      "rows": 31
+    },
+    "Stolfi-T": {
+      "exact": [
+        1,
+        0,
+        0
+      ],
+      "hits": [
+        [
+          "f106r.P.38",
+          1,
+          "pshodaiin",
+          ".",
+          "opchy"
+        ]
+      ],
+      "nonempty_fields": 5349,
+      "rows": 566
+    },
+    "Stolfi-U": {
+      "exact": [
+        1,
+        1,
+        1
+      ],
+      "hits": [
+        [
+          "f102r1.P.4",
+          1,
+          "pshodaiin",
+          ".",
+          "qoorar"
+        ],
+        [
+          "f102r1.P.4",
+          2,
+          "qoorar",
+          ".",
+          "pshodaiin"
+        ]
+      ],
+      "nonempty_fields": 10910,
+      "rows": 1905
+    },
+    "Stolfi-V": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 9379,
+      "rows": 1865
+    },
+    "Stolfi-X": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 62,
+      "rows": 37
+    },
+    "Stolfi-Z": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "hits": [],
+      "nonempty_fields": 9,
+      "rows": 7
+    },
+    "VT0e-n.txt": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "hits": [
+        [
+          "f102r1.8",
+          1,
+          "pshodaiin",
+          ".",
+          "qoorar"
+        ],
+        [
+          "f102r1.8",
+          2,
+          "qoorar",
+          ".",
+          "pshodaiin"
+        ],
+        [
+          "f106r.38",
+          1,
+          "pshodaiin",
+          ".",
+          "opchy"
+        ]
+      ],
+      "nonempty_fields": 37886,
+      "rows": 5207
+    },
+    "m47fixzl.txt": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "hits": [
+        [
+          "f102r1.8",
+          1,
+          "pshodaiin",
+          ".",
+          "qoorar"
+        ],
+        [
+          "f102r1.8",
+          2,
+          "qoorar",
+          ".",
+          "pshodaiin"
+        ],
+        [
+          "f106r.38",
+          1,
+          "pshodaiin",
+          ".",
+          "opchy"
+        ]
+      ],
+      "nonempty_fields": 38480,
+      "rows": 5225
+    }
+  }
+}
