@@ -1,0 +1,108 @@
+{
+  "greedy_vs_independent_optimal_dp": 2047,
+  "small_morphisms": {
+    "known_pairs_unique_on_used_alphabet": 25831,
+    "private_unknown_assignments": 2898,
+    "max_decoded_length": 18,
+    "max_known_macro_excess_tested": 4
+  },
+  "contiguous_half_open_bin_cases": 11715,
+  "algebraic_certificate_cases": 2202,
+  "outside_scope_counterexamples": {
+    "overlap_example_wrong_need": 6,
+    "overlap_true_capacity": 4,
+    "prefix_growth_nonmonotone": [
+      "abaaaab",
+      "a",
+      6,
+      5
+    ],
+    "fixed_lengths_pass_relaxation_with_inconsistent_positions": {
+      "cipher": "aab",
+      "candidate": "aba",
+      "lengths": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "all_relaxations_pass_but_no_fixed_h": {
+      "cipher": "aaabbb",
+      "candidate": "aabbab",
+      "passing_lengths": {
+        "a": 1,
+        "b": 1
+      }
+    }
+  },
+  "historical_chart_controls": {
+    "PASINI": {
+      "source_symbols": 514,
+      "known_used_alphabet": 37,
+      "private_unknowns": 21,
+      "literal_unknown_marker_width": 1,
+      "target_letters": 469,
+      "translation_budget": 4,
+      "known_null_symbols": 10,
+      "known_multi_length_symbols": 2,
+      "known_homophonic_classes": 6,
+      "LZ_fwd": [
+        351,
+        237,
+        344,
+        418
+      ],
+      "LZ_rev": [
+        350,
+        239,
+        343,
+        417
+      ]
+    },
+    "R1": {
+      "source_symbols": 118,
+      "known_used_alphabet": 30,
+      "private_unknowns": 1,
+      "literal_unknown_marker_width": 1,
+      "target_letters": 115,
+      "translation_budget": 1,
+      "known_null_symbols": 6,
+      "known_multi_length_symbols": 1,
+      "known_homophonic_classes": 6,
+      "LZ_fwd": [
+        101,
+        82,
+        96,
+        105
+      ],
+      "LZ_rev": [
+        100,
+        77,
+        95,
+        104
+      ]
+    },
+    "R2": {
+      "source_symbols": 118,
+      "known_used_alphabet": 30,
+      "private_unknowns": 2,
+      "literal_unknown_marker_width": 1,
+      "target_letters": 116,
+      "translation_budget": 1,
+      "known_null_symbols": 5,
+      "known_multi_length_symbols": 1,
+      "known_homophonic_classes": 6,
+      "LZ_fwd": [
+        101,
+        81,
+        97,
+        108
+      ],
+      "LZ_rev": [
+        100,
+        77,
+        96,
+        107
+      ]
+    }
+  }
+}
