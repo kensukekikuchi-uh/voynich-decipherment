@@ -1,0 +1,689 @@
+{
+  "corpus_inventory_sentences": {
+    "fro_altm-ud-test.conllu": {
+      "Norman-legal-old-French": 553
+    },
+    "it_old-ud-dev.conllu": {
+      "Dante/Comedy-old-Italian": 308
+    },
+    "it_old-ud-test.conllu": {
+      "Dante/Comedy-old-Italian": 337
+    },
+    "it_old-ud-train.conllu": {
+      "Dante/Comedy-old-Italian": 2774
+    },
+    "la_ittb-ud-test.conllu": {
+      "Thomas-Aquinas/SCG": 2101
+    },
+    "la_ittb-ud-train.conllu": {
+      "Thomas-Aquinas/SCG": 19485
+    },
+    "la_llct-ud-test.conllu": {
+      "Late-Latin-charters": 884
+    },
+    "la_llct-ud-train.conllu": {
+      "Late-Latin-charters": 7289
+    },
+    "la_udante-ud-test.conllu": {
+      "Dante/DVE": 421
+    },
+    "la_udante-ud-train.conllu": {
+      "Dante/Egl": 111,
+      "Dante/Mon": 682,
+      "Dante/Que": 133
+    }
+  },
+  "corpus_summary": {
+    "Dante/Comedy-old-Italian": {
+      "N": 101583,
+      "sentences": 3419,
+      "suffix": {
+        "e": 24163,
+        "m": 640,
+        "que": 149,
+        "s": 643,
+        "um": 13
+      }
+    },
+    "Dante/DVE": {
+      "N": 11385,
+      "sentences": 421,
+      "suffix": {
+        "e": 1513,
+        "m": 1885,
+        "que": 227,
+        "s": 1862,
+        "um": 1037
+      }
+    },
+    "Dante/Egl": {
+      "N": 2054,
+      "sentences": 111,
+      "suffix": {
+        "e": 331,
+        "m": 194,
+        "que": 55,
+        "s": 472,
+        "um": 108
+      }
+    },
+    "Dante/Mon": {
+      "N": 19162,
+      "sentences": 682,
+      "suffix": {
+        "e": 2475,
+        "m": 3310,
+        "que": 287,
+        "s": 2618,
+        "um": 1846
+      }
+    },
+    "Dante/Que": {
+      "N": 4382,
+      "sentences": 133,
+      "suffix": {
+        "e": 538,
+        "m": 695,
+        "que": 81,
+        "s": 481,
+        "um": 386
+      }
+    },
+    "Late-Latin-charters": {
+      "N": 186238,
+      "sentences": 8173,
+      "suffix": {
+        "e": 23163,
+        "m": 17074,
+        "que": 941,
+        "s": 34383,
+        "um": 9976
+      }
+    },
+    "Norman-legal-old-French": {
+      "N": 13764,
+      "sentences": 553,
+      "suffix": {
+        "e": 4240,
+        "m": 154,
+        "que": 507,
+        "s": 1529
+      }
+    },
+    "Thomas-Aquinas/SCG": {
+      "N": 296326,
+      "sentences": 21586,
+      "suffix": {
+        "e": 30642,
+        "m": 52477,
+        "que": 1712,
+        "s": 41702,
+        "um": 24956
+      }
+    }
+  },
+  "earlier_before_rounding_run_not_claimed_reproduced": true,
+  "new_corpus_rank_and_fixed_capacity_checks": {
+    "IT": {
+      "clear_dots": {
+        "Aquinas_example_Q13": {
+          "last_m_s_e": 0.5332957866541939,
+          "last_m_s_e+pooled_l_e": 0.5337582500425089,
+          "last_um_s_e": 0.6261698510292403,
+          "last_um_s_e+pooled_l_e": 0.6266323144175553
+        },
+        "alternate_same_symbols_equal": 18,
+        "alternate_same_symbols_lower": 1,
+        "group_counts": {
+          "C": {
+            "clear": 1394,
+            "l_group": 272,
+            "opaque": 3,
+            "s_group": 481,
+            "y": 415
+          },
+          "CMT": {
+            "clear": 18537,
+            "l_group": 2907,
+            "opaque": 14,
+            "s_group": 5697,
+            "y": 8248
+          },
+          "M": {
+            "clear": 6487,
+            "l_group": 1198,
+            "opaque": 2,
+            "s_group": 1550,
+            "y": 3444
+          },
+          "T": {
+            "clear": 10656,
+            "l_group": 1437,
+            "opaque": 9,
+            "s_group": 3666,
+            "y": 4389
+          }
+        },
+        "js_nr_worse_than_unpooled": 24,
+        "js_nrl_e_worse_than_unpooled": 24,
+        "maximum_m_s_e": 0.5633788378639103,
+        "minimum_m_s_e": 0.3524822615772982,
+        "native_rank_comparisons": 24,
+        "tv_nr_worse_than_unpooled": 24,
+        "tv_nrl_e_better_than_nr_alone": 1,
+        "tv_nrl_e_worse_than_unpooled": 24
+      },
+      "comma_split": {
+        "Aquinas_example_Q13": {
+          "last_m_s_e": 0.5332957866541939,
+          "last_m_s_e+pooled_l_e": 0.5337582500425089,
+          "last_um_s_e": 0.6261698510292403,
+          "last_um_s_e+pooled_l_e": 0.6266323144175553
+        },
+        "alternate_same_symbols_equal": 18,
+        "alternate_same_symbols_lower": 1,
+        "group_counts": {
+          "C": {
+            "clear": 1394,
+            "l_group": 272,
+            "opaque": 3,
+            "s_group": 481,
+            "y": 415
+          },
+          "CMT": {
+            "clear": 18537,
+            "l_group": 2907,
+            "opaque": 14,
+            "s_group": 5697,
+            "y": 8248
+          },
+          "M": {
+            "clear": 6487,
+            "l_group": 1198,
+            "opaque": 2,
+            "s_group": 1550,
+            "y": 3444
+          },
+          "T": {
+            "clear": 10656,
+            "l_group": 1437,
+            "opaque": 9,
+            "s_group": 3666,
+            "y": 4389
+          }
+        },
+        "js_nr_worse_than_unpooled": 24,
+        "js_nrl_e_worse_than_unpooled": 24,
+        "maximum_m_s_e": 0.5633788378639103,
+        "minimum_m_s_e": 0.3524822615772982,
+        "native_rank_comparisons": 24,
+        "tv_nr_worse_than_unpooled": 24,
+        "tv_nrl_e_better_than_nr_alone": 1,
+        "tv_nrl_e_worse_than_unpooled": 24
+      }
+    },
+    "ZL": {
+      "clear_dots": {
+        "Aquinas_example_Q13": {
+          "last_m_s_e": 0.5379660323018104,
+          "last_m_s_e+pooled_l_e": 0.5381457914245859,
+          "last_um_s_e": 0.6308400966768568,
+          "last_um_s_e+pooled_l_e": 0.6310198557996323
+        },
+        "alternate_same_symbols_equal": 18,
+        "alternate_same_symbols_lower": 3,
+        "group_counts": {
+          "C": {
+            "clear": 1225,
+            "l_group": 251,
+            "opaque": 132,
+            "s_group": 423,
+            "y": 360
+          },
+          "CMT": {
+            "clear": 15919,
+            "l_group": 2320,
+            "opaque": 1588,
+            "s_group": 4917,
+            "y": 7368
+          },
+          "M": {
+            "clear": 5563,
+            "l_group": 915,
+            "opaque": 511,
+            "s_group": 1348,
+            "y": 3073
+          },
+          "T": {
+            "clear": 9131,
+            "l_group": 1154,
+            "opaque": 945,
+            "s_group": 3146,
+            "y": 3935
+          }
+        },
+        "js_nr_worse_than_unpooled": 24,
+        "js_nrl_e_worse_than_unpooled": 24,
+        "maximum_m_s_e": 0.5680490835115268,
+        "minimum_m_s_e": 0.35868728017010115,
+        "native_rank_comparisons": 24,
+        "tv_nr_worse_than_unpooled": 24,
+        "tv_nrl_e_better_than_nr_alone": 6,
+        "tv_nrl_e_worse_than_unpooled": 24
+      },
+      "comma_split": {
+        "Aquinas_example_Q13": {
+          "last_m_s_e": 0.5287947796906638,
+          "last_m_s_e+pooled_l_e": 0.5292633100670499,
+          "last_um_s_e": 0.6216688440657102,
+          "last_um_s_e+pooled_l_e": 0.6221373744420963
+        },
+        "alternate_same_symbols_equal": 18,
+        "alternate_same_symbols_lower": 1,
+        "group_counts": {
+          "C": {
+            "clear": 1374,
+            "l_group": 275,
+            "opaque": 63,
+            "s_group": 461,
+            "y": 408
+          },
+          "CMT": {
+            "clear": 18384,
+            "l_group": 2892,
+            "opaque": 452,
+            "s_group": 5622,
+            "y": 8118
+          },
+          "M": {
+            "clear": 6403,
+            "l_group": 1152,
+            "opaque": 124,
+            "s_group": 1532,
+            "y": 3399
+          },
+          "T": {
+            "clear": 10607,
+            "l_group": 1465,
+            "opaque": 265,
+            "s_group": 3629,
+            "y": 4311
+          }
+        },
+        "js_nr_worse_than_unpooled": 24,
+        "js_nrl_e_worse_than_unpooled": 24,
+        "maximum_m_s_e": 0.5588778309003802,
+        "minimum_m_s_e": 0.34721117881252755,
+        "native_rank_comparisons": 24,
+        "tv_nr_worse_than_unpooled": 24,
+        "tv_nrl_e_better_than_nr_alone": 2,
+        "tv_nrl_e_worse_than_unpooled": 24
+      }
+    }
+  },
+  "payloads": {
+    "round44-lockerby": 12,
+    "round45-lockerby-m2": 5
+  },
+  "quoted_source_picture_rechecked": {
+    "max_minus_max_printed_percentage_points": 15.225,
+    "minimum_TV_worsening_under_display_rounding": {
+      "n+r": 0.03651018188290119,
+      "n+r,l+e": 0.03922256153659929
+    },
+    "normalized_rank_distance_TV_JSD": {
+      "EVA": [
+        0.200303753,
+        0.039034341
+      ],
+      "n+r": [
+        0.238293768,
+        0.058225306
+      ],
+      "n+r,l+e": [
+        0.241006123,
+        0.058954915
+      ]
+    },
+    "raw_display_sums": {
+      "EVA": 99.967,
+      "Latin": 100.02,
+      "n+r": 99.984,
+      "n+r,l+e": 100.001
+    },
+    "rounding_radius_if_rounded_to_displayed_places": {
+      "EVA": 0.00014504786579571258,
+      "Latin": 0.000594881023795241,
+      "n+r": 0.000145023203712594,
+      "n+r,l+e": 0.00014499855001449984
+    }
+  },
+  "same_boundary_sensitivity_M2": {
+    "additional_definite_space_fusion_tested": false,
+    "comma_marks_removed_in_common_rf_baseline": 677,
+    "official_aggregate": {
+      "blocks": 50183,
+      "old_apparent_words": 37760,
+      "size_distribution": {
+        "1": 26747,
+        "2": 9725,
+        "3": 1174,
+        "4": 106,
+        "5": 8
+      },
+      "types_after": 4003,
+      "types_before": 8510,
+      "unknown": 88
+    },
+    "official_example_splits_confirmed": 10,
+    "official_type_histogram_also_confirmed": {
+      "1": 3280,
+      "2": 4109,
+      "3": 1007,
+      "4": 106,
+      "5": 8
+    },
+    "rows": {
+      "3": {
+        "all_block_ends": {
+          "denominator": 1759,
+          "m/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.29345726775581193
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.3353267906379931
+          },
+          "y_count": 478,
+          "y_share": 0.2717453098351336
+        },
+        "block_end_from_outside": {
+          "denominator": 1759,
+          "m/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.18456645002222538
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.2264359729044065
+          },
+          "y_count": 420,
+          "y_share": 0.23877202956225127
+        },
+        "extra_dilution_sensitivity_arbitrary_added_splits_only": {
+          "abs_more_than_m2": 613,
+          "group_fusion_tested": false,
+          "min_total_units_for_y_alone": 2372
+        },
+        "group_before_norm": {
+          "denominator": 1371,
+          "m/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.34684488894665333
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.3887144118288344
+          },
+          "y_count": 400,
+          "y_share": 0.29175784099197666
+        },
+        "group_end": {
+          "denominator": 1371,
+          "m/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.3614327809962522
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.4033023038784333
+          },
+          "y_count": 420,
+          "y_share": 0.3063457330415755
+        },
+        "normalization_added_old_outer_y": 20
+      },
+      "6": {
+        "all_block_ends": {
+          "denominator": 2053,
+          "m/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.3303729171122982
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.3722424399944793
+          },
+          "y_count": 816,
+          "y_share": 0.39746712128592304
+        },
+        "block_end_from_outside": {
+          "denominator": 2053,
+          "m/s/e": {
+            "best_comparand": "Dante/DVE",
+            "minimum": 0.24321591141727103
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/DVE",
+            "minimum": 0.3176998815534151
+          },
+          "y_count": 780,
+          "y_share": 0.37993180711154406
+        },
+        "extra_dilution_sensitivity_arbitrary_added_splits_only": {
+          "abs_more_than_m2": 2352,
+          "group_fusion_tested": false,
+          "min_total_units_for_y_alone": 4405
+        },
+        "group_before_norm": {
+          "denominator": 1619,
+          "m/s/e": {
+            "best_comparand": "Dante/DVE",
+            "minimum": 0.39530791438839885
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.4378218008760381
+          },
+          "y_count": 771,
+          "y_share": 0.4762198888202594
+        },
+        "group_end": {
+          "denominator": 1619,
+          "m/s/e": {
+            "best_comparand": "Dante/DVE",
+            "minimum": 0.40086690141742914
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.4433807879050684
+          },
+          "y_count": 780,
+          "y_share": 0.4817788758492897
+        },
+        "normalization_added_old_outer_y": 9
+      },
+      "7": {
+        "all_block_ends": {
+          "denominator": 1923,
+          "m/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.24159472708022245
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.28346424996240355
+          },
+          "y_count": 514,
+          "y_share": 0.2672906916276651
+        },
+        "block_end_from_outside": {
+          "denominator": 1923,
+          "m/s/e": {
+            "best_comparand": "Dante/DVE",
+            "minimum": 0.1747828964541981
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.2215243040101351
+          },
+          "y_count": 484,
+          "y_share": 0.2516900676027041
+        },
+        "extra_dilution_sensitivity_arbitrary_added_splits_only": {
+          "abs_more_than_m2": 811,
+          "group_fusion_tested": false,
+          "min_total_units_for_y_alone": 2734
+        },
+        "group_before_norm": {
+          "denominator": 1467,
+          "m/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.34487149618779656
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.38674101906997765
+          },
+          "y_count": 478,
+          "y_share": 0.3258350374914792
+        },
+        "group_end": {
+          "denominator": 1467,
+          "m/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.3489614757378988
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.3908309986200799
+          },
+          "y_count": 484,
+          "y_share": 0.32992501704158145
+        },
+        "normalization_added_old_outer_y": 6
+      },
+      "13": {
+        "all_block_ends": {
+          "denominator": 7977,
+          "m/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.46697857850570634
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.5088481013878875
+          },
+          "y_count": 3497,
+          "y_share": 0.4383853579039739
+        },
+        "block_end_from_outside": {
+          "denominator": 7977,
+          "m/s/e": {
+            "best_comparand": "Dante/DVE",
+            "minimum": 0.30469285625686365
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.3767790772375155
+          },
+          "y_count": 3425,
+          "y_share": 0.4293594082988592
+        },
+        "extra_dilution_sensitivity_arbitrary_added_splits_only": {
+          "abs_more_than_m2": 11364,
+          "group_fusion_tested": false,
+          "min_total_units_for_y_alone": 19341
+        },
+        "group_before_norm": {
+          "denominator": 6410,
+          "m/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.4676477692019073
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.5095172920840885
+          },
+          "y_count": 3418,
+          "y_share": 0.5332293291731669
+        },
+        "group_end": {
+          "denominator": 6410,
+          "m/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.46873981288365457
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.5106093357658357
+          },
+          "y_count": 3425,
+          "y_share": 0.5343213728549142
+        },
+        "normalization_added_old_outer_y": 7
+      },
+      "20": {
+        "all_block_ends": {
+          "denominator": 14092,
+          "m/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.3557211740569207
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.3975906969391018
+          },
+          "y_count": 4577,
+          "y_share": 0.3247942094805563
+        },
+        "block_end_from_outside": {
+          "denominator": 14092,
+          "m/s/e": {
+            "best_comparand": "Dante/DVE",
+            "minimum": 0.24184498853197714
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.28858639608791414
+          },
+          "y_count": 4393,
+          "y_share": 0.3117371558330968
+        },
+        "extra_dilution_sensitivity_arbitrary_added_splits_only": {
+          "abs_more_than_m2": 10715,
+          "group_fusion_tested": false,
+          "min_total_units_for_y_alone": 24807
+        },
+        "group_before_norm": {
+          "denominator": 10576,
+          "m/s/e": {
+            "best_comparand": "Dante/DVE",
+            "minimum": 0.4293463726922584
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.4760394278828661
+          },
+          "y_count": 4370,
+          "y_share": 0.41319969742813917
+        },
+        "group_end": {
+          "denominator": 10576,
+          "m/s/e": {
+            "best_comparand": "Dante/DVE",
+            "minimum": 0.43171021535489074
+          },
+          "um/s/e": {
+            "best_comparand": "Dante/Egl",
+            "minimum": 0.47840327054549847
+          },
+          "y_count": 4393,
+          "y_share": 0.415374432677761
+        },
+        "normalization_added_old_outer_y": 23
+      }
+    }
+  }
+}
