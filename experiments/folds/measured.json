@@ -1,0 +1,239 @@
+{
+  "candidates": {
+    "current/A": {
+      "matching": {
+        "67r1/67r2/68v2/68v1": {
+          "co_visible_orders": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2,
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                3,
+                2,
+                1
+              ]
+            ]
+          ],
+          "guarantees_f67_68": true,
+          "physical_spine_offsets_height": [
+            0.001295,
+            0.059931
+          ],
+          "q9": false,
+          "windows": [
+            "67r1",
+            "67r2",
+            "68v2",
+            "68v1"
+          ]
+        }
+      },
+      "n_exposures": 12,
+      "pair_folio_orders": 2,
+      "quire_mark_orders": 0
+    },
+    "current/B": {
+      "matching": {},
+      "n_exposures": 12,
+      "pair_folio_orders": 0,
+      "quire_mark_orders": 0
+    },
+    "prepared/A": {
+      "matching": {
+        "67r2/67v2/68r2/67r1": {
+          "co_visible_orders": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                4,
+                3,
+                2
+              ]
+            ]
+          ],
+          "guarantees_f67_68": false,
+          "physical_spine_offsets_height": [
+            0.0,
+            0.024734
+          ],
+          "q9": true,
+          "windows": [
+            "67r2",
+            "67v2",
+            "68r2",
+            "67r1"
+          ]
+        },
+        "67r2/67v2/68r3t/67r1": {
+          "co_visible_orders": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          ],
+          "guarantees_f67_68": false,
+          "physical_spine_offsets_height": [
+            0.0,
+            0.044165
+          ],
+          "q9": true,
+          "windows": [
+            "67r2",
+            "67v2",
+            "68r3t",
+            "67r1"
+          ]
+        },
+        "67r2/67v2/68v1/67r1": {
+          "co_visible_orders": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                2,
+                3,
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                0
+              ],
+              [
+                0,
+                2,
+                4,
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                0
+              ],
+              [
+                0,
+                3,
+                4,
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                0
+              ],
+              [
+                0,
+                4,
+                3,
+                2,
+                1
+              ]
+            ]
+          ],
+          "guarantees_f67_68": false,
+          "physical_spine_offsets_height": [
+            0.0,
+            0.024734
+          ],
+          "q9": true,
+          "windows": [
+            "67r2",
+            "67v2",
+            "68v1",
+            "67r1"
+          ]
+        },
+        "67r2/67v2/68v3i/67r1": {
+          "co_visible_orders": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4,
+                3
+              ]
+            ]
+          ],
+          "guarantees_f67_68": false,
+          "physical_spine_offsets_height": [
+            0.0,
+            0.044165
+          ],
+          "q9": true,
+          "windows": [
+            "67r2",
+            "67v2",
+            "68v3i",
+            "67r1"
+          ]
+        }
+      },
+      "n_exposures": 8,
+      "pair_folio_orders": 0,
+      "quire_mark_orders": 8
+    },
+    "prepared/B": {
+      "matching": {},
+      "n_exposures": 8,
+      "pair_folio_orders": 0,
+      "quire_mark_orders": 0
+    }
+  },
+  "caution": "A fully visible tile may be offset from the spine by a strip of an underlying panel.",
+  "mean_millionths_of_sheet_height": [
+    672293,
+    673588,
+    648854,
+    588923,
+    569492,
+    384465
+  ]
+}
