@@ -1,0 +1,1133 @@
+{
+  "books": {
+    "IT": {
+      "ambiguous_duplicate_locations": 0,
+      "matched_examples_on_named_face": 12,
+      "maximal_runs_all": 15,
+      "maximal_runs_reserved": 12,
+      "reserved_edges": 1108,
+      "runs_of_three_or_more": [
+        [
+          "f89r2.8",
+          1,
+          3,
+          2
+        ]
+      ]
+    },
+    "RF": {
+      "ambiguous_duplicate_locations": 0,
+      "matched_examples_on_named_face": 6,
+      "maximal_runs_all": 7,
+      "maximal_runs_reserved": 5,
+      "reserved_edges": 789,
+      "runs_of_three_or_more": []
+    },
+    "VT": {
+      "ambiguous_duplicate_locations": 0,
+      "matched_examples_on_named_face": 12,
+      "maximal_runs_all": 15,
+      "maximal_runs_reserved": 12,
+      "reserved_edges": 1164,
+      "runs_of_three_or_more": [
+        [
+          "f89r2.8",
+          1,
+          3,
+          2
+        ]
+      ]
+    },
+    "ZL": {
+      "ambiguous_duplicate_locations": 0,
+      "matched_examples_on_named_face": 7,
+      "maximal_runs_all": 10,
+      "maximal_runs_reserved": 8,
+      "reserved_edges": 889,
+      "runs_of_three_or_more": []
+    }
+  },
+  "french": {
+    "frm": {
+      "adjacent_positions_within_sentence": 146961,
+      "attestations": [
+        {
+          "after_surface": [
+            [
+              "du",
+              "MWT"
+            ],
+            [
+              "roy",
+              "NOUN"
+            ],
+            [
+              ",",
+              "PUNCT"
+            ]
+          ],
+          "before_surface": [
+            [
+              "pour",
+              "ADP"
+            ],
+            [
+              "et",
+              "CCONJ"
+            ]
+          ],
+          "doc": "Jehpar_1494_prose",
+          "sent_id": "462",
+          "split": "train"
+        },
+        {
+          "after_surface": [
+            [
+              "et",
+              "CCONJ"
+            ],
+            [
+              "au",
+              "MWT"
+            ],
+            [
+              "droit",
+              "NOUN"
+            ]
+          ],
+          "before_surface": [
+            [
+              "par",
+              "ADP"
+            ],
+            [
+              "expres",
+              "ADJ"
+            ]
+          ],
+          "doc": "grchronj2c5_1381_prose",
+          "sent_id": "1905",
+          "split": "train"
+        }
+      ],
+      "sentences": 8418,
+      "surface_units": 155379
+    },
+    "fro": {
+      "adjacent_positions_within_sentence": 217400,
+      "attestations": [],
+      "sentences": 20350,
+      "surface_units": 237750
+    }
+  },
+  "loose_common_book_slot_ignored": {
+    "known": 10,
+    "known_nonself": [],
+    "reserved_edges": 639,
+    "self_pair_locations": [
+      "f25r.5",
+      "f32v.8",
+      "f5v.3",
+      "f78r.35",
+      "f89r2.8"
+    ]
+  },
+  "loose_runs": [
+    [
+      "f115r.17",
+      1,
+      2
+    ],
+    [
+      "f21v.4",
+      1,
+      2
+    ],
+    [
+      "f25r.5",
+      1,
+      2
+    ],
+    [
+      "f32v.8",
+      1,
+      2
+    ],
+    [
+      "f5v.3",
+      1,
+      2
+    ],
+    [
+      "f78r.35",
+      1,
+      2
+    ]
+  ],
+  "selected_raw": {
+    "IT": {
+      "f1r.28": {
+        "prefix": [
+          "dchaiin"
+        ],
+        "type": "Pt"
+      },
+      "f35v.12": {
+        "prefix": [
+          "dchaiin",
+          "daiin",
+          "daiin",
+          "dal",
+          "s"
+        ],
+        "type": "P0"
+      },
+      "f89r2.8": {
+        "prefix": [
+          "toy",
+          "daiin",
+          "daiin",
+          "daiin",
+          "ody",
+          "qokeey",
+          "cheoldy"
+        ],
+        "type": "P0"
+      }
+    },
+    "RF": {
+      "f1r.28": {
+        "prefix": [
+          "dchaiin"
+        ],
+        "type": "Pt"
+      },
+      "f35v.12": {
+        "prefix": [
+          "@152;chaiin",
+          "d",
+          "aiin",
+          "d,oiin",
+          "dals"
+        ],
+        "type": "P0"
+      },
+      "f89r2.8": {
+        "prefix": [
+          "tol",
+          "daiin",
+          "daiin",
+          "daiinody",
+          "qokeey",
+          "cheol@152;y",
+          "qody"
+        ],
+        "type": "P0"
+      }
+    },
+    "VT": {
+      "f1r.28": {
+        "prefix": [
+          "dchaiin"
+        ],
+        "type": "Pt"
+      },
+      "f35v.12": {
+        "prefix": [
+          "dchaiin",
+          "daiin",
+          "daiin",
+          "dal",
+          "s"
+        ],
+        "type": "P0"
+      },
+      "f89r2.8": {
+        "prefix": [
+          "toy",
+          "daiin",
+          "daiin",
+          "daiin",
+          "ody",
+          "qokeey",
+          "cheoldy"
+        ],
+        "type": "P0"
+      }
+    },
+    "ZL": {
+      "f1r.28": {
+        "prefix": [
+          "dchaiin"
+        ],
+        "type": "Pt"
+      },
+      "f35v.12": {
+        "prefix": [
+          "dchaiin",
+          "d",
+          "aiin",
+          "d",
+          "aiin,dal,s"
+        ],
+        "type": "P0"
+      },
+      "f89r2.8": {
+        "prefix": [
+          "tol",
+          "daiin",
+          "daiin",
+          "daiinody",
+          "qokeey",
+          "cheoldy",
+          "qody"
+        ],
+        "type": "P0"
+      }
+    }
+  },
+  "spacing": {
+    "blurred_all_settings": {
+      "both_minor_smaller_than_all_four_major": 135,
+      "each_major_gap_px_range": [
+        24,
+        60
+      ],
+      "min_major_minus_max_minor_range": [
+        12,
+        34
+      ],
+      "n_o_px": [
+        10,
+        30
+      ],
+      "n_settings": 135,
+      "o_d_px": [
+        10,
+        19
+      ]
+    },
+    "frozen": {
+      "both_minor_smaller_than_all_four_major": 9,
+      "each_major_gap_px_range": [
+        43,
+        60
+      ],
+      "min_major_minus_max_minor_range": [
+        30,
+        33
+      ],
+      "n_o_px": [
+        10,
+        16
+      ],
+      "n_settings": 9,
+      "o_d_px": [
+        11,
+        14
+      ]
+    },
+    "frozen_contrast_and_blur_all_axes": {
+      "both_minor_smaller_than_all_four_major": 45,
+      "each_major_gap_px_range": [
+        25,
+        60
+      ],
+      "min_major_minus_max_minor_range": [
+        13,
+        34
+      ],
+      "n_o_px": [
+        10,
+        25
+      ],
+      "n_settings": 45,
+      "o_d_px": [
+        11,
+        18
+      ]
+    },
+    "frozen_contrast_and_blur_axes_0_to_0_06": {
+      "both_minor_smaller_than_all_four_major": 36,
+      "each_major_gap_px_range": [
+        43,
+        60
+      ],
+      "min_major_minus_max_minor_range": [
+        27,
+        34
+      ],
+      "n_o_px": [
+        10,
+        19
+      ],
+      "n_settings": 36,
+      "o_d_px": [
+        11,
+        14
+      ]
+    },
+    "per_setting": [
+      {
+        "axis_slope": -0.02,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 6,
+        "each_major_gap_px_range": [
+          5,
+          54
+        ],
+        "maxdark": 0,
+        "min_major_minus_max_minor_range": [
+          -9,
+          6
+        ],
+        "n_o_px": [
+          6,
+          11
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          10,
+          16
+        ]
+      },
+      {
+        "axis_slope": 0,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 6,
+        "each_major_gap_px_range": [
+          4,
+          52
+        ],
+        "maxdark": 0,
+        "min_major_minus_max_minor_range": [
+          -6,
+          6
+        ],
+        "n_o_px": [
+          8,
+          9
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          8,
+          12
+        ]
+      },
+      {
+        "axis_slope": 0.02,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 6,
+        "each_major_gap_px_range": [
+          4,
+          50
+        ],
+        "maxdark": 0,
+        "min_major_minus_max_minor_range": [
+          -6,
+          6
+        ],
+        "n_o_px": [
+          8,
+          9
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          8,
+          12
+        ]
+      },
+      {
+        "axis_slope": 0.04,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 6,
+        "each_major_gap_px_range": [
+          4,
+          50
+        ],
+        "maxdark": 0,
+        "min_major_minus_max_minor_range": [
+          -4,
+          6
+        ],
+        "n_o_px": [
+          7,
+          9
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          8,
+          12
+        ]
+      },
+      {
+        "axis_slope": 0.06,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 6,
+        "each_major_gap_px_range": [
+          4,
+          50
+        ],
+        "maxdark": 0,
+        "min_major_minus_max_minor_range": [
+          -4,
+          6
+        ],
+        "n_o_px": [
+          7,
+          9
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          8,
+          12
+        ]
+      },
+      {
+        "axis_slope": -0.02,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 7,
+        "each_major_gap_px_range": [
+          11,
+          55
+        ],
+        "maxdark": 1,
+        "min_major_minus_max_minor_range": [
+          -2,
+          10
+        ],
+        "n_o_px": [
+          8,
+          11
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          11,
+          17
+        ]
+      },
+      {
+        "axis_slope": 0,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 7,
+        "each_major_gap_px_range": [
+          8,
+          53
+        ],
+        "maxdark": 1,
+        "min_major_minus_max_minor_range": [
+          -3,
+          22
+        ],
+        "n_o_px": [
+          8,
+          11
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          11,
+          12
+        ]
+      },
+      {
+        "axis_slope": 0.02,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          12,
+          53
+        ],
+        "maxdark": 1,
+        "min_major_minus_max_minor_range": [
+          1,
+          22
+        ],
+        "n_o_px": [
+          8,
+          11
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          11,
+          12
+        ]
+      },
+      {
+        "axis_slope": 0.04,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          15,
+          53
+        ],
+        "maxdark": 1,
+        "min_major_minus_max_minor_range": [
+          4,
+          22
+        ],
+        "n_o_px": [
+          8,
+          11
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          8,
+          12
+        ]
+      },
+      {
+        "axis_slope": 0.06,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          15,
+          53
+        ],
+        "maxdark": 1,
+        "min_major_minus_max_minor_range": [
+          6,
+          22
+        ],
+        "n_o_px": [
+          8,
+          11
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          8,
+          12
+        ]
+      },
+      {
+        "axis_slope": -0.02,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          23,
+          59
+        ],
+        "maxdark": 2,
+        "min_major_minus_max_minor_range": [
+          9,
+          31
+        ],
+        "n_o_px": [
+          9,
+          12
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          11,
+          20
+        ]
+      },
+      {
+        "axis_slope": 0,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          14,
+          59
+        ],
+        "maxdark": 2,
+        "min_major_minus_max_minor_range": [
+          3,
+          31
+        ],
+        "n_o_px": [
+          9,
+          12
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          11,
+          16
+        ]
+      },
+      {
+        "axis_slope": 0.02,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          22,
+          59
+        ],
+        "maxdark": 2,
+        "min_major_minus_max_minor_range": [
+          11,
+          31
+        ],
+        "n_o_px": [
+          8,
+          12
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          11,
+          13
+        ]
+      },
+      {
+        "axis_slope": 0.04,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          22,
+          59
+        ],
+        "maxdark": 2,
+        "min_major_minus_max_minor_range": [
+          11,
+          31
+        ],
+        "n_o_px": [
+          8,
+          12
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          11,
+          13
+        ]
+      },
+      {
+        "axis_slope": 0.06,
+        "blur": 0.0,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          22,
+          59
+        ],
+        "maxdark": 2,
+        "min_major_minus_max_minor_range": [
+          11,
+          34
+        ],
+        "n_o_px": [
+          8,
+          12
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          11,
+          13
+        ]
+      },
+      {
+        "axis_slope": -0.02,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          24,
+          60
+        ],
+        "maxdark": 0,
+        "min_major_minus_max_minor_range": [
+          13,
+          33
+        ],
+        "n_o_px": [
+          10,
+          13
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          10,
+          17
+        ]
+      },
+      {
+        "axis_slope": 0,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          43,
+          60
+        ],
+        "maxdark": 0,
+        "min_major_minus_max_minor_range": [
+          32,
+          33
+        ],
+        "n_o_px": [
+          10,
+          13
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          10,
+          14
+        ]
+      },
+      {
+        "axis_slope": 0.02,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          43,
+          60
+        ],
+        "maxdark": 0,
+        "min_major_minus_max_minor_range": [
+          32,
+          33
+        ],
+        "n_o_px": [
+          10,
+          13
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          10,
+          14
+        ]
+      },
+      {
+        "axis_slope": 0.04,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          43,
+          60
+        ],
+        "maxdark": 0,
+        "min_major_minus_max_minor_range": [
+          32,
+          33
+        ],
+        "n_o_px": [
+          10,
+          13
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          10,
+          14
+        ]
+      },
+      {
+        "axis_slope": 0.06,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          43,
+          60
+        ],
+        "maxdark": 0,
+        "min_major_minus_max_minor_range": [
+          32,
+          34
+        ],
+        "n_o_px": [
+          10,
+          13
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          10,
+          14
+        ]
+      },
+      {
+        "axis_slope": -0.02,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          25,
+          60
+        ],
+        "maxdark": 1,
+        "min_major_minus_max_minor_range": [
+          13,
+          33
+        ],
+        "n_o_px": [
+          10,
+          25
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          11,
+          18
+        ]
+      },
+      {
+        "axis_slope": 0,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          43,
+          60
+        ],
+        "maxdark": 1,
+        "min_major_minus_max_minor_range": [
+          30,
+          33
+        ],
+        "n_o_px": [
+          10,
+          16
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          11,
+          14
+        ]
+      },
+      {
+        "axis_slope": 0.02,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          43,
+          60
+        ],
+        "maxdark": 1,
+        "min_major_minus_max_minor_range": [
+          30,
+          33
+        ],
+        "n_o_px": [
+          10,
+          16
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          11,
+          14
+        ]
+      },
+      {
+        "axis_slope": 0.04,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          43,
+          60
+        ],
+        "maxdark": 1,
+        "min_major_minus_max_minor_range": [
+          27,
+          33
+        ],
+        "n_o_px": [
+          10,
+          19
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          11,
+          14
+        ]
+      },
+      {
+        "axis_slope": 0.06,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          43,
+          60
+        ],
+        "maxdark": 1,
+        "min_major_minus_max_minor_range": [
+          27,
+          34
+        ],
+        "n_o_px": [
+          10,
+          19
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          11,
+          14
+        ]
+      },
+      {
+        "axis_slope": -0.02,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          26,
+          60
+        ],
+        "maxdark": 2,
+        "min_major_minus_max_minor_range": [
+          12,
+          33
+        ],
+        "n_o_px": [
+          10,
+          30
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          12,
+          19
+        ]
+      },
+      {
+        "axis_slope": 0,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          43,
+          60
+        ],
+        "maxdark": 2,
+        "min_major_minus_max_minor_range": [
+          16,
+          33
+        ],
+        "n_o_px": [
+          10,
+          30
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          12,
+          17
+        ]
+      },
+      {
+        "axis_slope": 0.02,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          43,
+          60
+        ],
+        "maxdark": 2,
+        "min_major_minus_max_minor_range": [
+          28,
+          33
+        ],
+        "n_o_px": [
+          10,
+          18
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          12,
+          17
+        ]
+      },
+      {
+        "axis_slope": 0.04,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          43,
+          60
+        ],
+        "maxdark": 2,
+        "min_major_minus_max_minor_range": [
+          27,
+          33
+        ],
+        "n_o_px": [
+          10,
+          19
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          12,
+          17
+        ]
+      },
+      {
+        "axis_slope": 0.06,
+        "blur": 1.2,
+        "both_minor_smaller_than_all_four_major": 9,
+        "each_major_gap_px_range": [
+          43,
+          60
+        ],
+        "maxdark": 2,
+        "min_major_minus_max_minor_range": [
+          27,
+          34
+        ],
+        "n_o_px": [
+          10,
+          19
+        ],
+        "n_settings": 9,
+        "o_d_px": [
+          12,
+          17
+        ]
+      }
+    ],
+    "unblurred_all_settings": {
+      "both_minor_smaller_than_all_four_major": 116,
+      "each_major_gap_px_range": [
+        4,
+        59
+      ],
+      "min_major_minus_max_minor_range": [
+        -9,
+        34
+      ],
+      "n_o_px": [
+        6,
+        12
+      ],
+      "n_settings": 135,
+      "o_d_px": [
+        8,
+        20
+      ]
+    }
+  },
+  "strict_common": {
+    "known": 10,
+    "known_nonself": [],
+    "reserved_edges": 538,
+    "self_pair_locations": [
+      "f25r.5",
+      "f32v.8",
+      "f5v.3",
+      "f78r.35",
+      "f89r2.8"
+    ]
+  },
+  "strict_runs": [
+    [
+      "f115r.17",
+      1,
+      2,
+      4
+    ],
+    [
+      "f21v.4",
+      1,
+      2,
+      5
+    ],
+    [
+      "f25r.5",
+      1,
+      2,
+      4
+    ],
+    [
+      "f32v.8",
+      1,
+      2,
+      2
+    ],
+    [
+      "f5v.3",
+      1,
+      2,
+      3
+    ],
+    [
+      "f78r.35",
+      1,
+      2,
+      6
+    ]
+  ]
+}
