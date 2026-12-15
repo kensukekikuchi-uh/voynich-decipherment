@@ -1,0 +1,147 @@
+{
+  "baselines": {
+    "round29-preedy": {
+      "manifest_sha256": "38328b5835c4d6fe9e6110a0a3ee2874a8b09c27fb9c826331f4c694356b2d31",
+      "listed_files_verified": 18
+    },
+    "round26-skenandore": {
+      "manifest_sha256": "4c66f8625df69bd6eb18e00f7668e372d90708601e199e30c53871555557b878",
+      "listed_files_verified": 17
+    },
+    "round25-andalo": {
+      "manifest_sha256": "476f0f48efd37d00239b70fac8e23dc7b38cca853550a22a3bcd345a131956bb",
+      "listed_files_verified": 10
+    },
+    "round27-du-bruyn": {
+      "manifest_sha256": "2ee67cf60267dee9d3a20455a7ce5653fc0d4347e6c47bbcf324ae4d6cc9421a",
+      "listed_files_verified": 12
+    }
+  },
+  "extra_summary": {
+    "Skenandore_orders": {
+      "IT": {
+        "success": 426598018,
+        "total": 1163962800,
+        "failed": 737364782
+      },
+      "ZL": {
+        "success": 2963831226,
+        "total": 5237832600,
+        "failed": 2274001374
+      },
+      "RF": {
+        "success": 196989100,
+        "total": 551350800,
+        "failed": 354361700
+      },
+      "RFred": {
+        "success": 196989100,
+        "total": 551350800,
+        "failed": 354361700
+      }
+    },
+    "Du_Bruyn": {
+      "raw_reproduced_by_log_base": {
+        "e": 0,
+        "2": 0,
+        "10": 0
+      },
+      "L1_min": "6.8040",
+      "L2_sq_min": "4.70238250"
+    }
+  },
+  "Preedy_independent": {
+    "geometry": {
+      "min_nominal_deg": 83.75,
+      "min_wide_deg": 44.64395573943361,
+      "mercury_upper_deg": 28.658747623057664
+    },
+    "n_windows": 56,
+    "first": "17 Jan 1401",
+    "last": "20 Aug 1401",
+    "union_envelope_days": 216,
+    "shortest_late_rise_min": 48,
+    "shortest_prev_set_lead_min": 77,
+    "dawn_days_passing": 0,
+    "jan26_sunrise_min": 435,
+    "jan26_venus_rise_min": 485,
+    "AH_1399_exact_days": {
+      "Mercury": 0,
+      "Mars": 365
+    }
+  },
+  "Andalo_independent": {
+    "ZL3b-n.txt": {
+      "EVA_components": {
+        "fire": {
+          "necessary_contiguous": 4,
+          "longest_contiguous_generous": 2,
+          "verdict": "insufficient"
+        },
+        "water": {
+          "necessary_contiguous": 5,
+          "longest_contiguous_generous": 3,
+          "verdict": "insufficient"
+        },
+        "air": {
+          "necessary_contiguous": 4,
+          "longest_contiguous_generous": 3,
+          "verdict": "insufficient"
+        }
+      },
+      "ligature_words_as_unknown": {
+        "fire": {
+          "necessary_contiguous": 4,
+          "longest_contiguous_generous": 2,
+          "verdict": "insufficient"
+        },
+        "water": {
+          "necessary_contiguous": 5,
+          "longest_contiguous_generous": 3,
+          "verdict": "insufficient"
+        },
+        "air": {
+          "necessary_contiguous": 4,
+          "longest_contiguous_generous": 3,
+          "verdict": "insufficient"
+        }
+      }
+    },
+    "IT2a-n.txt": {
+      "EVA_components": {
+        "fire": {
+          "necessary_contiguous": 4,
+          "longest_contiguous_generous": 2,
+          "verdict": "insufficient"
+        },
+        "water": {
+          "necessary_contiguous": 5,
+          "longest_contiguous_generous": 3,
+          "verdict": "insufficient"
+        },
+        "air": {
+          "necessary_contiguous": 5,
+          "longest_contiguous_generous": 3,
+          "verdict": "insufficient"
+        }
+      },
+      "ligature_words_as_unknown": {
+        "fire": {
+          "necessary_contiguous": 4,
+          "longest_contiguous_generous": 2,
+          "verdict": "insufficient"
+        },
+        "water": {
+          "necessary_contiguous": 5,
+          "longest_contiguous_generous": 3,
+          "verdict": "insufficient"
+        },
+        "air": {
+          "necessary_contiguous": 5,
+          "longest_contiguous_generous": 3,
+          "verdict": "insufficient"
+        }
+      }
+    }
+  }
+}
