@@ -1,0 +1,12 @@
+{
+ "source": "Yale MS408 f57v IIIF 650,165,2100,2550 width1850. Angle degrees clockwise from top, using circle (960,1132), oval x scale 0.984.",
+ "note": "All centers manually placed in three source crops, anchored by visible shape boundaries and independent Allen boxes for the first 7-9 marks. Approximate at 0.2-0.5°; this is a position model, not automatic ground truth. No target centres are recorded here.",
+ "start_direction": "First indexed o near theta -52 degrees, clockwise, consistent with the visible lead-in and ZL 10:30 note.",
+ "training_angles": [
+  [-52.0,-47.6,-42.2,-36.7,-31.4,-25.9,-20.0,-15.3,-10.6,-4.3,3.7,10.3,16.1,22.4,29.1,35.0,42.2],
+  [47.8,52.5,57.2,62.3,66.6,71.7,76.9,81.3,85.9,91.0,96.1,101.1,108.0,114.8,121.5,127.2,132.7],
+  [136.9,141.6,146.7,151.4,155.8,161.2,166.3,170.5,175.1,180.0,185.3,190.0,196.0,201.6,207.4,212.8,217.7]
+ ],
+ "target": {"next_start":308.0,"phase_uncertainty": "Free phase between 219 through 232 degrees is a descriptive sensitivity only. Primary phase estimated as mean of previous two starts after adding the mean final two trained intervals, then span to the first start+360. Pixel/template scoring never selects a main start."},
+ "literal_grouping": "One physical slot per listed horizontal center; central valley boundary with midpoint as default. Special slots 10 and 14 contain compound strokes; preserve both unit hypotheses, report only for 17-slot comparison. Do not independently merge f and p, I and c, or d and j in a reader predicting literal shape."
+}
