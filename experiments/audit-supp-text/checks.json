@@ -1,0 +1,206 @@
+{
+  "R31": {
+    "OCR_boundary_diagnostics": {
+      "source_line1": {
+        "O3": {
+          "OCR_start_positions": 2,
+          "V_units": 2,
+          "V_volume_folios": 2,
+          "distinct_motifs": 2
+        },
+        "O4": {
+          "OCR_start_positions": 0,
+          "V_units": 0,
+          "V_volume_folios": 0,
+          "distinct_motifs": 0
+        },
+        "U4": {
+          "OCR_start_positions": 0,
+          "V_units": 0,
+          "V_volume_folios": 0,
+          "distinct_motifs": 0
+        },
+        "U5": {
+          "OCR_start_positions": 0,
+          "V_units": 0,
+          "V_volume_folios": 0,
+          "distinct_motifs": 0
+        }
+      },
+      "window3": {
+        "O3": {
+          "OCR_start_positions": 32,
+          "V_units": 133,
+          "V_volume_folios": 60,
+          "distinct_motifs": 20
+        },
+        "O4": {
+          "OCR_start_positions": 0,
+          "V_units": 0,
+          "V_volume_folios": 0,
+          "distinct_motifs": 0
+        },
+        "U4": {
+          "OCR_start_positions": 8,
+          "V_units": 72,
+          "V_volume_folios": 48,
+          "distinct_motifs": 9
+        },
+        "U5": {
+          "OCR_start_positions": 1,
+          "V_units": 1,
+          "V_volume_folios": 1,
+          "distinct_motifs": 1
+        }
+      },
+      "window3_without_form_feed": {
+        "O3": {
+          "OCR_start_positions": 32,
+          "V_units": 133,
+          "V_volume_folios": 60,
+          "distinct_motifs": 20
+        },
+        "O4": {
+          "OCR_start_positions": 0,
+          "V_units": 0,
+          "V_volume_folios": 0,
+          "distinct_motifs": 0
+        },
+        "U4": {
+          "OCR_start_positions": 8,
+          "V_units": 72,
+          "V_volume_folios": 48,
+          "distinct_motifs": 9
+        },
+        "U5": {
+          "OCR_start_positions": 1,
+          "V_units": 1,
+          "V_volume_folios": 1,
+          "distinct_motifs": 1
+        }
+      }
+    },
+    "V7_count_reproduced": false,
+    "V_tokens": 36633,
+    "V_units": 4345,
+    "f55r11_U5": {
+      "OCR_start": [
+        3092
+      ],
+      "max_shared_labels_on_distinct_V_slots": 3,
+      "positions_with_at_least_one_shared_label": [
+        [
+          1,
+          [
+            "ENEMA",
+            "HONEY",
+            "OIL"
+          ]
+        ],
+        [
+          2,
+          [
+            "GHEE"
+          ]
+        ],
+        [
+          8,
+          [
+            "DISEASE"
+          ]
+        ]
+      ],
+      "unique_shared_labels": 5
+    },
+    "frozen_R31_sources": 14,
+    "full_pair_swap_assignments": 4096,
+    "old_zip_DB_SHA256": "947e429d384fa17022fc3ac370d559a7b17650890972bad0b37959ea865251cd",
+    "pair_swap_assignments_after_dropping_inert_pair": 2048,
+    "pair_swap_labels_absent_from_BM_2plus_windows": [
+      "BOSWELLIA",
+      "RED_OCHRE"
+    ],
+    "zip_DBs": [
+      "translation/voynich_v20_corpus.db"
+    ]
+  },
+  "R40": {
+    "IVTFF_paragraph_lines": [
+      4130,
+      4118
+    ],
+    "editor_cells": {
+      "all_nonboundary": 217,
+      "multiline_alternatives_html": 5,
+      "nonempty_MCH_nonboundary": 96
+    },
+    "f1r24": {
+      "editor_slots": [
+        8,
+        9,
+        10
+      ],
+      "original_XLS_row_numbers": [
+        116,
+        117,
+        120
+      ],
+      "original_compound_locator": "IV/3/9+10"
+    },
+    "frozen_R40_sources": 24,
+    "join": {
+      "complement_types": 76,
+      "complement_types_with_external_literal_repeats": 2,
+      "conditional_types": 9,
+      "conditional_with_external_literal_repeats": 0,
+      "distinct_XLS_rows_reached_by_same_number_only": 13,
+      "distinct_editor_cells_used": 17,
+      "drop_editor_resegmented_f1r24_window": {
+        "other_folio_repeats": 0,
+        "remaining": 8
+      },
+      "editor_cells_with_unresolved_XLS_locator": [
+        "f1r.24#8",
+        "f1r.24#10"
+      ],
+      "f1r_rows_with_conditional_windows": 4,
+      "max_non_overlapping_editor_windows": 5,
+      "same_number_XLS_head_mismatch_after_removing_star_only": [
+        "f1r.20#3",
+        "f1r.24#9"
+      ]
+    },
+    "split": {
+      "complement_types": 78,
+      "complement_types_with_external_literal_repeats": 2,
+      "conditional_types": 11,
+      "conditional_with_external_literal_repeats": 0,
+      "distinct_XLS_rows_reached_by_same_number_only": 19,
+      "distinct_editor_cells_used": 23,
+      "drop_editor_resegmented_f1r24_window": {
+        "other_folio_repeats": 0,
+        "remaining": 10
+      },
+      "editor_cells_with_unresolved_XLS_locator": [
+        "f1r.24#8",
+        "f1r.24#10"
+      ],
+      "f1r_rows_with_conditional_windows": 6,
+      "max_non_overlapping_editor_windows": 7,
+      "same_number_XLS_head_mismatch_after_removing_star_only": [
+        "f1r.20#3",
+        "f1r.24#9"
+      ]
+    }
+  },
+  "frozen": {
+    "round31-BM": {
+      "files": 15,
+      "manifest_hash": "50273053d7caec9c4d2efc6574a127a4d42caa9233598a6236f018bd7bd05430"
+    },
+    "round40-banasik": {
+      "files": 11,
+      "manifest_hash": "d96cde53ba757e8acd2c7e929ab501397731da033005d51f997d619f46bcfdf5"
+    }
+  }
+}
