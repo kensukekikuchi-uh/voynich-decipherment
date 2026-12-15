@@ -1,0 +1,85 @@
+{
+ "readings": {
+  "306r": "ABCDEFGHIKLMNOPQRSTVXYZ",
+  "306vBottom": "ABCDEFGHIKLMNOPQRSTVXYZ",
+  "306vTop": "ABCDEFGHIKLMNOPQRSTVXYZ"
+ },
+ "results": {
+  "306vBottom": {
+   "derangement": {
+    "evaluable": 21,
+    "expected": 1,
+    "locked": [
+     0,
+     3
+    ],
+    "match": 0,
+    "n": 23,
+    "pAll": 1.9572941063391263e-20,
+    "possible": [
+     [
+      0,
+      1
+     ]
+    ],
+    "tried": 46
+   },
+   "real": {
+    "evaluable": 21,
+    "expected": 1,
+    "locked": [
+     0,
+     3
+    ],
+    "match": 21,
+    "n": 23,
+    "pAll": 1.9572941063391263e-20,
+    "possible": [
+     [
+      0,
+      1
+     ]
+    ],
+    "tried": 46
+   }
+  },
+  "306vTop": {
+   "derangement": {
+    "evaluable": 21,
+    "expected": 1,
+    "locked": [
+     0,
+     3
+    ],
+    "match": 0,
+    "n": 23,
+    "pAll": 1.9572941063391263e-20,
+    "possible": [
+     [
+      0,
+      1
+     ]
+    ],
+    "tried": 46
+   },
+   "real": {
+    "evaluable": 21,
+    "expected": 1,
+    "locked": [
+     0,
+     3
+    ],
+    "match": 21,
+    "n": 23,
+    "pAll": 1.9572941063391263e-20,
+    "possible": [
+     [
+      0,
+      1
+     ]
+    ],
+    "tried": 46
+   }
+  }
+ }
+}
