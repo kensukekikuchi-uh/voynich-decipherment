@@ -1,0 +1,41 @@
+{
+  "candidate": {
+    "file":"v77r.jpg", "size":[2793,3752], "primary_region_xyxy":[250,165,2470,745],
+    "rail_outline_description":"Single shallow yellow-green arch stretches between two figure-associated terminals. Follow both outside edges and the mouth collars as drawn. Openings are not counted from green patches alone.",
+    "mouths":[
+      {"id":"T0","kind":"figure_terminal","rim":[439,322,498,391],"mark":"blue stroke to figure, not a downward branch","emits":null,"trace":[[470,350],[450,380],[435,405],[409,439]]},
+      {"id":"E1","kind":"branch","rim":[675,349,741,402],"mark":"three thin forks continuous with rim, right fork near S2","emits":true,"trace":[[681,389],[662,413],[643,455],[617,493],[718,402],[724,430],[731,467],[725,500],[739,379],[766,395],[797,406],[813,411]]},
+      {"id":"E2","kind":"branch","rim":[994,319,1058,374],"mark":"blue downward stroke continuous with rim; stipples then wavy marks trail below","emits":true,"trace":[[1004,366],[1002,393],[997,427],[1005,445],[1017,445],[1023,485],[1018,540],[1022,580]]},
+      {"id":"E3","kind":"branch","rim":[1317,306,1382,351],"mark":"small marks within gaping rim but no continuous stroke beyond it","emits":false,"trace":[]},
+      {"id":"E4","kind":"branch","rim":[1584,340,1656,395],"mark":"red lobe with scalloped/dark outline and blue lower edge; upper strokes approach/continue from rim","emits":true,"trace":[[1623,386],[1585,417],[1567,455],[1570,474],[1628,478],[1668,454],[1648,417]]},
+      {"id":"E5","kind":"branch","rim":[1889,438,1948,491],"mark":"parallel wavy dark lines continuous below rim; scattered spots continue below","emits":true,"trace":[[1910,482],[1894,524],[1874,557],[1867,591],[1865,632]]},
+      {"id":"T6","kind":"figure_terminal","rim":[2151,501,2229,578],"mark":"short blue stroke leaves rim towards right figure's face; direction of flow not inferred","emits":null,"trace":[[2200,544],[2230,550],[2265,555],[2291,557]]}
+    ],
+    "candidate_strings":[
+      {"id":"S0","box":[333,202,525,267],"position":"above left terminal, no tether"},
+      {"id":"S1","box":[482,401,611,462],"position":"between a figure terminal and E1 left fork; no evident assignment line"},
+      {"id":"S2","box":[838,377,952,437],"position":"between E1 right fork and E2 blue streak, close to the fork without touching"},
+      {"id":"S3","box":[1140,292,1267,361],"position":"nearer E3 blank side mouth than E2; outside E2 width"},
+      {"id":"S4","box":[1455,309,1548,370],"position":"left of red E4, between E3 and E4"},
+      {"id":"S5","box":[1721,383,1834,450],"position":"between red E4 and dark E5, no connector"},
+      {"id":"S6","box":[2004,510,2132,567],"position":"beside right terminal, not dedicated to fourth interior emission"},
+      {"id":"S7","box":[2206,352,2350,427],"position":"above right end and figure, no connector"}
+    ],
+    "whole_label_or_prose":[
+      {"box":[476,497,2210,742],"reason":"start/top rows of continuous main body. Jets and text approach but no isolation or connecting name line."}
+    ],
+    "strict_local_four_named_slots":false,
+    "blocker":"For E2 no written label is inside/on a carrier, or attached by a line; the only distance-near separate candidate S2 lies closer to E1's faint continuous right fork. S3 lies outside E2's measured mouth-width; first prose line is not isolated. Other tags need not be rejected to block all-four registration. Dependence on faint line delineation is reported."
+  },
+  "held":[
+    {"file":"v78v.jpg","size":[2841,3706],"scope_xyxy":[0,0,2841,3706],"region_xyxy":[840,1370,2750,2310],"class":"not-matching","image_observation":"long left curved streak joins wide stepped green bath with human forms; seven windows across left wall have blue interiors but no demonstrable jets. Right-edge thin connections are not four matching outlets."},
+    {"file":"v83v.jpg","size":[2858,3693],"scope_xyxy":[0,0,2858,3693],"region_xyxy":[410,175,2680,2890],"class":"not-matching","image_observation":"Top left has a collar on upper stalk and at least five tips on curled lower device (two round ends and three wave-shaped tips). Continuity of the upper stalk and lower branch beneath figure and connection of dots to each lower open tip are indeterminate. In centre converging or crossing green lobes do not give a single rail with four unambiguous emitted collars; lower green Y has two distinct ports only. Nearby short strings do not replace missing same-class positions."}
+  ],
+  "arabic_or_latin_reads_of_voynich":false,
+  "historic_element_classes_known_octads": {
+    "W73_f7v_lower":["fire","air","water","earth"],
+    "W73_f8r_lower":["fire","air","water","earth"]
+  },
+  "q13_proposed_order_left_to_right":["air","water","fire","earth"],
+  "lexical_registration":null
+}
