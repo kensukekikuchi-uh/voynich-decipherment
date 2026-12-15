@@ -1,0 +1,13 @@
+# 2nd lock: after the Bristol illustrations, before reading the separately published transcripts
+
+For fig.36, the actual face is f23v (the printed caption says 19 left); the artwork, radial blue flower, two lateral offshoots, number of paired leaves and first non-target glyph groups podairol and odaiiily uniquely locate the illustration. Both f19 and f23 and all faces of the other advertised leaves have therefore been excluded from the independent scan. The stored forecast index (SHA256 8da2e94d5faf5eb8e8dfa76b08278f2fe7706c37411346f0d4a89065eec01082) covers ALL remaining lines in both books of transliteration. Neither manuscript nor article are treated as newly discovered evidence.
+
+Web access to the five author articles confirmed their portfolio (a spread, not always identical to the folio designation) and JPEG indices only via regex. Text is available in retrieved documents, but the Latin letters of their transcripts have not been displayed for analysis yet. JPEG 006,007,008,009,013 should be f2v,3r,3v,4r,6r by counting cover + inside board + Yale f1r etc. Compare with images and line counts before scoring; a conflicting alignment will be marked as undetermined. These sides have 8,20,14,13,14 lines respectively in both IVTFF files. Distributed forecasts have NO strict otol (nor strict okol or otor), so the primary trial does not have any positive exposure here and cannot pass. Count false positives (an independent omor or variant) and report examples without weakening that test.
+
+Secondary descriptive result fixed before displaying the author's line transcripts: both files flag exactly 2 embedded otol sequences, f3r.18 ending otolom and f6r.2 ending chotols. We should find the four-letter string omor, including inside a word or across physical spaces, if the alphabet's three assignments remain unchanged in these later works and adjacent glyphs do not force a different convention. Compare with 3 embedded okol (f3r.5, .16 and .20). No accent stripping. This secondary observation is not a new primary endpoint, or a meaning.
+10a https://www.academia.edu/43403603/Plant_Series_No_10_Manuscript_MS408_Crepis_vesicaria
+6a https://www.academia.edu/41594847/Plant_Series_No_6_Manuscript_MS408_Andromeda_polifolia
+3a https://www.academia.edu/40805336/Plant_Series_No_3_Manuscript_MS408_Nymphaea_alba
+6r https://www.researchgate.net/publication/338534139_Plant_Series_No_6_Manuscript_MS408_Andromeda_polifolia
+4a https://www.academia.edu/40935442/Plant_Series_No_4_Manuscript_MS408_Euphorbia_myrsinites
+5r https://www.researchgate.net/publication/337888350_Plant_Series_No_5_Manuscript_MS408_Hesperocodon_hederaceus
