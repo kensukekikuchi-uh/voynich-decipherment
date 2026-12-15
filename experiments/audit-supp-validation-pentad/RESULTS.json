@@ -1,0 +1,312 @@
+{
+  "counterfactual_not_independent_value_bindings": {
+    "1998_H": {
+      "all_pass": 0,
+      "both_2_3_exact_binding_pass": 0,
+      "offset_orientation_tests": 12,
+      "position_groups": [
+        "d",
+        "o",
+        "l",
+        "s",
+        "em",
+        "y"
+      ],
+      "repeated_9_one_group_pass": 0
+    },
+    "1998_U": {
+      "all_pass": 0,
+      "both_2_3_exact_binding_pass": 0,
+      "offset_orientation_tests": 12,
+      "position_groups": [
+        "d",
+        "o",
+        "l",
+        "s",
+        "ed",
+        "y"
+      ],
+      "repeated_9_one_group_pass": 0
+    },
+    "1998_V": {
+      "all_pass": 0,
+      "both_2_3_exact_binding_pass": 0,
+      "offset_orientation_tests": 12,
+      "position_groups": [
+        "d",
+        "o",
+        "l",
+        "s",
+        "ed",
+        "y"
+      ],
+      "repeated_9_one_group_pass": 0
+    },
+    "IT2a-n": {
+      "all_pass": 0,
+      "both_2_3_exact_binding_pass": 0,
+      "offset_orientation_tests": 12,
+      "position_groups": [
+        "d",
+        "o",
+        "l",
+        "s",
+        "em",
+        "y"
+      ],
+      "repeated_9_one_group_pass": 0
+    },
+    "RF1b-e": {
+      "all_pass": 0,
+      "both_2_3_exact_binding_pass": 0,
+      "offset_orientation_tests": 12,
+      "position_groups": [
+        "d",
+        "o",
+        "l",
+        "s",
+        "ed",
+        "y"
+      ],
+      "repeated_9_one_group_pass": 0
+    },
+    "ZL3b-n": {
+      "all_pass": 0,
+      "both_2_3_exact_binding_pass": 0,
+      "offset_orientation_tests": 12,
+      "position_groups": [
+        "d",
+        "o",
+        "l",
+        "s",
+        "e[d:g]",
+        "y"
+      ],
+      "repeated_9_one_group_pass": 0
+    }
+  },
+  "data_sha_verified": 13,
+  "exact_multiset_automaton": {
+    "all_26_shuffled": {
+      "bucket_all_full_sequences": [
+        16054557156057420,
+        24185554733340,
+        6615669060,
+        180180
+      ],
+      "mean": 0.0015050167224080267,
+      "ordered_category_sequences": 16078749326640000,
+      "p_hit_3": "1/89237148000",
+      "population_sd": 0.03877595418200112,
+      "probabilities_all_including_fixed_anchor_if_any": [
+        "89102881319/89237148000",
+        "6391903/4249388000",
+        "12239/29745716000",
+        "1/89237148000"
+      ],
+      "z_for_3": 77.32872205294235
+    },
+    "fixed_2_to_6_and_wildcard_r": {
+      "bucket_all_full_sequences": [
+        0,
+        24312584868,
+        130577304,
+        56628
+      ],
+      "mean": 1.005346700083542,
+      "ordered_category_sequences": 24443218800,
+      "p_hit_3": "11/4748100",
+      "population_sd": 0.072957153960932,
+      "probabilities_all_including_fixed_anchor_if_any": [
+        "0",
+        "14168173/14244300",
+        "38047/7122150",
+        "11/4748100"
+      ],
+      "z_for_3": 27.340064567000237
+    },
+    "fixed_first_six_shuffled_remainder": {
+      "bucket_all_full_sequences": [
+        0,
+        418680686160,
+        345898080,
+        23760
+      ],
+      "mean": 1.0008255933952528,
+      "ordered_category_sequences": 419026608000,
+      "p_hit_3": "1/17635800",
+      "population_sd": 0.028723251843840975,
+      "probabilities_all_including_fixed_anchor_if_any": [
+        "0",
+        "5873747/5878600",
+        "7279/8817900",
+        "1/17635800"
+      ],
+      "z_for_3": 69.6012560650727
+    },
+    "fixed_numbered_slots_2_to_6": {
+      "bucket_all_full_sequences": [
+        0,
+        1099252987470,
+        691825860,
+        32670
+      ],
+      "mean": 1.0006290235392403,
+      "ordered_category_sequences": 1099944846000,
+      "p_hit_3": "11/370351800",
+      "population_sd": 0.025073636984007816,
+      "probabilities_all_including_fixed_anchor_if_any": [
+        "0",
+        "370118851/370351800",
+        "12941/20575100",
+        "11/370351800"
+      ],
+      "z_for_3": 79.73996663252227
+    }
+  },
+  "frozen_experiment_manifest_sha": "c2118b0b226a9cc9d9abefd6b3a4b22e0ef523bfd389dbcc7cfdf9727b2b894c",
+  "published_monte_carlo_reproduced": {
+    "bucket": {
+      "0": 9986,
+      "1": 14
+    },
+    "mean": 0.0014,
+    "population_sd": 0.037390373092548834,
+    "z_for_3": 80.19711364146731
+  },
+  "three_transliterations": {
+    "IT2a-n": {
+      "literal_starts": [],
+      "three_rows": [
+        [
+          "o",
+          "r",
+          "y",
+          "e",
+          "?"
+        ],
+        [
+          "o",
+          "?",
+          "y",
+          "e",
+          "?"
+        ],
+        [
+          "o",
+          "?",
+          "y",
+          "e",
+          "?"
+        ]
+      ],
+      "without_counting_unknown_as_disagreement": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ]
+      ]
+    },
+    "RF1b-e": {
+      "literal_starts": [
+        2
+      ],
+      "three_rows": [
+        [
+          "o",
+          "r",
+          "y",
+          "e",
+          "@140;"
+        ],
+        [
+          "o",
+          "@192;",
+          "y",
+          "e",
+          "@140;"
+        ],
+        [
+          "o",
+          "@192;",
+          "y",
+          "e",
+          "@140;"
+        ]
+      ],
+      "without_counting_unknown_as_disagreement": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          4,
+          0,
+          1
+        ]
+      ]
+    },
+    "ZL3b-n": {
+      "literal_starts": [
+        2
+      ],
+      "three_rows": [
+        [
+          "o",
+          "r",
+          "y",
+          "e",
+          "@140;"
+        ],
+        [
+          "o",
+          "@192;",
+          "y",
+          "e",
+          "@140;"
+        ],
+        [
+          "o",
+          "@192;",
+          "y",
+          "e",
+          "@140;"
+        ]
+      ],
+      "without_counting_unknown_as_disagreement": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          4,
+          0,
+          1
+        ]
+      ]
+    }
+  }
+}
