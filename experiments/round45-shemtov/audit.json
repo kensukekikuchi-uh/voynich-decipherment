@@ -1,0 +1,245 @@
+{
+  "commit": "71f2f3c91e9113d285ab21e024f1dd70c1f43c44",
+  "glossary_size": 4063,
+  "inputs": {
+    "tools/shem-tov-match.js": "d54cd9fd693a3a5eaafceb9fdd427f591f0bd9b99574ac84dcc4db686470ab85",
+    "publication/17-hebrew-hypothesis.md": "fbae925198a6fcf4478d2744125ed04bdc0a24981ac6720359a667a07e565e0c",
+    "tools/shem-tov/shimmush-entries.json": "f31179a7ed11e24e66fd67772ef2f4bd7e53ac2351d5ed24aa9dcd290035b33b",
+    "tools/glossary-export.js": "63b5d6a06d787f64b7cb615aa8f022ec4a8a0fb7d9a786ec4ddde3972acc813c"
+  },
+  "entries": {
+    "shimmush_list1": 667,
+    "sefer_almansur": 49,
+    "bos_hajek_oxford": 13,
+    "arabic_romance_vatican": 10
+  },
+  "tested_unique_ASCII": 627,
+  "usable_after_filter": 627,
+  "vms_candidates": 3575,
+  "residue_all_types": 3617,
+  "all_clean_types": 8059,
+  "pairs": {
+    "exact": 20,
+    "near": 115
+  },
+  "n_skeletons": {
+    "exact": 9,
+    "near": 38
+  },
+  "n_forms": {
+    "exact": 20,
+    "near": 104
+  },
+  "pairs_in_scope": [
+    [
+      "near",
+      "shimmush_list1",
+      193,
+      "TRMY",
+      "otardy"
+    ],
+    [
+      "exact",
+      "shimmush_list1",
+      193,
+      "TRMY",
+      "otaramy"
+    ],
+    [
+      "near",
+      "shimmush_list1",
+      193,
+      "TRMY",
+      "otarody"
+    ],
+    [
+      "near",
+      "shimmush_list1",
+      193,
+      "TRMY",
+      "tarairy"
+    ],
+    [
+      "near",
+      "shimmush_list1",
+      201,
+      "TRMYT",
+      "otaramy"
+    ],
+    [
+      "exact",
+      "shimmush_list1",
+      421,
+      "TRN",
+      "otairin"
+    ],
+    [
+      "exact",
+      "shimmush_list1",
+      421,
+      "TRN",
+      "otariin"
+    ],
+    [
+      "exact",
+      "shimmush_list1",
+      421,
+      "TRN",
+      "torain"
+    ],
+    [
+      "exact",
+      "shimmush_list1",
+      421,
+      "TRN",
+      "otorain"
+    ],
+    [
+      "exact",
+      "shimmush_list1",
+      421,
+      "TRN",
+      "otoraiin"
+    ],
+    [
+      "exact",
+      "shimmush_list1",
+      421,
+      "TRN",
+      "otarain"
+    ]
+  ],
+  "witness": {
+    "IT2a-n": {
+      "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+      "f1r.12:3": "otairin",
+      "f8r.11:last": "otariin",
+      "f86v6.35:1-4": [
+        "sas",
+        "aiin",
+        "otariin",
+        "otar"
+      ],
+      "f99v.1": [
+        "otaramy"
+      ]
+    },
+    "ZL3b-n": {
+      "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "f1r.12:3": "otairin",
+      "f8r.11:last": "otariin",
+      "f86v6.35:1-4": [
+        "sar",
+        "aiin",
+        "otar",
+        "cheody"
+      ],
+      "f99v.1": [
+        "okaramy"
+      ]
+    },
+    "RF1b-e": {
+      "sha256": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782",
+      "f1r.12:3": "otairin",
+      "f8r.11:last": "otariin",
+      "f86v6.35:1-4": [
+        "sar",
+        "aiin",
+        "otar",
+        "cheody"
+      ],
+      "f99v.1": [
+        "@221;karamy"
+      ]
+    }
+  },
+  "choices": {
+    "TRN": {
+      "exact_residue": {
+        "otairin": [
+          "f1r.12:3"
+        ],
+        "otariin": [
+          "f8r.11:8",
+          "f86v6.35:3"
+        ],
+        "torain": [
+          "f79r.1:1"
+        ],
+        "otorain": [
+          "f89r1.13:1"
+        ],
+        "otoraiin": [
+          "f99v.21:6"
+        ],
+        "otarain": [
+          "f114r.36:3"
+        ]
+      },
+      "all_distinct": [
+        "otairin",
+        "otaraiin",
+        "otarain",
+        "otariin",
+        "otoraiin",
+        "otorain",
+        "taraiin",
+        "torain"
+      ],
+      "entries": [
+        [
+          "shimmush_list1",
+          421
+        ]
+      ]
+    },
+    "TRMY": {
+      "exact_residue": {
+        "otaramy": [
+          "f99v.1:1"
+        ]
+      },
+      "all_distinct": [
+        "otaramy"
+      ],
+      "entries": [
+        [
+          "shimmush_list1",
+          193
+        ]
+      ]
+    },
+    "TYTRMY": {
+      "exact_residue": {},
+      "all_distinct": [],
+      "entries": []
+    },
+    "TYTRMNY": {
+      "exact_residue": {},
+      "all_distinct": [],
+      "entries": []
+    },
+    "YTRN": {
+      "exact_residue": {},
+      "all_distinct": [],
+      "entries": []
+    }
+  },
+  "ed": {
+    "Ṭ2": [
+      "טיט ארמי",
+      ".TY.T \"RMY",
+      "TYTRMY"
+    ],
+    "ʿ15": [
+      "עטרן",
+      "#.TRN",
+      "TRN"
+    ],
+    "ʿ15 O": [
+      "עיטרן",
+      "#Y.TRN",
+      "YTRN"
+    ]
+  }
+}
