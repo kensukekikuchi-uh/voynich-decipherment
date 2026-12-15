@@ -1,0 +1,311 @@
+{
+  "full_within_h": {
+    "1": {
+      "actual": 0,
+      "clockwise": 0,
+      "counterclockwise": 2,
+      "mirror": 1
+    },
+    "2": {
+      "actual": 1,
+      "clockwise": 3,
+      "counterclockwise": 3,
+      "mirror": 3
+    },
+    "3": {
+      "actual": 3,
+      "clockwise": 4,
+      "counterclockwise": 5,
+      "mirror": 3
+    }
+  },
+  "if_exactly_k_aligned_near_heading_across_independent_pages_best_rank_permutation_p": {
+    "1": {
+      "four_nominal_positions": 0.25,
+      "min3_distinct_positions": 0.3333333333333333
+    },
+    "2": {
+      "four_nominal_positions": 0.0625,
+      "min3_distinct_positions": 0.1111111111111111
+    },
+    "3": {
+      "four_nominal_positions": 0.015625,
+      "min3_distinct_positions": 0.03703703703703703
+    },
+    "4": {
+      "four_nominal_positions": 0.00390625,
+      "min3_distinct_positions": 0.012345679012345677
+    }
+  },
+  "if_sagittarius_hidden_not_counted_parallel": {
+    "detection_if_per_sign_p": {
+      "0.05": 0.3016627039062503,
+      "0.1": 0.5217030999999999,
+      "0.2": 0.7902847999999999,
+      "0.3": 0.9176457,
+      "0.5": 0.9921875
+    },
+    "n": 7,
+    "upper_bound_95": 0.3481636551311609
+  },
+  "inside_dedicated_primary_total": 0,
+  "nearest_anywhere_above_role_is_not_a_dedicated_heading": true,
+  "nearest_role_method": "manual image group confirmation, not assigned by single inferred word",
+  "paired_nearest": [
+    {
+      "both_mirror": {
+        "IT_and_ZL_both_equal": null,
+        "values": [
+          [
+            "okealar",
+            "okeeody"
+          ],
+          [
+            null,
+            "okeeody"
+          ]
+        ]
+      },
+      "month": {
+        "IT_and_ZL_both_equal": false,
+        "values": [
+          [
+            "oteoeey",
+            "okeeody"
+          ],
+          [
+            "oteoeey",
+            "okeeody"
+          ]
+        ]
+      },
+      "pair": [
+        "f70v1",
+        "f71r"
+      ],
+      "same_month": true
+    },
+    {
+      "both_mirror": {
+        "IT_and_ZL_both_equal": null,
+        "values": [
+          [
+            "okealar",
+            "okal"
+          ],
+          [
+            null,
+            "okal"
+          ]
+        ]
+      },
+      "month": null,
+      "pair": [
+        "f70v1",
+        "f71v"
+      ],
+      "same_month": false
+    },
+    {
+      "both_mirror": {
+        "IT_and_ZL_both_equal": null,
+        "values": [
+          [
+            "okealar",
+            "okeor"
+          ],
+          [
+            null,
+            "okeor"
+          ]
+        ]
+      },
+      "month": null,
+      "pair": [
+        "f70v1",
+        "f72r1"
+      ],
+      "same_month": false
+    },
+    {
+      "both_mirror": {
+        "IT_and_ZL_both_equal": false,
+        "values": [
+          [
+            "okeeody",
+            "okal"
+          ],
+          [
+            "okeeody",
+            "okal"
+          ]
+        ]
+      },
+      "month": null,
+      "pair": [
+        "f71r",
+        "f71v"
+      ],
+      "same_month": false
+    },
+    {
+      "both_mirror": {
+        "IT_and_ZL_both_equal": false,
+        "values": [
+          [
+            "okeeody",
+            "okeor"
+          ],
+          [
+            "okeeody",
+            "okeor"
+          ]
+        ]
+      },
+      "month": null,
+      "pair": [
+        "f71r",
+        "f72r1"
+      ],
+      "same_month": false
+    },
+    {
+      "both_mirror": {
+        "IT_and_ZL_both_equal": false,
+        "values": [
+          [
+            "okal",
+            "okeor"
+          ],
+          [
+            "okal",
+            "okeor"
+          ]
+        ]
+      },
+      "month": null,
+      "pair": [
+        "f71v",
+        "f72r1"
+      ],
+      "same_month": true
+    }
+  ],
+  "planted_heading_at_actual_point_positive": {
+    "actual": 8,
+    "by_folio": {
+      "f70v2": {
+        "actual": 1,
+        "clockwise": 0,
+        "counterclockwise": 0,
+        "mirror": 0
+      },
+      "f72r2": {
+        "actual": 1,
+        "clockwise": 0,
+        "counterclockwise": 0,
+        "mirror": 0
+      },
+      "f72r3": {
+        "actual": 1,
+        "clockwise": 0,
+        "counterclockwise": 0,
+        "mirror": 0
+      },
+      "f72v1": {
+        "actual": 1,
+        "clockwise": 0,
+        "counterclockwise": 0,
+        "mirror": 0
+      },
+      "f72v2": {
+        "actual": 1,
+        "clockwise": 0,
+        "counterclockwise": 0,
+        "mirror": 0
+      },
+      "f72v3": {
+        "actual": 1,
+        "clockwise": 0,
+        "counterclockwise": 0,
+        "mirror": 0
+      },
+      "f73r": {
+        "actual": 1,
+        "clockwise": 0,
+        "counterclockwise": 0,
+        "mirror": 1
+      },
+      "f73v": {
+        "actual": 1,
+        "clockwise": 0,
+        "counterclockwise": 0,
+        "mirror": 0
+      }
+    },
+    "ccw": 0,
+    "common_null_rate_by_folio": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.5,
+      0.25
+    ],
+    "cw": 0,
+    "mirror": 1
+  },
+  "power_if_per_sign_detectable_p": {
+    "0.05": 0.33657956871093775,
+    "0.1": 0.5695327899999999,
+    "0.2": 0.8322278399999999,
+    "0.3": 0.94235199,
+    "0.5": 0.99609375
+  },
+  "preregistered_actual_dedicated_within_2h": 0,
+  "roles_nearest_any_dist_full": {
+    "actual": {
+      "internal_star_or_medallion": 1,
+      "medallion_circle": 7
+    },
+    "clockwise": {
+      "internal_star_label": 1,
+      "medallion_circle": 7
+    },
+    "counterclockwise": {
+      "medallion_circle": 8
+    },
+    "mirror": {
+      "medallion_circle": 8
+    }
+  },
+  "taurus_prespecified_neighbor_sets": {
+    "exploratory_under_position_uncertainty": true,
+    "pairs": 16,
+    "same_under_both_editions": 0,
+    "sets": {
+      "f71v": [
+        "18.w6",
+        "18.w7",
+        "18.w8",
+        "18.w9"
+      ],
+      "f72r1": [
+        "18.w9",
+        "18.w10",
+        "18.w11",
+        "18.w12"
+      ]
+    }
+  },
+  "two_duplicate_pairs_minimum_exact_p": 0.3333333333333333,
+  "word_distance_unidentified_by_position": {
+    "actual": 3,
+    "clockwise": 2,
+    "counterclockwise": 0,
+    "mirror": 1
+  },
+  "zero_of_N_one_sided_upper_95_independent_detectable_frequency": 0.31234397806636793
+}

@@ -1,0 +1,26 @@
+# Original-image readback: Roman-script annotations only
+
+Square brackets mark supplied/alternative letters, not confirmations. Tooltip sources never counted as a second image witness. Offset relative to month names should be phrased as two different pairings, not a claim that the zodiac sign moved.
+
+| Yale folio | Figure | Read from isolated Yale crop | Normalized month | Editorial reading/uncertainty | Bodleian Douce 144 for that month |
+|---|---|---|---:|---|---|
+| f70v2 | Pisces | `mar[s/z]` | 3 | Zandbergen `mars`; final stroke broad and curled | f.8r `Mars`, ram |
+| f70v1 | Aries | `ab[e?]ril` | 4 | Zandbergen `aberil`; crowded medial join | f.9r `Auril`, bull |
+| f71r | Aries | `ab[e?]ril` | 4 | `aberil`; stroke joining e/r unclear | same |
+| f71v | Taurus | `may` | 5 | dark, lowered stroke on last letter | f.10r `May`, twins |
+| f72r1 | Taurus | `may` | 5 | same normalized value; shape not identical | same |
+| f72r2 | Gemini | `io[n/u]g` | 6 | Zandbergen `jong`; i/j and connected minims ambiguous | f.11r `Iuing` (joined minims), crayfish |
+| f72r3 | Cancer | `iollet` | 7 | `iollet`; final light stroke next to crayfish legs | f.12r `Iuillet`, lion |
+| f72v3 | Leo | `augst` | 8 | visibly consistent with `augst` | f.13r `Aoust`, woman |
+| f72v2 | Virgo | `septēb[r?]` | 9 | macron-like stroke and ending ambiguous; normalize as September | f.14r `Septembre`, inanimate balance |
+| f72v1 | Libra | `octēbre` | 10 | original stroke and expansion may differ: standard `octe(m)bre` (not “octobre” literally) | f.15r `Octembre`, scorpion |
+| f73r | Scorpio | `nouēbre` | 11 | u/v graphic ambiguity; standard `nove(m)bre` | f.16r `Nouembre`, archer-centaur |
+| f73v | Sagittarius | distinct dark strokes, not firmly legible | unknown directly; 12 expected | Zandbergen `decebre`. This is not a verified reading here; several marks intersect archer legs. Geometric centroid measured without treating each dark contour as a letter. | f.17r `Decembre`, horned goat |
+
+Bodleian dates/metadata: [MS. Douce 144](https://medieval.bodleian.ox.ac.uk/catalog/manuscript_4521), digitally reproduced via [manifest](https://iiif.bodleian.ox.ac.uk/iiif/manifest/342f4ed5-d93c-4d1b-bf7e-310c24c91dcb.json); first two explicitly checked months f.6r–7r feature Aquarius and Pisces, respectively. Sign names above describe images; they are not assumed to be translations of unlabeled Voynich glyphs. All 12 IIIF chart images read directly, with [individual source links in sources.json](sources.json). Contrast Yale and Douce directly for [March](https://iiif.bodleian.ox.ac.uk/iiif/image/0346fbe8-1c84-44e5-b2d3-9942371c557d/full/1800,/0/default.jpg) and [October](https://iiif.bodleian.ox.ac.uk/iiif/image/63c7c5f4-c624-426c-8a00-6aa07d12e0fc/full/1800,/0/default.jpg). In Douce, month headers also name the number of days; the zodiac picture sits at the bottom separately.
+
+Actual structural comparator [Wellcome MS.41](https://wellcomecollection.org/works/p6846797), approximately 1464, England: [f.13v](https://iiif.wellcomecollection.org/image/b19576067_ms_41_0038.JP2/full/1500,/0/default.jpg) contains ruled month columns and rotating zodiac names within each one (one cell per numbered row); March begins over Aries, *the next cell says something different*. This shows how an identifiable calendar names its input month independently of outputs. It is not a same-format Voynich wheel, nor are all its month words necessarily in one language. [f.1v](https://iiif.wellcomecollection.org/image/b19576067_ms_41_0014.JP2/full/1500,/0/default.jpg) has colored heading roles for month, zodiac/figures and actions, also separate. The first BnF choices remained catalog-only because the chosen Gallica IIIF returned an HTML access interstitial. Douce was the declared photographic substitute before any Voynich nearest-word extraction.
+
+For a historically attested spelling contrast, [T. Hunt's critical edition of Rauf de Linham, lines 723, 727, 731](https://www.anglo-norman.net/textbase-browse/kalender) records `Averil`, `Joing`, and `Augst` in the Anglo-Norman tradition; the work is dated 1256 in the edition, the editorial base is Bodleian Bodley 399 across manuscripts around 1300 or later (some have variant spellings), not a Voynich source claim. This specifically prevents treating the near matches as Northern-France-exclusive. The museum catalogue of [Fusoris's Paris astrolabe no. 49636, around 1400](https://www.mhs.ox.ac.uk/astrolabe/catalogue/calendarReport/Scale_ID=1210%26Astrolabe_ID=226.html) also demonstrates a parallel month/zodiac role and heavy Latin abbreviations; do not confuse date shorthand with geographic markers or infer this is the specific instrument cited by Zandbergen.
+
+Observation vs dating: Roman-script captions consistently appear as separate, generally darker writing relative to the surrounding Voynich forms. F73r and f73v come close to or cross figure contours; RGB photos do not date the layers or always determine ink/paint application order. [René Zandbergen's month annotation table](https://www.voynich.nu/writing.html) attributes these to a later hand; our images support separation as layers, not an exact date, identity, or manuscript provenance.
