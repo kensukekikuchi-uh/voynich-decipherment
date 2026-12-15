@@ -1,0 +1,7 @@
+# 校訂・1469年版・現代語彙資料の区別
+
+- 校訂テキスト：Plinius, Naturalis Historia 28.47, §167（版番号の違いとは独立に節167）。[LacusCurtius 版原文](https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/28%2A.html#167)、[Packard Humanities Institute 原文](https://latin.packhum.org/loc/978/1/2186/42-46%2C414-418%2C1640-1644%2C1762-1766%2C2388-2392)。眼の症状と牛脂に対応する句を確認。薬品使用の適否とは無関係。
+- 印刷本：Natural History Museum Library, London、[BHLレコード](https://doi.org/10.5962/bhl.title.123708) / [Archive書誌](https://archive.org/metadata/pliniussecundus00plin)。Venice、Johannes de Spira、1469と記す。BHLは葉20と346を後版から補ったと記録している。ここは約278枚目に相当する連続箇所で、その2葉ではない。現代の見出し番号は刷られていないので現代校訂と語順で照合した。
+- 公開写真は [reader n556](https://archive.org/details/pliniussecundus00plin/page/n556/mode/1up) / [画像原本](https://archive.org/download/pliniussecundus00plin/page/n556_w1800.jpg)、1905×2934px、読影範囲は PIL xyxy=(54,1535,1254,1660)。朱のCの行後半で「oculo[rum] epiphoras easq[ue] bubu」、次行頭「lo ſeuo」。[ ]は印刷略号の読みを表示する仕方、改行は bubu / lo、s は長い印刷形、u/vは勝手に置換していない。次画像 n557 は rutili coloris を含む後の続き。公開OCRの一意の探索句は非圧縮バイト2307297で pageindex bucket 557に入るが、**実際の写真は一つ前の viewer n556**。数字の変換を一般式にせず、この位置を実見で確かめた。OCR誤字を原文と取り違えない。
+- 同じ話題を含む別の古代著作が存在することと、写本の薬瓶ラベルがその話題であることは別。加えて、ここで印刷された句は oculenti bovinum / oculenti Bobium のどちらでもない。2020年著者は二択のうち牛由来の脂と読む案を説明する歴史上の類例として挙げたのであって、プリニウスの連続文字が同じだとは書いていない。
+- [Springerの書誌（2009）](https://link.springer.com/book/10.1007/978-3-540-77127-2) は §II 参照[29] の書名と発行年を裏付ける。p.257内の語は未確認。§III参照[35]は著者自身が挙げる英語 ovulent のWiktionary項目であり、歴史的ラテン語 ovulentibus の使用を証明しない。本文対照での提案表記の厳密一致0件はそこでの留保にのみ使う。
