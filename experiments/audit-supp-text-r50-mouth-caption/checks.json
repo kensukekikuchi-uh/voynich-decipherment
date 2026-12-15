@@ -1,0 +1,51 @@
+{
+  "visual_coded_rows": 10,
+  "different_coded_image_files": 9,
+  "detail_slots_checked": 11,
+  "detail_slot_status_by_row": {
+    "V1": {
+      "absent": 1,
+      "rejected": 3
+    },
+    "J1": {
+      "accepted": 1
+    },
+    "J2": {
+      "uncertain": 1
+    },
+    "J3": {
+      "rejected": 1
+    },
+    "JC": {
+      "rejected": 1
+    },
+    "M1": {
+      "rejected": 1
+    },
+    "M2": {
+      "absent": 1,
+      "rejected": 1
+    }
+  },
+  "raw_named_rasters": 10,
+  "auxiliary_tiles": 6,
+  "gate_classes": {
+    "mouth": [
+      "J1",
+      "J2",
+      "J3",
+      "JC"
+    ],
+    "tail": []
+  },
+  "f79v_counterfactual_force_mouth_but_still_no_slot": true,
+  "f79v_counterfactual_force_tail_but_still_no_slot": true,
+  "held_geometry_reviewed": [
+    "v82r.jpg",
+    "v83v.jpg"
+  ],
+  "held_geometry_hits_before_any_text_search": 0,
+  "lexical_registration": "not-entered-no-unique-local-image-class-or-subject-slot",
+  "literal_held_attempts": 0,
+  "literal_match_rate": null
+}
