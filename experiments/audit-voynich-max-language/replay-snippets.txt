@@ -1,0 +1,196 @@
+別作業領域で実行したコマンドの抜粋。データは元実験の資料表・SHA・ロックを参照。
+AUDIT_WORK は別再生領域、FROZEN_ROOT は凍結資料、PROJECT_DATA は検証用キャッシュ置場。VM_INK はglyph.zipと原写真の入力置場。
+環境の E=作業コピーの experiments、S=元ツリー、W=プロジェクトデータ親、M=資料キャッシュ、D/C/COL/J=当該入力先。ジョブにより異なる。主バッチはLinux bash -e -o pipefailを使用。
+
+### A004 / columns / exit 0 / main
+python -B columns.py '<FROZEN_ROOT>/calendar' && python -B controls.py '<FROZEN_ROOT>/calendar' && sha256sum -c SHA256SUMS
+
+### A008 / round10-iva-latin / exit 0 / main
+ZL='<FROZEN_ROOT>/ZL3b-n.txt' IT='<FROZEN_ROOT>/structure/IT2a-n.txt' python -B verify.py --external && sha256sum -c SHA256SUMS
+
+### A012 / round11-abjad-transfer / exit 0 / main
+D='<PROJECT_DATA>/voy_language/newkey'; python -B verify.py "$D" && mkdir rebuilt && python -B predict.py "$D/11180632.pdf" rebuilt && for f in table2.tsv masks.tsv control.tsv prediction.tsv; do cmp "$f" "rebuilt/$f" || exit 1; done && python -B score.py "$D/11206387.pdf" | cmp - score.json
+
+### A016 / round12-hannig-terms / exit 1 / setup_attempt
+sha256sum -c START && python -B plates.py && python -B study.py && python -B historic.py && python -B hebrew_context.py && python -B check.py && sha256sum -c SHA256SUMS
+
+### A016.retry / round12-hannig-terms / exit 0 / main
+sha256sum -c START; python -B plates.py; python -B study.py; python -B historic.py; python -B hebrew_context.py; python -B check.py; sha256sum -c SHA256SUMS
+
+### A020 / round12-nereus-decoder / exit 0 / main
+cp -n <CIPHER_DATA>/nereus/{key22.txt,decoded.csv,reference-unexecuted.txt,upstream.md,stats-unexecuted.txt} "<AUDIT_WORK>/experiments/round12-nereus-decoder/" && python -B verify.py
+
+### A024 / round13-caccabus / exit 1 / setup_attempt
+sha256sum -c START && python -B audit.py | cmp - result.json
+
+### A024.retry / round13-caccabus / exit 0 / main
+sha256sum -c START; python -B audit.py | cmp - result.json
+
+### A028 / round13-pahlavi / exit 0 / main
+VOY_MARG_DATA='<PROJECT_DATA>/voy_marginal' python -B fetch.py --offline && VOY_MARG_DATA='<PROJECT_DATA>/voy_marginal' python -B score.py && python -B audit.py && sha256sum -c SHA256SUMS
+
+### A032 / round14-gibbs / exit 1 / setup_attempt
+sha256sum -c START PHOTO-START && python -B photo.py && python -B audit.py
+
+### A032.retry / round14-gibbs / exit 0 / main
+sha256sum -c START PHOTO-START; python -B photo.py; python -B audit.py
+
+### A036 / round15-averyanov-clocks / exit 1 / setup_attempt
+python3 -B check.py <CIPHER_DATA>/avery/v.zip
+
+### A036.retry / round15-averyanov-clocks / exit 0 / main
+python3 -B check.py <CIPHER_DATA>/avery/v.zip
+
+### A040 / round16-linker-check / exit 0 / main
+VOY_MARG_DATA='<FROZEN_ROOT>/calendar' python -B exclude.py
+
+### A044 / round16-shirman / exit 0 / main
+D='<PROJECT_DATA>/voy_language/newkey/shirman/datafiles'; python3 -B fetch.py "$D" && python3 -B source.py "$D" && python3 -B key.py "$D" && python3 -B audit.py "$D" && sha256sum -c SHA256SUMS
+
+### A048 / round17-unpublished-plants / exit 1 / setup_attempt
+export VOY_MARG_DATA="$M"; sha256sum -c plan.lock; python3 -B dictionary.py; sha256sum -c choices.lock; python3 -B compare.py; sha256sum -c SHA256SUMS
+
+### A048.retry / round17-unpublished-plants / exit 0 / main
+export VOY_MARG_DATA="$M"; sha256sum -c plan.lock; python3 -B dictionary.py; sha256sum -c choices.lock; python3 -B compare.py; sha256sum -c SHA256SUMS
+
+### A052 / round18-phase14 / exit 0 / main
+mkdir -p inputs; cp "$COL"/{IT2a,VT0e,ZL3b}-n.txt inputs; for f in <VM_INK>/raw/{f25v,f58r,f67r,f70v2,f75r,f77r,f77v,f103r,f108v}.jpg; do if test -f "$f"; then cp -n "$f" inputs/; fi; done; sha256sum -c PLAN.sha256; python3 -B fetch.py inputs; python3 -B audit.py inputs; python3 -B verify.py inputs; sha256sum -c SHA256SUMS
+
+### A056 / round2-abbreviation / exit 0 / main
+D="$W/voy_language/abbr"; python -B entropy.py "$D" "$D/ZL3b-n.txt"; python -B frames.py "$D" "$D/ZL3b-n.txt"; python -B audit.py "$D" "$D/ZL3b-n.txt" "$D"; python -B verify.py --inputs "$D"; sha256sum -c SHA256SUMS
+
+### A060 / round2-production / exit 0 / main
+export VM_INK="$COL"; python -B verify.py; python -B pairs.py; python -B direction.py; python -B hand.py; python -B davis.py; python -B synthetic.py; sha256sum -c SHA256SUMS
+
+### A064 / round2-units / exit 0 / main
+python -B verify.py; python -B score.py; sha256sum -c SHA256SUMS
+
+### A068 / round20-ruthenian-register / exit 1 / setup_attempt
+for f in START INGEST LOCK POWER-LOCK CHECK LINK-LOCK; do sha256sum -c "$f"; done; python -B corpus.py; python -B score.py; python -B power.py; python -B audit.py; python -B linked.py; sha256sum -c SHA256SUMS
+
+### A068.retry / round20-ruthenian-register / exit 0 / main
+for f in START INGEST LOCK POWER-LOCK CHECK LINK-LOCK; do sha256sum -c "$f"; done; python -B corpus.py; python -B score.py; python -B power.py; python -B audit.py; python -B linked.py; sha256sum -c SHA256SUMS
+
+### A072 / round22-canon / exit 0 / main
+python -B crib.py; python -B validate.py; python -B chart.py; python -B notes.py; python -B compare.py; python -B witnesses.py; sha256sum -c SHA256SUMS
+
+### A076 / round26-arabic-latin / exit 0 / main
+export VOY_MARG_DATA="$M"; python -B check.py | cmp - results.json; python -B spot.py | cmp - spots.json; python -B findpages.py | cmp - pagecheck.txt; python -B plates.py | cmp - plates.json; python -B witness.py | cmp - witness.json; python -B link.py | cmp - link.json; sha256sum -c SHA256SUMS
+
+### A080 / round3-colophon / exit 0 / main
+export VOY_MARG_DATA="$COL" VOY_LATIN="$COL"; python3 -B rubrics.py; python3 -B stress.py; python3 -B crosscheck.py; python3 -B readings.py; for f in 1 2 3 4 5 6 7 8; do [ -f "$COL/$f"_.html ] || curl -fgsSL --max-time 24 "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/$f*.html" -o "$COL/$f"_.html; done; python3 -B transfer.py; python3 -B no_crib.py; sha256sum -c SHA256SUMS
+
+### A080.retry / round3-colophon / exit 0 / supplement
+COL="$(dirname "$E")/cache/colophon"; export VOY_MARG_DATA="$COL" VOY_LATIN="$COL"; cp -n "$W"/voy_source/[1-8]_.html "$COL/"; python3 -B transfer.py; python3 -B no_crib.py; sha256sum -c SHA256SUMS
+
+### A084 / round3-head-transfer / exit 0 / main
+D="$W/voy_language/abbr"; python -B probe.py "$D"; python -B audit.py "$D"; python -B verify.py --inputs "$D"; sha256sum -c SHA256SUMS
+
+### A088 / round3-jar-ingredients / exit 0 / main
+IVTFF_DIR="$S/calendar" GLASGOW_CACHE=<GLASGOW_CACHE> python3 -B audit.py --raw; sha256sum -c SHA256SUMS
+
+### A092 / round3-plant-two-labels / exit 0 / main
+python -B test.py --input "$D"; sha256sum -c SHA256SUMS
+
+### A096 / round3-q-power / exit 0 / main
+python -B diagnostic.py; python -B paired.py; sha256sum -c SHA256SUMS
+
+### A100 / round4-bench-anchor / exit 0 / main
+python -B geometry.py; python -B second_check.py; sha256sum -c SHA256SUMS
+
+### A104 / round4-caption-geometry / exit 0 / main
+export PLANT_CACHE=<VM_INK>/plant; python -B assess.py; sha256sum -c SHA256SUMS
+
+### A108 / round4-fontana / exit 124 / setup_attempt
+export VOY_MARG_DATA="$(dirname "$E")/cache/font"; mkdir -p "$VOY_MARG_DATA"; cp -n "$M"/font*.* "$M"/plate*.png "$VOY_MARG_DATA/"; python3 -B acquire.py; python3 -B controls.py; python3 -B source.py; python3 -B blindcheck.py; python3 -B replicate.py; python3 -B audit.py; sha256sum -c observed.sha256; sha256sum -c SHA256SUMS
+
+### A108.retry / round4-fontana / exit 0 / main
+export VOY_MARG_DATA="$(dirname "$E")/cache/font2"; python3 -B acquire.py; python3 -B controls.py; python3 -B source.py; python3 -B blindcheck.py; python3 -B replicate.py; python3 -B audit.py; sha256sum -c observed.sha256; sha256sum -c SHA256SUMS
+
+### A112 / round4-label-recheck / exit 0 / main
+python -B assess.py; python -B diagnosis.py; sha256sum -c SHA256SUMS
+
+### A116 / round4-production-controls / exit 0 / main
+export E; python -B - <<'END'
+import replicate as R
+O=R.read("observations.json")
+assert R.count(O)==R.read("summary.json") and len(O)==63
+assert len({e["sha256"] for e in O})==63
+assert any(x["unit"]=="J4" and x["folio"]=="148v" and x["mask"]=="28" and x["rating"]=="N" for x in O)
+print("stored observations independently recomputed")
+END
+sha256sum -c BLIND-SHA256SUMS SHA256SUMS
+
+### A116.photo / round4-production-controls / exit 0 / supplement
+python3 -B - <<'EOF'
+from pathlib import Path
+from hashlib import sha256
+from urllib.request import urlopen,Request
+import json,os
+d=Path(os.environ["J"])
+O=json.loads(Path("observations.json").read_text())
+for n in ["148v","149r"]:
+ tags=[r for r in O if r["folio"]==n and r["unit"]=="J4"]
+ assert len(tags)==1
+ r=tags[0];p=d/(n+".jpg")
+ if not p.exists():
+  b=urlopen(Request(r["jpg"],headers={"User-Agent":"Manuscript provenance review"}),timeout=45).read()
+  assert sha256(b).hexdigest()==r["sha256"]
+  p.write_bytes(b)
+ assert sha256(p.read_bytes()).hexdigest()==r["sha256"]
+ print(n,r["sha256"])
+EOF
+
+### A120 / round4-reversed-pair / exit 0 / main
+python -B inputs.py "$D"; python -B pair.py "$D"; python -B calibrate.py "$D"; python -B verify.py "$D"; sha256sum -c SHA256SUMS
+
+### A124 / round4-word-coarsening / exit 0 / supplement
+python -B summary.py --check; sha256sum -c UPSTREAM-SHA256SUMS.txt
+
+### A124.retry / round4-word-coarsening / exit 1 / setup_attempt
+export VM_EDITION="$W/voy_language/abbr" VM_VIENNA=<CIPHER_DATA>/htr/htr.zip VM_LATIN="$S/cipher"; python -B verify.py; python -B envelope.py; python -B masked.py; python -B summary.py --check; sha256sum -c UPSTREAM-SHA256SUMS.txt
+
+### A124.retry2 / round4-word-coarsening / exit 0 / main
+export VM_EDITION="$(dirname "$(dirname "$E")")/voy_language/abbr" VM_VIENNA=<CIPHER_DATA>/htr/htr.zip VM_LATIN=<CIPHER_DATA>; python -B verify.py; python -B envelope.py; python -B masked.py; python -B summary.py --check; sha256sum -c UPSTREAM-SHA256SUMS.txt
+
+### A128 / round5-count-spacer / exit 0 / main
+python -B sources.py; python -B audit_photo.py ./review; python -B audit_scale.py | cmp - results.json; sha256sum -c SHA256SUMS
+
+### A132 / round5-mansions-lexical / exit 0 / main
+mkdir -p "$(dirname "$E")/cache/manazil"; export LUNAR_CACHE="$(dirname "$E")/cache/manazil"; cp -n <VM_INK>/manazil/{bsb.json,m9v.jpg,min.jpg,ox27v.jpg} "$LUNAR_CACHE/"; sha256sum -c LOCK.sha256; sha256sum -c ANALYSIS.sha256; python -B acquire.py --text-only; python -B controls.py; python -B run.py; python -B enumerate_all.py; python -B acquire.py --plates-only; python -B verify_location.py; sha256sum -c SHA256SUMS
+
+### A136 / round6-catchword / exit 0 / main
+mkdir -p inputs; cp -n "$D/ZL3b-n.txt" "$M"/cw-*.xml "$M/MS-ADD-09308.xml" inputs; python -B acquire.py inputs text tei; python -B textual.py inputs/ZL3b-n.txt | cmp - pre-held.json; python -B textual.py inputs/ZL3b-n.txt --held | cmp - all.json; python -B alternate.py inputs/ZL3b-n.txt | cmp - alternate.json; python -B tei.py inputs | cmp - tei.json; sha256sum -c SHA256SUMS
+
+### A136.photo / round6-catchword / exit 0 / supplement
+cp -n "$M"/cw-{add,pet,nh,trin,kk,v}*.jpg inputs/; cp -n "$M"/cw-*.json inputs/; python -B acquire.py inputs manifest images; python -B locations.py inputs | cmp - locations.json; python -B blind.py inputs masked | cmp - anonymous.json
+
+### A140 / round6-loop-clearance / exit 1 / setup_attempt
+sha256sum -c LOCK.sha256; python -B collision.py --calibrate --check; python -B collision.py --check; sha256sum -c SHA256SUMS
+
+### A140.retry / round6-loop-clearance / exit 0 / main
+sha256sum -c LOCK.sha256; python -B collision.py --calibrate --check; python -B collision.py --check; sha256sum -c SHA256SUMS
+
+### A144 / round7-correction-geometry / exit 0 / main
+python -B fetch.py --check-only; python -B predict.py | cmp - predictions.json; python -B verify.py | cmp - result.json; sha256sum -c SHA256SUMS
+
+### A148 / round7-omor-pairs / exit 0 / main
+python -B check.py "$D" <VM_INK>/glyph.zip; sha256sum -c SHA256SUMS
+
+### A152 / round8-brumbaugh / exit 0 / main
+python3 -B test.py --train; python3 -B test.py --check; python3 -B proof.py --check; sha256sum -c SHA256SUMS
+
+### A156 / round8-solar-object / exit 0 / main
+python -B fetch.py --check-only; python -B verify.py --zl inputs/ZL3b-n.txt --it inputs/IT2a-n.txt --out check.json; cmp -s check.json result.json; sha256sum -c SHA256SUMS
+
+### A160 / round9-homomorphism-audit / exit 0 / main
+python -B audit.py --historical ../round5-steno | cmp - result.json; python -B frontier-test.py --cpp <CIPHER_DATA>/lx/frontier.cpp | cmp - frontier-result.json; sha256sum -c SHA256SUMS
+
+### A164 / source / exit 0 / main
+export VOY_SOURCE_DATA="$C"; python3 -B probe.py; python3 -B bag_probe.py; python3 -B order_probe.py; python3 -B glossary_probe.py; python3 -B history_probe.py; sha256sum -c SHA256SUMS
+
+### A168 / round20-kh / exit 0 / main
+D="$(dirname "$E")/cache/kh"; mkdir -p "$D"; cp -n "$W"/voy_language/newkey/kh/{o1.pdf,o2.pdf,evaref.pdf,EtxepareBPrimitiae.pdf,LeizarragaTesta004.htm,f78r.jpg,f58r.jpg,IT2a-n.txt,VT0e-n.txt,ZL3b-n.txt} "$D/"; python3 -B khdata.py "$D"; python3 -B test.py "$D" --train; python3 -B test.py "$D"; python3 -B anchor.py "$D"; python3 -B check.py "$D"; python3 -B plate.py "$D"; python3 -B photo.py "$D"; sha256sum -c UPSTREAM-SHA256SUMS.txt
+
+### A172 / round27-young / exit 0 / main
+export VOY_MARG_DATA="$M"; python -B fetch_inputs.py --plates; python -B core.py | cmp - result.json; python -B layers.py | cmp - layers.json; python -B latin.py | cmp - latin.json; python -B preface.py | cmp - preface.json; sha256sum -c UPSTREAM-SHA256SUMS.txt
