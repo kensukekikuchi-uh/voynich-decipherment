@@ -1,0 +1,5645 @@
+{
+  "archived_hashes": {
+    "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "claim.html": "263fcc78d8aba06cdd444f95013ca859aa536d83c3d39adc9ec8b7d46de29d51",
+    "f1r.jpg": "d02e73e9d81daa461d39beda0340b2acccadcd9db898605fc00b4f126e3e60bf",
+    "f24r-upper.jpg": "395d89c610f7928a93b0ef4a859b0df9e711af1fe0d6b624d20e3840934b64ee",
+    "f75r.jpg": "6fd33917722a97ef0c93f905885963332645c1a1c81f60f03a165b12007a7fc3",
+    "huntington214-4b5a.jpg": "9b314fdf8ba26331e631f41ffb82313c3c739d3d613058672578c533f1129cc0",
+    "huntington214-manifest.json": "df095a10118b947a919cdf3f722da986f6a6d05ec49f464bb50805442097a4f2",
+    "huntington234-f116r.jpg": "cd5d4ca1ff6bfec1444da3152c380a6a97cc7baac8af10d43b3028223e727e50",
+    "structure/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "structure/RF1b-e.txt": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782",
+    "structure/VT0e-n.txt": "e13ba5e073cae54722bc095db8eb9a1aa9c7105f45a70f66a0aad236077f2426"
+  },
+  "edition_checks": {
+    "IT": {
+      "fRos_existing_labels": null,
+      "fRos_extra_rows": 0,
+      "including_fRos_if_present": {
+        "dots_with_opaque_comma": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 103,
+              "A:B": 1,
+              "A:MIXED": 9,
+              "B:A": 2,
+              "B:B": 60,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 166,
+            "classifier_n_correct": 163,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.21497534000896726,
+            "free22_max_hits_readable": 7120,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3618,
+            "named14_all_opaque_assigned_bound": 0.11029741443730384,
+            "named14_plus8_all_opaque_assigned_bound": 0.18888058586160514,
+            "named14_plus8_max_hits_readable": 6247,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 5
+              },
+              "chedy": {
+                "A": 2,
+                "B": 475
+              },
+              "chol": {
+                "A": 278,
+                "B": 97
+              },
+              "chor": {
+                "A": 181,
+                "B": 32
+              },
+              "cthol": {
+                "A": 53,
+                "B": 3
+              },
+              "daiin": {
+                "A": 504,
+                "B": 301
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 96,
+                "B": 229
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 264
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 295
+              },
+              "shedy": {
+                "A": 2,
+                "B": 399
+              },
+              "sho": {
+                "A": 106,
+                "B": 14
+              },
+              "shol": {
+                "A": 116,
+                "B": 58
+              },
+              "shor": {
+                "A": 69,
+                "B": 24
+              }
+            },
+            "opaque": 72,
+            "readable": 33383,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1192,
+                "both": 327,
+                "named_14": 12
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1221,
+                "both": 336,
+                "named_14": 13
+              }
+            },
+            "total": 33455
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 102,
+              "A:B": 1,
+              "A:MIXED": 10,
+              "B:A": 1,
+              "B:B": 62,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 166,
+            "classifier_n_correct": 164,
+            "classifier_n_known_after_example_faces_removed": 193,
+            "free22_all_opaque_assigned_bound": 0.2081542234763575,
+            "free22_max_hits_readable": 7733,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3824,
+            "named14_all_opaque_assigned_bound": 0.10506606186872017,
+            "named14_plus8_all_opaque_assigned_bound": 0.18122840792214984,
+            "named14_plus8_max_hits_readable": 6712,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 2,
+                "B": 491
+              },
+              "chol": {
+                "A": 280,
+                "B": 99
+              },
+              "chor": {
+                "A": 182,
+                "B": 32
+              },
+              "cthol": {
+                "A": 55,
+                "B": 4
+              },
+              "daiin": {
+                "A": 511,
+                "B": 315
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 96,
+                "B": 250
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 271
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 305
+              },
+              "shedy": {
+                "A": 2,
+                "B": 417
+              },
+              "sho": {
+                "A": 106,
+                "B": 15
+              },
+              "shol": {
+                "A": 118,
+                "B": 59
+              },
+              "shor": {
+                "A": 69,
+                "B": 26
+              }
+            },
+            "opaque": 160,
+            "readable": 37759,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1231,
+                "both": 343,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1258,
+                "both": 352,
+                "named_14": 13
+              }
+            },
+            "total": 37919
+          }
+        },
+        "explicit_comma_split": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 103,
+              "A:B": 1,
+              "A:MIXED": 9,
+              "B:A": 2,
+              "B:B": 60,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 166,
+            "classifier_n_correct": 163,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.21497534000896726,
+            "free22_max_hits_readable": 7120,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3618,
+            "named14_all_opaque_assigned_bound": 0.11029741443730384,
+            "named14_plus8_all_opaque_assigned_bound": 0.18888058586160514,
+            "named14_plus8_max_hits_readable": 6247,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 5
+              },
+              "chedy": {
+                "A": 2,
+                "B": 475
+              },
+              "chol": {
+                "A": 278,
+                "B": 97
+              },
+              "chor": {
+                "A": 181,
+                "B": 32
+              },
+              "cthol": {
+                "A": 53,
+                "B": 3
+              },
+              "daiin": {
+                "A": 504,
+                "B": 301
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 96,
+                "B": 229
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 264
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 295
+              },
+              "shedy": {
+                "A": 2,
+                "B": 399
+              },
+              "sho": {
+                "A": 106,
+                "B": 14
+              },
+              "shol": {
+                "A": 116,
+                "B": 58
+              },
+              "shor": {
+                "A": 69,
+                "B": 24
+              }
+            },
+            "opaque": 72,
+            "readable": 33383,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1192,
+                "both": 327,
+                "named_14": 12
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1221,
+                "both": 336,
+                "named_14": 13
+              }
+            },
+            "total": 33455
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 102,
+              "A:B": 1,
+              "A:MIXED": 10,
+              "B:A": 1,
+              "B:B": 62,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 166,
+            "classifier_n_correct": 164,
+            "classifier_n_known_after_example_faces_removed": 193,
+            "free22_all_opaque_assigned_bound": 0.2081542234763575,
+            "free22_max_hits_readable": 7733,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3824,
+            "named14_all_opaque_assigned_bound": 0.10506606186872017,
+            "named14_plus8_all_opaque_assigned_bound": 0.18122840792214984,
+            "named14_plus8_max_hits_readable": 6712,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 2,
+                "B": 491
+              },
+              "chol": {
+                "A": 280,
+                "B": 99
+              },
+              "chor": {
+                "A": 182,
+                "B": 32
+              },
+              "cthol": {
+                "A": 55,
+                "B": 4
+              },
+              "daiin": {
+                "A": 511,
+                "B": 315
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 96,
+                "B": 250
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 271
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 305
+              },
+              "shedy": {
+                "A": 2,
+                "B": 417
+              },
+              "sho": {
+                "A": 106,
+                "B": 15
+              },
+              "shol": {
+                "A": 118,
+                "B": 59
+              },
+              "shor": {
+                "A": 69,
+                "B": 26
+              }
+            },
+            "opaque": 160,
+            "readable": 37759,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1231,
+                "both": 343,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1258,
+                "both": 352,
+                "named_14": 13
+              }
+            },
+            "total": 37919
+          }
+        }
+      },
+      "lookup": {
+        "dots_with_opaque_comma": {
+          "a_cited_against_f1r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              10,
+              10
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "a_cited_against_f1r_dot16": {
+            "lcs": 7,
+            "lengths": [
+              10,
+              9
+            ],
+            "multiset_overlap": 7,
+            "same_1based": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "b_cited_against_f75r_dot1": {
+            "lcs": 1,
+            "lengths": [
+              8,
+              8
+            ],
+            "multiset_overlap": 1,
+            "same_1based": []
+          },
+          "b_generated_against_f75r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              8,
+              8
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "exact_A_cited_line_ids_on_f1r": [],
+          "explicit_segments_in_transcription_f75r_dot1": 2
+        },
+        "explicit_comma_split": {
+          "a_cited_against_f1r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              10,
+              10
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "a_cited_against_f1r_dot16": {
+            "lcs": 7,
+            "lengths": [
+              10,
+              9
+            ],
+            "multiset_overlap": 7,
+            "same_1based": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "b_cited_against_f75r_dot1": {
+            "lcs": 1,
+            "lengths": [
+              8,
+              8
+            ],
+            "multiset_overlap": 1,
+            "same_1based": []
+          },
+          "b_generated_against_f75r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              8,
+              8
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "exact_A_cited_line_ids_on_f1r": [],
+          "explicit_segments_in_transcription_f75r_dot1": 2
+        }
+      },
+      "numeric_only": {
+        "dots_with_opaque_comma": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 103,
+              "A:B": 1,
+              "A:MIXED": 9,
+              "B:A": 2,
+              "B:B": 60,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 166,
+            "classifier_n_correct": 163,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.21497534000896726,
+            "free22_max_hits_readable": 7120,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3618,
+            "named14_all_opaque_assigned_bound": 0.11029741443730384,
+            "named14_plus8_all_opaque_assigned_bound": 0.18888058586160514,
+            "named14_plus8_max_hits_readable": 6247,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 5
+              },
+              "chedy": {
+                "A": 2,
+                "B": 475
+              },
+              "chol": {
+                "A": 278,
+                "B": 97
+              },
+              "chor": {
+                "A": 181,
+                "B": 32
+              },
+              "cthol": {
+                "A": 53,
+                "B": 3
+              },
+              "daiin": {
+                "A": 504,
+                "B": 301
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 96,
+                "B": 229
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 264
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 295
+              },
+              "shedy": {
+                "A": 2,
+                "B": 399
+              },
+              "sho": {
+                "A": 106,
+                "B": 14
+              },
+              "shol": {
+                "A": 116,
+                "B": 58
+              },
+              "shor": {
+                "A": 69,
+                "B": 24
+              }
+            },
+            "opaque": 72,
+            "readable": 33383,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1192,
+                "both": 327,
+                "named_14": 12
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1221,
+                "both": 336,
+                "named_14": 13
+              }
+            },
+            "total": 33455
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 102,
+              "A:B": 1,
+              "A:MIXED": 10,
+              "B:A": 1,
+              "B:B": 62,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 166,
+            "classifier_n_correct": 164,
+            "classifier_n_known_after_example_faces_removed": 193,
+            "free22_all_opaque_assigned_bound": 0.2081542234763575,
+            "free22_max_hits_readable": 7733,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3824,
+            "named14_all_opaque_assigned_bound": 0.10506606186872017,
+            "named14_plus8_all_opaque_assigned_bound": 0.18122840792214984,
+            "named14_plus8_max_hits_readable": 6712,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 2,
+                "B": 491
+              },
+              "chol": {
+                "A": 280,
+                "B": 99
+              },
+              "chor": {
+                "A": 182,
+                "B": 32
+              },
+              "cthol": {
+                "A": 55,
+                "B": 4
+              },
+              "daiin": {
+                "A": 511,
+                "B": 315
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 96,
+                "B": 250
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 271
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 305
+              },
+              "shedy": {
+                "A": 2,
+                "B": 417
+              },
+              "sho": {
+                "A": 106,
+                "B": 15
+              },
+              "shol": {
+                "A": 118,
+                "B": 59
+              },
+              "shor": {
+                "A": 69,
+                "B": 26
+              }
+            },
+            "opaque": 160,
+            "readable": 37759,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1231,
+                "both": 343,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1258,
+                "both": 352,
+                "named_14": 13
+              }
+            },
+            "total": 37919
+          }
+        },
+        "explicit_comma_split": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 103,
+              "A:B": 1,
+              "A:MIXED": 9,
+              "B:A": 2,
+              "B:B": 60,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 166,
+            "classifier_n_correct": 163,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.21497534000896726,
+            "free22_max_hits_readable": 7120,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3618,
+            "named14_all_opaque_assigned_bound": 0.11029741443730384,
+            "named14_plus8_all_opaque_assigned_bound": 0.18888058586160514,
+            "named14_plus8_max_hits_readable": 6247,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 5
+              },
+              "chedy": {
+                "A": 2,
+                "B": 475
+              },
+              "chol": {
+                "A": 278,
+                "B": 97
+              },
+              "chor": {
+                "A": 181,
+                "B": 32
+              },
+              "cthol": {
+                "A": 53,
+                "B": 3
+              },
+              "daiin": {
+                "A": 504,
+                "B": 301
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 96,
+                "B": 229
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 264
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 295
+              },
+              "shedy": {
+                "A": 2,
+                "B": 399
+              },
+              "sho": {
+                "A": 106,
+                "B": 14
+              },
+              "shol": {
+                "A": 116,
+                "B": 58
+              },
+              "shor": {
+                "A": 69,
+                "B": 24
+              }
+            },
+            "opaque": 72,
+            "readable": 33383,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1192,
+                "both": 327,
+                "named_14": 12
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1221,
+                "both": 336,
+                "named_14": 13
+              }
+            },
+            "total": 33455
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 102,
+              "A:B": 1,
+              "A:MIXED": 10,
+              "B:A": 1,
+              "B:B": 62,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 166,
+            "classifier_n_correct": 164,
+            "classifier_n_known_after_example_faces_removed": 193,
+            "free22_all_opaque_assigned_bound": 0.2081542234763575,
+            "free22_max_hits_readable": 7733,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3824,
+            "named14_all_opaque_assigned_bound": 0.10506606186872017,
+            "named14_plus8_all_opaque_assigned_bound": 0.18122840792214984,
+            "named14_plus8_max_hits_readable": 6712,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 2,
+                "B": 491
+              },
+              "chol": {
+                "A": 280,
+                "B": 99
+              },
+              "chor": {
+                "A": 182,
+                "B": 32
+              },
+              "cthol": {
+                "A": 55,
+                "B": 4
+              },
+              "daiin": {
+                "A": 511,
+                "B": 315
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 96,
+                "B": 250
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 271
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 305
+              },
+              "shedy": {
+                "A": 2,
+                "B": 417
+              },
+              "sho": {
+                "A": 106,
+                "B": 15
+              },
+              "shol": {
+                "A": 118,
+                "B": 59
+              },
+              "shor": {
+                "A": 69,
+                "B": 26
+              }
+            },
+            "opaque": 160,
+            "readable": 37759,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1231,
+                "both": 343,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1258,
+                "both": 352,
+                "named_14": 13
+              }
+            },
+            "total": 37919
+          }
+        }
+      }
+    },
+    "RF": {
+      "fRos_existing_labels": [
+        "B",
+        "4",
+        "C"
+      ],
+      "fRos_extra_rows": 160,
+      "including_fRos_if_present": {
+        "dots_with_opaque_comma": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 101,
+              "A:B": 3,
+              "A:MIXED": 9,
+              "B:A": 5,
+              "B:B": 49,
+              "B:MIXED": 25
+            },
+            "classifier_n_assignable": 158,
+            "classifier_n_correct": 150,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.3188594630628447,
+            "free22_max_hits_readable": 6112,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  8
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  18
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  19
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 2846,
+            "named14_all_opaque_assigned_bound": 0.2198957638930974,
+            "named14_plus8_all_opaque_assigned_bound": 0.2957396521422944,
+            "named14_plus8_max_hits_readable": 5349,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 1,
+                "B": 311
+              },
+              "chol": {
+                "A": 251,
+                "B": 86
+              },
+              "chor": {
+                "A": 171,
+                "B": 29
+              },
+              "cthol": {
+                "A": 48,
+                "B": 3
+              },
+              "daiin": {
+                "A": 419,
+                "B": 241
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 87,
+                "B": 219
+              },
+              "qokedy": {
+                "A": 0,
+                "B": 170
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 211
+              },
+              "shedy": {
+                "A": 1,
+                "B": 231
+              },
+              "sho": {
+                "A": 91,
+                "B": 12
+              },
+              "shol": {
+                "A": 109,
+                "B": 51
+              },
+              "shor": {
+                "A": 62,
+                "B": 23
+              }
+            },
+            "opaque": 4411,
+            "readable": 28591,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1037,
+                "both": 283,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1063,
+                "both": 293,
+                "named_14": 13
+              }
+            },
+            "total": 33002
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:4": 1,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 102,
+              "A:B": 3,
+              "A:MIXED": 8,
+              "B:A": 4,
+              "B:B": 48,
+              "B:MIXED": 29
+            },
+            "classifier_n_assignable": 157,
+            "classifier_n_correct": 150,
+            "classifier_n_known_after_example_faces_removed": 194,
+            "free22_all_opaque_assigned_bound": 0.31399281335869794,
+            "free22_max_hits_readable": 6626,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  8
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  18
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  19
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3022,
+            "named14_all_opaque_assigned_bound": 0.2187698161065314,
+            "named14_plus8_all_opaque_assigned_bound": 0.29150813781441554,
+            "named14_plus8_max_hits_readable": 5775,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 7
+              },
+              "chedy": {
+                "A": 1,
+                "B": 321
+              },
+              "chol": {
+                "A": 253,
+                "B": 88
+              },
+              "chor": {
+                "A": 173,
+                "B": 29
+              },
+              "cthol": {
+                "A": 51,
+                "B": 3
+              },
+              "daiin": {
+                "A": 424,
+                "B": 257
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 88,
+                "B": 253
+              },
+              "qokedy": {
+                "A": 0,
+                "B": 175
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 220
+              },
+              "shedy": {
+                "A": 1,
+                "B": 240
+              },
+              "sho": {
+                "A": 91,
+                "B": 13
+              },
+              "shol": {
+                "A": 111,
+                "B": 54
+              },
+              "shor": {
+                "A": 62,
+                "B": 26
+              }
+            },
+            "opaque": 5258,
+            "readable": 32590,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1077,
+                "both": 293,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1120,
+                "both": 306,
+                "named_14": 13
+              }
+            },
+            "total": 37848
+          }
+        },
+        "explicit_comma_split": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 101,
+              "A:B": 3,
+              "A:MIXED": 9,
+              "B:A": 6,
+              "B:B": 48,
+              "B:MIXED": 25
+            },
+            "classifier_n_assignable": 158,
+            "classifier_n_correct": 149,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.3102903946388682,
+            "free22_max_hits_readable": 6458,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  8
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  10,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  19
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  19
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 2924,
+            "named14_all_opaque_assigned_bound": 0.20503350707371557,
+            "named14_plus8_all_opaque_assigned_bound": 0.28607594936708863,
+            "named14_plus8_max_hits_readable": 5645,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 1,
+                "B": 322
+              },
+              "chol": {
+                "A": 255,
+                "B": 89
+              },
+              "chor": {
+                "A": 177,
+                "B": 30
+              },
+              "cthol": {
+                "A": 48,
+                "B": 3
+              },
+              "daiin": {
+                "A": 424,
+                "B": 244
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 99,
+                "B": 236
+              },
+              "qokedy": {
+                "A": 0,
+                "B": 170
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 211
+              },
+              "shedy": {
+                "A": 1,
+                "B": 236
+              },
+              "sho": {
+                "A": 99,
+                "B": 12
+              },
+              "shol": {
+                "A": 110,
+                "B": 52
+              },
+              "shor": {
+                "A": 62,
+                "B": 24
+              }
+            },
+            "opaque": 3960,
+            "readable": 29615,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1056,
+                "both": 295,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1079,
+                "both": 304,
+                "named_14": 13
+              }
+            },
+            "total": 33575
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:4": 1,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 101,
+              "A:B": 3,
+              "A:MIXED": 9,
+              "B:A": 6,
+              "B:B": 48,
+              "B:MIXED": 27
+            },
+            "classifier_n_assignable": 158,
+            "classifier_n_correct": 149,
+            "classifier_n_known_after_example_faces_removed": 194,
+            "free22_all_opaque_assigned_bound": 0.3052044127190136,
+            "free22_max_hits_readable": 7035,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  8
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  10,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  19
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  19
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3112,
+            "named14_all_opaque_assigned_bound": 0.20337443218689163,
+            "named14_plus8_all_opaque_assigned_bound": 0.2815574302401038,
+            "named14_plus8_max_hits_readable": 6124,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 7
+              },
+              "chedy": {
+                "A": 1,
+                "B": 335
+              },
+              "chol": {
+                "A": 257,
+                "B": 91
+              },
+              "chor": {
+                "A": 179,
+                "B": 30
+              },
+              "cthol": {
+                "A": 51,
+                "B": 3
+              },
+              "daiin": {
+                "A": 429,
+                "B": 262
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 100,
+                "B": 274
+              },
+              "qokedy": {
+                "A": 0,
+                "B": 175
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 220
+              },
+              "shedy": {
+                "A": 1,
+                "B": 245
+              },
+              "sho": {
+                "A": 99,
+                "B": 13
+              },
+              "shol": {
+                "A": 112,
+                "B": 55
+              },
+              "shor": {
+                "A": 62,
+                "B": 27
+              }
+            },
+            "opaque": 4723,
+            "readable": 33802,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1098,
+                "both": 304,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1140,
+                "both": 316,
+                "named_14": 13
+              }
+            },
+            "total": 38525
+          }
+        }
+      },
+      "lookup": {
+        "dots_with_opaque_comma": {
+          "a_cited_against_f1r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              10,
+              10
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "a_cited_against_f1r_dot16": {
+            "lcs": 7,
+            "lengths": [
+              10,
+              9
+            ],
+            "multiset_overlap": 7,
+            "same_1based": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "b_cited_against_f75r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              8,
+              6
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "b_generated_against_f75r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              8,
+              6
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "exact_A_cited_line_ids_on_f1r": [],
+          "explicit_segments_in_transcription_f75r_dot1": 2
+        },
+        "explicit_comma_split": {
+          "a_cited_against_f1r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              10,
+              10
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "a_cited_against_f1r_dot16": {
+            "lcs": 9,
+            "lengths": [
+              10,
+              10
+            ],
+            "multiset_overlap": 9,
+            "same_1based": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "b_cited_against_f75r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              8,
+              6
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "b_generated_against_f75r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              8,
+              6
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "exact_A_cited_line_ids_on_f1r": [],
+          "explicit_segments_in_transcription_f75r_dot1": 2
+        }
+      },
+      "numeric_only": {
+        "dots_with_opaque_comma": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 101,
+              "A:B": 3,
+              "A:MIXED": 9,
+              "B:A": 5,
+              "B:B": 49,
+              "B:MIXED": 25
+            },
+            "classifier_n_assignable": 158,
+            "classifier_n_correct": 150,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.3188594630628447,
+            "free22_max_hits_readable": 6112,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  8
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  18
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  19
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 2846,
+            "named14_all_opaque_assigned_bound": 0.2198957638930974,
+            "named14_plus8_all_opaque_assigned_bound": 0.2957396521422944,
+            "named14_plus8_max_hits_readable": 5349,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 1,
+                "B": 311
+              },
+              "chol": {
+                "A": 251,
+                "B": 86
+              },
+              "chor": {
+                "A": 171,
+                "B": 29
+              },
+              "cthol": {
+                "A": 48,
+                "B": 3
+              },
+              "daiin": {
+                "A": 419,
+                "B": 241
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 87,
+                "B": 219
+              },
+              "qokedy": {
+                "A": 0,
+                "B": 170
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 211
+              },
+              "shedy": {
+                "A": 1,
+                "B": 231
+              },
+              "sho": {
+                "A": 91,
+                "B": 12
+              },
+              "shol": {
+                "A": 109,
+                "B": 51
+              },
+              "shor": {
+                "A": 62,
+                "B": 23
+              }
+            },
+            "opaque": 4411,
+            "readable": 28591,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1037,
+                "both": 283,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1063,
+                "both": 293,
+                "named_14": 13
+              }
+            },
+            "total": 33002
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 102,
+              "A:B": 3,
+              "A:MIXED": 8,
+              "B:A": 4,
+              "B:B": 48,
+              "B:MIXED": 28
+            },
+            "classifier_n_assignable": 157,
+            "classifier_n_correct": 150,
+            "classifier_n_known_after_example_faces_removed": 193,
+            "free22_all_opaque_assigned_bound": 0.3134376339477068,
+            "free22_max_hits_readable": 6569,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  8
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  18
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  19
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3000,
+            "named14_all_opaque_assigned_bound": 0.21782576082297472,
+            "named14_plus8_all_opaque_assigned_bound": 0.2907468924132019,
+            "named14_plus8_max_hits_readable": 5722,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 7
+              },
+              "chedy": {
+                "A": 1,
+                "B": 320
+              },
+              "chol": {
+                "A": 253,
+                "B": 88
+              },
+              "chor": {
+                "A": 173,
+                "B": 29
+              },
+              "cthol": {
+                "A": 51,
+                "B": 3
+              },
+              "daiin": {
+                "A": 424,
+                "B": 255
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 88,
+                "B": 237
+              },
+              "qokedy": {
+                "A": 0,
+                "B": 174
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 220
+              },
+              "shedy": {
+                "A": 1,
+                "B": 240
+              },
+              "sho": {
+                "A": 91,
+                "B": 13
+              },
+              "shol": {
+                "A": 111,
+                "B": 53
+              },
+              "shor": {
+                "A": 62,
+                "B": 25
+              }
+            },
+            "opaque": 5131,
+            "readable": 32197,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1077,
+                "both": 293,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1102,
+                "both": 303,
+                "named_14": 13
+              }
+            },
+            "total": 37328
+          }
+        },
+        "explicit_comma_split": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 101,
+              "A:B": 3,
+              "A:MIXED": 9,
+              "B:A": 6,
+              "B:B": 48,
+              "B:MIXED": 25
+            },
+            "classifier_n_assignable": 158,
+            "classifier_n_correct": 149,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.3102903946388682,
+            "free22_max_hits_readable": 6458,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  8
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  10,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  19
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  19
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 2924,
+            "named14_all_opaque_assigned_bound": 0.20503350707371557,
+            "named14_plus8_all_opaque_assigned_bound": 0.28607594936708863,
+            "named14_plus8_max_hits_readable": 5645,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 1,
+                "B": 322
+              },
+              "chol": {
+                "A": 255,
+                "B": 89
+              },
+              "chor": {
+                "A": 177,
+                "B": 30
+              },
+              "cthol": {
+                "A": 48,
+                "B": 3
+              },
+              "daiin": {
+                "A": 424,
+                "B": 244
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 99,
+                "B": 236
+              },
+              "qokedy": {
+                "A": 0,
+                "B": 170
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 211
+              },
+              "shedy": {
+                "A": 1,
+                "B": 236
+              },
+              "sho": {
+                "A": 99,
+                "B": 12
+              },
+              "shol": {
+                "A": 110,
+                "B": 52
+              },
+              "shor": {
+                "A": 62,
+                "B": 24
+              }
+            },
+            "opaque": 3960,
+            "readable": 29615,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1056,
+                "both": 295,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1079,
+                "both": 304,
+                "named_14": 13
+              }
+            },
+            "total": 33575
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 101,
+              "A:B": 3,
+              "A:MIXED": 9,
+              "B:A": 6,
+              "B:B": 48,
+              "B:MIXED": 26
+            },
+            "classifier_n_assignable": 158,
+            "classifier_n_correct": 149,
+            "classifier_n_known_after_example_faces_removed": 193,
+            "free22_all_opaque_assigned_bound": 0.3048286030224843,
+            "free22_max_hits_readable": 6963,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  8
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  10,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  19
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  19
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3090,
+            "named14_all_opaque_assigned_bound": 0.20285924911800327,
+            "named14_plus8_all_opaque_assigned_bound": 0.2810805118213891,
+            "named14_plus8_max_hits_readable": 6061,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 7
+              },
+              "chedy": {
+                "A": 1,
+                "B": 334
+              },
+              "chol": {
+                "A": 257,
+                "B": 91
+              },
+              "chor": {
+                "A": 179,
+                "B": 30
+              },
+              "cthol": {
+                "A": 51,
+                "B": 3
+              },
+              "daiin": {
+                "A": 429,
+                "B": 260
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 100,
+                "B": 258
+              },
+              "qokedy": {
+                "A": 0,
+                "B": 174
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 220
+              },
+              "shedy": {
+                "A": 1,
+                "B": 245
+              },
+              "sho": {
+                "A": 99,
+                "B": 13
+              },
+              "shol": {
+                "A": 112,
+                "B": 54
+              },
+              "shor": {
+                "A": 62,
+                "B": 26
+              }
+            },
+            "opaque": 4615,
+            "readable": 33367,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1098,
+                "both": 304,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1120,
+                "both": 313,
+                "named_14": 13
+              }
+            },
+            "total": 37982
+          }
+        }
+      }
+    },
+    "VT": {
+      "fRos_existing_labels": null,
+      "fRos_extra_rows": 0,
+      "including_fRos_if_present": {
+        "dots_with_opaque_comma": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 103,
+              "A:B": 1,
+              "A:MIXED": 9,
+              "B:A": 2,
+              "B:B": 60,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 166,
+            "classifier_n_correct": 163,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.21315396113602392,
+            "free22_max_hits_readable": 7130,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3624,
+            "named14_all_opaque_assigned_bound": 0.1083408071748879,
+            "named14_plus8_all_opaque_assigned_bound": 0.18708520179372198,
+            "named14_plus8_max_hits_readable": 6258,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 5
+              },
+              "chedy": {
+                "A": 2,
+                "B": 475
+              },
+              "chol": {
+                "A": 279,
+                "B": 97
+              },
+              "chor": {
+                "A": 182,
+                "B": 32
+              },
+              "cthol": {
+                "A": 53,
+                "B": 3
+              },
+              "daiin": {
+                "A": 505,
+                "B": 301
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 97,
+                "B": 229
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 264
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 295
+              },
+              "shedy": {
+                "A": 2,
+                "B": 400
+              },
+              "sho": {
+                "A": 106,
+                "B": 14
+              },
+              "shol": {
+                "A": 116,
+                "B": 59
+              },
+              "shor": {
+                "A": 69,
+                "B": 24
+              }
+            },
+            "opaque": 0,
+            "readable": 33450,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1193,
+                "both": 329,
+                "named_14": 12
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1222,
+                "both": 338,
+                "named_14": 13
+              }
+            },
+            "total": 33450
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 103,
+              "A:B": 1,
+              "A:MIXED": 9,
+              "B:A": 1,
+              "B:B": 62,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 167,
+            "classifier_n_correct": 165,
+            "classifier_n_known_after_example_faces_removed": 193,
+            "free22_all_opaque_assigned_bound": 0.20448186665258936,
+            "free22_max_hits_readable": 7747,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3833,
+            "named14_all_opaque_assigned_bound": 0.10117193686322125,
+            "named14_plus8_all_opaque_assigned_bound": 0.17753259779338015,
+            "named14_plus8_max_hits_readable": 6726,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 2,
+                "B": 491
+              },
+              "chol": {
+                "A": 281,
+                "B": 99
+              },
+              "chor": {
+                "A": 183,
+                "B": 32
+              },
+              "cthol": {
+                "A": 56,
+                "B": 4
+              },
+              "daiin": {
+                "A": 512,
+                "B": 315
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 99,
+                "B": 250
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 271
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 305
+              },
+              "shedy": {
+                "A": 2,
+                "B": 418
+              },
+              "sho": {
+                "A": 106,
+                "B": 15
+              },
+              "shol": {
+                "A": 118,
+                "B": 60
+              },
+              "shor": {
+                "A": 69,
+                "B": 26
+              }
+            },
+            "opaque": 0,
+            "readable": 37886,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1232,
+                "both": 346,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1259,
+                "both": 355,
+                "named_14": 13
+              }
+            },
+            "total": 37886
+          }
+        },
+        "explicit_comma_split": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 103,
+              "A:B": 1,
+              "A:MIXED": 9,
+              "B:A": 2,
+              "B:B": 60,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 166,
+            "classifier_n_correct": 163,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.21315396113602392,
+            "free22_max_hits_readable": 7130,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3624,
+            "named14_all_opaque_assigned_bound": 0.1083408071748879,
+            "named14_plus8_all_opaque_assigned_bound": 0.18708520179372198,
+            "named14_plus8_max_hits_readable": 6258,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 5
+              },
+              "chedy": {
+                "A": 2,
+                "B": 475
+              },
+              "chol": {
+                "A": 279,
+                "B": 97
+              },
+              "chor": {
+                "A": 182,
+                "B": 32
+              },
+              "cthol": {
+                "A": 53,
+                "B": 3
+              },
+              "daiin": {
+                "A": 505,
+                "B": 301
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 97,
+                "B": 229
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 264
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 295
+              },
+              "shedy": {
+                "A": 2,
+                "B": 400
+              },
+              "sho": {
+                "A": 106,
+                "B": 14
+              },
+              "shol": {
+                "A": 116,
+                "B": 59
+              },
+              "shor": {
+                "A": 69,
+                "B": 24
+              }
+            },
+            "opaque": 0,
+            "readable": 33450,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1193,
+                "both": 329,
+                "named_14": 12
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1222,
+                "both": 338,
+                "named_14": 13
+              }
+            },
+            "total": 33450
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 103,
+              "A:B": 1,
+              "A:MIXED": 9,
+              "B:A": 1,
+              "B:B": 62,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 167,
+            "classifier_n_correct": 165,
+            "classifier_n_known_after_example_faces_removed": 193,
+            "free22_all_opaque_assigned_bound": 0.20448186665258936,
+            "free22_max_hits_readable": 7747,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3833,
+            "named14_all_opaque_assigned_bound": 0.10117193686322125,
+            "named14_plus8_all_opaque_assigned_bound": 0.17753259779338015,
+            "named14_plus8_max_hits_readable": 6726,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 2,
+                "B": 491
+              },
+              "chol": {
+                "A": 281,
+                "B": 99
+              },
+              "chor": {
+                "A": 183,
+                "B": 32
+              },
+              "cthol": {
+                "A": 56,
+                "B": 4
+              },
+              "daiin": {
+                "A": 512,
+                "B": 315
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 99,
+                "B": 250
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 271
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 305
+              },
+              "shedy": {
+                "A": 2,
+                "B": 418
+              },
+              "sho": {
+                "A": 106,
+                "B": 15
+              },
+              "shol": {
+                "A": 118,
+                "B": 60
+              },
+              "shor": {
+                "A": 69,
+                "B": 26
+              }
+            },
+            "opaque": 0,
+            "readable": 37886,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1232,
+                "both": 346,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1259,
+                "both": 355,
+                "named_14": 13
+              }
+            },
+            "total": 37886
+          }
+        }
+      },
+      "lookup": {
+        "dots_with_opaque_comma": {
+          "a_cited_against_f1r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              10,
+              10
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "a_cited_against_f1r_dot16": {
+            "lcs": 7,
+            "lengths": [
+              10,
+              9
+            ],
+            "multiset_overlap": 7,
+            "same_1based": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "b_cited_against_f75r_dot1": {
+            "lcs": 1,
+            "lengths": [
+              8,
+              8
+            ],
+            "multiset_overlap": 1,
+            "same_1based": []
+          },
+          "b_generated_against_f75r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              8,
+              8
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "exact_A_cited_line_ids_on_f1r": [],
+          "explicit_segments_in_transcription_f75r_dot1": 1
+        },
+        "explicit_comma_split": {
+          "a_cited_against_f1r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              10,
+              10
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "a_cited_against_f1r_dot16": {
+            "lcs": 7,
+            "lengths": [
+              10,
+              9
+            ],
+            "multiset_overlap": 7,
+            "same_1based": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "b_cited_against_f75r_dot1": {
+            "lcs": 1,
+            "lengths": [
+              8,
+              8
+            ],
+            "multiset_overlap": 1,
+            "same_1based": []
+          },
+          "b_generated_against_f75r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              8,
+              8
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "exact_A_cited_line_ids_on_f1r": [],
+          "explicit_segments_in_transcription_f75r_dot1": 1
+        }
+      },
+      "numeric_only": {
+        "dots_with_opaque_comma": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 103,
+              "A:B": 1,
+              "A:MIXED": 9,
+              "B:A": 2,
+              "B:B": 60,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 166,
+            "classifier_n_correct": 163,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.21315396113602392,
+            "free22_max_hits_readable": 7130,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3624,
+            "named14_all_opaque_assigned_bound": 0.1083408071748879,
+            "named14_plus8_all_opaque_assigned_bound": 0.18708520179372198,
+            "named14_plus8_max_hits_readable": 6258,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 5
+              },
+              "chedy": {
+                "A": 2,
+                "B": 475
+              },
+              "chol": {
+                "A": 279,
+                "B": 97
+              },
+              "chor": {
+                "A": 182,
+                "B": 32
+              },
+              "cthol": {
+                "A": 53,
+                "B": 3
+              },
+              "daiin": {
+                "A": 505,
+                "B": 301
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 97,
+                "B": 229
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 264
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 295
+              },
+              "shedy": {
+                "A": 2,
+                "B": 400
+              },
+              "sho": {
+                "A": 106,
+                "B": 14
+              },
+              "shol": {
+                "A": 116,
+                "B": 59
+              },
+              "shor": {
+                "A": 69,
+                "B": 24
+              }
+            },
+            "opaque": 0,
+            "readable": 33450,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1193,
+                "both": 329,
+                "named_14": 12
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1222,
+                "both": 338,
+                "named_14": 13
+              }
+            },
+            "total": 33450
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 103,
+              "A:B": 1,
+              "A:MIXED": 9,
+              "B:A": 1,
+              "B:B": 62,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 167,
+            "classifier_n_correct": 165,
+            "classifier_n_known_after_example_faces_removed": 193,
+            "free22_all_opaque_assigned_bound": 0.20448186665258936,
+            "free22_max_hits_readable": 7747,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3833,
+            "named14_all_opaque_assigned_bound": 0.10117193686322125,
+            "named14_plus8_all_opaque_assigned_bound": 0.17753259779338015,
+            "named14_plus8_max_hits_readable": 6726,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 2,
+                "B": 491
+              },
+              "chol": {
+                "A": 281,
+                "B": 99
+              },
+              "chor": {
+                "A": 183,
+                "B": 32
+              },
+              "cthol": {
+                "A": 56,
+                "B": 4
+              },
+              "daiin": {
+                "A": 512,
+                "B": 315
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 99,
+                "B": 250
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 271
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 305
+              },
+              "shedy": {
+                "A": 2,
+                "B": 418
+              },
+              "sho": {
+                "A": 106,
+                "B": 15
+              },
+              "shol": {
+                "A": 118,
+                "B": 60
+              },
+              "shor": {
+                "A": 69,
+                "B": 26
+              }
+            },
+            "opaque": 0,
+            "readable": 37886,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1232,
+                "both": 346,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1259,
+                "both": 355,
+                "named_14": 13
+              }
+            },
+            "total": 37886
+          }
+        },
+        "explicit_comma_split": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 103,
+              "A:B": 1,
+              "A:MIXED": 9,
+              "B:A": 2,
+              "B:B": 60,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 166,
+            "classifier_n_correct": 163,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.21315396113602392,
+            "free22_max_hits_readable": 7130,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3624,
+            "named14_all_opaque_assigned_bound": 0.1083408071748879,
+            "named14_plus8_all_opaque_assigned_bound": 0.18708520179372198,
+            "named14_plus8_max_hits_readable": 6258,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 5
+              },
+              "chedy": {
+                "A": 2,
+                "B": 475
+              },
+              "chol": {
+                "A": 279,
+                "B": 97
+              },
+              "chor": {
+                "A": 182,
+                "B": 32
+              },
+              "cthol": {
+                "A": 53,
+                "B": 3
+              },
+              "daiin": {
+                "A": 505,
+                "B": 301
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 97,
+                "B": 229
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 264
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 295
+              },
+              "shedy": {
+                "A": 2,
+                "B": 400
+              },
+              "sho": {
+                "A": 106,
+                "B": 14
+              },
+              "shol": {
+                "A": 116,
+                "B": 59
+              },
+              "shor": {
+                "A": 69,
+                "B": 24
+              }
+            },
+            "opaque": 0,
+            "readable": 33450,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1193,
+                "both": 329,
+                "named_14": 12
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1222,
+                "both": 338,
+                "named_14": 13
+              }
+            },
+            "total": 33450
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 103,
+              "A:B": 1,
+              "A:MIXED": 9,
+              "B:A": 1,
+              "B:B": 62,
+              "B:MIXED": 17
+            },
+            "classifier_n_assignable": 167,
+            "classifier_n_correct": 165,
+            "classifier_n_known_after_example_faces_removed": 193,
+            "free22_all_opaque_assigned_bound": 0.20448186665258936,
+            "free22_max_hits_readable": 7747,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  16
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  2
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  8,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  33
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  25
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3833,
+            "named14_all_opaque_assigned_bound": 0.10117193686322125,
+            "named14_plus8_all_opaque_assigned_bound": 0.17753259779338015,
+            "named14_plus8_max_hits_readable": 6726,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 2,
+                "B": 491
+              },
+              "chol": {
+                "A": 281,
+                "B": 99
+              },
+              "chor": {
+                "A": 183,
+                "B": 32
+              },
+              "cthol": {
+                "A": 56,
+                "B": 4
+              },
+              "daiin": {
+                "A": 512,
+                "B": 315
+              },
+              "koeam": {
+                "A": 0,
+                "B": 0
+              },
+              "or": {
+                "A": 99,
+                "B": 250
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 271
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 305
+              },
+              "shedy": {
+                "A": 2,
+                "B": 418
+              },
+              "sho": {
+                "A": 106,
+                "B": 15
+              },
+              "shol": {
+                "A": 118,
+                "B": 60
+              },
+              "shor": {
+                "A": 69,
+                "B": 26
+              }
+            },
+            "opaque": 0,
+            "readable": 37886,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1232,
+                "both": 346,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1259,
+                "both": 355,
+                "named_14": 13
+              }
+            },
+            "total": 37886
+          }
+        }
+      }
+    },
+    "ZL": {
+      "fRos_existing_labels": [
+        "B",
+        "4",
+        "C"
+      ],
+      "fRos_extra_rows": 160,
+      "including_fRos_if_present": {
+        "dots_with_opaque_comma": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 98,
+              "A:B": 3,
+              "A:MIXED": 12,
+              "B:A": 2,
+              "B:B": 64,
+              "B:MIXED": 13
+            },
+            "classifier_n_assignable": 167,
+            "classifier_n_correct": 162,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.2904859901852145,
+            "free22_max_hits_readable": 6081,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  14
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  9,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  31
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  24
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3204,
+            "named14_all_opaque_assigned_bound": 0.19939844863067913,
+            "named14_plus8_all_opaque_assigned_bound": 0.26848187430742443,
+            "named14_plus8_max_hits_readable": 5386,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 4
+              },
+              "chedy": {
+                "A": 1,
+                "B": 419
+              },
+              "chol": {
+                "A": 237,
+                "B": 77
+              },
+              "chor": {
+                "A": 159,
+                "B": 27
+              },
+              "cthol": {
+                "A": 47,
+                "B": 3
+              },
+              "daiin": {
+                "A": 457,
+                "B": 274
+              },
+              "koeam": {
+                "A": 1,
+                "B": 0
+              },
+              "or": {
+                "A": 81,
+                "B": 159
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 260
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 290
+              },
+              "shedy": {
+                "A": 2,
+                "B": 353
+              },
+              "sho": {
+                "A": 88,
+                "B": 9
+              },
+              "shol": {
+                "A": 108,
+                "B": 49
+              },
+              "shor": {
+                "A": 60,
+                "B": 23
+              }
+            },
+            "opaque": 3094,
+            "readable": 28491,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1074,
+                "both": 275,
+                "named_14": 12
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1096,
+                "both": 285,
+                "named_14": 13
+              }
+            },
+            "total": 31585
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:4": 1,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 98,
+              "A:B": 3,
+              "A:MIXED": 12,
+              "B:A": 1,
+              "B:B": 65,
+              "B:MIXED": 15
+            },
+            "classifier_n_assignable": 167,
+            "classifier_n_correct": 163,
+            "classifier_n_known_after_example_faces_removed": 194,
+            "free22_all_opaque_assigned_bound": 0.2829814212470368,
+            "free22_max_hits_readable": 6545,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  14
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  9,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  31
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  24
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3394,
+            "named14_all_opaque_assigned_bound": 0.1961243728981752,
+            "named14_plus8_all_opaque_assigned_bound": 0.26131539776172885,
+            "named14_plus8_max_hits_readable": 5759,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 4
+              },
+              "chedy": {
+                "A": 1,
+                "B": 436
+              },
+              "chol": {
+                "A": 237,
+                "B": 78
+              },
+              "chor": {
+                "A": 161,
+                "B": 27
+              },
+              "cthol": {
+                "A": 50,
+                "B": 3
+              },
+              "daiin": {
+                "A": 462,
+                "B": 289
+              },
+              "koeam": {
+                "A": 1,
+                "B": 0
+              },
+              "or": {
+                "A": 81,
+                "B": 181
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 269
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 301
+              },
+              "shedy": {
+                "A": 2,
+                "B": 372
+              },
+              "sho": {
+                "A": 88,
+                "B": 10
+              },
+              "shol": {
+                "A": 109,
+                "B": 52
+              },
+              "shor": {
+                "A": 60,
+                "B": 26
+              }
+            },
+            "opaque": 3721,
+            "readable": 32557,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1110,
+                "both": 287,
+                "named_14": 12
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1145,
+                "both": 299,
+                "named_14": 13
+              }
+            },
+            "total": 36278
+          }
+        },
+        "explicit_comma_split": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 102,
+              "A:B": 2,
+              "A:MIXED": 9,
+              "B:A": 2,
+              "B:B": 63,
+              "B:MIXED": 14
+            },
+            "classifier_n_assignable": 169,
+            "classifier_n_correct": 165,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.24685071815399104,
+            "free22_max_hits_readable": 7305,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  17
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  9,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  32
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  26
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3599,
+            "named14_all_opaque_assigned_bound": 0.13777372262773724,
+            "named14_plus8_all_opaque_assigned_bound": 0.21800682834942312,
+            "named14_plus8_max_hits_readable": 6325,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 1,
+                "B": 474
+              },
+              "chol": {
+                "A": 273,
+                "B": 96
+              },
+              "chor": {
+                "A": 177,
+                "B": 27
+              },
+              "cthol": {
+                "A": 49,
+                "B": 3
+              },
+              "daiin": {
+                "A": 492,
+                "B": 295
+              },
+              "koeam": {
+                "A": 1,
+                "B": 0
+              },
+              "or": {
+                "A": 103,
+                "B": 242
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 265
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 295
+              },
+              "shedy": {
+                "A": 2,
+                "B": 405
+              },
+              "sho": {
+                "A": 103,
+                "B": 14
+              },
+              "shol": {
+                "A": 116,
+                "B": 53
+              },
+              "shor": {
+                "A": 67,
+                "B": 24
+              }
+            },
+            "opaque": 1082,
+            "readable": 32894,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1155,
+                "both": 312,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1179,
+                "both": 325,
+                "named_14": 13
+              }
+            },
+            "total": 33976
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:4": 1,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 101,
+              "A:B": 2,
+              "A:MIXED": 10,
+              "B:A": 1,
+              "B:B": 64,
+              "B:MIXED": 16
+            },
+            "classifier_n_assignable": 168,
+            "classifier_n_correct": 165,
+            "classifier_n_known_after_example_faces_removed": 194,
+            "free22_all_opaque_assigned_bound": 0.24206938963767743,
+            "free22_max_hits_readable": 8029,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  17
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  9,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  32
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  26
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3820,
+            "named14_all_opaque_assigned_bound": 0.13421821349869317,
+            "named14_plus8_all_opaque_assigned_bound": 0.2131143340337211,
+            "named14_plus8_max_hits_readable": 6899,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 1,
+                "B": 492
+              },
+              "chol": {
+                "A": 275,
+                "B": 98
+              },
+              "chor": {
+                "A": 179,
+                "B": 27
+              },
+              "cthol": {
+                "A": 52,
+                "B": 3
+              },
+              "daiin": {
+                "A": 497,
+                "B": 313
+              },
+              "koeam": {
+                "A": 1,
+                "B": 0
+              },
+              "or": {
+                "A": 103,
+                "B": 274
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 274
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 306
+              },
+              "shedy": {
+                "A": 2,
+                "B": 424
+              },
+              "sho": {
+                "A": 103,
+                "B": 15
+              },
+              "shol": {
+                "A": 118,
+                "B": 56
+              },
+              "shor": {
+                "A": 67,
+                "B": 27
+              }
+            },
+            "opaque": 1418,
+            "readable": 37608,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1195,
+                "both": 323,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1236,
+                "both": 342,
+                "named_14": 13
+              }
+            },
+            "total": 39026
+          }
+        }
+      },
+      "lookup": {
+        "dots_with_opaque_comma": {
+          "a_cited_against_f1r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              10,
+              10
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "a_cited_against_f1r_dot16": {
+            "lcs": 10,
+            "lengths": [
+              10,
+              10
+            ],
+            "multiset_overlap": 10,
+            "same_1based": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "b_cited_against_f75r_dot1": {
+            "lcs": 1,
+            "lengths": [
+              8,
+              6
+            ],
+            "multiset_overlap": 1,
+            "same_1based": []
+          },
+          "b_generated_against_f75r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              8,
+              6
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "exact_A_cited_line_ids_on_f1r": [
+            16
+          ],
+          "explicit_segments_in_transcription_f75r_dot1": 2
+        },
+        "explicit_comma_split": {
+          "a_cited_against_f1r_dot1": {
+            "lcs": 0,
+            "lengths": [
+              10,
+              10
+            ],
+            "multiset_overlap": 0,
+            "same_1based": []
+          },
+          "a_cited_against_f1r_dot16": {
+            "lcs": 10,
+            "lengths": [
+              10,
+              10
+            ],
+            "multiset_overlap": 10,
+            "same_1based": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "b_cited_against_f75r_dot1": {
+            "lcs": 2,
+            "lengths": [
+              8,
+              7
+            ],
+            "multiset_overlap": 2,
+            "same_1based": []
+          },
+          "b_generated_against_f75r_dot1": {
+            "lcs": 1,
+            "lengths": [
+              8,
+              7
+            ],
+            "multiset_overlap": 1,
+            "same_1based": []
+          },
+          "exact_A_cited_line_ids_on_f1r": [
+            16
+          ],
+          "explicit_segments_in_transcription_f75r_dot1": 2
+        }
+      },
+      "numeric_only": {
+        "dots_with_opaque_comma": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 98,
+              "A:B": 3,
+              "A:MIXED": 12,
+              "B:A": 2,
+              "B:B": 64,
+              "B:MIXED": 13
+            },
+            "classifier_n_assignable": 167,
+            "classifier_n_correct": 162,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.2904859901852145,
+            "free22_max_hits_readable": 6081,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  14
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  9,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  31
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  24
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3204,
+            "named14_all_opaque_assigned_bound": 0.19939844863067913,
+            "named14_plus8_all_opaque_assigned_bound": 0.26848187430742443,
+            "named14_plus8_max_hits_readable": 5386,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 4
+              },
+              "chedy": {
+                "A": 1,
+                "B": 419
+              },
+              "chol": {
+                "A": 237,
+                "B": 77
+              },
+              "chor": {
+                "A": 159,
+                "B": 27
+              },
+              "cthol": {
+                "A": 47,
+                "B": 3
+              },
+              "daiin": {
+                "A": 457,
+                "B": 274
+              },
+              "koeam": {
+                "A": 1,
+                "B": 0
+              },
+              "or": {
+                "A": 81,
+                "B": 159
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 260
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 290
+              },
+              "shedy": {
+                "A": 2,
+                "B": 353
+              },
+              "sho": {
+                "A": 88,
+                "B": 9
+              },
+              "shol": {
+                "A": 108,
+                "B": 49
+              },
+              "shor": {
+                "A": 60,
+                "B": 23
+              }
+            },
+            "opaque": 3094,
+            "readable": 28491,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1074,
+                "both": 275,
+                "named_14": 12
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1096,
+                "both": 285,
+                "named_14": 13
+              }
+            },
+            "total": 31585
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 98,
+              "A:B": 3,
+              "A:MIXED": 12,
+              "B:A": 1,
+              "B:B": 65,
+              "B:MIXED": 14
+            },
+            "classifier_n_assignable": 167,
+            "classifier_n_correct": 163,
+            "classifier_n_known_after_example_faces_removed": 193,
+            "free22_all_opaque_assigned_bound": 0.28329933778535304,
+            "free22_max_hits_readable": 6506,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  14
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  9,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  31
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  24
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3379,
+            "named14_all_opaque_assigned_bound": 0.195926122551622,
+            "named14_plus8_all_opaque_assigned_bound": 0.26139316549777863,
+            "named14_plus8_max_hits_readable": 5722,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 4
+              },
+              "chedy": {
+                "A": 1,
+                "B": 436
+              },
+              "chol": {
+                "A": 237,
+                "B": 78
+              },
+              "chor": {
+                "A": 161,
+                "B": 27
+              },
+              "cthol": {
+                "A": 50,
+                "B": 3
+              },
+              "daiin": {
+                "A": 462,
+                "B": 287
+              },
+              "koeam": {
+                "A": 1,
+                "B": 0
+              },
+              "or": {
+                "A": 81,
+                "B": 172
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 267
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 301
+              },
+              "shedy": {
+                "A": 2,
+                "B": 372
+              },
+              "sho": {
+                "A": 88,
+                "B": 10
+              },
+              "shol": {
+                "A": 109,
+                "B": 51
+              },
+              "shor": {
+                "A": 60,
+                "B": 25
+              }
+            },
+            "opaque": 3633,
+            "readable": 32156,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1110,
+                "both": 287,
+                "named_14": 12
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1132,
+                "both": 297,
+                "named_14": 13
+              }
+            },
+            "total": 35789
+          }
+        },
+        "explicit_comma_split": {
+          "P0_only": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 44,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 102,
+              "A:B": 2,
+              "A:MIXED": 9,
+              "B:A": 2,
+              "B:B": 63,
+              "B:MIXED": 14
+            },
+            "classifier_n_assignable": 169,
+            "classifier_n_correct": 165,
+            "classifier_n_known_after_example_faces_removed": 192,
+            "free22_all_opaque_assigned_bound": 0.24685071815399104,
+            "free22_max_hits_readable": 7305,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  17
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  9,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  32
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  26
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3599,
+            "named14_all_opaque_assigned_bound": 0.13777372262773724,
+            "named14_plus8_all_opaque_assigned_bound": 0.21800682834942312,
+            "named14_plus8_max_hits_readable": 6325,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 1,
+                "B": 474
+              },
+              "chol": {
+                "A": 273,
+                "B": 96
+              },
+              "chor": {
+                "A": 177,
+                "B": 27
+              },
+              "cthol": {
+                "A": 49,
+                "B": 3
+              },
+              "daiin": {
+                "A": 492,
+                "B": 295
+              },
+              "koeam": {
+                "A": 1,
+                "B": 0
+              },
+              "or": {
+                "A": 103,
+                "B": 242
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 265
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 295
+              },
+              "shedy": {
+                "A": 2,
+                "B": 405
+              },
+              "sho": {
+                "A": 103,
+                "B": 14
+              },
+              "shol": {
+                "A": 116,
+                "B": 53
+              },
+              "shor": {
+                "A": 67,
+                "B": 24
+              }
+            },
+            "opaque": 1082,
+            "readable": 32894,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1155,
+                "both": 312,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1179,
+                "both": 325,
+                "named_14": 13
+              }
+            },
+            "total": 33976
+          },
+          "all_roles": {
+            "assigned_A_B_by_hand": {
+              "A:1": 111,
+              "A:3": 2,
+              "B:2": 45,
+              "B:3": 27,
+              "B:5": 7,
+              "B:@": 1
+            },
+            "classifier_confusion": {
+              "A:A": 101,
+              "A:B": 2,
+              "A:MIXED": 10,
+              "B:A": 1,
+              "B:B": 64,
+              "B:MIXED": 15
+            },
+            "classifier_n_assignable": 168,
+            "classifier_n_correct": 165,
+            "classifier_n_known_after_example_faces_removed": 193,
+            "free22_all_opaque_assigned_bound": 0.24247778412929377,
+            "free22_max_hits_readable": 7962,
+            "holdout": {
+              "f105r": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  17
+                ]
+              },
+              "f105v": {
+                "currier_label": "B",
+                "hand": "3",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  2,
+                  5
+                ]
+              },
+              "f24r": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  6,
+                  1
+                ]
+              },
+              "f24v": {
+                "currier_label": "A",
+                "hand": "1",
+                "pred": "A",
+                "strict_marker_A_B": [
+                  9,
+                  1
+                ]
+              },
+              "f80r": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  0,
+                  32
+                ]
+              },
+              "f80v": {
+                "currier_label": "B",
+                "hand": "2",
+                "pred": "B",
+                "strict_marker_A_B": [
+                  1,
+                  26
+                ]
+              }
+            },
+            "known_but_all_opaque": [],
+            "majority_fixed": 113,
+            "named14": 3800,
+            "named14_all_opaque_assigned_bound": 0.1343345632177935,
+            "named14_plus8_all_opaque_assigned_bound": 0.21329834225432626,
+            "named14_plus8_max_hits_readable": 6839,
+            "named_forms_by_existing_currier_label": {
+              "aror": {
+                "A": 0,
+                "B": 6
+              },
+              "chedy": {
+                "A": 1,
+                "B": 492
+              },
+              "chol": {
+                "A": 275,
+                "B": 98
+              },
+              "chor": {
+                "A": 179,
+                "B": 27
+              },
+              "cthol": {
+                "A": 52,
+                "B": 3
+              },
+              "daiin": {
+                "A": 497,
+                "B": 310
+              },
+              "koeam": {
+                "A": 1,
+                "B": 0
+              },
+              "or": {
+                "A": 103,
+                "B": 261
+              },
+              "qokedy": {
+                "A": 1,
+                "B": 272
+              },
+              "qokeedy": {
+                "A": 0,
+                "B": 306
+              },
+              "shedy": {
+                "A": 2,
+                "B": 424
+              },
+              "sho": {
+                "A": 103,
+                "B": 15
+              },
+              "shol": {
+                "A": 118,
+                "B": 55
+              },
+              "shor": {
+                "A": 67,
+                "B": 26
+              }
+            },
+            "opaque": 1370,
+            "readable": 37116,
+            "repeat": {
+              "numeric_leaf_non_Rosette": {
+                "any": 1195,
+                "both": 323,
+                "named_14": 13
+              },
+              "panel_including_Rosette_if_requested": {
+                "any": 1220,
+                "both": 337,
+                "named_14": 13
+              }
+            },
+            "total": 38486
+          }
+        }
+      }
+    }
+  },
+  "maxima": {
+    "including_fRos_if_present": {
+      "all_roles_only": {
+        "fixed14_plus8": {
+          "bound": 0.29150813781441554,
+          "boundary": "dots_with_opaque_comma",
+          "edition": "RF",
+          "roles": "all_roles"
+        },
+        "free22": {
+          "bound": 0.31399281335869794,
+          "boundary": "dots_with_opaque_comma",
+          "edition": "RF",
+          "roles": "all_roles"
+        }
+      },
+      "including_P0": {
+        "fixed14_plus8": {
+          "bound": 0.2957396521422944,
+          "boundary": "dots_with_opaque_comma",
+          "edition": "RF",
+          "roles": "P0_only"
+        },
+        "free22": {
+          "bound": 0.3188594630628447,
+          "boundary": "dots_with_opaque_comma",
+          "edition": "RF",
+          "roles": "P0_only"
+        }
+      }
+    },
+    "numeric_only": {
+      "all_roles_only": {
+        "fixed14_plus8": {
+          "bound": 0.2907468924132019,
+          "boundary": "dots_with_opaque_comma",
+          "edition": "RF",
+          "roles": "all_roles"
+        },
+        "free22": {
+          "bound": 0.3134376339477068,
+          "boundary": "dots_with_opaque_comma",
+          "edition": "RF",
+          "roles": "all_roles"
+        }
+      },
+      "including_P0": {
+        "fixed14_plus8": {
+          "bound": 0.2957396521422944,
+          "boundary": "dots_with_opaque_comma",
+          "edition": "RF",
+          "roles": "P0_only"
+        },
+        "free22": {
+          "bound": 0.3188594630628447,
+          "boundary": "dots_with_opaque_comma",
+          "edition": "RF",
+          "roles": "P0_only"
+        }
+      }
+    }
+  },
+  "published_comparisons": {
+    "A_generated_vs_A_cited": {
+      "lcs": 5,
+      "lengths": [
+        9,
+        10
+      ],
+      "multiset_overlap": 5,
+      "same_1based": [
+        1,
+        2,
+        7
+      ]
+    },
+    "B_cited_exact_alternation_words_present": [
+      "chedy",
+      "qokeedy",
+      "shedy"
+    ],
+    "B_generated_exact_hedged_alternation_words_present": [
+      "chedy"
+    ],
+    "B_generated_vs_B_cited": {
+      "lcs": 3,
+      "lengths": [
+        8,
+        8
+      ],
+      "multiset_overlap": 3,
+      "same_1based": []
+    },
+    "table_4_1_4": {
+      "actual_n_needed_at_40_pct_of_printed_total": 14800,
+      "approx_claimed_pct": 40,
+      "approx_total": 37000,
+      "arithmetic_pct": 1.0567567567567568,
+      "mapped_occurrences": 391,
+      "named_types": 14
+    }
+  }
+}
