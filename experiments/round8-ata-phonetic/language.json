@@ -1,0 +1,1283 @@
+{
+ "GH_compound": {
+  "f33v_ZL": {
+   "results": {
+    "exact_tokens": 3,
+    "exact_types": 2,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 97,
+     "null95pct": [
+      -6.31204,
+      -4.843036
+     ],
+     "null_mean": -5.540345,
+     "observed": -4.933768,
+     "p_ge": 0.0485
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 282,
+     "null95pct": [
+      0.0,
+      0.106383
+     ],
+     "null_mean": 0.023075,
+     "observed": 0.06383,
+     "p_ge": 0.141
+    },
+    "tokens": 47,
+    "type_recall": {
+     "at_least_count_incl_observed": 401,
+     "null95pct": [
+      0.0,
+      0.075
+     ],
+     "null_mean": 0.020423,
+     "observed": 0.05,
+     "p_ge": 0.2005
+    },
+    "types": 40,
+    "unique_decoded_types": 40
+   },
+   "scope": {
+    "all_tokens": 76,
+    "all_types": 64,
+    "faces": 1,
+    "lines": 8
+   }
+  },
+  "f33v_agreed": {
+   "results": {
+    "exact_tokens": 2,
+    "exact_types": 2,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 117,
+     "null95pct": [
+      -6.342186,
+      -4.864827
+     ],
+     "null_mean": -5.556928,
+     "observed": -4.985534,
+     "p_ge": 0.0585
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 520,
+     "null95pct": [
+      0.0,
+      0.088889
+     ],
+     "null_mean": 0.021455,
+     "observed": 0.044444,
+     "p_ge": 0.26
+    },
+    "tokens": 45,
+    "type_recall": {
+     "at_least_count_incl_observed": 391,
+     "null95pct": [
+      0.0,
+      0.076923
+     ],
+     "null_mean": 0.020651,
+     "observed": 0.051282,
+     "p_ge": 0.1955
+    },
+    "types": 39,
+    "unique_decoded_types": 39
+   },
+   "scope": {
+    "all_tokens": 67,
+    "all_types": 56,
+    "faces": 1,
+    "lines": 8
+   }
+  },
+  "herbal_ZL": {
+   "results": {
+    "exact_tokens": 115,
+    "exact_types": 10,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 1284,
+     "null95pct": [
+      -6.175252,
+      -5.066504
+     ],
+     "null_mean": -5.639074,
+     "observed": -5.748613,
+     "p_ge": 0.642
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 673,
+     "null95pct": [
+      0.00213,
+      0.083531
+     ],
+     "null_mean": 0.025064,
+     "observed": 0.027212,
+     "p_ge": 0.3365
+    },
+    "tokens": 4226,
+    "type_recall": {
+     "at_least_count_incl_observed": 1227,
+     "null95pct": [
+      0.002508,
+      0.022575
+     ],
+     "null_mean": 0.010095,
+     "observed": 0.008361,
+     "p_ge": 0.6135
+    },
+    "types": 1196,
+    "unique_decoded_types": 1196
+   },
+   "scope": {
+    "all_tokens": 7699,
+    "all_types": 3012,
+    "faces": 93,
+    "lines": 1147
+   }
+  },
+  "herbal_agreed": {
+   "results": {
+    "exact_tokens": 109,
+    "exact_types": 10,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 1337,
+     "null95pct": [
+      -6.18014,
+      -5.052015
+     ],
+     "null_mean": -5.632922,
+     "observed": -5.765844,
+     "p_ge": 0.6685
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 683,
+     "null95pct": [
+      0.001991,
+      0.084868
+     ],
+     "null_mean": 0.025313,
+     "observed": 0.027128,
+     "p_ge": 0.3415
+    },
+    "tokens": 4018,
+    "type_recall": {
+     "at_least_count_incl_observed": 1159,
+     "null95pct": [
+      0.002722,
+      0.023593
+     ],
+     "null_mean": 0.010542,
+     "observed": 0.009074,
+     "p_ge": 0.5795
+    },
+    "types": 1102,
+    "unique_decoded_types": 1102
+   },
+   "scope": {
+    "all_tokens": 6427,
+    "all_types": 1992,
+    "faces": 93,
+    "lines": 1147
+   }
+  },
+  "inv_test": {
+   "results": {
+    "exact_tokens": 2329,
+    "exact_types": 558,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 1,
+     "null95pct": [
+      -5.831078,
+      -4.455268
+     ],
+     "null_mean": -5.211701,
+     "observed": -2.931735,
+     "p_ge": 0.0005
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 1,
+     "null95pct": [
+      0.004159,
+      0.079655
+     ],
+     "null_mean": 0.030173,
+     "observed": 0.745042,
+     "p_ge": 0.0005
+    },
+    "tokens": 3126,
+    "type_recall": {
+     "at_least_count_incl_observed": 1,
+     "null95pct": [
+      0.003981,
+      0.026274
+     ],
+     "null_mean": 0.012563,
+     "observed": 0.444268,
+     "p_ge": 0.0005
+    },
+    "types": 1256,
+    "unique_decoded_types": 1256
+   },
+   "scope": {
+    "alphabet": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "g",
+     "h",
+     "i",
+     "j",
+     "k",
+     "l",
+     "m",
+     "n",
+     "o",
+     "p",
+     "r",
+     "s",
+     "t",
+     "u",
+     "v",
+     "w",
+     "y",
+     "z",
+     "ç",
+     "ğ",
+     "ʾ",
+     "ʿ",
+     "ˇ"
+    ],
+    "integer_rows": 10007,
+    "letters_only": 9471,
+    "unique_normalised": 4151
+   }
+  },
+  "test": {
+   "alphabet": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "y",
+    "z",
+    "ç",
+    "ğ",
+    "ʾ",
+    "ʿ",
+    "ˇ"
+   ],
+   "integer_rows": 10007,
+   "letters_only": 9471,
+   "unique_normalised": 4151
+  },
+  "train": {
+   "alphabet": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "y",
+    "z",
+    "ç",
+    "ğ",
+    "ʾ",
+    "ʿ",
+    "ˇ"
+   ],
+   "integer_rows": 13522,
+   "letters_only": 12800,
+   "unique_normalised": 5169
+  }
+ },
+ "GH_separate": {
+  "f33v_ZL": {
+   "results": {
+    "exact_tokens": 3,
+    "exact_types": 2,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 73,
+     "null95pct": [
+      -6.285539,
+      -4.825703
+     ],
+     "null_mean": -5.519992,
+     "observed": -4.87476,
+     "p_ge": 0.0365
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 279,
+     "null95pct": [
+      0.0,
+      0.106383
+     ],
+     "null_mean": 0.022873,
+     "observed": 0.06383,
+     "p_ge": 0.1395
+    },
+    "tokens": 47,
+    "type_recall": {
+     "at_least_count_incl_observed": 397,
+     "null95pct": [
+      0.0,
+      0.075
+     ],
+     "null_mean": 0.02026,
+     "observed": 0.05,
+     "p_ge": 0.1985
+    },
+    "types": 40,
+    "unique_decoded_types": 40
+   },
+   "scope": {
+    "all_tokens": 76,
+    "all_types": 64,
+    "faces": 1,
+    "lines": 8
+   }
+  },
+  "f33v_agreed": {
+   "results": {
+    "exact_tokens": 2,
+    "exact_types": 2,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 94,
+     "null95pct": [
+      -6.320775,
+      -4.850592
+     ],
+     "null_mean": -5.536053,
+     "observed": -4.925013,
+     "p_ge": 0.047
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 514,
+     "null95pct": [
+      0.0,
+      0.088889
+     ],
+     "null_mean": 0.021244,
+     "observed": 0.044444,
+     "p_ge": 0.257
+    },
+    "tokens": 45,
+    "type_recall": {
+     "at_least_count_incl_observed": 388,
+     "null95pct": [
+      0.0,
+      0.076923
+     ],
+     "null_mean": 0.020485,
+     "observed": 0.051282,
+     "p_ge": 0.194
+    },
+    "types": 39,
+    "unique_decoded_types": 39
+   },
+   "scope": {
+    "all_tokens": 67,
+    "all_types": 56,
+    "faces": 1,
+    "lines": 8
+   }
+  },
+  "herbal_ZL": {
+   "results": {
+    "exact_tokens": 115,
+    "exact_types": 10,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 1134,
+     "null95pct": [
+      -6.173462,
+      -5.041427
+     ],
+     "null_mean": -5.618588,
+     "observed": -5.678349,
+     "p_ge": 0.567
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 654,
+     "null95pct": [
+      0.001893,
+      0.081425
+     ],
+     "null_mean": 0.024471,
+     "observed": 0.027212,
+     "p_ge": 0.327
+    },
+    "tokens": 4226,
+    "type_recall": {
+     "at_least_count_incl_observed": 1125,
+     "null95pct": [
+      0.002508,
+      0.021739
+     ],
+     "null_mean": 0.009545,
+     "observed": 0.008361,
+     "p_ge": 0.5625
+    },
+    "types": 1196,
+    "unique_decoded_types": 1196
+   },
+   "scope": {
+    "all_tokens": 7699,
+    "all_types": 3012,
+    "faces": 93,
+    "lines": 1147
+   }
+  },
+  "herbal_agreed": {
+   "results": {
+    "exact_tokens": 109,
+    "exact_types": 10,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 1182,
+     "null95pct": [
+      -6.17796,
+      -5.022459
+     ],
+     "null_mean": -5.609799,
+     "observed": -5.68852,
+     "p_ge": 0.591
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 659,
+     "null95pct": [
+      0.001742,
+      0.082678
+     ],
+     "null_mean": 0.024726,
+     "observed": 0.027128,
+     "p_ge": 0.3295
+    },
+    "tokens": 4018,
+    "type_recall": {
+     "at_least_count_incl_observed": 1057,
+     "null95pct": [
+      0.002722,
+      0.022731
+     ],
+     "null_mean": 0.009971,
+     "observed": 0.009074,
+     "p_ge": 0.5285
+    },
+    "types": 1102,
+    "unique_decoded_types": 1102
+   },
+   "scope": {
+    "all_tokens": 6427,
+    "all_types": 1992,
+    "faces": 93,
+    "lines": 1147
+   }
+  },
+  "inv_test": {
+   "results": {
+    "exact_tokens": 1972,
+    "exact_types": 443,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 1,
+     "null95pct": [
+      -5.84426,
+      -4.406382
+     ],
+     "null_mean": -5.207855,
+     "observed": -2.923235,
+     "p_ge": 0.0005
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 1,
+     "null95pct": [
+      0.003833,
+      0.091625
+     ],
+     "null_mean": 0.032799,
+     "observed": 0.755845,
+     "p_ge": 0.0005
+    },
+    "tokens": 2609,
+    "type_recall": {
+     "at_least_count_incl_observed": 1,
+     "null95pct": [
+      0.00402,
+      0.028141
+     ],
+     "null_mean": 0.013266,
+     "observed": 0.445226,
+     "p_ge": 0.0005
+    },
+    "types": 995,
+    "unique_decoded_types": 995
+   },
+   "scope": {
+    "alphabet": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "g",
+     "h",
+     "i",
+     "j",
+     "k",
+     "l",
+     "m",
+     "n",
+     "o",
+     "p",
+     "r",
+     "s",
+     "t",
+     "u",
+     "v",
+     "w",
+     "y",
+     "z",
+     "ç",
+     "ğ",
+     "ʾ",
+     "ʿ",
+     "ˇ"
+    ],
+    "integer_rows": 10007,
+    "letters_only": 9471,
+    "unique_normalised": 4151
+   }
+  },
+  "test": {
+   "alphabet": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "y",
+    "z",
+    "ç",
+    "ğ",
+    "ʾ",
+    "ʿ",
+    "ˇ"
+   ],
+   "integer_rows": 10007,
+   "letters_only": 9471,
+   "unique_normalised": 4151
+  },
+  "train": {
+   "alphabet": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "y",
+    "z",
+    "ç",
+    "ğ",
+    "ʾ",
+    "ʿ",
+    "ˇ"
+   ],
+   "integer_rows": 13522,
+   "letters_only": 12800,
+   "unique_normalised": 5169
+  }
+ },
+ "N": 1999,
+ "alphabet": "aioucdgklnprsyçğ",
+ "literal_compound": {
+  "f33v_ZL": {
+   "results": {
+    "exact_tokens": 3,
+    "exact_types": 2,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 73,
+     "null95pct": [
+      -6.3656,
+      -4.871892
+     ],
+     "null_mean": -5.608694,
+     "observed": -4.919023,
+     "p_ge": 0.0365
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 273,
+     "null95pct": [
+      0.0,
+      0.106383
+     ],
+     "null_mean": 0.022724,
+     "observed": 0.06383,
+     "p_ge": 0.1365
+    },
+    "tokens": 47,
+    "type_recall": {
+     "at_least_count_incl_observed": 384,
+     "null95pct": [
+      0.0,
+      0.075
+     ],
+     "null_mean": 0.019972,
+     "observed": 0.05,
+     "p_ge": 0.192
+    },
+    "types": 40,
+    "unique_decoded_types": 40
+   },
+   "scope": {
+    "all_tokens": 76,
+    "all_types": 64,
+    "faces": 1,
+    "lines": 8
+   }
+  },
+  "f33v_agreed": {
+   "results": {
+    "exact_tokens": 2,
+    "exact_types": 2,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 94,
+     "null95pct": [
+      -6.399573,
+      -4.888263
+     ],
+     "null_mean": -5.623898,
+     "observed": -4.970412,
+     "p_ge": 0.047
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 510,
+     "null95pct": [
+      0.0,
+      0.088889
+     ],
+     "null_mean": 0.021199,
+     "observed": 0.044444,
+     "p_ge": 0.255
+    },
+    "tokens": 45,
+    "type_recall": {
+     "at_least_count_incl_observed": 377,
+     "null95pct": [
+      0.0,
+      0.076923
+     ],
+     "null_mean": 0.020215,
+     "observed": 0.051282,
+     "p_ge": 0.1885
+    },
+    "types": 39,
+    "unique_decoded_types": 39
+   },
+   "scope": {
+    "all_tokens": 67,
+    "all_types": 56,
+    "faces": 1,
+    "lines": 8
+   }
+  },
+  "herbal_ZL": {
+   "results": {
+    "exact_tokens": 115,
+    "exact_types": 10,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 1138,
+     "null95pct": [
+      -6.22637,
+      -5.104311
+     ],
+     "null_mean": -5.696974,
+     "observed": -5.750551,
+     "p_ge": 0.569
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 668,
+     "null95pct": [
+      0.00213,
+      0.080928
+     ],
+     "null_mean": 0.024938,
+     "observed": 0.027212,
+     "p_ge": 0.334
+    },
+    "tokens": 4226,
+    "type_recall": {
+     "at_least_count_incl_observed": 1230,
+     "null95pct": [
+      0.002508,
+      0.022575
+     ],
+     "null_mean": 0.010082,
+     "observed": 0.008361,
+     "p_ge": 0.615
+    },
+    "types": 1196,
+    "unique_decoded_types": 1196
+   },
+   "scope": {
+    "all_tokens": 7699,
+    "all_types": 3012,
+    "faces": 93,
+    "lines": 1147
+   }
+  },
+  "herbal_agreed": {
+   "results": {
+    "exact_tokens": 109,
+    "exact_types": 10,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 1177,
+     "null95pct": [
+      -6.229572,
+      -5.090843
+     ],
+     "null_mean": -5.692342,
+     "observed": -5.763128,
+     "p_ge": 0.5885
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 674,
+     "null95pct": [
+      0.001991,
+      0.082889
+     ],
+     "null_mean": 0.02518,
+     "observed": 0.027128,
+     "p_ge": 0.337
+    },
+    "tokens": 4018,
+    "type_recall": {
+     "at_least_count_incl_observed": 1167,
+     "null95pct": [
+      0.002722,
+      0.023639
+     ],
+     "null_mean": 0.010523,
+     "observed": 0.009074,
+     "p_ge": 0.5835
+    },
+    "types": 1102,
+    "unique_decoded_types": 1102
+   },
+   "scope": {
+    "all_tokens": 6427,
+    "all_types": 1992,
+    "faces": 93,
+    "lines": 1147
+   }
+  },
+  "inv_test": {
+   "results": {
+    "exact_tokens": 2335,
+    "exact_types": 562,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 1,
+     "null95pct": [
+      -5.872038,
+      -4.517005
+     ],
+     "null_mean": -5.286263,
+     "observed": -2.919531,
+     "p_ge": 0.0005
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 1,
+     "null95pct": [
+      0.003824,
+      0.080354
+     ],
+     "null_mean": 0.029908,
+     "observed": 0.744105,
+     "p_ge": 0.0005
+    },
+    "tokens": 3138,
+    "type_recall": {
+     "at_least_count_incl_observed": 1,
+     "null95pct": [
+      0.003949,
+      0.025316
+     ],
+     "null_mean": 0.012318,
+     "observed": 0.443918,
+     "p_ge": 0.0005
+    },
+    "types": 1266,
+    "unique_decoded_types": 1266
+   },
+   "scope": {
+    "alphabet": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "g",
+     "h",
+     "i",
+     "j",
+     "k",
+     "l",
+     "m",
+     "n",
+     "o",
+     "p",
+     "r",
+     "s",
+     "t",
+     "u",
+     "v",
+     "w",
+     "y",
+     "z",
+     "ç",
+     "ʾ",
+     "ʿ",
+     "ˇ"
+    ],
+    "integer_rows": 10007,
+    "letters_only": 9471,
+    "unique_normalised": 4148
+   }
+  },
+  "test": {
+   "alphabet": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "y",
+    "z",
+    "ç",
+    "ʾ",
+    "ʿ",
+    "ˇ"
+   ],
+   "integer_rows": 10007,
+   "letters_only": 9471,
+   "unique_normalised": 4148
+  },
+  "train": {
+   "alphabet": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "y",
+    "z",
+    "ç",
+    "ʾ",
+    "ʿ",
+    "ˇ"
+   ],
+   "integer_rows": 13522,
+   "letters_only": 12800,
+   "unique_normalised": 5166
+  }
+ },
+ "literal_separate": {
+  "f33v_ZL": {
+   "results": {
+    "exact_tokens": 3,
+    "exact_types": 2,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 59,
+     "null95pct": [
+      -6.337134,
+      -4.852892
+     ],
+     "null_mean": -5.582864,
+     "observed": -4.87476,
+     "p_ge": 0.0295
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 272,
+     "null95pct": [
+      0.0,
+      0.106383
+     ],
+     "null_mean": 0.022543,
+     "observed": 0.06383,
+     "p_ge": 0.136
+    },
+    "tokens": 47,
+    "type_recall": {
+     "at_least_count_incl_observed": 382,
+     "null95pct": [
+      0.0,
+      0.075
+     ],
+     "null_mean": 0.019822,
+     "observed": 0.05,
+     "p_ge": 0.191
+    },
+    "types": 40,
+    "unique_decoded_types": 40
+   },
+   "scope": {
+    "all_tokens": 76,
+    "all_types": 64,
+    "faces": 1,
+    "lines": 8
+   }
+  },
+  "f33v_agreed": {
+   "results": {
+    "exact_tokens": 2,
+    "exact_types": 2,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 77,
+     "null95pct": [
+      -6.366397,
+      -4.856367
+     ],
+     "null_mean": -5.597406,
+     "observed": -4.925013,
+     "p_ge": 0.0385
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 505,
+     "null95pct": [
+      0.0,
+      0.088889
+     ],
+     "null_mean": 0.021011,
+     "observed": 0.044444,
+     "p_ge": 0.2525
+    },
+    "tokens": 45,
+    "type_recall": {
+     "at_least_count_incl_observed": 375,
+     "null95pct": [
+      0.0,
+      0.076923
+     ],
+     "null_mean": 0.020061,
+     "observed": 0.051282,
+     "p_ge": 0.1875
+    },
+    "types": 39,
+    "unique_decoded_types": 39
+   },
+   "scope": {
+    "all_tokens": 67,
+    "all_types": 56,
+    "faces": 1,
+    "lines": 8
+   }
+  },
+  "herbal_ZL": {
+   "results": {
+    "exact_tokens": 115,
+    "exact_types": 10,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 1001,
+     "null95pct": [
+      -6.19693,
+      -5.070212
+     ],
+     "null_mean": -5.670522,
+     "observed": -5.678349,
+     "p_ge": 0.5005
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 648,
+     "null95pct": [
+      0.001893,
+      0.079046
+     ],
+     "null_mean": 0.024381,
+     "observed": 0.027212,
+     "p_ge": 0.324
+    },
+    "tokens": 4226,
+    "type_recall": {
+     "at_least_count_incl_observed": 1126,
+     "null95pct": [
+      0.002508,
+      0.021739
+     ],
+     "null_mean": 0.009534,
+     "observed": 0.008361,
+     "p_ge": 0.563
+    },
+    "types": 1196,
+    "unique_decoded_types": 1196
+   },
+   "scope": {
+    "all_tokens": 7699,
+    "all_types": 3012,
+    "faces": 93,
+    "lines": 1147
+   }
+  },
+  "herbal_agreed": {
+   "results": {
+    "exact_tokens": 109,
+    "exact_types": 10,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 1048,
+     "null95pct": [
+      -6.193135,
+      -5.052491
+     ],
+     "null_mean": -5.663299,
+     "observed": -5.68852,
+     "p_ge": 0.524
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 656,
+     "null95pct": [
+      0.001742,
+      0.081396
+     ],
+     "null_mean": 0.02463,
+     "observed": 0.027128,
+     "p_ge": 0.328
+    },
+    "tokens": 4018,
+    "type_recall": {
+     "at_least_count_incl_observed": 1064,
+     "null95pct": [
+      0.002722,
+      0.023593
+     ],
+     "null_mean": 0.009956,
+     "observed": 0.009074,
+     "p_ge": 0.532
+    },
+    "types": 1102,
+    "unique_decoded_types": 1102
+   },
+   "scope": {
+    "all_tokens": 6427,
+    "all_types": 1992,
+    "faces": 93,
+    "lines": 1147
+   }
+  },
+  "inv_test": {
+   "results": {
+    "exact_tokens": 1972,
+    "exact_types": 443,
+    "mean_log2_char": {
+     "at_least_count_incl_observed": 1,
+     "null95pct": [
+      -5.904418,
+      -4.420503
+     ],
+     "null_mean": -5.279158,
+     "observed": -2.923235,
+     "p_ge": 0.0005
+    },
+    "token_recall": {
+     "at_least_count_incl_observed": 1,
+     "null95pct": [
+      0.00345,
+      0.092775
+     ],
+     "null_mean": 0.032635,
+     "observed": 0.755845,
+     "p_ge": 0.0005
+    },
+    "tokens": 2609,
+    "type_recall": {
+     "at_least_count_incl_observed": 1,
+     "null95pct": [
+      0.00402,
+      0.028141
+     ],
+     "null_mean": 0.01319,
+     "observed": 0.445226,
+     "p_ge": 0.0005
+    },
+    "types": 995,
+    "unique_decoded_types": 995
+   },
+   "scope": {
+    "alphabet": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "g",
+     "h",
+     "i",
+     "j",
+     "k",
+     "l",
+     "m",
+     "n",
+     "o",
+     "p",
+     "r",
+     "s",
+     "t",
+     "u",
+     "v",
+     "w",
+     "y",
+     "z",
+     "ç",
+     "ʾ",
+     "ʿ",
+     "ˇ"
+    ],
+    "integer_rows": 10007,
+    "letters_only": 9471,
+    "unique_normalised": 4148
+   }
+  },
+  "test": {
+   "alphabet": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "y",
+    "z",
+    "ç",
+    "ʾ",
+    "ʿ",
+    "ˇ"
+   ],
+   "integer_rows": 10007,
+   "letters_only": 9471,
+   "unique_normalised": 4148
+  },
+  "train": {
+   "alphabet": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "y",
+    "z",
+    "ç",
+    "ʾ",
+    "ʿ",
+    "ˇ"
+   ],
+   "integer_rows": 13522,
+   "letters_only": 12800,
+   "unique_normalised": 5166
+  }
+ },
+ "seed": 33478
+}
