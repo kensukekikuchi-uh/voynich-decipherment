@@ -1,0 +1,574 @@
+{
+ "ZL": {
+  "visible": {
+   "lf_15": {
+    "n": 51,
+    "minimum": [
+     31,
+     11,
+     5
+    ],
+    "arbitrary": 16,
+    "exceptions": 3
+   },
+   "lf_19": {
+    "n": 108,
+    "minimum": [
+     65,
+     29,
+     15
+    ],
+    "arbitrary": 32,
+    "exceptions": 23
+   },
+   "lc_15": {
+    "n": 16,
+    "minimum": [
+     6,
+     1,
+     1
+    ],
+    "arbitrary": 6,
+    "exceptions": 0
+   },
+   "lc_19": {
+    "n": 14,
+    "minimum": [
+     7,
+     2,
+     1
+    ],
+    "arbitrary": 5,
+    "exceptions": 0
+   },
+   "lines": {
+    "n": 244,
+    "minimum": [
+     144,
+     48,
+     19
+    ],
+    "arbitrary": 66,
+    "exceptions": 78
+   },
+   "lines_second": {
+    "n": 244,
+    "minimum": [
+     155,
+     57,
+     21
+    ],
+    "arbitrary": 70,
+    "exceptions": 86
+   },
+   "lines_word2": {
+    "n": 257,
+    "minimum": [
+     180,
+     72,
+     37
+    ],
+    "arbitrary": 92,
+    "exceptions": 116
+   },
+   "combine_pt": {
+    "n": 244,
+    "minimum": [
+     86,
+     25,
+     7
+    ],
+    "arbitrary": 47,
+    "exceptions": 32
+   },
+   "combine_ptkf": {
+    "n": 244,
+    "minimum": [
+     46,
+     9,
+     2
+    ],
+    "arbitrary": 23,
+    "exceptions": 10
+   },
+   "skip_one": {
+    "n": 244,
+    "minimum": [
+     158,
+     60,
+     25
+    ],
+    "arbitrary": 77,
+    "exceptions": 90
+   }
+  },
+  "power": {
+   "lf": {
+    "K": 4000,
+    "seed": 81885,
+    "packet": 3998,
+    "orientation": 95,
+    "both": 95,
+    "informative": {
+     "1": 2,
+     "2": 363,
+     "3": 2388,
+     "4": 1152,
+     "5": 95
+    }
+   },
+   "lc": {
+    "K": 4000,
+    "seed": 81885,
+    "packet": 100,
+    "orientation": 0,
+    "both": 0,
+    "informative": {
+     "0": 256,
+     "1": 1468,
+     "2": 2276
+    }
+   },
+   "lines": {
+    "K": 4000,
+    "seed": 81885,
+    "packet": 435,
+    "orientation": 0,
+    "both": 0,
+    "informative": {
+     "0": 1816,
+     "1": 1439,
+     "2": 688,
+     "3": 57
+    }
+   }
+  }
+ },
+ "RF": {
+  "visible": {
+   "lf_15": {
+    "n": 47,
+    "minimum": [
+     26,
+     11,
+     4
+    ],
+    "arbitrary": 15,
+    "exceptions": 0
+   },
+   "lf_19": {
+    "n": 103,
+    "minimum": [
+     61,
+     24,
+     13
+    ],
+    "arbitrary": 31,
+    "exceptions": 19
+   },
+   "lc_15": {
+    "n": 13,
+    "minimum": [
+     3,
+     1,
+     1
+    ],
+    "arbitrary": 3,
+    "exceptions": 0
+   },
+   "lc_19": {
+    "n": 9,
+    "minimum": [
+     5,
+     2,
+     1
+    ],
+    "arbitrary": 5,
+    "exceptions": 0
+   },
+   "lines": {
+    "n": 248,
+    "minimum": [
+     137,
+     46,
+     19
+    ],
+    "arbitrary": 66,
+    "exceptions": 76
+   },
+   "lines_second": {
+    "n": 248,
+    "minimum": [
+     146,
+     52,
+     23
+    ],
+    "arbitrary": 68,
+    "exceptions": 86
+   },
+   "lines_word2": {
+    "n": 245,
+    "minimum": [
+     174,
+     70,
+     33
+    ],
+    "arbitrary": 92,
+    "exceptions": 115
+   },
+   "combine_pt": {
+    "n": 248,
+    "minimum": [
+     85,
+     24,
+     6
+    ],
+    "arbitrary": 46,
+    "exceptions": 31
+   },
+   "combine_ptkf": {
+    "n": 248,
+    "minimum": [
+     48,
+     9,
+     2
+    ],
+    "arbitrary": 24,
+    "exceptions": 11
+   },
+   "skip_one": {
+    "n": 248,
+    "minimum": [
+     151,
+     56,
+     25
+    ],
+    "arbitrary": 75,
+    "exceptions": 90
+   }
+  },
+  "power": {
+   "lf": {
+    "K": 4000,
+    "seed": 81885,
+    "packet": 4000,
+    "orientation": 101,
+    "both": 101,
+    "informative": {
+     "1": 2,
+     "2": 395,
+     "3": 2349,
+     "4": 1153,
+     "5": 101
+    }
+   },
+   "lc": {
+    "K": 4000,
+    "seed": 81885,
+    "packet": 0,
+    "orientation": 0,
+    "both": 0,
+    "informative": {
+     "0": 1588,
+     "1": 2271,
+     "2": 141
+    }
+   },
+   "lines": {
+    "K": 4000,
+    "seed": 81885,
+    "packet": 346,
+    "orientation": 0,
+    "both": 0,
+    "informative": {
+     "0": 1974,
+     "1": 1404,
+     "2": 567,
+     "3": 55
+    }
+   }
+  }
+ },
+ "IT": {
+  "visible": {
+   "lf_15": {
+    "n": 54,
+    "minimum": [
+     31,
+     12,
+     7
+    ],
+    "arbitrary": 19,
+    "exceptions": 3
+   },
+   "lf_19": {
+    "n": 115,
+    "minimum": [
+     72,
+     29,
+     15
+    ],
+    "arbitrary": 32,
+    "exceptions": 27
+   },
+   "lc_15": {
+    "n": 16,
+    "minimum": [
+     5,
+     1,
+     1
+    ],
+    "arbitrary": 5,
+    "exceptions": 0
+   },
+   "lc_19": {
+    "n": 12,
+    "minimum": [
+     6,
+     2,
+     1
+    ],
+    "arbitrary": 5,
+    "exceptions": 0
+   },
+   "lines": {
+    "n": 283,
+    "minimum": [
+     164,
+     56,
+     22
+    ],
+    "arbitrary": 69,
+    "exceptions": 91
+   },
+   "lines_second": {
+    "n": 283,
+    "minimum": [
+     178,
+     66,
+     25
+    ],
+    "arbitrary": 71,
+    "exceptions": 103
+   },
+   "lines_word2": {
+    "n": 285,
+    "minimum": [
+     209,
+     86,
+     45
+    ],
+    "arbitrary": 103,
+    "exceptions": 141
+   },
+   "combine_pt": {
+    "n": 283,
+    "minimum": [
+     102,
+     30,
+     8
+    ],
+    "arbitrary": 50,
+    "exceptions": 40
+   },
+   "combine_ptkf": {
+    "n": 283,
+    "minimum": [
+     57,
+     11,
+     2
+    ],
+    "arbitrary": 26,
+    "exceptions": 16
+   },
+   "skip_one": {
+    "n": 283,
+    "minimum": [
+     180,
+     67,
+     27
+    ],
+    "arbitrary": 76,
+    "exceptions": 107
+   }
+  },
+  "power": {}
+ },
+ "VT": {
+  "visible": {
+   "lf_15": {
+    "n": 54,
+    "minimum": [
+     31,
+     12,
+     7
+    ],
+    "arbitrary": 19,
+    "exceptions": 3
+   },
+   "lf_19": {
+    "n": 119,
+    "minimum": [
+     76,
+     31,
+     16
+    ],
+    "arbitrary": 33,
+    "exceptions": 28
+   },
+   "lc_15": {
+    "n": 16,
+    "minimum": [
+     5,
+     1,
+     1
+    ],
+    "arbitrary": 5,
+    "exceptions": 0
+   },
+   "lc_19": {
+    "n": 12,
+    "minimum": [
+     6,
+     2,
+     1
+    ],
+    "arbitrary": 5,
+    "exceptions": 0
+   },
+   "lines": {
+    "n": 283,
+    "minimum": [
+     164,
+     56,
+     22
+    ],
+    "arbitrary": 69,
+    "exceptions": 91
+   },
+   "lines_second": {
+    "n": 283,
+    "minimum": [
+     178,
+     66,
+     25
+    ],
+    "arbitrary": 71,
+    "exceptions": 103
+   },
+   "lines_word2": {
+    "n": 285,
+    "minimum": [
+     209,
+     86,
+     45
+    ],
+    "arbitrary": 103,
+    "exceptions": 141
+   },
+   "combine_pt": {
+    "n": 283,
+    "minimum": [
+     102,
+     30,
+     8
+    ],
+    "arbitrary": 50,
+    "exceptions": 40
+   },
+   "combine_ptkf": {
+    "n": 283,
+    "minimum": [
+     57,
+     11,
+     2
+    ],
+    "arbitrary": 26,
+    "exceptions": 16
+   },
+   "skip_one": {
+    "n": 283,
+    "minimum": [
+     180,
+     67,
+     27
+    ],
+    "arbitrary": 76,
+    "exceptions": 107
+   }
+  },
+  "power": {}
+ },
+ "joint": {
+  "lf_15": {
+   "n": 41,
+   "minimum": [
+    24,
+    10,
+    4
+   ],
+   "arbitrary": 14,
+   "exceptions": 0
+  },
+  "lf_19": {
+   "n": 86,
+   "minimum": [
+    51,
+    20,
+    11
+   ],
+   "arbitrary": 29,
+   "exceptions": 14
+  },
+  "lc_15": {
+   "n": 11,
+   "minimum": [
+    2,
+    1,
+    1
+   ],
+   "arbitrary": 2,
+   "exceptions": 0
+  },
+  "lc_19": {
+   "n": 7,
+   "minimum": [
+    4,
+    2,
+    1
+   ],
+   "arbitrary": 4,
+   "exceptions": 0
+  },
+  "lines": {
+   "n": 207,
+   "minimum": [
+    120,
+    40,
+    17
+   ],
+   "arbitrary": 60,
+   "exceptions": 64
+  },
+  "lines_second": {
+   "n": 209,
+   "minimum": [
+    126,
+    43,
+    18
+   ],
+   "arbitrary": 64,
+   "exceptions": 67
+  },
+  "lines_word2": {
+   "n": 202,
+   "minimum": [
+    136,
+    51,
+    25
+   ],
+   "arbitrary": 76,
+   "exceptions": 83
+  }
+ }
+}
