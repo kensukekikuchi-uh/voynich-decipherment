@@ -1,0 +1,741 @@
+{
+  "anchor_edits": {
+    "f100r.12": {
+      "IT": {
+        "literal": 5,
+        "source": 5,
+        "keep_codes": 5,
+        "attached": 5,
+        "no_picture_join": 5,
+        "brace_contents": 5
+      },
+      "ZL": {
+        "literal": 9,
+        "source": 0,
+        "keep_codes": 10,
+        "attached": 5,
+        "no_picture_join": 0,
+        "brace_contents": 5
+      },
+      "RF": {
+        "literal": 7,
+        "source": 1,
+        "keep_codes": 8,
+        "attached": 5,
+        "no_picture_join": 1,
+        "brace_contents": 6
+      },
+      "ER": {
+        "literal": 5,
+        "source": 5,
+        "keep_codes": 5,
+        "attached": 5,
+        "no_picture_join": 5,
+        "brace_contents": 5
+      }
+    },
+    "f26r.2": {
+      "IT": {
+        "literal": 6,
+        "source": 3,
+        "keep_codes": 6,
+        "attached": 6,
+        "no_picture_join": 6,
+        "brace_contents": 3
+      },
+      "ZL": {
+        "literal": 4,
+        "source": 0,
+        "keep_codes": 5,
+        "attached": 5,
+        "no_picture_join": 4,
+        "brace_contents": 0
+      },
+      "RF": {
+        "literal": 14,
+        "source": 10,
+        "keep_codes": 14,
+        "attached": 7,
+        "no_picture_join": 12,
+        "brace_contents": 10
+      },
+      "ER": {
+        "literal": 6,
+        "source": 4,
+        "keep_codes": 6,
+        "attached": 6,
+        "no_picture_join": 6,
+        "brace_contents": 4
+      }
+    }
+  },
+  "retrospective_differences": {
+    "f26r#3": {
+      "L": "f26r.3",
+      "edits": [
+        [
+          "replace",
+          [
+            "cthedy"
+          ],
+          [
+            "ctedy"
+          ]
+        ]
+      ]
+    },
+    "f26r#4": {
+      "L": "f26r.4",
+      "edits": [
+        [
+          "replace",
+          [
+            "qokedyytedy"
+          ],
+          [
+            "qokedy",
+            "ytedy"
+          ]
+        ]
+      ]
+    },
+    "f26r#5": {
+      "L": "f26r.5",
+      "edits": [
+        [
+          "replace",
+          [
+            "cthedyqokeedy"
+          ],
+          [
+            "ctedy",
+            "qokeedy"
+          ]
+        ]
+      ]
+    },
+    "f33r#4": {
+      "L": "f33r.4",
+      "edits": [
+        [
+          "replace",
+          [
+            "aiiin"
+          ],
+          [
+            "aiin"
+          ]
+        ]
+      ]
+    }
+  },
+  "pairs": {
+    "f1r#6": {
+      "source": "f1r.8",
+      "word": 5,
+      "output": [
+        "chocthy",
+        "subj:mixture"
+      ],
+      "sources": {
+        "IT": {
+          "first": "yshey",
+          "matching": [
+            5
+          ],
+          "para": false
+        },
+        "ZL": {
+          "first": "yshey",
+          "matching": [
+            5
+          ],
+          "para": false
+        },
+        "RF": {
+          "first": "yshey",
+          "matching": [
+            5
+          ],
+          "para": false
+        },
+        "ER": {
+          "first": "yshey",
+          "matching": [
+            5
+          ],
+          "para": false
+        }
+      }
+    },
+    "f10r#3": {
+      "source": "f10r.3",
+      "word": 5,
+      "output": [
+        "chocthy",
+        "action:mix"
+      ],
+      "sources": {
+        "IT": {
+          "first": "qotor",
+          "matching": [
+            4
+          ],
+          "para": false
+        },
+        "ZL": {
+          "first": "qotor",
+          "matching": [
+            5
+          ],
+          "para": false
+        },
+        "RF": {
+          "first": "qotor",
+          "matching": [
+            4
+          ],
+          "para": false
+        },
+        "ER": {
+          "first": "qotor",
+          "matching": [
+            4
+          ],
+          "para": false
+        }
+      }
+    },
+    "f13r#1": {
+      "source": "f13r.1",
+      "word": 1,
+      "output": [
+        "torshor",
+        "marker:BEGIN_STEP"
+      ],
+      "sources": {
+        "IT": {
+          "first": "torshor",
+          "matching": [
+            1
+          ],
+          "para": true
+        },
+        "ZL": {
+          "first": "torshor",
+          "matching": [
+            1
+          ],
+          "para": true
+        },
+        "RF": {
+          "first": "torshor",
+          "matching": [
+            1
+          ],
+          "para": false
+        },
+        "ER": {
+          "first": "torshor",
+          "matching": [
+            1
+          ],
+          "para": false
+        }
+      }
+    },
+    "f107r#4": {
+      "source": "f107r.8",
+      "word": 1,
+      "output": [
+        "torshor",
+        "marker:THEN"
+      ],
+      "sources": {
+        "IT": {
+          "first": "torshor",
+          "matching": [
+            1
+          ],
+          "para": true
+        },
+        "ZL": {
+          "first": "torshor",
+          "matching": [
+            1
+          ],
+          "para": true
+        },
+        "RF": {
+          "first": "tarshor",
+          "matching": [],
+          "para": false
+        },
+        "ER": {
+          "first": "tarshor",
+          "matching": [],
+          "para": false
+        }
+      }
+    }
+  },
+  "second_symbol": {
+    "source": {
+      "ballot": "??ooaaaaao?a",
+      "agreement": {
+        "abstain": 3,
+        "same": 6,
+        "different": 1
+      },
+      "targets": {
+        "f13r": "o",
+        "f107r": "a"
+      }
+    },
+    "structure": {
+      "ballot": "??ooaaaaao?a",
+      "agreement": {
+        "abstain": 3,
+        "same": 6,
+        "different": 1
+      },
+      "targets": {
+        "f13r": "o",
+        "f107r": "a"
+      }
+    }
+  },
+  "coding_scope": {
+    "uncolored_line": [
+      192
+    ],
+    "bad_quote": [
+      584
+    ],
+    "adjacent": [
+      [
+        202,
+        1
+      ],
+      [
+        378,
+        1
+      ],
+      [
+        383,
+        1
+      ],
+      [
+        410,
+        1
+      ],
+      [
+        415,
+        1
+      ],
+      [
+        460,
+        2
+      ],
+      [
+        470,
+        1
+      ],
+      [
+        475,
+        1
+      ],
+      [
+        497,
+        2
+      ],
+      [
+        502,
+        2
+      ],
+      [
+        512,
+        1
+      ],
+      [
+        517,
+        1
+      ],
+      [
+        522,
+        1
+      ],
+      [
+        547,
+        1
+      ],
+      [
+        557,
+        1
+      ],
+      [
+        584,
+        1
+      ],
+      [
+        589,
+        1
+      ],
+      [
+        594,
+        1
+      ],
+      [
+        604,
+        1
+      ],
+      [
+        636,
+        1
+      ],
+      [
+        646,
+        1
+      ],
+      [
+        651,
+        1
+      ],
+      [
+        683,
+        2
+      ],
+      [
+        688,
+        2
+      ],
+      [
+        693,
+        1
+      ]
+    ],
+    "role_results": {
+      "literal-all-strict": {
+        "rows": 73,
+        "aligned": {
+          "rows": 42,
+          "positions": 403,
+          "types": 291,
+          "singletons": 233,
+          "ambiguous": 15,
+          "minimum_changed_positions": 16,
+          "cross_leaf": {
+            "seen_elsewhere": 154,
+            "among_prior_outputs": 129,
+            "other_leaves_unique": 127,
+            "predict_correct": 102
+          }
+        },
+        "transfer": {
+          "lines": 31,
+          "input_groups": 362,
+          "constrained_groups": 143,
+          "known_exact_groups": 115,
+          "has_constraint": 31,
+          "has_known_exact": 29,
+          "not_enough_output": 1,
+          "pass_ignore_repeat": 21,
+          "pass_repetition": 20,
+          "pass_repetition_with_constraint": 20,
+          "pass_repetition_with_unique_constraint": 18
+        },
+        "joint": {
+          "attempted": 20,
+          "shared_types": 22,
+          "empty_intersections": [],
+          "consistent": true
+        },
+        "printed": {
+          "types": 38,
+          "values": 45,
+          "ambiguous": [
+            "aiin",
+            "chedy",
+            "dyd",
+            "kor",
+            "shey",
+            "sory"
+          ],
+          "aligned": {
+            "positions": 55,
+            "compatible": 45,
+            "singleton": 36,
+            "singleton_pass": 30
+          }
+        }
+      },
+      "literal-all-lower": {
+        "rows": 73,
+        "aligned": {
+          "rows": 42,
+          "positions": 403,
+          "types": 291,
+          "singletons": 233,
+          "ambiguous": 15,
+          "minimum_changed_positions": 16,
+          "cross_leaf": {
+            "seen_elsewhere": 154,
+            "among_prior_outputs": 129,
+            "other_leaves_unique": 127,
+            "predict_correct": 102
+          }
+        },
+        "transfer": {
+          "lines": 31,
+          "input_groups": 362,
+          "constrained_groups": 143,
+          "known_exact_groups": 115,
+          "has_constraint": 31,
+          "has_known_exact": 29,
+          "not_enough_output": 1,
+          "pass_ignore_repeat": 21,
+          "pass_repetition": 20,
+          "pass_repetition_with_constraint": 20,
+          "pass_repetition_with_unique_constraint": 18
+        },
+        "joint": {
+          "attempted": 20,
+          "shared_types": 22,
+          "empty_intersections": [],
+          "consistent": true
+        },
+        "printed": {
+          "types": 38,
+          "values": 44,
+          "ambiguous": [
+            "aiin",
+            "chedy",
+            "dyd",
+            "shey",
+            "sory"
+          ],
+          "aligned": {
+            "positions": 55,
+            "compatible": 45,
+            "singleton": 38,
+            "singleton_pass": 31
+          }
+        }
+      },
+      "literal-clean-strict": {
+        "rows": 71,
+        "aligned": {
+          "rows": 40,
+          "positions": 381,
+          "types": 274,
+          "singletons": 219,
+          "ambiguous": 11,
+          "minimum_changed_positions": 12,
+          "cross_leaf": {
+            "seen_elsewhere": 146,
+            "among_prior_outputs": 127,
+            "other_leaves_unique": 126,
+            "predict_correct": 107
+          }
+        },
+        "transfer": {
+          "lines": 31,
+          "input_groups": 362,
+          "constrained_groups": 143,
+          "known_exact_groups": 120,
+          "has_constraint": 31,
+          "has_known_exact": 29,
+          "not_enough_output": 1,
+          "pass_ignore_repeat": 21,
+          "pass_repetition": 20,
+          "pass_repetition_with_constraint": 20,
+          "pass_repetition_with_unique_constraint": 18
+        },
+        "joint": {
+          "attempted": 20,
+          "shared_types": 22,
+          "empty_intersections": [],
+          "consistent": true
+        },
+        "printed": {
+          "types": 38,
+          "values": 45,
+          "ambiguous": [
+            "aiin",
+            "chedy",
+            "dyd",
+            "kor",
+            "shey",
+            "sory"
+          ],
+          "aligned": {
+            "positions": 52,
+            "compatible": 44,
+            "singleton": 34,
+            "singleton_pass": 29
+          }
+        }
+      },
+      "literal-clean-lower": {
+        "rows": 71,
+        "aligned": {
+          "rows": 40,
+          "positions": 381,
+          "types": 274,
+          "singletons": 219,
+          "ambiguous": 11,
+          "minimum_changed_positions": 12,
+          "cross_leaf": {
+            "seen_elsewhere": 146,
+            "among_prior_outputs": 127,
+            "other_leaves_unique": 126,
+            "predict_correct": 107
+          }
+        },
+        "transfer": {
+          "lines": 31,
+          "input_groups": 362,
+          "constrained_groups": 143,
+          "known_exact_groups": 120,
+          "has_constraint": 31,
+          "has_known_exact": 29,
+          "not_enough_output": 1,
+          "pass_ignore_repeat": 21,
+          "pass_repetition": 20,
+          "pass_repetition_with_constraint": 20,
+          "pass_repetition_with_unique_constraint": 18
+        },
+        "joint": {
+          "attempted": 20,
+          "shared_types": 22,
+          "empty_intersections": [],
+          "consistent": true
+        },
+        "printed": {
+          "types": 38,
+          "values": 44,
+          "ambiguous": [
+            "aiin",
+            "chedy",
+            "dyd",
+            "shey",
+            "sory"
+          ],
+          "aligned": {
+            "positions": 52,
+            "compatible": 44,
+            "singleton": 35,
+            "singleton_pass": 30
+          }
+        }
+      },
+      "adjacent-clean-strict": {
+        "rows": 71,
+        "aligned": {
+          "rows": 57,
+          "positions": 591,
+          "types": 383,
+          "singletons": 296,
+          "ambiguous": 13,
+          "minimum_changed_positions": 14,
+          "cross_leaf": {
+            "seen_elsewhere": 269,
+            "among_prior_outputs": 248,
+            "other_leaves_unique": 256,
+            "predict_correct": 235
+          }
+        },
+        "transfer": {
+          "lines": 14,
+          "input_groups": 152,
+          "constrained_groups": 63,
+          "known_exact_groups": 58,
+          "has_constraint": 14,
+          "has_known_exact": 14,
+          "not_enough_output": 4,
+          "pass_ignore_repeat": 7,
+          "pass_repetition": 7,
+          "pass_repetition_with_constraint": 7,
+          "pass_repetition_with_unique_constraint": 7
+        },
+        "joint": {
+          "attempted": 7,
+          "shared_types": 0,
+          "empty_intersections": [],
+          "consistent": true
+        },
+        "printed": {
+          "types": 38,
+          "values": 45,
+          "ambiguous": [
+            "aiin",
+            "chedy",
+            "dyd",
+            "kor",
+            "shey",
+            "sory"
+          ],
+          "aligned": {
+            "positions": 83,
+            "compatible": 70,
+            "singleton": 54,
+            "singleton_pass": 47
+          }
+        }
+      },
+      "adjacent-clean-lower": {
+        "rows": 71,
+        "aligned": {
+          "rows": 57,
+          "positions": 591,
+          "types": 383,
+          "singletons": 296,
+          "ambiguous": 13,
+          "minimum_changed_positions": 14,
+          "cross_leaf": {
+            "seen_elsewhere": 269,
+            "among_prior_outputs": 248,
+            "other_leaves_unique": 256,
+            "predict_correct": 235
+          }
+        },
+        "transfer": {
+          "lines": 14,
+          "input_groups": 152,
+          "constrained_groups": 63,
+          "known_exact_groups": 58,
+          "has_constraint": 14,
+          "has_known_exact": 14,
+          "not_enough_output": 4,
+          "pass_ignore_repeat": 7,
+          "pass_repetition": 7,
+          "pass_repetition_with_constraint": 7,
+          "pass_repetition_with_unique_constraint": 7
+        },
+        "joint": {
+          "attempted": 7,
+          "shared_types": 0,
+          "empty_intersections": [],
+          "consistent": true
+        },
+        "printed": {
+          "types": 38,
+          "values": 44,
+          "ambiguous": [
+            "aiin",
+            "chedy",
+            "dyd",
+            "shey",
+            "sory"
+          ],
+          "aligned": {
+            "positions": 83,
+            "compatible": 70,
+            "singleton": 55,
+            "singleton_pass": 48
+          }
+        }
+      }
+    }
+  }
+}

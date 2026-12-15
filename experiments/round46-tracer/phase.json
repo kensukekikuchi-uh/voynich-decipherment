@@ -1,0 +1,284 @@
+{
+  "rotations": {
+    "near_edges": {
+      "expected": 11.95413013,
+      "obs": 14,
+      "p_ge": 0.13944862737,
+      "numerator": "1846989344375",
+      "denominator": "13244944602120"
+    },
+    "near_all": {
+      "expected": 38.89755455,
+      "obs": 36,
+      "p_ge": 0.87676451444,
+      "numerator": "11612697422852",
+      "denominator": "13244944602120"
+    },
+    "same_edges": {
+      "expected": 4.32661896,
+      "obs": 3,
+      "p_ge": 0.84131182004,
+      "numerator": "11143128449544",
+      "denominator": "13244944602120"
+    },
+    "same_first": {
+      "expected": 3.46465569,
+      "obs": 1,
+      "p_ge": 0.98075639383,
+      "numerator": "12990064104456",
+      "denominator": "13244944602120"
+    },
+    "same_tags": {
+      "expected": 31.13284436,
+      "obs": 80,
+      "p_ge": 4.611570817e-10,
+      "numerator": "6108",
+      "denominator": "13244944602120"
+    },
+    "near_tags": {
+      "expected": 84.20244411,
+      "obs": 101,
+      "p_ge": 5.5320578682e-08,
+      "numerator": "732718",
+      "denominator": "13244944602120"
+    }
+  },
+  "unmatched_upper": {
+    "near_edges": {
+      "upper": 14,
+      "faces": {
+        "f105r": {
+          "k": 1,
+          "original": 1,
+          "upper": 1,
+          "example": [
+            "f105r.1"
+          ]
+        },
+        "f105v": {
+          "k": 0,
+          "original": 3,
+          "upper": 3,
+          "example": []
+        },
+        "f106r": {
+          "k": 0,
+          "original": 0,
+          "upper": 0,
+          "example": []
+        },
+        "f106v": {
+          "k": 0,
+          "original": 2,
+          "upper": 2,
+          "example": []
+        },
+        "f113r": {
+          "k": 1,
+          "original": 2,
+          "upper": 2,
+          "example": [
+            "f113r.2"
+          ]
+        },
+        "f113v": {
+          "k": 0,
+          "original": 4,
+          "upper": 4,
+          "example": []
+        },
+        "f114r": {
+          "k": 1,
+          "original": 1,
+          "upper": 1,
+          "example": [
+            "f114r.1"
+          ]
+        },
+        "f114v": {
+          "k": 0,
+          "original": 1,
+          "upper": 1,
+          "example": []
+        }
+      }
+    },
+    "near_all": {
+      "upper": 38,
+      "faces": {
+        "f105r": {
+          "k": 1,
+          "original": 6,
+          "upper": 7,
+          "example": [
+            "f105r.35"
+          ]
+        },
+        "f105v": {
+          "k": 0,
+          "original": 8,
+          "upper": 8,
+          "example": []
+        },
+        "f106r": {
+          "k": 0,
+          "original": 2,
+          "upper": 2,
+          "example": []
+        },
+        "f106v": {
+          "k": 0,
+          "original": 2,
+          "upper": 2,
+          "example": []
+        },
+        "f113r": {
+          "k": 1,
+          "original": 4,
+          "upper": 4,
+          "example": [
+            "f113r.2"
+          ]
+        },
+        "f113v": {
+          "k": 0,
+          "original": 4,
+          "upper": 4,
+          "example": []
+        },
+        "f114r": {
+          "k": 1,
+          "original": 7,
+          "upper": 8,
+          "example": [
+            "f114r.5"
+          ]
+        },
+        "f114v": {
+          "k": 0,
+          "original": 3,
+          "upper": 3,
+          "example": []
+        }
+      }
+    },
+    "same_edges": {
+      "upper": 5,
+      "faces": {
+        "f105r": {
+          "k": 1,
+          "original": 1,
+          "upper": 1,
+          "example": [
+            "f105r.1"
+          ]
+        },
+        "f105v": {
+          "k": 0,
+          "original": 1,
+          "upper": 1,
+          "example": []
+        },
+        "f106r": {
+          "k": 0,
+          "original": 0,
+          "upper": 0,
+          "example": []
+        },
+        "f106v": {
+          "k": 0,
+          "original": 0,
+          "upper": 0,
+          "example": []
+        },
+        "f113r": {
+          "k": 1,
+          "original": 0,
+          "upper": 1,
+          "example": [
+            "f113r.11"
+          ]
+        },
+        "f113v": {
+          "k": 0,
+          "original": 0,
+          "upper": 0,
+          "example": []
+        },
+        "f114r": {
+          "k": 1,
+          "original": 0,
+          "upper": 1,
+          "example": [
+            "f114r.33"
+          ]
+        },
+        "f114v": {
+          "k": 0,
+          "original": 1,
+          "upper": 1,
+          "example": []
+        }
+      }
+    },
+    "same_first": {
+      "upper": 3,
+      "faces": {
+        "f105r": {
+          "k": 1,
+          "original": 1,
+          "upper": 1,
+          "example": [
+            "f105r.1"
+          ]
+        },
+        "f105v": {
+          "k": 0,
+          "original": 0,
+          "upper": 0,
+          "example": []
+        },
+        "f106r": {
+          "k": 0,
+          "original": 0,
+          "upper": 0,
+          "example": []
+        },
+        "f106v": {
+          "k": 0,
+          "original": 0,
+          "upper": 0,
+          "example": []
+        },
+        "f113r": {
+          "k": 1,
+          "original": 0,
+          "upper": 1,
+          "example": [
+            "f113r.11"
+          ]
+        },
+        "f113v": {
+          "k": 0,
+          "original": 0,
+          "upper": 0,
+          "example": []
+        },
+        "f114r": {
+          "k": 1,
+          "original": 0,
+          "upper": 1,
+          "example": [
+            "f114r.33"
+          ]
+        },
+        "f114v": {
+          "k": 0,
+          "original": 0,
+          "upper": 0,
+          "example": []
+        }
+      }
+    }
+  }
+}
