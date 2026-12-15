@@ -1,0 +1,4762 @@
+{
+  "physical": {
+    "M": {
+      "all_cells": 55,
+      "by_sheet": {
+        "M/1": 3.96655254,
+        "M/4": 2.44988617,
+        "M/5": 0.72744252
+      },
+      "conditional_bits_model": 21.29103607,
+      "conditional_bits_uniform": 28.4349173,
+      "gain": 7.14388123,
+      "gain_per_eligible": 0.06322019,
+      "informative_cells": 11,
+      "informative_n": 46,
+      "n": 113,
+      "nonconstant_cells": 13,
+      "nonconstant_n": 50,
+      "null95": [
+        -14.2249403,
+        2.37492765
+      ],
+      "ones": 56,
+      "p": 0.00025,
+      "raw_context_gain_bpt": 0.13848756,
+      "raw_cost_per_marker": [
+        1.05191385,
+        0.91342629,
+        0.83330694,
+        0.88623515
+      ],
+      "raw_gain_bpt": 0.08011935,
+      "under_null_exact": -5.27631393,
+      "under_null_mc": -5.44560195
+    },
+    "T": {
+      "all_cells": 123,
+      "by_sheet": {
+        "T/2": 7.31533929,
+        "T/4": 6.63654817,
+        "T/6": 2.44208231
+      },
+      "conditional_bits_model": 97.57527507,
+      "conditional_bits_uniform": 113.96924484,
+      "gain": 16.39396977,
+      "gain_per_eligible": 0.05059867,
+      "informative_cells": 33,
+      "informative_n": 177,
+      "n": 324,
+      "nonconstant_cells": 37,
+      "nonconstant_n": 191,
+      "null95": [
+        -24.29389848,
+        0.32155288
+      ],
+      "ones": 141,
+      "p": 0.00025,
+      "raw_context_gain_bpt": 0.10348858,
+      "raw_cost_per_marker": [
+        1.00328045,
+        0.89979187,
+        0.83560347,
+        0.83877206
+      ],
+      "raw_gain_bpt": 0.0641884,
+      "under_null_exact": -12.03085376,
+      "under_null_mc": -11.96675658
+    }
+  },
+  "replant": {
+    "1": {
+      "runs": [
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 0.12244795,
+              "M/2": -0.76088242,
+              "M/3": -1.11126114,
+              "M/4": -2.38235663,
+              "M/5": -2.63256609
+            },
+            "conditional_bits_model": 390.42448365,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -6.76461833,
+            "gain_per_eligible": -0.00307203,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -14.60340911,
+              2.44838736
+            ],
+            "ones": 1195,
+            "p": 0.586,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92103114
+            ],
+            "raw_gain_bpt": -0.04744436,
+            "under_null_exact": -6.034241,
+            "under_null_mc": -5.95873193
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -0.34198225,
+              "T/2": -1.57655003,
+              "T/3": -5.86695853,
+              "T/4": -2.8007571,
+              "T/5": 1.37297065,
+              "T/6": -2.51369785
+            },
+            "conditional_bits_model": 758.18817613,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -11.72697511,
+            "gain_per_eligible": -0.003439,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -19.50830162,
+              0.6419483
+            ],
+            "ones": 1564,
+            "p": 0.642,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86023474
+            ],
+            "raw_gain_bpt": -0.01337277,
+            "under_null_exact": -9.48001258,
+            "under_null_mc": -9.61827815
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -1.71780039,
+              "M/2": -3.64174762,
+              "M/3": 0.47729143,
+              "M/4": -1.23153133,
+              "M/5": -1.63378412
+            },
+            "conditional_bits_model": 391.40743735,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -7.74757203,
+            "gain_per_eligible": -0.00351843,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.74030467,
+              2.30566367
+            ],
+            "ones": 1195,
+            "p": 0.686,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91842204
+            ],
+            "raw_gain_bpt": -0.04483526,
+            "under_null_exact": -5.9589763,
+            "under_null_mc": -5.76927416
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -1.1885793,
+              "T/2": -2.13041963,
+              "T/3": -1.9859678,
+              "T/4": -7.17882117,
+              "T/5": 0.1033808,
+              "T/6": -1.16506337
+            },
+            "conditional_bits_model": 760.00667148,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -13.54547046,
+            "gain_per_eligible": -0.00397228,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -18.2888289,
+              1.40452062
+            ],
+            "ones": 1564,
+            "p": 0.819,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85850461
+            ],
+            "raw_gain_bpt": -0.01164264,
+            "under_null_exact": -8.56517151,
+            "under_null_mc": -8.64741812
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.42014068,
+              "M/2": -0.50821266,
+              "M/3": 0.47892551,
+              "M/4": -1.16911564,
+              "M/5": -2.79736003
+            },
+            "conditional_bits_model": 388.07576882,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -4.4159035,
+            "gain_per_eligible": -0.00200541,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.4779533,
+              1.70564871
+            ],
+            "ones": 1195,
+            "p": 0.381,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92097707
+            ],
+            "raw_gain_bpt": -0.04739028,
+            "under_null_exact": -5.86261412,
+            "under_null_mc": -5.71745872
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 0.66995172,
+              "T/2": 0.38205772,
+              "T/3": 1.07990608,
+              "T/4": -0.21856324,
+              "T/5": 1.85302061,
+              "T/6": -0.14730326
+            },
+            "conditional_bits_model": 742.84213138,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": 3.61906964,
+            "gain_per_eligible": 0.00106131,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -18.46967874,
+              1.85141092
+            ],
+            "ones": 1564,
+            "p": 0.01,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85431457
+            ],
+            "raw_gain_bpt": -0.00745259,
+            "under_null_exact": -8.84757758,
+            "under_null_mc": -8.61920512
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.54443036,
+              "M/2": -0.60139209,
+              "M/3": 0.25580498,
+              "M/4": 2.6086316,
+              "M/5": -2.68130225
+            },
+            "conditional_bits_model": 384.62255345,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -0.96268813,
+            "gain_per_eligible": -0.00043719,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.48070152,
+              1.76672265
+            ],
+            "ones": 1195,
+            "p": 0.108,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92115663
+            ],
+            "raw_gain_bpt": -0.04756985,
+            "under_null_exact": -5.9174405,
+            "under_null_mc": -5.78633289
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -3.04032651,
+              "T/2": -3.00746006,
+              "T/3": 0.24099757,
+              "T/4": -6.92598191,
+              "T/5": -3.20396825,
+              "T/6": -2.2282065
+            },
+            "conditional_bits_model": 764.62614667,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -18.16494565,
+            "gain_per_eligible": -0.00532696,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -20.27396568,
+              -0.24468613
+            ],
+            "ones": 1564,
+            "p": 0.935,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86258604
+            ],
+            "raw_gain_bpt": -0.01572406,
+            "under_null_exact": -10.25685647,
+            "under_null_mc": -10.21249982
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -2.61028127,
+              "M/2": -1.14474213,
+              "M/3": -0.09539304,
+              "M/4": -2.41104448,
+              "M/5": -0.98297103
+            },
+            "conditional_bits_model": 390.90429728,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -7.24443196,
+            "gain_per_eligible": -0.00328993,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.81041935,
+              3.35537095
+            ],
+            "ones": 1195,
+            "p": 0.665,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92327912
+            ],
+            "raw_gain_bpt": -0.04969234,
+            "under_null_exact": -5.62351925,
+            "under_null_mc": -5.49234792
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -1.64471743,
+              "T/2": -0.85218628,
+              "T/3": 0.26158014,
+              "T/4": -1.33007528,
+              "T/5": -5.36231127,
+              "T/6": -4.51583046
+            },
+            "conditional_bits_model": 759.9047416,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -13.44354058,
+            "gain_per_eligible": -0.00394239,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -19.12158062,
+              1.77200224
+            ],
+            "ones": 1564,
+            "p": 0.81,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.8593661
+            ],
+            "raw_gain_bpt": -0.01250412,
+            "under_null_exact": -8.84443182,
+            "under_null_mc": -8.69037011
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -1.64743862,
+              "M/2": 0.28454824,
+              "M/3": -0.32173342,
+              "M/4": -0.40454391,
+              "M/5": -3.58233823
+            },
+            "conditional_bits_model": 389.33137126,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -5.67150594,
+            "gain_per_eligible": -0.00257562,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.91044568,
+              2.14999857
+            ],
+            "ones": 1195,
+            "p": 0.529,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.9166483
+            ],
+            "raw_gain_bpt": -0.04306151,
+            "under_null_exact": -5.43802338,
+            "under_null_mc": -5.34689012
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -0.61735386,
+              "T/2": -3.20943341,
+              "T/3": -1.47780621,
+              "T/4": -3.30503198,
+              "T/5": -3.6217838,
+              "T/6": -1.10719909
+            },
+            "conditional_bits_model": 759.79980937,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -13.33860836,
+            "gain_per_eligible": -0.00391162,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.01613844,
+              1.63174104
+            ],
+            "ones": 1564,
+            "p": 0.887,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85715911
+            ],
+            "raw_gain_bpt": -0.01029714,
+            "under_null_exact": -7.980087,
+            "under_null_mc": -7.73461707
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 1.96057365,
+              "M/2": -0.90672186,
+              "M/3": 0.44960824,
+              "M/4": 1.10513313,
+              "M/5": -1.74773517
+            },
+            "conditional_bits_model": 382.79900733,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 0.86085799,
+            "gain_per_eligible": 0.00039094,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -15.02348528,
+              1.68309839
+            ],
+            "ones": 1195,
+            "p": 0.046,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91814712
+            ],
+            "raw_gain_bpt": -0.04456034,
+            "under_null_exact": -6.35131904,
+            "under_null_mc": -6.32805248
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 2.26484367,
+              "T/2": -1.68009798,
+              "T/3": -2.82411434,
+              "T/4": -2.01930555,
+              "T/5": -4.92400896,
+              "T/6": 0.13843198
+            },
+            "conditional_bits_model": 755.5054522,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -9.04425118,
+            "gain_per_eligible": -0.00265227,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -20.05646294,
+              1.63916241
+            ],
+            "ones": 1564,
+            "p": 0.452,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85882528
+            ],
+            "raw_gain_bpt": -0.0119633,
+            "under_null_exact": -9.21804522,
+            "under_null_mc": -9.48443948
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 2.12276726,
+              "M/2": -0.25280563,
+              "M/3": -0.30213384,
+              "M/4": -0.33250589,
+              "M/5": 2.00301678
+            },
+            "conditional_bits_model": 380.42152663,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 3.23833869,
+            "gain_per_eligible": 0.00147064,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.91868507,
+              2.56439854
+            ],
+            "ones": 1195,
+            "p": 0.017,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.9185183
+            ],
+            "raw_gain_bpt": -0.04493152,
+            "under_null_exact": -5.65256502,
+            "under_null_mc": -5.49245607
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -3.9054333,
+              "T/2": -0.26336477,
+              "T/3": -4.06811345,
+              "T/4": 1.65870578,
+              "T/5": -3.33415124,
+              "T/6": 0.57166926
+            },
+            "conditional_bits_model": 755.80188874,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -9.34068772,
+            "gain_per_eligible": -0.0027392,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -19.73368178,
+              1.03445699
+            ],
+            "ones": 1564,
+            "p": 0.483,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85704381
+            ],
+            "raw_gain_bpt": -0.01018183,
+            "under_null_exact": -9.17214865,
+            "under_null_mc": -9.38153549
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 0.04107524,
+              "M/2": -2.97554304,
+              "M/3": -0.1780177,
+              "M/4": -0.22442468,
+              "M/5": -0.33223946
+            },
+            "conditional_bits_model": 387.32901495,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -3.66914963,
+            "gain_per_eligible": -0.00166628,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.15050886,
+              1.82957423
+            ],
+            "ones": 1195,
+            "p": 0.31,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91800885
+            ],
+            "raw_gain_bpt": -0.04442206,
+            "under_null_exact": -5.60629183,
+            "under_null_mc": -5.61668944
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -1.04921564,
+              "T/2": -0.69481896,
+              "T/3": -2.52189742,
+              "T/4": -2.31819495,
+              "T/5": 0.23782466,
+              "T/6": -1.33489339
+            },
+            "conditional_bits_model": 754.14239672,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -7.6811957,
+            "gain_per_eligible": -0.00225255,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -20.50300466,
+              0.93109149
+            ],
+            "ones": 1564,
+            "p": 0.383,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85792292
+            ],
+            "raw_gain_bpt": -0.01106094,
+            "under_null_exact": -9.24335567,
+            "under_null_mc": -9.38323362
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -1.47843397,
+              "M/2": 0.21195897,
+              "M/3": -0.40239795,
+              "M/4": -1.52443811,
+              "M/5": -0.3212964
+            },
+            "conditional_bits_model": 387.17447278,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -3.51460746,
+            "gain_per_eligible": -0.0015961,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.26899616,
+              2.33373387
+            ],
+            "ones": 1195,
+            "p": 0.362,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91269231
+            ],
+            "raw_gain_bpt": -0.03910553,
+            "under_null_exact": -5.17508782,
+            "under_null_mc": -4.9512636
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -3.89481694,
+              "T/2": -2.15128796,
+              "T/3": -5.00978493,
+              "T/4": -2.5821279,
+              "T/5": 0.7688119,
+              "T/6": 0.56327637
+            },
+            "conditional_bits_model": 758.7671305,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -12.30592948,
+            "gain_per_eligible": -0.00360878,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -16.25254635,
+              1.08584975
+            ],
+            "ones": 1564,
+            "p": 0.872,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85687931
+            ],
+            "raw_gain_bpt": -0.01001733,
+            "under_null_exact": -7.33247819,
+            "under_null_mc": -7.22215685
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.20560954,
+              "M/2": -5.87310857,
+              "M/3": -0.9422385,
+              "M/4": -3.49556976,
+              "M/5": -1.24579331
+            },
+            "conditional_bits_model": 395.422185,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -11.76231968,
+            "gain_per_eligible": -0.00534165,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.87058091,
+              2.19925608
+            ],
+            "ones": 1195,
+            "p": 0.919,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.9258096
+            ],
+            "raw_gain_bpt": -0.05222281,
+            "under_null_exact": -5.91396072,
+            "under_null_mc": -5.95430471
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -0.13244332,
+              "T/2": -3.11650891,
+              "T/3": -2.56954388,
+              "T/4": 1.44752302,
+              "T/5": 2.8580429,
+              "T/6": -2.04364877
+            },
+            "conditional_bits_model": 750.01777997,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -3.55657895,
+            "gain_per_eligible": -0.00104299,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -19.48079205,
+              0.82690217
+            ],
+            "ones": 1564,
+            "p": 0.137,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85738621
+            ],
+            "raw_gain_bpt": -0.01052424,
+            "under_null_exact": -9.10521869,
+            "under_null_mc": -9.36462283
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.33072739,
+              "M/2": -0.7523583,
+              "M/3": 1.15590788,
+              "M/4": -0.37802321,
+              "M/5": -1.83617273
+            },
+            "conditional_bits_model": 385.80123907,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -2.14137375,
+            "gain_per_eligible": -0.00097247,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.78901333,
+              2.30005341
+            ],
+            "ones": 1195,
+            "p": 0.212,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91981484
+            ],
+            "raw_gain_bpt": -0.04622805,
+            "under_null_exact": -5.26122464,
+            "under_null_mc": -5.27890487
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 0.25019592,
+              "T/2": -0.27716949,
+              "T/3": -2.08641506,
+              "T/4": 0.33926229,
+              "T/5": 1.76264843,
+              "T/6": -1.18615712
+            },
+            "conditional_bits_model": 747.65883604,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -1.19763502,
+            "gain_per_eligible": -0.00035121,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -19.79635891,
+              1.53503151
+            ],
+            "ones": 1564,
+            "p": 0.064,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85537777
+            ],
+            "raw_gain_bpt": -0.00851579,
+            "under_null_exact": -9.34766057,
+            "under_null_mc": -9.32046823
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.03076024,
+              "M/2": -0.92559475,
+              "M/3": 0.82677889,
+              "M/4": -1.33497519,
+              "M/5": 2.21976175
+            },
+            "conditional_bits_model": 382.90465486,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 0.75521046,
+            "gain_per_eligible": 0.00034297,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.12368131,
+              2.74781029
+            ],
+            "ones": 1195,
+            "p": 0.061,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91844411
+            ],
+            "raw_gain_bpt": -0.04485732,
+            "under_null_exact": -5.37437239,
+            "under_null_mc": -5.20694432
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 1.31036012,
+              "T/2": -2.56153055,
+              "T/3": -3.40069603,
+              "T/4": 0.28692185,
+              "T/5": 3.41845904,
+              "T/6": -1.31928304
+            },
+            "conditional_bits_model": 748.72696962,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -2.2657686,
+            "gain_per_eligible": -0.00066445,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.96320304,
+              1.17671965
+            ],
+            "ones": 1564,
+            "p": 0.104,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85682699
+            ],
+            "raw_gain_bpt": -0.00996501,
+            "under_null_exact": -8.11913152,
+            "under_null_mc": -8.08016763
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -1.66960548,
+              "M/2": -0.31163595,
+              "M/3": -0.35276347,
+              "M/4": 1.77263913,
+              "M/5": -1.54084843
+            },
+            "conditional_bits_model": 385.76207952,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -2.1022142,
+            "gain_per_eligible": -0.00095468,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.40631541,
+              2.24526777
+            ],
+            "ones": 1195,
+            "p": 0.196,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91500649
+            ],
+            "raw_gain_bpt": -0.04141971,
+            "under_null_exact": -5.84457033,
+            "under_null_mc": -5.69838919
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 0.29984594,
+              "T/2": -1.38369222,
+              "T/3": 2.27916604,
+              "T/4": -0.65950346,
+              "T/5": -5.94083403,
+              "T/6": 1.96169192
+            },
+            "conditional_bits_model": 749.90452681,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -3.44332579,
+            "gain_per_eligible": -0.00100977,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.70273193,
+              0.57175607
+            ],
+            "ones": 1564,
+            "p": 0.144,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85593529
+            ],
+            "raw_gain_bpt": -0.00907331,
+            "under_null_exact": -8.26020632,
+            "under_null_mc": -8.54579871
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.03863236,
+              "M/2": -1.57539731,
+              "M/3": -0.41218819,
+              "M/4": -0.75485062,
+              "M/5": -3.05157073
+            },
+            "conditional_bits_model": 389.49250453,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -5.83263921,
+            "gain_per_eligible": -0.00264879,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -14.78357481,
+              1.91885538
+            ],
+            "ones": 1195,
+            "p": 0.473,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92221986
+            ],
+            "raw_gain_bpt": -0.04863308,
+            "under_null_exact": -6.13005815,
+            "under_null_mc": -6.11188382
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -2.86016621,
+              "T/2": -3.23791144,
+              "T/3": 0.27844312,
+              "T/4": -3.8151495,
+              "T/5": -0.2321168,
+              "T/6": 1.23951778
+            },
+            "conditional_bits_model": 755.08858407,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -8.62738305,
+            "gain_per_eligible": -0.00253002,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -20.14699845,
+              1.04986047
+            ],
+            "ones": 1564,
+            "p": 0.415,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85885638
+            ],
+            "raw_gain_bpt": -0.0119944,
+            "under_null_exact": -9.73622095,
+            "under_null_mc": -9.54718368
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.32975005,
+              "M/2": 1.48413522,
+              "M/3": -0.01573448,
+              "M/4": -0.32365347,
+              "M/5": -0.69386158
+            },
+            "conditional_bits_model": 383.53872968,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 0.12113564,
+            "gain_per_eligible": 5.501e-05,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.18792991,
+              2.39941274
+            ],
+            "ones": 1195,
+            "p": 0.096,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91361697
+            ],
+            "raw_gain_bpt": -0.04003019,
+            "under_null_exact": -5.18825467,
+            "under_null_mc": -5.05655012
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 1.30065482,
+              "T/2": -0.87360158,
+              "T/3": -2.44837053,
+              "T/4": 0.3490284,
+              "T/5": -2.21462952,
+              "T/6": -0.44486291
+            },
+            "conditional_bits_model": 750.79298234,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -4.33178132,
+            "gain_per_eligible": -0.00127032,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.8473304,
+              0.65795857
+            ],
+            "ones": 1564,
+            "p": 0.212,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85395487
+            ],
+            "raw_gain_bpt": -0.00709289,
+            "under_null_exact": -7.98644492,
+            "under_null_mc": -8.29583289
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.53344628,
+              "M/2": 0.14120293,
+              "M/3": 1.01723911,
+              "M/4": 2.38790991,
+              "M/5": -1.99797965
+            },
+            "conditional_bits_model": 382.64493931,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 1.01492601,
+            "gain_per_eligible": 0.00046091,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -14.5498234,
+              2.01137611
+            ],
+            "ones": 1195,
+            "p": 0.042,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92014325
+            ],
+            "raw_gain_bpt": -0.04655647,
+            "under_null_exact": -5.92573859,
+            "under_null_mc": -6.29706472
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -3.64656958,
+              "T/2": -1.35713176,
+              "T/3": -6.56136539,
+              "T/4": -1.23517206,
+              "T/5": 0.78194566,
+              "T/6": 0.48188139
+            },
+            "conditional_bits_model": 757.99761275,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -11.53641173,
+            "gain_per_eligible": -0.00338311,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -23.20851802,
+              0.03399782
+            ],
+            "ones": 1564,
+            "p": 0.47,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85970368
+            ],
+            "raw_gain_bpt": -0.01284171,
+            "under_null_exact": -11.88763431,
+            "under_null_mc": -11.8970457
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 0.04044552,
+              "M/2": -2.06837701,
+              "M/3": -0.13718156,
+              "M/4": -1.79567618,
+              "M/5": 0.5104247
+            },
+            "conditional_bits_model": 387.11022985,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -3.45036453,
+            "gain_per_eligible": -0.00156692,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.34685966,
+              2.15710917
+            ],
+            "ones": 1195,
+            "p": 0.289,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91578089
+            ],
+            "raw_gain_bpt": -0.0421941,
+            "under_null_exact": -5.30997027,
+            "under_null_mc": -5.37091896
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 0.78844839,
+              "T/2": -1.95867836,
+              "T/3": -2.95823023,
+              "T/4": -2.90032444,
+              "T/5": 2.00646647,
+              "T/6": -0.08726919
+            },
+            "conditional_bits_model": 751.57078838,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -5.10958736,
+            "gain_per_eligible": -0.00149841,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.19240975,
+              1.56847081
+            ],
+            "ones": 1564,
+            "p": 0.273,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85612523
+            ],
+            "raw_gain_bpt": -0.00926325,
+            "under_null_exact": -8.05277717,
+            "under_null_mc": -7.97847947
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.55933658,
+              "M/2": 2.53528354,
+              "M/3": 0.68875928,
+              "M/4": -0.97674756,
+              "M/5": -0.61044453
+            },
+            "conditional_bits_model": 382.58235118,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 1.07751414,
+            "gain_per_eligible": 0.00048933,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.99265257,
+              2.17198381
+            ],
+            "ones": 1195,
+            "p": 0.048,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92030766
+            ],
+            "raw_gain_bpt": -0.04672087,
+            "under_null_exact": -6.00797116,
+            "under_null_mc": -6.09214355
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -0.55761224,
+              "T/2": -1.32395704,
+              "T/3": -1.0161136,
+              "T/4": -5.32388116,
+              "T/5": -5.87975318,
+              "T/6": -2.40586405
+            },
+            "conditional_bits_model": 762.96838229,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -16.50718127,
+            "gain_per_eligible": -0.00484082,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -18.96081355,
+              0.91782797
+            ],
+            "ones": 1564,
+            "p": 0.928,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86278574
+            ],
+            "raw_gain_bpt": -0.01592376,
+            "under_null_exact": -9.04702814,
+            "under_null_mc": -8.91279807
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.56307391,
+              "M/2": -3.39926451,
+              "M/3": -0.05734632,
+              "M/4": -3.79607105,
+              "M/5": 1.60275368
+            },
+            "conditional_bits_model": 389.87286743,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -6.21300211,
+            "gain_per_eligible": -0.00282153,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -14.15552248,
+              2.55980209
+            ],
+            "ones": 1195,
+            "p": 0.535,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92587066
+            ],
+            "raw_gain_bpt": -0.05228387,
+            "under_null_exact": -5.76578893,
+            "under_null_mc": -5.85563166
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -0.42937063,
+              "T/2": 0.85349402,
+              "T/3": -2.59876584,
+              "T/4": -2.54316846,
+              "T/5": -6.30854608,
+              "T/6": -2.03805049
+            },
+            "conditional_bits_model": 759.5256085,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -13.06440748,
+            "gain_per_eligible": -0.0038312,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -21.58136649,
+              0.9131506
+            ],
+            "ones": 1564,
+            "p": 0.676,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86048657
+            ],
+            "raw_gain_bpt": -0.01362459,
+            "under_null_exact": -10.76106221,
+            "under_null_mc": -10.55658985
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 0.07242458,
+              "M/2": -0.28010554,
+              "M/3": -0.58781483,
+              "M/4": 1.85631215,
+              "M/5": -1.68422493
+            },
+            "conditional_bits_model": 384.2832739,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -0.62340858,
+            "gain_per_eligible": -0.00028311,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.00787477,
+              2.80378827
+            ],
+            "ones": 1195,
+            "p": 0.145,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92060347
+            ],
+            "raw_gain_bpt": -0.04701668,
+            "under_null_exact": -5.30350067,
+            "under_null_mc": -5.20330219
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -0.26000516,
+              "T/2": -1.15367341,
+              "T/3": -2.53245304,
+              "T/4": -0.0926437,
+              "T/5": -1.9249061,
+              "T/6": 0.45205925
+            },
+            "conditional_bits_model": 751.97282318,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -5.51162216,
+            "gain_per_eligible": -0.00161631,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -19.04812998,
+              1.63088952
+            ],
+            "ones": 1564,
+            "p": 0.259,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85665726
+            ],
+            "raw_gain_bpt": -0.00979528,
+            "under_null_exact": -8.9316727,
+            "under_null_mc": -8.77856111
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.05087112,
+              "M/2": -1.57396512,
+              "M/3": -0.82512094,
+              "M/4": -3.13397088,
+              "M/5": -5.6147651
+            },
+            "conditional_bits_model": 394.85855848,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -11.19869316,
+            "gain_per_eligible": -0.00508569,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -15.45621665,
+              1.98042012
+            ],
+            "ones": 1195,
+            "p": 0.864,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92554631
+            ],
+            "raw_gain_bpt": -0.05195953,
+            "under_null_exact": -6.49575351,
+            "under_null_mc": -6.39581142
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -0.48006402,
+              "T/2": 1.53831925,
+              "T/3": -5.36220151,
+              "T/4": -4.72372326,
+              "T/5": -2.26067376,
+              "T/6": -0.28809564
+            },
+            "conditional_bits_model": 758.03763995,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -11.57643893,
+            "gain_per_eligible": -0.00339485,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -22.94133888,
+              -0.1543119
+            ],
+            "ones": 1564,
+            "p": 0.525,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86060137
+            ],
+            "raw_gain_bpt": -0.01373939,
+            "under_null_exact": -11.85790379,
+            "under_null_mc": -11.43285128
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.8840898,
+              "M/2": -0.56257577,
+              "M/3": 0.76019514,
+              "M/4": -1.177605,
+              "M/5": 2.29556175
+            },
+            "conditional_bits_model": 383.22837901,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 0.43148631,
+            "gain_per_eligible": 0.00019595,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.33696602,
+              2.19557131
+            ],
+            "ones": 1195,
+            "p": 0.076,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91567211
+            ],
+            "raw_gain_bpt": -0.04208533,
+            "under_null_exact": -5.49482572,
+            "under_null_mc": -5.62535184
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -0.39642938,
+              "T/2": 0.21733171,
+              "T/3": -0.31312684,
+              "T/4": 4.16963222,
+              "T/5": -4.41947672,
+              "T/6": -2.01297589
+            },
+            "conditional_bits_model": 749.21624592,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -2.7550449,
+            "gain_per_eligible": -0.00080793,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -19.47199378,
+              1.02898189
+            ],
+            "ones": 1564,
+            "p": 0.114,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85561526
+            ],
+            "raw_gain_bpt": -0.00875329,
+            "under_null_exact": -9.14862738,
+            "under_null_mc": -9.3762972
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -1.72370191,
+              "M/2": -3.40287798,
+              "M/3": -0.52328187,
+              "M/4": 0.05635189,
+              "M/5": -6.12549754
+            },
+            "conditional_bits_model": 395.37887273,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -11.71900741,
+            "gain_per_eligible": -0.00532198,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -14.16294902,
+              1.78020062
+            ],
+            "ones": 1195,
+            "p": 0.902,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92430189
+            ],
+            "raw_gain_bpt": -0.05071511,
+            "under_null_exact": -6.2051679,
+            "under_null_mc": -6.23567378
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -2.63681684,
+              "T/2": -4.36369641,
+              "T/3": -2.19672647,
+              "T/4": 1.22582803,
+              "T/5": -3.22741308,
+              "T/6": -2.88825725
+            },
+            "conditional_bits_model": 760.54828303,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -14.08708201,
+            "gain_per_eligible": -0.00413111,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -20.46649473,
+              0.90203231
+            ],
+            "ones": 1564,
+            "p": 0.73,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85868754
+            ],
+            "raw_gain_bpt": -0.01182556,
+            "under_null_exact": -10.08964291,
+            "under_null_mc": -10.26019591
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.52104795,
+              "M/2": -2.78221699,
+              "M/3": -0.50273008,
+              "M/4": -4.1788166,
+              "M/5": -2.65031051
+            },
+            "conditional_bits_model": 394.29498745,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -10.63512213,
+            "gain_per_eligible": -0.00482976,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.50095122,
+              2.19095927
+            ],
+            "ones": 1195,
+            "p": 0.891,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92757642
+            ],
+            "raw_gain_bpt": -0.05398964,
+            "under_null_exact": -5.82632317,
+            "under_null_mc": -5.50765937
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -3.16488552,
+              "T/2": -2.85742087,
+              "T/3": -5.65427687,
+              "T/4": -1.31232564,
+              "T/5": -2.68159552,
+              "T/6": -1.33832973
+            },
+            "conditional_bits_model": 763.47003518,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -17.00883416,
+            "gain_per_eligible": -0.00498793,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -20.64482793,
+              0.85794475
+            ],
+            "ones": 1564,
+            "p": 0.893,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86250271
+            ],
+            "raw_gain_bpt": -0.01564073,
+            "under_null_exact": -10.1769923,
+            "under_null_mc": -9.95604976
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -2.16557821,
+              "M/2": -3.42892485,
+              "M/3": -0.02947774,
+              "M/4": -1.55172602,
+              "M/5": -0.89670955
+            },
+            "conditional_bits_model": 391.7322817,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -8.07241638,
+            "gain_per_eligible": -0.00366595,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.12452929,
+              2.42622858
+            ],
+            "ones": 1195,
+            "p": 0.732,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91880527
+            ],
+            "raw_gain_bpt": -0.04521848,
+            "under_null_exact": -5.7145794,
+            "under_null_mc": -5.5136953
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -4.78097919,
+              "T/2": -2.80825537,
+              "T/3": -2.64249461,
+              "T/4": -1.80615633,
+              "T/5": -1.51971603,
+              "T/6": -0.11820759
+            },
+            "conditional_bits_model": 760.13701014,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -13.67580912,
+            "gain_per_eligible": -0.0040105,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -18.00779877,
+              1.22906437
+            ],
+            "ones": 1564,
+            "p": 0.843,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85788198
+            ],
+            "raw_gain_bpt": -0.01102,
+            "under_null_exact": -8.58423731,
+            "under_null_mc": -8.52700911
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -2.58655977,
+              "M/2": -1.30000847,
+              "M/3": 1.2830744,
+              "M/4": -3.35321496,
+              "M/5": 0.24890814
+            },
+            "conditional_bits_model": 389.36766597,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -5.70780065,
+            "gain_per_eligible": -0.0025921,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -15.3044201,
+              1.4799878
+            ],
+            "ones": 1195,
+            "p": 0.384,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92280708
+            ],
+            "raw_gain_bpt": -0.0492203,
+            "under_null_exact": -6.88588212,
+            "under_null_mc": -6.83820646
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 0.66219049,
+              "T/2": 0.32704903,
+              "T/3": -0.46808298,
+              "T/4": -2.72370055,
+              "T/5": -3.00970329,
+              "T/6": -0.17104542
+            },
+            "conditional_bits_model": 751.84449373,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -5.38329272,
+            "gain_per_eligible": -0.00157868,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -23.33843905,
+              -0.06407977
+            ],
+            "ones": 1564,
+            "p": 0.135,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86032014
+            ],
+            "raw_gain_bpt": -0.01345816,
+            "under_null_exact": -12.02647161,
+            "under_null_mc": -12.11474718
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 3.04535742,
+              "M/2": 0.0841001,
+              "M/3": 0.28647758,
+              "M/4": 0.22346723,
+              "M/5": -4.36052093
+            },
+            "conditional_bits_model": 384.38098391,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -0.72111859,
+            "gain_per_eligible": -0.00032748,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.580239,
+              2.565343
+            ],
+            "ones": 1195,
+            "p": 0.126,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91552817
+            ],
+            "raw_gain_bpt": -0.04194138,
+            "under_null_exact": -5.67345349,
+            "under_null_mc": -5.557022
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -0.33089782,
+              "T/2": -2.59432835,
+              "T/3": 1.2477581,
+              "T/4": -3.99394516,
+              "T/5": -0.11151078,
+              "T/6": -0.65218499
+            },
+            "conditional_bits_model": 752.89631002,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -6.435109,
+            "gain_per_eligible": -0.00188713,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.67423858,
+              1.54228725
+            ],
+            "ones": 1564,
+            "p": 0.343,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85580898
+            ],
+            "raw_gain_bpt": -0.008947,
+            "under_null_exact": -8.37083593,
+            "under_null_mc": -8.40233311
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -1.40471418,
+              "M/2": -2.85939369,
+              "M/3": -0.36379694,
+              "M/4": -3.84768148,
+              "M/5": -1.65110428
+            },
+            "conditional_bits_model": 393.78655589,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -10.12669057,
+            "gain_per_eligible": -0.00459886,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -14.16520944,
+              1.99035874
+            ],
+            "ones": 1195,
+            "p": 0.844,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92635715
+            ],
+            "raw_gain_bpt": -0.05277037,
+            "under_null_exact": -5.84595549,
+            "under_null_mc": -5.88652024
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -1.92814188,
+              "T/2": 1.2743002,
+              "T/3": -4.07724102,
+              "T/4": -0.90481277,
+              "T/5": 2.9407235,
+              "T/6": -2.82659732
+            },
+            "conditional_bits_model": 751.98297031,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -5.52176929,
+            "gain_per_eligible": -0.00161929,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -19.11278636,
+              1.4924965
+            ],
+            "ones": 1564,
+            "p": 0.255,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86004627
+            ],
+            "raw_gain_bpt": -0.0131843,
+            "under_null_exact": -8.84147865,
+            "under_null_mc": -8.79327151
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.20727142,
+              "M/2": -1.83919744,
+              "M/3": 0.36669909,
+              "M/4": -0.11516261,
+              "M/5": -4.61964605
+            },
+            "conditional_bits_model": 390.07444375,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -6.41457843,
+            "gain_per_eligible": -0.00291307,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -14.8309514,
+              2.08534852
+            ],
+            "ones": 1195,
+            "p": 0.502,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92414613
+            ],
+            "raw_gain_bpt": -0.05055935,
+            "under_null_exact": -6.27173024,
+            "under_null_mc": -6.4045963
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -2.54397233,
+              "T/2": -1.33435215,
+              "T/3": -4.06206817,
+              "T/4": -6.28979217,
+              "T/5": -0.43308144,
+              "T/6": -0.16912777
+            },
+            "conditional_bits_model": 761.29359505,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -14.83239403,
+            "gain_per_eligible": -0.00434968,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -20.94949817,
+              0.71181194
+            ],
+            "ones": 1564,
+            "p": 0.808,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86069749
+            ],
+            "raw_gain_bpt": -0.01383551,
+            "under_null_exact": -9.81811775,
+            "under_null_mc": -9.81551003
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 2.96010131,
+              "M/2": 0.37773042,
+              "M/3": -0.17981639,
+              "M/4": -3.01791807,
+              "M/5": -7.44541397
+            },
+            "conditional_bits_model": 390.96518203,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -7.30531671,
+            "gain_per_eligible": -0.00331758,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.84387988,
+              2.22907668
+            ],
+            "ones": 1195,
+            "p": 0.612,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92251094
+            ],
+            "raw_gain_bpt": -0.04892416,
+            "under_null_exact": -6.12535872,
+            "under_null_mc": -6.09855964
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -4.85339222,
+              "T/2": -1.85966556,
+              "T/3": -5.87931493,
+              "T/4": -1.09679619,
+              "T/5": -4.02259241,
+              "T/6": 0.48156824
+            },
+            "conditional_bits_model": 763.69139409,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -17.23019307,
+            "gain_per_eligible": -0.00505284,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -20.77485788,
+              1.53973582
+            ],
+            "ones": 1564,
+            "p": 0.904,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86085344
+            ],
+            "raw_gain_bpt": -0.01399147,
+            "under_null_exact": -10.33351818,
+            "under_null_mc": -10.04110907
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 0.00137675,
+              "M/2": -2.19554133,
+              "M/3": 0.31602174,
+              "M/4": -2.12911438,
+              "M/5": -3.3369438
+            },
+            "conditional_bits_model": 391.00406635,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -7.34420103,
+            "gain_per_eligible": -0.00333524,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.03186217,
+              2.36768846
+            ],
+            "ones": 1195,
+            "p": 0.674,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91434624
+            ],
+            "raw_gain_bpt": -0.04075946,
+            "under_null_exact": -5.56049001,
+            "under_null_mc": -5.62512855
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -1.71497382,
+              "T/2": -0.96879237,
+              "T/3": -1.29369496,
+              "T/4": -1.64990574,
+              "T/5": 0.70494742,
+              "T/6": -0.28645087
+            },
+            "conditional_bits_model": 751.67007136,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -5.20887035,
+            "gain_per_eligible": -0.00152753,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -19.04140873,
+              0.44503481
+            ],
+            "ones": 1564,
+            "p": 0.214,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.8557955
+            ],
+            "raw_gain_bpt": -0.00893352,
+            "under_null_exact": -9.56576716,
+            "under_null_mc": -9.50831759
+          }
+        }
+      ],
+      "summary": {
+        "M": 0,
+        "T": 0,
+        "both": 0
+      }
+    },
+    "4": {
+      "runs": [
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 0.25371721,
+              "M/2": -2.86117641,
+              "M/3": -1.08906191,
+              "M/4": -2.51527002,
+              "M/5": -2.69340601
+            },
+            "conditional_bits_model": 392.56506245,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -8.90519713,
+            "gain_per_eligible": -0.00404414,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.11383401,
+              2.41901673
+            ],
+            "ones": 1195,
+            "p": 0.837,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91310388
+            ],
+            "raw_gain_bpt": -0.0395171,
+            "under_null_exact": -5.11442476,
+            "under_null_mc": -5.08791966
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 0.81716308,
+              "T/2": -2.8574432,
+              "T/3": -5.89115958,
+              "T/4": -3.92397532,
+              "T/5": -0.82535344,
+              "T/6": 0.11060085
+            },
+            "conditional_bits_model": 759.03136861,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -12.57016759,
+            "gain_per_eligible": -0.00368627,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -14.89152027,
+              1.57512901
+            ],
+            "ones": 1564,
+            "p": 0.904,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85803682
+            ],
+            "raw_gain_bpt": -0.01117484,
+            "under_null_exact": -6.64808625,
+            "under_null_mc": -6.71330423
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.08754694,
+              "M/2": -3.19904709,
+              "M/3": 0.92876205,
+              "M/4": -1.0704212,
+              "M/5": -0.41246065
+            },
+            "conditional_bits_model": 387.50057916,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -3.84071384,
+            "gain_per_eligible": -0.00174419,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.00551039,
+              2.12341144
+            ],
+            "ones": 1195,
+            "p": 0.355,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.90603745
+            ],
+            "raw_gain_bpt": -0.03245067,
+            "under_null_exact": -5.3448226,
+            "under_null_mc": -5.23884094
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 2.01837263,
+              "T/2": -3.60371299,
+              "T/3": -1.9271939,
+              "T/4": -3.03398049,
+              "T/5": -0.52685638,
+              "T/6": 1.82564302
+            },
+            "conditional_bits_model": 751.70892914,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -5.24772812,
+            "gain_per_eligible": -0.00153892,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -16.09748255,
+              1.34228531
+            ],
+            "ones": 1564,
+            "p": 0.324,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85345917
+            ],
+            "raw_gain_bpt": -0.0065972,
+            "under_null_exact": -7.27878333,
+            "under_null_mc": -7.36751157
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 0.57535856,
+              "M/2": 0.28617356,
+              "M/3": 1.33416008,
+              "M/4": -0.73713823,
+              "M/5": -3.51414838
+            },
+            "conditional_bits_model": 385.71545972,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -2.0555944,
+            "gain_per_eligible": -0.00093351,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.15064746,
+              2.08732946
+            ],
+            "ones": 1195,
+            "p": 0.218,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.90906198
+            ],
+            "raw_gain_bpt": -0.0354752,
+            "under_null_exact": -5.15554612,
+            "under_null_mc": -5.04315892
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 3.08626513,
+              "T/2": 0.39541157,
+              "T/3": -6.70405201,
+              "T/4": -2.36911926,
+              "T/5": -0.97978835,
+              "T/6": 0.9223362
+            },
+            "conditional_bits_model": 752.11014774,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -5.64894672,
+            "gain_per_eligible": -0.00165658,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -15.59664492,
+              2.35426977
+            ],
+            "ones": 1564,
+            "p": 0.403,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85517004
+            ],
+            "raw_gain_bpt": -0.00830806,
+            "under_null_exact": -6.67030804,
+            "under_null_mc": -6.62560222
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -3.4866962,
+              "M/2": 0.05282028,
+              "M/3": 0.0900432,
+              "M/4": -0.21045538,
+              "M/5": -1.57467558
+            },
+            "conditional_bits_model": 388.788829,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -5.12896368,
+            "gain_per_eligible": -0.00232923,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -11.54082759,
+              2.14610279
+            ],
+            "ones": 1195,
+            "p": 0.56,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.9119881
+            ],
+            "raw_gain_bpt": -0.03840132,
+            "under_null_exact": -4.78529152,
+            "under_null_mc": -4.70104579
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 0.66020836,
+              "T/2": -2.7416707,
+              "T/3": -7.89290612,
+              "T/4": -4.8234251,
+              "T/5": -4.21330221,
+              "T/6": -3.34338009
+            },
+            "conditional_bits_model": 768.81567687,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -22.35447585,
+            "gain_per_eligible": -0.00655556,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -18.0390021,
+              0.93560782
+            ],
+            "ones": 1564,
+            "p": 0.998,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.8604818
+            ],
+            "raw_gain_bpt": -0.01361982,
+            "under_null_exact": -8.05261706,
+            "under_null_mc": -7.9872679
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -1.2895374,
+              "M/2": -0.86010473,
+              "M/3": -0.89294168,
+              "M/4": -2.04450739,
+              "M/5": -0.99180893
+            },
+            "conditional_bits_model": 389.73876545,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -6.07890013,
+            "gain_per_eligible": -0.00276063,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.90320101,
+              2.97969919
+            ],
+            "ones": 1195,
+            "p": 0.561,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91473055
+            ],
+            "raw_gain_bpt": -0.04114377,
+            "under_null_exact": -5.5926614,
+            "under_null_mc": -5.4787424
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -1.47801454,
+              "T/2": -3.12122435,
+              "T/3": -1.00324137,
+              "T/4": -4.30137553,
+              "T/5": -1.30288322,
+              "T/6": -0.8700329
+            },
+            "conditional_bits_model": 758.53797292,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -12.07677191,
+            "gain_per_eligible": -0.00354158,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.48991655,
+              1.67821602
+            ],
+            "ones": 1564,
+            "p": 0.829,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85836242
+            ],
+            "raw_gain_bpt": -0.01150044,
+            "under_null_exact": -7.70196143,
+            "under_null_mc": -7.55832871
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -2.6435555,
+              "M/2": -0.08161334,
+              "M/3": -0.01107576,
+              "M/4": -0.4776311,
+              "M/5": -3.09887934
+            },
+            "conditional_bits_model": 389.97262036,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -6.31275504,
+            "gain_per_eligible": -0.00286683,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.86874297,
+              2.58360452
+            ],
+            "ones": 1195,
+            "p": 0.595,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.90954785
+            ],
+            "raw_gain_bpt": -0.03596107,
+            "under_null_exact": -5.30205311,
+            "under_null_mc": -5.32030122
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -1.88513632,
+              "T/2": -4.17603765,
+              "T/3": -3.90820805,
+              "T/4": -5.28494322,
+              "T/5": -4.09674364,
+              "T/6": -1.43516558
+            },
+            "conditional_bits_model": 767.24743547,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -20.78623445,
+            "gain_per_eligible": -0.00609567,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -16.35013274,
+              2.04658956
+            ],
+            "ones": 1564,
+            "p": 0.997,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85952699
+            ],
+            "raw_gain_bpt": -0.01266502,
+            "under_null_exact": -7.44434672,
+            "under_null_mc": -7.16569397
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 2.70225234,
+              "M/2": 1.17843593,
+              "M/3": 1.64114838,
+              "M/4": 1.14868609,
+              "M/5": -4.04313642
+            },
+            "conditional_bits_model": 381.032479,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 2.62738632,
+            "gain_per_eligible": 0.00119318,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.35180834,
+              2.47137188
+            ],
+            "ones": 1195,
+            "p": 0.02,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.90919766
+            ],
+            "raw_gain_bpt": -0.03561087,
+            "under_null_exact": -5.6857177,
+            "under_null_mc": -5.61751658
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 0.59023986,
+              "T/2": -1.64543305,
+              "T/3": -6.79797516,
+              "T/4": 1.01480223,
+              "T/5": -3.31253121,
+              "T/6": 2.06317539
+            },
+            "conditional_bits_model": 754.54892295,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -8.08772193,
+            "gain_per_eligible": -0.00237177,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -16.52451505,
+              1.4805642
+            ],
+            "ones": 1564,
+            "p": 0.535,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85696199
+            ],
+            "raw_gain_bpt": -0.01010001,
+            "under_null_exact": -7.23593848,
+            "under_null_mc": -7.59393396
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 1.22296753,
+              "M/2": 1.15251779,
+              "M/3": -0.11055659,
+              "M/4": -2.5277094,
+              "M/5": -4.66297242
+            },
+            "conditional_bits_model": 388.58561841,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -4.92575309,
+            "gain_per_eligible": -0.00223695,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.69421025,
+              2.42208628
+            ],
+            "ones": 1195,
+            "p": 0.418,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91207356
+            ],
+            "raw_gain_bpt": -0.03848677,
+            "under_null_exact": -5.80498839,
+            "under_null_mc": -5.74084885
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 0.80687971,
+              "T/2": -2.25578202,
+              "T/3": -6.73184075,
+              "T/4": -2.55660841,
+              "T/5": -2.45177374,
+              "T/6": -1.07461298
+            },
+            "conditional_bits_model": 760.72493922,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -14.2637382,
+            "gain_per_eligible": -0.00418291,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.20663114,
+              1.3940788
+            ],
+            "ones": 1564,
+            "p": 0.89,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85923744
+            ],
+            "raw_gain_bpt": -0.01237547,
+            "under_null_exact": -7.83353916,
+            "under_null_mc": -8.00871681
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 1.1252427,
+              "M/2": -1.6026533,
+              "M/3": -0.12055221,
+              "M/4": 1.23647269,
+              "M/5": 0.74647204
+            },
+            "conditional_bits_model": 382.2748834,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 1.38498192,
+            "gain_per_eligible": 0.00062897,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.94147851,
+              2.03114415
+            ],
+            "ones": 1195,
+            "p": 0.037,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.90672739
+            ],
+            "raw_gain_bpt": -0.0331406,
+            "under_null_exact": -5.51941154,
+            "under_null_mc": -5.51299012
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -0.13744493,
+              "T/2": -2.53814433,
+              "T/3": -8.27102341,
+              "T/4": -5.7953842,
+              "T/5": 0.1079034,
+              "T/6": -1.77854022
+            },
+            "conditional_bits_model": 764.87383472,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -18.4126337,
+            "gain_per_eligible": -0.0053996,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -16.35404145,
+              1.85633139
+            ],
+            "ones": 1564,
+            "p": 0.992,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85976569
+            ],
+            "raw_gain_bpt": -0.01290371,
+            "under_null_exact": -6.7164126,
+            "under_null_mc": -6.78920461
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.21319155,
+              "M/2": 2.54674904,
+              "M/3": 0.07927013,
+              "M/4": -0.67229206,
+              "M/5": -1.9644428
+            },
+            "conditional_bits_model": 383.88377256,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -0.22390724,
+            "gain_per_eligible": -0.00010168,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.893377,
+              2.62438315
+            ],
+            "ones": 1195,
+            "p": 0.108,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.9047804
+            ],
+            "raw_gain_bpt": -0.03119361,
+            "under_null_exact": -5.7093992,
+            "under_null_mc": -5.63033719
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -0.44773427,
+              "T/2": -1.80235874,
+              "T/3": -6.87654535,
+              "T/4": -3.57916137,
+              "T/5": -2.12943248,
+              "T/6": 1.99211011
+            },
+            "conditional_bits_model": 759.30432312,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -12.8431221,
+            "gain_per_eligible": -0.00376631,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -16.79846886,
+              0.94849149
+            ],
+            "ones": 1564,
+            "p": 0.864,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.8578982
+            ],
+            "raw_gain_bpt": -0.01103623,
+            "under_null_exact": -7.82865956,
+            "under_null_mc": -7.74007522
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 0.74711709,
+              "M/2": -4.78837066,
+              "M/3": 1.39724282,
+              "M/4": 0.96631661,
+              "M/5": -4.28027003
+            },
+            "conditional_bits_model": 389.61782949,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -5.95796417,
+            "gain_per_eligible": -0.00270571,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.65105045,
+              2.53995835
+            ],
+            "ones": 1195,
+            "p": 0.54,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91413202
+            ],
+            "raw_gain_bpt": -0.04054524,
+            "under_null_exact": -5.37679593,
+            "under_null_mc": -5.43801857
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 1.78745737,
+              "T/2": -2.976217,
+              "T/3": -4.28956207,
+              "T/4": -8.59825064,
+              "T/5": 1.27289317,
+              "T/6": 1.01030458
+            },
+            "conditional_bits_model": 758.25457561,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -11.79337459,
+            "gain_per_eligible": -0.00345847,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.25145006,
+              1.68912095
+            ],
+            "ones": 1564,
+            "p": 0.805,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85832694
+            ],
+            "raw_gain_bpt": -0.01146496,
+            "under_null_exact": -7.53721998,
+            "under_null_mc": -7.656049
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 1.76094159,
+              "M/2": -2.65189212,
+              "M/3": 0.78683851,
+              "M/4": 1.46981413,
+              "M/5": -0.13476061
+            },
+            "conditional_bits_model": 382.42892382,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 1.2309415,
+            "gain_per_eligible": 0.00055901,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.39563731,
+              2.74265664
+            ],
+            "ones": 1195,
+            "p": 0.059,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.90786535
+            ],
+            "raw_gain_bpt": -0.03427856,
+            "under_null_exact": -4.89722952,
+            "under_null_mc": -4.98215536
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 3.04279757,
+              "T/2": 0.10537309,
+              "T/3": -5.28910972,
+              "T/4": -2.26527757,
+              "T/5": -3.77983761,
+              "T/6": 0.50692876
+            },
+            "conditional_bits_model": 754.1403265,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -7.67912548,
+            "gain_per_eligible": -0.00225194,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -14.6044603,
+              2.79973785
+            ],
+            "ones": 1564,
+            "p": 0.631,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.8555642
+            ],
+            "raw_gain_bpt": -0.00870222,
+            "under_null_exact": -6.02005849,
+            "under_null_mc": -6.12254937
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 1.69047913,
+              "M/2": -1.56844481,
+              "M/3": 0.25065729,
+              "M/4": -0.42591686,
+              "M/5": -1.48633892
+            },
+            "conditional_bits_model": 385.19942949,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -1.53956417,
+            "gain_per_eligible": -0.00069917,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.22598897,
+              2.67956024
+            ],
+            "ones": 1195,
+            "p": 0.173,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91117579
+            ],
+            "raw_gain_bpt": -0.037589,
+            "under_null_exact": -4.98036786,
+            "under_null_mc": -4.86382728
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -0.04094466,
+              "T/2": -0.82016971,
+              "T/3": -3.24485027,
+              "T/4": -2.15912585,
+              "T/5": -0.12605657,
+              "T/6": 0.11924099
+            },
+            "conditional_bits_model": 752.73310709,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -6.27190607,
+            "gain_per_eligible": -0.00183927,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -14.38969831,
+              2.35077365
+            ],
+            "ones": 1564,
+            "p": 0.531,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85741139
+            ],
+            "raw_gain_bpt": -0.01054941,
+            "under_null_exact": -6.15224912,
+            "under_null_mc": -6.1289241
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 0.17939082,
+              "M/2": -2.78146806,
+              "M/3": -0.35415148,
+              "M/4": 3.22428179,
+              "M/5": -1.54983854
+            },
+            "conditional_bits_model": 384.9416508,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -1.28178548,
+            "gain_per_eligible": -0.0005821,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.46853366,
+              2.78094679
+            ],
+            "ones": 1195,
+            "p": 0.181,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.90743829
+            ],
+            "raw_gain_bpt": -0.03385151,
+            "under_null_exact": -5.02710272,
+            "under_null_mc": -4.79703342
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 4.33680682,
+              "T/2": -1.83198595,
+              "T/3": -2.81618259,
+              "T/4": -5.32850978,
+              "T/5": -5.85225879,
+              "T/6": 1.90411347
+            },
+            "conditional_bits_model": 756.04921784,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -9.58801682,
+            "gain_per_eligible": -0.00281174,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -14.77107554,
+              1.11028696
+            ],
+            "ones": 1564,
+            "p": 0.769,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85631585
+            ],
+            "raw_gain_bpt": -0.00945387,
+            "under_null_exact": -6.20649616,
+            "under_null_mc": -6.4686395
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 0.34532159,
+              "M/2": -1.30700765,
+              "M/3": 0.26520557,
+              "M/4": -2.12230999,
+              "M/5": -7.52509853
+            },
+            "conditional_bits_model": 394.00375433,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -10.34388901,
+            "gain_per_eligible": -0.0046975,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.56388723,
+              2.52608153
+            ],
+            "ones": 1195,
+            "p": 0.93,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91792777
+            ],
+            "raw_gain_bpt": -0.04434098,
+            "under_null_exact": -4.89732632,
+            "under_null_mc": -4.82325055
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 0.34046372,
+              "T/2": -4.36323147,
+              "T/3": -8.4306188,
+              "T/4": -5.59738495,
+              "T/5": -2.49132608,
+              "T/6": 0.758543
+            },
+            "conditional_bits_model": 766.2447556,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -19.78355458,
+            "gain_per_eligible": -0.00580163,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -15.54851611,
+              2.38352147
+            ],
+            "ones": 1564,
+            "p": 0.995,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85990484
+            ],
+            "raw_gain_bpt": -0.01304287,
+            "under_null_exact": -6.66288628,
+            "under_null_mc": -6.50301866
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.2863489,
+              "M/2": 2.77259267,
+              "M/3": 0.58853496,
+              "M/4": 0.72670645,
+              "M/5": 1.02247495
+            },
+            "conditional_bits_model": 378.83590519,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 4.82396013,
+            "gain_per_eligible": 0.00219072,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.23297039,
+              2.94654421
+            ],
+            "ones": 1195,
+            "p": 0.007,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.90591428
+            ],
+            "raw_gain_bpt": -0.0323275,
+            "under_null_exact": -5.22192771,
+            "under_null_mc": -5.04717187
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 1.42350701,
+              "T/2": 0.6123137,
+              "T/3": -4.11610667,
+              "T/4": -3.59765317,
+              "T/5": -3.56403184,
+              "T/6": 1.73919129
+            },
+            "conditional_bits_model": 753.9639807,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -7.50277968,
+            "gain_per_eligible": -0.00220023,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -15.49565104,
+              1.29468429
+            ],
+            "ones": 1564,
+            "p": 0.536,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85550197
+            ],
+            "raw_gain_bpt": -0.00863999,
+            "under_null_exact": -6.84605603,
+            "under_null_mc": -7.05542925
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -1.11312445,
+              "M/2": -7.86273814,
+              "M/3": 0.39217632,
+              "M/4": 0.80176522,
+              "M/5": -5.44031117
+            },
+            "conditional_bits_model": 396.88209755,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -13.22223223,
+            "gain_per_eligible": -0.00600465,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.1949732,
+              2.45385707
+            ],
+            "ones": 1195,
+            "p": 0.975,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.92122679
+            ],
+            "raw_gain_bpt": -0.04764001,
+            "under_null_exact": -5.10738467,
+            "under_null_mc": -5.44903114
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -2.79783962,
+              "T/2": -4.06140938,
+              "T/3": -7.00142348,
+              "T/4": -6.23396977,
+              "T/5": -5.52968873,
+              "T/6": -4.07831777
+            },
+            "conditional_bits_model": 776.16384976,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -29.70264874,
+            "gain_per_eligible": -0.00871045,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.35666364,
+              1.61415139
+            ],
+            "ones": 1564,
+            "p": 1.0,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86471962
+            ],
+            "raw_gain_bpt": -0.01785764,
+            "under_null_exact": -8.11040012,
+            "under_null_mc": -8.12599067
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -1.70077698,
+              "M/2": -0.1264833,
+              "M/3": -0.44843724,
+              "M/4": 1.03742566,
+              "M/5": -2.86696554
+            },
+            "conditional_bits_model": 387.76510272,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -4.1052374,
+            "gain_per_eligible": -0.00186432,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.34590594,
+              2.41489564
+            ],
+            "ones": 1195,
+            "p": 0.356,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.90809359
+            ],
+            "raw_gain_bpt": -0.03450681,
+            "under_null_exact": -5.79112845,
+            "under_null_mc": -5.75749847
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 0.07683384,
+              "T/2": -2.41936492,
+              "T/3": -6.40783325,
+              "T/4": -1.184179,
+              "T/5": -3.32961867,
+              "T/6": 1.28147399
+            },
+            "conditional_bits_model": 758.44388903,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -11.98268801,
+            "gain_per_eligible": -0.00351398,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -18.18969295,
+              1.49350839
+            ],
+            "ones": 1564,
+            "p": 0.744,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85667908
+            ],
+            "raw_gain_bpt": -0.0098171,
+            "under_null_exact": -8.51275768,
+            "under_null_mc": -8.53185608
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 0.3789505,
+              "M/2": -2.21117487,
+              "M/3": -0.6179714,
+              "M/4": -1.24844321,
+              "M/5": -2.48223181
+            },
+            "conditional_bits_model": 389.84073611,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -6.18087079,
+            "gain_per_eligible": -0.00280693,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.64884697,
+              1.84349258
+            ],
+            "ones": 1195,
+            "p": 0.57,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.9144599
+            ],
+            "raw_gain_bpt": -0.04087311,
+            "under_null_exact": -5.2779898,
+            "under_null_mc": -5.36499117
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -3.48430271,
+              "T/2": -0.19883235,
+              "T/3": -2.76096129,
+              "T/4": -6.35501064,
+              "T/5": -3.84470542,
+              "T/6": 0.58394853
+            },
+            "conditional_bits_model": 762.5210649,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -16.05986388,
+            "gain_per_eligible": -0.00470964,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -15.18853613,
+              1.6710833
+            ],
+            "ones": 1564,
+            "p": 0.983,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86036088
+            ],
+            "raw_gain_bpt": -0.0134989,
+            "under_null_exact": -6.84791481,
+            "under_null_mc": -6.67856722
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.78088271,
+              "M/2": -0.23980843,
+              "M/3": -0.75287221,
+              "M/4": -0.18733643,
+              "M/5": 0.39482938
+            },
+            "conditional_bits_model": 385.22593572,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -1.5660704,
+            "gain_per_eligible": -0.0007112,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.89915432,
+              2.70913153
+            ],
+            "ones": 1195,
+            "p": 0.174,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.913297
+            ],
+            "raw_gain_bpt": -0.03971022,
+            "under_null_exact": -5.15142136,
+            "under_null_mc": -5.22212567
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -0.09934275,
+              "T/2": -2.16902998,
+              "T/3": -4.73676238,
+              "T/4": -2.06611274,
+              "T/5": -5.99954453,
+              "T/6": -1.81566666
+            },
+            "conditional_bits_model": 763.34766006,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -16.88645904,
+            "gain_per_eligible": -0.00495204,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.1921528,
+              1.93101349
+            ],
+            "ones": 1564,
+            "p": 0.972,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86026109
+            ],
+            "raw_gain_bpt": -0.01339911,
+            "under_null_exact": -7.80691356,
+            "under_null_mc": -7.64396451
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 0.33368057,
+              "M/2": 4.55321733,
+              "M/3": 0.94120826,
+              "M/4": -4.82553539,
+              "M/5": -0.90823149
+            },
+            "conditional_bits_model": 383.56552604,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 0.09433928,
+            "gain_per_eligible": 4.284e-05,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.59541973,
+              2.71650501
+            ],
+            "ones": 1195,
+            "p": 0.108,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91316822
+            ],
+            "raw_gain_bpt": -0.03958144,
+            "under_null_exact": -5.10458352,
+            "under_null_mc": -4.98061083
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -1.4688519,
+              "T/2": -1.89465897,
+              "T/3": -7.4519235,
+              "T/4": -0.70301199,
+              "T/5": -5.64757616,
+              "T/6": 1.22475825
+            },
+            "conditional_bits_model": 762.40246527,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -15.94126426,
+            "gain_per_eligible": -0.00467486,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -16.827449,
+              2.03448057
+            ],
+            "ones": 1564,
+            "p": 0.963,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85962622
+            ],
+            "raw_gain_bpt": -0.01276424,
+            "under_null_exact": -7.17567142,
+            "under_null_mc": -7.20019248
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.04107574,
+              "M/2": 0.99324981,
+              "M/3": 0.68475961,
+              "M/4": -0.96364435,
+              "M/5": -4.3495164
+            },
+            "conditional_bits_model": 387.33609239,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -3.67622707,
+            "gain_per_eligible": -0.00166949,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -15.29682889,
+              1.99671597
+            ],
+            "ones": 1195,
+            "p": 0.254,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.9155605
+            ],
+            "raw_gain_bpt": -0.04197371,
+            "under_null_exact": -6.57793694,
+            "under_null_mc": -6.50946824
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 5.58660232,
+              "T/2": -7.36422126,
+              "T/3": -5.66890145,
+              "T/4": -6.1349882,
+              "T/5": 0.29107341,
+              "T/6": 3.39014392
+            },
+            "conditional_bits_model": 756.36149228,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -9.90029126,
+            "gain_per_eligible": -0.00290331,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -20.71936696,
+              0.10631662
+            ],
+            "ones": 1564,
+            "p": 0.504,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85801492
+            ],
+            "raw_gain_bpt": -0.01115294,
+            "under_null_exact": -10.51359422,
+            "under_null_mc": -10.06724525
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 1.44779984,
+              "M/2": -1.23820578,
+              "M/3": 0.94005199,
+              "M/4": -0.73845331,
+              "M/5": 4.7331623
+            },
+            "conditional_bits_model": 378.51551028,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 5.14435504,
+            "gain_per_eligible": 0.00233622,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.71018218,
+              1.94961748
+            ],
+            "ones": 1195,
+            "p": 0.007,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.90664824
+            ],
+            "raw_gain_bpt": -0.03306145,
+            "under_null_exact": -5.74868867,
+            "under_null_mc": -5.94752314
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -1.00341827,
+              "T/2": -1.04930804,
+              "T/3": -5.05419189,
+              "T/4": -1.77714072,
+              "T/5": -5.1501919,
+              "T/6": -0.92460754
+            },
+            "conditional_bits_model": 761.42005937,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -14.95885835,
+            "gain_per_eligible": -0.00438676,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.94847594,
+              0.92397889
+            ],
+            "ones": 1564,
+            "p": 0.881,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85819393
+            ],
+            "raw_gain_bpt": -0.01133195,
+            "under_null_exact": -8.78178156,
+            "under_null_mc": -8.83490966
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 1.20343199,
+              "M/2": -0.80272841,
+              "M/3": -0.18768302,
+              "M/4": -0.2669557,
+              "M/5": -0.94660065
+            },
+            "conditional_bits_model": 384.66040111,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -1.00053579,
+            "gain_per_eligible": -0.00045438,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.12267123,
+              1.87749276
+            ],
+            "ones": 1195,
+            "p": 0.118,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.90877347
+            ],
+            "raw_gain_bpt": -0.03518669,
+            "under_null_exact": -5.63659437,
+            "under_null_mc": -5.76191292
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 0.54616034,
+              "T/2": -3.07726862,
+              "T/3": -2.34919313,
+              "T/4": -2.65707345,
+              "T/5": -4.96155977,
+              "T/6": 1.1792646
+            },
+            "conditional_bits_model": 757.78087105,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -11.31967003,
+            "gain_per_eligible": -0.00331955,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -16.4234876,
+              2.38595378
+            ],
+            "ones": 1564,
+            "p": 0.764,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85700597
+            ],
+            "raw_gain_bpt": -0.01014399,
+            "under_null_exact": -7.65056426,
+            "under_null_mc": -7.70144162
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.10711879,
+              "M/2": -3.03241545,
+              "M/3": -0.14682078,
+              "M/4": -0.68552603,
+              "M/5": -2.28934066
+            },
+            "conditional_bits_model": 389.92108703,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -6.26122171,
+            "gain_per_eligible": -0.00284342,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.63264935,
+              2.63119263
+            ],
+            "ones": 1195,
+            "p": 0.608,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91336645
+            ],
+            "raw_gain_bpt": -0.03977967,
+            "under_null_exact": -5.35069113,
+            "under_null_mc": -5.00443664
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 1.67588767,
+              "T/2": -0.60682674,
+              "T/3": 0.46739877,
+              "T/4": -5.34214703,
+              "T/5": -1.87299971,
+              "T/6": -1.02317748
+            },
+            "conditional_bits_model": 753.16306554,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -6.70186452,
+            "gain_per_eligible": -0.00196536,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -15.59193123,
+              2.44322983
+            ],
+            "ones": 1564,
+            "p": 0.491,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85685671
+            ],
+            "raw_gain_bpt": -0.00999473,
+            "under_null_exact": -7.04194733,
+            "under_null_mc": -6.78593194
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 0.50048734,
+              "M/2": -2.58035579,
+              "M/3": 0.43723282,
+              "M/4": -1.21538388,
+              "M/5": -3.87451013
+            },
+            "conditional_bits_model": 390.39239496,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -6.73252964,
+            "gain_per_eligible": -0.00305746,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.66251927,
+              2.5639756
+            ],
+            "ones": 1195,
+            "p": 0.638,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91289145
+            ],
+            "raw_gain_bpt": -0.03930466,
+            "under_null_exact": -5.55239232,
+            "under_null_mc": -5.27373964
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 1.28345076,
+              "T/2": -2.04951976,
+              "T/3": -3.90075602,
+              "T/4": -2.45157583,
+              "T/5": -1.48020299,
+              "T/6": 0.14630837
+            },
+            "conditional_bits_model": 754.91349649,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -8.45229547,
+            "gain_per_eligible": -0.00247868,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -15.48938332,
+              1.7590812
+            ],
+            "ones": 1564,
+            "p": 0.619,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85657619
+            ],
+            "raw_gain_bpt": -0.00971421,
+            "under_null_exact": -7.0975735,
+            "under_null_mc": -7.10232755
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -1.23637359,
+              "M/2": -2.40067566,
+              "M/3": -0.58496106,
+              "M/4": -2.30455684,
+              "M/5": -4.57834492
+            },
+            "conditional_bits_model": 394.76477739,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -11.10491207,
+            "gain_per_eligible": -0.0050431,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -14.65866676,
+              1.8447442
+            ],
+            "ones": 1195,
+            "p": 0.861,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91547372
+            ],
+            "raw_gain_bpt": -0.04188693,
+            "under_null_exact": -6.42501811,
+            "under_null_mc": -6.41181967
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -1.40994305,
+              "T/2": -5.31669404,
+              "T/3": -4.01352102,
+              "T/4": -1.9226044,
+              "T/5": -4.42796626,
+              "T/6": 0.29777986
+            },
+            "conditional_bits_model": 763.25414993,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -16.79294891,
+            "gain_per_eligible": -0.00492462,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -20.90499089,
+              0.11338486
+            ],
+            "ones": 1564,
+            "p": 0.894,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86083472
+            ],
+            "raw_gain_bpt": -0.01397274,
+            "under_null_exact": -10.08360258,
+            "under_null_mc": -10.19049509
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 3.93896138,
+              "M/2": -0.38573799,
+              "M/3": -0.47266888,
+              "M/4": 0.72634883,
+              "M/5": -2.70188024
+            },
+            "conditional_bits_model": 382.55484221,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": 1.10502311,
+            "gain_per_eligible": 0.00050183,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.62160115,
+              2.89112789
+            ],
+            "ones": 1195,
+            "p": 0.058,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.90674187
+            ],
+            "raw_gain_bpt": -0.03315509,
+            "under_null_exact": -5.2768958,
+            "under_null_mc": -5.19923748
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 1.74846527,
+              "T/2": -1.16777416,
+              "T/3": -6.8782032,
+              "T/4": -5.63103825,
+              "T/5": -0.39770086,
+              "T/6": -0.5178988
+            },
+            "conditional_bits_model": 759.30535102,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -12.84415,
+            "gain_per_eligible": -0.00376661,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.55996187,
+              0.93358201
+            ],
+            "ones": 1564,
+            "p": 0.84,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85773463
+            ],
+            "raw_gain_bpt": -0.01087266,
+            "under_null_exact": -7.90161023,
+            "under_null_mc": -8.03229289
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.55709347,
+              "M/2": -1.79018173,
+              "M/3": -0.35280914,
+              "M/4": -3.24753716,
+              "M/5": -2.48440428
+            },
+            "conditional_bits_model": 392.09189109,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -8.43202577,
+            "gain_per_eligible": -0.00382926,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.09567098,
+              1.90873282
+            ],
+            "ones": 1195,
+            "p": 0.736,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91548316
+            ],
+            "raw_gain_bpt": -0.04189638,
+            "under_null_exact": -5.69888578,
+            "under_null_mc": -5.66663299
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -2.80593264,
+              "T/2": -1.42303444,
+              "T/3": -1.98670346,
+              "T/4": -5.15718355,
+              "T/5": 0.14725561,
+              "T/6": -1.80660996
+            },
+            "conditional_bits_model": 759.49340945,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -13.03220843,
+            "gain_per_eligible": -0.00382176,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -16.92969687,
+              2.08553168
+            ],
+            "ones": 1564,
+            "p": 0.87,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86082396
+            ],
+            "raw_gain_bpt": -0.01396199,
+            "under_null_exact": -7.58276404,
+            "under_null_mc": -7.46790237
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -1.06476524,
+              "M/2": -1.02513709,
+              "M/3": 1.09297792,
+              "M/4": -1.44902871,
+              "M/5": -1.10314047
+            },
+            "conditional_bits_model": 387.20895891,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -3.54909359,
+            "gain_per_eligible": -0.00161176,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -13.9532642,
+              2.19043897
+            ],
+            "ones": 1195,
+            "p": 0.292,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91084598
+            ],
+            "raw_gain_bpt": -0.0372592,
+            "under_null_exact": -5.78265109,
+            "under_null_mc": -5.7534914
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": 1.33789466,
+              "T/2": -0.52665645,
+              "T/3": -2.48859561,
+              "T/4": -2.74431181,
+              "T/5": -1.51860861,
+              "T/6": -0.83726606
+            },
+            "conditional_bits_model": 753.23874489,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -6.77754387,
+            "gain_per_eligible": -0.00198755,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -17.7841492,
+              1.83297642
+            ],
+            "ones": 1564,
+            "p": 0.4,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85536471
+            ],
+            "raw_gain_bpt": -0.00850273,
+            "under_null_exact": -8.03644788,
+            "under_null_mc": -8.06873488
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": 4.49014677,
+              "M/2": 0.0937745,
+              "M/3": -0.33209309,
+              "M/4": -1.73195679,
+              "M/5": -6.86749808
+            },
+            "conditional_bits_model": 388.00749201,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -4.34762669,
+            "gain_per_eligible": -0.0019744,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.63177357,
+              2.63397843
+            ],
+            "ones": 1195,
+            "p": 0.4,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.91313958
+            ],
+            "raw_gain_bpt": -0.0395528,
+            "under_null_exact": -5.18909987,
+            "under_null_mc": -5.17212649
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -2.49204744,
+              "T/2": -3.06191096,
+              "T/3": -8.54411014,
+              "T/4": -4.62097353,
+              "T/5": -4.08660763,
+              "T/6": -1.05315286
+            },
+            "conditional_bits_model": 770.32000358,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -23.85880256,
+            "gain_per_eligible": -0.00699672,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -16.71701767,
+              2.16663326
+            ],
+            "ones": 1564,
+            "p": 1.0,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.86194874
+            ],
+            "raw_gain_bpt": -0.01508676,
+            "under_null_exact": -7.60704061,
+            "under_null_mc": -7.4100702
+          }
+        },
+        {
+          "M": {
+            "all_cells": 1124,
+            "by_sheet": {
+              "M/1": -0.69839539,
+              "M/2": 0.2504808,
+              "M/3": 1.29132109,
+              "M/4": 0.58845002,
+              "M/5": -1.82828608
+            },
+            "conditional_bits_model": 384.05629488,
+            "conditional_bits_uniform": 383.65986532,
+            "gain": -0.39642956,
+            "gain_per_eligible": -0.00018003,
+            "informative_cells": 141,
+            "informative_n": 635,
+            "n": 2202,
+            "nonconstant_cells": 179,
+            "nonconstant_n": 737,
+            "null95": [
+              -12.9069897,
+              2.33765449
+            ],
+            "ones": 1195,
+            "p": 0.106,
+            "raw_context_gain_bpt": 0.19051087,
+            "raw_cost_per_marker": [
+              1.08985517,
+              0.8993443,
+              0.87358678,
+              0.90668594
+            ],
+            "raw_gain_bpt": -0.03309915,
+            "under_null_exact": -5.39718195,
+            "under_null_mc": -5.44814546
+          },
+          "T": {
+            "all_cells": 1936,
+            "by_sheet": {
+              "T/1": -1.55118264,
+              "T/2": -3.36919924,
+              "T/3": -0.97988288,
+              "T/4": -2.4604064,
+              "T/5": -2.72910416,
+              "T/6": 0.0196444
+            },
+            "conditional_bits_model": 757.53133195,
+            "conditional_bits_uniform": 746.46120102,
+            "gain": -11.07013093,
+            "gain_per_eligible": -0.00324637,
+            "informative_cells": 248,
+            "informative_n": 1114,
+            "n": 3410,
+            "nonconstant_cells": 324,
+            "nonconstant_n": 1321,
+            "null95": [
+              -14.93910501,
+              1.82275536
+            ],
+            "ones": 1564,
+            "p": 0.816,
+            "raw_context_gain_bpt": 0.1143408,
+            "raw_cost_per_marker": [
+              1.022178,
+              0.9078372,
+              0.84686198,
+              0.85623806
+            ],
+            "raw_gain_bpt": -0.00937609,
+            "under_null_exact": -6.94609688,
+            "under_null_mc": -6.8993811
+          }
+        }
+      ],
+      "summary": {
+        "M": 0,
+        "T": 0,
+        "both": 0
+      }
+    }
+  }
+}
