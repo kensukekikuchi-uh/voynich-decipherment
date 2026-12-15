@@ -1,0 +1,904 @@
+{
+  "Latin_UD": {
+    "counts_by_file": {
+      "la_ittb-ud-test.conllu": {
+        "AUX": 1814,
+        "NOUN": 5418,
+        "NOUN_VERB": 921,
+        "PUNCT": 4202,
+        "VERB": 4005,
+        "exact_control_surface": {},
+        "exact_pair": 0,
+        "fit_NOUN": 0,
+        "fit_VERB": 0,
+        "fit_pair": 0,
+        "sentences_with_tokens": 2101,
+        "tokens": 29842
+      },
+      "la_ittb-ud-train.conllu": {
+        "AUX": 19768,
+        "NOUN": 82594,
+        "NOUN_VERB": 14732,
+        "PUNCT": 54130,
+        "VERB": 51844,
+        "exact_control_surface": {},
+        "exact_pair": 0,
+        "fit_NOUN": 0,
+        "fit_VERB": 0,
+        "fit_pair": 0,
+        "sentences_with_tokens": 22775,
+        "tokens": 390787
+      },
+      "la_llct-ud-test.conllu": {
+        "AUX": 442,
+        "NOUN": 4927,
+        "NOUN_VERB": 712,
+        "PUNCT": 3333,
+        "VERB": 2812,
+        "exact_control_surface": {},
+        "exact_pair": 0,
+        "fit_NOUN": 0,
+        "fit_VERB": 0,
+        "fit_pair": 0,
+        "sentences_with_tokens": 884,
+        "tokens": 24079
+      },
+      "la_llct-ud-train.conllu": {
+        "AUX": 3175,
+        "NOUN": 41460,
+        "NOUN_VERB": 6153,
+        "PUNCT": 28460,
+        "VERB": 23058,
+        "exact_control_surface": {},
+        "exact_pair": 0,
+        "fit_NOUN": 0,
+        "fit_VERB": 0,
+        "fit_pair": 0,
+        "sentences_with_tokens": 7289,
+        "tokens": 194143
+      },
+      "la_perseus-ud-test.conllu": {
+        "AUX": 156,
+        "NOUN": 2337,
+        "NOUN_VERB": 647,
+        "PUNCT": 1842,
+        "VERB": 2292,
+        "exact_control_surface": {
+          "piper": 2,
+          "trivit": 1
+        },
+        "exact_pair": 0,
+        "fit_NOUN": 0,
+        "fit_VERB": 0,
+        "fit_pair": 0,
+        "sentences_with_tokens": 939,
+        "tokens": 10964
+      },
+      "la_perseus-ud-train.conllu": {
+        "AUX": 213,
+        "NOUN": 3914,
+        "NOUN_VERB": 1062,
+        "PUNCT": 2665,
+        "VERB": 3499,
+        "exact_control_surface": {},
+        "exact_pair": 0,
+        "fit_NOUN": 0,
+        "fit_VERB": 0,
+        "fit_pair": 0,
+        "sentences_with_tokens": 1334,
+        "tokens": 18259
+      },
+      "la_proiel-ud-test.conllu": {
+        "AUX": 530,
+        "NOUN": 2992,
+        "NOUN_VERB": 625,
+        "PUNCT": 0,
+        "VERB": 2804,
+        "exact_control_surface": {},
+        "exact_pair": 0,
+        "fit_NOUN": 0,
+        "fit_VERB": 0,
+        "fit_pair": 0,
+        "sentences_with_tokens": 1260,
+        "tokens": 14091
+      },
+      "la_proiel-ud-train.conllu": {
+        "AUX": 7020,
+        "NOUN": 35727,
+        "NOUN_VERB": 7855,
+        "PUNCT": 0,
+        "VERB": 36089,
+        "exact_control_surface": {},
+        "exact_pair": 0,
+        "fit_NOUN": 0,
+        "fit_VERB": 0,
+        "fit_pair": 0,
+        "sentences_with_tokens": 16196,
+        "tokens": 177558
+      },
+      "la_udante-ud-test.conllu": {
+        "AUX": 530,
+        "NOUN": 2013,
+        "NOUN_VERB": 470,
+        "PUNCT": 2017,
+        "VERB": 1997,
+        "exact_control_surface": {},
+        "exact_pair": 0,
+        "fit_NOUN": 0,
+        "fit_VERB": 0,
+        "fit_pair": 0,
+        "sentences_with_tokens": 421,
+        "tokens": 13476
+      },
+      "la_udante-ud-train.conllu": {
+        "AUX": 1369,
+        "NOUN": 5847,
+        "NOUN_VERB": 1106,
+        "PUNCT": 4736,
+        "VERB": 4418,
+        "exact_control_surface": {},
+        "exact_pair": 0,
+        "fit_NOUN": 0,
+        "fit_VERB": 0,
+        "fit_pair": 0,
+        "sentences_with_tokens": 926,
+        "tokens": 30463
+      }
+    },
+    "perseus_999_clausal_rows": [
+      [
+        "8",
+        "Fortunata",
+        "PROPN",
+        "Case=Nom|Gender=Fem|Number=Sing",
+        "12",
+        "nsubj"
+      ],
+      [
+        "9",
+        "mola",
+        "NOUN",
+        "Case=Abl|Gender=Fem|Number=Sing",
+        "12",
+        "obl"
+      ],
+      [
+        "10",
+        "buxea",
+        "ADJ",
+        "Case=Abl|Gender=Fem|Number=Sing",
+        "9",
+        "amod"
+      ],
+      [
+        "11",
+        "piper",
+        "NOUN",
+        "Case=Acc|Gender=Neut|Number=Sing",
+        "12",
+        "obj"
+      ],
+      [
+        "12",
+        "trivit",
+        "VERB",
+        "Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act",
+        "0",
+        "root"
+      ]
+    ],
+    "totals": {
+      "AUX": 35017,
+      "NOUN": 187229,
+      "NOUN_VERB": 34283,
+      "PUNCT": 101385,
+      "VERB": 132818,
+      "sentences_with_tokens": 54125,
+      "tokens": 903662
+    }
+  },
+  "WW": {
+    "2016": {
+      "branches": {
+        "ar_ADJ": {
+          "compatible": [
+            "cybiariare",
+            "cybiariari",
+            "cybiariaria"
+          ],
+          "control_surfaces": [
+            "cavare"
+          ],
+          "forms": 166390
+        },
+        "ar_N": {
+          "compatible": [
+            "cybiariar",
+            "cybiariare",
+            "cybiariari",
+            "cybiariaria"
+          ],
+          "control_surfaces": [
+            "cavare"
+          ],
+          "forms": 226608
+        },
+        "diminutive_gen": {
+          "compatible": [
+            "piperulo"
+          ],
+          "control_surfaces": [
+            "piperulo"
+          ],
+          "forms": 314862
+        },
+        "ordinary_N": {
+          "compatible": [],
+          "control_surfaces": [
+            "piper"
+          ],
+          "forms": 156554
+        },
+        "ordinary_V": {
+          "compatible": [],
+          "control_surfaces": [
+            "cavare",
+            "cavavere",
+            "cavaverunt",
+            "excavavere",
+            "trivit"
+          ],
+          "forms": 634202
+        },
+        "ul_ADJ": {
+          "compatible": [
+            "epiphorulo",
+            "piperulo"
+          ],
+          "control_surfaces": [
+            "piperulo"
+          ],
+          "forms": 216307
+        }
+      },
+      "piperulo_dative_ablative": [
+        [
+          30590,
+          762,
+          144,
+          "N",
+          "2",
+          "0",
+          "DAT",
+          "S",
+          "X"
+        ],
+        [
+          30590,
+          762,
+          145,
+          "N",
+          "2",
+          "0",
+          "ABL",
+          "S",
+          "X"
+        ],
+        [
+          30591,
+          765,
+          144,
+          "N",
+          "2",
+          "0",
+          "DAT",
+          "S",
+          "X"
+        ],
+        [
+          30591,
+          765,
+          145,
+          "N",
+          "2",
+          "0",
+          "ABL",
+          "S",
+          "X"
+        ]
+      ]
+    },
+    "later": {
+      "branches": {
+        "ar_ADJ": {
+          "compatible": [
+            "cybiariare",
+            "cybiariari",
+            "cybiariaria"
+          ],
+          "control_surfaces": [
+            "cavare"
+          ],
+          "forms": 166370
+        },
+        "ar_N": {
+          "compatible": [
+            "cybiariar",
+            "cybiariare",
+            "cybiariari",
+            "cybiariaria"
+          ],
+          "control_surfaces": [
+            "cavare"
+          ],
+          "forms": 226600
+        },
+        "diminutive_gen": {
+          "compatible": [
+            "piperulo"
+          ],
+          "control_surfaces": [
+            "piperulo"
+          ],
+          "forms": 314812
+        },
+        "ordinary_N": {
+          "compatible": [],
+          "control_surfaces": [
+            "piper"
+          ],
+          "forms": 156556
+        },
+        "ordinary_V": {
+          "compatible": [],
+          "control_surfaces": [
+            "cavare",
+            "cavavere",
+            "cavaverunt",
+            "excavavere",
+            "trivit"
+          ],
+          "forms": 634202
+        },
+        "ul_ADJ": {
+          "compatible": [
+            "epiphorulo",
+            "piperulo"
+          ],
+          "control_surfaces": [
+            "piperulo"
+          ],
+          "forms": 216281
+        }
+      },
+      "piperulo_dative_ablative": [
+        [
+          30590,
+          762,
+          144,
+          "N",
+          "2",
+          "0",
+          "DAT",
+          "S",
+          "X"
+        ],
+        [
+          30590,
+          762,
+          145,
+          "N",
+          "2",
+          "0",
+          "ABL",
+          "S",
+          "X"
+        ],
+        [
+          30591,
+          765,
+          144,
+          "N",
+          "2",
+          "0",
+          "DAT",
+          "S",
+          "X"
+        ],
+        [
+          30591,
+          765,
+          145,
+          "N",
+          "2",
+          "0",
+          "ABL",
+          "S",
+          "X"
+        ]
+      ]
+    }
+  },
+  "orthography": {
+    "cavare": [
+      false,
+      false
+    ],
+    "cavaverare": [
+      false,
+      true
+    ],
+    "cavavere": [
+      false,
+      false
+    ],
+    "cavaverunt": [
+      false,
+      false
+    ],
+    "excavavere": [
+      false,
+      false
+    ],
+    "piper": [
+      false,
+      false
+    ],
+    "piperque": [
+      false,
+      false
+    ],
+    "piperulo": [
+      true,
+      false
+    ],
+    "triuit": [
+      false,
+      false
+    ],
+    "trivit": [
+      false,
+      false
+    ]
+  },
+  "verified_inputs": 33,
+  "witness_counts": {
+    "IT2a-n.txt": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "fields": 37919,
+      "first_loci": [
+        [
+          "f102r1.8",
+          1,
+          ".",
+          "qoorar"
+        ],
+        [
+          "f106r.38",
+          1,
+          ".",
+          "opchy"
+        ]
+      ],
+      "rows": 5215,
+      "second_loci": [
+        [
+          "f102r1.8",
+          2,
+          ".",
+          "pshodaiin"
+        ]
+      ],
+      "weak_period_alternative_hits": 0
+    },
+    "RF1b-e.txt": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "fields": 37982,
+      "first_loci": [
+        [
+          "f102r1.8",
+          1,
+          ".",
+          "qoorar"
+        ],
+        [
+          "f106r.38",
+          1,
+          ".",
+          "opchy"
+        ]
+      ],
+      "rows": 5225,
+      "second_loci": [
+        [
+          "f102r1.8",
+          2,
+          ".",
+          "pshodaiin"
+        ]
+      ],
+      "weak_period_alternative_hits": 0
+    },
+    "RF1b-er.txt": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "fields": 37982,
+      "first_loci": [
+        [
+          "f102r1.8",
+          1,
+          ".",
+          "qoorar"
+        ],
+        [
+          "f106r.38",
+          1,
+          ".",
+          "opchy"
+        ]
+      ],
+      "rows": 5225,
+      "second_loci": [
+        [
+          "f102r1.8",
+          2,
+          ".",
+          "pshodaiin"
+        ]
+      ],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-C": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 17982,
+      "first_loci": [],
+      "rows": 2531,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-D": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 284,
+      "first_loci": [],
+      "rows": 42,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-F": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "fields": 33034,
+      "first_loci": [
+        [
+          "f102r1.P.4",
+          1,
+          ".",
+          "qoorar"
+        ],
+        [
+          "f106r.P.38",
+          1,
+          ".",
+          "opchy"
+        ]
+      ],
+      "rows": 4035,
+      "second_loci": [
+        [
+          "f102r1.P.4",
+          2,
+          ".",
+          "pshodaiin"
+        ]
+      ],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-G": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 4155,
+      "first_loci": [],
+      "rows": 442,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-H": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "fields": 37350,
+      "first_loci": [
+        [
+          "f102r1.P.4",
+          1,
+          ".",
+          "qoorar"
+        ],
+        [
+          "f106r.P.38",
+          1,
+          ".",
+          "opchy"
+        ]
+      ],
+      "rows": 5118,
+      "second_loci": [
+        [
+          "f102r1.P.4",
+          2,
+          ".",
+          "pshodaiin"
+        ]
+      ],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-I": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 5,
+      "first_loci": [],
+      "rows": 1,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-J": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 134,
+      "first_loci": [],
+      "rows": 37,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-K": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 255,
+      "first_loci": [],
+      "rows": 206,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-L": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 1219,
+      "first_loci": [],
+      "rows": 200,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-N": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 216,
+      "first_loci": [],
+      "rows": 28,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-P": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 2,
+      "first_loci": [],
+      "rows": 2,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-Q": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 7,
+      "first_loci": [],
+      "rows": 5,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-R": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 72,
+      "first_loci": [],
+      "rows": 31,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-T": {
+      "exact": [
+        1,
+        0,
+        0
+      ],
+      "fields": 5349,
+      "first_loci": [
+        [
+          "f106r.P.38",
+          1,
+          ".",
+          "opchy"
+        ]
+      ],
+      "rows": 566,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-U": {
+      "exact": [
+        1,
+        1,
+        1
+      ],
+      "fields": 10910,
+      "first_loci": [
+        [
+          "f102r1.P.4",
+          1,
+          ".",
+          "qoorar"
+        ]
+      ],
+      "rows": 1905,
+      "second_loci": [
+        [
+          "f102r1.P.4",
+          2,
+          ".",
+          "pshodaiin"
+        ]
+      ],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-V": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 9379,
+      "first_loci": [],
+      "rows": 1865,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-X": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 62,
+      "first_loci": [],
+      "rows": 37,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "Stolfi-Z": {
+      "exact": [
+        0,
+        0,
+        0
+      ],
+      "fields": 9,
+      "first_loci": [],
+      "rows": 7,
+      "second_loci": [],
+      "weak_period_alternative_hits": 0
+    },
+    "VT0e-n.txt": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "fields": 37886,
+      "first_loci": [
+        [
+          "f102r1.8",
+          1,
+          ".",
+          "qoorar"
+        ],
+        [
+          "f106r.38",
+          1,
+          ".",
+          "opchy"
+        ]
+      ],
+      "rows": 5207,
+      "second_loci": [
+        [
+          "f102r1.8",
+          2,
+          ".",
+          "pshodaiin"
+        ]
+      ],
+      "weak_period_alternative_hits": 0
+    },
+    "m47fixzl.txt": {
+      "exact": [
+        2,
+        1,
+        1
+      ],
+      "fields": 38480,
+      "first_loci": [
+        [
+          "f102r1.8",
+          1,
+          ".",
+          "qoorar"
+        ],
+        [
+          "f106r.38",
+          1,
+          ".",
+          "opchy"
+        ]
+      ],
+      "rows": 5225,
+      "second_loci": [
+        [
+          "f102r1.8",
+          2,
+          ".",
+          "pshodaiin"
+        ]
+      ],
+      "weak_period_alternative_hits": 0
+    }
+  }
+}
