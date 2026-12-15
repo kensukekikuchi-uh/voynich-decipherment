@@ -1,0 +1,21 @@
+{
+ "windows": [5110,940,5770,1760,2500,6440],
+ "format": "local center x,y; F=firm shape, T=tentative, U=uncertain/cropped/not standalone. These are shapes not readings of their values. U never scores. The first two readers saw only the six snippets, not this reconstruction or the outcome. Prior general familiarity with f1r noted.",
+ "structure": [
+ [[144,79,"U","hook or edge"],[183,234,"U","thin horizontal"]],
+ [[199,199,"T","thick vertical"],[168,553,"U","cut arch"]],
+ [[210,389,"U","curved sweep, not treated as separate letter"]],
+ [[127,253,"T","vertical or hook"],[246,256,"U","small arc"],[114,449,"F","c-shape"],[104,608,"T","slant and hook"]],
+ [[114,79,"T","double bend"],[97,302,"T","slant with branch"]],[]],
+ "language": [
+ [[105,170,"T","long sweeping stroke from top"],[180,217,"U","short stroke"]],
+ [[198,207,"F","thick vertical, value not read"],[165,570,"U","cut arch"]],
+ [[152,413,"U","curve itself tentative but not identified as independent"]],
+ [[129,232,"T","slant then right turn"],[110,450,"F","c-shape"],[110,600,"T","thin slant"]],
+ [[117,77,"T","2-like or epsilon-like"],[90,291,"T","slant with branch"]],[]],
+ "cgm7958": {
+ "protocol":"Cgm 7958, 22v, BSB 48. Both readers new to the clip. Only xyxy 80,1570,1440,2050; letters as seen; no filling an expected sequence.",
+ "text":["? A? A? K? B C D D? E F G I?","? Q? R S S T V V X Y Z?"],
+ "validation":["? A? A? ? B C D D E F G I?","? Q R S? S T V V X Y Z?"],
+ "comments":"First upper broad cap and three legs; first lower oval with left tail; I/J-like final upper. Letter or sound equivalence not assumed."}
+}

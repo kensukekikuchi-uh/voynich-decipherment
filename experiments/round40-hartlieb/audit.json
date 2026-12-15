@@ -1,0 +1,76 @@
+{
+ "visible": "abcdefghikopqr",
+ "r_after_adding_lmn": "abcdefghiklmnopqr",
+ "r_including_j": "abcdefghijklmnopqr",
+ "davis_table_rows": 24,
+ "davis_slots_left": 23,
+ "davis_after_r": [
+  "s",
+  "t",
+  "u",
+  "x",
+  "y",
+  "z"
+ ],
+ "upper": [
+  1830,
+  2018,
+  2190,
+  2380,
+  2570,
+  2770
+ ],
+ "upper_step": 190,
+ "p": 4615,
+ "op_step": 195,
+ "post": [
+  5200,
+  5395,
+  5590,
+  5785,
+  5980,
+  6175
+ ],
+ "strict": {
+  "on_post_pairs": [],
+  "on_known_pairs": [
+   2190
+  ],
+  "pair_count_by_window": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ "tentative_inclusive": {
+  "on_post_pairs": [],
+  "on_known_pairs": [
+   2018,
+   2190,
+   2380,
+   2570,
+   2770
+  ],
+  "pair_count_by_window": [
+   0,
+   1,
+   0,
+   3,
+   2,
+   0
+  ]
+ },
+ "physical_cgm_counts": {
+  "text": [
+   12,
+   11
+  ],
+  "validation": [
+   12,
+   11
+  ]
+ }
+}
