@@ -1,0 +1,5264 @@
+{
+  "all_scored": 119,
+  "colour_overlap": {
+    "++": 28,
+    "+-": 16,
+    "-+": 44,
+    "--": 31
+  },
+  "controls": {
+    "f26r": {
+      "detail": {
+        "cyan_inclusive_pixels": 27,
+        "green_pixels": 18685,
+        "narrow_pixels": 26
+      },
+      "score": {
+        "blue_pixels": 27,
+        "crop": [
+          18,
+          24,
+          582,
+          799
+        ],
+        "dims": [
+          600,
+          824
+        ],
+        "max_blue": 12,
+        "max_blue_cyan_inclusive": 12,
+        "max_blue_narrow": 12,
+        "max_green": 3814,
+        "sha256": "b18b33bbdb43a252beec2d5f93026bfd1f1d97707d050baa5a32ac7e1f0a93c3"
+      }
+    },
+    "f78r": {
+      "detail": {
+        "cyan_inclusive_pixels": 2,
+        "green_pixels": 123,
+        "narrow_pixels": 2
+      },
+      "score": {
+        "blue_pixels": 2,
+        "crop": [
+          18,
+          24,
+          582,
+          783
+        ],
+        "dims": [
+          600,
+          808
+        ],
+        "max_blue": 1,
+        "max_blue_cyan_inclusive": 1,
+        "max_blue_narrow": 1,
+        "max_green": 29,
+        "sha256": "db5574a0c9f3fc4c8a89a914232006c55de774155ded109fbf73a728703a98bb"
+      }
+    }
+  },
+  "f47_pair_optical": {
+    "f38r": {
+      "blue_pixels": 0,
+      "crop": [
+        18,
+        24,
+        582,
+        779
+      ],
+      "dims": [
+        600,
+        804
+      ],
+      "max_blue": 0,
+      "max_blue_cyan_inclusive": 0,
+      "max_blue_narrow": 0,
+      "max_green": 14014,
+      "sha256": "99c297ca71a05b63a31103d9047e5f7f16a141344012504438da6a3f1bbb793c"
+    },
+    "f38v": {
+      "blue_pixels": 323,
+      "crop": [
+        18,
+        23,
+        582,
+        761
+      ],
+      "dims": [
+        600,
+        785
+      ],
+      "max_blue": 100,
+      "max_blue_cyan_inclusive": 100,
+      "max_blue_narrow": 100,
+      "max_green": 1555,
+      "sha256": "cece6552f9323e64ef12cb33ab251d41d9bc7f7dd9f415836bb04136011623cc"
+    },
+    "f47r": {
+      "blue_pixels": 24,
+      "crop": [
+        18,
+        23,
+        582,
+        766
+      ],
+      "dims": [
+        600,
+        790
+      ],
+      "max_blue": 24,
+      "max_blue_cyan_inclusive": 24,
+      "max_blue_narrow": 24,
+      "max_green": 15813,
+      "sha256": "c08eb5e22cdd41cc132694d98548bdb9c201bc890adf2182741ae837b3eff1ae"
+    },
+    "f47v": {
+      "blue_pixels": 225,
+      "crop": [
+        18,
+        23,
+        582,
+        747
+      ],
+      "dims": [
+        600,
+        771
+      ],
+      "max_blue": 67,
+      "max_blue_cyan_inclusive": 67,
+      "max_blue_narrow": 67,
+      "max_green": 25150,
+      "sha256": "791cc53b8b31771d2ed1eeeedee453f0c961bd14cb8a86a5f09007506f395ce0"
+    }
+  },
+  "hashes": {
+    "PROGRESS.md": "700135f1437892c1d2b932040b9ed2bf25804b8172719e4bfa45f8aa219c0262",
+    "color_crossref.json": "178125387861cd7a47a060856194e935f447038bb7401121fec765b89842b614",
+    "color_crossref.py": "603a6ec9b618d88cca774027bdfb0b54a169648ad5cc700a4eb1a2d5c7b5b353",
+    "figure_database.json": "577ecac8e88855f9d5515a7589315d007ae26de5a4027ede284e1ece966f5a48",
+    "plant_analysis.json": "eed66ddbaa992a39406da561b925a5ff887921bd6b32e08ab45463c2fec00f01",
+    "plant_features.py": "a13d5a4acb843299c191ebc5faea6e6cfb06e44ea026f2f6e5a4363be0447434",
+    "tokenized_corpus.json": "cf12dee014b84b2b4f7e49bd133558d7000299c44bf8193b0b0f4824fe5346ca",
+    "voynich_nlp.json": "f11df385f851ef6d07cca4ab4a65c26c5e9e6dc9d47f6d94ad741ae0b7ba55e0",
+    "voynich_parser.py": "3258a8ff64c049b636bee94fc5552aaf73fc0aca4f8b2bc7716ba2e2f1e9b0be"
+  },
+  "inventory_same_manifest_data": true,
+  "optical_source_overlap": {
+    "flower": {
+      "manual:False;optical:False": 44,
+      "manual:False;optical:True": 15,
+      "manual:True;optical:False": 6,
+      "manual:True;optical:True": 13
+    },
+    "paint": {
+      "manual:False;optical:False": 64,
+      "manual:False;optical:True": 23,
+      "manual:True;optical:False": 10,
+      "manual:True;optical:True": 19
+    }
+  },
+  "original": {
+    "flowers": [
+      [
+        19,
+        1549,
+        3,
+        {
+          "f38v": 2,
+          "f47v": 1
+        }
+      ],
+      [
+        59,
+        5137,
+        0,
+        {}
+      ]
+    ],
+    "full_corps_key": 15,
+    "omit_positive_face_as_diagnostic": {
+      "f38v": [
+        2,
+        1,
+        3
+      ],
+      "f47v": [
+        1,
+        2,
+        4
+      ]
+    },
+    "paint": [
+      [
+        30,
+        2500,
+        3,
+        {
+          "f38v": 2,
+          "f47v": 1
+        }
+      ],
+      [
+        95,
+        8336,
+        2,
+        {
+          "f50v": 1,
+          "f96v": 1
+        }
+      ]
+    ],
+    "rate_actual_tokens_paint": 5.0016,
+    "rates_only_H_face_fraction": 2.5,
+    "raw_sourced_positions": {
+      "f103r": [
+        [
+          "P0",
+          11,
+          [
+            12
+          ]
+        ]
+      ],
+      "f111r": [
+        [
+          "P0",
+          38,
+          [
+            10
+          ]
+        ]
+      ],
+      "f112r": [
+        [
+          "P0",
+          18,
+          [
+            3
+          ]
+        ],
+        [
+          "P0",
+          24,
+          [
+            5
+          ]
+        ]
+      ],
+      "f38v": [
+        [
+          "P0",
+          2,
+          [
+            3
+          ]
+        ],
+        [
+          "P0",
+          6,
+          [
+            3
+          ]
+        ]
+      ],
+      "f47v": [
+        [
+          "P0",
+          11,
+          [
+            5
+          ]
+        ]
+      ],
+      "f50v": [
+        [
+          "P0",
+          7,
+          [
+            9
+          ]
+        ]
+      ],
+      "f58v": [
+        [
+          "P0",
+          10,
+          [
+            3
+          ]
+        ]
+      ],
+      "f70r2": [
+        [
+          "P1",
+          13,
+          [
+            3
+          ]
+        ]
+      ],
+      "f75v": [
+        [
+          "P0",
+          6,
+          [
+            8
+          ]
+        ]
+      ],
+      "f80v": [
+        [
+          "P0",
+          16,
+          [
+            2
+          ]
+        ]
+      ],
+      "f88v": [
+        [
+          "P0",
+          3,
+          [
+            8
+          ]
+        ]
+      ],
+      "f89r2": [
+        [
+          "P0",
+          10,
+          [
+            8
+          ]
+        ]
+      ],
+      "f96v": [
+        [
+          "P0",
+          5,
+          [
+            6
+          ]
+        ]
+      ]
+    },
+    "sets": {
+      "h_with_text_tagged": 125,
+      "intersection": 78,
+      "paint_tagged": 126,
+      "plants": 78,
+      "positive_overlap": 19
+    },
+    "source_log2_flower": 4.314551430278547,
+    "source_paint": 2.52
+  },
+  "outside_both_illustration_catalogues_artist_training_text": {
+    "f3v": 83,
+    "f57r": 85,
+    "f5v": 48
+  },
+  "palette_compare": {
+    "blank_or_missing": 0,
+    "matches": 119
+  },
+  "pdf_sha256": "99aab11b73599e24d8391d24a36f45fed90c70dfc21861e0773e0bbff58af78b",
+  "test": {
+    "IT": {
+      "join": {
+        "color": {
+          "blue_16": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 68,
+              "n_words": 6060,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 51,
+              "n_words": 4407,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_64": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                85,
+                0,
+                79
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 85,
+              "n_words": 7492,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 7
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 34,
+              "n_words": 2975,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_cyan_inclusive": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                85,
+                0,
+                79
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 6662,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3805,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_main": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                85,
+                0,
+                79
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 6662,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3805,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_narrow": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                85,
+                0,
+                79
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 76,
+              "n_words": 6727,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 43,
+              "n_words": 3740,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "green_negative": {
+            "hits_on_paired_leaves": [],
+            "n_pairs": 25,
+            "no": {
+              "faces": 47,
+              "n_words": 4007,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 4,
+                  "n_faces": 4
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 72,
+              "n_words": 6460,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 7,
+                  "n_faces": 6
+                }
+              }
+            }
+          }
+        },
+        "labels": {
+          "all_ms_loci": 863,
+          "all_ms_total": 1023,
+          "by_ivtff_role": {
+            "L0": 194,
+            "La": 7,
+            "Lc": 36,
+            "Lf": 211,
+            "Ln": 68,
+            "Lp": 4,
+            "Ls": 82,
+            "Lt": 55,
+            "Lx": 3,
+            "Lz": 363
+          },
+          "in_119_photo_scope": 21
+        },
+        "p0_whole_key_loci": {
+          "f103r": [
+            [
+              11,
+              1,
+              12
+            ]
+          ],
+          "f111r": [
+            [
+              38,
+              1,
+              10
+            ]
+          ],
+          "f112r": [
+            [
+              18,
+              1,
+              3
+            ],
+            [
+              24,
+              1,
+              5
+            ]
+          ],
+          "f38v": [
+            [
+              6,
+              1,
+              3
+            ]
+          ],
+          "f47v": [
+            [
+              11,
+              1,
+              5
+            ]
+          ],
+          "f50v": [
+            [
+              7,
+              1,
+              9
+            ]
+          ],
+          "f58v": [
+            [
+              10,
+              1,
+              3
+            ]
+          ],
+          "f75v": [
+            [
+              12,
+              2,
+              2
+            ]
+          ],
+          "f80v": [
+            [
+              16,
+              1,
+              2
+            ]
+          ],
+          "f88v": [
+            [
+              8,
+              1,
+              8
+            ]
+          ],
+          "f89r2": [
+            [
+              24,
+              1,
+              8
+            ]
+          ]
+        }
+      },
+      "split": {
+        "color": {
+          "blue_16": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 68,
+              "n_words": 6060,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 51,
+              "n_words": 4407,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_64": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                85,
+                0,
+                79
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 85,
+              "n_words": 7492,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 7
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 34,
+              "n_words": 2975,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_cyan_inclusive": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                85,
+                0,
+                79
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 6662,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3805,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_main": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                85,
+                0,
+                79
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 6662,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3805,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_narrow": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                85,
+                0,
+                79
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 76,
+              "n_words": 6727,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 43,
+              "n_words": 3740,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "green_negative": {
+            "hits_on_paired_leaves": [],
+            "n_pairs": 25,
+            "no": {
+              "faces": 47,
+              "n_words": 4007,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 4,
+                  "n_faces": 4
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 72,
+              "n_words": 6460,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 7,
+                  "n_faces": 6
+                }
+              }
+            }
+          }
+        },
+        "labels": {
+          "all_ms_loci": 863,
+          "all_ms_total": 1023,
+          "by_ivtff_role": {
+            "L0": 194,
+            "La": 7,
+            "Lc": 36,
+            "Lf": 211,
+            "Ln": 68,
+            "Lp": 4,
+            "Ls": 82,
+            "Lt": 55,
+            "Lx": 3,
+            "Lz": 363
+          },
+          "in_119_photo_scope": 21
+        },
+        "p0_whole_key_loci": {
+          "f103r": [
+            [
+              11,
+              1,
+              12
+            ]
+          ],
+          "f111r": [
+            [
+              38,
+              1,
+              10
+            ]
+          ],
+          "f112r": [
+            [
+              18,
+              1,
+              3
+            ],
+            [
+              24,
+              1,
+              5
+            ]
+          ],
+          "f38v": [
+            [
+              6,
+              1,
+              3
+            ]
+          ],
+          "f47v": [
+            [
+              11,
+              1,
+              5
+            ]
+          ],
+          "f50v": [
+            [
+              7,
+              1,
+              9
+            ]
+          ],
+          "f58v": [
+            [
+              10,
+              1,
+              3
+            ]
+          ],
+          "f75v": [
+            [
+              12,
+              2,
+              2
+            ]
+          ],
+          "f80v": [
+            [
+              16,
+              1,
+              2
+            ]
+          ],
+          "f88v": [
+            [
+              8,
+              1,
+              8
+            ]
+          ],
+          "f89r2": [
+            [
+              24,
+              1,
+              8
+            ]
+          ]
+        }
+      },
+      "strict": {
+        "color": {
+          "blue_16": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 68,
+              "n_words": 6060,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 51,
+              "n_words": 4407,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_64": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                85,
+                0,
+                79
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 85,
+              "n_words": 7492,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 7
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 34,
+              "n_words": 2975,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_cyan_inclusive": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                85,
+                0,
+                79
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 6662,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3805,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_main": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                85,
+                0,
+                79
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 6662,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3805,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_narrow": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                65,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                85,
+                0,
+                79
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 76,
+              "n_words": 6727,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 43,
+              "n_words": 3740,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "green_negative": {
+            "hits_on_paired_leaves": [],
+            "n_pairs": 25,
+            "no": {
+              "faces": 47,
+              "n_words": 4007,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 4,
+                  "n_faces": 4
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 215,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 72,
+              "n_words": 6460,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 7,
+                  "n_faces": 6
+                }
+              }
+            }
+          }
+        },
+        "labels": {
+          "all_ms_loci": 863,
+          "all_ms_total": 1023,
+          "by_ivtff_role": {
+            "L0": 194,
+            "La": 7,
+            "Lc": 36,
+            "Lf": 211,
+            "Ln": 68,
+            "Lp": 4,
+            "Ls": 82,
+            "Lt": 55,
+            "Lx": 3,
+            "Lz": 363
+          },
+          "in_119_photo_scope": 21
+        },
+        "p0_whole_key_loci": {
+          "f103r": [
+            [
+              11,
+              1,
+              12
+            ]
+          ],
+          "f111r": [
+            [
+              38,
+              1,
+              10
+            ]
+          ],
+          "f112r": [
+            [
+              18,
+              1,
+              3
+            ],
+            [
+              24,
+              1,
+              5
+            ]
+          ],
+          "f38v": [
+            [
+              6,
+              1,
+              3
+            ]
+          ],
+          "f47v": [
+            [
+              11,
+              1,
+              5
+            ]
+          ],
+          "f50v": [
+            [
+              7,
+              1,
+              9
+            ]
+          ],
+          "f58v": [
+            [
+              10,
+              1,
+              3
+            ]
+          ],
+          "f75v": [
+            [
+              12,
+              2,
+              2
+            ]
+          ],
+          "f80v": [
+            [
+              16,
+              1,
+              2
+            ]
+          ],
+          "f88v": [
+            [
+              8,
+              1,
+              8
+            ]
+          ],
+          "f89r2": [
+            [
+              24,
+              1,
+              8
+            ]
+          ]
+        }
+      }
+    },
+    "RF": {
+      "join": {
+        "color": {
+          "blue_16": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                41
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 68,
+              "n_words": 5354,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 188,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 51,
+              "n_words": 3835,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_64": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                82,
+                0,
+                72
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 85,
+              "n_words": 6614,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 188,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 34,
+              "n_words": 2575,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_cyan_inclusive": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                82,
+                0,
+                72
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 5892,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 188,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3297,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_main": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                82,
+                0,
+                72
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 5892,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 188,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3297,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_narrow": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                41
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                82,
+                0,
+                72
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 76,
+              "n_words": 5951,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 188,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 43,
+              "n_words": 3238,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "green_negative": {
+            "hits_on_paired_leaves": [
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 25,
+            "no": {
+              "faces": 47,
+              "n_words": 3589,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 1,
+                  "n_faces": 1
+                },
+                "okey": {
+                  "count": 4,
+                  "n_faces": 3
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 188,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 72,
+              "n_words": 5600,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 7,
+                  "n_faces": 6
+                }
+              }
+            }
+          }
+        },
+        "labels": {
+          "all_ms_loci": 748,
+          "all_ms_total": 841,
+          "by_ivtff_role": {
+            "L0": 182,
+            "La": 8,
+            "Lc": 26,
+            "Lf": 176,
+            "Ln": 52,
+            "Lp": 5,
+            "Ls": 66,
+            "Lt": 42,
+            "Lx": 8,
+            "Lz": 276
+          },
+          "in_119_photo_scope": 29
+        },
+        "p0_whole_key_loci": {
+          "f103r": [
+            [
+              11,
+              1,
+              11
+            ]
+          ],
+          "f112r": [
+            [
+              18,
+              1,
+              3
+            ]
+          ],
+          "f38v": [
+            [
+              6,
+              1,
+              3
+            ]
+          ],
+          "f42v": [
+            [
+              7,
+              1,
+              3
+            ]
+          ],
+          "f47v": [
+            [
+              11,
+              1,
+              5
+            ]
+          ],
+          "f48r": [
+            [
+              6,
+              1,
+              10
+            ]
+          ],
+          "f58v": [
+            [
+              10,
+              1,
+              3
+            ]
+          ],
+          "f75v": [
+            [
+              12,
+              2,
+              2
+            ]
+          ],
+          "f80v": [
+            [
+              16,
+              1,
+              2
+            ]
+          ],
+          "f88v": [
+            [
+              8,
+              1,
+              8
+            ]
+          ]
+        }
+      },
+      "split": {
+        "color": {
+          "blue_16": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                42
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 68,
+              "n_words": 5416,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 189,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 51,
+              "n_words": 3878,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_64": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                42
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                82,
+                0,
+                76
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 85,
+              "n_words": 6697,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 189,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 34,
+              "n_words": 2597,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_cyan_inclusive": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                42
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                82,
+                0,
+                76
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 5968,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 189,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3326,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_main": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                42
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                82,
+                0,
+                76
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 5968,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 189,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3326,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_narrow": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                42
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                82,
+                0,
+                76
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 76,
+              "n_words": 6027,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 189,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 43,
+              "n_words": 3267,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "green_negative": {
+            "hits_on_paired_leaves": [
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 25,
+            "no": {
+              "faces": 47,
+              "n_words": 3637,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 1,
+                  "n_faces": 1
+                },
+                "okey": {
+                  "count": 4,
+                  "n_faces": 3
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 189,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 72,
+              "n_words": 5657,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 7,
+                  "n_faces": 6
+                }
+              }
+            }
+          }
+        },
+        "labels": {
+          "all_ms_loci": 750,
+          "all_ms_total": 857,
+          "by_ivtff_role": {
+            "L0": 185,
+            "La": 8,
+            "Lc": 26,
+            "Lf": 180,
+            "Ln": 53,
+            "Lp": 5,
+            "Ls": 70,
+            "Lt": 44,
+            "Lx": 8,
+            "Lz": 278
+          },
+          "in_119_photo_scope": 29
+        },
+        "p0_whole_key_loci": {
+          "f103r": [
+            [
+              11,
+              1,
+              11
+            ]
+          ],
+          "f112r": [
+            [
+              18,
+              1,
+              3
+            ]
+          ],
+          "f38v": [
+            [
+              6,
+              1,
+              3
+            ]
+          ],
+          "f42v": [
+            [
+              7,
+              1,
+              3
+            ]
+          ],
+          "f47v": [
+            [
+              11,
+              1,
+              5
+            ]
+          ],
+          "f48r": [
+            [
+              6,
+              1,
+              10
+            ]
+          ],
+          "f58v": [
+            [
+              10,
+              1,
+              3
+            ]
+          ],
+          "f75v": [
+            [
+              12,
+              2,
+              2
+            ]
+          ],
+          "f80v": [
+            [
+              16,
+              1,
+              2
+            ]
+          ],
+          "f88v": [
+            [
+              8,
+              1,
+              8
+            ]
+          ]
+        }
+      },
+      "strict": {
+        "color": {
+          "blue_16": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                40
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 68,
+              "n_words": 5304,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 187,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 51,
+              "n_words": 3805,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_64": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                40
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                82,
+                0,
+                69
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 85,
+              "n_words": 6548,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 187,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 34,
+              "n_words": 2561,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_cyan_inclusive": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                40
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                82,
+                0,
+                69
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 5832,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 187,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3277,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_main": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                40
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                82,
+                0,
+                69
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 5832,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 187,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3277,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_narrow": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                1,
+                61,
+                0,
+                40
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                82,
+                0,
+                69
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 76,
+              "n_words": 5891,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 187,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 43,
+              "n_words": 3218,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "green_negative": {
+            "hits_on_paired_leaves": [
+              [
+                "f48v",
+                "f48r",
+                0,
+                100,
+                1,
+                66
+              ]
+            ],
+            "n_pairs": 25,
+            "no": {
+              "faces": 47,
+              "n_words": 3554,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 1,
+                  "n_faces": 1
+                },
+                "okey": {
+                  "count": 4,
+                  "n_faces": 3
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 187,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 72,
+              "n_words": 5555,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 7,
+                  "n_faces": 6
+                }
+              }
+            }
+          }
+        },
+        "labels": {
+          "all_ms_loci": 736,
+          "all_ms_total": 827,
+          "by_ivtff_role": {
+            "L0": 180,
+            "La": 8,
+            "Lc": 26,
+            "Lf": 172,
+            "Ln": 51,
+            "Lp": 5,
+            "Ls": 63,
+            "Lt": 40,
+            "Lx": 8,
+            "Lz": 274
+          },
+          "in_119_photo_scope": 29
+        },
+        "p0_whole_key_loci": {
+          "f103r": [
+            [
+              11,
+              1,
+              11
+            ]
+          ],
+          "f112r": [
+            [
+              18,
+              1,
+              3
+            ]
+          ],
+          "f38v": [
+            [
+              6,
+              1,
+              3
+            ]
+          ],
+          "f42v": [
+            [
+              7,
+              1,
+              3
+            ]
+          ],
+          "f47v": [
+            [
+              11,
+              1,
+              5
+            ]
+          ],
+          "f48r": [
+            [
+              6,
+              1,
+              10
+            ]
+          ],
+          "f58v": [
+            [
+              10,
+              1,
+              3
+            ]
+          ],
+          "f75v": [
+            [
+              12,
+              2,
+              2
+            ]
+          ],
+          "f80v": [
+            [
+              16,
+              1,
+              2
+            ]
+          ],
+          "f88v": [
+            [
+              8,
+              1,
+              8
+            ]
+          ]
+        }
+      }
+    },
+    "ZL": {
+      "join": {
+        "color": {
+          "blue_16": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                61,
+                0,
+                40
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 68,
+              "n_words": 5495,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 9,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 193,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 51,
+              "n_words": 3976,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 2,
+                  "n_faces": 2
+                }
+              }
+            }
+          },
+          "blue_64": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                61,
+                0,
+                40
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                78,
+                0,
+                65
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 85,
+              "n_words": 6774,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 9,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 193,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 34,
+              "n_words": 2697,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 2,
+                  "n_faces": 2
+                }
+              }
+            }
+          },
+          "blue_cyan_inclusive": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                61,
+                0,
+                40
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                78,
+                0,
+                65
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 6033,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 9,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 193,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3438,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 2,
+                  "n_faces": 2
+                }
+              }
+            }
+          },
+          "blue_main": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                61,
+                0,
+                40
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                78,
+                0,
+                65
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 6033,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 9,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 193,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3438,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 2,
+                  "n_faces": 2
+                }
+              }
+            }
+          },
+          "blue_narrow": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                61,
+                0,
+                40
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                78,
+                0,
+                65
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 76,
+              "n_words": 6091,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 9,
+                  "n_faces": 7
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 193,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 43,
+              "n_words": 3380,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 2,
+                  "n_faces": 2
+                }
+              }
+            }
+          },
+          "green_negative": {
+            "hits_on_paired_leaves": [],
+            "n_pairs": 25,
+            "no": {
+              "faces": 47,
+              "n_words": 3611,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 4,
+                  "n_faces": 3
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 193,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 72,
+              "n_words": 5860,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 7,
+                  "n_faces": 6
+                }
+              }
+            }
+          }
+        },
+        "labels": {
+          "all_ms_loci": 821,
+          "all_ms_total": 918,
+          "by_ivtff_role": {
+            "L0": 184,
+            "La": 7,
+            "Lc": 35,
+            "Lf": 187,
+            "Ln": 61,
+            "Lp": 3,
+            "Ls": 79,
+            "Lt": 48,
+            "Lx": 7,
+            "Lz": 307
+          },
+          "in_119_photo_scope": 27
+        },
+        "p0_whole_key_loci": {
+          "f103r": [
+            [
+              11,
+              1,
+              11
+            ]
+          ],
+          "f38v": [
+            [
+              2,
+              1,
+              3
+            ],
+            [
+              6,
+              1,
+              3
+            ]
+          ],
+          "f47v": [
+            [
+              11,
+              1,
+              5
+            ]
+          ],
+          "f58v": [
+            [
+              10,
+              1,
+              3
+            ]
+          ],
+          "f75v": [
+            [
+              12,
+              2,
+              2
+            ]
+          ],
+          "f80v": [
+            [
+              16,
+              1,
+              2
+            ]
+          ],
+          "f88v": [
+            [
+              8,
+              1,
+              8
+            ]
+          ]
+        }
+      },
+      "split": {
+        "color": {
+          "blue_16": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                66,
+                0,
+                43
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                127,
+                1,
+                76
+              ],
+              [
+                "f4v",
+                "f4r",
+                1,
+                81,
+                0,
+                62
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 68,
+              "n_words": 5910,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 208,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 51,
+              "n_words": 4279,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_64": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                66,
+                0,
+                43
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                81,
+                0,
+                71
+              ],
+              [
+                "f4v",
+                "f4r",
+                1,
+                81,
+                0,
+                62
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 85,
+              "n_words": 7288,
+              "vocab": {
+                "keey": {
+                  "count": 8,
+                  "n_faces": 8
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 208,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 34,
+              "n_words": 2901,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_cyan_inclusive": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                66,
+                0,
+                43
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                81,
+                0,
+                71
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                127,
+                1,
+                76
+              ],
+              [
+                "f4v",
+                "f4r",
+                1,
+                81,
+                0,
+                62
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 6486,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 7
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 208,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3703,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_main": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                66,
+                0,
+                43
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                81,
+                0,
+                71
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                127,
+                1,
+                76
+              ],
+              [
+                "f4v",
+                "f4r",
+                1,
+                81,
+                0,
+                62
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 6486,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 7
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 208,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3703,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "blue_narrow": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                66,
+                0,
+                43
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                81,
+                0,
+                71
+              ],
+              [
+                "f48v",
+                "f48r",
+                0,
+                127,
+                1,
+                76
+              ],
+              [
+                "f4v",
+                "f4r",
+                1,
+                81,
+                0,
+                62
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 76,
+              "n_words": 6549,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 7
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 208,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 43,
+              "n_words": 3640,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 3
+                }
+              }
+            }
+          },
+          "green_negative": {
+            "hits_on_paired_leaves": [
+              [
+                "f48v",
+                "f48r",
+                0,
+                127,
+                1,
+                76
+              ]
+            ],
+            "n_pairs": 25,
+            "no": {
+              "faces": 47,
+              "n_words": 3894,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 2,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 4,
+                  "n_faces": 3
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 208,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 72,
+              "n_words": 6295,
+              "vocab": {
+                "keey": {
+                  "count": 7,
+                  "n_faces": 7
+                },
+                "key": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "okey": {
+                  "count": 7,
+                  "n_faces": 6
+                }
+              }
+            }
+          }
+        },
+        "labels": {
+          "all_ms_loci": 823,
+          "all_ms_total": 959,
+          "by_ivtff_role": {
+            "L0": 192,
+            "La": 8,
+            "Lc": 35,
+            "Lf": 194,
+            "Ln": 62,
+            "Lp": 4,
+            "Ls": 83,
+            "Lt": 51,
+            "Lx": 9,
+            "Lz": 321
+          },
+          "in_119_photo_scope": 27
+        },
+        "p0_whole_key_loci": {
+          "f103r": [
+            [
+              11,
+              1,
+              11
+            ]
+          ],
+          "f111r": [
+            [
+              38,
+              1,
+              10
+            ]
+          ],
+          "f112r": [
+            [
+              18,
+              1,
+              3
+            ]
+          ],
+          "f38v": [
+            [
+              2,
+              1,
+              3
+            ],
+            [
+              6,
+              1,
+              3
+            ]
+          ],
+          "f42v": [
+            [
+              7,
+              1,
+              3
+            ]
+          ],
+          "f47v": [
+            [
+              11,
+              1,
+              5
+            ]
+          ],
+          "f48r": [
+            [
+              6,
+              1,
+              10
+            ]
+          ],
+          "f4v": [
+            [
+              14,
+              1,
+              3
+            ]
+          ],
+          "f58v": [
+            [
+              10,
+              1,
+              3
+            ]
+          ],
+          "f75v": [
+            [
+              12,
+              2,
+              2
+            ]
+          ],
+          "f80v": [
+            [
+              16,
+              1,
+              2
+            ]
+          ],
+          "f88v": [
+            [
+              8,
+              1,
+              8
+            ]
+          ]
+        }
+      },
+      "strict": {
+        "color": {
+          "blue_16": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                56,
+                0,
+                37
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 68,
+              "n_words": 5150,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 180,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 51,
+              "n_words": 3720,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 2,
+                  "n_faces": 2
+                }
+              }
+            }
+          },
+          "blue_64": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                56,
+                0,
+                37
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                75,
+                0,
+                61
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 85,
+              "n_words": 6345,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 180,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 34,
+              "n_words": 2525,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 2,
+                  "n_faces": 2
+                }
+              }
+            }
+          },
+          "blue_cyan_inclusive": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                56,
+                0,
+                37
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                75,
+                0,
+                61
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 5657,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 180,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3213,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 2,
+                  "n_faces": 2
+                }
+              }
+            }
+          },
+          "blue_main": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                56,
+                0,
+                37
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                75,
+                0,
+                61
+              ]
+            ],
+            "n_pairs": 30,
+            "no": {
+              "faces": 75,
+              "n_words": 5657,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 180,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 44,
+              "n_words": 3213,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 2,
+                  "n_faces": 2
+                }
+              }
+            }
+          },
+          "blue_narrow": {
+            "hits_on_paired_leaves": [
+              [
+                "f38v",
+                "f38r",
+                2,
+                56,
+                0,
+                37
+              ],
+              [
+                "f47v",
+                "f47r",
+                1,
+                75,
+                0,
+                61
+              ]
+            ],
+            "n_pairs": 29,
+            "no": {
+              "faces": 76,
+              "n_words": 5711,
+              "vocab": {
+                "keey": {
+                  "count": 6,
+                  "n_faces": 6
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 8,
+                  "n_faces": 6
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 180,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 43,
+              "n_words": 3159,
+              "vocab": {
+                "keey": {
+                  "count": 4,
+                  "n_faces": 3
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 2,
+                  "n_faces": 2
+                }
+              }
+            }
+          },
+          "green_negative": {
+            "hits_on_paired_leaves": [],
+            "n_pairs": 25,
+            "no": {
+              "faces": 47,
+              "n_words": 3373,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 4
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 3,
+                  "n_faces": 2
+                }
+              }
+            },
+            "outside_both_illustration_catalogues": {
+              "faces": 3,
+              "n_words": 180,
+              "vocab": {
+                "keey": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "key": {
+                  "count": 0,
+                  "n_faces": 0
+                },
+                "okey": {
+                  "count": 0,
+                  "n_faces": 0
+                }
+              }
+            },
+            "yes": {
+              "faces": 72,
+              "n_words": 5497,
+              "vocab": {
+                "keey": {
+                  "count": 5,
+                  "n_faces": 5
+                },
+                "key": {
+                  "count": 3,
+                  "n_faces": 2
+                },
+                "okey": {
+                  "count": 7,
+                  "n_faces": 6
+                }
+              }
+            }
+          }
+        },
+        "labels": {
+          "all_ms_loci": 796,
+          "all_ms_total": 881,
+          "by_ivtff_role": {
+            "L0": 177,
+            "La": 6,
+            "Lc": 35,
+            "Lf": 180,
+            "Ln": 60,
+            "Lp": 2,
+            "Ls": 75,
+            "Lt": 46,
+            "Lx": 5,
+            "Lz": 295
+          },
+          "in_119_photo_scope": 27
+        },
+        "p0_whole_key_loci": {
+          "f103r": [
+            [
+              11,
+              1,
+              11
+            ]
+          ],
+          "f38v": [
+            [
+              2,
+              1,
+              3
+            ],
+            [
+              6,
+              1,
+              3
+            ]
+          ],
+          "f47v": [
+            [
+              11,
+              1,
+              5
+            ]
+          ],
+          "f58v": [
+            [
+              10,
+              1,
+              3
+            ]
+          ],
+          "f75v": [
+            [
+              12,
+              2,
+              2
+            ]
+          ],
+          "f80v": [
+            [
+              16,
+              1,
+              2
+            ]
+          ],
+          "f88v": [
+            [
+              8,
+              1,
+              8
+            ]
+          ]
+        }
+      }
+    }
+  }
+}
