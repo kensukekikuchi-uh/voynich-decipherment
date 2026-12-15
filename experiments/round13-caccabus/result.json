@@ -1,0 +1,143 @@
+{
+  "author": {
+    "pdf": "https://www.rainer-hannig.com/app/download/15835537224/Voynich_Hebr%C3%A4isch_von_Rainer%2BHannig_7_6_20.pdf?t=1702590245",
+    "sha256": "86fa8e75a815b7b73ef989195e7f941d223e4a8602872a3bffb51b27767fabe5",
+    "pdf_page": 56,
+    "printed_page": 55,
+    "bbox_pt": [
+      78.86399841308594,
+      721.1890869140625,
+      128.93600463867188,
+      733.1890869140625
+    ],
+    "code_points": [
+      "U+F06F",
+      "U+F068",
+      "U+F06F",
+      "U+F068",
+      "U+F031",
+      "U+F06F",
+      "U+F038",
+      "U+F02A"
+    ],
+    "font": "Voynich-1.01",
+    "keyboard": "ohoh1o8*",
+    "next_span_font": "FrankRuehl",
+    "phonetic": "ekek:eb?",
+    "keyboard_chart": "https://www.voynich.nu/img/extra/v101a.jpg"
+  },
+  "format": {
+    "url": "https://www.voynich.nu/software/ivtt/IVTFF_format.pdf",
+    "sha256": "7ac9c4a82064763cac8767cca6f661cc4e1b4503ab9342acc03032ddb6939d49",
+    "locator_page": 22,
+    "uncertain_page": 24
+  },
+  "scans": {
+    "f8r": {
+      "url": "https://collections.library.yale.edu/iiif/2/1006090/full/full/0/default.jpg",
+      "sha256": "2dfbbfab02ca4220a7ad1ade4b6be69d0401df9a64762e3883ffa87640e07e7e",
+      "native_size": [
+        2660,
+        3719
+      ],
+      "overview_box": [
+        783,
+        985,
+        2133,
+        2305
+      ],
+      "paragraph_middle_end": [
+        1184,
+        1812,
+        2119,
+        2278
+      ],
+      "word_box": [
+        1735,
+        2080,
+        2110,
+        2235
+      ],
+      "conservative_last_y_of_upper_blades": 1600,
+      "min_vertical_gap_px": 480,
+      "twice_entire_word_height_px": 310,
+      "visually_traced_leader": false
+    },
+    "f2v": {
+      "url": "https://collections.library.yale.edu/iiif/2/1006079/full/full/0/default.jpg",
+      "sha256": "ae2e9591c75389fe093e7f35d5c670781d196c253d472030dd4a1d1c86ae1cb7",
+      "native_size": [
+        2771,
+        3797
+      ]
+    }
+  },
+  "edition_audit": {
+    "GC2a-n.txt": {
+      "url": "https://www.voynich.nu/data/GC2a-n.txt",
+      "sha256": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f",
+      "source_locus": "f8r.13",
+      "source_word": "ohoh1o8*",
+      "counts": {
+        "f8r": {
+          "P0": 18,
+          "Pt": 3
+        },
+        "f2v": {
+          "P0": 8
+        }
+      },
+      "Pt_f8r": [
+        "8",
+        "13",
+        "21"
+      ]
+    },
+    "ZL3b-n.txt": {
+      "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+      "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "source_locus": "f8r.13",
+      "source_word": "okokchodg",
+      "counts": {
+        "f8r": {
+          "P0": 18,
+          "Pt": 3
+        },
+        "f2v": {
+          "P0": 8
+        }
+      },
+      "Pt_f8r": [
+        "8",
+        "13",
+        "21"
+      ]
+    },
+    "IT2a-n.txt": {
+      "url": "https://www.voynich.nu/data/IT2a-n.txt",
+      "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+      "source_locus": "f8r.13",
+      "source_word": "okokchodm",
+      "counts": {
+        "f8r": {
+          "P0": 18,
+          "Pt": 3
+        },
+        "f2v": {
+          "P0": 8
+        }
+      },
+      "Pt_f8r": [
+        "8",
+        "13",
+        "21"
+      ]
+    }
+  },
+  "result": {
+    "same_role_pairs": 0,
+    "score": null,
+    "target_text_tested": false,
+    "reason": "Neither plate has an L label. f8r.13 is a Pt without a leaf leader and is too far from either leaf blade."
+  }
+}
