@@ -1,0 +1,95 @@
+original manifest 12/12 verified
+map symbols, prefixes: 31 12
+dictionary: raw and enriched bags identical on (EVA, Hebrew, section); total 549; admitted 438 unique; excluded 111 in target. 4 admitted have explicit alternatives.
+status: {'untested': 549}
+map greedy nfc 7 single-output hits 2 anchor hits 0
+map greedy points_deleted 111 single-output hits 9 anchor hits 0
+map greedy final_shapes_folded 9 single-output hits 2 anchor hits 0
+map greedy both 122 single-output hits 10 anchor hits 0
+map any nfc 7 single-output hits 0 anchor hits 0
+map any points_deleted 121 single-output hits 1 anchor hits 0
+map any final_shapes_folded 9 single-output hits 0 anchor hits 0
+map any both 137 single-output hits 1 anchor hits 1
+map one_prefix_or_any nfc 17 single-output hits 0 anchor hits 0
+map one_prefix_or_any points_deleted 130 single-output hits 1 anchor hits 0
+map one_prefix_or_any final_shapes_folded 21 single-output hits 0 anchor hits 0
+map one_prefix_or_any both 147 single-output hits 1 anchor hits 1
+paired-length-and-section null, exact expected matches 32.51565752 singleton strata 53
+locus aiin strict-greedy ['עַיִן'] all-split skeleton ['איינ', 'אינ', 'יינ', 'עינ'] plus prefix skeleton ['איינ', 'אינ', 'יינ', 'עינ'] own lexicon ['עַיִן'] same selected folios in evidence ['f113r']
+locus daiin strict-greedy ['דעַיִן'] all-split skeleton ['דאיינ', 'דאינ', 'דיינ', 'דעינ'] plus prefix skeleton ['דאיינ', 'דאינ', 'דיינ', 'דעינ'] own lexicon ['דִּין'] same selected folios in evidence ['f113r', 'f51r', 'f77v']
+locus dain strict-greedy ['דַינ'] all-split skeleton ['דאינ', 'דינ'] plus prefix skeleton ['דאינ', 'דינ'] own lexicon ['דָּן'] same selected folios in evidence []
+locus din strict-greedy ['דינ'] all-split skeleton ['דינ'] plus prefix skeleton ['דינ'] own lexicon [] same selected folios in evidence []
+exact-table procedure excludes aliases 14
+R7 label validiert control description selected folios already listed ['f113r', 'f51r', 'f77v']
+api fixed GET lookup aiin ['עַיִן', 'found', 'untested']
+api fixed GET lookup daiin ['דִּין', 'found', 'untested']
+api fixed GET lookup dain ['דָּן', 'found', 'untested']
+api fixed GET lookup din None
+atlas OID1006270 f113r.6.w5 [750, 503, 836, 531] ['aiin', 'aiin', 'aiin']
+atlas OID1006270 f113r.11.w1 [250, 778, 358, 812] ['daiin', 'daiin', 'daiin']
+ZL3b per-folio evidence sensitivity [('f113r', 137, 136, 49, 49), ('f51r', 26, 24, 6, 5), ('f77v', 117, 117, 51, 51)]
+ZL3b daiin 13
+ZL3b daiin_line_heads 5
+ZL3b daiin_para_heads 0
+ZL3b direct_din_slots 0
+ZL3b inline_not_front_para_mark 0
+ZL3b lexical_pairs 654
+ZL3b line_heads 89
+ZL3b lines 103
+ZL3b lookup 280
+ZL3b lookup_no_eval_folio_named_anywhere 1
+ZL3b lookup_same_folio_named 277
+ZL3b map_lex_hit 106
+ZL3b map_lex_hit_same_folio_named 105
+ZL3b map_lex_no_eval_folio_named_anywhere 0
+ZL3b outside_earliest_folio_field 280
+ZL3b para_heads 18
+ZL3b phrase_partner_אמת 0
+ZL3b phrase_partner_בית 0
+ZL3b phrase_partner_בעל 0
+ZL3b readable 807
+ZL3b daiin physical line heads {'f113r': [11, 38], 'f51r': [4], 'f77v': [20, 24]}
+IT2a per-folio evidence sensitivity [('f113r', 156, 155, 61, 60), ('f51r', 28, 27, 6, 6), ('f77v', 142, 139, 65, 63)]
+IT2a daiin 15
+IT2a daiin_line_heads 5
+IT2a daiin_para_heads 0
+IT2a direct_din_slots 0
+IT2a inline_not_front_para_mark 0
+IT2a lexical_pairs 821
+IT2a line_heads 103
+IT2a lines 103
+IT2a lookup 326
+IT2a lookup_no_eval_folio_named_anywhere 4
+IT2a lookup_same_folio_named 321
+IT2a map_lex_hit 132
+IT2a map_lex_hit_same_folio_named 129
+IT2a map_lex_no_eval_folio_named_anywhere 3
+IT2a outside_earliest_folio_field 326
+IT2a para_heads 20
+IT2a phrase_partner_אמת 0
+IT2a phrase_partner_בית 0
+IT2a phrase_partner_בעל 0
+IT2a readable 929
+IT2a daiin physical line heads {'f113r': [11, 38], 'f51r': [4], 'f77v': [20, 24]}
+RF1b-e per-folio evidence sensitivity [('f113r', 139, 138, 50, 50), ('f51r', 26, 24, 6, 5), ('f77v', 124, 123, 52, 51)]
+RF1b-e daiin 12
+RF1b-e daiin_line_heads 5
+RF1b-e daiin_para_heads 0
+RF1b-e direct_din_slots 0
+RF1b-e inline_not_front_para_mark 0
+RF1b-e lexical_pairs 596
+RF1b-e line_heads 93
+RF1b-e lines 103
+RF1b-e lookup 289
+RF1b-e lookup_no_eval_folio_named_anywhere 2
+RF1b-e lookup_same_folio_named 285
+RF1b-e map_lex_hit 108
+RF1b-e map_lex_hit_same_folio_named 106
+RF1b-e map_lex_no_eval_folio_named_anywhere 1
+RF1b-e outside_earliest_folio_field 289
+RF1b-e para_heads 0
+RF1b-e phrase_partner_אמת 0
+RF1b-e phrase_partner_בית 0
+RF1b-e phrase_partner_בעל 0
+RF1b-e readable 788
+RF1b-e daiin physical line heads {'f113r': [11, 38], 'f51r': [4], 'f77v': [20, 24]}

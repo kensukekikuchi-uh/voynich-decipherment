@@ -1,0 +1,13 @@
+input	source	identifier	used_for	not_established
+original-pack	../round62-kiltau-archive/SHA256SUMS	1fbfbfbb0f100d77d96b94360a7559fc905ad4c4e8b8f640cdd97ce0b8dd4f5f	twelve items checked and input/replay scripts reproduced	original preserved; this is separate from the 173-row audit
+author-archive	https://voynich.kiltau.com/archive	9.25.1 archive notice	author disclaims current reading and differentiation versus controls	not an independent replication of the author's larger validation suite
+mapping	https://voynich.kiltau.com/api/mapping	049fc82fb9ad887c991ace79a9c9c36bf740718e3b348efe8e33b9630708de2d	31 shape entries and 12 prefixes, fixed observed literal table	grammar and lookup are not subsumed
+lexicon	https://voynich.kiltau.com/api/lexicon	1a0ead0956cf3d3ff52b384293eaae1a3d43b593bbd0c7534c09b47258fe2054	549 rows, 438 exact; early occurrence and evidence separated	not unattested text or source-author holdout
+lexicon-raw	https://voynich.kiltau.com/api/lexicon?raw=true	654143e788a2cea4f626eadef10062093d9903ee6e27d643f46d25764e59cf6b	same lexical fields as enriched version; no second project	source dependence remains
+rules	https://voynich.kiltau.com/api/rules	6d98c743eae691bbf37e49591d34a119a440c6fdc511fb24ec410e65b0045600	R7 already lists all three folios; validiert plus description field	no linguistic interpretation from structural counters
+translate-example	https://voynich.kiltau.com/api/translate?text=aiin%20daiin%20dain%20din	0aecaea079fed09101c7b65676292466757562dae766acf59ac470963e5ff2e0	3 exact dictionary hits, 1 null	distinguish grammar field and verb forms from literal transform
+Yale-f113r	https://collections.library.yale.edu/iiif/2/1006270/full/full/0/default.jpg	ad748f9012b174be520b7ac837fdadf913e49a696323920ca655ecf5474afb5c	f113r.6.w5 at (750,503,836,531); f113r.11.w1 at (250,778,358,812); latter has extra leading d-like glyph	nonblinded shape observations do not fix Hebrew letters
+atlas-position	https://simoneresearch.com/research/voynich/explorer/data/v1/folio/f113r.json	415f8771288aff0e5c345a286005e6f12f0fcd1ba4fb3f9aa1f4429c6f91bca5	coordinates and site association; 3 transcriptions agree on aiin versus daiin	same physical manuscript, indexed transcriptions
+Mishnah	https://www.sefaria.org/Mishnah_Sanhedrin.11.1	public chapter and verse	historical witness printed by modern edition for בית דין	not date or source of manuscript
+Maimonides	https://he.wikisource.org/wiki/רמב%22ם_הלכות_סנהדרין_והעונשין_המסורין_להם_כא	public chapter 21	בעל דין appears in the treatise	no assumption a legal-register text was being encoded
+Talmud	https://www.sefaria.org/Shabbat.10a	public chapter and page	דין אמת occurs	reference testimony not a Voynich reading
