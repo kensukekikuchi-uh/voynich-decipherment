@@ -1,0 +1,560 @@
+{
+  "ZL3b-n": {
+    "real": {
+      "fold_test_sizes": [
+        619,
+        283,
+        125,
+        348,
+        302
+      ],
+      "n_leaves": 98,
+      "n_selected": 1677,
+      "n_target": 498,
+      "target": "m",
+      "ending_counts": {
+        "n": 33,
+        "iin": 343,
+        "s": 24,
+        "l": 369,
+        "m": 498,
+        "r": 265,
+        "in": 145
+      },
+      "base_logloss_bits": 0.8437318,
+      "models": {
+        "r": {
+          "bits_gained": 0.0037345,
+          "p005_div7_lower": -0.0013432,
+          "lo95": -0.000358,
+          "hi95": 0.0079391,
+          "n_folds_beta_positive": 5,
+          "mean_standardized_beta": 0.19296
+        },
+        "l": {
+          "bits_gained": 0.001796,
+          "p005_div7_lower": -0.0058067,
+          "lo95": -0.0041202,
+          "hi95": 0.0072668,
+          "n_folds_beta_positive": 5,
+          "mean_standardized_beta": 0.3017
+        },
+        "s": {
+          "bits_gained": -0.0022967,
+          "p005_div7_lower": -0.0042479,
+          "lo95": -0.0038562,
+          "hi95": -0.000916,
+          "n_folds_beta_positive": 4,
+          "mean_standardized_beta": 0.04942
+        },
+        "n": {
+          "bits_gained": -0.0017163,
+          "p005_div7_lower": -0.0043029,
+          "lo95": -0.0037471,
+          "hi95": 0.0003041,
+          "n_folds_beta_positive": 4,
+          "mean_standardized_beta": 0.05002
+        },
+        "in": {
+          "bits_gained": -0.0005055,
+          "p005_div7_lower": -0.0022315,
+          "lo95": -0.0018662,
+          "hi95": 0.0008741,
+          "n_folds_beta_positive": 1,
+          "mean_standardized_beta": -0.04994
+        },
+        "iin": {
+          "bits_gained": 0.006594,
+          "p005_div7_lower": -0.0018579,
+          "lo95": 0.0001015,
+          "hi95": 0.0131601,
+          "n_folds_beta_positive": 0,
+          "mean_standardized_beta": -0.42456
+        },
+        "all": {
+          "bits_gained": 0.0019821,
+          "p005_div7_lower": -0.0081248,
+          "lo95": -0.0059733,
+          "hi95": 0.0102079
+        }
+      }
+    },
+    "simulated_r": {
+      "fold_test_sizes": [
+        425,
+        215,
+        74,
+        248,
+        217
+      ],
+      "n_leaves": 96,
+      "n_selected": 1179,
+      "n_target": 265,
+      "target": "r",
+      "ending_counts": {
+        "n": 33,
+        "iin": 343,
+        "s": 24,
+        "l": 369,
+        "r": 265,
+        "in": 145
+      },
+      "base_logloss_bits": 0.7507421,
+      "models": {
+        "r": {
+          "bits_gained": -0.0012644,
+          "p005_div7_lower": -0.0041933,
+          "lo95": -0.0035579,
+          "hi95": 0.0013089,
+          "n_folds_beta_positive": 3,
+          "mean_standardized_beta": 0.04107
+        },
+        "l": {
+          "bits_gained": -0.0007627,
+          "p005_div7_lower": -0.0034813,
+          "lo95": -0.0029082,
+          "hi95": 0.0014482,
+          "n_folds_beta_positive": 2,
+          "mean_standardized_beta": -0.04143
+        },
+        "s": {
+          "bits_gained": -0.0054786,
+          "p005_div7_lower": -0.0110311,
+          "lo95": -0.0097338,
+          "hi95": -0.0013964,
+          "n_folds_beta_positive": 2,
+          "mean_standardized_beta": 0.0069
+        },
+        "n": {
+          "bits_gained": -0.0001178,
+          "p005_div7_lower": -0.0060879,
+          "lo95": -0.0047623,
+          "hi95": 0.0039415,
+          "n_folds_beta_positive": 0,
+          "mean_standardized_beta": -0.16212
+        },
+        "in": {
+          "bits_gained": -0.0002087,
+          "p005_div7_lower": -0.0050314,
+          "lo95": -0.0038249,
+          "hi95": 0.0027506,
+          "n_folds_beta_positive": 0,
+          "mean_standardized_beta": -0.14243
+        },
+        "iin": {
+          "bits_gained": -0.0042224,
+          "p005_div7_lower": -0.0093031,
+          "lo95": -0.0080818,
+          "hi95": -0.0010543,
+          "n_folds_beta_positive": 4,
+          "mean_standardized_beta": 0.08493
+        },
+        "all": {
+          "bits_gained": -0.0103064,
+          "p005_div7_lower": -0.0218799,
+          "lo95": -0.0193518,
+          "hi95": -0.0020285
+        }
+      }
+    },
+    "simulated_l": {
+      "fold_test_sizes": [
+        425,
+        215,
+        74,
+        248,
+        217
+      ],
+      "n_leaves": 96,
+      "n_selected": 1179,
+      "n_target": 369,
+      "target": "l",
+      "ending_counts": {
+        "n": 33,
+        "iin": 343,
+        "s": 24,
+        "l": 369,
+        "r": 265,
+        "in": 145
+      },
+      "base_logloss_bits": 0.8517008,
+      "models": {
+        "r": {
+          "bits_gained": -8.9e-06,
+          "p005_div7_lower": -0.0009458,
+          "lo95": -0.0007408,
+          "hi95": 0.0006789,
+          "n_folds_beta_positive": 4,
+          "mean_standardized_beta": 0.02868
+        },
+        "l": {
+          "bits_gained": 0.0014484,
+          "p005_div7_lower": -0.0046703,
+          "lo95": -0.0034183,
+          "hi95": 0.0061436,
+          "n_folds_beta_positive": 5,
+          "mean_standardized_beta": 0.31162
+        },
+        "s": {
+          "bits_gained": -0.0030257,
+          "p005_div7_lower": -0.0083803,
+          "lo95": -0.0072661,
+          "hi95": 0.0007249,
+          "n_folds_beta_positive": 3,
+          "mean_standardized_beta": -0.04567
+        },
+        "n": {
+          "bits_gained": 0.0034527,
+          "p005_div7_lower": -0.0027816,
+          "lo95": -0.0014228,
+          "hi95": 0.0083847,
+          "n_folds_beta_positive": 5,
+          "mean_standardized_beta": 0.13755
+        },
+        "in": {
+          "bits_gained": -0.0003039,
+          "p005_div7_lower": -0.0020761,
+          "lo95": -0.0017181,
+          "hi95": 0.0011411,
+          "n_folds_beta_positive": 3,
+          "mean_standardized_beta": 0.02739
+        },
+        "iin": {
+          "bits_gained": 0.0040591,
+          "p005_div7_lower": -0.0027461,
+          "lo95": -0.00139,
+          "hi95": 0.0094917,
+          "n_folds_beta_positive": 0,
+          "mean_standardized_beta": -0.33714
+        },
+        "all": {
+          "bits_gained": 0.0022695,
+          "p005_div7_lower": -0.0073881,
+          "lo95": -0.0054941,
+          "hi95": 0.0100123
+        }
+      }
+    },
+    "simulated_iin": {
+      "fold_test_sizes": [
+        425,
+        215,
+        74,
+        248,
+        217
+      ],
+      "n_leaves": 96,
+      "n_selected": 1179,
+      "n_target": 343,
+      "target": "iin",
+      "ending_counts": {
+        "n": 33,
+        "iin": 343,
+        "s": 24,
+        "l": 369,
+        "r": 265,
+        "in": 145
+      },
+      "base_logloss_bits": 0.7395051,
+      "models": {
+        "r": {
+          "bits_gained": -0.002034,
+          "p005_div7_lower": -0.0048876,
+          "lo95": -0.0042616,
+          "hi95": 0.0002019,
+          "n_folds_beta_positive": 3,
+          "mean_standardized_beta": -0.00481
+        },
+        "l": {
+          "bits_gained": 1.5e-06,
+          "p005_div7_lower": -0.0049701,
+          "lo95": -0.0038504,
+          "hi95": 0.0036957,
+          "n_folds_beta_positive": 0,
+          "mean_standardized_beta": -0.34991
+        },
+        "s": {
+          "bits_gained": -0.0018856,
+          "p005_div7_lower": -0.0054346,
+          "lo95": -0.0047367,
+          "hi95": 0.0006237,
+          "n_folds_beta_positive": 0,
+          "mean_standardized_beta": -0.25292
+        },
+        "n": {
+          "bits_gained": 0.0006216,
+          "p005_div7_lower": -0.0014395,
+          "lo95": -0.0010445,
+          "hi95": 0.0022963,
+          "n_folds_beta_positive": 0,
+          "mean_standardized_beta": -0.03187
+        },
+        "in": {
+          "bits_gained": 0.0005109,
+          "p005_div7_lower": -0.0024125,
+          "lo95": -0.0019027,
+          "hi95": 0.0028412,
+          "n_folds_beta_positive": 0,
+          "mean_standardized_beta": -0.09816
+        },
+        "iin": {
+          "bits_gained": 0.0013986,
+          "p005_div7_lower": -0.0044772,
+          "lo95": -0.0032447,
+          "hi95": 0.0057609,
+          "n_folds_beta_positive": 5,
+          "mean_standardized_beta": 0.20993
+        },
+        "all": {
+          "bits_gained": -0.0035915,
+          "p005_div7_lower": -0.0119274,
+          "lo95": -0.0101615,
+          "hi95": 0.002737
+        }
+      }
+    },
+    "leave_section_out": {
+      "fold_test_sizes": [
+        26,
+        248,
+        48,
+        676,
+        94,
+        495,
+        90
+      ],
+      "n_leaves": 98,
+      "n_selected": 1677,
+      "n_target": 498,
+      "target": "m",
+      "ending_counts": {
+        "iin": 343,
+        "m": 498,
+        "l": 369,
+        "r": 265,
+        "in": 145,
+        "n": 33,
+        "s": 24
+      },
+      "base_logloss_bits": 0.8794728,
+      "models": {
+        "r": {
+          "bits_gained": -0.0020965,
+          "p005_div7_lower": -0.0086439,
+          "lo95": -0.0072592,
+          "hi95": 0.0030955,
+          "n_folds_beta_positive": 7,
+          "mean_standardized_beta": 0.2051
+        },
+        "l": {
+          "bits_gained": 0.0048739,
+          "p005_div7_lower": -0.0010093,
+          "lo95": 0.0001891,
+          "hi95": 0.0094116,
+          "n_folds_beta_positive": 7,
+          "mean_standardized_beta": 0.29228
+        },
+        "s": {
+          "bits_gained": -0.0006121,
+          "p005_div7_lower": -0.0035263,
+          "lo95": -0.0029855,
+          "hi95": 0.0020458,
+          "n_folds_beta_positive": 5,
+          "mean_standardized_beta": 0.04139
+        },
+        "n": {
+          "bits_gained": -0.0011782,
+          "p005_div7_lower": -0.0043556,
+          "lo95": -0.0036473,
+          "hi95": 0.001089,
+          "n_folds_beta_positive": 6,
+          "mean_standardized_beta": 0.04068
+        },
+        "in": {
+          "bits_gained": -0.0012461,
+          "p005_div7_lower": -0.0043197,
+          "lo95": -0.0037155,
+          "hi95": 0.0012227,
+          "n_folds_beta_positive": 1,
+          "mean_standardized_beta": -0.06295
+        },
+        "iin": {
+          "bits_gained": 0.0069937,
+          "p005_div7_lower": -0.0008168,
+          "lo95": 0.0006575,
+          "hi95": 0.0137017,
+          "n_folds_beta_positive": 0,
+          "mean_standardized_beta": -0.42367
+        },
+        "all": {
+          "bits_gained": 0.0022421,
+          "p005_div7_lower": -0.0091719,
+          "lo95": -0.0067405,
+          "hi95": 0.011671
+        }
+      }
+    }
+  },
+  "RF1b-er": {
+    "real": {
+      "fold_test_sizes": [
+        684,
+        331,
+        146,
+        385,
+        333
+      ],
+      "n_leaves": 99,
+      "n_selected": 1879,
+      "n_target": 560,
+      "target": "m",
+      "ending_counts": {
+        "n": 36,
+        "iin": 387,
+        "s": 32,
+        "l": 411,
+        "m": 560,
+        "r": 302,
+        "in": 151
+      },
+      "base_logloss_bits": 0.8557253,
+      "models": {
+        "r": {
+          "bits_gained": 0.0038495,
+          "p005_div7_lower": -0.0009262,
+          "lo95": -1.62e-05,
+          "hi95": 0.0075962,
+          "n_folds_beta_positive": 5,
+          "mean_standardized_beta": 0.16472
+        },
+        "l": {
+          "bits_gained": 0.0016603,
+          "p005_div7_lower": -0.0030156,
+          "lo95": -0.0021725,
+          "hi95": 0.0052337,
+          "n_folds_beta_positive": 5,
+          "mean_standardized_beta": 0.28208
+        },
+        "s": {
+          "bits_gained": -0.0016398,
+          "p005_div7_lower": -0.0030305,
+          "lo95": -0.0027782,
+          "hi95": -0.0006132,
+          "n_folds_beta_positive": 4,
+          "mean_standardized_beta": 0.01614
+        },
+        "n": {
+          "bits_gained": -0.0024818,
+          "p005_div7_lower": -0.0042824,
+          "lo95": -0.0038655,
+          "hi95": -0.0011307,
+          "n_folds_beta_positive": 2,
+          "mean_standardized_beta": -0.00307
+        },
+        "in": {
+          "bits_gained": -0.0006023,
+          "p005_div7_lower": -0.0030996,
+          "lo95": -0.0025061,
+          "hi95": 0.0010553,
+          "n_folds_beta_positive": 0,
+          "mean_standardized_beta": -0.07553
+        },
+        "iin": {
+          "bits_gained": 0.0054645,
+          "p005_div7_lower": -0.000977,
+          "lo95": 0.0001599,
+          "hi95": 0.0105751,
+          "n_folds_beta_positive": 0,
+          "mean_standardized_beta": -0.35837
+        },
+        "all": {
+          "bits_gained": 0.001295,
+          "p005_div7_lower": -0.0070011,
+          "lo95": -0.0051501,
+          "hi95": 0.0075107
+        }
+      }
+    }
+  },
+  "IT2a-n": {
+    "real": {
+      "fold_test_sizes": [
+        727,
+        335,
+        153,
+        407,
+        352
+      ],
+      "n_leaves": 99,
+      "n_selected": 1974,
+      "n_target": 606,
+      "target": "m",
+      "ending_counts": {
+        "n": 41,
+        "iin": 393,
+        "s": 39,
+        "l": 427,
+        "m": 606,
+        "r": 303,
+        "in": 165
+      },
+      "base_logloss_bits": 0.8638182,
+      "models": {
+        "r": {
+          "bits_gained": 0.0028654,
+          "p005_div7_lower": -0.0009281,
+          "lo95": -0.0002322,
+          "hi95": 0.0058934,
+          "n_folds_beta_positive": 5,
+          "mean_standardized_beta": 0.15778
+        },
+        "l": {
+          "bits_gained": 0.0011787,
+          "p005_div7_lower": -0.0033412,
+          "lo95": -0.0024082,
+          "hi95": 0.0044774,
+          "n_folds_beta_positive": 5,
+          "mean_standardized_beta": 0.24574
+        },
+        "s": {
+          "bits_gained": -0.0013987,
+          "p005_div7_lower": -0.0027628,
+          "lo95": -0.00246,
+          "hi95": -0.0004223,
+          "n_folds_beta_positive": 4,
+          "mean_standardized_beta": 0.01607
+        },
+        "n": {
+          "bits_gained": -0.0007906,
+          "p005_div7_lower": -0.0023994,
+          "lo95": -0.0020444,
+          "hi95": 0.0004148,
+          "n_folds_beta_positive": 4,
+          "mean_standardized_beta": 0.02528
+        },
+        "in": {
+          "bits_gained": -0.0006778,
+          "p005_div7_lower": -0.0024487,
+          "lo95": -0.0020004,
+          "hi95": 0.0004391,
+          "n_folds_beta_positive": 1,
+          "mean_standardized_beta": -0.03945
+        },
+        "iin": {
+          "bits_gained": 0.0052426,
+          "p005_div7_lower": -0.0008539,
+          "lo95": 9.9e-05,
+          "hi95": 0.0103556,
+          "n_folds_beta_positive": 0,
+          "mean_standardized_beta": -0.37488
+        },
+        "all": {
+          "bits_gained": 0.0027147,
+          "p005_div7_lower": -0.0041541,
+          "lo95": -0.0027212,
+          "hi95": 0.0079856
+        }
+      }
+    }
+  }
+}

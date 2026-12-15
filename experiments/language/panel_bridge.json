@@ -1,0 +1,1670 @@
+{
+  "ZL3b-n": {
+    "True": {
+      "P": {
+        "panels": 15,
+        "labels": 202,
+        "tests": {
+          "exact_word": {
+            "obs": 11.0,
+            "null": 9.899195,
+            "z": 0.441,
+            "p_one": 0.41145,
+            "p_maxT": 0.7568
+          },
+          "contiguous": {
+            "obs": 26.0,
+            "null": 23.545177,
+            "z": 0.758,
+            "p_one": 0.27505,
+            "p_maxT": 0.62825
+          },
+          "rare_contiguous": {
+            "obs": 1.0,
+            "null": 0.107455,
+            "z": 2.882,
+            "p_one": 0.1075,
+            "p_maxT": 0.11145
+          },
+          "end_in_body": {
+            "obs": 5.0,
+            "null": 3.434672,
+            "z": 0.711,
+            "p_one": 0.3152,
+            "p_maxT": 0.6758
+          },
+          "long_contiguous": {
+            "obs": 6.0,
+            "null": 3.380519,
+            "z": 1.794,
+            "p_one": 0.06615,
+            "p_maxT": 0.2136
+          },
+          "whole_rare": {
+            "obs": 1.0,
+            "null": 0.107455,
+            "z": 2.882,
+            "p_one": 0.1075,
+            "p_maxT": 0.11145
+          },
+          "shape_ngram": {
+            "obs": 2.411196,
+            "null": 2.205119,
+            "z": 3.064,
+            "p_one": 0.00085,
+            "p_maxT": 0.00525
+          }
+        }
+      },
+      "B": {
+        "panels": 10,
+        "labels": 94,
+        "tests": {
+          "exact_word": {
+            "obs": 19.0,
+            "null": 16.493825,
+            "z": 1.067,
+            "p_one": 0.1962,
+            "p_maxT": 0.4904
+          },
+          "contiguous": {
+            "obs": 32.0,
+            "null": 30.60378,
+            "z": 0.457,
+            "p_one": 0.3929,
+            "p_maxT": 0.7616
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 9.0,
+            "null": 8.570479,
+            "z": 0.19,
+            "p_one": 0.4882,
+            "p_maxT": 0.851
+          },
+          "long_contiguous": {
+            "obs": 6.0,
+            "null": 5.109755,
+            "z": 0.726,
+            "p_one": 0.37285,
+            "p_maxT": 0.6487
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 2.067442,
+            "null": 2.035379,
+            "z": 0.524,
+            "p_one": 0.303,
+            "p_maxT": 0.73985
+          }
+        }
+      },
+      "Z": {
+        "panels": 12,
+        "labels": 240,
+        "tests": {
+          "exact_word": {
+            "obs": 12.0,
+            "null": 10.252563,
+            "z": 0.794,
+            "p_one": 0.28125,
+            "p_maxT": 0.67655
+          },
+          "contiguous": {
+            "obs": 27.0,
+            "null": 24.411071,
+            "z": 0.761,
+            "p_one": 0.2783,
+            "p_maxT": 0.69
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 1.0,
+            "null": 0.373119,
+            "z": 1.139,
+            "p_one": 0.3387,
+            "p_maxT": 0.53725
+          },
+          "long_contiguous": {
+            "obs": 9.0,
+            "null": 7.137157,
+            "z": 0.973,
+            "p_one": 0.2734,
+            "p_maxT": 0.6291
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 2.476308,
+            "null": 2.464887,
+            "z": 0.149,
+            "p_one": 0.4385,
+            "p_maxT": 0.848
+          }
+        }
+      },
+      "A": {
+        "panels": 4,
+        "labels": 64,
+        "tests": {
+          "exact_word": {
+            "obs": 1.0,
+            "null": 1.00045,
+            "z": -0.001,
+            "p_one": 0.7466,
+            "p_maxT": 1.0
+          },
+          "contiguous": {
+            "obs": 2.0,
+            "null": 2.240262,
+            "z": -0.205,
+            "p_one": 0.74575,
+            "p_maxT": 1.0
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 0.0,
+            "null": 0.253863,
+            "z": -0.583,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 0.0,
+            "null": 0.735737,
+            "z": -1.239,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 0.681541,
+            "null": 0.666772,
+            "z": 0.471,
+            "p_one": 0.373,
+            "p_maxT": 0.62075
+          }
+        }
+      },
+      "all": {
+        "panels": 41,
+        "labels": 600,
+        "tests": {
+          "exact_word": {
+            "obs": 43.0,
+            "null": 37.629831,
+            "z": 1.298,
+            "p_one": 0.1215,
+            "p_maxT": 0.425
+          },
+          "contiguous": {
+            "obs": 87.0,
+            "null": 80.764438,
+            "z": 1.085,
+            "p_one": 0.15845,
+            "p_maxT": 0.46765
+          },
+          "rare_contiguous": {
+            "obs": 1.0,
+            "null": 0.112856,
+            "z": 2.804,
+            "p_one": 0.1129,
+            "p_maxT": 0.121
+          },
+          "end_in_body": {
+            "obs": 15.0,
+            "null": 12.654383,
+            "z": 0.718,
+            "p_one": 0.2806,
+            "p_maxT": 0.6651
+          },
+          "long_contiguous": {
+            "obs": 21.0,
+            "null": 16.337717,
+            "z": 1.683,
+            "p_one": 0.069,
+            "p_maxT": 0.26925
+          },
+          "whole_rare": {
+            "obs": 1.0,
+            "null": 0.112856,
+            "z": 2.804,
+            "p_one": 0.1129,
+            "p_maxT": 0.121
+          },
+          "shape_ngram": {
+            "obs": 7.636487,
+            "null": 7.372158,
+            "z": 2.157,
+            "p_one": 0.0155,
+            "p_maxT": 0.16665
+          }
+        }
+      }
+    },
+    "False": {
+      "P": {
+        "panels": 15,
+        "labels": 225,
+        "tests": {
+          "exact_word": {
+            "obs": 11.0,
+            "null": 9.899195,
+            "z": 0.441,
+            "p_one": 0.41145,
+            "p_maxT": 0.74315
+          },
+          "contiguous": {
+            "obs": 27.0,
+            "null": 24.105855,
+            "z": 0.862,
+            "p_one": 0.23745,
+            "p_maxT": 0.56815
+          },
+          "rare_contiguous": {
+            "obs": 1.0,
+            "null": 0.107455,
+            "z": 2.882,
+            "p_one": 0.1075,
+            "p_maxT": 0.11175
+          },
+          "end_in_body": {
+            "obs": 5.0,
+            "null": 3.434672,
+            "z": 0.711,
+            "p_one": 0.3152,
+            "p_maxT": 0.66285
+          },
+          "long_contiguous": {
+            "obs": 6.0,
+            "null": 3.380519,
+            "z": 1.794,
+            "p_one": 0.06615,
+            "p_maxT": 0.21185
+          },
+          "whole_rare": {
+            "obs": 1.0,
+            "null": 0.107455,
+            "z": 2.882,
+            "p_one": 0.1075,
+            "p_maxT": 0.11175
+          },
+          "shape_ngram": {
+            "obs": 2.479765,
+            "null": 2.261442,
+            "z": 3.213,
+            "p_one": 0.00025,
+            "p_maxT": 0.00245
+          }
+        }
+      },
+      "B": {
+        "panels": 11,
+        "labels": 109,
+        "tests": {
+          "exact_word": {
+            "obs": 19.0,
+            "null": 16.735887,
+            "z": 0.981,
+            "p_one": 0.2289,
+            "p_maxT": 0.526
+          },
+          "contiguous": {
+            "obs": 32.0,
+            "null": 31.167008,
+            "z": 0.264,
+            "p_one": 0.45675,
+            "p_maxT": 0.8318
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.090405,
+            "z": -0.315,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 9.0,
+            "null": 8.375519,
+            "z": 0.279,
+            "p_one": 0.4562,
+            "p_maxT": 0.8163
+          },
+          "long_contiguous": {
+            "obs": 6.0,
+            "null": 4.986149,
+            "z": 0.817,
+            "p_one": 0.33005,
+            "p_maxT": 0.63415
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 2.225116,
+            "null": 2.166623,
+            "z": 0.956,
+            "p_one": 0.17485,
+            "p_maxT": 0.5289
+          }
+        }
+      },
+      "Z": {
+        "panels": 12,
+        "labels": 293,
+        "tests": {
+          "exact_word": {
+            "obs": 12.0,
+            "null": 10.624881,
+            "z": 0.617,
+            "p_one": 0.3452,
+            "p_maxT": 0.7312
+          },
+          "contiguous": {
+            "obs": 28.0,
+            "null": 25.284564,
+            "z": 0.774,
+            "p_one": 0.27,
+            "p_maxT": 0.68665
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 1.0,
+            "null": 0.495375,
+            "z": 0.777,
+            "p_one": 0.4153,
+            "p_maxT": 0.676
+          },
+          "long_contiguous": {
+            "obs": 10.0,
+            "null": 8.010651,
+            "z": 0.991,
+            "p_one": 0.25845,
+            "p_maxT": 0.5106
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 2.536946,
+            "null": 2.513076,
+            "z": 0.359,
+            "p_one": 0.3681,
+            "p_maxT": 0.812
+          }
+        }
+      },
+      "A": {
+        "panels": 4,
+        "labels": 74,
+        "tests": {
+          "exact_word": {
+            "obs": 1.0,
+            "null": 1.00045,
+            "z": -0.001,
+            "p_one": 0.7466,
+            "p_maxT": 1.0
+          },
+          "contiguous": {
+            "obs": 2.0,
+            "null": 2.240262,
+            "z": -0.205,
+            "p_one": 0.74575,
+            "p_maxT": 1.0
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 0.0,
+            "null": 0.253863,
+            "z": -0.583,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 0.0,
+            "null": 0.735737,
+            "z": -1.239,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 0.709201,
+            "null": 0.708108,
+            "z": 0.032,
+            "p_one": 0.53435,
+            "p_maxT": 0.8712
+          }
+        }
+      },
+      "all": {
+        "panels": 42,
+        "labels": 701,
+        "tests": {
+          "exact_word": {
+            "obs": 43.0,
+            "null": 38.316416,
+            "z": 1.126,
+            "p_one": 0.1608,
+            "p_maxT": 0.5017
+          },
+          "contiguous": {
+            "obs": 89.0,
+            "null": 82.819941,
+            "z": 1.039,
+            "p_one": 0.1736,
+            "p_maxT": 0.552
+          },
+          "rare_contiguous": {
+            "obs": 1.0,
+            "null": 0.20451,
+            "z": 1.869,
+            "p_one": 0.19535,
+            "p_maxT": 0.2784
+          },
+          "end_in_body": {
+            "obs": 15.0,
+            "null": 12.59423,
+            "z": 0.748,
+            "p_one": 0.272,
+            "p_maxT": 0.667
+          },
+          "long_contiguous": {
+            "obs": 22.0,
+            "null": 17.141407,
+            "z": 1.71,
+            "p_one": 0.0612,
+            "p_maxT": 0.3195
+          },
+          "whole_rare": {
+            "obs": 1.0,
+            "null": 0.111506,
+            "z": 2.823,
+            "p_one": 0.11155,
+            "p_maxT": 0.1184
+          },
+          "shape_ngram": {
+            "obs": 7.951028,
+            "null": 7.650072,
+            "z": 2.529,
+            "p_one": 0.00515,
+            "p_maxT": 0.13255
+          }
+        }
+      }
+    }
+  },
+  "RF1b-er": {
+    "True": {
+      "P": {
+        "panels": 15,
+        "labels": 211,
+        "tests": {
+          "exact_word": {
+            "obs": 11.0,
+            "null": 8.230362,
+            "z": 1.177,
+            "p_one": 0.172,
+            "p_maxT": 0.41595
+          },
+          "contiguous": {
+            "obs": 23.0,
+            "null": 20.954448,
+            "z": 0.686,
+            "p_one": 0.3161,
+            "p_maxT": 0.6772
+          },
+          "rare_contiguous": {
+            "obs": 1.0,
+            "null": 0.107455,
+            "z": 2.882,
+            "p_one": 0.1075,
+            "p_maxT": 0.11035
+          },
+          "end_in_body": {
+            "obs": 5.0,
+            "null": 3.498175,
+            "z": 0.683,
+            "p_one": 0.3195,
+            "p_maxT": 0.71055
+          },
+          "long_contiguous": {
+            "obs": 4.0,
+            "null": 2.774489,
+            "z": 0.964,
+            "p_one": 0.28135,
+            "p_maxT": 0.5918
+          },
+          "whole_rare": {
+            "obs": 1.0,
+            "null": 0.107455,
+            "z": 2.882,
+            "p_one": 0.1075,
+            "p_maxT": 0.11035
+          },
+          "shape_ngram": {
+            "obs": 2.318989,
+            "null": 2.149052,
+            "z": 2.634,
+            "p_one": 0.0037,
+            "p_maxT": 0.11345
+          }
+        }
+      },
+      "B": {
+        "panels": 10,
+        "labels": 100,
+        "tests": {
+          "exact_word": {
+            "obs": 19.0,
+            "null": 16.60693,
+            "z": 0.986,
+            "p_one": 0.2158,
+            "p_maxT": 0.48725
+          },
+          "contiguous": {
+            "obs": 30.0,
+            "null": 30.00435,
+            "z": -0.002,
+            "p_one": 0.57665,
+            "p_maxT": 1.0
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 6.0,
+            "null": 8.181309,
+            "z": -1.01,
+            "p_one": 0.9043,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 6.0,
+            "null": 5.308065,
+            "z": 0.594,
+            "p_one": 0.41295,
+            "p_maxT": 0.7003
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 1.908767,
+            "null": 1.87543,
+            "z": 0.653,
+            "p_one": 0.25625,
+            "p_maxT": 0.6051
+          }
+        }
+      },
+      "Z": {
+        "panels": 12,
+        "labels": 261,
+        "tests": {
+          "exact_word": {
+            "obs": 14.0,
+            "null": 12.113956,
+            "z": 0.785,
+            "p_one": 0.27905,
+            "p_maxT": 0.6553
+          },
+          "contiguous": {
+            "obs": 28.0,
+            "null": 25.774639,
+            "z": 0.556,
+            "p_one": 0.3482,
+            "p_maxT": 0.7362
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 0.0,
+            "null": 0.370719,
+            "z": -0.636,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 9.0,
+            "null": 8.633632,
+            "z": 0.165,
+            "p_one": 0.5224,
+            "p_maxT": 0.8417
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 2.498367,
+            "null": 2.4774,
+            "z": 0.341,
+            "p_one": 0.3903,
+            "p_maxT": 0.7816
+          }
+        }
+      },
+      "A": {
+        "panels": 4,
+        "labels": 70,
+        "tests": {
+          "exact_word": {
+            "obs": 0.0,
+            "null": 0.749387,
+            "z": -0.899,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "contiguous": {
+            "obs": 2.0,
+            "null": 2.250713,
+            "z": -0.162,
+            "p_one": 0.66425,
+            "p_maxT": 1.0
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 0.0,
+            "null": 0.253863,
+            "z": -0.583,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 0.0,
+            "null": 0.989599,
+            "z": -1.71,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 0.697684,
+            "null": 0.702272,
+            "z": -0.108,
+            "p_one": 0.616,
+            "p_maxT": 1.0
+          }
+        }
+      },
+      "all": {
+        "panels": 41,
+        "labels": 642,
+        "tests": {
+          "exact_word": {
+            "obs": 44.0,
+            "null": 37.670184,
+            "z": 1.5,
+            "p_one": 0.08665,
+            "p_maxT": 0.32865
+          },
+          "contiguous": {
+            "obs": 83.0,
+            "null": 78.930997,
+            "z": 0.69,
+            "p_one": 0.2756,
+            "p_maxT": 0.65505
+          },
+          "rare_contiguous": {
+            "obs": 1.0,
+            "null": 0.112856,
+            "z": 2.804,
+            "p_one": 0.1129,
+            "p_maxT": 0.11995
+          },
+          "end_in_body": {
+            "obs": 11.0,
+            "null": 12.319666,
+            "z": -0.411,
+            "p_one": 0.6993,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 19.0,
+            "null": 17.668333,
+            "z": 0.465,
+            "p_one": 0.39085,
+            "p_maxT": 0.76695
+          },
+          "whole_rare": {
+            "obs": 1.0,
+            "null": 0.112856,
+            "z": 2.804,
+            "p_one": 0.1129,
+            "p_maxT": 0.11995
+          },
+          "shape_ngram": {
+            "obs": 7.423808,
+            "null": 7.204294,
+            "z": 1.986,
+            "p_one": 0.02255,
+            "p_maxT": 0.18625
+          }
+        }
+      }
+    },
+    "False": {
+      "P": {
+        "panels": 15,
+        "labels": 226,
+        "tests": {
+          "exact_word": {
+            "obs": 11.0,
+            "null": 8.230362,
+            "z": 1.177,
+            "p_one": 0.172,
+            "p_maxT": 0.415
+          },
+          "contiguous": {
+            "obs": 23.0,
+            "null": 20.954448,
+            "z": 0.686,
+            "p_one": 0.3161,
+            "p_maxT": 0.6747
+          },
+          "rare_contiguous": {
+            "obs": 1.0,
+            "null": 0.107455,
+            "z": 2.882,
+            "p_one": 0.1075,
+            "p_maxT": 0.11035
+          },
+          "end_in_body": {
+            "obs": 5.0,
+            "null": 3.498175,
+            "z": 0.683,
+            "p_one": 0.3195,
+            "p_maxT": 0.70775
+          },
+          "long_contiguous": {
+            "obs": 4.0,
+            "null": 2.774489,
+            "z": 0.964,
+            "p_one": 0.28135,
+            "p_maxT": 0.5915
+          },
+          "whole_rare": {
+            "obs": 1.0,
+            "null": 0.107455,
+            "z": 2.882,
+            "p_one": 0.1075,
+            "p_maxT": 0.11035
+          },
+          "shape_ngram": {
+            "obs": 2.372788,
+            "null": 2.177784,
+            "z": 3.126,
+            "p_one": 0.0004,
+            "p_maxT": 0.00315
+          }
+        }
+      },
+      "B": {
+        "panels": 11,
+        "labels": 110,
+        "tests": {
+          "exact_word": {
+            "obs": 19.0,
+            "null": 16.824441,
+            "z": 0.907,
+            "p_one": 0.24385,
+            "p_maxT": 0.5979
+          },
+          "contiguous": {
+            "obs": 30.0,
+            "null": 30.264063,
+            "z": -0.092,
+            "p_one": 0.6012,
+            "p_maxT": 1.0
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.090405,
+            "z": -0.315,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 6.0,
+            "null": 8.0083,
+            "z": -0.924,
+            "p_one": 0.8831,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 6.0,
+            "null": 5.173409,
+            "z": 0.709,
+            "p_one": 0.3698,
+            "p_maxT": 0.69345
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 2.028784,
+            "null": 1.981842,
+            "z": 0.853,
+            "p_one": 0.19675,
+            "p_maxT": 0.6025
+          }
+        }
+      },
+      "Z": {
+        "panels": 12,
+        "labels": 297,
+        "tests": {
+          "exact_word": {
+            "obs": 14.0,
+            "null": 12.113956,
+            "z": 0.785,
+            "p_one": 0.27905,
+            "p_maxT": 0.65425
+          },
+          "contiguous": {
+            "obs": 28.0,
+            "null": 25.774639,
+            "z": 0.556,
+            "p_one": 0.3482,
+            "p_maxT": 0.73545
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 0.0,
+            "null": 0.370719,
+            "z": -0.636,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 9.0,
+            "null": 8.633632,
+            "z": 0.165,
+            "p_one": 0.5224,
+            "p_maxT": 0.83935
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 2.508921,
+            "null": 2.502102,
+            "z": 0.103,
+            "p_one": 0.4698,
+            "p_maxT": 0.84665
+          }
+        }
+      },
+      "A": {
+        "panels": 4,
+        "labels": 76,
+        "tests": {
+          "exact_word": {
+            "obs": 0.0,
+            "null": 0.749387,
+            "z": -0.899,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "contiguous": {
+            "obs": 2.0,
+            "null": 2.250713,
+            "z": -0.162,
+            "p_one": 0.66425,
+            "p_maxT": 1.0
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 0.0,
+            "null": 0.253863,
+            "z": -0.583,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 0.0,
+            "null": 0.989599,
+            "z": -1.71,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 0.697295,
+            "null": 0.70342,
+            "z": -0.128,
+            "p_one": 0.57365,
+            "p_maxT": 1.0
+          }
+        }
+      },
+      "all": {
+        "panels": 42,
+        "labels": 709,
+        "tests": {
+          "exact_word": {
+            "obs": 44.0,
+            "null": 37.966798,
+            "z": 1.422,
+            "p_one": 0.09985,
+            "p_maxT": 0.4107
+          },
+          "contiguous": {
+            "obs": 83.0,
+            "null": 79.251063,
+            "z": 0.625,
+            "p_one": 0.2994,
+            "p_maxT": 0.70005
+          },
+          "rare_contiguous": {
+            "obs": 1.0,
+            "null": 0.20451,
+            "z": 1.869,
+            "p_one": 0.19535,
+            "p_maxT": 0.2855
+          },
+          "end_in_body": {
+            "obs": 11.0,
+            "null": 12.154908,
+            "z": -0.362,
+            "p_one": 0.6847,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 19.0,
+            "null": 17.583129,
+            "z": 0.492,
+            "p_one": 0.3776,
+            "p_maxT": 0.769
+          },
+          "whole_rare": {
+            "obs": 1.0,
+            "null": 0.111506,
+            "z": 2.823,
+            "p_one": 0.11155,
+            "p_maxT": 0.11885
+          },
+          "shape_ngram": {
+            "obs": 7.607789,
+            "null": 7.366235,
+            "z": 2.063,
+            "p_one": 0.01785,
+            "p_maxT": 0.178
+          }
+        }
+      }
+    }
+  },
+  "IT2a-n": {
+    "True": {
+      "P": {
+        "panels": 15,
+        "labels": 202,
+        "tests": {
+          "exact_word": {
+            "obs": 11.0,
+            "null": 8.574379,
+            "z": 1.033,
+            "p_one": 0.2145,
+            "p_maxT": 0.56315
+          },
+          "contiguous": {
+            "obs": 26.0,
+            "null": 20.630382,
+            "z": 1.581,
+            "p_one": 0.07885,
+            "p_maxT": 0.35485
+          },
+          "rare_contiguous": {
+            "obs": 2.0,
+            "null": 0.273614,
+            "z": 3.546,
+            "p_one": 0.0192,
+            "p_maxT": 0.02025
+          },
+          "end_in_body": {
+            "obs": 4.0,
+            "null": 3.00065,
+            "z": 0.53,
+            "p_one": 0.37685,
+            "p_maxT": 0.75555
+          },
+          "long_contiguous": {
+            "obs": 6.0,
+            "null": 2.775289,
+            "z": 2.658,
+            "p_one": 0.0173,
+            "p_maxT": 0.0416
+          },
+          "whole_rare": {
+            "obs": 1.0,
+            "null": 0.166158,
+            "z": 2.24,
+            "p_one": 0.1662,
+            "p_maxT": 0.20455
+          },
+          "shape_ngram": {
+            "obs": 2.367763,
+            "null": 2.197191,
+            "z": 2.351,
+            "p_one": 0.0109,
+            "p_maxT": 0.05855
+          }
+        }
+      },
+      "B": {
+        "panels": 10,
+        "labels": 97,
+        "tests": {
+          "exact_word": {
+            "obs": 21.0,
+            "null": 17.087854,
+            "z": 1.744,
+            "p_one": 0.0647,
+            "p_maxT": 0.1743
+          },
+          "contiguous": {
+            "obs": 33.0,
+            "null": 31.107005,
+            "z": 0.638,
+            "p_one": 0.32655,
+            "p_maxT": 0.69515
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 8.0,
+            "null": 7.973849,
+            "z": 0.012,
+            "p_one": 0.5642,
+            "p_maxT": 0.88425
+          },
+          "long_contiguous": {
+            "obs": 6.0,
+            "null": 5.016151,
+            "z": 0.833,
+            "p_one": 0.3359,
+            "p_maxT": 0.65725
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 1.888434,
+            "null": 1.836509,
+            "z": 1.011,
+            "p_one": 0.1596,
+            "p_maxT": 0.4227
+          }
+        }
+      },
+      "Z": {
+        "panels": 12,
+        "labels": 241,
+        "tests": {
+          "exact_word": {
+            "obs": 16.0,
+            "null": 13.0081,
+            "z": 1.212,
+            "p_one": 0.1638,
+            "p_maxT": 0.53605
+          },
+          "contiguous": {
+            "obs": 27.0,
+            "null": 23.772089,
+            "z": 0.894,
+            "p_one": 0.2331,
+            "p_maxT": 0.63825
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.123056,
+            "z": -0.375,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 0.0,
+            "null": 0.250813,
+            "z": -0.53,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 11.0,
+            "null": 8.377419,
+            "z": 1.116,
+            "p_one": 0.1885,
+            "p_maxT": 0.5938
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 2.295778,
+            "null": 2.279582,
+            "z": 0.268,
+            "p_one": 0.40045,
+            "p_maxT": 0.82175
+          }
+        }
+      },
+      "A": {
+        "panels": 4,
+        "labels": 70,
+        "tests": {
+          "exact_word": {
+            "obs": 1.0,
+            "null": 1.0022,
+            "z": -0.003,
+            "p_one": 0.66565,
+            "p_maxT": 1.0
+          },
+          "contiguous": {
+            "obs": 2.0,
+            "null": 2.252463,
+            "z": -0.153,
+            "p_one": 0.66565,
+            "p_maxT": 1.0
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 0.0,
+            "null": 0.253863,
+            "z": -0.583,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 0.0,
+            "null": 0.747937,
+            "z": -1.256,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 0.632752,
+            "null": 0.623342,
+            "z": 0.219,
+            "p_one": 0.45585,
+            "p_maxT": 0.8286
+          }
+        }
+      },
+      "all": {
+        "panels": 41,
+        "labels": 610,
+        "tests": {
+          "exact_word": {
+            "obs": 49.0,
+            "null": 39.644832,
+            "z": 2.249,
+            "p_one": 0.01745,
+            "p_maxT": 0.0992
+          },
+          "contiguous": {
+            "obs": 88.0,
+            "null": 77.701635,
+            "z": 1.722,
+            "p_one": 0.0524,
+            "p_maxT": 0.3314
+          },
+          "rare_contiguous": {
+            "obs": 2.0,
+            "null": 0.40952,
+            "z": 2.688,
+            "p_one": 0.04945,
+            "p_maxT": 0.0668
+          },
+          "end_in_body": {
+            "obs": 12.0,
+            "null": 11.504475,
+            "z": 0.166,
+            "p_one": 0.4848,
+            "p_maxT": 0.9017
+          },
+          "long_contiguous": {
+            "obs": 23.0,
+            "null": 16.874694,
+            "z": 2.064,
+            "p_one": 0.0318,
+            "p_maxT": 0.24765
+          },
+          "whole_rare": {
+            "obs": 1.0,
+            "null": 0.169058,
+            "z": 2.217,
+            "p_one": 0.1691,
+            "p_maxT": 0.22395
+          },
+          "shape_ngram": {
+            "obs": 7.184727,
+            "null": 6.936885,
+            "z": 2.145,
+            "p_one": 0.0156,
+            "p_maxT": 0.23555
+          }
+        }
+      }
+    },
+    "False": {
+      "P": {
+        "panels": 15,
+        "labels": 223,
+        "tests": {
+          "exact_word": {
+            "obs": 11.0,
+            "null": 8.574379,
+            "z": 1.033,
+            "p_one": 0.2145,
+            "p_maxT": 0.5576
+          },
+          "contiguous": {
+            "obs": 26.0,
+            "null": 20.630382,
+            "z": 1.581,
+            "p_one": 0.07885,
+            "p_maxT": 0.3525
+          },
+          "rare_contiguous": {
+            "obs": 2.0,
+            "null": 0.273614,
+            "z": 3.546,
+            "p_one": 0.0192,
+            "p_maxT": 0.02025
+          },
+          "end_in_body": {
+            "obs": 4.0,
+            "null": 3.00065,
+            "z": 0.53,
+            "p_one": 0.37685,
+            "p_maxT": 0.74715
+          },
+          "long_contiguous": {
+            "obs": 6.0,
+            "null": 2.775289,
+            "z": 2.658,
+            "p_one": 0.0173,
+            "p_maxT": 0.0416
+          },
+          "whole_rare": {
+            "obs": 1.0,
+            "null": 0.166158,
+            "z": 2.24,
+            "p_one": 0.1662,
+            "p_maxT": 0.2044
+          },
+          "shape_ngram": {
+            "obs": 2.456163,
+            "null": 2.273293,
+            "z": 2.736,
+            "p_one": 0.0036,
+            "p_maxT": 0.0325
+          }
+        }
+      },
+      "B": {
+        "panels": 11,
+        "labels": 110,
+        "tests": {
+          "exact_word": {
+            "obs": 21.0,
+            "null": 17.445822,
+            "z": 1.543,
+            "p_one": 0.0959,
+            "p_maxT": 0.31805
+          },
+          "contiguous": {
+            "obs": 33.0,
+            "null": 31.80279,
+            "z": 0.389,
+            "p_one": 0.41335,
+            "p_maxT": 0.78965
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.090405,
+            "z": -0.315,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 8.0,
+            "null": 7.907595,
+            "z": 0.042,
+            "p_one": 0.5583,
+            "p_maxT": 0.93155
+          },
+          "long_contiguous": {
+            "obs": 6.0,
+            "null": 4.891645,
+            "z": 0.927,
+            "p_one": 0.2969,
+            "p_maxT": 0.62695
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 1.950048,
+            "null": 1.908164,
+            "z": 0.871,
+            "p_one": 0.19295,
+            "p_maxT": 0.63295
+          }
+        }
+      },
+      "Z": {
+        "panels": 12,
+        "labels": 295,
+        "tests": {
+          "exact_word": {
+            "obs": 16.0,
+            "null": 13.0081,
+            "z": 1.212,
+            "p_one": 0.1638,
+            "p_maxT": 0.5366
+          },
+          "contiguous": {
+            "obs": 27.0,
+            "null": 23.772089,
+            "z": 0.894,
+            "p_one": 0.2331,
+            "p_maxT": 0.63855
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.123056,
+            "z": -0.375,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 0.0,
+            "null": 0.250813,
+            "z": -0.53,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 11.0,
+            "null": 8.377419,
+            "z": 1.116,
+            "p_one": 0.1885,
+            "p_maxT": 0.5937
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 2.281364,
+            "null": 2.273502,
+            "z": 0.134,
+            "p_one": 0.44885,
+            "p_maxT": 0.86695
+          }
+        }
+      },
+      "A": {
+        "panels": 4,
+        "labels": 76,
+        "tests": {
+          "exact_word": {
+            "obs": 1.0,
+            "null": 1.0022,
+            "z": -0.003,
+            "p_one": 0.66565,
+            "p_maxT": 1.0
+          },
+          "contiguous": {
+            "obs": 2.0,
+            "null": 2.252463,
+            "z": -0.153,
+            "p_one": 0.66565,
+            "p_maxT": 1.0
+          },
+          "rare_contiguous": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "end_in_body": {
+            "obs": 0.0,
+            "null": 0.253863,
+            "z": -0.583,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "long_contiguous": {
+            "obs": 0.0,
+            "null": 0.747937,
+            "z": -1.256,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "whole_rare": {
+            "obs": 0.0,
+            "null": 0.0,
+            "z": 0.0,
+            "p_one": 1.0,
+            "p_maxT": 1.0
+          },
+          "shape_ngram": {
+            "obs": 0.660105,
+            "null": 0.65042,
+            "z": 0.207,
+            "p_one": 0.45355,
+            "p_maxT": 0.8286
+          }
+        }
+      },
+      "all": {
+        "panels": 42,
+        "labels": 704,
+        "tests": {
+          "exact_word": {
+            "obs": 49.0,
+            "null": 40.045702,
+            "z": 2.109,
+            "p_one": 0.02705,
+            "p_maxT": 0.25285
+          },
+          "contiguous": {
+            "obs": 88.0,
+            "null": 78.467723,
+            "z": 1.568,
+            "p_one": 0.0715,
+            "p_maxT": 0.35855
+          },
+          "rare_contiguous": {
+            "obs": 2.0,
+            "null": 0.497525,
+            "z": 2.294,
+            "p_one": 0.0758,
+            "p_maxT": 0.11985
+          },
+          "end_in_body": {
+            "obs": 12.0,
+            "null": 11.436022,
+            "z": 0.191,
+            "p_one": 0.48175,
+            "p_maxT": 0.90865
+          },
+          "long_contiguous": {
+            "obs": 23.0,
+            "null": 16.839842,
+            "z": 2.069,
+            "p_one": 0.0302,
+            "p_maxT": 0.26125
+          },
+          "whole_rare": {
+            "obs": 1.0,
+            "null": 0.166908,
+            "z": 2.234,
+            "p_one": 0.16695,
+            "p_maxT": 0.2298
+          },
+          "shape_ngram": {
+            "obs": 7.34768,
+            "null": 7.10707,
+            "z": 2.148,
+            "p_one": 0.0174,
+            "p_maxT": 0.24535
+          }
+        }
+      }
+    }
+  }
+}

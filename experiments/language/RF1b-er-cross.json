@@ -1,0 +1,686 @@
+{
+  "nymph": {
+    "train_labels": 175,
+    "train_paragraph": 2043,
+    "test_labels": 61,
+    "test_nonlabels": 2548,
+    "full": {
+      "auc": 0.80953,
+      "comparable_pairs": 3935,
+      "strata": 25,
+      "tokens_in_strata": 1568,
+      "novel": {
+        "auc": 0.75863,
+        "comparable_pairs": 1332,
+        "strata": 22,
+        "tokens_in_strata": 722
+      },
+      "by_page": {
+        "f75v": {
+          "auc": 0.72899,
+          "comparable_pairs": 1273,
+          "strata": 4,
+          "tokens_in_strata": 287
+        },
+        "f77r": {
+          "auc": 0.95676,
+          "comparable_pairs": 185,
+          "strata": 3,
+          "tokens_in_strata": 188
+        },
+        "f77v": {
+          "auc": 0.89655,
+          "comparable_pairs": 58,
+          "strata": 1,
+          "tokens_in_strata": 31
+        },
+        "f80r": {
+          "auc": 0.88165,
+          "comparable_pairs": 883,
+          "strata": 4,
+          "tokens_in_strata": 295
+        },
+        "f82r": {
+          "auc": 0.91901,
+          "comparable_pairs": 463,
+          "strata": 4,
+          "tokens_in_strata": 183
+        },
+        "f82v": {
+          "auc": 0.92754,
+          "comparable_pairs": 345,
+          "strata": 4,
+          "tokens_in_strata": 229
+        },
+        "f83v": {
+          "auc": 0.98462,
+          "comparable_pairs": 65,
+          "strata": 1,
+          "tokens_in_strata": 66
+        },
+        "f84r": {
+          "auc": 0.6644,
+          "comparable_pairs": 663,
+          "strata": 4,
+          "tokens_in_strata": 289
+        }
+      },
+      "by_page_wins": 8,
+      "by_page_comparable": 8
+    },
+    "no_ends": {
+      "auc": 0.79047,
+      "comparable_pairs": 3935,
+      "strata": 25,
+      "tokens_in_strata": 1568,
+      "novel": {
+        "auc": 0.7211,
+        "comparable_pairs": 1332,
+        "strata": 22,
+        "tokens_in_strata": 722
+      },
+      "by_page": {
+        "f75v": {
+          "auc": 0.80204,
+          "comparable_pairs": 1273,
+          "strata": 4,
+          "tokens_in_strata": 287
+        },
+        "f77r": {
+          "auc": 0.82432,
+          "comparable_pairs": 185,
+          "strata": 3,
+          "tokens_in_strata": 188
+        },
+        "f77v": {
+          "auc": 0.67241,
+          "comparable_pairs": 58,
+          "strata": 1,
+          "tokens_in_strata": 31
+        },
+        "f80r": {
+          "auc": 0.83805,
+          "comparable_pairs": 883,
+          "strata": 4,
+          "tokens_in_strata": 295
+        },
+        "f82r": {
+          "auc": 0.85421,
+          "comparable_pairs": 463,
+          "strata": 4,
+          "tokens_in_strata": 183
+        },
+        "f82v": {
+          "auc": 0.88116,
+          "comparable_pairs": 345,
+          "strata": 4,
+          "tokens_in_strata": 229
+        },
+        "f83v": {
+          "auc": 0.99231,
+          "comparable_pairs": 65,
+          "strata": 1,
+          "tokens_in_strata": 66
+        },
+        "f84r": {
+          "auc": 0.59427,
+          "comparable_pairs": 663,
+          "strata": 4,
+          "tokens_in_strata": 289
+        }
+      },
+      "by_page_wins": 8,
+      "by_page_comparable": 8
+    }
+  },
+  "tub_tube_other": {
+    "train_labels": 175,
+    "train_paragraph": 2043,
+    "test_labels": 39,
+    "test_nonlabels": 2737,
+    "full": {
+      "auc": 0.87712,
+      "comparable_pairs": 1945,
+      "strata": 24,
+      "tokens_in_strata": 1233,
+      "novel": {
+        "auc": 0.81069,
+        "comparable_pairs": 795,
+        "strata": 21,
+        "tokens_in_strata": 576
+      },
+      "by_page": {
+        "f75v": {
+          "auc": 0.60619,
+          "comparable_pairs": 339,
+          "strata": 3,
+          "tokens_in_strata": 216
+        },
+        "f77r": {
+          "auc": 0.96144,
+          "comparable_pairs": 402,
+          "strata": 2,
+          "tokens_in_strata": 137
+        },
+        "f77v": {
+          "auc": 0.96341,
+          "comparable_pairs": 164,
+          "strata": 4,
+          "tokens_in_strata": 168
+        },
+        "f78r": {
+          "auc": 0.98639,
+          "comparable_pairs": 147,
+          "strata": 4,
+          "tokens_in_strata": 148
+        },
+        "f82r": {
+          "auc": 1.0,
+          "comparable_pairs": 108,
+          "strata": 2,
+          "tokens_in_strata": 110
+        },
+        "f82v": {
+          "auc": 0.87339,
+          "comparable_pairs": 387,
+          "strata": 2,
+          "tokens_in_strata": 129
+        },
+        "f83r": {
+          "auc": 0.96815,
+          "comparable_pairs": 157,
+          "strata": 3,
+          "tokens_in_strata": 117
+        },
+        "f83v": {
+          "auc": 0.93578,
+          "comparable_pairs": 109,
+          "strata": 2,
+          "tokens_in_strata": 74
+        },
+        "f84r": {
+          "auc": 0.84091,
+          "comparable_pairs": 132,
+          "strata": 2,
+          "tokens_in_strata": 134
+        }
+      },
+      "by_page_wins": 9,
+      "by_page_comparable": 9
+    },
+    "no_ends": {
+      "auc": 0.87789,
+      "comparable_pairs": 1945,
+      "strata": 24,
+      "tokens_in_strata": 1233,
+      "novel": {
+        "auc": 0.83648,
+        "comparable_pairs": 795,
+        "strata": 21,
+        "tokens_in_strata": 576
+      },
+      "by_page": {
+        "f75v": {
+          "auc": 0.57522,
+          "comparable_pairs": 339,
+          "strata": 3,
+          "tokens_in_strata": 216
+        },
+        "f77r": {
+          "auc": 0.95149,
+          "comparable_pairs": 402,
+          "strata": 2,
+          "tokens_in_strata": 137
+        },
+        "f77v": {
+          "auc": 0.9939,
+          "comparable_pairs": 164,
+          "strata": 4,
+          "tokens_in_strata": 168
+        },
+        "f78r": {
+          "auc": 0.96599,
+          "comparable_pairs": 147,
+          "strata": 4,
+          "tokens_in_strata": 148
+        },
+        "f82r": {
+          "auc": 1.0,
+          "comparable_pairs": 108,
+          "strata": 2,
+          "tokens_in_strata": 110
+        },
+        "f82v": {
+          "auc": 0.85788,
+          "comparable_pairs": 387,
+          "strata": 2,
+          "tokens_in_strata": 129
+        },
+        "f83r": {
+          "auc": 0.98726,
+          "comparable_pairs": 157,
+          "strata": 3,
+          "tokens_in_strata": 117
+        },
+        "f83v": {
+          "auc": 0.91743,
+          "comparable_pairs": 109,
+          "strata": 2,
+          "tokens_in_strata": 74
+        },
+        "f84r": {
+          "auc": 0.98485,
+          "comparable_pairs": 132,
+          "strata": 2,
+          "tokens_in_strata": 134
+        }
+      },
+      "by_page_wins": 9,
+      "by_page_comparable": 9
+    }
+  },
+  "zodiac": {
+    "train_labels": 175,
+    "train_paragraph": 2043,
+    "test_labels": 261,
+    "test_nonlabels": 902,
+    "full": {
+      "auc": 0.68744,
+      "comparable_pairs": 3105,
+      "strata": 64,
+      "tokens_in_strata": 928,
+      "novel": {
+        "auc": 0.6766,
+        "comparable_pairs": 1342,
+        "strata": 56,
+        "tokens_in_strata": 535
+      },
+      "by_page": {
+        "f70v1": {
+          "auc": 0.78481,
+          "comparable_pairs": 79,
+          "strata": 4,
+          "tokens_in_strata": 38
+        },
+        "f70v2": {
+          "auc": 0.91327,
+          "comparable_pairs": 392,
+          "strata": 6,
+          "tokens_in_strata": 104
+        },
+        "f71r": {
+          "auc": 0.835,
+          "comparable_pairs": 100,
+          "strata": 5,
+          "tokens_in_strata": 53
+        },
+        "f71v": {
+          "auc": 0.60843,
+          "comparable_pairs": 83,
+          "strata": 5,
+          "tokens_in_strata": 66
+        },
+        "f72r1": {
+          "auc": 0.93548,
+          "comparable_pairs": 93,
+          "strata": 4,
+          "tokens_in_strata": 38
+        },
+        "f72r2": {
+          "auc": 0.91176,
+          "comparable_pairs": 306,
+          "strata": 5,
+          "tokens_in_strata": 78
+        },
+        "f72r3": {
+          "auc": 0.90871,
+          "comparable_pairs": 241,
+          "strata": 7,
+          "tokens_in_strata": 124
+        },
+        "f72v1": {
+          "auc": 0.49882,
+          "comparable_pairs": 423,
+          "strata": 5,
+          "tokens_in_strata": 83
+        },
+        "f72v2": {
+          "auc": 0.56461,
+          "comparable_pairs": 356,
+          "strata": 6,
+          "tokens_in_strata": 82
+        },
+        "f72v3": {
+          "auc": 0.69915,
+          "comparable_pairs": 354,
+          "strata": 6,
+          "tokens_in_strata": 98
+        },
+        "f73r": {
+          "auc": 0.62582,
+          "comparable_pairs": 306,
+          "strata": 6,
+          "tokens_in_strata": 81
+        },
+        "f73v": {
+          "auc": 0.38844,
+          "comparable_pairs": 372,
+          "strata": 5,
+          "tokens_in_strata": 83
+        }
+      },
+      "by_page_wins": 10,
+      "by_page_comparable": 12
+    },
+    "no_ends": {
+      "auc": 0.6839,
+      "comparable_pairs": 3105,
+      "strata": 64,
+      "tokens_in_strata": 928,
+      "novel": {
+        "auc": 0.6494,
+        "comparable_pairs": 1342,
+        "strata": 56,
+        "tokens_in_strata": 535
+      },
+      "by_page": {
+        "f70v1": {
+          "auc": 0.65823,
+          "comparable_pairs": 79,
+          "strata": 4,
+          "tokens_in_strata": 38
+        },
+        "f70v2": {
+          "auc": 0.89413,
+          "comparable_pairs": 392,
+          "strata": 6,
+          "tokens_in_strata": 104
+        },
+        "f71r": {
+          "auc": 0.905,
+          "comparable_pairs": 100,
+          "strata": 5,
+          "tokens_in_strata": 53
+        },
+        "f71v": {
+          "auc": 0.58434,
+          "comparable_pairs": 83,
+          "strata": 5,
+          "tokens_in_strata": 66
+        },
+        "f72r1": {
+          "auc": 0.91935,
+          "comparable_pairs": 93,
+          "strata": 4,
+          "tokens_in_strata": 38
+        },
+        "f72r2": {
+          "auc": 0.89706,
+          "comparable_pairs": 306,
+          "strata": 5,
+          "tokens_in_strata": 78
+        },
+        "f72r3": {
+          "auc": 0.92531,
+          "comparable_pairs": 241,
+          "strata": 7,
+          "tokens_in_strata": 124
+        },
+        "f72v1": {
+          "auc": 0.45035,
+          "comparable_pairs": 423,
+          "strata": 5,
+          "tokens_in_strata": 83
+        },
+        "f72v2": {
+          "auc": 0.57584,
+          "comparable_pairs": 356,
+          "strata": 6,
+          "tokens_in_strata": 82
+        },
+        "f72v3": {
+          "auc": 0.69774,
+          "comparable_pairs": 354,
+          "strata": 6,
+          "tokens_in_strata": 98
+        },
+        "f73r": {
+          "auc": 0.62255,
+          "comparable_pairs": 306,
+          "strata": 6,
+          "tokens_in_strata": 81
+        },
+        "f73v": {
+          "auc": 0.44624,
+          "comparable_pairs": 372,
+          "strata": 5,
+          "tokens_in_strata": 83
+        }
+      },
+      "by_page_wins": 10,
+      "by_page_comparable": 12
+    }
+  },
+  "star_circle": {
+    "train_labels": 175,
+    "train_paragraph": 2043,
+    "test_labels": 60,
+    "test_nonlabels": 70,
+    "full": {
+      "auc": 0.69388,
+      "comparable_pairs": 147,
+      "strata": 13,
+      "tokens_in_strata": 103,
+      "novel": {
+        "auc": 0.63889,
+        "comparable_pairs": 72,
+        "strata": 10,
+        "tokens_in_strata": 61
+      },
+      "by_page": {
+        "f68r1": {
+          "auc": 0.34483,
+          "comparable_pairs": 29,
+          "strata": 4,
+          "tokens_in_strata": 27
+        },
+        "f68r2": {
+          "auc": 0.55769,
+          "comparable_pairs": 52,
+          "strata": 5,
+          "tokens_in_strata": 34
+        },
+        "f68r3": {
+          "auc": 0.95455,
+          "comparable_pairs": 66,
+          "strata": 4,
+          "tokens_in_strata": 42
+        }
+      },
+      "by_page_wins": 2,
+      "by_page_comparable": 3
+    },
+    "no_ends": {
+      "auc": 0.70748,
+      "comparable_pairs": 147,
+      "strata": 13,
+      "tokens_in_strata": 103,
+      "novel": {
+        "auc": 0.63889,
+        "comparable_pairs": 72,
+        "strata": 10,
+        "tokens_in_strata": 61
+      },
+      "by_page": {
+        "f68r1": {
+          "auc": 0.32759,
+          "comparable_pairs": 29,
+          "strata": 4,
+          "tokens_in_strata": 27
+        },
+        "f68r2": {
+          "auc": 0.63462,
+          "comparable_pairs": 52,
+          "strata": 5,
+          "tokens_in_strata": 34
+        },
+        "f68r3": {
+          "auc": 0.93182,
+          "comparable_pairs": 66,
+          "strata": 4,
+          "tokens_in_strata": 42
+        }
+      },
+      "by_page_wins": 2,
+      "by_page_comparable": 3
+    }
+  },
+  "star_prose": {
+    "train_labels": 175,
+    "train_paragraph": 2043,
+    "test_labels": 62,
+    "test_nonlabels": 187,
+    "full": {
+      "auc": 0.74454,
+      "comparable_pairs": 458,
+      "strata": 14,
+      "tokens_in_strata": 179,
+      "novel": {
+        "auc": 0.75273,
+        "comparable_pairs": 275,
+        "strata": 14,
+        "tokens_in_strata": 127
+      },
+      "by_page": {
+        "f67r2": {
+          "auc": 0.8662,
+          "comparable_pairs": 142,
+          "strata": 3,
+          "tokens_in_strata": 66
+        },
+        "f68r1": {
+          "auc": 0.725,
+          "comparable_pairs": 160,
+          "strata": 6,
+          "tokens_in_strata": 59
+        },
+        "f68r2": {
+          "auc": 0.65385,
+          "comparable_pairs": 156,
+          "strata": 5,
+          "tokens_in_strata": 54
+        }
+      },
+      "by_page_wins": 3,
+      "by_page_comparable": 3
+    },
+    "no_ends": {
+      "auc": 0.72271,
+      "comparable_pairs": 458,
+      "strata": 14,
+      "tokens_in_strata": 179,
+      "novel": {
+        "auc": 0.73273,
+        "comparable_pairs": 275,
+        "strata": 14,
+        "tokens_in_strata": 127
+      },
+      "by_page": {
+        "f67r2": {
+          "auc": 0.84507,
+          "comparable_pairs": 142,
+          "strata": 3,
+          "tokens_in_strata": 66
+        },
+        "f68r1": {
+          "auc": 0.66875,
+          "comparable_pairs": 160,
+          "strata": 6,
+          "tokens_in_strata": 59
+        },
+        "f68r2": {
+          "auc": 0.66667,
+          "comparable_pairs": 156,
+          "strata": 5,
+          "tokens_in_strata": 54
+        }
+      },
+      "by_page_wins": 3,
+      "by_page_comparable": 3
+    }
+  },
+  "cosmological_other": {
+    "train_labels": 175,
+    "train_paragraph": 2043,
+    "test_labels": 126,
+    "test_nonlabels": 127,
+    "full": {
+      "auc": 0.73678,
+      "comparable_pairs": 813,
+      "strata": 9,
+      "tokens_in_strata": 165,
+      "novel": {
+        "auc": 0.76291,
+        "comparable_pairs": 426,
+        "strata": 8,
+        "tokens_in_strata": 117
+      },
+      "by_page": {
+        "f68v3": {
+          "auc": 1.0,
+          "comparable_pairs": 9,
+          "strata": 2,
+          "tokens_in_strata": 11
+        },
+        "f69r": {
+          "auc": 0.2,
+          "comparable_pairs": 5,
+          "strata": 1,
+          "tokens_in_strata": 6
+        },
+        "fRos": {
+          "auc": 0.73717,
+          "comparable_pairs": 799,
+          "strata": 6,
+          "tokens_in_strata": 148
+        }
+      },
+      "by_page_wins": 2,
+      "by_page_comparable": 3
+    },
+    "no_ends": {
+      "auc": 0.71648,
+      "comparable_pairs": 813,
+      "strata": 9,
+      "tokens_in_strata": 165,
+      "novel": {
+        "auc": 0.71127,
+        "comparable_pairs": 426,
+        "strata": 8,
+        "tokens_in_strata": 117
+      },
+      "by_page": {
+        "f68v3": {
+          "auc": 1.0,
+          "comparable_pairs": 9,
+          "strata": 2,
+          "tokens_in_strata": 11
+        },
+        "f69r": {
+          "auc": 0.5,
+          "comparable_pairs": 5,
+          "strata": 1,
+          "tokens_in_strata": 6
+        },
+        "fRos": {
+          "auc": 0.71464,
+          "comparable_pairs": 799,
+          "strata": 6,
+          "tokens_in_strata": 148
+        }
+      },
+      "by_page_wins": 2,
+      "by_page_comparable": 3
+    }
+  }
+}

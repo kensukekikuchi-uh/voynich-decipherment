@@ -1,0 +1,231 @@
+{
+  "ZL3b-n": {
+    "Q15_strata": {
+      "A:1": 7,
+      "B:2": 3,
+      "B:5": 3
+    },
+    "Q19_strata": {
+      "A:1": 11,
+      "B:2": 1
+    },
+    "rules": 12288,
+    "joint_variable_profiles": 246,
+    "Q15_selected": {
+      "id": 4481,
+      "rule": {
+        "scope": "any",
+        "prefix_trim": "label",
+        "suffix_trim": "none",
+        "folds": [
+          "kt",
+          "lr"
+        ]
+      },
+      "matches": 1,
+      "expected": 0.28571,
+      "z": 1.58114,
+      "p_one": 0.28835,
+      "p_all_rules": 0.80075,
+      "fragment_id_hits": [
+        8
+      ]
+    },
+    "Q19_transfer": {
+      "id": 4481,
+      "rule": {
+        "scope": "any",
+        "prefix_trim": "label",
+        "suffix_trim": "none",
+        "folds": [
+          "kt",
+          "lr"
+        ]
+      },
+      "matches": 0,
+      "expected": 0.09091,
+      "z": -0.31623,
+      "p_one": 1.0,
+      "p_all_rules": 1.0,
+      "fragment_id_hits": []
+    },
+    "Q19_oracle": {
+      "id": 4354,
+      "rule": {
+        "scope": "any",
+        "prefix_trim": "label",
+        "suffix_trim": "none",
+        "folds": [
+          "fp"
+        ]
+      },
+      "matches": 1,
+      "expected": 0.18182,
+      "z": 2.12132,
+      "p_one": 0.1831,
+      "p_all_rules": 0.64165,
+      "fragment_id_hits": [
+        133
+      ]
+    },
+    "pooled_oracle": {
+      "id": 4483,
+      "rule": {
+        "scope": "any",
+        "prefix_trim": "label",
+        "suffix_trim": "none",
+        "folds": [
+          "kt",
+          "fp",
+          "lr"
+        ]
+      },
+      "n_hits": 2,
+      "expected": 0.46753,
+      "z": 2.57989,
+      "p_all_rules": 0.4246,
+      "fragment_id_hits": [
+        8,
+        133
+      ]
+    }
+  },
+  "synthetic_add_qo_label_dy_as_a_single_word": {
+    "Q15_strata": {
+      "A:1": 7,
+      "B:2": 3,
+      "B:5": 3
+    },
+    "Q19_strata": {
+      "A:1": 11,
+      "B:2": 1
+    },
+    "rules": 12288,
+    "joint_variable_profiles": 250,
+    "Q15_selected": {
+      "id": 6656,
+      "rule": {
+        "scope": "any",
+        "prefix_trim": "prose",
+        "suffix_trim": "prose",
+        "folds": []
+      },
+      "matches": 13,
+      "expected": 3.0,
+      "z": 5.7735,
+      "p_one": 5e-05,
+      "p_all_rules": 5e-05,
+      "fragment_id_hits": [
+        8,
+        11,
+        25,
+        26,
+        28,
+        31,
+        35,
+        40,
+        50,
+        52,
+        54,
+        56,
+        61
+      ]
+    },
+    "Q19_transfer": {
+      "id": 6656,
+      "rule": {
+        "scope": "any",
+        "prefix_trim": "prose",
+        "suffix_trim": "prose",
+        "folds": []
+      },
+      "matches": 12,
+      "expected": 2.18182,
+      "z": 9.23381,
+      "p_one": 5e-05,
+      "p_all_rules": 5e-05,
+      "fragment_id_hits": [
+        80,
+        94,
+        95,
+        110,
+        116,
+        133,
+        136,
+        188,
+        212,
+        213,
+        225,
+        240
+      ]
+    },
+    "Q19_oracle": {
+      "id": 6656,
+      "rule": {
+        "scope": "any",
+        "prefix_trim": "prose",
+        "suffix_trim": "prose",
+        "folds": []
+      },
+      "matches": 12,
+      "expected": 2.18182,
+      "z": 9.23381,
+      "p_one": 5e-05,
+      "p_all_rules": 5e-05,
+      "fragment_id_hits": [
+        80,
+        94,
+        95,
+        110,
+        116,
+        133,
+        136,
+        188,
+        212,
+        213,
+        225,
+        240
+      ]
+    },
+    "pooled_oracle": {
+      "id": 6656,
+      "rule": {
+        "scope": "any",
+        "prefix_trim": "prose",
+        "suffix_trim": "prose",
+        "folds": []
+      },
+      "n_hits": 25,
+      "expected": 5.18182,
+      "z": 9.75121,
+      "p_all_rules": 5e-05,
+      "fragment_id_hits": [
+        8,
+        11,
+        25,
+        26,
+        28,
+        31,
+        35,
+        40,
+        50,
+        52,
+        54,
+        56,
+        61,
+        80,
+        94,
+        95,
+        110,
+        116,
+        133,
+        136,
+        188,
+        212,
+        213,
+        225,
+        240
+      ]
+    }
+  }
+}

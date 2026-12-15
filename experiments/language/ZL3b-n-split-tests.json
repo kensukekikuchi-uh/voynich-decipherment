@@ -1,0 +1,239 @@
+{
+  "Q15_label": {
+    "n": 13,
+    "n_sources": 4,
+    "n_targets": 13,
+    "strong_pair_n": 2,
+    "tests": {
+      "first_exact": {
+        "obs": 0.0,
+        "null": 0.0,
+        "z": 0.0,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "any_exact": {
+        "obs": 0.0,
+        "null": 0.47869,
+        "z": -0.812,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "first_sim": {
+        "obs": 2.942208,
+        "null": 2.72711,
+        "z": 0.488,
+        "p_one": 0.31718,
+        "p_maxT": 0.73456
+      },
+      "any_sim": {
+        "obs": 7.176948,
+        "null": 7.417395,
+        "z": -0.748,
+        "p_one": 0.75856,
+        "p_maxT": 1.0
+      },
+      "stem_exact": {
+        "obs": 0.0,
+        "null": 1.096682,
+        "z": -1.604,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "ng_cosine": {
+        "obs": 0.704517,
+        "null": 0.83296,
+        "z": -1.438,
+        "p_one": 0.91732,
+        "p_maxT": 1.0
+      }
+    }
+  },
+  "Q15_prose": {
+    "n": 14,
+    "n_sources": 5,
+    "n_targets": 14,
+    "strong_pair_n": 2,
+    "tests": {
+      "word_cosine": {
+        "obs": 0.875388,
+        "null": 0.876339,
+        "z": -0.02,
+        "p_one": 0.50444,
+        "p_maxT": 0.75436
+      },
+      "stem_cosine": {
+        "obs": 1.084584,
+        "null": 1.17345,
+        "z": -1.353,
+        "p_one": 0.90466,
+        "p_maxT": 0.9874
+      },
+      "ng_cosine": {
+        "obs": 4.031995,
+        "null": 4.0686,
+        "z": -0.684,
+        "p_one": 0.75266,
+        "p_maxT": 0.92608
+      }
+    }
+  },
+  "Q19_label": {
+    "n": 12,
+    "n_sources": 8,
+    "n_targets": 11,
+    "strong_pair_n": 3,
+    "tests": {
+      "first_exact": {
+        "obs": 0.0,
+        "null": 0.0,
+        "z": 0.0,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "any_exact": {
+        "obs": 0.0,
+        "null": 0.0,
+        "z": 0.0,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "first_sim": {
+        "obs": 2.21746,
+        "null": 2.144346,
+        "z": 0.17,
+        "p_one": 0.41332,
+        "p_maxT": 0.82374
+      },
+      "any_sim": {
+        "obs": 6.359127,
+        "null": 6.523266,
+        "z": -0.512,
+        "p_one": 0.68232,
+        "p_maxT": 1.0
+      },
+      "stem_exact": {
+        "obs": 1.0,
+        "null": 1.634453,
+        "z": -1.081,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "ng_cosine": {
+        "obs": 0.64135,
+        "null": 0.631857,
+        "z": 0.119,
+        "p_one": 0.43696,
+        "p_maxT": 0.8331
+      }
+    }
+  },
+  "Q19_prose": {
+    "n": 21,
+    "n_sources": 10,
+    "n_targets": 20,
+    "strong_pair_n": 7,
+    "tests": {
+      "word_cosine": {
+        "obs": 0.982697,
+        "null": 1.01714,
+        "z": -0.578,
+        "p_one": 0.71512,
+        "p_maxT": 0.89046
+      },
+      "stem_cosine": {
+        "obs": 1.173985,
+        "null": 1.195996,
+        "z": -0.335,
+        "p_one": 0.62346,
+        "p_maxT": 0.83052
+      },
+      "ng_cosine": {
+        "obs": 5.249269,
+        "null": 5.194474,
+        "z": 0.705,
+        "p_one": 0.24132,
+        "p_maxT": 0.42646
+      }
+    }
+  },
+  "all_label": {
+    "n": 25,
+    "n_sources": 12,
+    "n_targets": 24,
+    "strong_pair_n": 5,
+    "tests": {
+      "first_exact": {
+        "obs": 0.0,
+        "null": 0.0,
+        "z": 0.0,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "any_exact": {
+        "obs": 0.0,
+        "null": 0.47703,
+        "z": -0.812,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "first_sim": {
+        "obs": 5.159668,
+        "null": 4.872279,
+        "z": 0.471,
+        "p_one": 0.31318,
+        "p_maxT": 0.72702
+      },
+      "any_sim": {
+        "obs": 13.536075,
+        "null": 13.936486,
+        "z": -0.884,
+        "p_one": 0.80718,
+        "p_maxT": 1.0
+      },
+      "stem_exact": {
+        "obs": 1.0,
+        "null": 2.729275,
+        "z": -1.928,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "ng_cosine": {
+        "obs": 1.345868,
+        "null": 1.463157,
+        "z": -0.983,
+        "p_one": 0.83232,
+        "p_maxT": 1.0
+      }
+    }
+  },
+  "all_prose": {
+    "n": 35,
+    "n_sources": 15,
+    "n_targets": 34,
+    "strong_pair_n": 9,
+    "tests": {
+      "word_cosine": {
+        "obs": 1.858085,
+        "null": 1.892744,
+        "z": -0.458,
+        "p_one": 0.67518,
+        "p_maxT": 0.87362
+      },
+      "stem_cosine": {
+        "obs": 2.258569,
+        "null": 2.367927,
+        "z": -1.183,
+        "p_one": 0.8798,
+        "p_maxT": 0.97506
+      },
+      "ng_cosine": {
+        "obs": 9.281263,
+        "null": 9.262529,
+        "z": 0.199,
+        "p_one": 0.4214,
+        "p_maxT": 0.65904
+      }
+    }
+  }
+}

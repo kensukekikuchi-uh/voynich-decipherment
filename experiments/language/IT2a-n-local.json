@@ -1,0 +1,998 @@
+{
+  "line_position": {
+    "Q15_to_Q19": {
+      "full": {
+        "all": {
+          "auc": 0.83768,
+          "comparable_pairs": 3068,
+          "strata": 34,
+          "tokens_in_strata": 792
+        },
+        "line_start": {
+          "auc": 0.85519,
+          "comparable_pairs": 366,
+          "strata": 26,
+          "tokens_in_strata": 182
+        },
+        "middle": {
+          "auc": 0.85112,
+          "comparable_pairs": 2408,
+          "strata": 32,
+          "tokens_in_strata": 644
+        },
+        "line_end": {
+          "auc": 0.70578,
+          "comparable_pairs": 294,
+          "strata": 28,
+          "tokens_in_strata": 174
+        },
+        "alone": {
+          "auc": null,
+          "comparable_pairs": 0,
+          "strata": 0,
+          "tokens_in_strata": 0
+        }
+      },
+      "no_ends": {
+        "all": {
+          "auc": 0.82138,
+          "comparable_pairs": 3068,
+          "strata": 34,
+          "tokens_in_strata": 792
+        },
+        "line_start": {
+          "auc": 0.88388,
+          "comparable_pairs": 366,
+          "strata": 26,
+          "tokens_in_strata": 182
+        },
+        "middle": {
+          "auc": 0.82787,
+          "comparable_pairs": 2408,
+          "strata": 32,
+          "tokens_in_strata": 644
+        },
+        "line_end": {
+          "auc": 0.69048,
+          "comparable_pairs": 294,
+          "strata": 28,
+          "tokens_in_strata": 174
+        },
+        "alone": {
+          "auc": null,
+          "comparable_pairs": 0,
+          "strata": 0,
+          "tokens_in_strata": 0
+        }
+      },
+      "ends_only": {
+        "all": {
+          "auc": 0.7381,
+          "comparable_pairs": 3068,
+          "strata": 34,
+          "tokens_in_strata": 792
+        },
+        "line_start": {
+          "auc": 0.8429,
+          "comparable_pairs": 366,
+          "strata": 26,
+          "tokens_in_strata": 182
+        },
+        "middle": {
+          "auc": 0.73069,
+          "comparable_pairs": 2408,
+          "strata": 32,
+          "tokens_in_strata": 644
+        },
+        "line_end": {
+          "auc": 0.66837,
+          "comparable_pairs": 294,
+          "strata": 28,
+          "tokens_in_strata": 174
+        },
+        "alone": {
+          "auc": null,
+          "comparable_pairs": 0,
+          "strata": 0,
+          "tokens_in_strata": 0
+        }
+      },
+      "first": {
+        "all": {
+          "auc": 0.71594,
+          "comparable_pairs": 3068,
+          "strata": 34,
+          "tokens_in_strata": 792
+        },
+        "line_start": {
+          "auc": 0.76639,
+          "comparable_pairs": 366,
+          "strata": 26,
+          "tokens_in_strata": 182
+        },
+        "middle": {
+          "auc": 0.71532,
+          "comparable_pairs": 2408,
+          "strata": 32,
+          "tokens_in_strata": 644
+        },
+        "line_end": {
+          "auc": 0.65816,
+          "comparable_pairs": 294,
+          "strata": 28,
+          "tokens_in_strata": 174
+        },
+        "alone": {
+          "auc": null,
+          "comparable_pairs": 0,
+          "strata": 0,
+          "tokens_in_strata": 0
+        }
+      },
+      "last": {
+        "all": {
+          "auc": 0.60007,
+          "comparable_pairs": 3068,
+          "strata": 34,
+          "tokens_in_strata": 792
+        },
+        "line_start": {
+          "auc": 0.69536,
+          "comparable_pairs": 366,
+          "strata": 26,
+          "tokens_in_strata": 182
+        },
+        "middle": {
+          "auc": 0.60174,
+          "comparable_pairs": 2408,
+          "strata": 32,
+          "tokens_in_strata": 644
+        },
+        "line_end": {
+          "auc": 0.46769,
+          "comparable_pairs": 294,
+          "strata": 28,
+          "tokens_in_strata": 174
+        },
+        "alone": {
+          "auc": null,
+          "comparable_pairs": 0,
+          "strata": 0,
+          "tokens_in_strata": 0
+        }
+      }
+    },
+    "Q19_to_Q15": {
+      "full": {
+        "all": {
+          "auc": 0.81056,
+          "comparable_pairs": 1383,
+          "strata": 24,
+          "tokens_in_strata": 638
+        },
+        "line_start": {
+          "auc": 0.82639,
+          "comparable_pairs": 144,
+          "strata": 20,
+          "tokens_in_strata": 110
+        },
+        "middle": {
+          "auc": 0.82498,
+          "comparable_pairs": 1097,
+          "strata": 24,
+          "tokens_in_strata": 515
+        },
+        "line_end": {
+          "auc": 0.6831,
+          "comparable_pairs": 142,
+          "strata": 19,
+          "tokens_in_strata": 102
+        },
+        "alone": {
+          "auc": null,
+          "comparable_pairs": 0,
+          "strata": 0,
+          "tokens_in_strata": 0
+        }
+      },
+      "no_ends": {
+        "all": {
+          "auc": 0.81598,
+          "comparable_pairs": 1383,
+          "strata": 24,
+          "tokens_in_strata": 638
+        },
+        "line_start": {
+          "auc": 0.88889,
+          "comparable_pairs": 144,
+          "strata": 20,
+          "tokens_in_strata": 110
+        },
+        "middle": {
+          "auc": 0.82589,
+          "comparable_pairs": 1097,
+          "strata": 24,
+          "tokens_in_strata": 515
+        },
+        "line_end": {
+          "auc": 0.66549,
+          "comparable_pairs": 142,
+          "strata": 19,
+          "tokens_in_strata": 102
+        },
+        "alone": {
+          "auc": null,
+          "comparable_pairs": 0,
+          "strata": 0,
+          "tokens_in_strata": 0
+        }
+      },
+      "ends_only": {
+        "all": {
+          "auc": 0.76356,
+          "comparable_pairs": 1383,
+          "strata": 24,
+          "tokens_in_strata": 638
+        },
+        "line_start": {
+          "auc": 0.77778,
+          "comparable_pairs": 144,
+          "strata": 20,
+          "tokens_in_strata": 110
+        },
+        "middle": {
+          "auc": 0.78077,
+          "comparable_pairs": 1097,
+          "strata": 24,
+          "tokens_in_strata": 515
+        },
+        "line_end": {
+          "auc": 0.6162,
+          "comparable_pairs": 142,
+          "strata": 19,
+          "tokens_in_strata": 102
+        },
+        "alone": {
+          "auc": null,
+          "comparable_pairs": 0,
+          "strata": 0,
+          "tokens_in_strata": 0
+        }
+      },
+      "first": {
+        "all": {
+          "auc": 0.69559,
+          "comparable_pairs": 1383,
+          "strata": 24,
+          "tokens_in_strata": 638
+        },
+        "line_start": {
+          "auc": 0.68403,
+          "comparable_pairs": 144,
+          "strata": 20,
+          "tokens_in_strata": 110
+        },
+        "middle": {
+          "auc": 0.6969,
+          "comparable_pairs": 1097,
+          "strata": 24,
+          "tokens_in_strata": 515
+        },
+        "line_end": {
+          "auc": 0.69718,
+          "comparable_pairs": 142,
+          "strata": 19,
+          "tokens_in_strata": 102
+        },
+        "alone": {
+          "auc": null,
+          "comparable_pairs": 0,
+          "strata": 0,
+          "tokens_in_strata": 0
+        }
+      },
+      "last": {
+        "all": {
+          "auc": 0.66233,
+          "comparable_pairs": 1383,
+          "strata": 24,
+          "tokens_in_strata": 638
+        },
+        "line_start": {
+          "auc": 0.65972,
+          "comparable_pairs": 144,
+          "strata": 20,
+          "tokens_in_strata": 110
+        },
+        "middle": {
+          "auc": 0.68551,
+          "comparable_pairs": 1097,
+          "strata": 24,
+          "tokens_in_strata": 515
+        },
+        "line_end": {
+          "auc": 0.48592,
+          "comparable_pairs": 142,
+          "strata": 19,
+          "tokens_in_strata": 102
+        },
+        "alone": {
+          "auc": null,
+          "comparable_pairs": 0,
+          "strata": 0,
+          "tokens_in_strata": 0
+        }
+      }
+    }
+  },
+  "Lf_O": {
+    "panels": 6,
+    "rows": 17,
+    "labels": 61,
+    "tests": {
+      "equals_per_label": {
+        "obs": 2.0,
+        "null": 1.332117,
+        "z": 0.673,
+        "p_one": 0.4058,
+        "p_maxT": 0.77275
+      },
+      "stem_per_label": {
+        "obs": 4.0,
+        "null": 4.988499,
+        "z": -0.931,
+        "p_one": 0.93015,
+        "p_maxT": 1.0
+      },
+      "first_word": {
+        "obs": 3.272272,
+        "null": 3.260946,
+        "z": 0.076,
+        "p_one": 0.46605,
+        "p_maxT": 0.90035
+      },
+      "best_word": {
+        "obs": 9.567037,
+        "null": 9.553802,
+        "z": 0.082,
+        "p_one": 0.45975,
+        "p_maxT": 0.89905
+      },
+      "ngram_cosine": {
+        "obs": 1.617696,
+        "null": 1.740909,
+        "z": -1.569,
+        "p_one": 0.94055,
+        "p_maxT": 1.0
+      },
+      "ordered": {
+        "obs": 8.98041,
+        "null": 8.850072,
+        "z": 0.944,
+        "p_one": 0.17075,
+        "p_maxT": 0.6336
+      },
+      "reverse_ordered": {
+        "obs": 8.846488,
+        "null": 8.749183,
+        "z": 0.693,
+        "p_one": 0.2502,
+        "p_maxT": 0.71745
+      }
+    },
+    "exact": [
+      {
+        "page": "f88r",
+        "labels": 2,
+        "para": 2,
+        "w": "okol",
+        "on_target": true
+      },
+      {
+        "page": "f89r2",
+        "labels": 1,
+        "para": 3,
+        "w": "opcheor",
+        "on_target": false
+      },
+      {
+        "page": "f89r2",
+        "labels": 3,
+        "para": 1,
+        "w": "cheody",
+        "on_target": false
+      },
+      {
+        "page": "f89v2",
+        "labels": 1,
+        "para": 1,
+        "w": "sheol",
+        "on_target": true
+      }
+    ]
+  },
+  "Lf_S": {
+    "panels": 5,
+    "rows": 14,
+    "labels": 92,
+    "tests": {
+      "equals_per_label": {
+        "obs": 1.0,
+        "null": 2.252213,
+        "z": -1.02,
+        "p_one": 0.94075,
+        "p_maxT": 0.9983
+      },
+      "stem_per_label": {
+        "obs": 4.0,
+        "null": 5.260313,
+        "z": -0.644,
+        "p_one": 0.77375,
+        "p_maxT": 0.989
+      },
+      "first_word": {
+        "obs": 2.874764,
+        "null": 2.824681,
+        "z": 0.241,
+        "p_one": 0.3844,
+        "p_maxT": 0.8527
+      },
+      "best_word": {
+        "obs": 8.213471,
+        "null": 7.886092,
+        "z": 1.929,
+        "p_one": 0.02655,
+        "p_maxT": 0.1333
+      },
+      "ngram_cosine": {
+        "obs": 1.787485,
+        "null": 1.661985,
+        "z": 1.363,
+        "p_one": 0.0909,
+        "p_maxT": 0.3842
+      },
+      "ordered": {
+        "obs": 7.311473,
+        "null": 7.006755,
+        "z": 1.837,
+        "p_one": 0.0251,
+        "p_maxT": 0.1667
+      },
+      "reverse_ordered": {
+        "obs": 7.264503,
+        "null": 6.864351,
+        "z": 2.598,
+        "p_one": 0.0009,
+        "p_maxT": 0.02015
+      }
+    },
+    "exact": [
+      {
+        "page": "f99r",
+        "labels": 1,
+        "para": 4,
+        "w": "okor",
+        "on_target": false
+      },
+      {
+        "page": "f99r",
+        "labels": 2,
+        "para": 1,
+        "w": "okeoly",
+        "on_target": false
+      },
+      {
+        "page": "f99r",
+        "labels": 3,
+        "para": 2,
+        "w": "dor",
+        "on_target": false
+      },
+      {
+        "page": "f99r",
+        "labels": 3,
+        "para": 3,
+        "w": "dor",
+        "on_target": true
+      },
+      {
+        "page": "f99v",
+        "labels": 1,
+        "para": 2,
+        "w": "oldy",
+        "on_target": false
+      },
+      {
+        "page": "f102v2",
+        "labels": 1,
+        "para": 2,
+        "w": "cheor",
+        "on_target": false
+      },
+      {
+        "page": "f102v1",
+        "labels": 1,
+        "para": 2,
+        "w": "okeody",
+        "on_target": false
+      }
+    ]
+  },
+  "Lf_all": {
+    "panels": 11,
+    "rows": 31,
+    "labels": 153,
+    "tests": {
+      "equals_per_label": {
+        "obs": 3.0,
+        "null": 3.611731,
+        "z": -0.384,
+        "p_one": 0.74905,
+        "p_maxT": 0.98005
+      },
+      "stem_per_label": {
+        "obs": 8.0,
+        "null": 10.284364,
+        "z": -1.023,
+        "p_one": 0.8854,
+        "p_maxT": 0.9992
+      },
+      "first_word": {
+        "obs": 6.147036,
+        "null": 6.087947,
+        "z": 0.233,
+        "p_one": 0.39995,
+        "p_maxT": 0.8879
+      },
+      "best_word": {
+        "obs": 17.780508,
+        "null": 17.439684,
+        "z": 1.467,
+        "p_one": 0.0731,
+        "p_maxT": 0.3337
+      },
+      "ngram_cosine": {
+        "obs": 3.405182,
+        "null": 3.404009,
+        "z": 0.01,
+        "p_one": 0.49595,
+        "p_maxT": 0.92285
+      },
+      "ordered": {
+        "obs": 16.291883,
+        "null": 15.853955,
+        "z": 2.03,
+        "p_one": 0.01785,
+        "p_maxT": 0.1265
+      },
+      "reverse_ordered": {
+        "obs": 16.110991,
+        "null": 15.613378,
+        "z": 2.383,
+        "p_one": 0.0062,
+        "p_maxT": 0.04755
+      }
+    },
+    "exact": [
+      {
+        "page": "f88r",
+        "labels": 2,
+        "para": 2,
+        "w": "okol",
+        "on_target": true
+      },
+      {
+        "page": "f89r2",
+        "labels": 1,
+        "para": 3,
+        "w": "opcheor",
+        "on_target": false
+      },
+      {
+        "page": "f89r2",
+        "labels": 3,
+        "para": 1,
+        "w": "cheody",
+        "on_target": false
+      },
+      {
+        "page": "f89v2",
+        "labels": 1,
+        "para": 1,
+        "w": "sheol",
+        "on_target": true
+      },
+      {
+        "page": "f99r",
+        "labels": 1,
+        "para": 4,
+        "w": "okor",
+        "on_target": false
+      },
+      {
+        "page": "f99r",
+        "labels": 2,
+        "para": 1,
+        "w": "okeoly",
+        "on_target": false
+      },
+      {
+        "page": "f99r",
+        "labels": 3,
+        "para": 2,
+        "w": "dor",
+        "on_target": false
+      },
+      {
+        "page": "f99r",
+        "labels": 3,
+        "para": 3,
+        "w": "dor",
+        "on_target": true
+      },
+      {
+        "page": "f99v",
+        "labels": 1,
+        "para": 2,
+        "w": "oldy",
+        "on_target": false
+      },
+      {
+        "page": "f102v2",
+        "labels": 1,
+        "para": 2,
+        "w": "cheor",
+        "on_target": false
+      },
+      {
+        "page": "f102v1",
+        "labels": 1,
+        "para": 2,
+        "w": "okeody",
+        "on_target": false
+      }
+    ]
+  },
+  "Lf_robust": {
+    "panels": 8,
+    "rows": 19,
+    "labels": 113,
+    "tests": {
+      "equals_per_label": {
+        "obs": 2.0,
+        "null": 2.849192,
+        "z": -0.63,
+        "p_one": 0.8446,
+        "p_maxT": 0.9889
+      },
+      "stem_per_label": {
+        "obs": 5.0,
+        "null": 5.850943,
+        "z": -0.419,
+        "p_one": 0.71625,
+        "p_maxT": 0.9688
+      },
+      "first_word": {
+        "obs": 3.657137,
+        "null": 3.574011,
+        "z": 0.39,
+        "p_one": 0.33995,
+        "p_maxT": 0.78055
+      },
+      "best_word": {
+        "obs": 11.373501,
+        "null": 10.913652,
+        "z": 2.303,
+        "p_one": 0.0087,
+        "p_maxT": 0.0684
+      },
+      "ngram_cosine": {
+        "obs": 2.468332,
+        "null": 2.335965,
+        "z": 1.536,
+        "p_one": 0.06915,
+        "p_maxT": 0.30025
+      },
+      "ordered": {
+        "obs": 10.166146,
+        "null": 9.791499,
+        "z": 2.158,
+        "p_one": 0.00825,
+        "p_maxT": 0.08325
+      },
+      "reverse_ordered": {
+        "obs": 10.136266,
+        "null": 9.635659,
+        "z": 2.908,
+        "p_one": 0.00025,
+        "p_maxT": 0.00775
+      }
+    },
+    "exact": [
+      {
+        "page": "f89v2",
+        "labels": 1,
+        "para": 1,
+        "w": "sheol",
+        "on_target": true
+      },
+      {
+        "page": "f99r",
+        "labels": 1,
+        "para": 4,
+        "w": "okor",
+        "on_target": false
+      },
+      {
+        "page": "f99r",
+        "labels": 2,
+        "para": 1,
+        "w": "okeoly",
+        "on_target": false
+      },
+      {
+        "page": "f99r",
+        "labels": 3,
+        "para": 2,
+        "w": "dor",
+        "on_target": false
+      },
+      {
+        "page": "f99r",
+        "labels": 3,
+        "para": 3,
+        "w": "dor",
+        "on_target": true
+      },
+      {
+        "page": "f99v",
+        "labels": 1,
+        "para": 2,
+        "w": "oldy",
+        "on_target": false
+      },
+      {
+        "page": "f102v2",
+        "labels": 1,
+        "para": 2,
+        "w": "cheor",
+        "on_target": false
+      },
+      {
+        "page": "f102v1",
+        "labels": 1,
+        "para": 2,
+        "w": "okeody",
+        "on_target": false
+      }
+    ]
+  },
+  "Lc_O": {
+    "panels": 6,
+    "rows": 17,
+    "labels": 17,
+    "tests": {
+      "equals_per_label": {
+        "obs": 0.0,
+        "null": 0.0,
+        "z": 0.0,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "stem_per_label": {
+        "obs": 2.0,
+        "null": 1.331467,
+        "z": 1.001,
+        "p_one": 0.44375,
+        "p_maxT": 0.6369
+      },
+      "first_word": {
+        "obs": 3.939286,
+        "null": 3.445455,
+        "z": 1.494,
+        "p_one": 0.07085,
+        "p_maxT": 0.1765
+      },
+      "best_word": {
+        "obs": 9.02381,
+        "null": 8.777836,
+        "z": 0.828,
+        "p_one": 0.21035,
+        "p_maxT": 0.6861
+      },
+      "ngram_cosine": {
+        "obs": 0.97472,
+        "null": 0.950613,
+        "z": 0.295,
+        "p_one": 0.40955,
+        "p_maxT": 0.83145
+      },
+      "ordered": {
+        "obs": 9.02381,
+        "null": 8.777836,
+        "z": 0.828,
+        "p_one": 0.21035,
+        "p_maxT": 0.6861
+      },
+      "reverse_ordered": {
+        "obs": 9.02381,
+        "null": 8.777836,
+        "z": 0.828,
+        "p_one": 0.21035,
+        "p_maxT": 0.6861
+      }
+    },
+    "exact": []
+  },
+  "Lc_S": {
+    "panels": 3,
+    "rows": 10,
+    "labels": 11,
+    "tests": {
+      "equals_per_label": {
+        "obs": 0.0,
+        "null": 0.0,
+        "z": 0.0,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "stem_per_label": {
+        "obs": 0.0,
+        "null": 0.248662,
+        "z": -0.575,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "first_word": {
+        "obs": 1.85119,
+        "null": 2.00118,
+        "z": -0.358,
+        "p_one": 0.60845,
+        "p_maxT": 1.0
+      },
+      "best_word": {
+        "obs": 4.817857,
+        "null": 4.90198,
+        "z": -0.478,
+        "p_one": 0.7186,
+        "p_maxT": 1.0
+      },
+      "ngram_cosine": {
+        "obs": 0.533426,
+        "null": 0.574369,
+        "z": -0.572,
+        "p_one": 0.6768,
+        "p_maxT": 1.0
+      },
+      "ordered": {
+        "obs": 4.817857,
+        "null": 4.90198,
+        "z": -0.478,
+        "p_one": 0.7186,
+        "p_maxT": 1.0
+      },
+      "reverse_ordered": {
+        "obs": 4.817857,
+        "null": 4.90198,
+        "z": -0.478,
+        "p_one": 0.7186,
+        "p_maxT": 1.0
+      }
+    },
+    "exact": []
+  },
+  "Lc_all": {
+    "panels": 9,
+    "rows": 27,
+    "labels": 28,
+    "tests": {
+      "equals_per_label": {
+        "obs": 0.0,
+        "null": 0.0,
+        "z": 0.0,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "stem_per_label": {
+        "obs": 2.0,
+        "null": 1.578329,
+        "z": 0.532,
+        "p_one": 0.5519,
+        "p_maxT": 0.80075
+      },
+      "first_word": {
+        "obs": 5.790476,
+        "null": 5.448568,
+        "z": 0.646,
+        "p_one": 0.2635,
+        "p_maxT": 0.60615
+      },
+      "best_word": {
+        "obs": 13.841667,
+        "null": 13.678245,
+        "z": 0.476,
+        "p_one": 0.31815,
+        "p_maxT": 0.81365
+      },
+      "ngram_cosine": {
+        "obs": 1.508146,
+        "null": 1.523967,
+        "z": -0.146,
+        "p_one": 0.5598,
+        "p_maxT": 1.0
+      },
+      "ordered": {
+        "obs": 13.841667,
+        "null": 13.678245,
+        "z": 0.476,
+        "p_one": 0.31815,
+        "p_maxT": 0.81365
+      },
+      "reverse_ordered": {
+        "obs": 13.841667,
+        "null": 13.678245,
+        "z": 0.476,
+        "p_one": 0.31815,
+        "p_maxT": 0.81365
+      }
+    },
+    "exact": []
+  },
+  "Lc_robust": {
+    "panels": 6,
+    "rows": 15,
+    "labels": 16,
+    "tests": {
+      "equals_per_label": {
+        "obs": 0.0,
+        "null": 0.0,
+        "z": 0.0,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "stem_per_label": {
+        "obs": 1.0,
+        "null": 1.249662,
+        "z": -0.577,
+        "p_one": 1.0,
+        "p_maxT": 1.0
+      },
+      "first_word": {
+        "obs": 2.870238,
+        "null": 2.959119,
+        "z": -0.199,
+        "p_one": 0.5602,
+        "p_maxT": 1.0
+      },
+      "best_word": {
+        "obs": 7.617857,
+        "null": 7.811979,
+        "z": -0.769,
+        "p_one": 0.7782,
+        "p_maxT": 1.0
+      },
+      "ngram_cosine": {
+        "obs": 0.869153,
+        "null": 0.871691,
+        "z": -0.044,
+        "p_one": 0.46355,
+        "p_maxT": 1.0
+      },
+      "ordered": {
+        "obs": 7.617857,
+        "null": 7.811979,
+        "z": -0.769,
+        "p_one": 0.7782,
+        "p_maxT": 1.0
+      },
+      "reverse_ordered": {
+        "obs": 7.617857,
+        "null": 7.811979,
+        "z": -0.769,
+        "p_one": 0.7782,
+        "p_maxT": 1.0
+      }
+    },
+    "exact": []
+  }
+}
