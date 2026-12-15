@@ -1,0 +1,2096 @@
+{
+ "f39r_input_row_digest": "9dcce3d50d140782d776f0634c9757b5e01c403648d5ffd39fb302e97d7997c2",
+ "f39r_artificial_locations_masks_and_known_targets": [
+  [
+   "f39r",
+   1,
+   4,
+   "ch?ain",
+   "chdain"
+  ],
+  [
+   "f39r",
+   1,
+   13,
+   "d?",
+   "dy"
+  ],
+  [
+   "f39r",
+   2,
+   6,
+   "chcksh?",
+   "chckshy"
+  ],
+  [
+   "f39r",
+   3,
+   4,
+   "d?r",
+   "dar"
+  ],
+  [
+   "f39r",
+   5,
+   3,
+   "y?aiin",
+   "ykaiin"
+  ]
+ ],
+ "same_image_transcribers_not_independent_manuscript_witnesses": {
+  "IT2a-n.txt": {
+   "f39r_exact_unmasked_lines": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "target_triplets_f43r": {
+    "3": [
+     "olor",
+     "ytch?y",
+     "kaiin"
+    ],
+    "5": [
+     "ykor",
+     "ch?dy",
+     "shekody"
+    ]
+   },
+   "n_equal_paragraph_style_rows_total": 36,
+   "n_equal_paragraph_style_rows_other_folios": 36,
+   "measured_original_row_scope": {
+    "unambiguous_ascii_token_count": 32531,
+    "eligible_rows": 3789,
+    "cases": [
+     {
+      "source_position": [
+       "f39r",
+       1,
+       4
+      ],
+      "printed_mask": "ch?ain",
+      "printed_target": "chdain",
+      "accepted_shape_types": 4,
+      "frequency_of_target": 8,
+      "frequency_winners": {
+       "chkain": 12
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       1,
+       13
+      ],
+      "printed_mask": "d?",
+      "printed_target": "dy",
+      "accepted_shape_types": 8,
+      "frequency_of_target": 218,
+      "frequency_winners": {
+       "dy": 218
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       2,
+       6
+      ],
+      "printed_mask": "chcksh?",
+      "printed_target": "chckshy",
+      "accepted_shape_types": 0,
+      "frequency_of_target": 0,
+      "frequency_winners": {},
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       3,
+       4
+      ],
+      "printed_mask": "d?r",
+      "printed_target": "dar",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 258,
+      "frequency_winners": {
+       "dar": 258
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 1,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       5,
+       3
+      ],
+      "printed_mask": "y?aiin",
+      "printed_target": "ykaiin",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 38,
+      "frequency_winners": {
+       "ykaiin": 38
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       3,
+       8
+      ],
+      "printed_mask": "ytch?y",
+      "printed_target": "ytchdy",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 10,
+      "frequency_winners": {
+       "ytchdy": 10,
+       "ytchey": 10
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       5,
+       2
+      ],
+      "printed_mask": "ch?dy",
+      "printed_target": "chedy",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 456,
+      "frequency_winners": {
+       "chedy": 456
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     }
+    ]
+   },
+   "same_rule_adding_equal_p0": {
+    "unambiguous_ascii_token_count": 32789,
+    "eligible_rows": 3825,
+    "cases": [
+     {
+      "source_position": [
+       "f39r",
+       1,
+       4
+      ],
+      "printed_mask": "ch?ain",
+      "printed_target": "chdain",
+      "accepted_shape_types": 4,
+      "frequency_of_target": 8,
+      "frequency_winners": {
+       "chkain": 12
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       1,
+       13
+      ],
+      "printed_mask": "d?",
+      "printed_target": "dy",
+      "accepted_shape_types": 8,
+      "frequency_of_target": 222,
+      "frequency_winners": {
+       "dy": 222
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       2,
+       6
+      ],
+      "printed_mask": "chcksh?",
+      "printed_target": "chckshy",
+      "accepted_shape_types": 0,
+      "frequency_of_target": 0,
+      "frequency_winners": {},
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       3,
+       4
+      ],
+      "printed_mask": "d?r",
+      "printed_target": "dar",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 260,
+      "frequency_winners": {
+       "dar": 260
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 1,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       5,
+       3
+      ],
+      "printed_mask": "y?aiin",
+      "printed_target": "ykaiin",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 38,
+      "frequency_winners": {
+       "ykaiin": 38
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       3,
+       8
+      ],
+      "printed_mask": "ytch?y",
+      "printed_target": "ytchdy",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 10,
+      "frequency_winners": {
+       "ytchdy": 10,
+       "ytchey": 10
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       5,
+       2
+      ],
+      "printed_mask": "ch?dy",
+      "printed_target": "chedy",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 464,
+      "frequency_winners": {
+       "chedy": 464
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     }
+    ]
+   },
+   "alternative_allow_zero_to_two_codepoints": {
+    "unambiguous_ascii_token_count": 32789,
+    "eligible_rows": 3825,
+    "cases": [
+     {
+      "source_position": [
+       "f39r",
+       1,
+       4
+      ],
+      "printed_mask": "ch?ain",
+      "printed_target": "chdain",
+      "accepted_shape_types": 17,
+      "frequency_of_target": 8,
+      "frequency_winners": {
+       "chain": 18,
+       "chedain": 18
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       1,
+       13
+      ],
+      "printed_mask": "d?",
+      "printed_target": "dy",
+      "accepted_shape_types": 32,
+      "frequency_of_target": 222,
+      "frequency_winners": {
+       "dar": 260
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       2,
+       6
+      ],
+      "printed_mask": "chcksh?",
+      "printed_target": "chckshy",
+      "accepted_shape_types": 0,
+      "frequency_of_target": 0,
+      "frequency_winners": {},
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       3,
+       4
+      ],
+      "printed_mask": "d?r",
+      "printed_target": "dar",
+      "accepted_shape_types": 14,
+      "frequency_of_target": 260,
+      "frequency_winners": {
+       "dar": 260
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 1,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       5,
+       3
+      ],
+      "printed_mask": "y?aiin",
+      "printed_target": "ykaiin",
+      "accepted_shape_types": 13,
+      "frequency_of_target": 38,
+      "frequency_winners": {
+       "ykaiin": 38
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       3,
+       8
+      ],
+      "printed_mask": "ytch?y",
+      "printed_target": "ytchdy",
+      "accepted_shape_types": 10,
+      "frequency_of_target": 10,
+      "frequency_winners": {
+       "ytchy": 17
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       5,
+       2
+      ],
+      "printed_mask": "ch?dy",
+      "printed_target": "chedy",
+      "accepted_shape_types": 22,
+      "frequency_of_target": 464,
+      "frequency_winners": {
+       "chedy": 464
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     }
+    ]
+   }
+  },
+  "ZL3b-n.txt": {
+   "f39r_exact_unmasked_lines": [
+    5
+   ],
+   "target_triplets_f43r": {
+    "3": [
+     "olor",
+     "yteedy",
+     "kaiin"
+    ],
+    "5": [
+     "ykar",
+     "ch[e:i]dy",
+     "shekody"
+    ]
+   },
+   "n_equal_paragraph_style_rows_total": 36,
+   "n_equal_paragraph_style_rows_other_folios": 36,
+   "measured_original_row_scope": {
+    "unambiguous_ascii_token_count": 27766,
+    "eligible_rows": 3790,
+    "cases": [
+     {
+      "source_position": [
+       "f39r",
+       1,
+       4
+      ],
+      "printed_mask": "ch?ain",
+      "printed_target": "chdain",
+      "accepted_shape_types": 4,
+      "frequency_of_target": 7,
+      "frequency_winners": {
+       "chkain": 12
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       1,
+       13
+      ],
+      "printed_mask": "d?",
+      "printed_target": "dy",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 148,
+      "frequency_winners": {
+       "dy": 148
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       2,
+       6
+      ],
+      "printed_mask": "chcksh?",
+      "printed_target": "chckshy",
+      "accepted_shape_types": 0,
+      "frequency_of_target": 0,
+      "frequency_winners": {},
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       3,
+       4
+      ],
+      "printed_mask": "d?r",
+      "printed_target": "dar",
+      "accepted_shape_types": 2,
+      "frequency_of_target": 224,
+      "frequency_winners": {
+       "dar": 224
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 1,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       5,
+       3
+      ],
+      "printed_mask": "y?aiin",
+      "printed_target": "ykaiin",
+      "accepted_shape_types": 4,
+      "frequency_of_target": 36,
+      "frequency_winners": {
+       "ykaiin": 36
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       3,
+       8
+      ],
+      "printed_mask": "ytch?y",
+      "printed_target": "ytchdy",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 8,
+      "frequency_winners": {
+       "ytchey": 10
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       5,
+       2
+      ],
+      "printed_mask": "ch?dy",
+      "printed_target": "chedy",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 401,
+      "frequency_winners": {
+       "chedy": 401
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     }
+    ]
+   },
+   "same_rule_adding_equal_p0": {
+    "unambiguous_ascii_token_count": 27976,
+    "eligible_rows": 3826,
+    "cases": [
+     {
+      "source_position": [
+       "f39r",
+       1,
+       4
+      ],
+      "printed_mask": "ch?ain",
+      "printed_target": "chdain",
+      "accepted_shape_types": 4,
+      "frequency_of_target": 7,
+      "frequency_winners": {
+       "chkain": 12
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       1,
+       13
+      ],
+      "printed_mask": "d?",
+      "printed_target": "dy",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 151,
+      "frequency_winners": {
+       "dy": 151
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       2,
+       6
+      ],
+      "printed_mask": "chcksh?",
+      "printed_target": "chckshy",
+      "accepted_shape_types": 0,
+      "frequency_of_target": 0,
+      "frequency_winners": {},
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       3,
+       4
+      ],
+      "printed_mask": "d?r",
+      "printed_target": "dar",
+      "accepted_shape_types": 2,
+      "frequency_of_target": 225,
+      "frequency_winners": {
+       "dar": 225
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 1,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       5,
+       3
+      ],
+      "printed_mask": "y?aiin",
+      "printed_target": "ykaiin",
+      "accepted_shape_types": 4,
+      "frequency_of_target": 36,
+      "frequency_winners": {
+       "ykaiin": 36
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       3,
+       8
+      ],
+      "printed_mask": "ytch?y",
+      "printed_target": "ytchdy",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 8,
+      "frequency_winners": {
+       "ytchey": 10
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       5,
+       2
+      ],
+      "printed_mask": "ch?dy",
+      "printed_target": "chedy",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 408,
+      "frequency_winners": {
+       "chedy": 408
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     }
+    ]
+   },
+   "alternative_allow_zero_to_two_codepoints": {
+    "unambiguous_ascii_token_count": 27976,
+    "eligible_rows": 3826,
+    "cases": [
+     {
+      "source_position": [
+       "f39r",
+       1,
+       4
+      ],
+      "printed_mask": "ch?ain",
+      "printed_target": "chdain",
+      "accepted_shape_types": 14,
+      "frequency_of_target": 7,
+      "frequency_winners": {
+       "chain": 18
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       1,
+       13
+      ],
+      "printed_mask": "d?",
+      "printed_target": "dy",
+      "accepted_shape_types": 24,
+      "frequency_of_target": 151,
+      "frequency_winners": {
+       "dar": 225
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       2,
+       6
+      ],
+      "printed_mask": "chcksh?",
+      "printed_target": "chckshy",
+      "accepted_shape_types": 0,
+      "frequency_of_target": 0,
+      "frequency_winners": {},
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       3,
+       4
+      ],
+      "printed_mask": "d?r",
+      "printed_target": "dar",
+      "accepted_shape_types": 8,
+      "frequency_of_target": 225,
+      "frequency_winners": {
+       "dar": 225
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 1,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       5,
+       3
+      ],
+      "printed_mask": "y?aiin",
+      "printed_target": "ykaiin",
+      "accepted_shape_types": 11,
+      "frequency_of_target": 36,
+      "frequency_winners": {
+       "ykaiin": 36
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       3,
+       8
+      ],
+      "printed_mask": "ytch?y",
+      "printed_target": "ytchdy",
+      "accepted_shape_types": 10,
+      "frequency_of_target": 8,
+      "frequency_winners": {
+       "ytchy": 15
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       5,
+       2
+      ],
+      "printed_mask": "ch?dy",
+      "printed_target": "chedy",
+      "accepted_shape_types": 21,
+      "frequency_of_target": 408,
+      "frequency_winners": {
+       "chedy": 408
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     }
+    ]
+   }
+  },
+  "RF1b-er.txt": {
+   "f39r_exact_unmasked_lines": [
+    2,
+    5
+   ],
+   "target_triplets_f43r": {
+    "3": [
+     "olor",
+     "ytchdy",
+     "kaiin"
+    ],
+    "5": [
+     "ykar",
+     "chedy",
+     "shekody"
+    ]
+   },
+   "n_equal_paragraph_style_rows_total": 36,
+   "n_equal_paragraph_style_rows_other_folios": 36,
+   "measured_original_row_scope": {
+    "unambiguous_ascii_token_count": 31602,
+    "eligible_rows": 3790,
+    "cases": [
+     {
+      "source_position": [
+       "f39r",
+       1,
+       4
+      ],
+      "printed_mask": "ch?ain",
+      "printed_target": "chdain",
+      "accepted_shape_types": 4,
+      "frequency_of_target": 6,
+      "frequency_winners": {
+       "chkain": 12
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       1,
+       13
+      ],
+      "printed_mask": "d?",
+      "printed_target": "dy",
+      "accepted_shape_types": 8,
+      "frequency_of_target": 176,
+      "frequency_winners": {
+       "dy": 176
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       2,
+       6
+      ],
+      "printed_mask": "chcksh?",
+      "printed_target": "chckshy",
+      "accepted_shape_types": 0,
+      "frequency_of_target": 0,
+      "frequency_winners": {},
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       3,
+       4
+      ],
+      "printed_mask": "d?r",
+      "printed_target": "dar",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 259,
+      "frequency_winners": {
+       "dar": 259
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 1,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       5,
+       3
+      ],
+      "printed_mask": "y?aiin",
+      "printed_target": "ykaiin",
+      "accepted_shape_types": 5,
+      "frequency_of_target": 37,
+      "frequency_winners": {
+       "ykaiin": 37
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       3,
+       8
+      ],
+      "printed_mask": "ytch?y",
+      "printed_target": "ytchdy",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 8,
+      "frequency_winners": {
+       "ytchey": 10
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       5,
+       2
+      ],
+      "printed_mask": "ch?dy",
+      "printed_target": "chedy",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 449,
+      "frequency_winners": {
+       "chedy": 449
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     }
+    ]
+   },
+   "same_rule_adding_equal_p0": {
+    "unambiguous_ascii_token_count": 31849,
+    "eligible_rows": 3826,
+    "cases": [
+     {
+      "source_position": [
+       "f39r",
+       1,
+       4
+      ],
+      "printed_mask": "ch?ain",
+      "printed_target": "chdain",
+      "accepted_shape_types": 4,
+      "frequency_of_target": 6,
+      "frequency_winners": {
+       "chkain": 12
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       1,
+       13
+      ],
+      "printed_mask": "d?",
+      "printed_target": "dy",
+      "accepted_shape_types": 8,
+      "frequency_of_target": 180,
+      "frequency_winners": {
+       "dy": 180
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       2,
+       6
+      ],
+      "printed_mask": "chcksh?",
+      "printed_target": "chckshy",
+      "accepted_shape_types": 0,
+      "frequency_of_target": 0,
+      "frequency_winners": {},
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       3,
+       4
+      ],
+      "printed_mask": "d?r",
+      "printed_target": "dar",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 261,
+      "frequency_winners": {
+       "dar": 261
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 1,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       5,
+       3
+      ],
+      "printed_mask": "y?aiin",
+      "printed_target": "ykaiin",
+      "accepted_shape_types": 5,
+      "frequency_of_target": 37,
+      "frequency_winners": {
+       "ykaiin": 37
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       3,
+       8
+      ],
+      "printed_mask": "ytch?y",
+      "printed_target": "ytchdy",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 8,
+      "frequency_winners": {
+       "ytchey": 10
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       5,
+       2
+      ],
+      "printed_mask": "ch?dy",
+      "printed_target": "chedy",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 457,
+      "frequency_winners": {
+       "chedy": 457
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     }
+    ]
+   },
+   "alternative_allow_zero_to_two_codepoints": {
+    "unambiguous_ascii_token_count": 31849,
+    "eligible_rows": 3826,
+    "cases": [
+     {
+      "source_position": [
+       "f39r",
+       1,
+       4
+      ],
+      "printed_mask": "ch?ain",
+      "printed_target": "chdain",
+      "accepted_shape_types": 16,
+      "frequency_of_target": 6,
+      "frequency_winners": {
+       "chain": 19
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       1,
+       13
+      ],
+      "printed_mask": "d?",
+      "printed_target": "dy",
+      "accepted_shape_types": 31,
+      "frequency_of_target": 180,
+      "frequency_winners": {
+       "dar": 261
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       2,
+       6
+      ],
+      "printed_mask": "chcksh?",
+      "printed_target": "chckshy",
+      "accepted_shape_types": 0,
+      "frequency_of_target": 0,
+      "frequency_winners": {},
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       3,
+       4
+      ],
+      "printed_mask": "d?r",
+      "printed_target": "dar",
+      "accepted_shape_types": 14,
+      "frequency_of_target": 261,
+      "frequency_winners": {
+       "dar": 261
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 1,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       5,
+       3
+      ],
+      "printed_mask": "y?aiin",
+      "printed_target": "ykaiin",
+      "accepted_shape_types": 14,
+      "frequency_of_target": 37,
+      "frequency_winners": {
+       "ykaiin": 37
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       3,
+       8
+      ],
+      "printed_mask": "ytch?y",
+      "printed_target": "ytchdy",
+      "accepted_shape_types": 10,
+      "frequency_of_target": 8,
+      "frequency_winners": {
+       "ytchy": 15
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       5,
+       2
+      ],
+      "printed_mask": "ch?dy",
+      "printed_target": "chedy",
+      "accepted_shape_types": 23,
+      "frequency_of_target": 457,
+      "frequency_winners": {
+       "chedy": 457
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     }
+    ]
+   }
+  },
+  "VT0e-n.txt": {
+   "f39r_exact_unmasked_lines": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "target_triplets_f43r": {
+    "3": [
+     "olor",
+     "ytchy",
+     "kaiin"
+    ],
+    "5": [
+     "ykor",
+     "chdy",
+     "shekody"
+    ]
+   },
+   "n_equal_paragraph_style_rows_total": 36,
+   "n_equal_paragraph_style_rows_other_folios": 36,
+   "measured_original_row_scope": {
+    "unambiguous_ascii_token_count": 32595,
+    "eligible_rows": 3789,
+    "cases": [
+     {
+      "source_position": [
+       "f39r",
+       1,
+       4
+      ],
+      "printed_mask": "ch?ain",
+      "printed_target": "chdain",
+      "accepted_shape_types": 4,
+      "frequency_of_target": 8,
+      "frequency_winners": {
+       "chkain": 12
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       1,
+       13
+      ],
+      "printed_mask": "d?",
+      "printed_target": "dy",
+      "accepted_shape_types": 8,
+      "frequency_of_target": 218,
+      "frequency_winners": {
+       "dy": 218
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       2,
+       6
+      ],
+      "printed_mask": "chcksh?",
+      "printed_target": "chckshy",
+      "accepted_shape_types": 0,
+      "frequency_of_target": 0,
+      "frequency_winners": {},
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       3,
+       4
+      ],
+      "printed_mask": "d?r",
+      "printed_target": "dar",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 259,
+      "frequency_winners": {
+       "dar": 259
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 1,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       5,
+       3
+      ],
+      "printed_mask": "y?aiin",
+      "printed_target": "ykaiin",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 38,
+      "frequency_winners": {
+       "ykaiin": 38
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       3,
+       8
+      ],
+      "printed_mask": "ytch?y",
+      "printed_target": "ytchdy",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 10,
+      "frequency_winners": {
+       "ytchdy": 10,
+       "ytchey": 10
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       5,
+       2
+      ],
+      "printed_mask": "ch?dy",
+      "printed_target": "chedy",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 456,
+      "frequency_winners": {
+       "chedy": 456
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     }
+    ]
+   },
+   "same_rule_adding_equal_p0": {
+    "unambiguous_ascii_token_count": 32853,
+    "eligible_rows": 3825,
+    "cases": [
+     {
+      "source_position": [
+       "f39r",
+       1,
+       4
+      ],
+      "printed_mask": "ch?ain",
+      "printed_target": "chdain",
+      "accepted_shape_types": 4,
+      "frequency_of_target": 8,
+      "frequency_winners": {
+       "chkain": 12
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       1,
+       13
+      ],
+      "printed_mask": "d?",
+      "printed_target": "dy",
+      "accepted_shape_types": 8,
+      "frequency_of_target": 222,
+      "frequency_winners": {
+       "dy": 222
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       2,
+       6
+      ],
+      "printed_mask": "chcksh?",
+      "printed_target": "chckshy",
+      "accepted_shape_types": 0,
+      "frequency_of_target": 0,
+      "frequency_winners": {},
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       3,
+       4
+      ],
+      "printed_mask": "d?r",
+      "printed_target": "dar",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 261,
+      "frequency_winners": {
+       "dar": 261
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 1,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       5,
+       3
+      ],
+      "printed_mask": "y?aiin",
+      "printed_target": "ykaiin",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 38,
+      "frequency_winners": {
+       "ykaiin": 38
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       3,
+       8
+      ],
+      "printed_mask": "ytch?y",
+      "printed_target": "ytchdy",
+      "accepted_shape_types": 3,
+      "frequency_of_target": 10,
+      "frequency_winners": {
+       "ytchdy": 10,
+       "ytchey": 10
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       5,
+       2
+      ],
+      "printed_mask": "ch?dy",
+      "printed_target": "chedy",
+      "accepted_shape_types": 7,
+      "frequency_of_target": 464,
+      "frequency_winners": {
+       "chedy": 464
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     }
+    ]
+   },
+   "alternative_allow_zero_to_two_codepoints": {
+    "unambiguous_ascii_token_count": 32853,
+    "eligible_rows": 3825,
+    "cases": [
+     {
+      "source_position": [
+       "f39r",
+       1,
+       4
+      ],
+      "printed_mask": "ch?ain",
+      "printed_target": "chdain",
+      "accepted_shape_types": 17,
+      "frequency_of_target": 8,
+      "frequency_winners": {
+       "chain": 18,
+       "chedain": 18
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       1,
+       13
+      ],
+      "printed_mask": "d?",
+      "printed_target": "dy",
+      "accepted_shape_types": 32,
+      "frequency_of_target": 222,
+      "frequency_winners": {
+       "dar": 261
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       2,
+       6
+      ],
+      "printed_mask": "chcksh?",
+      "printed_target": "chckshy",
+      "accepted_shape_types": 0,
+      "frequency_of_target": 0,
+      "frequency_winners": {},
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       3,
+       4
+      ],
+      "printed_mask": "d?r",
+      "printed_target": "dar",
+      "accepted_shape_types": 14,
+      "frequency_of_target": 261,
+      "frequency_winners": {
+       "dar": 261
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 1,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f39r",
+       5,
+       3
+      ],
+      "printed_mask": "y?aiin",
+      "printed_target": "ykaiin",
+      "accepted_shape_types": 13,
+      "frequency_of_target": 38,
+      "frequency_winners": {
+       "ykaiin": 38
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": false,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": null
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       3,
+       8
+      ],
+      "printed_mask": "ytch?y",
+      "printed_target": "ytchdy",
+      "accepted_shape_types": 10,
+      "frequency_of_target": 10,
+      "frequency_winners": {
+       "ytchy": 17
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     },
+     {
+      "source_position": [
+       "f43r",
+       5,
+       2
+      ],
+      "printed_mask": "ch?dy",
+      "printed_target": "chedy",
+      "accepted_shape_types": 22,
+      "frequency_of_target": 464,
+      "frequency_winners": {
+       "chedy": 464
+      },
+      "strict_dot_neighbors_in_other_folios": {
+       "two_sided_available_at_source": true,
+       "same_left_candidate_count": 0,
+       "same_right_candidate_count": 0,
+       "same_left_and_right": {}
+      }
+     }
+    ]
+   }
+  },
+  "IT_ivtff_1a.txt": {
+   "f39r_exact_unmasked_lines": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "target_triplets_f43r": {
+    "3": [
+     "olor",
+     "ytch?y",
+     "kaiin"
+    ],
+    "5": [
+     "ykor",
+     "ch?dy",
+     "shekody"
+    ]
+   },
+   "n_equal_paragraph_style_rows_total": 36,
+   "n_equal_paragraph_style_rows_other_folios": 36
+  },
+  "ZL_ivtff_2b.txt": {
+   "f39r_exact_unmasked_lines": [
+    5
+   ],
+   "target_triplets_f43r": {
+    "3": [
+     "olor",
+     "yteedy",
+     "kaiin"
+    ],
+    "5": [
+     "ykar",
+     "ch[e:i]dy",
+     "shekody"
+    ]
+   },
+   "n_equal_paragraph_style_rows_total": 36,
+   "n_equal_paragraph_style_rows_other_folios": 36
+  }
+ },
+ "old_format": {
+  "3": {
+   "H": {
+    "literal_triple": [
+     "olor",
+     "ytch*y",
+     "kaiin"
+    ],
+    "center_matches_author": false,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": true
+   },
+   "C": {
+    "literal_triple": [
+     "yolor",
+     "yteedy",
+     "kaiin"
+    ],
+    "center_matches_author": false,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": false
+   },
+   "F": {
+    "literal_triple": [
+     "olor",
+     "ytchdy",
+     "kaiin"
+    ],
+    "center_matches_author": true,
+    "complete_left_center_right_matches_author": true,
+    "position_has_old_uncertainty_marker": false
+   },
+   "U": {
+    "literal_triple": [
+     "olor",
+     "ytchdy",
+     "kaiin"
+    ],
+    "center_matches_author": true,
+    "complete_left_center_right_matches_author": true,
+    "position_has_old_uncertainty_marker": false
+   }
+  },
+  "5": {
+   "H": {
+    "literal_triple": [
+     "ykor",
+     "ch*dy",
+     "shekody"
+    ],
+    "center_matches_author": false,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": true
+   },
+   "C": {
+    "literal_triple": [
+     "yakr",
+     "chedy",
+     "shekody"
+    ],
+    "center_matches_author": true,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": false
+   },
+   "F": {
+    "literal_triple": [
+     "okor",
+     "chidy",
+     "shekody"
+    ],
+    "center_matches_author": false,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": false
+   },
+   "G": {
+    "literal_triple": [
+     "akar",
+     "chidy",
+     "shekady"
+    ],
+    "center_matches_author": false,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": false
+   },
+   "U": {
+    "literal_triple": [
+     "ykar",
+     "chedy",
+     "shekody"
+    ],
+    "center_matches_author": true,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": false
+   }
+  }
+ },
+ "derived_old_IVTFF_conversion": {
+  "3": {
+   "H": {
+    "literal_triple": [
+     "olor",
+     "ytch?y",
+     "kaiin"
+    ],
+    "center_matches_author": false,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": true
+   },
+   "C": {
+    "literal_triple": [
+     "yolor",
+     "yteedy",
+     "kaiin"
+    ],
+    "center_matches_author": false,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": false
+   },
+   "F": {
+    "literal_triple": [
+     "olor",
+     "ytchdy",
+     "kaiin"
+    ],
+    "center_matches_author": true,
+    "complete_left_center_right_matches_author": true,
+    "position_has_old_uncertainty_marker": false
+   },
+   "U": {
+    "literal_triple": [
+     "olor",
+     "ytchdy",
+     "kaiin"
+    ],
+    "center_matches_author": true,
+    "complete_left_center_right_matches_author": true,
+    "position_has_old_uncertainty_marker": false
+   }
+  },
+  "5": {
+   "H": {
+    "literal_triple": [
+     "ykor",
+     "ch?dy",
+     "shekody"
+    ],
+    "center_matches_author": false,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": true
+   },
+   "C": {
+    "literal_triple": [
+     "yakr",
+     "chedy",
+     "shekody"
+    ],
+    "center_matches_author": true,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": false
+   },
+   "F": {
+    "literal_triple": [
+     "okor",
+     "chidy",
+     "shekody"
+    ],
+    "center_matches_author": false,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": false
+   },
+   "G": {
+    "literal_triple": [
+     "akar",
+     "chidy",
+     "shekady"
+    ],
+    "center_matches_author": false,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": false
+   },
+   "U": {
+    "literal_triple": [
+     "ykar",
+     "chedy",
+     "shekody"
+    ],
+    "center_matches_author": true,
+    "complete_left_center_right_matches_author": false,
+    "position_has_old_uncertainty_marker": false
+   }
+  }
+ },
+ "public_EVT_copy_SHA1_git_blob": "1bf963868c0c0e9a241241b4711c253eacd0744b"
+}
