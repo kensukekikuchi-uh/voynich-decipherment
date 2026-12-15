@@ -1,0 +1,151 @@
+{
+  "blind": {
+    "first": {
+      "draws": 9999,
+      "hits": 27,
+      "miss_ids": [
+        "34.02",
+        "34.04",
+        "34.08",
+        "34.09",
+        "34.21",
+        "35.03",
+        "35.06"
+      ],
+      "null_max": 13,
+      "null_mean": "10603/2310",
+      "rows": 34,
+      "upper_p": 0.0001,
+      "variable_strata": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "permitted": {
+      "draws": 9999,
+      "hits": 28,
+      "miss_ids": [
+        "34.04",
+        "34.08",
+        "34.09",
+        "34.21",
+        "35.03",
+        "35.06"
+      ],
+      "null_max": 14,
+      "null_mean": "5494/1155",
+      "rows": 34,
+      "upper_p": 0.0001,
+      "variable_strata": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "sensitivity": {
+      "draws": 9999,
+      "hits": 32,
+      "miss_ids": [
+        "34.21",
+        "35.03"
+      ],
+      "null_max": 16,
+      "null_mean": "169/30",
+      "rows": 34,
+      "upper_p": 0.0001,
+      "variable_strata": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  "occurrences": {
+    "mask": 12,
+    "object": 123,
+    "visual": 1
+  },
+  "pipeline_positive": {
+    "first": {
+      "draws": 9999,
+      "hits": 34,
+      "miss_ids": [],
+      "null_max": 17,
+      "null_mean": "6",
+      "rows": 34,
+      "upper_p": 0.0001,
+      "variable_strata": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "permitted": {
+      "draws": 9999,
+      "hits": 34,
+      "miss_ids": [],
+      "null_max": 17,
+      "null_mean": "6",
+      "rows": 34,
+      "upper_p": 0.0001,
+      "variable_strata": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "sensitivity": {
+      "draws": 9999,
+      "hits": 34,
+      "miss_ids": [],
+      "null_max": 17,
+      "null_mean": "6",
+      "rows": 34,
+      "upper_p": 0.0001,
+      "variable_strata": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  "strata": {
+    "2": 3,
+    "3": 7,
+    "4": 6,
+    "5": 11,
+    "6": 5,
+    "7": 2
+  },
+  "v3_prediction_check": {
+    "differs": [],
+    "n_rows": 34,
+    "occurrences": {
+      "object": 136
+    }
+  },
+  "worst_per_row": {
+    "mask": 8,
+    "object": 25,
+    "visual": 1
+  }
+}
