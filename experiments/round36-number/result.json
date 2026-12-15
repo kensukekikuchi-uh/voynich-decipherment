@@ -1,0 +1,2338 @@
+{
+  "inscriptions": {
+    "sinhala_biju_fields": [
+      "vaṭa",
+      "[sa]",
+      "pass",
+      "doḷos"
+    ],
+    "tamil_quantities": [
+      "oru",
+      "āṟu",
+      "añju",
+      "paṉṉiraṇḍu"
+    ],
+    "residual_if_restored_six": 5,
+    "sinhala_5_comparison": "pass",
+    "tamil_5_comparison": "añju",
+    "training": [
+      "pas-",
+      "pas "
+    ],
+    "copper_manual_check": "see READERS.md"
+  },
+  "db4_sha256": "947e429d384fa17022fc3ac370d559a7b17650890972bad0b37959ea865251cd",
+  "db7_manifest_sha256": "9de4c7032311ea627e0d89f5c04f7b4ced83c2369f4c0e630580e536081522a3",
+  "vocab_V2_pha": [
+    [
+      354,
+      "cphy",
+      14,
+      "HIGH",
+      "pha"
+    ],
+    [
+      443,
+      "chcphy",
+      11,
+      "HIGH",
+      "pha"
+    ],
+    [
+      1203,
+      "chcphhy",
+      3,
+      "HIGH",
+      "pha"
+    ],
+    [
+      3025,
+      "cpy",
+      1,
+      "HIGH",
+      "pha"
+    ],
+    [
+      3738,
+      "cphhy",
+      1,
+      "HIGH",
+      "pha"
+    ],
+    [
+      5207,
+      "chcpy",
+      1,
+      "HIGH",
+      "pha"
+    ],
+    [
+      5491,
+      "cpchy",
+      1,
+      "HIGH",
+      "pha"
+    ],
+    [
+      7079,
+      "qcphhy",
+      1,
+      "HIGH",
+      "q-pha"
+    ]
+  ],
+  "db4_five_astro": [
+    [
+      10275,
+      "f65v",
+      "P",
+      1,
+      1,
+      "cphy",
+      "pha",
+      "pha"
+    ],
+    [
+      10311,
+      "f65v",
+      "P",
+      6,
+      4,
+      "cphyykchhdy",
+      "phaagada",
+      "phaagada"
+    ]
+  ],
+  "db4_astro_leafset": [
+    "f57r",
+    "f57v",
+    "f58r",
+    "f58v",
+    "f65r",
+    "f65v",
+    "f66r",
+    "f66v"
+  ],
+  "h_to_db4_locations": 36633,
+  "retokenized": 37306,
+  "changed_line_ids": 540,
+  "db4_v17_string_differences": 5,
+  "literal_effects_local": [
+    [
+      "f65v.P.1",
+      [
+        [
+          3,
+          "dydchepain",
+          "gadepena"
+        ]
+      ],
+      [
+        [
+          3,
+          "dy",
+          "ga"
+        ],
+        [
+          4,
+          "dchepain",
+          "gepena"
+        ]
+      ]
+    ],
+    [
+      "f65v.P.2",
+      [
+        [
+          4,
+          "odyyteo",
+          "gaatea"
+        ]
+      ],
+      [
+        [
+          4,
+          "ody",
+          "ga"
+        ],
+        [
+          5,
+          "yteo",
+          "atea"
+        ]
+      ]
+    ],
+    [
+      "f65v.P.3",
+      [
+        [
+          4,
+          "yeas",
+          "aeasa"
+        ]
+      ],
+      [
+        [
+          4,
+          "y",
+          "a"
+        ],
+        [
+          5,
+          "eas",
+          "easa"
+        ]
+      ]
+    ],
+    [
+      "f65v.P.4",
+      [
+        [
+          3,
+          "shedyyteey",
+          "medaatea"
+        ]
+      ],
+      [
+        [
+          3,
+          "shedy",
+          "meda"
+        ],
+        [
+          4,
+          "yteey",
+          "atea"
+        ]
+      ]
+    ],
+    [
+      "f65v.P.5",
+      [
+        [
+          3,
+          "qokdshckhy",
+          "q-kadamakha"
+        ]
+      ],
+      [
+        [
+          3,
+          "qokd",
+          "q-kada"
+        ],
+        [
+          4,
+          "shckhy",
+          "makha"
+        ]
+      ]
+    ],
+    [
+      "f65v.P.6",
+      [
+        [
+          4,
+          "cphyykchhdy",
+          "phaagada"
+        ]
+      ],
+      [
+        [
+          4,
+          "cphy",
+          "pha"
+        ],
+        [
+          5,
+          "ykchhdy",
+          "agada"
+        ]
+      ]
+    ]
+  ],
+  "variants": {
+    "DB4_V17": {
+      "all": {
+        "line_ids": 5109,
+        "slots": 36633,
+        "unclear_slots": 0,
+        "EVA_cphy": 14,
+        "outputs": {
+          "pha": 40,
+          "pada": 36,
+          "makha": 58,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 202,
+        "slots": 1421,
+        "unclear_slots": 0,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 2,
+          "makha": 2,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 39,
+        "unclear_slots": 0,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 1,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.P.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.P.1",
+          7,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.P.6",
+          3,
+          "shckhh",
+          "makha"
+        ],
+        [
+          "f65v.P.6",
+          4,
+          "cphyykchhdy",
+          "phaagada"
+        ],
+        [
+          "f65v.P.6",
+          6,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 0,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.P.1",
+          10,
+          9,
+          0
+        ],
+        [
+          "f65v.P.1",
+          1,
+          7,
+          5
+        ],
+        [
+          "f76r.R.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "DB4_V20": {
+      "all": {
+        "line_ids": 5109,
+        "slots": 36633,
+        "unclear_slots": 0,
+        "EVA_cphy": 14,
+        "outputs": {
+          "pha": 40,
+          "pada": 36,
+          "makha": 59,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 202,
+        "slots": 1421,
+        "unclear_slots": 0,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 2,
+          "makha": 2,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 39,
+        "unclear_slots": 0,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 1,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.P.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.P.1",
+          7,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.P.6",
+          3,
+          "shckhh",
+          "makha"
+        ],
+        [
+          "f65v.P.6",
+          4,
+          "cphyykchhdy",
+          "phaagada"
+        ],
+        [
+          "f65v.P.6",
+          6,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 0,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.P.1",
+          10,
+          9,
+          0
+        ],
+        [
+          "f65v.P.1",
+          1,
+          7,
+          5
+        ],
+        [
+          "f76r.R.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "DbBuild": {
+      "all": {
+        "line_ids": 5109,
+        "slots": 36633,
+        "unclear_slots": 0,
+        "EVA_cphy": 14,
+        "outputs": {
+          "pha": 40,
+          "pada": 36,
+          "makha": 58,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 202,
+        "slots": 1421,
+        "unclear_slots": 0,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 2,
+          "makha": 2,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 39,
+        "unclear_slots": 0,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 1,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.P.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.P.1",
+          7,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.P.6",
+          3,
+          "shckhh",
+          "makha"
+        ],
+        [
+          "f65v.P.6",
+          4,
+          "cphyykchhdy",
+          "phaagada"
+        ],
+        [
+          "f65v.P.6",
+          6,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 0,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.P.1",
+          10,
+          9,
+          0
+        ],
+        [
+          "f65v.P.1",
+          1,
+          7,
+          5
+        ],
+        [
+          "f76r.R.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "DbBuildPlant": {
+      "all": {
+        "line_ids": 5109,
+        "slots": 37306,
+        "unclear_slots": 0,
+        "EVA_cphy": 16,
+        "outputs": {
+          "pha": 42,
+          "pada": 38,
+          "makha": 62,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 202,
+        "slots": 1432,
+        "unclear_slots": 0,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 2,
+          "makha": 3,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 45,
+        "unclear_slots": 0,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 1,
+          "makha": 2,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.P.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.P.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.P.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.P.6",
+          3,
+          "shckhh",
+          "makha"
+        ],
+        [
+          "f65v.P.6",
+          4,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.P.6",
+          7,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 1,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.P.1",
+          10,
+          9,
+          0
+        ],
+        [
+          "f65v.P.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.R.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "TranslateBook": {
+      "all": {
+        "line_ids": 5097,
+        "slots": 35916,
+        "unclear_slots": 0,
+        "EVA_cphy": 14,
+        "outputs": {
+          "pha": 40,
+          "pada": 36,
+          "makha": 58,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 201,
+        "slots": 1409,
+        "unclear_slots": 0,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 2,
+          "makha": 2,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 33,
+        "unclear_slots": 0,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 1,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.P.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.P.1",
+          6,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.P.6",
+          3,
+          "shckhh",
+          "makha"
+        ],
+        [
+          "f65v.P.6",
+          5,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 0,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.P.1",
+          10,
+          9,
+          0
+        ],
+        [
+          "f65v.P.1",
+          1,
+          6,
+          4
+        ],
+        [
+          "f76r.R.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "H_cautious": {
+      "all": {
+        "line_ids": 5214,
+        "slots": 37920,
+        "unclear_slots": 162,
+        "EVA_cphy": 16,
+        "outputs": {
+          "pha": 42,
+          "pada": 38,
+          "makha": 64,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 206,
+        "slots": 1523,
+        "unclear_slots": 24,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 2,
+          "makha": 3,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 45,
+        "unclear_slots": 1,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 1,
+          "makha": 2,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.P.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.P.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.P.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.P.6",
+          3,
+          "shckhh",
+          "makha"
+        ],
+        [
+          "f65v.P.6",
+          4,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.P.6",
+          7,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 1,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.P.1",
+          10,
+          9,
+          0
+        ],
+        [
+          "f65v.P.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.R.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "ZL_hold": {
+      "all": {
+        "line_ids": 5225,
+        "slots": 35783,
+        "unclear_slots": 3379,
+        "EVA_cphy": 12,
+        "outputs": {
+          "pha": 33,
+          "pada": 32,
+          "makha": 60,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 3,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 206,
+        "slots": 1435,
+        "unclear_slots": 176,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 2,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 42,
+        "unclear_slots": 8,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 1,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.@P0.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.@P0.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.+P0.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          6,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 0,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.@P0.1",
+          8,
+          7,
+          0
+        ],
+        [
+          "f65v.@P0.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.@P0.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "ZL_split": {
+      "all": {
+        "line_ids": 5225,
+        "slots": 38480,
+        "unclear_slots": 1095,
+        "EVA_cphy": 12,
+        "outputs": {
+          "pha": 34,
+          "pada": 36,
+          "makha": 63,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 3,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 206,
+        "slots": 1548,
+        "unclear_slots": 85,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 2,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 45,
+        "unclear_slots": 5,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 1,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.@P0.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.@P0.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.+P0.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          7,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 0,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.@P0.1",
+          10,
+          9,
+          0
+        ],
+        [
+          "f65v.@P0.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.@P0.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "ZL_join": {
+      "all": {
+        "line_ids": 5225,
+        "slots": 35783,
+        "unclear_slots": 1090,
+        "EVA_cphy": 12,
+        "outputs": {
+          "pha": 33,
+          "pada": 32,
+          "makha": 60,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 206,
+        "slots": 1435,
+        "unclear_slots": 85,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 2,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 42,
+        "unclear_slots": 5,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 1,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.@P0.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.@P0.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.+P0.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          3,
+          "shckhhcphy",
+          "makhapha"
+        ],
+        [
+          "f65v.+P0.6",
+          6,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 0,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.@P0.1",
+          8,
+          7,
+          0
+        ],
+        [
+          "f65v.@P0.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.@P0.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "IT_hold": {
+      "all": {
+        "line_ids": 5215,
+        "slots": 37919,
+        "unclear_slots": 160,
+        "EVA_cphy": 16,
+        "outputs": {
+          "pha": 42,
+          "pada": 38,
+          "makha": 64,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 206,
+        "slots": 1523,
+        "unclear_slots": 24,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 2,
+          "makha": 3,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 45,
+        "unclear_slots": 1,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 1,
+          "makha": 2,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.@P0.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.@P0.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.+P0.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          3,
+          "shckhh",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          4,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.+P0.6",
+          7,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 1,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.@P0.1",
+          10,
+          9,
+          0
+        ],
+        [
+          "f65v.@P0.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.@P0.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "IT_split": {
+      "all": {
+        "line_ids": 5215,
+        "slots": 37919,
+        "unclear_slots": 160,
+        "EVA_cphy": 16,
+        "outputs": {
+          "pha": 42,
+          "pada": 38,
+          "makha": 64,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 206,
+        "slots": 1523,
+        "unclear_slots": 24,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 2,
+          "makha": 3,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 45,
+        "unclear_slots": 1,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 1,
+          "makha": 2,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.@P0.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.@P0.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.+P0.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          3,
+          "shckhh",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          4,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.+P0.6",
+          7,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 1,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.@P0.1",
+          10,
+          9,
+          0
+        ],
+        [
+          "f65v.@P0.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.@P0.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "IT_join": {
+      "all": {
+        "line_ids": 5215,
+        "slots": 37919,
+        "unclear_slots": 160,
+        "EVA_cphy": 16,
+        "outputs": {
+          "pha": 42,
+          "pada": 38,
+          "makha": 64,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 206,
+        "slots": 1523,
+        "unclear_slots": 24,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 2,
+          "makha": 3,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 45,
+        "unclear_slots": 1,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 1,
+          "makha": 2,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.@P0.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.@P0.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.+P0.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          3,
+          "shckhh",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          4,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.+P0.6",
+          7,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 1,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.@P0.1",
+          10,
+          9,
+          0
+        ],
+        [
+          "f65v.@P0.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.@P0.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "VT_hold": {
+      "all": {
+        "line_ids": 5207,
+        "slots": 37886,
+        "unclear_slots": 0,
+        "EVA_cphy": 16,
+        "outputs": {
+          "pha": 42,
+          "pada": 38,
+          "makha": 64,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 204,
+        "slots": 1502,
+        "unclear_slots": 0,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 2,
+          "makha": 3,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 45,
+        "unclear_slots": 0,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 1,
+          "makha": 2,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.@P0.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.@P0.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.+P0.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          3,
+          "shckhh",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          4,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.+P0.6",
+          7,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 1,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.@P0.1",
+          10,
+          9,
+          0
+        ],
+        [
+          "f65v.@P0.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.@P0.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "VT_split": {
+      "all": {
+        "line_ids": 5207,
+        "slots": 37886,
+        "unclear_slots": 0,
+        "EVA_cphy": 16,
+        "outputs": {
+          "pha": 42,
+          "pada": 38,
+          "makha": 64,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 204,
+        "slots": 1502,
+        "unclear_slots": 0,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 2,
+          "makha": 3,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 45,
+        "unclear_slots": 0,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 1,
+          "makha": 2,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.@P0.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.@P0.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.+P0.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          3,
+          "shckhh",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          4,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.+P0.6",
+          7,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 1,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.@P0.1",
+          10,
+          9,
+          0
+        ],
+        [
+          "f65v.@P0.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.@P0.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "VT_join": {
+      "all": {
+        "line_ids": 5207,
+        "slots": 37886,
+        "unclear_slots": 0,
+        "EVA_cphy": 16,
+        "outputs": {
+          "pha": 42,
+          "pada": 38,
+          "makha": 64,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 204,
+        "slots": 1502,
+        "unclear_slots": 0,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 2,
+          "makha": 3,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 45,
+        "unclear_slots": 0,
+        "EVA_cphy": 2,
+        "outputs": {
+          "pha": 2,
+          "pada": 1,
+          "makha": 2,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.@P0.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.@P0.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.+P0.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          3,
+          "shckhh",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          4,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.+P0.6",
+          7,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 1,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.@P0.1",
+          10,
+          9,
+          0
+        ],
+        [
+          "f65v.@P0.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.@P0.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "RF_hold": {
+      "all": {
+        "line_ids": 5225,
+        "slots": 37328,
+        "unclear_slots": 4867,
+        "EVA_cphy": 11,
+        "outputs": {
+          "pha": 32,
+          "pada": 24,
+          "makha": 58,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 206,
+        "slots": 1510,
+        "unclear_slots": 200,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 2,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 44,
+        "unclear_slots": 1,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 1,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.@P0.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.@P0.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.+P0.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          3,
+          "shckhhcphy",
+          "makhapha"
+        ],
+        [
+          "f65v.+P0.6",
+          6,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 0,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.@P0.1",
+          8,
+          7,
+          0
+        ],
+        [
+          "f65v.@P0.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.@P0.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "RF_split": {
+      "all": {
+        "line_ids": 5225,
+        "slots": 37982,
+        "unclear_slots": 4347,
+        "EVA_cphy": 14,
+        "outputs": {
+          "pha": 35,
+          "pada": 24,
+          "makha": 58,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 206,
+        "slots": 1522,
+        "unclear_slots": 190,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 2,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 44,
+        "unclear_slots": 1,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 1,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.@P0.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.@P0.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.+P0.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          3,
+          "shckhhcphy",
+          "makhapha"
+        ],
+        [
+          "f65v.+P0.6",
+          6,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 0,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.@P0.1",
+          8,
+          7,
+          0
+        ],
+        [
+          "f65v.@P0.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.@P0.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    },
+    "RF_join": {
+      "all": {
+        "line_ids": 5225,
+        "slots": 37328,
+        "unclear_slots": 4340,
+        "EVA_cphy": 11,
+        "outputs": {
+          "pha": 32,
+          "pada": 24,
+          "makha": 59,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 4,
+          "passa": 0
+        }
+      },
+      "ASTRO_by_folio": {
+        "line_ids": 206,
+        "slots": 1510,
+        "unclear_slots": 190,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 2,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 1,
+          "passa": 0
+        }
+      },
+      "f65v": {
+        "line_ids": 6,
+        "slots": 44,
+        "unclear_slots": 1,
+        "EVA_cphy": 1,
+        "outputs": {
+          "pha": 1,
+          "pada": 1,
+          "makha": 1,
+          "pas": 0,
+          "pass": 0,
+          "pasakin": 0,
+          "paha": 0,
+          "pasa": 0,
+          "passa": 0
+        }
+      },
+      "local_hits": [
+        [
+          "f65v.@P0.1",
+          1,
+          "cphy",
+          "pha"
+        ],
+        [
+          "f65v.@P0.1",
+          8,
+          "chpdy",
+          "pada"
+        ],
+        [
+          "f65v.+P0.5",
+          4,
+          "shckhy",
+          "makha"
+        ],
+        [
+          "f65v.+P0.6",
+          3,
+          "shckhhcphy",
+          "makhapha"
+        ],
+        [
+          "f65v.+P0.6",
+          6,
+          "shckhdy",
+          "makhada"
+        ]
+      ],
+      "adjacent_pairs_whole": {
+        "pha.pada": 0,
+        "pha.makha": 0,
+        "pada.pha": 1,
+        "pada.makha": 0,
+        "makha.pha": 0,
+        "makha.pada": 0
+      },
+      "pha_pada_same_line_all": [
+        [
+          "f20v.@P0.1",
+          8,
+          7,
+          0
+        ],
+        [
+          "f65v.@P0.1",
+          1,
+          8,
+          6
+        ],
+        [
+          "f76r.@P0.1",
+          5,
+          9,
+          3
+        ]
+      ],
+      "three_same_line_all": []
+    }
+  }
+}

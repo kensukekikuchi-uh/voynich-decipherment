@@ -1,0 +1,224 @@
+{
+  "A_slots": [
+    {
+      "row": "f20v.P.1",
+      "slots": [
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "pha": 10,
+      "pada": 9,
+      "ordered": 20,
+      "reverse": 3,
+      "bidirectional": 6
+    },
+    {
+      "row": "f65v.P.1",
+      "slots": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "pha": 1,
+      "pada": 7,
+      "ordered": 12,
+      "reverse": 0,
+      "bidirectional": 0
+    },
+    {
+      "row": "f76r.R.1",
+      "slots": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "pha": 5,
+      "pada": 9,
+      "ordered": 42,
+      "reverse": 4,
+      "bidirectional": 8
+    }
+  ],
+  "A_one_or_more_reverse": "97/420",
+  "A_one_or_more_either": "13/30",
+  "B_slots": {
+    "ASTRO_other": {
+      "slots": 42,
+      "ord_pairs": 44,
+      "pha": 0,
+      "pada": 1,
+      "actual": 0,
+      "expected": 0.0
+    },
+    "ASTRO_first": {
+      "slots": 22,
+      "ord_pairs": 70,
+      "pha": 1,
+      "pada": 1,
+      "actual": 1,
+      "expected": 0.15151515151515152
+    },
+    "BALNEO_other": {
+      "slots": 161,
+      "ord_pairs": 150,
+      "pha": 1,
+      "pada": 3,
+      "actual": 0,
+      "expected": 0.01746894409937888
+    },
+    "BALNEO_first": {
+      "slots": 48,
+      "ord_pairs": 136,
+      "pha": 2,
+      "pada": 2,
+      "actual": 1,
+      "expected": 0.24113475177304963
+    },
+    "COSMO_other": {
+      "slots": 50,
+      "ord_pairs": 4,
+      "pha": 4,
+      "pada": 0,
+      "actual": 0,
+      "expected": 0.0
+    },
+    "COSMO_first": {
+      "slots": 48,
+      "ord_pairs": 82,
+      "pha": 0,
+      "pada": 0,
+      "actual": 0,
+      "expected": 0.0
+    },
+    "HERBAL_other": {
+      "slots": 204,
+      "ord_pairs": 152,
+      "pha": 14,
+      "pada": 5,
+      "actual": 0,
+      "expected": 0.25693035835023664
+    },
+    "HERBAL_first": {
+      "slots": 194,
+      "ord_pairs": 342,
+      "pha": 8,
+      "pada": 3,
+      "actual": 1,
+      "expected": 0.21921905881096096
+    },
+    "OTHER_other": {
+      "slots": 31,
+      "ord_pairs": 50,
+      "pha": 0,
+      "pada": 2,
+      "actual": 0,
+      "expected": 0.0
+    },
+    "OTHER_first": {
+      "slots": 6,
+      "ord_pairs": 20,
+      "pha": 0,
+      "pada": 0,
+      "actual": 0,
+      "expected": 0.0
+    },
+    "PHARMA_other": {
+      "slots": 145,
+      "ord_pairs": 234,
+      "pha": 0,
+      "pada": 2,
+      "actual": 0,
+      "expected": 0.0
+    },
+    "PHARMA_first": {
+      "slots": 81,
+      "ord_pairs": 176,
+      "pha": 2,
+      "pada": 1,
+      "actual": 0,
+      "expected": 0.05432098765432099
+    },
+    "RECIPE_other": {
+      "slots": 532,
+      "ord_pairs": 886,
+      "pha": 6,
+      "pada": 16,
+      "actual": 0,
+      "expected": 0.30109171233167664
+    },
+    "RECIPE_first": {
+      "slots": 46,
+      "ord_pairs": 88,
+      "pha": 2,
+      "pada": 0,
+      "actual": 0,
+      "expected": 0.0
+    }
+  },
+  "B_observed": 3,
+  "B_expected": 1.2416809645347753,
+  "B_pha_pada_spellings": {
+    "pha": {
+      "cphy": 14,
+      "cpho": 2,
+      "chcphhy": 3,
+      "cpy": 1,
+      "chcphy": 11,
+      "ocphy": 3,
+      "cphhy": 1,
+      "cphom": 1,
+      "chcpy": 1,
+      "cpchy": 1,
+      "cphochy": 1,
+      "chcpham": 1
+    },
+    "pada": {
+      "chpady": 1,
+      "opydy": 2,
+      "pchdy": 11,
+      "opchdy": 19,
+      "chpdy": 1,
+      "pchdam": 2
+    }
+  },
+  "V17_different_strings": [
+    [
+      "f104r.P.4",
+      "qodaiiin",
+      "q-geina",
+      "q-gena"
+    ],
+    [
+      "f105r.P1.7",
+      "qodaiiin",
+      "q-geina",
+      "q-gena"
+    ],
+    [
+      "f114r.P2.37",
+      "chedaiiin",
+      "ch-geina",
+      "ch-gena"
+    ],
+    [
+      "f114v.P.7",
+      "chedaiiin",
+      "ch-geina",
+      "ch-gena"
+    ],
+    [
+      "f114v.P.37",
+      "cheodaiiin",
+      "ch-udeina",
+      "ch-udena"
+    ]
+  ]
+}
