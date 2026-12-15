@@ -1,0 +1,20 @@
+Taghon GitHub tree immutable commit 860d278a6fa72a39605a11513716e56298411d47
+For each relative path below, fetch the raw bytes under https://raw.githubusercontent.com/geoffitect/voynich/860d278a6fa72a39605a11513716e56298411d47/ and save basename in the primary-source input directory. Passive data/code reading only. Hashes checked at download and retained in RESULT.json.
+700135f1437892c1d2b932040b9ed2bf25804b8172719e4bfa45f8aa219c0262  reports/PROGRESS.md
+178125387861cd7a47a060856194e935f447038bb7401121fec765b89842b614  data/analysis/color_crossref.json
+603a6ec9b618d88cca774027bdfb0b54a169648ad5cc700a4eb1a2d5c7b5b353  scripts/04_content/color_crossref.py
+577ecac8e88855f9d5515a7589315d007ae26de5a4027ede284e1ece966f5a48  data/lexicon/figure_database.json
+eed66ddbaa992a39406da561b925a5ff887921bd6b32e08ab45463c2fec00f01  data/analysis/plant_analysis.json
+a13d5a4acb843299c191ebc5faea6e6cfb06e44ea026f2f6e5a4363be0447434  scripts/04_content/plant_features.py
+cf12dee014b84b2b4f7e49bd133558d7000299c44bf8193b0b0f4824fe5346ca  data/transcription/tokenized_corpus.json
+3258a8ff64c049b636bee94fc5552aaf73fc0aca4f8b2bc7716ba2e2f1e9b0be  scripts/01_parsing/voynich_parser.py
+f11df385f851ef6d07cca4ab4a65c26c5e9e6dc9d47f6d94ad741ae0b7ba55e0  data/transcription/voynich_nlp.json
+bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc  https://www.voynich.nu/data/ZL3b-n.txt
+7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5  https://www.voynich.nu/data/IT2a-n.txt
+e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782  https://www.voynich.nu/data/RF1b-e.txt
+317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309  https://collections.library.yale.edu/manifests/2002046
+99aab11b73599e24d8391d24a36f45fed90c70dfc21861e0773e0bbff58af78b  https://library.yale.edu/sites/default/files/2026-06/voynich_analysis.pdf
+Inspect McCrone p.4 "Blue paint" and PDF7 Table 1 samples 4 (26r) and 10 (78r), 2009-04-01. Physically identified sample only; no philology.
+For each palette.distinct_cases record in RESULT.json, official JPEG is https://collections.library.yale.edu/iiif/2/{yale_id}/full/600,/0/default.jpg ; the record gives the dimensions and byte SHA-256. Whole series 119/119.
+d510e6029f6f2926e35d37e0ee39145a1ee811c4f4712c09271899749a404988  anonymous QA plate, reconstructed from the 12 RESULT.json cases, no text meaning or target word specific anchors shared; not included
+db5574a0c9f3fc4c8a89a914232006c55de774155ded109fbf73a728703a98bb  https://collections.library.yale.edu/iiif/2/1006214/full/600,/0/default.jpg (f78r external to H, only for the physical control)
