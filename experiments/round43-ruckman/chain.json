@@ -1,0 +1,358 @@
+{
+  "default": {
+    "add0gap0": {
+      "chain": [],
+      "lengths": [
+        27,
+        8,
+        3,
+        4
+      ],
+      "same_first27": 27,
+      "selected_targets": [
+        {
+          "number": 3,
+          "position": "f1r.1:3",
+          "reading": "ar",
+          "selected": "papaver"
+        },
+        {
+          "number": 18,
+          "position": "f1r.2:8",
+          "reading": "cthar",
+          "selected": "papaver"
+        },
+        {
+          "number": 19,
+          "position": "f1r.2:9",
+          "reading": "cthardan",
+          "selected": "et"
+        },
+        {
+          "number": 170,
+          "position": "f1r.23:10",
+          "reading": "cthar",
+          "selected": "liberabitur"
+        }
+      ],
+      "starts": [
+        [
+          1
+        ],
+        [
+          35
+        ],
+        [
+          141
+        ],
+        []
+      ],
+      "tail_only": [],
+      "total": 42
+    },
+    "add0gap1": {
+      "chain": [],
+      "lengths": [
+        27,
+        8,
+        3,
+        4
+      ],
+      "same_first27": 21,
+      "starts": [
+        [],
+        [
+          35
+        ],
+        [
+          141
+        ],
+        []
+      ],
+      "tail_only": [],
+      "total": 42
+    },
+    "add1gap0": {
+      "chain": [],
+      "lengths": [
+        27,
+        8,
+        3,
+        4
+      ],
+      "same_first27": 25,
+      "starts": [
+        [],
+        [],
+        [
+          141
+        ],
+        []
+      ],
+      "tail_only": [],
+      "total": 42
+    },
+    "add1gap1": {
+      "chain": [],
+      "lengths": [
+        27,
+        8,
+        3,
+        4
+      ],
+      "same_first27": 25,
+      "selected_targets": [
+        {
+          "number": 3,
+          "position": "f1r.1:3",
+          "reading": "ar",
+          "selected": "papaver"
+        },
+        {
+          "number": 18,
+          "position": "f1r.2:8",
+          "reading": "cthar",
+          "selected": "papaver"
+        },
+        {
+          "number": 19,
+          "position": "f1r.2:9",
+          "reading": "cthardan",
+          "selected": "est"
+        },
+        {
+          "number": 170,
+          "position": "f1r.23:10",
+          "reading": "cthar",
+          "selected": "liberabitur"
+        }
+      ],
+      "starts": [
+        [],
+        [
+          35
+        ],
+        [
+          141
+        ],
+        []
+      ],
+      "tail_only": [],
+      "total": 42
+    }
+  },
+  "invariant": {
+    "add0gap0": {
+      "changed": 668,
+      "f1r_27_changed": 22,
+      "identical_pages": 10,
+      "read": 853
+    },
+    "add1gap1": {
+      "changed": 668,
+      "f1r_27_changed": 22,
+      "identical_pages": 10,
+      "read": 853
+    }
+  },
+  "revisions": {
+    "m43init.zip": {
+      "changed": [
+        "README.md",
+        "The_Voice_But_Not_the_Song.pdf"
+      ],
+      "sample_hash": "155467b6785f0b2bfbb424e02867e322b2ba57364aa3ee406ac9fe4093defbbe",
+      "sha": "voynich-83048b930137300878a9de1c87a31ce1f8435b17",
+      "total": 180
+    },
+    "m43repo.zip": {
+      "changed": [],
+      "sample_hash": "155467b6785f0b2bfbb424e02867e322b2ba57364aa3ee406ac9fe4093defbbe",
+      "sha": "voynich-59472f00905ad923258bf529ea1420b35694ffa3",
+      "total": 179
+    },
+    "m43v2.zip": {
+      "changed": [
+        "README.md",
+        "The_Voice_But_Not_the_Song.pdf"
+      ],
+      "sample_hash": "155467b6785f0b2bfbb424e02867e322b2ba57364aa3ee406ac9fe4093defbbe",
+      "sha": "voynich-7020e24107f5940a47f48640c14902d14d0538cd",
+      "total": 180
+    }
+  },
+  "split_all": {
+    "add0gap0_frozen": {
+      "cthar": [
+        [
+          19,
+          "cthar",
+          "f1r.2:9",
+          true
+        ],
+        [
+          20,
+          "cthar",
+          "f1r.2:10",
+          false
+        ],
+        [
+          180,
+          "cthar",
+          "f1r.23:10",
+          true
+        ]
+      ],
+      "spans": {
+        "chain": [],
+        "lengths": [
+          27,
+          8,
+          3,
+          4
+        ],
+        "same_first27": 13,
+        "starts": [
+          [],
+          [],
+          [
+            150
+          ],
+          []
+        ],
+        "tail_only": [],
+        "total": 42
+      },
+      "tokens": 215,
+      "tokens_A": 11607
+    },
+    "add0gap0_retrained": {
+      "cthar": [
+        [
+          19,
+          "cthar",
+          "f1r.2:9",
+          true
+        ],
+        [
+          20,
+          "cthar",
+          "f1r.2:10",
+          false
+        ],
+        [
+          180,
+          "cthar",
+          "f1r.23:10",
+          true
+        ]
+      ],
+      "spans": {
+        "chain": [],
+        "lengths": [
+          27,
+          8,
+          3,
+          4
+        ],
+        "same_first27": 14,
+        "starts": [
+          [],
+          [],
+          [],
+          []
+        ],
+        "tail_only": [],
+        "total": 42
+      },
+      "tokens": 215,
+      "tokens_A": 11607
+    },
+    "add1gap1_frozen": {
+      "cthar": [
+        [
+          19,
+          "cthar",
+          "f1r.2:9",
+          true
+        ],
+        [
+          20,
+          "cthar",
+          "f1r.2:10",
+          false
+        ],
+        [
+          180,
+          "cthar",
+          "f1r.23:10",
+          false
+        ]
+      ],
+      "spans": {
+        "chain": [],
+        "lengths": [
+          27,
+          8,
+          3,
+          4
+        ],
+        "same_first27": 13,
+        "starts": [
+          [],
+          [],
+          [],
+          []
+        ],
+        "tail_only": [],
+        "total": 42
+      },
+      "tokens": 215,
+      "tokens_A": 11607
+    },
+    "add1gap1_retrained": {
+      "cthar": [
+        [
+          19,
+          "cthar",
+          "f1r.2:9",
+          true
+        ],
+        [
+          20,
+          "cthar",
+          "f1r.2:10",
+          false
+        ],
+        [
+          180,
+          "cthar",
+          "f1r.23:10",
+          false
+        ]
+      ],
+      "spans": {
+        "chain": [],
+        "lengths": [
+          27,
+          8,
+          3,
+          4
+        ],
+        "same_first27": 14,
+        "starts": [
+          [],
+          [],
+          [
+            181
+          ],
+          []
+        ],
+        "tail_only": [],
+        "total": 42
+      },
+      "tokens": 215,
+      "tokens_A": 11607
+    }
+  }
+}
