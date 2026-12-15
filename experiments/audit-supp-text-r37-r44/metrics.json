@@ -1,0 +1,529 @@
+{
+  "round44": {
+    "packet_members": 12,
+    "exact_images": {
+      "VMS-CAN": {
+        "sha256": "45f7caf4b58744fdcd4928887661b56a135538a5a40a24fea6ca6c5239898269",
+        "dimensions": [
+          8865,
+          3018
+        ],
+        "frozen_crop_xywh": [
+          6770,
+          1260,
+          480,
+          365
+        ]
+      },
+      "VMS-PIS": {
+        "sha256": "062ff6a9f14d0c16eb12dc8f6dc480771b7c19746ebdb20302b998e66181ccea",
+        "dimensions": [
+          3945,
+          3772
+        ],
+        "frozen_crop_xywh": [
+          1465,
+          1240,
+          1030,
+          1050
+        ]
+      },
+      "BERN": {
+        "sha256": "184186db81140eaa65e6d89928ff04a63d09fa2a653a942454b889a33b5c9b89",
+        "dimensions": [
+          6129,
+          8172
+        ],
+        "frozen_crop_xywh": [
+          2100,
+          1450,
+          3600,
+          2100
+        ]
+      },
+      "H4": {
+        "sha256": "ba4da9bcaa5aa0ac8766f6de6186a7809e9534de2f43cadc054078d74abd6f62",
+        "dimensions": [
+          1965,
+          2975
+        ],
+        "frozen_crop_xywh": [
+          285,
+          1330,
+          1380,
+          900
+        ]
+      },
+      "H2": {
+        "sha256": "788608a5bda0c55d03bf0eccb5f3e7cccd6ead7e667fc43d93f5bfd4af0b2460",
+        "dimensions": [
+          1268,
+          1899
+        ],
+        "frozen_crop_xywh": [
+          220,
+          165,
+          445,
+          310
+        ]
+      },
+      "W1": {
+        "sha256": "b467b73d47179ef442b0e1a330b45026172363dd875cbfb75d9ec04a2ca5bb6b",
+        "dimensions": [
+          1024,
+          1361
+        ],
+        "frozen_crop_xywh": [
+          651,
+          805,
+          316,
+          272
+        ]
+      },
+      "FRANK": {
+        "sha256": "2d62ea7263df6c1db7a6b31760eecb2c098b7fa5f1656b5e42536c7a3070a2cc",
+        "dimensions": [
+          2400,
+          3380
+        ],
+        "frozen_crop_xywh": [
+          631,
+          1014,
+          445,
+          480
+        ]
+      }
+    },
+    "existing_anonymous_crops": {
+      "r17": "5859cc5fabfa93d904c8091f4ea61daadf723b3c63b445f940357ce170b2a924",
+      "r34": "b39e70f78656098bc69f8752e600f0cac4dbbba08f81aee423847442a22d7dc9",
+      "r56": "aaf501682834c81c7ed728214562b2ca541dfc320242df22fd92253d07c44a6c"
+    },
+    "score_columns": [
+      "stack_opp",
+      "post_first",
+      "post_second",
+      "spanning_stroke",
+      "strict_mouth_line"
+    ],
+    "native_and_comparators": {
+      "VMS-CAN": [
+        "1",
+        "1",
+        "?",
+        "1",
+        "?"
+      ],
+      "VMS-PIS": [
+        "1",
+        "-",
+        "-",
+        "-",
+        "0"
+      ],
+      "BERN": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "H4": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "H2": [
+        "1",
+        "?",
+        "0",
+        "0",
+        "0"
+      ],
+      "W1": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "FRANK": [
+        "0",
+        "1",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    "transfer_B_inspected": [
+      "H4",
+      "H2",
+      "W1"
+    ],
+    "B_opposed_stacks": [
+      "H2"
+    ],
+    "layout_or_spanning_disagrees_even_without_strict_mouth_certainty": [
+      "BERN",
+      "H4",
+      "H2",
+      "W1"
+    ],
+    "not_scored": [
+      "BASEL",
+      "BNF-PIS",
+      "BNF-CAN"
+    ]
+  },
+  "round37": {
+    "packet_members": 13,
+    "input_sha256": {
+      "m30kb2.zip": "47c4a964399b915a6195dce0b5a0d4dbb6b6fe941b4ec4af7b4fe893f358e47f",
+      "m30kb4.zip": "4482bf2e013321e934e5d2acef173dcfdd06fc7838f60bf5b1968bae07441c24",
+      "m30paper7.md": "c4c4c25c3772709320be77a70cfa537e060661e795805d9fda672620c4ce5223",
+      "m30manifest7.md": "41a8126653c51883f751d883824ff59eaf7110616c71793bc7a192cdb39e499b",
+      "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+      "VT0e-n.txt": "e13ba5e073cae54722bc095db8eb9a1aa9c7105f45a70f66a0aad236077f2426",
+      "RF1b-e.txt": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782",
+      "m30supp6.zip": "0f7e1bbb74d5c468676c9fde3ac109278a43007b6827f20a251b1f7d3821230c",
+      "m37f68r.jpg": "4b0f31d1e08b8f026886aa599232b7dfcd33417b1eef43a44e619c3ebd21faa5"
+    },
+    "labels_all_db_words_and_flag_mismatches": [
+      36633,
+      0
+    ],
+    "f68r1_flag_groups_columns": [
+      "H-class",
+      "lines",
+      "tokens",
+      "flags_1"
+    ],
+    "f68r1_flag_groups": [
+      [
+        "P",
+        4,
+        27,
+        0
+      ],
+      [
+        "S",
+        29,
+        29,
+        29
+      ],
+      [
+        "X",
+        3,
+        3,
+        3
+      ],
+      [
+        "Y",
+        1,
+        5,
+        0
+      ]
+    ],
+    "db17_and_db20_S_counts": {
+      "decoded_v17": {
+        "pha": 1,
+        "phatha": 1,
+        "tara": 1,
+        "kha": 1,
+        "galeda": 1,
+        "tula": 1,
+        "tasa": 1,
+        "agada": 1,
+        "tada": 1,
+        "teda": 1,
+        "kuda": 0,
+        "atuda": 1,
+        "tasea": 1,
+        "kulada": 1,
+        "kudala": 2
+      },
+      "decoded_v20": {
+        "pha": 0,
+        "phatha": 0,
+        "tara": 0,
+        "kha": 1,
+        "galeda": 0,
+        "tula": 1,
+        "tasa": 0,
+        "agada": 0,
+        "tada": 0,
+        "teda": 0,
+        "kuda": 0,
+        "atuda": 0,
+        "tasea": 0,
+        "kulada": 0,
+        "kudala": 0
+      }
+    },
+    "special_h_rows": {
+      "pha": "ocphy=",
+      "phatha": "cphocthy=",
+      "tara": "otor=",
+      "central": "ofcheor=",
+      "kha": "ockhy=",
+      "galeda": "dolchedy=",
+      "tula": "otol="
+    },
+    "v4_db_sha256": "947e429d384fa17022fc3ac370d559a7b17650890972bad0b37959ea865251cd",
+    "v7_manifest_db_sha256": "9de4c7032311ea627e0d89f5c04f7b4ced83c2369f4c0e630580e536081522a3",
+    "database_candidates": [
+      [
+        "P",
+        1,
+        6,
+        "otor",
+        "tara",
+        "tara"
+      ],
+      [
+        "S",
+        2,
+        0,
+        "cphocthy",
+        "phatha",
+        "cphocthy"
+      ],
+      [
+        "S",
+        3,
+        0,
+        "dolchedy",
+        "galeda",
+        "leda"
+      ],
+      [
+        "S",
+        4,
+        0,
+        "ockhy",
+        "kha",
+        "kha"
+      ],
+      [
+        "S",
+        5,
+        0,
+        "ocphy",
+        "pha",
+        "ocphy"
+      ],
+      [
+        "S",
+        9,
+        0,
+        "ofcheor",
+        "cura",
+        "ch-ara"
+      ],
+      [
+        "S",
+        12,
+        0,
+        "okeeodal",
+        "kudala",
+        "okeeodal"
+      ],
+      [
+        "S",
+        20,
+        0,
+        "okodaly",
+        "kudala",
+        "gala"
+      ],
+      [
+        "S",
+        21,
+        0,
+        "otol",
+        "tula",
+        "tula"
+      ],
+      [
+        "S",
+        22,
+        0,
+        "otor",
+        "tara",
+        "ara"
+      ]
+    ],
+    "printed_capsules_only": {
+      "V6_179_specific_star": true,
+      "V6_193_moon_not_a_star": true,
+      "V7_781_specific_star": true
+    },
+    "target_spellings_in_fixed_modern_editions": {
+      "ZL3b-n.txt": {
+        "pha": "ocphy",
+        "phatha": "cphocthy",
+        "tara": "otor",
+        "central": "ofcheor",
+        "kha": "ockhy",
+        "galeda": "dolchedy",
+        "tula": "otol"
+      },
+      "IT2a-n.txt": {
+        "pha": "ocphy",
+        "phatha": "cphocthy",
+        "tara": "otor",
+        "central": "ofcheor",
+        "kha": "ockhy",
+        "galeda": "dolchedy",
+        "tula": "otol"
+      },
+      "VT0e-n.txt": {
+        "pha": "ocphy",
+        "phatha": "cphocthy",
+        "tara": "otor",
+        "central": "ofcheor",
+        "kha": "ockhy",
+        "galeda": "dolchedy",
+        "tula": "otol"
+      },
+      "RF1b-e.txt": {
+        "pha": "ocphy",
+        "phatha": "cphocthy",
+        "tara": "otor",
+        "central": "ofcheor",
+        "kha": "ockhy",
+        "galeda": "dolche@152;y",
+        "tula": "otol"
+      }
+    },
+    "physical_edges_from_frozen_centres": {
+      "pha": {
+        "label": [
+          477,
+          2227
+        ],
+        "star": [
+          377,
+          2202,
+          70
+        ],
+        "own_star_edge": 33,
+        "face_edge": {
+          "rays": 1439,
+          "crescent": 612
+        },
+        "nearest_face_minus_own_star": 579
+      },
+      "phatha": {
+        "label": [
+          1754,
+          1292
+        ],
+        "star": [
+          1559,
+          1328,
+          84
+        ],
+        "own_star_edge": 114,
+        "face_edge": {
+          "rays": 552,
+          "crescent": 1237
+        },
+        "nearest_face_minus_own_star": 438
+      },
+      "tara": {
+        "label": [
+          461,
+          1898
+        ],
+        "star": [
+          373,
+          1882,
+          54
+        ],
+        "own_star_edge": 35,
+        "face_edge": {
+          "rays": 1164,
+          "crescent": 826
+        },
+        "nearest_face_minus_own_star": 791
+      },
+      "central": {
+        "label": [
+          1387,
+          1712
+        ],
+        "star": [
+          1217,
+          1733,
+          107
+        ],
+        "own_star_edge": 64,
+        "face_edge": {
+          "rays": 760,
+          "crescent": 726
+        },
+        "nearest_face_minus_own_star": 662
+      },
+      "kha": {
+        "label": [
+          929,
+          1742
+        ],
+        "star": [
+          799,
+          1728,
+          77
+        ],
+        "own_star_edge": 54,
+        "face_edge": {
+          "rays": 818,
+          "crescent": 717
+        },
+        "nearest_face_minus_own_star": 663
+      },
+      "galeda": {
+        "label": [
+          1829,
+          2499
+        ],
+        "star": [
+          1641,
+          2522,
+          77
+        ],
+        "own_star_edge": 112,
+        "face_edge": {
+          "rays": 1637,
+          "crescent": 426
+        },
+        "nearest_face_minus_own_star": 314
+      },
+      "tula": {
+        "label": [
+          2314,
+          1531
+        ],
+        "star": [
+          2181,
+          1572,
+          77
+        ],
+        "own_star_edge": 62,
+        "face_edge": {
+          "rays": 1140,
+          "crescent": 1352
+        },
+        "nearest_face_minus_own_star": 1078
+      }
+    },
+    "clock_S29": 151.894,
+    "old_S01_S25_competing_gaps": [
+      29,
+      19
+    ]
+  }
+}
