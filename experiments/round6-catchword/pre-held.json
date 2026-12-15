@@ -1,0 +1,780 @@
+{
+  "source_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "included_holdout": false,
+  "summary": {
+    "actual": [
+      {
+        "length": 1,
+        "total": 3,
+        "known": 2,
+        "equal": 0
+      },
+      {
+        "length": 2,
+        "total": 3,
+        "known": 0,
+        "equal": 0
+      },
+      {
+        "length": 3,
+        "total": 3,
+        "known": 0,
+        "equal": 0
+      },
+      {
+        "length": 4,
+        "total": 3,
+        "known": 0,
+        "equal": 0
+      },
+      {
+        "length": 5,
+        "total": 3,
+        "known": 0,
+        "equal": 0
+      }
+    ],
+    "adjacent_control": [
+      {
+        "length": 1,
+        "total": 3,
+        "known": 3,
+        "equal": 0
+      },
+      {
+        "length": 2,
+        "total": 3,
+        "known": 3,
+        "equal": 0
+      },
+      {
+        "length": 3,
+        "total": 3,
+        "known": 3,
+        "equal": 0
+      },
+      {
+        "length": 4,
+        "total": 3,
+        "known": 2,
+        "equal": 0
+      },
+      {
+        "length": 5,
+        "total": 3,
+        "known": 2,
+        "equal": 0
+      }
+    ],
+    "nonadjacent_control": [
+      {
+        "length": 1,
+        "total": 30,
+        "known": 25,
+        "equal": 0
+      },
+      {
+        "length": 2,
+        "total": 30,
+        "known": 17,
+        "equal": 0
+      },
+      {
+        "length": 3,
+        "total": 30,
+        "known": 12,
+        "equal": 0
+      },
+      {
+        "length": 4,
+        "total": 30,
+        "known": 8,
+        "equal": 0
+      },
+      {
+        "length": 5,
+        "total": 30,
+        "known": 8,
+        "equal": 0
+      }
+    ]
+  },
+  "edges": {
+    "f31v": {
+      "n": 110,
+      "position": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "words": [
+        "chedy",
+        "okeey",
+        "qoear",
+        "oraiin",
+        "cheam"
+      ],
+      "outside_P0": [],
+      "n_loci": 11
+    },
+    "f32r": {
+      "n": 76,
+      "position": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "words": [
+        "fchaiin",
+        "shykeody",
+        "daiiody",
+        "dain",
+        "sho"
+      ],
+      "outside_P0": [],
+      "n_loci": 19
+    },
+    "f32v": {
+      "n": 89,
+      "position": [
+        10,
+        10,
+        11,
+        11,
+        11
+      ],
+      "words": [
+        "da",
+        "ar",
+        "ol",
+        "sho",
+        "chy"
+      ],
+      "outside_P0": [],
+      "n_loci": 11
+    },
+    "f33r": {
+      "n": 74,
+      "position": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "words": [
+        "tshdar",
+        "?",
+        "shepchdy",
+        "cphody",
+        "yfoldy"
+      ],
+      "outside_P0": [],
+      "n_loci": 7
+    },
+    "f39v": {
+      "n": 146,
+      "position": [
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "words": [
+        "y",
+        "tar",
+        "aiin",
+        "okaiin",
+        "cholody"
+      ],
+      "outside_P0": [],
+      "n_loci": 14
+    },
+    "f40r": {
+      "n": 103,
+      "position": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "words": [
+        "pchey",
+        "k",
+        "eodar",
+        "aldydy",
+        "qoky"
+      ],
+      "outside_P0": [],
+      "n_loci": 11
+    },
+    "f40v": {
+      "n": 101,
+      "position": [
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "words": [
+        "okal",
+        "okair",
+        "arol",
+        "qokey",
+        "okary"
+      ],
+      "outside_P0": [
+        [
+          19,
+          "+Pc"
+        ]
+      ],
+      "n_loci": 18
+    },
+    "f41r": {
+      "n": 97,
+      "position": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "words": [
+        "pshey",
+        "?",
+        "oked",
+        "seekeeey",
+        "opshes"
+      ],
+      "outside_P0": [],
+      "n_loci": 11
+    },
+    "f47v": {
+      "n": 85,
+      "position": [
+        13,
+        13,
+        13,
+        14,
+        14
+      ],
+      "words": [
+        "chaiin",
+        "dcheey",
+        "otald",
+        "chol",
+        "ctchey"
+      ],
+      "outside_P0": [],
+      "n_loci": 14
+    },
+    "f48r": {
+      "n": 78,
+      "position": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "words": [
+        "pshdaiin",
+        "ypchdy",
+        "opchey",
+        "?",
+        "dal"
+      ],
+      "outside_P0": [
+        [
+          8,
+          "+Pr"
+        ],
+        [
+          9,
+          "+Pc"
+        ]
+      ],
+      "n_loci": 7
+    },
+    "f48v": {
+      "n": 128,
+      "position": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "words": [
+        "y",
+        "tam",
+        "or",
+        "cheedls",
+        "?"
+      ],
+      "outside_P0": [],
+      "n_loci": 11
+    },
+    "f49r": {
+      "n": 114,
+      "position": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "words": [
+        "pychol",
+        "dy",
+        "?",
+        "shol",
+        "shtchy"
+      ],
+      "outside_P0": [],
+      "n_loci": 21
+    }
+  },
+  "raw": [
+    {
+      "end": "f31v",
+      "start": "f32r",
+      "kind": "adjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "end": "f31v",
+      "start": "f33r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f31v",
+      "start": "f40r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "end": "f31v",
+      "start": "f41r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f31v",
+      "start": "f48r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f31v",
+      "start": "f49r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f32v",
+      "start": "f32r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "end": "f32v",
+      "start": "f33r",
+      "kind": "actual",
+      "equal_lengths_1_to_5": [
+        false,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f32v",
+      "start": "f40r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "end": "f32v",
+      "start": "f41r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f32v",
+      "start": "f48r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f32v",
+      "start": "f49r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f39v",
+      "start": "f32r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "end": "f39v",
+      "start": "f33r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f39v",
+      "start": "f40r",
+      "kind": "adjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "end": "f39v",
+      "start": "f41r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f39v",
+      "start": "f48r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f39v",
+      "start": "f49r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f40v",
+      "start": "f32r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "end": "f40v",
+      "start": "f33r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f40v",
+      "start": "f40r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "end": "f40v",
+      "start": "f41r",
+      "kind": "actual",
+      "equal_lengths_1_to_5": [
+        false,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f40v",
+      "start": "f48r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f40v",
+      "start": "f49r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f47v",
+      "start": "f32r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "end": "f47v",
+      "start": "f33r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f47v",
+      "start": "f40r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "end": "f47v",
+      "start": "f41r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f47v",
+      "start": "f48r",
+      "kind": "adjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        false,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f47v",
+      "start": "f49r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        false,
+        false,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f48v",
+      "start": "f32r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f48v",
+      "start": "f33r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f48v",
+      "start": "f40r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f48v",
+      "start": "f41r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f48v",
+      "start": "f48r",
+      "kind": "nonadjacent_control",
+      "equal_lengths_1_to_5": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "end": "f48v",
+      "start": "f49r",
+      "kind": "actual",
+      "equal_lengths_1_to_5": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ]
+}

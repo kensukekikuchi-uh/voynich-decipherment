@@ -1,0 +1,74 @@
+{
+  "add": [
+    {
+      "ancestor": "msPart",
+      "scope": "Cambridge, University Library, MS Add. 9308, ff. i-vi Part 1: Table of contents",
+      "negative": true,
+      "notice_length": 23
+    },
+    {
+      "ancestor": "msPart",
+      "scope": "Cambridge, University Library, MS Add. 9308, ff. 1-90 Part 2: Compilation of medical recipes and charms",
+      "negative": false,
+      "notice_length": 11
+    }
+  ],
+  "add_lookup": {
+    "paired_first_and_last": {
+      "8v": [
+        "Sethe",
+        "wele"
+      ],
+      "9r": [
+        "springe",
+        "bothe"
+      ],
+      "16v": [
+        "poudre",
+        "and"
+      ],
+      "17r": [
+        "fenel",
+        "pouder"
+      ]
+    },
+    "n_nonempty_numeric_1_90_pb_followed_by_ab": 178,
+    "target": "fenel",
+    "started_by_target": [
+      "17r"
+    ],
+    "n_target_occurrences": 15
+  },
+  "pet": [
+    {
+      "ancestor": "msDesc",
+      "scope": "Peterhouse, Cambridge Perne Library: on long-term deposit at Cambridge University Library Manuscripts Cambridge, Peterhouse, MS 106",
+      "negative": false,
+      "notice_length": 95
+    }
+  ],
+  "nh": [
+    {
+      "ancestor": "msDesc",
+      "scope": "Newnham College, Cambridge Newnham College Library Cambridge, Newnham College, MS 4",
+      "negative": false,
+      "notice_length": 136
+    }
+  ],
+  "trin": [
+    {
+      "ancestor": "msDesc",
+      "scope": "Trinity College, Cambridge Trinity College Library, Cambridge Manuscripts Cambridge, Trinity College, MS O.3.11 MS 1183",
+      "negative": false,
+      "notice_length": 83
+    }
+  ],
+  "kk": [
+    {
+      "ancestor": "msDesc",
+      "scope": "University of Cambridge Cambridge University Library Medieval Manuscripts Cambridge, University Library, MS Kk.5.16",
+      "negative": true,
+      "notice_length": 14
+    }
+  ]
+}
