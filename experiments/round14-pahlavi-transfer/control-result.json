@@ -1,0 +1,169 @@
+{
+ "source": {
+  "m14-snlt.htm": [
+   "https://titus.uni-frankfurt.de/texte/etcs/iran/miran/mpers/snstrl/snstrt.htm",
+   "348df8e3534bc7898f05da140159654efff645a5bc01d63fbf1e5ba25837e586"
+  ],
+  "m14-snst.htm": [
+   "https://titus.uni-frankfurt.de/texte/etcs/iran/miran/mpers/snstrs/snstrt.htm",
+   "506b2b719e272ae6bec0439cb46959720d5ac1d341266a912672f3a3702bc040"
+  ]
+ },
+ "anchors": 2565,
+ "rejected_intervals": 19,
+ "by_section": {
+  "MT": {
+   "nonempty": 743,
+   "links_L": 8828,
+   "links_S": 8885,
+   "T_total": 5,
+   "Y_total": 5,
+   "unequal": 165,
+   "equal": 578,
+   "equal_slots": 6634,
+   "kept": 6433,
+   "T": 4,
+   "Y": 4,
+   "correct": 4
+  },
+  "ST": {
+   "nonempty": 783,
+   "links_L": 6532,
+   "links_S": 6805,
+   "T_total": 18,
+   "Y_total": 15,
+   "equal": 600,
+   "equal_slots": 4965,
+   "kept": 4862,
+   "T": 14,
+   "Y": 13,
+   "correct": 13,
+   "unequal": 183
+  }
+ },
+ "all": {
+  "nonempty": 1526,
+  "links_L": 15360,
+  "links_S": 15690,
+  "T_total": 23,
+  "Y_total": 20,
+  "unequal": 348,
+  "equal": 1178,
+  "equal_slots": 11599,
+  "kept": 11295,
+  "T": 18,
+  "Y": 17,
+  "correct": 17
+ },
+ "train_types": 1147,
+ "learned": 513,
+ "T_prediction_equals_Y": true,
+ "held": {
+  "blocks": 600,
+  "all": 4862,
+  "covered": 3089,
+  "correct": 3052
+ },
+ "controls": {
+  "blocks": 574,
+  "all": 4836,
+  "covered": 3077,
+  "correct": 3040,
+  "control_n": 3050,
+  "zero": 3013,
+  "prev": 6,
+  "next": 19
+ },
+ "paragraphs": {
+  "paragraphs": 531,
+  "T": 20,
+  "Y": 18,
+  "both": 18,
+  "multi": 531,
+  "unshifted": 18,
+  "prev": 1,
+  "next": 1
+ },
+ "locations_L_S": {
+  "Sns_MT_1_1": [
+   1,
+   1
+  ],
+  "Sns_MT_5_6": [
+   1,
+   1
+  ],
+  "Sns_MT_7_7": [
+   1,
+   1
+  ],
+  "Sns_MT_9_8": [
+   1,
+   1
+  ],
+  "Sns_ST_12_2": [
+   1,
+   0
+  ],
+  "Sns_ST_12_23": [
+   1,
+   1
+  ],
+  "Sns_ST_12_28": [
+   1,
+   1
+  ],
+  "Sns_ST_13_2": [
+   1,
+   1
+  ],
+  "Sns_ST_13_4": [
+   1,
+   1
+  ],
+  "Sns_ST_13_29": [
+   1,
+   1
+  ],
+  "Sns_ST_17_4": [
+   1,
+   0
+  ],
+  "Sns_ST_17_7": [
+   1,
+   1
+  ],
+  "Sns_ST_17_9": [
+   1,
+   1
+  ],
+  "Sns_ST_18_1": [
+   1,
+   1
+  ],
+  "Sns_ST_19_15": [
+   1,
+   1
+  ],
+  "Sns_ST_20_1": [
+   1,
+   1
+  ],
+  "Sns_ST_20_4": [
+   1,
+   1
+  ],
+  "Sns_ST_20_5": [
+   1,
+   1
+  ],
+  "Sns_ST_20_9": [
+   1,
+   1
+  ],
+  "Sns_ST_23_4": [
+   1,
+   1
+  ]
+ }
+}
