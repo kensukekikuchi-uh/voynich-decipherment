@@ -1,0 +1,705 @@
+{
+ "strict": {
+  "ittb": {
+   "train": 334471,
+   "test": 25502,
+   "byEnd": {
+    "i": [
+     {
+      "n": 196,
+      "variants": 3,
+      "ali": 108,
+      "hal": 0,
+      "unigram_oracle": 108,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 4,
+      "variants": 2,
+      "ali": 2,
+      "hal": 0,
+      "unigram_oracle": 2,
+      "selected": "alii",
+      "transfer": 2
+     }
+    ],
+    "o": [
+     {
+      "n": 321,
+      "variants": 4,
+      "ali": 222,
+      "hal": 0,
+      "unigram_oracle": 222,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 27,
+      "variants": 2,
+      "ali": 19,
+      "hal": 0,
+      "unigram_oracle": 19,
+      "selected": "alio",
+      "transfer": 19
+     }
+    ]
+   }
+  },
+  "udante": {
+   "train": 25727,
+   "test": 11427,
+   "byEnd": {
+    "i": [
+     {
+      "n": 21,
+      "variants": 3,
+      "ali": 14,
+      "hal": 0,
+      "unigram_oracle": 14,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 15,
+      "variants": 3,
+      "ali": 13,
+      "hal": 0,
+      "unigram_oracle": 13,
+      "selected": "alii",
+      "transfer": 13
+     }
+    ],
+    "o": [
+     {
+      "n": 29,
+      "variants": 2,
+      "ali": 5,
+      "hal": 0,
+      "unigram_oracle": 24,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 23,
+      "variants": 3,
+      "ali": 4,
+      "hal": 0,
+      "unigram_oracle": 11,
+      "selected": "illo",
+      "transfer": 8
+     }
+    ]
+   }
+  },
+  "llct": {
+   "train": 165306,
+   "test": 20713,
+   "byEnd": {
+    "i": [
+     {
+      "n": 27,
+      "variants": 3,
+      "ali": 13,
+      "hal": 0,
+      "unigram_oracle": 13,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 4,
+      "variants": 2,
+      "ali": 0,
+      "hal": 0,
+      "unigram_oracle": 3,
+      "selected": "alii",
+      "transfer": 0
+     }
+    ],
+    "o": [
+     {
+      "n": 461,
+      "variants": 6,
+      "ali": 342,
+      "hal": 0,
+      "unigram_oracle": 342,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 113,
+      "variants": 5,
+      "ali": 51,
+      "hal": 0,
+      "unigram_oracle": 51,
+      "selected": "alio",
+      "transfer": 51
+     }
+    ]
+   }
+  },
+  "proiel": {
+   "train": 177004,
+   "test": 14043,
+   "byEnd": {
+    "i": [
+     {
+      "n": 452,
+      "variants": 7,
+      "ali": 76,
+      "hal": 0,
+      "unigram_oracle": 362,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 31,
+      "variants": 3,
+      "ali": 2,
+      "hal": 0,
+      "unigram_oracle": 28,
+      "selected": "illi",
+      "transfer": 28
+     }
+    ],
+    "o": [
+     {
+      "n": 187,
+      "variants": 6,
+      "ali": 15,
+      "hal": 0,
+      "unigram_oracle": 154,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 19,
+      "variants": 4,
+      "ali": 3,
+      "hal": 0,
+      "unigram_oracle": 14,
+      "selected": "illo",
+      "transfer": 14
+     }
+    ]
+   }
+  },
+  "perseus": {
+   "train": 15595,
+   "test": 9122,
+   "byEnd": {
+    "i": [
+     {
+      "n": 33,
+      "variants": 2,
+      "ali": 7,
+      "hal": 0,
+      "unigram_oracle": 26,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 20,
+      "variants": 2,
+      "ali": 3,
+      "hal": 0,
+      "unigram_oracle": 17,
+      "selected": "illi",
+      "transfer": 17
+     }
+    ],
+    "o": [
+     {
+      "n": 11,
+      "variants": 3,
+      "ali": 5,
+      "hal": 0,
+      "unigram_oracle": 5,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 8,
+      "variants": 4,
+      "ali": 1,
+      "hal": 0,
+      "unigram_oracle": 4,
+      "selected": "alio",
+      "transfer": 1
+     }
+    ]
+   }
+  },
+  "pooled_UD": {
+   "train": 718103,
+   "test": 80807,
+   "byEnd": {
+    "i": [
+     {
+      "n": 729,
+      "variants": 8,
+      "ali": 218,
+      "hal": 0,
+      "unigram_oracle": 494,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 74,
+      "variants": 6,
+      "ali": 20,
+      "hal": 0,
+      "unigram_oracle": 48,
+      "selected": "illi",
+      "transfer": 48
+     }
+    ],
+    "o": [
+     {
+      "n": 1009,
+      "variants": 8,
+      "ali": 589,
+      "hal": 0,
+      "unigram_oracle": 589,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 190,
+      "variants": 6,
+      "ali": 78,
+      "hal": 0,
+      "unigram_oracle": 78,
+      "selected": "alio",
+      "transfer": 78
+     }
+    ]
+   }
+  },
+  "transfer_UD_to_Poggio": {
+   "train": 718103,
+   "test": 548,
+   "byEnd": {
+    "i": [
+     {
+      "n": 729,
+      "variants": 8,
+      "ali": 218,
+      "hal": 0,
+      "unigram_oracle": 494,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 1,
+      "variants": 1,
+      "ali": 0,
+      "hal": 0,
+      "unigram_oracle": 1,
+      "selected": "illi",
+      "transfer": 1
+     }
+    ],
+    "o": [
+     {
+      "n": 1009,
+      "variants": 8,
+      "ali": 589,
+      "hal": 0,
+      "unigram_oracle": 589,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 1,
+      "variants": 1,
+      "ali": 0,
+      "hal": 0,
+      "unigram_oracle": 1,
+      "selected": "alio",
+      "transfer": 0
+     }
+    ]
+   }
+  }
+ },
+ "loose": {
+  "ittb": {
+   "train": 334471,
+   "test": 25502,
+   "byEnd": {
+    "i": [
+     {
+      "n": 198,
+      "variants": 4,
+      "ali": 108,
+      "hal": 0,
+      "unigram_oracle": 108,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 4,
+      "variants": 2,
+      "ali": 2,
+      "hal": 0,
+      "unigram_oracle": 2,
+      "selected": "alii",
+      "transfer": 2
+     }
+    ],
+    "o": [
+     {
+      "n": 322,
+      "variants": 5,
+      "ali": 222,
+      "hal": 0,
+      "unigram_oracle": 222,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 28,
+      "variants": 3,
+      "ali": 19,
+      "hal": 0,
+      "unigram_oracle": 19,
+      "selected": "alio",
+      "transfer": 19
+     }
+    ]
+   }
+  },
+  "udante": {
+   "train": 25727,
+   "test": 11427,
+   "byEnd": {
+    "i": [
+     {
+      "n": 21,
+      "variants": 3,
+      "ali": 14,
+      "hal": 0,
+      "unigram_oracle": 14,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 17,
+      "variants": 5,
+      "ali": 13,
+      "hal": 0,
+      "unigram_oracle": 13,
+      "selected": "alii",
+      "transfer": 13
+     }
+    ],
+    "o": [
+     {
+      "n": 30,
+      "variants": 3,
+      "ali": 5,
+      "hal": 0,
+      "unigram_oracle": 24,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 25,
+      "variants": 4,
+      "ali": 4,
+      "hal": 0,
+      "unigram_oracle": 11,
+      "selected": "illo",
+      "transfer": 8
+     }
+    ]
+   }
+  },
+  "llct": {
+   "train": 165306,
+   "test": 20713,
+   "byEnd": {
+    "i": [
+     {
+      "n": 37,
+      "variants": 4,
+      "ali": 13,
+      "hal": 0,
+      "unigram_oracle": 13,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 6,
+      "variants": 3,
+      "ali": 0,
+      "hal": 0,
+      "unigram_oracle": 3,
+      "selected": "alii",
+      "transfer": 0
+     }
+    ],
+    "o": [
+     {
+      "n": 468,
+      "variants": 7,
+      "ali": 342,
+      "hal": 0,
+      "unigram_oracle": 342,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 113,
+      "variants": 5,
+      "ali": 51,
+      "hal": 0,
+      "unigram_oracle": 51,
+      "selected": "alio",
+      "transfer": 51
+     }
+    ]
+   }
+  },
+  "proiel": {
+   "train": 177004,
+   "test": 14043,
+   "byEnd": {
+    "i": [
+     {
+      "n": 459,
+      "variants": 10,
+      "ali": 76,
+      "hal": 0,
+      "unigram_oracle": 362,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 32,
+      "variants": 4,
+      "ali": 2,
+      "hal": 0,
+      "unigram_oracle": 28,
+      "selected": "illi",
+      "transfer": 28
+     }
+    ],
+    "o": [
+     {
+      "n": 205,
+      "variants": 10,
+      "ali": 15,
+      "hal": 0,
+      "unigram_oracle": 154,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 20,
+      "variants": 5,
+      "ali": 3,
+      "hal": 0,
+      "unigram_oracle": 14,
+      "selected": "illo",
+      "transfer": 14
+     }
+    ]
+   }
+  },
+  "perseus": {
+   "train": 15595,
+   "test": 9122,
+   "byEnd": {
+    "i": [
+     {
+      "n": 34,
+      "variants": 3,
+      "ali": 7,
+      "hal": 0,
+      "unigram_oracle": 26,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 20,
+      "variants": 2,
+      "ali": 3,
+      "hal": 0,
+      "unigram_oracle": 17,
+      "selected": "illi",
+      "transfer": 17
+     }
+    ],
+    "o": [
+     {
+      "n": 15,
+      "variants": 5,
+      "ali": 5,
+      "hal": 0,
+      "unigram_oracle": 5,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 8,
+      "variants": 4,
+      "ali": 1,
+      "hal": 0,
+      "unigram_oracle": 4,
+      "selected": "alio",
+      "transfer": 1
+     }
+    ]
+   }
+  },
+  "pooled_UD": {
+   "train": 718103,
+   "test": 80807,
+   "byEnd": {
+    "i": [
+     {
+      "n": 749,
+      "variants": 13,
+      "ali": 218,
+      "hal": 0,
+      "unigram_oracle": 494,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 79,
+      "variants": 9,
+      "ali": 20,
+      "hal": 0,
+      "unigram_oracle": 48,
+      "selected": "illi",
+      "transfer": 48
+     }
+    ],
+    "o": [
+     {
+      "n": 1040,
+      "variants": 13,
+      "ali": 589,
+      "hal": 0,
+      "unigram_oracle": 589,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 194,
+      "variants": 8,
+      "ali": 78,
+      "hal": 0,
+      "unigram_oracle": 78,
+      "selected": "alio",
+      "transfer": 78
+     }
+    ]
+   }
+  },
+  "transfer_UD_to_Poggio": {
+   "train": 718103,
+   "test": 548,
+   "byEnd": {
+    "i": [
+     {
+      "n": 749,
+      "variants": 13,
+      "ali": 218,
+      "hal": 0,
+      "unigram_oracle": 494,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 1,
+      "variants": 1,
+      "ali": 0,
+      "hal": 0,
+      "unigram_oracle": 1,
+      "selected": "illi",
+      "transfer": 1
+     }
+    ],
+    "o": [
+     {
+      "n": 1040,
+      "variants": 13,
+      "ali": 589,
+      "hal": 0,
+      "unigram_oracle": 589,
+      "selected": "",
+      "transfer": 0
+     },
+     {
+      "n": 1,
+      "variants": 1,
+      "ali": 0,
+      "hal": 0,
+      "unigram_oracle": 1,
+      "selected": "alio",
+      "transfer": 0
+     }
+    ]
+   }
+  }
+ },
+ "WW": {
+  "base_entries": [
+   [
+    "ali",
+    "ali",
+    "",
+    "",
+    [
+     "N",
+     "2",
+     "4"
+    ]
+   ],
+   [
+    "ali",
+    "ali",
+    "",
+    "",
+    [
+     "ADJ",
+     "1",
+     "5"
+    ]
+   ],
+   [
+    "hal",
+    "hal",
+    "halav",
+    "halat",
+    [
+     "V",
+     "1",
+     "1"
+    ]
+   ]
+  ],
+  "direct_stem_plus_inflections": {
+   "hali": [],
+   "halo": [
+    "V 1 1 PRES ACTIVE IND 1 S 1"
+   ],
+   "alii": [
+    "ADJ 1 0 NOM P M POS 2",
+    "ADJ 1 0 VOC P M POS 2",
+    "ADJ 1 5 GEN S M POS 2",
+    "ADJ 1 5 DAT S X POS 2",
+    "ADJ 1 5 GEN S N POS 2"
+   ],
+   "alio": [
+    "ADJ 1 0 ABL S M POS 2",
+    "ADJ 1 0 ABL S N POS 2",
+    "ADJ 1 5 DAT S M POS 2"
+   ]
+  }
+ }
+}
