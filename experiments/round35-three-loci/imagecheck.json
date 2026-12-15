@@ -1,0 +1,80 @@
+{
+  "pages": {
+    "m31f55r.jpg": [
+      "f55r",
+      "2793",
+      "3738",
+      "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006182"
+    ],
+    "m35f67r.jpg": [
+      "f67r",
+      "4972",
+      "3738",
+      "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006194"
+    ],
+    "m28f73r.jpg": [
+      "f73r",
+      "2834",
+      "3761",
+      "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006206"
+    ],
+    "m35f116r.jpg": [
+      "f116r",
+      "2559",
+      "3787",
+      "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006276"
+    ]
+  },
+  "center": [
+    1285,
+    1735
+  ],
+  "radii": {
+    "5": {
+      "n_auto": 21,
+      "min_med_max": [
+        921.65,
+        971.34,
+        1021.35
+      ]
+    },
+    "22": {
+      "n_auto": 12,
+      "min_med_max": [
+        544.83,
+        585.52,
+        610.1
+      ]
+    },
+    "33": {
+      "n_auto": 4,
+      "min_med_max": [
+        222.79,
+        231.66,
+        265.6
+      ]
+    }
+  },
+  "terminals": {
+    "I": {
+      "sequence": "rr?rr?srsrs?",
+      "controls_out_of_four_each": {
+        "r": 4,
+        "s": 2
+      },
+      "passes_controls": false,
+      "f55r_4_w4": "r",
+      "f116r_18_w12": "s"
+    },
+    "II": {
+      "sequence": "s???rs?r?rs?",
+      "controls_out_of_four_each": {
+        "r": 3,
+        "s": 2
+      },
+      "passes_controls": false,
+      "f55r_4_w4": "?",
+      "f116r_18_w12": "?"
+    }
+  }
+}
