@@ -1,0 +1,256 @@
+{
+ "ZL": {
+  "n": 24,
+  "y": 2,
+  "panels": [
+   3,
+   3,
+   3,
+   2,
+   3,
+   2,
+   4,
+   4
+  ],
+  "row_threshold": 0.23980102,
+  "panel_threshold": 0.37730232,
+  "runs": {
+   "one_tenth": {
+    "probability": 0.1,
+    "K": 4000,
+    "seed": 739251,
+    "success": 322,
+    "rate": 0.0805,
+    "avg_injections": 2.405,
+    "avg_hits": 4.209,
+    "row_tail": 0.56427373,
+    "panel_tail": 0.52612659
+   },
+   "one_fifth": {
+    "probability": 0.2,
+    "K": 4000,
+    "seed": 739251,
+    "success": 1838,
+    "rate": 0.4595,
+    "avg_injections": 4.8377,
+    "avg_hits": 6.43,
+    "row_tail": 0.11451739,
+    "panel_tail": 0.25165824
+   },
+   "all": {
+    "probability": 0.35672515,
+    "K": 4000,
+    "seed": 739251,
+    "success": 3686,
+    "rate": 0.9215,
+    "avg_injections": 8.6448,
+    "avg_hits": 9.9295,
+    "row_tail": 0.00250013,
+    "panel_tail": 0.06183977
+   },
+   "all_halved": {
+    "probability": 0.17836257,
+    "K": 4000,
+    "seed": 739251,
+    "success": 1447,
+    "rate": 0.36175,
+    "avg_injections": 4.2947,
+    "avg_hits": 5.9345,
+    "row_tail": 0.17218515,
+    "panel_tail": 0.29787938
+   },
+   "only5": {
+    "probability": 0.26136364,
+    "K": 4000,
+    "seed": 739251,
+    "success": 2869,
+    "rate": 0.71725,
+    "avg_injections": 6.3422,
+    "avg_hits": 7.8293,
+    "row_tail": 0.03063918,
+    "panel_tail": 0.15130563
+   },
+   "only5_halved": {
+    "probability": 0.13068182,
+    "K": 4000,
+    "seed": 739251,
+    "success": 719,
+    "rate": 0.17975,
+    "avg_injections": 3.1277,
+    "avg_hits": 4.8753,
+    "row_tail": 0.37628519,
+    "panel_tail": 0.4242206
+   },
+   "explicit": {
+    "probability": 0.36170213,
+    "K": 4000,
+    "seed": 739251,
+    "success": 3718,
+    "rate": 0.9295,
+    "avg_injections": 8.7645,
+    "avg_hits": 10.055,
+    "row_tail": 0.0021595,
+    "panel_tail": 0.05878221
+   },
+   "explicit_halved": {
+    "probability": 0.18085106,
+    "K": 4000,
+    "seed": 739251,
+    "success": 1485,
+    "rate": 0.37125,
+    "avg_injections": 4.3723,
+    "avg_hits": 6.0157,
+    "row_tail": 0.16455752,
+    "panel_tail": 0.29223702
+   },
+   "explicit_noexp": {
+    "probability": 0.29411765,
+    "K": 4000,
+    "seed": 739251,
+    "success": 3175,
+    "rate": 0.79375,
+    "avg_injections": 7.0775,
+    "avg_hits": 8.4793,
+    "row_tail": 0.01379793,
+    "panel_tail": 0.11300562
+   },
+   "explicit_noexp_halved": {
+    "probability": 0.14705882,
+    "K": 4000,
+    "seed": 739251,
+    "success": 947,
+    "rate": 0.23675,
+    "avg_injections": 3.5095,
+    "avg_hits": 5.2205,
+    "row_tail": 0.29328747,
+    "panel_tail": 0.3767205
+   }
+  }
+ },
+ "RF": {
+  "n": 16,
+  "y": 1,
+  "panels": [
+   3,
+   2,
+   3,
+   3,
+   3,
+   2
+  ],
+  "row_threshold": 0.2639574,
+  "panel_threshold": 0.39303777,
+  "runs": {
+   "one_tenth": {
+    "probability": 0.1,
+    "K": 4000,
+    "seed": 739251,
+    "success": 12,
+    "rate": 0.003,
+    "avg_injections": 1.6073,
+    "avg_hits": 2.5045,
+    "row_tail": 0.51472783,
+    "panel_tail": 0.531441
+   },
+   "one_fifth": {
+    "probability": 0.2,
+    "K": 4000,
+    "seed": 739251,
+    "success": 252,
+    "rate": 0.063,
+    "avg_injections": 3.2483,
+    "avg_hits": 4.0475,
+    "row_tail": 0.14073749,
+    "panel_tail": 0.262144
+   },
+   "all": {
+    "probability": 0.35672515,
+    "K": 4000,
+    "seed": 739251,
+    "success": 1559,
+    "rate": 0.38975,
+    "avg_injections": 5.7363,
+    "avg_hits": 6.37,
+    "row_tail": 0.00848755,
+    "panel_tail": 0.07085646
+   },
+   "all_halved": {
+    "probability": 0.17836257,
+    "K": 4000,
+    "seed": 739251,
+    "success": 153,
+    "rate": 0.03825,
+    "avg_injections": 2.8923,
+    "avg_hits": 3.7037,
+    "row_tail": 0.19298003,
+    "panel_tail": 0.30766726
+   },
+   "only5": {
+    "probability": 0.26136364,
+    "K": 4000,
+    "seed": 739251,
+    "success": 591,
+    "rate": 0.14775,
+    "avg_injections": 4.233,
+    "avg_hits": 4.9755,
+    "row_tail": 0.05229564,
+    "panel_tail": 0.16239928
+   },
+   "only5_halved": {
+    "probability": 0.13068182,
+    "K": 4000,
+    "seed": 739251,
+    "success": 35,
+    "rate": 0.00875,
+    "avg_injections": 2.079,
+    "avg_hits": 2.9463,
+    "row_tail": 0.36224842,
+    "panel_tail": 0.4315912
+   },
+   "explicit": {
+    "probability": 0.36170213,
+    "K": 4000,
+    "seed": 739251,
+    "success": 1621,
+    "rate": 0.40525,
+    "avg_injections": 5.826,
+    "avg_hits": 6.4612,
+    "row_tail": 0.00764293,
+    "panel_tail": 0.06763015
+   },
+   "explicit_halved": {
+    "probability": 0.18085106,
+    "K": 4000,
+    "seed": 739251,
+    "success": 178,
+    "rate": 0.0445,
+    "avg_injections": 2.9263,
+    "avg_hits": 3.7385,
+    "row_tail": 0.18626903,
+    "panel_tail": 0.30211844
+   },
+   "explicit_noexp": {
+    "probability": 0.29411765,
+    "K": 4000,
+    "seed": 739251,
+    "success": 892,
+    "rate": 0.223,
+    "avg_injections": 4.742,
+    "avg_hits": 5.437,
+    "row_tail": 0.02912888,
+    "panel_tail": 0.12370691
+   },
+   "explicit_noexp_halved": {
+    "probability": 0.14705882,
+    "K": 4000,
+    "seed": 739251,
+    "success": 61,
+    "rate": 0.01525,
+    "avg_injections": 2.3388,
+    "avg_hits": 3.1902,
+    "row_tail": 0.29494008,
+    "panel_tail": 0.38504766
+   }
+  }
+ }
+}
