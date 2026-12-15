@@ -1,0 +1,102 @@
+{
+  "witness": "BAV Pal. lat. 1368 pt. 1, Wachenheim, epoch 1400; position conditional on same role (not asserted)",
+  "units": "columns: name, EVA, sign, side, readings with uncertainty, evidence, use; letters x at left are not a filter",
+  "stars": [
+    [
+      "Sirius",
+      "sheor",
+      "Cancer",
+      "58ra",
+      "Alhabor … in ore / in cane / 1",
+      "Oxford 35146: ALHABOR[Sirius]",
+      true
+    ],
+    [
+      "Regulus",
+      "otal",
+      "Leo",
+      "58ra",
+      "Cor leonis / ... / 1",
+      "Oxford 35146: COR LEONIS[Regulus]",
+      true
+    ],
+    [
+      "Aldebaran",
+      "otaral",
+      "Gemini",
+      "57vb",
+      "Aldebarā / tau / 1",
+      "Oxford 35146: ALDEBARAN[Aldebaran]",
+      true
+    ],
+    [
+      "Spica",
+      "otolal",
+      "Libra",
+      "58rb",
+      "Spica azimech / in figura virg[…] / 1",
+      "Oxford 35146: AZIMECH[Spica]",
+      true
+    ],
+    [
+      "Arcturus",
+      "oteey",
+      "Libra",
+      "58rb",
+      "… Alramech / in plorate? / 1 / ... / 31°30′ N",
+      "Oxford 35146: ALRAMECH[Arcturus]; Epact 92429 Arcturus Alramech 31°30′N; one AI only could read the name, also score without",
+      true
+    ],
+    [
+      "Altair",
+      "otar",
+      "Capricorn",
+      "58va",
+      "lucida int[er] spatulas / vultur volan[s?] / 2",
+      "Avelar MS 1711 p.179 PDF: Vultur volans[Altair]; no extant panel",
+      false
+    ],
+    [
+      "Canopus",
+      "okal",
+      "Cancer",
+      "58ra",
+      "Canapes? … duas / In Naue / 1",
+      "Epact 92429 Canobus / Temon nauis, mag 1; distinct from other ship rows in manuscript by name and mag.; also score without",
+      true
+    ],
+    [
+      "Capella",
+      "chedal",
+      "Gemini",
+      "57vb",
+      "Alhaioth … spatulam / ... / 1",
+      "Oxford 35146: ALHAIOT[Capella]",
+      true
+    ],
+    [
+      "Vega",
+      "yteey",
+      "Capricorn",
+      "58va",
+      "lucida i[n] vult[ur]e vege / vultur cadens / 1",
+      "Avelar MS 1711 p.179 PDF: Vultur cadens[Vega]; no extant panel",
+      false
+    ]
+  ],
+  "panels": {
+    "f70v2": "Pisces",
+    "f70v1": "Aries",
+    "f71r": "Aries",
+    "f71v": "Taurus",
+    "f72r1": "Taurus",
+    "f72r2": "Gemini",
+    "f72r3": "Cancer",
+    "f72v3": "Leo",
+    "f72v2": "Virgo",
+    "f72v1": "Libra",
+    "f73r": "Scorpio",
+    "f73v": "Sagittarius"
+  },
+  "limits": "Same 9! permutations, omit the two less independently read/less direct aliases Arcturus and Canopus as a sensitivity only. While checking prior geometry after PLAN was frozen, saw earlier round4 description f70v2.33 otolal(ZL/RF)/otylal(IT) by upper fish, outside prespecified Libra; no selecting it to rescue."
+}
