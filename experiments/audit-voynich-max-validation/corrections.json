@@ -1,0 +1,99 @@
+{
+  "A015": {
+    "original_alias_links": 37,
+    "strict_alias_links": 26,
+    "head_overlap": 2,
+    "original_alias_overlap": 0,
+    "strict_alias_overlap": 0
+  },
+  "A023": {
+    "ZL": {
+      "braces_removed": {
+        "P0_clean": 28702,
+        "qo": 4744,
+        "qeo_exact": 0,
+        "qeo_suffix_types": 1
+      },
+      "braces_retained": {
+        "P0_clean": 28482,
+        "qo": 4726,
+        "qeo_exact": 0,
+        "qeo_suffix_types": 1
+      }
+    },
+    "IT": {
+      "braces_removed": {
+        "P0_clean": 33381,
+        "qo": 5059,
+        "qeo_exact": 0,
+        "qeo_suffix_types": 4
+      },
+      "braces_retained": {
+        "P0_clean": 33381,
+        "qo": 5059,
+        "qeo_exact": 0,
+        "qeo_suffix_types": 4
+      }
+    },
+    "VT": {
+      "braces_removed": {
+        "P0_clean": 33448,
+        "qo": 5064,
+        "qeo_exact": 0,
+        "qeo_suffix_types": 4
+      },
+      "braces_retained": {
+        "P0_clean": 33448,
+        "qo": 5064,
+        "qeo_exact": 0,
+        "qeo_suffix_types": 4
+      }
+    },
+    "RF": {
+      "braces_removed": {
+        "P0_clean": 28821,
+        "qo": 4468,
+        "qeo_exact": 0,
+        "qeo_suffix_types": 1
+      },
+      "braces_retained": {
+        "P0_clean": 28590,
+        "qo": 4450,
+        "qeo_exact": 0,
+        "qeo_suffix_types": 1
+      }
+    }
+  },
+  "A055_dep": {
+    "SHA256SUMS": "1b15b2c709cfddfb13343d32c177ec36c5a745e44dee3394d07785a43c9827b9",
+    "UPSTREAM-SHA256SUMS.txt": "bfaba38ec77a02d35656a3f6d231be9752af893cab03373e00fbe6d7a36956af"
+  },
+  "A139": {
+    "seed=0;threads=1": {
+      "version": "2.3.5",
+      "diff": [],
+      "sha256": "69ca28400cffb93600073916064ad7366c47868e2d6e259ecb9cc2ef35cf2d25"
+    },
+    "seed=1;threads=1": {
+      "version": "2.3.5",
+      "diff": [],
+      "sha256": "69ca28400cffb93600073916064ad7366c47868e2d6e259ecb9cc2ef35cf2d25"
+    },
+    "seed=0;threads=8": {
+      "version": "2.3.5",
+      "diff": [
+        [
+          "/structure/IT/S3/prefix/conditionalVariance",
+          22797.586874130167,
+          22797.58687413017
+        ],
+        [
+          "/structure/IT/S3/prefix/z",
+          0.29803555262763787,
+          0.2980355526276378
+        ]
+      ],
+      "sha256": "080a22c090ba7f6b51d7580c904bca178af2b26c9c945da5ffe075adefb2490d"
+    }
+  }
+}
