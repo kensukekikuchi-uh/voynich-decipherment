@@ -1,0 +1,3794 @@
+{
+  "seed": 40820261215,
+  "shuffle_reps": 19999,
+  "transcriptions": {
+    "ZL3b-n": {
+      "f49v": {
+        "mark_order": [
+          "f",
+          "o",
+          "r",
+          "y",
+          "e",
+          "@140;",
+          "k",
+          "s",
+          "p",
+          "o",
+          "@192;",
+          "y",
+          "e",
+          "@140;",
+          "@164;",
+          "p",
+          "o",
+          "@192;",
+          "y",
+          "e",
+          "@140;",
+          "d",
+          "y",
+          "e",
+          "k",
+          "y"
+        ],
+        "repeats": {
+          "max_nonoverlap": 6,
+          "start_pairs_1based": [
+            [
+              9,
+              16
+            ]
+          ],
+          "sequences_including_observed": 50000,
+          "null_mean": 1.9087,
+          "p_upper": 2e-05,
+          "Bonferroni_3pages": 6e-05
+        },
+        "rows": {
+          "paragraph": {
+            "maxZ_global_p": 0.73265,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.8727436,
+                "p": 0.6437,
+                "maxZ_adjusted_p": 0.9942
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 2.0362518,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 3.0,
+                "null_mean": 1.8109405,
+                "p": 0.24155,
+                "maxZ_adjusted_p": 0.81995
+              },
+              "in_first_word": {
+                "observed": 8.0,
+                "null_mean": 6.8968448,
+                "p": 0.3258,
+                "maxZ_adjusted_p": 0.9109
+              },
+              "in_row": {
+                "observed": 12.0,
+                "null_mean": 13.2279614,
+                "p": 0.88835,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_start": {
+                "observed": 3.0,
+                "null_mean": 3.2554628,
+                "p": 0.74415,
+                "maxZ_adjusted_p": 0.99975
+              },
+              "word_end": {
+                "observed": 7.0,
+                "null_mean": 6.0214011,
+                "p": 0.34035,
+                "maxZ_adjusted_p": 0.9002
+              },
+              "same_first_glyph": {
+                "observed": 7.0,
+                "null_mean": 4.479124,
+                "p": 0.13005,
+                "maxZ_adjusted_p": 0.73265
+              },
+              "same_last_glyph": {
+                "observed": 5.0,
+                "null_mean": 4.8014401,
+                "p": 0.52475,
+                "maxZ_adjusted_p": 0.9955
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.1494075,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.1479574,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 4.0,
+                "null_mean": 4.5922296,
+                "p": 0.7041,
+                "maxZ_adjusted_p": 0.9999
+              },
+              "Jaccard_words": {
+                "observed": 0.4992424,
+                "null_mean": 0.4406307,
+                "p": 0.34325,
+                "maxZ_adjusted_p": 0.97235
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -254.0,
+                "null_mean": -273.1261563,
+                "p": 0.2006,
+                "maxZ_adjusted_p": 0.8718
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -67.0,
+                "null_mean": -67.1242562,
+                "p": 0.5082,
+                "maxZ_adjusted_p": 0.99645
+              }
+            },
+            "rows": 26,
+            "usable_single_glyphs": 26,
+            "equal_mark_pairs": 25,
+            "permutations_including_observed": 20000
+          },
+          "all": {
+            "maxZ_global_p": 0.54655,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.960598,
+                "p": 0.6566,
+                "maxZ_adjusted_p": 0.9968
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 2.0874044,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 3.0,
+                "null_mean": 2.20006,
+                "p": 0.3806,
+                "maxZ_adjusted_p": 0.94365
+              },
+              "in_first_word": {
+                "observed": 8.0,
+                "null_mean": 7.0781539,
+                "p": 0.379,
+                "maxZ_adjusted_p": 0.95695
+              },
+              "in_row": {
+                "observed": 12.0,
+                "null_mean": 13.1495575,
+                "p": 0.8604,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_start": {
+                "observed": 3.0,
+                "null_mean": 2.6491325,
+                "p": 0.53245,
+                "maxZ_adjusted_p": 0.98455
+              },
+              "word_end": {
+                "observed": 7.0,
+                "null_mean": 6.2759138,
+                "p": 0.43925,
+                "maxZ_adjusted_p": 0.97355
+              },
+              "same_first_glyph": {
+                "observed": 7.0,
+                "null_mean": 3.8532927,
+                "p": 0.0731,
+                "maxZ_adjusted_p": 0.54655
+              },
+              "same_last_glyph": {
+                "observed": 5.0,
+                "null_mean": 4.7845392,
+                "p": 0.51735,
+                "maxZ_adjusted_p": 0.98925
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.1582079,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.1518576,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 4.0,
+                "null_mean": 4.0378519,
+                "p": 0.58615,
+                "maxZ_adjusted_p": 0.99765
+              },
+              "Jaccard_words": {
+                "observed": 0.4992424,
+                "null_mean": 0.4047448,
+                "p": 0.2847,
+                "maxZ_adjusted_p": 0.9739
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -254.0,
+                "null_mean": -239.0584529,
+                "p": 0.6289,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -67.0,
+                "null_mean": -57.5272764,
+                "p": 0.88945,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 26,
+            "usable_single_glyphs": 26,
+            "equal_mark_pairs": 25,
+            "permutations_including_observed": 20000
+          },
+          "cyclic": {
+            "maxZ_global_p": 0.9230769,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.96,
+                "p": 0.5769231,
+                "maxZ_adjusted_p": 1.0
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 2.16,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 3.0,
+                "null_mean": 2.16,
+                "p": 0.3076923,
+                "maxZ_adjusted_p": 0.9615385
+              },
+              "in_first_word": {
+                "observed": 8.0,
+                "null_mean": 7.04,
+                "p": 0.2692308,
+                "maxZ_adjusted_p": 0.9615385
+              },
+              "in_row": {
+                "observed": 12.0,
+                "null_mean": 13.2,
+                "p": 0.8461538,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_start": {
+                "observed": 3.0,
+                "null_mean": 2.64,
+                "p": 0.6538462,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_end": {
+                "observed": 7.0,
+                "null_mean": 6.24,
+                "p": 0.3846154,
+                "maxZ_adjusted_p": 0.9615385
+              },
+              "same_first_glyph": {
+                "observed": 7.0,
+                "null_mean": 5.44,
+                "p": 0.2692308,
+                "maxZ_adjusted_p": 0.9230769
+              },
+              "same_last_glyph": {
+                "observed": 5.0,
+                "null_mean": 5.4,
+                "p": 0.7307692,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.16,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 4.0,
+                "null_mean": 3.16,
+                "p": 0.4615385,
+                "maxZ_adjusted_p": 0.9615385
+              },
+              "Jaccard_words": {
+                "observed": 0.4992424,
+                "null_mean": 0.3648863,
+                "p": 0.2692308,
+                "maxZ_adjusted_p": 0.9230769
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -254.0,
+                "null_mean": -269.12,
+                "p": 0.2692308,
+                "maxZ_adjusted_p": 0.9230769
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -67.0,
+                "null_mean": -64.84,
+                "p": 0.6153846,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 26,
+            "usable_single_glyphs": 26,
+            "equal_mark_pairs": 25,
+            "permutations_including_observed": 26
+          },
+          "raw": {
+            "maxZ_global_p": 0.674,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.9486974,
+                "p": 0.668,
+                "maxZ_adjusted_p": 0.99725
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 2.0362518,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 3.0,
+                "null_mean": 1.8109405,
+                "p": 0.24155,
+                "maxZ_adjusted_p": 0.81895
+              },
+              "in_first_word": {
+                "observed": 8.0,
+                "null_mean": 7.1989099,
+                "p": 0.40885,
+                "maxZ_adjusted_p": 0.95385
+              },
+              "in_row": {
+                "observed": 13.0,
+                "null_mean": 13.8470924,
+                "p": 0.81335,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_start": {
+                "observed": 3.0,
+                "null_mean": 3.639332,
+                "p": 0.82105,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_end": {
+                "observed": 7.0,
+                "null_mean": 6.0214011,
+                "p": 0.34035,
+                "maxZ_adjusted_p": 0.9131
+              },
+              "same_first_glyph": {
+                "observed": 7.0,
+                "null_mean": 4.479124,
+                "p": 0.13005,
+                "maxZ_adjusted_p": 0.674
+              },
+              "same_last_glyph": {
+                "observed": 5.0,
+                "null_mean": 4.8014401,
+                "p": 0.52475,
+                "maxZ_adjusted_p": 0.99325
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.1494075,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.1479574,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 4.0,
+                "null_mean": 4.5922296,
+                "p": 0.7041,
+                "maxZ_adjusted_p": 0.9998
+              },
+              "Jaccard_words": {
+                "observed": 0.4992424,
+                "null_mean": 0.4406307,
+                "p": 0.34325,
+                "maxZ_adjusted_p": 0.96115
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -302.0,
+                "null_mean": -320.9320966,
+                "p": 0.2191,
+                "maxZ_adjusted_p": 0.9166
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -67.0,
+                "null_mean": -67.1242562,
+                "p": 0.5082,
+                "maxZ_adjusted_p": 0.99745
+              }
+            },
+            "rows": 26,
+            "usable_single_glyphs": 26,
+            "equal_mark_pairs": 25,
+            "permutations_including_observed": 20000
+          },
+          "split": {
+            "maxZ_global_p": 0.4571,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.9486974,
+                "p": 0.668,
+                "maxZ_adjusted_p": 0.9983
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 2.0362518,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 4.0,
+                "null_mean": 1.8019901,
+                "p": 0.0664,
+                "maxZ_adjusted_p": 0.4571
+              },
+              "in_first_word": {
+                "observed": 8.0,
+                "null_mean": 7.040602,
+                "p": 0.36825,
+                "maxZ_adjusted_p": 0.94155
+              },
+              "in_row": {
+                "observed": 13.0,
+                "null_mean": 13.8470924,
+                "p": 0.81335,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_start": {
+                "observed": 3.0,
+                "null_mean": 3.8269413,
+                "p": 0.8663,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_end": {
+                "observed": 8.0,
+                "null_mean": 6.6261813,
+                "p": 0.2391,
+                "maxZ_adjusted_p": 0.81915
+              },
+              "same_first_glyph": {
+                "observed": 7.0,
+                "null_mean": 4.479124,
+                "p": 0.13005,
+                "maxZ_adjusted_p": 0.6916
+              },
+              "same_last_glyph": {
+                "observed": 5.0,
+                "null_mean": 4.8014401,
+                "p": 0.52475,
+                "maxZ_adjusted_p": 0.99615
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.1494075,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.1479574,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 5.0,
+                "null_mean": 6.7133357,
+                "p": 0.8564,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.5428322,
+                "null_mean": 0.6459724,
+                "p": 0.6543,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -302.0,
+                "null_mean": -320.9320966,
+                "p": 0.2191,
+                "maxZ_adjusted_p": 0.9221
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -68.0,
+                "null_mean": -67.9578479,
+                "p": 0.5214,
+                "maxZ_adjusted_p": 0.9984
+              }
+            },
+            "rows": 26,
+            "usable_single_glyphs": 26,
+            "equal_mark_pairs": 25,
+            "permutations_including_observed": 20000
+          },
+          "control_known_first": {
+            "maxZ_global_p": 5e-05,
+            "measures": {
+              "first_glyph": {
+                "observed": 26.0,
+                "null_mean": 6.7257363,
+                "p": 5e-05,
+                "maxZ_adjusted_p": 5e-05
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.3317166,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.8947947,
+                "p": 0.67765,
+                "maxZ_adjusted_p": 0.998
+              },
+              "in_first_word": {
+                "observed": 26.0,
+                "null_mean": 13.360118,
+                "p": 5e-05,
+                "maxZ_adjusted_p": 0.00025
+              },
+              "in_row": {
+                "observed": 26.0,
+                "null_mean": 19.0737537,
+                "p": 5e-05,
+                "maxZ_adjusted_p": 0.0055
+              },
+              "word_start": {
+                "observed": 26.0,
+                "null_mean": 12.9276964,
+                "p": 5e-05,
+                "maxZ_adjusted_p": 0.00045
+              },
+              "word_end": {
+                "observed": 4.0,
+                "null_mean": 3.4310216,
+                "p": 0.4641,
+                "maxZ_adjusted_p": 0.9865
+              },
+              "same_first_glyph": {
+                "observed": 50.0,
+                "null_mean": 10.179209,
+                "p": 5e-05,
+                "maxZ_adjusted_p": 5e-05
+              },
+              "same_last_glyph": {
+                "observed": 6.0,
+                "null_mean": 9.080404,
+                "p": 0.95065,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 2.0,
+                "null_mean": 0.3736187,
+                "p": 0.0326,
+                "maxZ_adjusted_p": 0.07385
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.4084204,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 7.0,
+                "null_mean": 8.5189759,
+                "p": 0.8022,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.6447552,
+                "null_mean": 0.8427369,
+                "p": 0.76745,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -535.0,
+                "null_mean": -500.8672434,
+                "p": 0.8685,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -135.0,
+                "null_mean": -126.0725536,
+                "p": 0.84235,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 26,
+            "usable_single_glyphs": 26,
+            "equal_mark_pairs": 50,
+            "permutations_including_observed": 20000
+          }
+        },
+        "matches_in_fixed_6": 6,
+        "body_alignment_fixed_six": {
+          "maxZ_global_p": 0.1666667,
+          "measures": {
+            "same_first_glyph": {
+              "observed": 0.0,
+              "null_mean": 1.0013908,
+              "p": 1.0,
+              "maxZ_adjusted_p": 1.0
+            },
+            "same_last_glyph": {
+              "observed": 2.0,
+              "null_mean": 1.4993046,
+              "p": 0.4666667,
+              "maxZ_adjusted_p": 0.8652778
+            },
+            "same_first_word": {
+              "observed": 0.0,
+              "null_mean": 0.0,
+              "p": 1.0,
+              "maxZ_adjusted_p": 1.0
+            },
+            "same_last_word": {
+              "observed": 0.0,
+              "null_mean": 0.0,
+              "p": 1.0,
+              "maxZ_adjusted_p": 1.0
+            },
+            "any_word_overlap": {
+              "observed": 2.0,
+              "null_mean": 1.1655076,
+              "p": 0.3,
+              "maxZ_adjusted_p": 0.5875
+            },
+            "Jaccard_words": {
+              "observed": 0.2833333,
+              "null_mean": 0.1217453,
+              "p": 0.0916667,
+              "maxZ_adjusted_p": 0.1666667
+            },
+            "neg_abs_glyph_count_diff": {
+              "observed": -56.0,
+              "null_mean": -68.0166898,
+              "p": 0.5,
+              "maxZ_adjusted_p": 0.7583333
+            },
+            "neg_abs_word_count_diff": {
+              "observed": -14.0,
+              "null_mean": -15.3351878,
+              "p": 0.5,
+              "maxZ_adjusted_p": 0.7916667
+            }
+          }
+        }
+      },
+      "f66r": {
+        "mark_order": [
+          "y",
+          "o",
+          "s",
+          "sh",
+          "y",
+          "d",
+          "o",
+          "f",
+          "@169;",
+          "x",
+          "air",
+          "d",
+          "sh",
+          "y",
+          "f",
+          "f",
+          "y",
+          "o",
+          "d",
+          "s",
+          "f",
+          "c",
+          "@172;",
+          "x",
+          "t",
+          "o",
+          "@195;",
+          "l",
+          "r",
+          "t",
+          "o",
+          "x",
+          "p",
+          "d"
+        ],
+        "repeats": {
+          "max_nonoverlap": 2,
+          "start_pairs_1based": [
+            [
+              25,
+              30
+            ],
+            [
+              4,
+              13
+            ],
+            [
+              1,
+              17
+            ]
+          ],
+          "sequences_including_observed": 50000,
+          "null_mean": 1.9377,
+          "p_upper": 0.85298,
+          "Bonferroni_3pages": 1
+        },
+        "rows": {
+          "paragraph": {
+            "maxZ_global_p": 0.8914,
+            "measures": {
+              "first_glyph": {
+                "observed": 2.0,
+                "null_mean": 1.9788989,
+                "p": 0.6212,
+                "maxZ_adjusted_p": 0.9979
+              },
+              "last_glyph": {
+                "observed": 2.0,
+                "null_mean": 1.6877344,
+                "p": 0.5381,
+                "maxZ_adjusted_p": 0.9745
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 2.2650133,
+                "p": 0.9573,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_first_word": {
+                "observed": 6.0,
+                "null_mean": 6.0698035,
+                "p": 0.6185,
+                "maxZ_adjusted_p": 0.99835
+              },
+              "in_row": {
+                "observed": 16.0,
+                "null_mean": 15.0057003,
+                "p": 0.37425,
+                "maxZ_adjusted_p": 0.943
+              },
+              "word_start": {
+                "observed": 11.0,
+                "null_mean": 9.3822191,
+                "p": 0.28025,
+                "maxZ_adjusted_p": 0.8914
+              },
+              "word_end": {
+                "observed": 6.0,
+                "null_mean": 6.6330817,
+                "p": 0.81375,
+                "maxZ_adjusted_p": 0.99985
+              },
+              "same_first_glyph": {
+                "observed": 2.0,
+                "null_mean": 1.8556928,
+                "p": 0.57835,
+                "maxZ_adjusted_p": 0.99575
+              },
+              "same_last_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.6676834,
+                "p": 0.7875,
+                "maxZ_adjusted_p": 0.9997
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 1.0,
+                "null_mean": 1.739487,
+                "p": 0.8458,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0666667,
+                "null_mean": 0.120321,
+                "p": 0.67885,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -150.0,
+                "null_mean": -150.0638532,
+                "p": 0.5119,
+                "maxZ_adjusted_p": 0.9979
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -34.0,
+                "null_mean": -34.3823191,
+                "p": 0.547,
+                "maxZ_adjusted_p": 0.9963
+              }
+            },
+            "rows": 27,
+            "usable_single_glyphs": 26,
+            "equal_mark_pairs": 18,
+            "permutations_including_observed": 20000
+          },
+          "all": {
+            "maxZ_global_p": 0.28895,
+            "measures": {
+              "first_glyph": {
+                "observed": 2.0,
+                "null_mean": 1.9937497,
+                "p": 0.6127,
+                "maxZ_adjusted_p": 0.997
+              },
+              "last_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.1051053,
+                "p": 0.686,
+                "maxZ_adjusted_p": 0.9986
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.8951948,
+                "p": 0.90975,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_first_word": {
+                "observed": 6.0,
+                "null_mean": 6.2181609,
+                "p": 0.64835,
+                "maxZ_adjusted_p": 0.99885
+              },
+              "in_row": {
+                "observed": 16.0,
+                "null_mean": 13.8789439,
+                "p": 0.10895,
+                "maxZ_adjusted_p": 0.51725
+              },
+              "word_start": {
+                "observed": 11.0,
+                "null_mean": 7.2373119,
+                "p": 0.0324,
+                "maxZ_adjusted_p": 0.28895
+              },
+              "word_end": {
+                "observed": 6.0,
+                "null_mean": 5.7326866,
+                "p": 0.56065,
+                "maxZ_adjusted_p": 0.9853
+              },
+              "same_first_glyph": {
+                "observed": 2.0,
+                "null_mean": 1.9934997,
+                "p": 0.6094,
+                "maxZ_adjusted_p": 0.9957
+              },
+              "same_last_glyph": {
+                "observed": 2.0,
+                "null_mean": 3.5915796,
+                "p": 0.92645,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.100505,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 1.0,
+                "null_mean": 2.3540177,
+                "p": 0.9303,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0666667,
+                "null_mean": 0.1608334,
+                "p": 0.8021,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -150.0,
+                "null_mean": -123.5657783,
+                "p": 0.7814,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -34.0,
+                "null_mean": -31.1831092,
+                "p": 0.67195,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 27,
+            "usable_single_glyphs": 26,
+            "equal_mark_pairs": 18,
+            "permutations_including_observed": 20000
+          },
+          "cyclic": {
+            "maxZ_global_p": 0.5185185,
+            "measures": {
+              "first_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.0,
+                "p": 0.7407407,
+                "maxZ_adjusted_p": 1.0
+              },
+              "last_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.1153846,
+                "p": 0.7777778,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.9230769,
+                "p": 0.9259259,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_first_word": {
+                "observed": 6.0,
+                "null_mean": 6.2307692,
+                "p": 0.5925926,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_row": {
+                "observed": 16.0,
+                "null_mean": 13.8076923,
+                "p": 0.1851852,
+                "maxZ_adjusted_p": 0.6296296
+              },
+              "word_start": {
+                "observed": 11.0,
+                "null_mean": 7.1153846,
+                "p": 0.1111111,
+                "maxZ_adjusted_p": 0.5185185
+              },
+              "word_end": {
+                "observed": 6.0,
+                "null_mean": 5.7307692,
+                "p": 0.5185185,
+                "maxZ_adjusted_p": 0.9259259
+              },
+              "same_first_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.1538462,
+                "p": 0.5925926,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_glyph": {
+                "observed": 2.0,
+                "null_mean": 3.8461538,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.1153846,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 1.0,
+                "null_mean": 2.1538462,
+                "p": 0.9259259,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0666667,
+                "null_mean": 0.1511043,
+                "p": 0.7777778,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -150.0,
+                "null_mean": -121.2307692,
+                "p": 0.8148148,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -34.0,
+                "null_mean": -31.7692308,
+                "p": 0.7407407,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 27,
+            "usable_single_glyphs": 26,
+            "equal_mark_pairs": 18,
+            "permutations_including_observed": 27
+          },
+          "raw": {
+            "maxZ_global_p": 0.92015,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.7854893,
+                "p": 0.8744,
+                "maxZ_adjusted_p": 1.0
+              },
+              "last_glyph": {
+                "observed": 2.0,
+                "null_mean": 1.6877344,
+                "p": 0.5381,
+                "maxZ_adjusted_p": 0.9756
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 2.2650133,
+                "p": 0.9573,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_first_word": {
+                "observed": 6.0,
+                "null_mean": 6.4631232,
+                "p": 0.7227,
+                "maxZ_adjusted_p": 0.99925
+              },
+              "in_row": {
+                "observed": 16.0,
+                "null_mean": 15.2319616,
+                "p": 0.40055,
+                "maxZ_adjusted_p": 0.9445
+              },
+              "word_start": {
+                "observed": 11.0,
+                "null_mean": 9.5947297,
+                "p": 0.3202,
+                "maxZ_adjusted_p": 0.92015
+              },
+              "word_end": {
+                "observed": 6.0,
+                "null_mean": 6.6330817,
+                "p": 0.81375,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.6457823,
+                "p": 0.8024,
+                "maxZ_adjusted_p": 0.99995
+              },
+              "same_last_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.6676834,
+                "p": 0.7875,
+                "maxZ_adjusted_p": 0.9998
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 1.0,
+                "null_mean": 1.739487,
+                "p": 0.8458,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0666667,
+                "null_mean": 0.120321,
+                "p": 0.67885,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -158.0,
+                "null_mean": -151.1828591,
+                "p": 0.5853,
+                "maxZ_adjusted_p": 0.9989
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -34.0,
+                "null_mean": -34.3823191,
+                "p": 0.547,
+                "maxZ_adjusted_p": 0.9975
+              }
+            },
+            "rows": 27,
+            "usable_single_glyphs": 24,
+            "equal_mark_pairs": 18,
+            "permutations_including_observed": 20000
+          },
+          "split": {
+            "maxZ_global_p": 0.7355,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.7854893,
+                "p": 0.8744,
+                "maxZ_adjusted_p": 1.0
+              },
+              "last_glyph": {
+                "observed": 2.0,
+                "null_mean": 1.6877344,
+                "p": 0.5381,
+                "maxZ_adjusted_p": 0.98295
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 2.2650133,
+                "p": 0.9573,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_first_word": {
+                "observed": 6.0,
+                "null_mean": 6.4631232,
+                "p": 0.7227,
+                "maxZ_adjusted_p": 0.99945
+              },
+              "in_row": {
+                "observed": 16.0,
+                "null_mean": 15.2319616,
+                "p": 0.40055,
+                "maxZ_adjusted_p": 0.9417
+              },
+              "word_start": {
+                "observed": 11.0,
+                "null_mean": 9.9895995,
+                "p": 0.401,
+                "maxZ_adjusted_p": 0.95385
+              },
+              "word_end": {
+                "observed": 6.0,
+                "null_mean": 6.760388,
+                "p": 0.8464,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.6457823,
+                "p": 0.8024,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.6676834,
+                "p": 0.7875,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0983049,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 3.0,
+                "null_mean": 3.2934147,
+                "p": 0.6709,
+                "maxZ_adjusted_p": 0.99905
+              },
+              "Jaccard_words": {
+                "observed": 0.1777778,
+                "null_mean": 0.2258987,
+                "p": 0.6004,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -158.0,
+                "null_mean": -151.1828591,
+                "p": 0.5853,
+                "maxZ_adjusted_p": 0.99935
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -29.0,
+                "null_mean": -35.5624281,
+                "p": 0.12825,
+                "maxZ_adjusted_p": 0.7355
+              }
+            },
+            "rows": 27,
+            "usable_single_glyphs": 24,
+            "equal_mark_pairs": 18,
+            "permutations_including_observed": 20000
+          },
+          "control_known_first": {
+            "maxZ_global_p": 5e-05,
+            "measures": {
+              "first_glyph": {
+                "observed": 27.0,
+                "null_mean": 6.9304965,
+                "p": 5e-05,
+                "maxZ_adjusted_p": 5e-05
+              },
+              "last_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.6740837,
+                "p": 0.89025,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 2.0,
+                "null_mean": 1.3933197,
+                "p": 0.4302,
+                "maxZ_adjusted_p": 0.91285
+              },
+              "in_first_word": {
+                "observed": 27.0,
+                "null_mean": 10.6456323,
+                "p": 5e-05,
+                "maxZ_adjusted_p": 5e-05
+              },
+              "in_row": {
+                "observed": 27.0,
+                "null_mean": 20.420721,
+                "p": 5e-05,
+                "maxZ_adjusted_p": 0.0061
+              },
+              "word_start": {
+                "observed": 27.0,
+                "null_mean": 14.6355318,
+                "p": 5e-05,
+                "maxZ_adjusted_p": 0.0003
+              },
+              "word_end": {
+                "observed": 5.0,
+                "null_mean": 4.4585229,
+                "p": 0.4696,
+                "maxZ_adjusted_p": 0.9672
+              },
+              "same_first_glyph": {
+                "observed": 39.0,
+                "null_mean": 4.920546,
+                "p": 5e-05,
+                "maxZ_adjusted_p": 5e-05
+              },
+              "same_last_glyph": {
+                "observed": 7.0,
+                "null_mean": 7.7224861,
+                "p": 0.68645,
+                "maxZ_adjusted_p": 0.99935
+              },
+              "same_first_word": {
+                "observed": 2.0,
+                "null_mean": 0.300915,
+                "p": 0.01935,
+                "maxZ_adjusted_p": 0.03105
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 5.0,
+                "null_mean": 4.9102455,
+                "p": 0.5706,
+                "maxZ_adjusted_p": 0.99545
+              },
+              "Jaccard_words": {
+                "observed": 0.3431373,
+                "null_mean": 0.3417931,
+                "p": 0.4793,
+                "maxZ_adjusted_p": 0.9963
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -279.0,
+                "null_mean": -268.7352868,
+                "p": 0.55455,
+                "maxZ_adjusted_p": 0.99855
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -71.0,
+                "null_mean": -68.7745387,
+                "p": 0.5816,
+                "maxZ_adjusted_p": 0.9984
+              }
+            },
+            "rows": 27,
+            "usable_single_glyphs": 27,
+            "equal_mark_pairs": 39,
+            "permutations_including_observed": 20000
+          },
+          "mutual5": {
+            "maxZ_global_p": 0.9101,
+            "measures": {
+              "first_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.0020501,
+                "p": 0.63845,
+                "maxZ_adjusted_p": 0.99345
+              },
+              "last_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.8574929,
+                "p": 0.63005,
+                "maxZ_adjusted_p": 0.9905
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.1417571,
+                "p": 0.8551,
+                "maxZ_adjusted_p": 0.99575
+              },
+              "in_first_word": {
+                "observed": 5.0,
+                "null_mean": 4.6826341,
+                "p": 0.55255,
+                "maxZ_adjusted_p": 0.9741
+              },
+              "in_row": {
+                "observed": 10.0,
+                "null_mean": 9.7506875,
+                "p": 0.6433,
+                "maxZ_adjusted_p": 0.96975
+              },
+              "word_start": {
+                "observed": 8.0,
+                "null_mean": 6.8955948,
+                "p": 0.3529,
+                "maxZ_adjusted_p": 0.9101
+              },
+              "word_end": {
+                "observed": 3.0,
+                "null_mean": 3.3529676,
+                "p": 0.79435,
+                "maxZ_adjusted_p": 0.99875
+              },
+              "same_first_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.3852193,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.3281164,
+                "p": 0.8407,
+                "maxZ_adjusted_p": 0.9995
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 0.0,
+                "null_mean": 0.5537777,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0,
+                "null_mean": 0.038726,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -67.0,
+                "null_mean": -58.039552,
+                "p": 0.80875,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -13.0,
+                "null_mean": -11.279264,
+                "p": 0.9815,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 19,
+            "usable_single_glyphs": 18,
+            "equal_mark_pairs": 8,
+            "permutations_including_observed": 20000
+          },
+          "mutual9": {
+            "maxZ_global_p": 0.94145,
+            "measures": {
+              "first_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.2183109,
+                "p": 0.681,
+                "maxZ_adjusted_p": 0.9982
+              },
+              "last_glyph": {
+                "observed": 2.0,
+                "null_mean": 1.80014,
+                "p": 0.586,
+                "maxZ_adjusted_p": 0.99315
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 2.2614631,
+                "p": 0.95805,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_first_word": {
+                "observed": 6.0,
+                "null_mean": 6.59903,
+                "p": 0.7182,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_row": {
+                "observed": 17.0,
+                "null_mean": 15.9969498,
+                "p": 0.36895,
+                "maxZ_adjusted_p": 0.94145
+              },
+              "word_start": {
+                "observed": 11.0,
+                "null_mean": 9.7681884,
+                "p": 0.35855,
+                "maxZ_adjusted_p": 0.9467
+              },
+              "word_end": {
+                "observed": 6.0,
+                "null_mean": 6.6886344,
+                "p": 0.8187,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_glyph": {
+                "observed": 3.0,
+                "null_mean": 2.520176,
+                "p": 0.46225,
+                "maxZ_adjusted_p": 0.9765
+              },
+              "same_last_glyph": {
+                "observed": 3.0,
+                "null_mean": 3.4435222,
+                "p": 0.6881,
+                "maxZ_adjusted_p": 0.9991
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0837042,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 1.0,
+                "null_mean": 2.759788,
+                "p": 0.95795,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0666667,
+                "null_mean": 0.1873608,
+                "p": 0.88215,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -233.0,
+                "null_mean": -197.5935797,
+                "p": 0.8559,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -50.0,
+                "null_mean": -45.5544777,
+                "p": 0.7753,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 29,
+            "usable_single_glyphs": 28,
+            "equal_mark_pairs": 24,
+            "permutations_including_observed": 20000
+          },
+          "side_words": {
+            "maxZ_global_p": 0.09815,
+            "measures": {
+              "first_glyph": {
+                "observed": 0.0,
+                "null_mean": 1.2081104,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "last_glyph": {
+                "observed": 4.0,
+                "null_mean": 1.6717336,
+                "p": 0.0314,
+                "maxZ_adjusted_p": 0.09815
+              },
+              "first_word_final_glyph": {
+                "observed": 4.0,
+                "null_mean": 1.6717336,
+                "p": 0.0314,
+                "maxZ_adjusted_p": 0.09815
+              },
+              "in_first_word": {
+                "observed": 5.0,
+                "null_mean": 3.7434372,
+                "p": 0.2934,
+                "maxZ_adjusted_p": 0.66315
+              },
+              "in_row": {
+                "observed": 5.0,
+                "null_mean": 3.7434372,
+                "p": 0.2934,
+                "maxZ_adjusted_p": 0.66315
+              },
+              "word_start": {
+                "observed": 0.0,
+                "null_mean": 1.2081104,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_end": {
+                "observed": 4.0,
+                "null_mean": 1.6717336,
+                "p": 0.0314,
+                "maxZ_adjusted_p": 0.09815
+              },
+              "same_first_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.9271964,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.60073,
+                "p": 0.8973,
+                "maxZ_adjusted_p": 0.9986
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -4.0,
+                "null_mean": -5.579979,
+                "p": 0.24095,
+                "maxZ_adjusted_p": 0.6161
+              },
+              "neg_abs_word_count_diff": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 15,
+            "usable_single_glyphs": 15,
+            "equal_mark_pairs": 7,
+            "permutations_including_observed": 20000
+          }
+        }
+      },
+      "f76r": {
+        "mark_order": [
+          "s",
+          "d",
+          "q",
+          "s",
+          "o",
+          "l",
+          "k",
+          "r",
+          "s"
+        ],
+        "repeats": {
+          "max_nonoverlap": 1,
+          "start_pairs_1based": [
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "sequences_including_observed": 50000,
+          "null_mean": 1.0,
+          "p_upper": 1.0,
+          "Bonferroni_3pages": 1
+        },
+        "rows": {
+          "paragraph": {
+            "maxZ_global_p": 0.14065,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.8910446,
+                "p": 0.6268,
+                "maxZ_adjusted_p": 0.97955
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.3323666,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.1089554,
+                "p": 0.109,
+                "maxZ_adjusted_p": 0.14065
+              },
+              "in_first_word": {
+                "observed": 2.0,
+                "null_mean": 2.3351168,
+                "p": 0.77665,
+                "maxZ_adjusted_p": 0.99965
+              },
+              "in_row": {
+                "observed": 7.0,
+                "null_mean": 6.9941497,
+                "p": 0.7327,
+                "maxZ_adjusted_p": 0.98885
+              },
+              "word_start": {
+                "observed": 5.0,
+                "null_mean": 3.6640832,
+                "p": 0.19395,
+                "maxZ_adjusted_p": 0.65215
+              },
+              "word_end": {
+                "observed": 2.0,
+                "null_mean": 2.1061553,
+                "p": 0.8011,
+                "maxZ_adjusted_p": 0.99935
+              },
+              "same_first_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.3351668,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_glyph": {
+                "observed": 0.0,
+                "null_mean": 1.0883544,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 1.0,
+                "null_mean": 2.1646582,
+                "p": 0.9885,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0625,
+                "null_mean": 0.1470588,
+                "p": 0.89115,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -62.0,
+                "null_mean": -26.8160408,
+                "p": 0.85015,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -12.0,
+                "null_mean": -6.4850243,
+                "p": 0.84775,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 9,
+            "usable_single_glyphs": 9,
+            "equal_mark_pairs": 3,
+            "permutations_including_observed": 20000
+          },
+          "all": {
+            "maxZ_global_p": 0.14065,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.8910446,
+                "p": 0.6268,
+                "maxZ_adjusted_p": 0.97955
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.3323666,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.1089554,
+                "p": 0.109,
+                "maxZ_adjusted_p": 0.14065
+              },
+              "in_first_word": {
+                "observed": 2.0,
+                "null_mean": 2.3351168,
+                "p": 0.77665,
+                "maxZ_adjusted_p": 0.99965
+              },
+              "in_row": {
+                "observed": 7.0,
+                "null_mean": 6.9941497,
+                "p": 0.7327,
+                "maxZ_adjusted_p": 0.98885
+              },
+              "word_start": {
+                "observed": 5.0,
+                "null_mean": 3.6640832,
+                "p": 0.19395,
+                "maxZ_adjusted_p": 0.65215
+              },
+              "word_end": {
+                "observed": 2.0,
+                "null_mean": 2.1061553,
+                "p": 0.8011,
+                "maxZ_adjusted_p": 0.99935
+              },
+              "same_first_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.3351668,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_glyph": {
+                "observed": 0.0,
+                "null_mean": 1.0883544,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 1.0,
+                "null_mean": 2.1646582,
+                "p": 0.9885,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0625,
+                "null_mean": 0.1470588,
+                "p": 0.89115,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -62.0,
+                "null_mean": -26.8160408,
+                "p": 0.85015,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -12.0,
+                "null_mean": -6.4850243,
+                "p": 0.84775,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 9,
+            "usable_single_glyphs": 9,
+            "equal_mark_pairs": 3,
+            "permutations_including_observed": 20000
+          },
+          "cyclic": {
+            "maxZ_global_p": 0.1111111,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.875,
+                "p": 0.6666667,
+                "maxZ_adjusted_p": 1.0
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.375,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.0,
+                "p": 0.1111111,
+                "maxZ_adjusted_p": 0.1111111
+              },
+              "in_first_word": {
+                "observed": 2.0,
+                "null_mean": 2.375,
+                "p": 0.8888889,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_row": {
+                "observed": 7.0,
+                "null_mean": 7.0,
+                "p": 0.6666667,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_start": {
+                "observed": 5.0,
+                "null_mean": 3.5,
+                "p": 0.2222222,
+                "maxZ_adjusted_p": 0.7777778
+              },
+              "word_end": {
+                "observed": 2.0,
+                "null_mean": 2.125,
+                "p": 0.8888889,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.375,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_glyph": {
+                "observed": 0.0,
+                "null_mean": 1.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 1.0,
+                "null_mean": 2.25,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0625,
+                "null_mean": 0.1465531,
+                "p": 0.8888889,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -62.0,
+                "null_mean": -22.0,
+                "p": 0.8888889,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -12.0,
+                "null_mean": -5.75,
+                "p": 0.8888889,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 9,
+            "usable_single_glyphs": 9,
+            "equal_mark_pairs": 3,
+            "permutations_including_observed": 9
+          },
+          "raw": {
+            "maxZ_global_p": 0.1505,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.2233612,
+                "p": 0.7573,
+                "maxZ_adjusted_p": 0.99875
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.3323666,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.1089554,
+                "p": 0.109,
+                "maxZ_adjusted_p": 0.1505
+              },
+              "in_first_word": {
+                "observed": 3.0,
+                "null_mean": 3.3380669,
+                "p": 0.76135,
+                "maxZ_adjusted_p": 0.9991
+              },
+              "in_row": {
+                "observed": 8.0,
+                "null_mean": 8.3244662,
+                "p": 0.87005,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_start": {
+                "observed": 6.0,
+                "null_mean": 5.3279164,
+                "p": 0.4367,
+                "maxZ_adjusted_p": 0.9593
+              },
+              "word_end": {
+                "observed": 2.0,
+                "null_mean": 2.1061553,
+                "p": 0.8011,
+                "maxZ_adjusted_p": 0.99555
+              },
+              "same_first_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.4154208,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_glyph": {
+                "observed": 0.0,
+                "null_mean": 1.0883544,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 1.0,
+                "null_mean": 2.1646582,
+                "p": 0.9885,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0625,
+                "null_mean": 0.1470588,
+                "p": 0.89115,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -64.0,
+                "null_mean": -26.4549227,
+                "p": 0.79015,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -12.0,
+                "null_mean": -6.4850243,
+                "p": 0.84775,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 9,
+            "usable_single_glyphs": 9,
+            "equal_mark_pairs": 3,
+            "permutations_including_observed": 20000
+          },
+          "split": {
+            "maxZ_global_p": 0.39705,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.2233612,
+                "p": 0.7573,
+                "maxZ_adjusted_p": 0.99635
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.3323666,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.1081554,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_first_word": {
+                "observed": 2.0,
+                "null_mean": 3.2291115,
+                "p": 0.9431,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_row": {
+                "observed": 8.0,
+                "null_mean": 8.3244662,
+                "p": 0.87005,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_start": {
+                "observed": 6.0,
+                "null_mean": 5.7750388,
+                "p": 0.6238,
+                "maxZ_adjusted_p": 0.9836
+              },
+              "word_end": {
+                "observed": 4.0,
+                "null_mean": 2.6566328,
+                "p": 0.1449,
+                "maxZ_adjusted_p": 0.39705
+              },
+              "same_first_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.4154208,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_glyph": {
+                "observed": 0.0,
+                "null_mean": 1.0883544,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 1.0,
+                "null_mean": 2.3362668,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0666667,
+                "null_mean": 0.1707219,
+                "p": 0.9546,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -64.0,
+                "null_mean": -26.4549227,
+                "p": 0.79015,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -14.0,
+                "null_mean": -6.6431322,
+                "p": 0.9167,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 9,
+            "usable_single_glyphs": 9,
+            "equal_mark_pairs": 3,
+            "permutations_including_observed": 20000
+          },
+          "control_known_first": {
+            "maxZ_global_p": 0.00065,
+            "measures": {
+              "first_glyph": {
+                "observed": 9.0,
+                "null_mean": 1.8832942,
+                "p": 0.00015,
+                "maxZ_adjusted_p": 0.00065
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_first_word": {
+                "observed": 9.0,
+                "null_mean": 3.4355718,
+                "p": 0.00015,
+                "maxZ_adjusted_p": 0.0114
+              },
+              "in_row": {
+                "observed": 9.0,
+                "null_mean": 8.2234112,
+                "p": 0.3413,
+                "maxZ_adjusted_p": 0.77875
+              },
+              "word_start": {
+                "observed": 9.0,
+                "null_mean": 7.339267,
+                "p": 0.0348,
+                "maxZ_adjusted_p": 0.1475
+              },
+              "word_end": {
+                "observed": 0.0,
+                "null_mean": 0.3358668,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_glyph": {
+                "observed": 4.0,
+                "null_mean": 0.4371219,
+                "p": 0.00065,
+                "maxZ_adjusted_p": 0.00065
+              },
+              "same_last_glyph": {
+                "observed": 2.0,
+                "null_mean": 1.4327216,
+                "p": 0.36435,
+                "maxZ_adjusted_p": 0.96895
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 4.0,
+                "null_mean": 2.8890445,
+                "p": 0.2646,
+                "maxZ_adjusted_p": 0.676
+              },
+              "Jaccard_words": {
+                "observed": 0.1845756,
+                "null_mean": 0.196479,
+                "p": 0.5635,
+                "maxZ_adjusted_p": 0.99265
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -12.0,
+                "null_mean": -36.2870144,
+                "p": 0.24545,
+                "maxZ_adjusted_p": 0.84725
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -7.0,
+                "null_mean": -8.7021351,
+                "p": 0.4587,
+                "maxZ_adjusted_p": 0.9805
+              }
+            },
+            "rows": 9,
+            "usable_single_glyphs": 9,
+            "equal_mark_pairs": 4,
+            "permutations_including_observed": 20000
+          }
+        }
+      }
+    },
+    "RF1b-er": {
+      "f49v": {
+        "mark_order": [
+          "p",
+          "o",
+          "r",
+          "y",
+          "e",
+          "?",
+          "k",
+          "s",
+          "p",
+          "o",
+          "r",
+          "y",
+          "e",
+          "?",
+          "s",
+          "p",
+          "o",
+          "r",
+          "y",
+          "e",
+          "?",
+          "d",
+          "y",
+          "e",
+          "k",
+          "y"
+        ],
+        "repeats": {
+          "max_nonoverlap": 6,
+          "start_pairs_1based": [
+            [
+              8,
+              15
+            ]
+          ],
+          "sequences_including_observed": 50000,
+          "null_mean": 1.9884,
+          "p_upper": 6e-05,
+          "Bonferroni_3pages": 0.00018
+        },
+        "rows": {
+          "paragraph": {
+            "maxZ_global_p": 0.80645,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.8727436,
+                "p": 0.6437,
+                "maxZ_adjusted_p": 0.995
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 2.2980649,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 3.0,
+                "null_mean": 1.8064403,
+                "p": 0.24745,
+                "maxZ_adjusted_p": 0.8467
+              },
+              "in_first_word": {
+                "observed": 8.0,
+                "null_mean": 6.8923446,
+                "p": 0.33075,
+                "maxZ_adjusted_p": 0.914
+              },
+              "in_row": {
+                "observed": 12.0,
+                "null_mean": 14.6765838,
+                "p": 0.9801,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_start": {
+                "observed": 3.0,
+                "null_mean": 3.480324,
+                "p": 0.7982,
+                "maxZ_adjusted_p": 0.99985
+              },
+              "word_end": {
+                "observed": 7.0,
+                "null_mean": 7.2566628,
+                "p": 0.70285,
+                "maxZ_adjusted_p": 0.9995
+              },
+              "same_first_glyph": {
+                "observed": 6.0,
+                "null_mean": 4.8727436,
+                "p": 0.32825,
+                "maxZ_adjusted_p": 0.9366
+              },
+              "same_last_glyph": {
+                "observed": 7.0,
+                "null_mean": 5.1612081,
+                "p": 0.21835,
+                "maxZ_adjusted_p": 0.87685
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.1728586,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.1740587,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 5.0,
+                "null_mean": 5.8472424,
+                "p": 0.737,
+                "maxZ_adjusted_p": 0.99985
+              },
+              "Jaccard_words": {
+                "observed": 0.5643939,
+                "null_mean": 0.5730909,
+                "p": 0.4729,
+                "maxZ_adjusted_p": 0.99825
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -258.0,
+                "null_mean": -285.9218461,
+                "p": 0.13325,
+                "maxZ_adjusted_p": 0.80645
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -65.0,
+                "null_mean": -67.6276314,
+                "p": 0.3347,
+                "maxZ_adjusted_p": 0.9636
+              }
+            },
+            "rows": 26,
+            "usable_single_glyphs": 23,
+            "equal_mark_pairs": 27,
+            "permutations_including_observed": 20000
+          }
+        },
+        "matches_in_fixed_6": 5,
+        "body_alignment_fixed_six": {
+          "maxZ_global_p": 0.1833333,
+          "measures": {
+            "same_first_glyph": {
+              "observed": 0.0,
+              "null_mean": 1.0013908,
+              "p": 1.0,
+              "maxZ_adjusted_p": 1.0
+            },
+            "same_last_glyph": {
+              "observed": 1.0,
+              "null_mean": 1.1668985,
+              "p": 0.8166667,
+              "maxZ_adjusted_p": 0.9847222
+            },
+            "same_first_word": {
+              "observed": 0.0,
+              "null_mean": 0.0,
+              "p": 1.0,
+              "maxZ_adjusted_p": 1.0
+            },
+            "same_last_word": {
+              "observed": 0.0,
+              "null_mean": 0.0,
+              "p": 1.0,
+              "maxZ_adjusted_p": 1.0
+            },
+            "any_word_overlap": {
+              "observed": 2.0,
+              "null_mean": 1.1655076,
+              "p": 0.3,
+              "maxZ_adjusted_p": 0.5375
+            },
+            "Jaccard_words": {
+              "observed": 0.2651515,
+              "null_mean": 0.1176662,
+              "p": 0.0916667,
+              "maxZ_adjusted_p": 0.1833333
+            },
+            "neg_abs_glyph_count_diff": {
+              "observed": -56.0,
+              "null_mean": -68.0166898,
+              "p": 0.5,
+              "maxZ_adjusted_p": 0.7902778
+            },
+            "neg_abs_word_count_diff": {
+              "observed": -14.0,
+              "null_mean": -15.6689847,
+              "p": 0.5,
+              "maxZ_adjusted_p": 0.7902778
+            }
+          }
+        }
+      },
+      "f66r": {
+        "mark_order": [
+          "y",
+          "o",
+          "s",
+          "sh",
+          "y",
+          "d",
+          "o",
+          "f",
+          "e",
+          "x",
+          "air",
+          "d",
+          "sh",
+          "y",
+          "f",
+          "f",
+          "y",
+          "o",
+          "d",
+          "r",
+          "f",
+          "c",
+          "?",
+          "x",
+          "t",
+          "o",
+          "r",
+          "l",
+          "r",
+          "t",
+          "o",
+          "x",
+          "p",
+          "d"
+        ],
+        "repeats": {
+          "max_nonoverlap": 2,
+          "start_pairs_1based": [
+            [
+              25,
+              30
+            ],
+            [
+              4,
+              13
+            ],
+            [
+              1,
+              17
+            ]
+          ],
+          "sequences_including_observed": 50000,
+          "null_mean": 1.99014,
+          "p_upper": 0.88788,
+          "Bonferroni_3pages": 1
+        },
+        "rows": {
+          "paragraph": {
+            "maxZ_global_p": 0.89745,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.7679884,
+                "p": 0.8612,
+                "maxZ_adjusted_p": 1.0
+              },
+              "last_glyph": {
+                "observed": 3.0,
+                "null_mean": 2.359018,
+                "p": 0.4299,
+                "maxZ_adjusted_p": 0.96245
+              },
+              "first_word_final_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.8561428,
+                "p": 0.85575,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_first_word": {
+                "observed": 6.0,
+                "null_mean": 6.5273264,
+                "p": 0.69895,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_row": {
+                "observed": 18.0,
+                "null_mean": 16.9189959,
+                "p": 0.3278,
+                "maxZ_adjusted_p": 0.9152
+              },
+              "word_start": {
+                "observed": 11.0,
+                "null_mean": 9.8895945,
+                "p": 0.376,
+                "maxZ_adjusted_p": 0.9432
+              },
+              "word_end": {
+                "observed": 8.0,
+                "null_mean": 7.5539277,
+                "p": 0.5089,
+                "maxZ_adjusted_p": 0.9748
+              },
+              "same_first_glyph": {
+                "observed": 2.0,
+                "null_mean": 1.8436922,
+                "p": 0.56965,
+                "maxZ_adjusted_p": 0.9963
+              },
+              "same_last_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.679834,
+                "p": 0.80515,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0483024,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 2.0,
+                "null_mean": 2.1288564,
+                "p": 0.6569,
+                "maxZ_adjusted_p": 0.99845
+              },
+              "Jaccard_words": {
+                "observed": 0.1254902,
+                "null_mean": 0.1419265,
+                "p": 0.4798,
+                "maxZ_adjusted_p": 0.99865
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -144.0,
+                "null_mean": -148.0150008,
+                "p": 0.43955,
+                "maxZ_adjusted_p": 0.99115
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -26.0,
+                "null_mean": -31.0559528,
+                "p": 0.22485,
+                "maxZ_adjusted_p": 0.89745
+              }
+            },
+            "rows": 27,
+            "usable_single_glyphs": 25,
+            "equal_mark_pairs": 18,
+            "permutations_including_observed": 20000
+          }
+        }
+      },
+      "f76r": {
+        "mark_order": [
+          "s",
+          "d",
+          "q",
+          "s",
+          "o",
+          "l",
+          "k",
+          "r",
+          "s"
+        ],
+        "repeats": {
+          "max_nonoverlap": 1,
+          "start_pairs_1based": [
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "sequences_including_observed": 50000,
+          "null_mean": 1.0,
+          "p_upper": 1.0,
+          "Bonferroni_3pages": 1
+        },
+        "rows": {
+          "paragraph": {
+            "maxZ_global_p": 0.12125,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.8910446,
+                "p": 0.6268,
+                "maxZ_adjusted_p": 0.9715
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.3323666,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.1089554,
+                "p": 0.109,
+                "maxZ_adjusted_p": 0.12125
+              },
+              "in_first_word": {
+                "observed": 2.0,
+                "null_mean": 2.1126056,
+                "p": 0.69215,
+                "maxZ_adjusted_p": 0.9942
+              },
+              "in_row": {
+                "observed": 7.0,
+                "null_mean": 6.9941497,
+                "p": 0.7327,
+                "maxZ_adjusted_p": 0.9787
+              },
+              "word_start": {
+                "observed": 5.0,
+                "null_mean": 4.0011001,
+                "p": 0.3173,
+                "maxZ_adjusted_p": 0.84425
+              },
+              "word_end": {
+                "observed": 4.0,
+                "null_mean": 2.5484774,
+                "p": 0.09445,
+                "maxZ_adjusted_p": 0.3765
+              },
+              "same_first_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.3351668,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_glyph": {
+                "observed": 0.0,
+                "null_mean": 1.0883544,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 2.0,
+                "null_mean": 2.4189209,
+                "p": 0.89455,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.110119,
+                "null_mean": 0.1825632,
+                "p": 0.8466,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -62.0,
+                "null_mean": -26.8160408,
+                "p": 0.85015,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -14.0,
+                "null_mean": -6.139707,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 9,
+            "usable_single_glyphs": 9,
+            "equal_mark_pairs": 3,
+            "permutations_including_observed": 20000
+          }
+        }
+      }
+    },
+    "IT2a-n": {
+      "f49v": {
+        "mark_order": [
+          "f",
+          "o",
+          "r",
+          "y",
+          "e",
+          "?",
+          "k",
+          "s",
+          "p",
+          "o",
+          "?",
+          "y",
+          "e",
+          "?",
+          "?",
+          "p",
+          "o",
+          "?",
+          "y",
+          "e",
+          "?",
+          "d",
+          "y",
+          "s",
+          "k",
+          "y"
+        ],
+        "repeats": {
+          "max_nonoverlap": 2,
+          "start_pairs_1based": [
+            [
+              9,
+              16
+            ],
+            [
+              12,
+              19
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              4,
+              19
+            ]
+          ],
+          "sequences_including_observed": 50000,
+          "null_mean": 1.62491,
+          "p_upper": 0.59388,
+          "Bonferroni_3pages": 1
+        },
+        "rows": {
+          "paragraph": {
+            "maxZ_global_p": 0.37155,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.8727436,
+                "p": 0.6437,
+                "maxZ_adjusted_p": 0.99615
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 2.1464073,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 4.0,
+                "null_mean": 1.6481324,
+                "p": 0.04265,
+                "maxZ_adjusted_p": 0.37155
+              },
+              "in_first_word": {
+                "observed": 7.0,
+                "null_mean": 6.2164608,
+                "p": 0.4096,
+                "maxZ_adjusted_p": 0.9443
+              },
+              "in_row": {
+                "observed": 11.0,
+                "null_mean": 12.6291815,
+                "p": 0.9253,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_start": {
+                "observed": 3.0,
+                "null_mean": 3.6709335,
+                "p": 0.83415,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_end": {
+                "observed": 8.0,
+                "null_mean": 6.8727436,
+                "p": 0.3153,
+                "maxZ_adjusted_p": 0.89635
+              },
+              "same_first_glyph": {
+                "observed": 6.0,
+                "null_mean": 3.5528276,
+                "p": 0.11575,
+                "maxZ_adjusted_p": 0.6259
+              },
+              "same_last_glyph": {
+                "observed": 3.0,
+                "null_mean": 3.5305265,
+                "p": 0.70045,
+                "maxZ_adjusted_p": 0.9995
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.1215561,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.1218061,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 6.0,
+                "null_mean": 4.6719336,
+                "p": 0.298,
+                "maxZ_adjusted_p": 0.9279
+              },
+              "Jaccard_words": {
+                "observed": 0.6154262,
+                "null_mean": 0.439953,
+                "p": 0.1678,
+                "maxZ_adjusted_p": 0.82855
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -190.0,
+                "null_mean": -207.1547077,
+                "p": 0.2203,
+                "maxZ_adjusted_p": 0.9035
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -51.0,
+                "null_mean": -51.7145357,
+                "p": 0.46515,
+                "maxZ_adjusted_p": 0.99645
+              }
+            },
+            "rows": 26,
+            "usable_single_glyphs": 20,
+            "equal_mark_pairs": 19,
+            "permutations_including_observed": 20000
+          }
+        },
+        "matches_in_fixed_6": 4,
+        "body_alignment_fixed_six": {
+          "maxZ_global_p": 0.2138889,
+          "measures": {
+            "same_first_glyph": {
+              "observed": 0.0,
+              "null_mean": 1.0013908,
+              "p": 1.0,
+              "maxZ_adjusted_p": 1.0
+            },
+            "same_last_glyph": {
+              "observed": 1.0,
+              "null_mean": 1.1668985,
+              "p": 0.8166667,
+              "maxZ_adjusted_p": 0.9847222
+            },
+            "same_first_word": {
+              "observed": 0.0,
+              "null_mean": 0.0,
+              "p": 1.0,
+              "maxZ_adjusted_p": 1.0
+            },
+            "same_last_word": {
+              "observed": 0.0,
+              "null_mean": 0.0,
+              "p": 1.0,
+              "maxZ_adjusted_p": 1.0
+            },
+            "any_word_overlap": {
+              "observed": 2.0,
+              "null_mean": 1.3324061,
+              "p": 0.4,
+              "maxZ_adjusted_p": 0.8055556
+            },
+            "Jaccard_words": {
+              "observed": 0.2532468,
+              "null_mean": 0.1244882,
+              "p": 0.1,
+              "maxZ_adjusted_p": 0.2138889
+            },
+            "neg_abs_glyph_count_diff": {
+              "observed": -56.0,
+              "null_mean": -68.0166898,
+              "p": 0.5,
+              "maxZ_adjusted_p": 0.7597222
+            },
+            "neg_abs_word_count_diff": {
+              "observed": -15.0,
+              "null_mean": -16.6689847,
+              "p": 0.5,
+              "maxZ_adjusted_p": 0.7597222
+            }
+          }
+        }
+      },
+      "f66r": {
+        "mark_order": [
+          "y",
+          "o",
+          "s",
+          "sh",
+          "y",
+          "d",
+          "o",
+          "f",
+          "?",
+          "x",
+          "air",
+          "d",
+          "sh",
+          "y",
+          "f",
+          "f",
+          "y",
+          "o",
+          "d",
+          "r",
+          "f",
+          "c",
+          "r",
+          "x",
+          "t",
+          "o",
+          "?",
+          "l",
+          "r",
+          "t",
+          "o",
+          "x",
+          "p",
+          "d"
+        ],
+        "repeats": {
+          "max_nonoverlap": 2,
+          "start_pairs_1based": [
+            [
+              25,
+              30
+            ],
+            [
+              4,
+              13
+            ],
+            [
+              1,
+              17
+            ]
+          ],
+          "sequences_including_observed": 50000,
+          "null_mean": 1.99062,
+          "p_upper": 0.88814,
+          "Bonferroni_3pages": 1
+        },
+        "rows": {
+          "paragraph": {
+            "maxZ_global_p": 0.7942,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.299515,
+                "p": 0.77535,
+                "maxZ_adjusted_p": 0.99945
+              },
+              "last_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.0227511,
+                "p": 0.65035,
+                "maxZ_adjusted_p": 0.9981
+              },
+              "first_word_final_glyph": {
+                "observed": 3.0,
+                "null_mean": 2.8544427,
+                "p": 0.60075,
+                "maxZ_adjusted_p": 0.9937
+              },
+              "in_first_word": {
+                "observed": 7.0,
+                "null_mean": 5.979849,
+                "p": 0.37975,
+                "maxZ_adjusted_p": 0.95485
+              },
+              "in_row": {
+                "observed": 17.0,
+                "null_mean": 15.5709785,
+                "p": 0.2575,
+                "maxZ_adjusted_p": 0.8324
+              },
+              "word_start": {
+                "observed": 9.0,
+                "null_mean": 9.2855143,
+                "p": 0.6719,
+                "maxZ_adjusted_p": 0.99865
+              },
+              "word_end": {
+                "observed": 8.0,
+                "null_mean": 7.479574,
+                "p": 0.49235,
+                "maxZ_adjusted_p": 0.9675
+              },
+              "same_first_glyph": {
+                "observed": 3.0,
+                "null_mean": 1.7163858,
+                "p": 0.2283,
+                "maxZ_adjusted_p": 0.7942
+              },
+              "same_last_glyph": {
+                "observed": 2.0,
+                "null_mean": 2.8458923,
+                "p": 0.832,
+                "maxZ_adjusted_p": 0.99995
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 5.0,
+                "null_mean": 4.4692235,
+                "p": 0.4716,
+                "maxZ_adjusted_p": 0.97885
+              },
+              "Jaccard_words": {
+                "observed": 0.3016395,
+                "null_mean": 0.3005304,
+                "p": 0.46715,
+                "maxZ_adjusted_p": 0.9963
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -140.0,
+                "null_mean": -141.5101255,
+                "p": 0.48345,
+                "maxZ_adjusted_p": 0.99575
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -31.0,
+                "null_mean": -38.2475124,
+                "p": 0.15975,
+                "maxZ_adjusted_p": 0.801
+              }
+            },
+            "rows": 27,
+            "usable_single_glyphs": 24,
+            "equal_mark_pairs": 18,
+            "permutations_including_observed": 20000
+          }
+        }
+      },
+      "f76r": {
+        "mark_order": [
+          "s",
+          "d",
+          "q",
+          "s",
+          "o",
+          "l",
+          "k",
+          "r",
+          "s"
+        ],
+        "repeats": {
+          "max_nonoverlap": 1,
+          "start_pairs_1based": [
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "sequences_including_observed": 50000,
+          "null_mean": 1.0,
+          "p_upper": 1.0,
+          "Bonferroni_3pages": 1
+        },
+        "rows": {
+          "paragraph": {
+            "maxZ_global_p": 0.29945,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.8910446,
+                "p": 0.6268,
+                "maxZ_adjusted_p": 0.9793
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.3323666,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.2248112,
+                "p": 0.22485,
+                "maxZ_adjusted_p": 0.4515
+              },
+              "in_first_word": {
+                "observed": 2.0,
+                "null_mean": 2.2251613,
+                "p": 0.7372,
+                "maxZ_adjusted_p": 0.99855
+              },
+              "in_row": {
+                "observed": 7.0,
+                "null_mean": 6.9941497,
+                "p": 0.7327,
+                "maxZ_adjusted_p": 0.9846
+              },
+              "word_start": {
+                "observed": 5.0,
+                "null_mean": 4.1112056,
+                "p": 0.36515,
+                "maxZ_adjusted_p": 0.89235
+              },
+              "word_end": {
+                "observed": 4.0,
+                "null_mean": 2.5484774,
+                "p": 0.09445,
+                "maxZ_adjusted_p": 0.29945
+              },
+              "same_first_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.3351668,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_glyph": {
+                "observed": 0.0,
+                "null_mean": 1.0883544,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 1.0,
+                "null_mean": 2.1753588,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0625,
+                "null_mean": 0.1754148,
+                "p": 0.94265,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -60.0,
+                "null_mean": -26.6411321,
+                "p": 0.85015,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -16.0,
+                "null_mean": -7.3088654,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              }
+            },
+            "rows": 9,
+            "usable_single_glyphs": 9,
+            "equal_mark_pairs": 3,
+            "permutations_including_observed": 20000
+          }
+        }
+      }
+    },
+    "GC2a-n": {
+      "f49v": {
+        "mark_order": [
+          "g",
+          "o",
+          "y",
+          "9",
+          "c",
+          "@166;",
+          "h",
+          "s",
+          "g",
+          "o",
+          "@164;",
+          "9",
+          "c",
+          "@166;",
+          "s",
+          "g",
+          "o",
+          "@164;",
+          "9",
+          "c",
+          "@166;",
+          "8",
+          "9",
+          "c",
+          "h",
+          "9"
+        ],
+        "repeats": {
+          "max_nonoverlap": 7,
+          "start_pairs_1based": [
+            [
+              8,
+              15
+            ]
+          ],
+          "sequences_including_observed": 50000,
+          "null_mean": 2.03148,
+          "p_upper": 2e-05,
+          "Bonferroni_3pages": 6e-05
+        },
+        "rows": {
+          "paragraph": {
+            "maxZ_global_p": 0.7605,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.8727436,
+                "p": 0.6437,
+                "maxZ_adjusted_p": 0.9959
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 2.0362518,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 3.0,
+                "null_mean": 1.6526326,
+                "p": 0.1956,
+                "maxZ_adjusted_p": 0.78265
+              },
+              "in_first_word": {
+                "observed": 8.0,
+                "null_mean": 6.5864293,
+                "p": 0.2476,
+                "maxZ_adjusted_p": 0.8466
+              },
+              "in_row": {
+                "observed": 12.0,
+                "null_mean": 13.3264663,
+                "p": 0.89705,
+                "maxZ_adjusted_p": 1.0
+              },
+              "word_start": {
+                "observed": 3.0,
+                "null_mean": 3.2554628,
+                "p": 0.74415,
+                "maxZ_adjusted_p": 0.9998
+              },
+              "word_end": {
+                "observed": 8.0,
+                "null_mean": 6.2877144,
+                "p": 0.16345,
+                "maxZ_adjusted_p": 0.7605
+              },
+              "same_first_glyph": {
+                "observed": 6.0,
+                "null_mean": 4.1932097,
+                "p": 0.20805,
+                "maxZ_adjusted_p": 0.86115
+              },
+              "same_last_glyph": {
+                "observed": 6.0,
+                "null_mean": 4.4377219,
+                "p": 0.23835,
+                "maxZ_adjusted_p": 0.8803
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.1619581,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.1615581,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 4.0,
+                "null_mean": 4.5384769,
+                "p": 0.7092,
+                "maxZ_adjusted_p": 0.99995
+              },
+              "Jaccard_words": {
+                "observed": 0.4810606,
+                "null_mean": 0.4314158,
+                "p": 0.355,
+                "maxZ_adjusted_p": 0.9895
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -274.0,
+                "null_mean": -279.7376369,
+                "p": 0.3928,
+                "maxZ_adjusted_p": 0.98945
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -72.0,
+                "null_mean": -71.0769538,
+                "p": 0.5925,
+                "maxZ_adjusted_p": 0.9995
+              }
+            },
+            "rows": 26,
+            "usable_single_glyphs": 26,
+            "equal_mark_pairs": 28,
+            "permutations_including_observed": 20000
+          }
+        },
+        "matches_in_fixed_6": 6,
+        "body_alignment_fixed_six": {
+          "maxZ_global_p": 0.2333333,
+          "measures": {
+            "same_first_glyph": {
+              "observed": 0.0,
+              "null_mean": 0.6675939,
+              "p": 1.0,
+              "maxZ_adjusted_p": 1.0
+            },
+            "same_last_glyph": {
+              "observed": 1.0,
+              "null_mean": 1.0,
+              "p": 0.8,
+              "maxZ_adjusted_p": 0.9847222
+            },
+            "same_first_word": {
+              "observed": 0.0,
+              "null_mean": 0.0,
+              "p": 1.0,
+              "maxZ_adjusted_p": 1.0
+            },
+            "same_last_word": {
+              "observed": 0.0,
+              "null_mean": 0.0,
+              "p": 1.0,
+              "maxZ_adjusted_p": 1.0
+            },
+            "any_word_overlap": {
+              "observed": 2.0,
+              "null_mean": 1.1655076,
+              "p": 0.3,
+              "maxZ_adjusted_p": 0.5305556
+            },
+            "Jaccard_words": {
+              "observed": 0.2651515,
+              "null_mean": 0.1176662,
+              "p": 0.0916667,
+              "maxZ_adjusted_p": 0.2333333
+            },
+            "neg_abs_glyph_count_diff": {
+              "observed": -52.0,
+              "null_mean": -62.6815021,
+              "p": 0.3666667,
+              "maxZ_adjusted_p": 0.7180556
+            },
+            "neg_abs_word_count_diff": {
+              "observed": -14.0,
+              "null_mean": -15.6689847,
+              "p": 0.5,
+              "maxZ_adjusted_p": 0.7180556
+            }
+          }
+        }
+      },
+      "f66r": {
+        "mark_order": [
+          "9",
+          "o",
+          "s",
+          "+",
+          "9",
+          "8",
+          "o",
+          "w",
+          "@165;",
+          "|",
+          "az",
+          "8",
+          "3",
+          "9",
+          "u",
+          "w",
+          "9",
+          "o",
+          "8",
+          "y",
+          "w",
+          "E",
+          "@203;",
+          "@199;",
+          "k",
+          "o",
+          "@202;",
+          "e",
+          "y",
+          "k",
+          "o",
+          "\\",
+          "j",
+          "8"
+        ],
+        "repeats": {
+          "max_nonoverlap": 2,
+          "start_pairs_1based": [
+            [
+              25,
+              30
+            ],
+            [
+              1,
+              17
+            ]
+          ],
+          "sequences_including_observed": 50000,
+          "null_mean": 1.70989,
+          "p_upper": 0.67362,
+          "Bonferroni_3pages": 1
+        },
+        "rows": {
+          "paragraph": {
+            "maxZ_global_p": 0.90715,
+            "measures": {
+              "first_glyph": {
+                "observed": 0.0,
+                "null_mean": 1.3036652,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "last_glyph": {
+                "observed": 3.0,
+                "null_mean": 2.0240012,
+                "p": 0.323,
+                "maxZ_adjusted_p": 0.93345
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 2.0130507,
+                "p": 0.94695,
+                "maxZ_adjusted_p": 1.0
+              },
+              "in_first_word": {
+                "observed": 4.0,
+                "null_mean": 4.6561828,
+                "p": 0.77775,
+                "maxZ_adjusted_p": 0.9998
+              },
+              "in_row": {
+                "observed": 13.0,
+                "null_mean": 12.479224,
+                "p": 0.4799,
+                "maxZ_adjusted_p": 0.9674
+              },
+              "word_start": {
+                "observed": 6.0,
+                "null_mean": 6.7275864,
+                "p": 0.79145,
+                "maxZ_adjusted_p": 0.9999
+              },
+              "word_end": {
+                "observed": 7.0,
+                "null_mean": 6.3886694,
+                "p": 0.45665,
+                "maxZ_adjusted_p": 0.97225
+              },
+              "same_first_glyph": {
+                "observed": 1.0,
+                "null_mean": 1.1319066,
+                "p": 0.7459,
+                "maxZ_adjusted_p": 0.9978
+              },
+              "same_last_glyph": {
+                "observed": 2.0,
+                "null_mean": 1.1839592,
+                "p": 0.3061,
+                "maxZ_adjusted_p": 0.90715
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 0.0,
+                "null_mean": 0.6455823,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "Jaccard_words": {
+                "observed": 0.0,
+                "null_mean": 0.0531223,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -112.0,
+                "null_mean": -100.759438,
+                "p": 0.56995,
+                "maxZ_adjusted_p": 0.99965
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -21.0,
+                "null_mean": -21.5974799,
+                "p": 0.4808,
+                "maxZ_adjusted_p": 0.98575
+              }
+            },
+            "rows": 27,
+            "usable_single_glyphs": 26,
+            "equal_mark_pairs": 11,
+            "permutations_including_observed": 20000
+          }
+        }
+      },
+      "f76r": {
+        "mark_order": [
+          "s",
+          "8",
+          "4",
+          "s",
+          "o",
+          "e",
+          "h",
+          "y",
+          "$"
+        ],
+        "repeats": {
+          "max_nonoverlap": 1,
+          "start_pairs_1based": [
+            [
+              1,
+              4
+            ]
+          ],
+          "sequences_including_observed": 50000,
+          "null_mean": 1.0,
+          "p_upper": 1.0,
+          "Bonferroni_3pages": 1
+        },
+        "rows": {
+          "paragraph": {
+            "maxZ_global_p": 0.11095,
+            "measures": {
+              "first_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.7813391,
+                "p": 0.57185,
+                "maxZ_adjusted_p": 0.9941
+              },
+              "last_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.3323666,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "first_word_final_glyph": {
+                "observed": 1.0,
+                "null_mean": 0.1089554,
+                "p": 0.109,
+                "maxZ_adjusted_p": 0.11095
+              },
+              "in_first_word": {
+                "observed": 2.0,
+                "null_mean": 2.0029001,
+                "p": 0.6632,
+                "maxZ_adjusted_p": 0.99685
+              },
+              "in_row": {
+                "observed": 7.0,
+                "null_mean": 6.5473774,
+                "p": 0.53265,
+                "maxZ_adjusted_p": 0.9844
+              },
+              "word_start": {
+                "observed": 4.0,
+                "null_mean": 3.6650833,
+                "p": 0.5688,
+                "maxZ_adjusted_p": 0.9914
+              },
+              "word_end": {
+                "observed": 3.0,
+                "null_mean": 2.3269663,
+                "p": 0.38975,
+                "maxZ_adjusted_p": 0.87475
+              },
+              "same_first_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.1101055,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_glyph": {
+                "observed": 0.0,
+                "null_mean": 0.3619181,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_first_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "same_last_word": {
+                "observed": 0.0,
+                "null_mean": 0.0,
+                "p": 1.0,
+                "maxZ_adjusted_p": 1.0
+              },
+              "any_word_overlap": {
+                "observed": 1.0,
+                "null_mean": 0.6953848,
+                "p": 0.6954,
+                "maxZ_adjusted_p": 0.9791
+              },
+              "Jaccard_words": {
+                "observed": 0.047619,
+                "null_mean": 0.0508252,
+                "p": 0.4425,
+                "maxZ_adjusted_p": 0.99685
+              },
+              "neg_abs_glyph_count_diff": {
+                "observed": -8.0,
+                "null_mean": -9.5212761,
+                "p": 0.66425,
+                "maxZ_adjusted_p": 0.9941
+              },
+              "neg_abs_word_count_diff": {
+                "observed": -1.0,
+                "null_mean": -2.0568028,
+                "p": 0.6375,
+                "maxZ_adjusted_p": 0.9844
+              }
+            },
+            "rows": 9,
+            "usable_single_glyphs": 9,
+            "equal_mark_pairs": 1,
+            "permutations_including_observed": 20000
+          }
+        }
+      }
+    }
+  },
+  "geometry": {
+    "f49v": {
+      "marks": 26,
+      "body_scope": 26,
+      "nominal_or_mutual_pairs": 26,
+      "within7_mutual": 25,
+      "mutual_extra_col": 5,
+      "source_crop": "https://collections.library.yale.edu/iiif/2/1006171/620,330,530,2400/full/0/default.jpg"
+    },
+    "f66r": {
+      "marks": 34,
+      "body_scope": 32,
+      "nominal_or_mutual_pairs": 27,
+      "within7_mutual": 27,
+      "mutual_extra_col": 15,
+      "source_crop": "https://collections.library.yale.edu/iiif/2/1006192/50,220,560,2500/full/0/default.jpg"
+    },
+    "f76r": {
+      "marks": 9,
+      "body_scope": 29,
+      "nominal_or_mutual_pairs": 9,
+      "within7_mutual": 9,
+      "mutual_extra_col": 0,
+      "source_crop": "https://collections.library.yale.edu/iiif/2/1006210/170,300,400,1620/full/0/default.jpg"
+    }
+  }
+}

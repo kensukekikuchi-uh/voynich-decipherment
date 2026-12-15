@@ -1,0 +1,433 @@
+{
+  "adjacent_order": {
+    "ZL3b-n": {
+      "observed_longest": 6,
+      "fixed_inventory": {
+        "one_pair": "47/492116625",
+        "pairs": 120,
+        "upper_bound": 1.1460697959553795e-05
+      },
+      "fixed_ordered_pairs": {
+        "all": 144,
+        "at_least_observed": 12,
+        "exact_tail": 0.08333333333333333,
+        "histogram": {
+          "3": 24,
+          "4": 60,
+          "5": 48,
+          "6": 12
+        }
+      }
+    },
+    "RF1b-er": {
+      "observed_longest": 6,
+      "fixed_inventory": {
+        "one_pair": "109/557732175",
+        "pairs": 120,
+        "upper_bound": 2.3452116600588805e-05
+      },
+      "fixed_ordered_pairs": {
+        "all": 48,
+        "at_least_observed": 24,
+        "exact_tail": 0.5,
+        "histogram": {
+          "5": 24,
+          "6": 24
+        }
+      }
+    },
+    "IT2a-n": {
+      "observed_longest": 2,
+      "fixed_inventory": {
+        "one_pair": "9/2990",
+        "pairs": 276,
+        "upper_bound": 0.8307692307692308
+      },
+      "fixed_ordered_pairs": {
+        "all": 432,
+        "at_least_observed": 432,
+        "exact_tail": 1.0,
+        "histogram": {
+          "2": 432
+        }
+      }
+    },
+    "GC2a-n": {
+      "observed_longest": 7,
+      "fixed_inventory": {
+        "one_pair": "58/2132505375",
+        "pairs": 91,
+        "upper_bound": 2.475023069988745e-06
+      },
+      "fixed_ordered_pairs": {
+        "all": 144,
+        "at_least_observed": 12,
+        "exact_tail": 0.08333333333333333,
+        "histogram": {
+          "4": 24,
+          "5": 60,
+          "6": 48,
+          "7": 12
+        }
+      }
+    }
+  },
+  "six_row_prediction": {
+    "ZL3b-n": {
+      "rows": [
+        {
+          "row1": 9,
+          "row2": 16,
+          "mark1": "p",
+          "mark2": "p",
+          "same_observed_mark": true,
+          "predicted_first": "o",
+          "actual_first": "t",
+          "predicted_last": "l",
+          "actual_last": "g"
+        },
+        {
+          "row1": 10,
+          "row2": 17,
+          "mark1": "o",
+          "mark2": "o",
+          "same_observed_mark": true,
+          "predicted_first": "q",
+          "actual_first": "sh",
+          "predicted_last": "r",
+          "actual_last": "y"
+        },
+        {
+          "row1": 11,
+          "row2": 18,
+          "mark1": "@192;",
+          "mark2": "@192;",
+          "same_observed_mark": true,
+          "predicted_first": "d",
+          "actual_first": "q",
+          "predicted_last": "y",
+          "actual_last": "y"
+        },
+        {
+          "row1": 12,
+          "row2": 19,
+          "mark1": "y",
+          "mark2": "y",
+          "same_observed_mark": true,
+          "predicted_first": "o",
+          "actual_first": "ch",
+          "predicted_last": "g",
+          "actual_last": "g"
+        },
+        {
+          "row1": 13,
+          "row2": 20,
+          "mark1": "e",
+          "mark2": "e",
+          "same_observed_mark": true,
+          "predicted_first": "q",
+          "actual_first": "o",
+          "predicted_last": "n",
+          "actual_last": "y"
+        },
+        {
+          "row1": 14,
+          "row2": 21,
+          "mark1": "@140;",
+          "mark2": "@140;",
+          "same_observed_mark": true,
+          "predicted_first": "f",
+          "actual_first": "q",
+          "predicted_last": "y",
+          "actual_last": "n"
+        }
+      ],
+      "known_pairs": 6,
+      "same_first": 0,
+      "same_last": 2
+    },
+    "RF1b-er": {
+      "rows": [
+        {
+          "row1": 9,
+          "row2": 16,
+          "mark1": "p",
+          "mark2": "p",
+          "same_observed_mark": true,
+          "predicted_first": "o",
+          "actual_first": "t",
+          "predicted_last": "l",
+          "actual_last": "g"
+        },
+        {
+          "row1": 10,
+          "row2": 17,
+          "mark1": "o",
+          "mark2": "o",
+          "same_observed_mark": true,
+          "predicted_first": "q",
+          "actual_first": "sh",
+          "predicted_last": "r",
+          "actual_last": "y"
+        },
+        {
+          "row1": 11,
+          "row2": 18,
+          "mark1": "r",
+          "mark2": "r",
+          "same_observed_mark": true,
+          "predicted_first": "d",
+          "actual_first": "q",
+          "predicted_last": "y",
+          "actual_last": "y"
+        },
+        {
+          "row1": 12,
+          "row2": 19,
+          "mark1": "y",
+          "mark2": "y",
+          "same_observed_mark": true,
+          "predicted_first": "o",
+          "actual_first": "ch",
+          "predicted_last": "m",
+          "actual_last": "d"
+        },
+        {
+          "row1": 13,
+          "row2": 20,
+          "mark1": "e",
+          "mark2": "e",
+          "same_observed_mark": true,
+          "predicted_first": "q",
+          "actual_first": "o",
+          "predicted_last": "n",
+          "actual_last": "y"
+        },
+        {
+          "row1": 14,
+          "row2": 21,
+          "mark1": "?",
+          "mark2": "?",
+          "same_observed_mark": false,
+          "predicted_first": "f",
+          "actual_first": "q",
+          "predicted_last": "y",
+          "actual_last": "n"
+        }
+      ],
+      "known_pairs": 5,
+      "same_first": 0,
+      "same_last": 1
+    },
+    "IT2a-n": {
+      "rows": [
+        {
+          "row1": 9,
+          "row2": 16,
+          "mark1": "p",
+          "mark2": "p",
+          "same_observed_mark": true,
+          "predicted_first": "o",
+          "actual_first": "t",
+          "predicted_last": "l",
+          "actual_last": "g"
+        },
+        {
+          "row1": 10,
+          "row2": 17,
+          "mark1": "o",
+          "mark2": "o",
+          "same_observed_mark": true,
+          "predicted_first": "q",
+          "actual_first": "sh",
+          "predicted_last": "r",
+          "actual_last": "y"
+        },
+        {
+          "row1": 11,
+          "row2": 18,
+          "mark1": "?",
+          "mark2": "?",
+          "same_observed_mark": false,
+          "predicted_first": "d",
+          "actual_first": "q",
+          "predicted_last": "y",
+          "actual_last": "y"
+        },
+        {
+          "row1": 12,
+          "row2": 19,
+          "mark1": "y",
+          "mark2": "y",
+          "same_observed_mark": true,
+          "predicted_first": "o",
+          "actual_first": "ch",
+          "predicted_last": "m",
+          "actual_last": "g"
+        },
+        {
+          "row1": 13,
+          "row2": 20,
+          "mark1": "e",
+          "mark2": "e",
+          "same_observed_mark": true,
+          "predicted_first": "q",
+          "actual_first": "o",
+          "predicted_last": "n",
+          "actual_last": "y"
+        },
+        {
+          "row1": 14,
+          "row2": 21,
+          "mark1": "?",
+          "mark2": "?",
+          "same_observed_mark": false,
+          "predicted_first": "f",
+          "actual_first": "q",
+          "predicted_last": "y",
+          "actual_last": "n"
+        }
+      ],
+      "known_pairs": 4,
+      "same_first": 0,
+      "same_last": 0
+    },
+    "GC2a-n": {
+      "rows": [
+        {
+          "row1": 9,
+          "row2": 16,
+          "mark1": "g",
+          "mark2": "g",
+          "same_observed_mark": true,
+          "predicted_first": "o",
+          "actual_first": "k",
+          "predicted_last": "e",
+          "actual_last": "*"
+        },
+        {
+          "row1": 10,
+          "row2": 17,
+          "mark1": "o",
+          "mark2": "o",
+          "same_observed_mark": true,
+          "predicted_first": "@186;",
+          "actual_first": "2",
+          "predicted_last": "y",
+          "actual_last": "9"
+        },
+        {
+          "row1": 11,
+          "row2": 18,
+          "mark1": "@164;",
+          "mark2": "@164;",
+          "same_observed_mark": true,
+          "predicted_first": "8",
+          "actual_first": "4",
+          "predicted_last": "9",
+          "actual_last": "9"
+        },
+        {
+          "row1": 12,
+          "row2": 19,
+          "mark1": "9",
+          "mark2": "9",
+          "same_observed_mark": true,
+          "predicted_first": "o",
+          "actual_first": "1",
+          "predicted_last": "p",
+          "actual_last": "7"
+        },
+        {
+          "row1": 13,
+          "row2": 20,
+          "mark1": "c",
+          "mark2": "c",
+          "same_observed_mark": true,
+          "predicted_first": "4",
+          "actual_first": "o",
+          "predicted_last": "m",
+          "actual_last": "9"
+        },
+        {
+          "row1": 14,
+          "row2": 21,
+          "mark1": "@166;",
+          "mark2": "@166;",
+          "same_observed_mark": true,
+          "predicted_first": "f",
+          "actual_first": "4",
+          "predicted_last": "9",
+          "actual_last": "n"
+        }
+      ],
+      "known_pairs": 6,
+      "same_first": 0,
+      "same_last": 1
+    }
+  },
+  "exclude_first_unaligned": 0.80215,
+  "power_f49v": {
+    "experiments_per_level": 250,
+    "permutations_per_experiment_including_obs": 1000,
+    "alpha": 0.05,
+    "data": {
+      "0": {
+        "n_forced": 0,
+        "mean_true_initial_matches_including_chance": 6.916,
+        "identity_detected": 10,
+        "masked_bijection_detected": 6,
+        "identity_rate": 0.04,
+        "masked_rate": 0.024
+      },
+      "4": {
+        "n_forced": 4,
+        "mean_true_initial_matches_including_chance": 9.696,
+        "identity_detected": 21,
+        "masked_bijection_detected": 12,
+        "identity_rate": 0.084,
+        "masked_rate": 0.048
+      },
+      "8": {
+        "n_forced": 8,
+        "mean_true_initial_matches_including_chance": 12.66,
+        "identity_detected": 101,
+        "masked_bijection_detected": 58,
+        "identity_rate": 0.404,
+        "masked_rate": 0.232
+      },
+      "12": {
+        "n_forced": 12,
+        "mean_true_initial_matches_including_chance": 15.572,
+        "identity_detected": 231,
+        "masked_bijection_detected": 158,
+        "identity_rate": 0.924,
+        "masked_rate": 0.632
+      },
+      "16": {
+        "n_forced": 16,
+        "mean_true_initial_matches_including_chance": 18.564,
+        "identity_detected": 250,
+        "masked_bijection_detected": 238,
+        "identity_rate": 1.0,
+        "masked_rate": 0.952
+      },
+      "20": {
+        "n_forced": 20,
+        "mean_true_initial_matches_including_chance": 21.524,
+        "identity_detected": 250,
+        "masked_bijection_detected": 250,
+        "identity_rate": 1.0,
+        "masked_rate": 1.0
+      },
+      "26": {
+        "n_forced": 26,
+        "mean_true_initial_matches_including_chance": 26.0,
+        "identity_detected": 250,
+        "masked_bijection_detected": 250,
+        "identity_rate": 1.0,
+        "masked_rate": 1.0
+      }
+    }
+  }
+}
