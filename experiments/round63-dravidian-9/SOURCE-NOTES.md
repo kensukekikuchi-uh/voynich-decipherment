@@ -1,0 +1,16 @@
+# 出典、位置、資料不足
+
+## 検査対象
+
+- [PrimitiveContext/voynich](https://github.com/PrimitiveContext/voynich)。検索サービスに残る公開 GitHub README の索引からのみ、数値・著者の意味付け・案の留保を確認。明示された短い文は “76.5% of clause-final words end in suffix -9”。同じ索引の検証説明は `translate_voynich.py`、`METHODS.md`、`voynich_clause_structure.txt`、`voynich_syllabary.txt` を挙げるが、索引からその中身や固定改版を取得できない。索引の言語同定は preliminary とも書いている。索引には v101 的な字形列（`-9`、`4o-`）と EVA という呼称の双方がある。「9」は歴史的音価や数字ではなく、まず v101 の字形符号として実験した。
+- 2026-12-15 UTC の初回は REST と raw main README が404、公開 Web で本文へ直接アクセスできず。限定再試行の実測は `access-recheck.tsv`。HTTP `000` は接続タイムアウトであって404の追認ではない。Wayback CDX と Software Heritage の公開照会も取得エラーのため、「保存がない」「非公開化された」等とは断定できない。版・分母・独立した区切り、23音節の実対応、翻訳は原典不足で未検証。ポスターが `9` を境界定義に使ったかも確認不能。
+- 写本本体: [Yale Beinecke MS 408](https://collections.library.yale.edu/catalog/2002046)。4転写の配布元とハッシュは `sources.json`。[転写と v101 の説明](https://www.voynich.nu/transcr.html#v101)・[IVTFF 仕様 §§6.6, 6.7 付近](https://voynich.nu/software/ivtt/IVTFF_format.pdf#page=25) 参照。複数版の同じ位置での字形対応は `results.json` の `glyph_bridges`。3版の段落印と、RFが独自には段落印を持たないことを同ファイルに記録した。ZLと同位置で段落印が違う件数はGC44、IT54（RFでの662は独自注記が欠ける数で、反対意見662件という意味ではない）。転写の形状の一致と、音・意味の一致は別。
+
+## テルグ語の歴史資料（言語・境界の対照だけ）
+
+1. **Nāyanapalle: 13世紀頃。** V. Venkatasubba Ayyar, *Epigraphia Indica* XXVII No.35、[刊本p.193](https://jainqq.org/explore/032581/266)、[転写本文p.197の15–21行](https://jainqq.org/explore/032581/270)。公開された刊本の写真を確認（Jain page 266 JPEG SHA-256 `84640f1c6a49e3a2b5279c64f0d5432437aede75192ce3b6bf2eade6a73f179a`、page 270 JPEG `5e7cf99022fde3cb024de39c1aae7cf5cb50d07412199a5a2a3e6e7e53209817`）。碑文は無年記・欠損ありで、13世紀は校訂者の書体による判断。校訂者は15–16行の `gānki-goni vachchi`、18–19行の `maṭhamu kaṭṭiṃchchi` を先行する連鎖として挙げる。刊本19行は18行の `ka-` の残りから始まる。ここで `maṭhamu` は名詞（僧院）、21行の `sēyumu` は命令か、先行する連鎖と揃う `sēyiṃchi` に直すべきか判断できないと同編者が明記。共通する表面の `-mu` から、両語の文法機能を同一とは扱えない。
+2. **Mōṭupalli: 1244–45年。** E. Hultzsch, *Epigraphia Indica* XII No.22、[刊本 pp.188–189](https://jainqq.org/explore/032566/229)、[刊本p.196（157–173行）](https://jainqq.org/explore/032566/237)、[刊本p.197の校訂者訳](https://jainqq.org/explore/032566/238)。p.196 の刊本画像を確認（Jain page 237 JPEG SHA-256 `797a2b20fb0f804f2dc3fd01d075a6a6e884f6fa1e9b28d109217dda840c4464`）。元の碑文の文字はテルグ文字だが、152–166行の関税列がテルグ語で、前後はサンスクリット。刊本162→163行の `मिरिया- / ल` のように品目名の途中で行が割れ、列挙には品目＋数量がある。p.197 訳はこの項を胡椒としている。物理行末や列挙境界を有限動詞の位置とは見なせない実例。
+3. **Tottaramūḍi: 1411–12年の補足（原紙面への再アクセスは未達）。** J. Ramayya, *Epigraphia Indica* IV No.46。校訂者の[刊本p.319](https://jainqq.org/explore/032558/376) 異言語区分と [p.320](https://jainqq.org/explore/032558/377) 年代解説によると、サンスクリット詩の中の51–57行と末行がテルグ語散文。本文は[p.324](https://jainqq.org/explore/032558/381)–[325](https://jainqq.org/explore/032558/382)に位置する。ウェブの本文OCRと校訂者の散文区間の説明を確認したが、p.324–325の刊本画像の2回の取得試行はタイムアウト。候補字面はここでは音韻・形態の確定例として数えない。この日付の資料があることだけと、写本との対応があることを区別。
+4. **計画で挙げた近い候補の除外。** [*Tirupati Devasthanam Inscriptions* II のPDF 161頁、印刷p.110](https://ignca.gov.in/Asi_data/10123.pdf#page=161)、完全なPDF SHA-256 `1846cd7d7e14617af6b18823c368dd6c19497472321312220a203eea049c4a64`。検索索引はテルグ語のように注記したが、PDF 161頁を1700pxに描画すると、7–9行の上段はタミル文字（例えばタミル語の `இப்படிக்கு` が見える）で、脚注の西暦1475年は同じページの翻訳の史料年代。テルグ語用例から外す。索引による文字種の推定を言語同定に流用しない。
+
+これらの史料は書記上の改行・同じ終端の形の扱いを対照する材料で、ジャンルの揃った定量的な対訳コーパスではない。歴史テルグ語の特定の語形に手稿の符号を結び付ける鍵、同時代人同士の伝播経路、実語句を読める独立した仮説はこの検査で得られていない。
