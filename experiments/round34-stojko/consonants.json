@@ -1,0 +1,168 @@
+{
+  "lines": [
+    {
+      "row": 1,
+      "counts": [
+        41,
+        41
+      ],
+      "three_anchor_match": true,
+      "all_match": true,
+      "uppercase_consonants_match": true,
+      "distance": 0,
+      "edits_one_alignment": [],
+      "lowercase_consonants": [],
+      "uppercase_vowels": []
+    },
+    {
+      "row": 2,
+      "counts": [
+        38,
+        39
+      ],
+      "three_anchor_match": true,
+      "all_match": false,
+      "uppercase_consonants_match": true,
+      "distance": 1,
+      "edits_one_alignment": [
+        {
+          "op": "insert",
+          "I0": 27,
+          "II0": 27,
+          "old": "",
+          "new": "С"
+        }
+      ],
+      "lowercase_consonants": [
+        "с"
+      ],
+      "uppercase_vowels": [
+        "О"
+      ],
+      "same_offsets_1based_16_19": [
+        "КБЗЙ",
+        "КБЗЙ"
+      ]
+    },
+    {
+      "row": 3,
+      "counts": [
+        40,
+        40
+      ],
+      "three_anchor_match": true,
+      "all_match": false,
+      "uppercase_consonants_match": false,
+      "distance": 2,
+      "edits_one_alignment": [
+        {
+          "op": "delete",
+          "I0": 16,
+          "II0": 16,
+          "old": "Б",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "I0": 18,
+          "II0": 17,
+          "old": "",
+          "new": "Ж"
+        }
+      ],
+      "lowercase_consonants": [],
+      "uppercase_vowels": [],
+      "same_offsets_1based_16_19": [
+        "КБЗЙ",
+        "КЗЖЙ"
+      ]
+    },
+    {
+      "row": 4,
+      "counts": [
+        42,
+        42
+      ],
+      "three_anchor_match": true,
+      "all_match": true,
+      "uppercase_consonants_match": true,
+      "distance": 0,
+      "edits_one_alignment": [],
+      "lowercase_consonants": [],
+      "uppercase_vowels": []
+    },
+    {
+      "row": 5,
+      "counts": [
+        40,
+        40
+      ],
+      "three_anchor_match": true,
+      "all_match": true,
+      "uppercase_consonants_match": true,
+      "distance": 0,
+      "edits_one_alignment": [],
+      "lowercase_consonants": [],
+      "uppercase_vowels": [
+        "О"
+      ]
+    },
+    {
+      "row": 6,
+      "counts": [
+        16,
+        16
+      ],
+      "three_anchor_match": true,
+      "all_match": true,
+      "uppercase_consonants_match": true,
+      "distance": 0,
+      "edits_one_alignment": [],
+      "lowercase_consonants": [],
+      "uppercase_vowels": []
+    }
+  ],
+  "global_distance": 3,
+  "chart_group_projection": {
+    "alphabet": "ВЛКХ",
+    "I": 75,
+    "II": 75
+  },
+  "components": {
+    "casefold_letters_discarded": [
+      "І",
+      "А",
+      "Е",
+      "И",
+      "О",
+      "У",
+      "Ь"
+    ]
+  },
+  "p0_counts": {
+    "ZL3b-n.txt": {
+      "total": 14,
+      "p0": 13,
+      "pc": 1,
+      "excluded_pc_projection": [
+        ""
+      ]
+    },
+    "structure/IT2a-n.txt": {
+      "total": 14,
+      "p0": 13,
+      "pc": 1,
+      "excluded_pc_projection": [
+        ""
+      ]
+    },
+    "calendar/RF1b-er.txt": {
+      "total": 14,
+      "p0": 13,
+      "pc": 1,
+      "excluded_pc_projection": [
+        ""
+      ]
+    }
+  }
+}
