@@ -1,0 +1,40 @@
+{
+  "internal": {
+    "A": {
+      "covered": 11,
+      "eligible": 648,
+      "errors": 1,
+      "ones": 243,
+      "true_positive": 0
+    },
+    "B": {
+      "covered": 7,
+      "eligible": 285,
+      "errors": 0,
+      "ones": 100,
+      "true_positive": 0
+    }
+  },
+  "oracle_all": {
+    "all_cells": 148,
+    "irreducible_error_if_every_slot_decoded": 2498,
+    "max_markers": 24,
+    "mixed_cells": 86
+  },
+  "primary": {
+    "M": {
+      "covered": 24,
+      "eligible": 2202,
+      "errors": 4,
+      "ones": 1195,
+      "true_positive": 0
+    },
+    "T": {
+      "covered": 25,
+      "eligible": 3410,
+      "errors": 7,
+      "ones": 1564,
+      "true_positive": 0
+    }
+  }
+}

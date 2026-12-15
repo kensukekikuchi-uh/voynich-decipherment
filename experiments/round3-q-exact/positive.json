@@ -1,0 +1,1403 @@
+{
+  "ReF": {
+    "model": {
+      "internal": {
+        "cells": {
+          "ha": {
+            "n": 33,
+            "ones": 33,
+            "pred": 1
+          },
+          "na": {
+            "n": 43,
+            "ones": 43,
+            "pred": 1
+          },
+          "ni": {
+            "n": 49,
+            "ones": 0,
+            "pred": 0
+          },
+          "ny": {
+            "n": 61,
+            "ones": 0,
+            "pred": 0
+          },
+          "ra": {
+            "n": 35,
+            "ones": 35,
+            "pred": 1
+          },
+          "sa": {
+            "n": 51,
+            "ones": 51,
+            "pred": 1
+          },
+          "ta": {
+            "n": 34,
+            "ones": 34,
+            "pred": 1
+          },
+          "tu": {
+            "n": 39,
+            "ones": 0,
+            "pred": 0
+          },
+          "ty": {
+            "n": 33,
+            "ones": 0,
+            "pred": 0
+          },
+          "uy": {
+            "n": 31,
+            "ones": 0,
+            "pred": 0
+          }
+        },
+        "ncontexts": 98,
+        "ntrain": 1059,
+        "sheets": [
+          "A/1",
+          "A/2",
+          "A/3",
+          "A/4",
+          "B/1",
+          "B/3",
+          "C/2",
+          "C/4",
+          "D/1",
+          "D/2",
+          "D/3",
+          "D/4",
+          "E/1",
+          "E/2",
+          "E/4",
+          "F/1",
+          "F/4",
+          "G/1",
+          "G/2",
+          "H/1",
+          "H/2",
+          "I/1",
+          "J/1",
+          "N/1",
+          "O/1",
+          "S/1",
+          "S/2"
+        ]
+      },
+      "primary": {
+        "cells": {
+          "da": {
+            "n": 35,
+            "ones": 35,
+            "pred": 1
+          },
+          "ha": {
+            "n": 52,
+            "ones": 52,
+            "pred": 1
+          },
+          "ma": {
+            "n": 35,
+            "ones": 35,
+            "pred": 1
+          },
+          "na": {
+            "n": 61,
+            "ones": 61,
+            "pred": 1
+          },
+          "ni": {
+            "n": 73,
+            "ones": 0,
+            "pred": 0
+          },
+          "ny": {
+            "n": 84,
+            "ones": 0,
+            "pred": 0
+          },
+          "ra": {
+            "n": 58,
+            "ones": 58,
+            "pred": 1
+          },
+          "ri": {
+            "n": 34,
+            "ones": 0,
+            "pred": 0
+          },
+          "sa": {
+            "n": 83,
+            "ones": 83,
+            "pred": 1
+          },
+          "si": {
+            "n": 41,
+            "ones": 0,
+            "pred": 0
+          },
+          "sy": {
+            "n": 40,
+            "ones": 0,
+            "pred": 0
+          },
+          "ta": {
+            "n": 55,
+            "ones": 55,
+            "pred": 1
+          },
+          "tu": {
+            "n": 46,
+            "ones": 0,
+            "pred": 0
+          },
+          "ty": {
+            "n": 50,
+            "ones": 0,
+            "pred": 0
+          },
+          "uy": {
+            "n": 41,
+            "ones": 0,
+            "pred": 0
+          },
+          "~a": {
+            "n": 34,
+            "ones": 34,
+            "pred": 1
+          }
+        },
+        "ncontexts": 111,
+        "ntrain": 1524,
+        "sheets": [
+          "A/1",
+          "A/2",
+          "A/3",
+          "A/4",
+          "B/1",
+          "B/2",
+          "B/3",
+          "B/4",
+          "C/1",
+          "C/2",
+          "C/3",
+          "C/4",
+          "D/1",
+          "D/2",
+          "D/3",
+          "D/4",
+          "E/1",
+          "E/2",
+          "E/3",
+          "E/4",
+          "F/1",
+          "F/2",
+          "F/3",
+          "F/4",
+          "G/1",
+          "G/2",
+          "G/3",
+          "G/4",
+          "H/1",
+          "H/2",
+          "I/1",
+          "J/1",
+          "N/1",
+          "O/1",
+          "O/2",
+          "Q/1",
+          "Q/2",
+          "S/1",
+          "S/2"
+        ]
+      }
+    },
+    "results": {
+      "internal": {
+        "combined": {
+          "abstain_0": 193,
+          "abstain_1": 78,
+          "covered": 194,
+          "covered_by_cell": {
+            "ha": 19,
+            "na": 18,
+            "ni": 24,
+            "ny": 23,
+            "ra": 23,
+            "sa": 32,
+            "ta": 21,
+            "tu": 7,
+            "ty": 17,
+            "uy": 10
+          },
+          "eligible": 465,
+          "error_positions": [],
+          "error_share": 0.0,
+          "errors": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "net_shortening": 113,
+          "ones": 191,
+          "oracle": {
+            "all_cells": 86,
+            "irreducible_error_if_every_slot_decoded": 0,
+            "max_markers": 191,
+            "max_share": 1.0,
+            "mixed_cells": 0,
+            "n": 465,
+            "ones": 191,
+            "ones_only": {
+              "aa": 1,
+              "ba": 4,
+              "ca": 4,
+              "da": 9,
+              "ea": 4,
+              "fa": 1,
+              "ga": 7,
+              "ha": 19,
+              "la": 5,
+              "ma": 11,
+              "na": 18,
+              "oa": 14,
+              "ra": 23,
+              "sa": 32,
+              "ta": 21,
+              "ua": 2,
+              "yi": 2,
+              "yu": 1,
+              "yy": 1,
+              "yz": 1,
+              "~a": 11
+            }
+          },
+          "remaining_markers": 78,
+          "removed_q_share": 0.591623,
+          "share_covered": 0.4172043,
+          "true_negative": 81,
+          "true_positive": 113
+        },
+        "parts": {
+          "A": {
+            "abstain_0": 140,
+            "abstain_1": 56,
+            "covered": 151,
+            "covered_by_cell": {
+              "ha": 17,
+              "na": 15,
+              "ni": 20,
+              "ny": 20,
+              "ra": 17,
+              "sa": 20,
+              "ta": 17,
+              "tu": 5,
+              "ty": 13,
+              "uy": 7
+            },
+            "eligible": 347,
+            "error_positions": [],
+            "error_share": 0.0,
+            "errors": 0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "net_shortening": 86,
+            "ones": 142,
+            "oracle": {
+              "all_cells": 80,
+              "irreducible_error_if_every_slot_decoded": 0,
+              "max_markers": 142,
+              "max_share": 1.0,
+              "mixed_cells": 0,
+              "n": 347,
+              "ones": 142,
+              "ones_only": {
+                "aa": 1,
+                "ba": 4,
+                "ca": 2,
+                "da": 6,
+                "ea": 3,
+                "fa": 1,
+                "ga": 2,
+                "ha": 17,
+                "la": 4,
+                "ma": 10,
+                "na": 15,
+                "oa": 10,
+                "ra": 17,
+                "sa": 20,
+                "ta": 17,
+                "ua": 2,
+                "yu": 1,
+                "yy": 1,
+                "~a": 9
+              }
+            },
+            "remaining_markers": 56,
+            "removed_q_share": 0.6056338,
+            "share_covered": 0.4351585,
+            "true_negative": 65,
+            "true_positive": 86
+          },
+          "B": {
+            "abstain_0": 53,
+            "abstain_1": 22,
+            "covered": 43,
+            "covered_by_cell": {
+              "ha": 2,
+              "na": 3,
+              "ni": 4,
+              "ny": 3,
+              "ra": 6,
+              "sa": 12,
+              "ta": 4,
+              "tu": 2,
+              "ty": 4,
+              "uy": 3
+            },
+            "eligible": 118,
+            "error_positions": [],
+            "error_share": 0.0,
+            "errors": 0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "net_shortening": 27,
+            "ones": 49,
+            "oracle": {
+              "all_cells": 49,
+              "irreducible_error_if_every_slot_decoded": 0,
+              "max_markers": 49,
+              "max_share": 1.0,
+              "mixed_cells": 0,
+              "n": 118,
+              "ones": 49,
+              "ones_only": {
+                "ca": 2,
+                "da": 3,
+                "ea": 1,
+                "ga": 5,
+                "ha": 2,
+                "la": 1,
+                "ma": 1,
+                "na": 3,
+                "oa": 4,
+                "ra": 6,
+                "sa": 12,
+                "ta": 4,
+                "yi": 2,
+                "yz": 1,
+                "~a": 2
+              }
+            },
+            "remaining_markers": 22,
+            "removed_q_share": 0.5510204,
+            "share_covered": 0.3644068,
+            "true_negative": 16,
+            "true_positive": 27
+          }
+        },
+        "roundtrip_lines": 669,
+        "tested_sheets": [
+          "B/2",
+          "B/4",
+          "C/1",
+          "C/3",
+          "E/3",
+          "F/2",
+          "F/3",
+          "G/3",
+          "G/4",
+          "O/2",
+          "Q/1",
+          "Q/2"
+        ]
+      },
+      "oracle_all": {
+        "all_cells": 164,
+        "irreducible_error_if_every_slot_decoded": 0,
+        "max_markers": 1200,
+        "max_share": 1.0,
+        "mixed_cells": 0,
+        "n": 3668,
+        "ones": 1200,
+        "ones_only": {
+          "aa": 9,
+          "ba": 15,
+          "ca": 17,
+          "da": 40,
+          "ea": 16,
+          "fa": 24,
+          "ga": 26,
+          "ha": 98,
+          "ia": 1,
+          "la": 41,
+          "ma": 60,
+          "na": 150,
+          "oa": 78,
+          "pa": 4,
+          "ra": 112,
+          "sa": 132,
+          "ta": 150,
+          "ua": 19,
+          "xa": 1,
+          "yd": 6,
+          "ye": 44,
+          "yi": 23,
+          "yr": 3,
+          "ys": 2,
+          "yu": 16,
+          "yy": 35,
+          "yz": 3,
+          "za": 20,
+          "~a": 55
+        }
+      },
+      "primary": {
+        "combined": {
+          "abstain_0": 1069,
+          "abstain_1": 236,
+          "covered": 839,
+          "covered_by_cell": {
+            "da": 5,
+            "ha": 46,
+            "ma": 25,
+            "na": 89,
+            "ni": 28,
+            "ny": 186,
+            "ra": 54,
+            "ri": 19,
+            "sa": 49,
+            "si": 16,
+            "sy": 47,
+            "ta": 95,
+            "tu": 7,
+            "ty": 132,
+            "uy": 20,
+            "~a": 21
+          },
+          "eligible": 2144,
+          "error_positions": [],
+          "error_share": 0.0,
+          "errors": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "net_shortening": 384,
+          "ones": 620,
+          "oracle": {
+            "all_cells": 133,
+            "irreducible_error_if_every_slot_decoded": 0,
+            "max_markers": 620,
+            "max_share": 1.0,
+            "mixed_cells": 0,
+            "n": 2144,
+            "ones": 620,
+            "ones_only": {
+              "aa": 7,
+              "ba": 7,
+              "ca": 8,
+              "da": 5,
+              "ea": 6,
+              "fa": 8,
+              "ga": 4,
+              "ha": 46,
+              "ia": 1,
+              "la": 21,
+              "ma": 25,
+              "na": 89,
+              "oa": 50,
+              "pa": 4,
+              "ra": 54,
+              "sa": 49,
+              "ta": 95,
+              "ua": 9,
+              "xa": 1,
+              "yd": 6,
+              "ye": 44,
+              "yi": 6,
+              "yr": 3,
+              "ys": 2,
+              "yu": 12,
+              "yy": 28,
+              "za": 9,
+              "~a": 21
+            }
+          },
+          "remaining_markers": 236,
+          "removed_q_share": 0.6193548,
+          "share_covered": 0.3913246,
+          "true_negative": 455,
+          "true_positive": 384
+        },
+        "parts": {
+          "M": {
+            "abstain_0": 283,
+            "abstain_1": 70,
+            "covered": 352,
+            "covered_by_cell": {
+              "da": 1,
+              "ha": 21,
+              "ma": 19,
+              "na": 52,
+              "ni": 26,
+              "ny": 40,
+              "ra": 35,
+              "ri": 18,
+              "sa": 21,
+              "si": 13,
+              "sy": 17,
+              "ta": 33,
+              "tu": 6,
+              "ty": 31,
+              "uy": 19
+            },
+            "eligible": 705,
+            "error_positions": [],
+            "error_share": 0.0,
+            "errors": 0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "net_shortening": 182,
+            "ones": 252,
+            "oracle": {
+              "all_cells": 86,
+              "irreducible_error_if_every_slot_decoded": 0,
+              "max_markers": 252,
+              "max_share": 1.0,
+              "mixed_cells": 0,
+              "n": 705,
+              "ones": 252,
+              "ones_only": {
+                "ba": 5,
+                "ca": 7,
+                "da": 1,
+                "fa": 4,
+                "ga": 3,
+                "ha": 21,
+                "ia": 1,
+                "la": 6,
+                "ma": 19,
+                "na": 52,
+                "oa": 10,
+                "pa": 1,
+                "ra": 35,
+                "sa": 21,
+                "ta": 33,
+                "ua": 7,
+                "yd": 5,
+                "ye": 1,
+                "yi": 4,
+                "yu": 8,
+                "yy": 7,
+                "za": 1
+              }
+            },
+            "remaining_markers": 70,
+            "removed_q_share": 0.7222222,
+            "share_covered": 0.4992908,
+            "true_negative": 170,
+            "true_positive": 182
+          },
+          "T": {
+            "abstain_0": 786,
+            "abstain_1": 166,
+            "covered": 487,
+            "covered_by_cell": {
+              "da": 4,
+              "ha": 25,
+              "ma": 6,
+              "na": 37,
+              "ni": 2,
+              "ny": 146,
+              "ra": 19,
+              "ri": 1,
+              "sa": 28,
+              "si": 3,
+              "sy": 30,
+              "ta": 62,
+              "tu": 1,
+              "ty": 101,
+              "uy": 1,
+              "~a": 21
+            },
+            "eligible": 1439,
+            "error_positions": [],
+            "error_share": 0.0,
+            "errors": 0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "net_shortening": 202,
+            "ones": 368,
+            "oracle": {
+              "all_cells": 116,
+              "irreducible_error_if_every_slot_decoded": 0,
+              "max_markers": 368,
+              "max_share": 1.0,
+              "mixed_cells": 0,
+              "n": 1439,
+              "ones": 368,
+              "ones_only": {
+                "aa": 7,
+                "ba": 2,
+                "ca": 1,
+                "da": 4,
+                "ea": 6,
+                "fa": 4,
+                "ga": 1,
+                "ha": 25,
+                "la": 15,
+                "ma": 6,
+                "na": 37,
+                "oa": 40,
+                "pa": 3,
+                "ra": 19,
+                "sa": 28,
+                "ta": 62,
+                "ua": 2,
+                "xa": 1,
+                "yd": 1,
+                "ye": 43,
+                "yi": 2,
+                "yr": 3,
+                "ys": 2,
+                "yu": 4,
+                "yy": 21,
+                "za": 8,
+                "~a": 21
+              }
+            },
+            "remaining_markers": 166,
+            "removed_q_share": 0.548913,
+            "share_covered": 0.3384295,
+            "true_negative": 285,
+            "true_positive": 202
+          }
+        },
+        "roundtrip_lines": 1801,
+        "tested_sheets": [
+          "M/1",
+          "M/2",
+          "M/3",
+          "M/4",
+          "M/5",
+          "T/1",
+          "T/2",
+          "T/3",
+          "T/4",
+          "T/5",
+          "T/6"
+        ]
+      }
+    }
+  },
+  "ZL_mask": {
+    "model": {
+      "internal": {
+        "cells": {
+          "lk": {
+            "n": 148,
+            "ones": 0,
+            "pred": 0
+          },
+          "ll": {
+            "n": 40,
+            "ones": 0,
+            "pred": 0
+          },
+          "lt": {
+            "n": 66,
+            "ones": 0,
+            "pred": 0
+          },
+          "nk": {
+            "n": 139,
+            "ones": 0,
+            "pred": 0
+          },
+          "nl": {
+            "n": 59,
+            "ones": 0,
+            "pred": 0
+          },
+          "nt": {
+            "n": 93,
+            "ones": 0,
+            "pred": 0
+          },
+          "rk": {
+            "n": 111,
+            "ones": 0,
+            "pred": 0
+          },
+          "rl": {
+            "n": 74,
+            "ones": 0,
+            "pred": 0
+          },
+          "rr": {
+            "n": 53,
+            "ones": 0,
+            "pred": 0
+          },
+          "rt": {
+            "n": 82,
+            "ones": 0,
+            "pred": 0
+          },
+          "yk": {
+            "n": 474,
+            "ones": 474,
+            "pred": 1
+          },
+          "yl": {
+            "n": 61,
+            "ones": 61,
+            "pred": 1
+          },
+          "yp": {
+            "n": 55,
+            "ones": 55,
+            "pred": 1
+          },
+          "yt": {
+            "n": 242,
+            "ones": 242,
+            "pred": 1
+          }
+        },
+        "ncontexts": 115,
+        "ntrain": 2271,
+        "sheets": [
+          "A/1",
+          "A/2",
+          "A/3",
+          "A/4",
+          "B/1",
+          "B/3",
+          "C/2",
+          "C/4",
+          "D/1",
+          "D/2",
+          "D/3",
+          "D/4",
+          "E/1",
+          "E/2",
+          "E/4",
+          "F/1",
+          "F/4",
+          "G/1",
+          "G/2",
+          "H/1",
+          "H/2",
+          "I/1",
+          "J/1",
+          "N/1",
+          "O/1",
+          "S/1",
+          "S/2"
+        ]
+      },
+      "primary": {
+        "cells": {
+          "lk": {
+            "n": 203,
+            "ones": 0,
+            "pred": 0
+          },
+          "ll": {
+            "n": 60,
+            "ones": 0,
+            "pred": 0
+          },
+          "lr": {
+            "n": 30,
+            "ones": 0,
+            "pred": 0
+          },
+          "lt": {
+            "n": 96,
+            "ones": 0,
+            "pred": 0
+          },
+          "nk": {
+            "n": 189,
+            "ones": 0,
+            "pred": 0
+          },
+          "nl": {
+            "n": 77,
+            "ones": 0,
+            "pred": 0
+          },
+          "nr": {
+            "n": 33,
+            "ones": 0,
+            "pred": 0
+          },
+          "nt": {
+            "n": 137,
+            "ones": 0,
+            "pred": 0
+          },
+          "rd": {
+            "n": 31,
+            "ones": 0,
+            "pred": 0
+          },
+          "rk": {
+            "n": 167,
+            "ones": 0,
+            "pred": 0
+          },
+          "rl": {
+            "n": 103,
+            "ones": 0,
+            "pred": 0
+          },
+          "rr": {
+            "n": 69,
+            "ones": 0,
+            "pred": 0
+          },
+          "rt": {
+            "n": 109,
+            "ones": 0,
+            "pred": 0
+          },
+          "yc": {
+            "n": 36,
+            "ones": 36,
+            "pred": 1
+          },
+          "yd": {
+            "n": 39,
+            "ones": 39,
+            "pred": 1
+          },
+          "yk": {
+            "n": 626,
+            "ones": 626,
+            "pred": 1
+          },
+          "yl": {
+            "n": 77,
+            "ones": 77,
+            "pred": 1
+          },
+          "yp": {
+            "n": 71,
+            "ones": 71,
+            "pred": 1
+          },
+          "yr": {
+            "n": 35,
+            "ones": 35,
+            "pred": 1
+          },
+          "yt": {
+            "n": 361,
+            "ones": 361,
+            "pred": 1
+          }
+        },
+        "ncontexts": 132,
+        "ntrain": 3204,
+        "sheets": [
+          "A/1",
+          "A/2",
+          "A/3",
+          "A/4",
+          "B/1",
+          "B/2",
+          "B/3",
+          "B/4",
+          "C/1",
+          "C/2",
+          "C/3",
+          "C/4",
+          "D/1",
+          "D/2",
+          "D/3",
+          "D/4",
+          "E/1",
+          "E/2",
+          "E/3",
+          "E/4",
+          "F/1",
+          "F/2",
+          "F/3",
+          "F/4",
+          "G/1",
+          "G/2",
+          "G/3",
+          "G/4",
+          "H/1",
+          "H/2",
+          "I/1",
+          "J/1",
+          "N/1",
+          "O/1",
+          "O/2",
+          "Q/1",
+          "Q/2",
+          "S/1",
+          "S/2"
+        ]
+      }
+    },
+    "results": {
+      "internal": {
+        "combined": {
+          "abstain_0": 220,
+          "abstain_1": 65,
+          "covered": 648,
+          "covered_by_cell": {
+            "lk": 55,
+            "ll": 20,
+            "lt": 30,
+            "nk": 50,
+            "nl": 18,
+            "nt": 44,
+            "rk": 56,
+            "rl": 29,
+            "rr": 16,
+            "rt": 27,
+            "yk": 152,
+            "yl": 16,
+            "yp": 16,
+            "yt": 119
+          },
+          "eligible": 933,
+          "error_positions": [],
+          "error_share": 0.0,
+          "errors": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "net_shortening": 303,
+          "ones": 368,
+          "oracle": {
+            "all_cells": 95,
+            "irreducible_error_if_every_slot_decoded": 0,
+            "max_markers": 368,
+            "max_share": 1.0,
+            "mixed_cells": 0,
+            "n": 933,
+            "ones": 368,
+            "ones_only": {
+              "na": 1,
+              "ra": 1,
+              "sa": 1,
+              "yc": 15,
+              "yd": 22,
+              "ye": 8,
+              "yf": 8,
+              "yi": 1,
+              "yk": 152,
+              "yl": 16,
+              "yo": 1,
+              "yp": 16,
+              "yr": 6,
+              "yt": 119,
+              "yy": 1
+            }
+          },
+          "remaining_markers": 65,
+          "removed_q_share": 0.8233696,
+          "share_covered": 0.6945338,
+          "true_negative": 345,
+          "true_positive": 303
+        },
+        "parts": {
+          "A": {
+            "abstain_0": 179,
+            "abstain_1": 43,
+            "covered": 426,
+            "covered_by_cell": {
+              "lk": 45,
+              "ll": 17,
+              "lt": 21,
+              "nk": 38,
+              "nl": 11,
+              "nt": 29,
+              "rk": 40,
+              "rl": 18,
+              "rr": 12,
+              "rt": 20,
+              "yk": 88,
+              "yl": 8,
+              "yp": 12,
+              "yt": 67
+            },
+            "eligible": 648,
+            "error_positions": [],
+            "error_share": 0.0,
+            "errors": 0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "net_shortening": 175,
+            "ones": 218,
+            "oracle": {
+              "all_cells": 84,
+              "irreducible_error_if_every_slot_decoded": 0,
+              "max_markers": 218,
+              "max_share": 1.0,
+              "mixed_cells": 0,
+              "n": 648,
+              "ones": 218,
+              "ones_only": {
+                "ra": 1,
+                "sa": 1,
+                "yc": 13,
+                "yd": 14,
+                "ye": 7,
+                "yf": 3,
+                "yk": 88,
+                "yl": 8,
+                "yp": 12,
+                "yr": 4,
+                "yt": 67
+              }
+            },
+            "remaining_markers": 43,
+            "removed_q_share": 0.8027523,
+            "share_covered": 0.6574074,
+            "true_negative": 251,
+            "true_positive": 175
+          },
+          "B": {
+            "abstain_0": 41,
+            "abstain_1": 22,
+            "covered": 222,
+            "covered_by_cell": {
+              "lk": 10,
+              "ll": 3,
+              "lt": 9,
+              "nk": 12,
+              "nl": 7,
+              "nt": 15,
+              "rk": 16,
+              "rl": 11,
+              "rr": 4,
+              "rt": 7,
+              "yk": 64,
+              "yl": 8,
+              "yp": 4,
+              "yt": 52
+            },
+            "eligible": 285,
+            "error_positions": [],
+            "error_share": 0.0,
+            "errors": 0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "net_shortening": 128,
+            "ones": 150,
+            "oracle": {
+              "all_cells": 50,
+              "irreducible_error_if_every_slot_decoded": 0,
+              "max_markers": 150,
+              "max_share": 1.0,
+              "mixed_cells": 0,
+              "n": 285,
+              "ones": 150,
+              "ones_only": {
+                "na": 1,
+                "yc": 2,
+                "yd": 8,
+                "ye": 1,
+                "yf": 5,
+                "yi": 1,
+                "yk": 64,
+                "yl": 8,
+                "yo": 1,
+                "yp": 4,
+                "yr": 2,
+                "yt": 52,
+                "yy": 1
+              }
+            },
+            "remaining_markers": 22,
+            "removed_q_share": 0.8533333,
+            "share_covered": 0.7789474,
+            "true_negative": 94,
+            "true_positive": 128
+          }
+        },
+        "roundtrip_lines": 669,
+        "tested_sheets": [
+          "B/2",
+          "B/4",
+          "C/1",
+          "C/3",
+          "E/3",
+          "F/2",
+          "F/3",
+          "G/3",
+          "G/4",
+          "O/2",
+          "Q/1",
+          "Q/2"
+        ]
+      },
+      "oracle_all": {
+        "all_cells": 148,
+        "irreducible_error_if_every_slot_decoded": 0,
+        "max_markers": 4652,
+        "max_share": 1.0,
+        "mixed_cells": 0,
+        "n": 8816,
+        "ones": 4652,
+        "ones_only": {
+          "ga": 1,
+          "la": 10,
+          "ma": 1,
+          "na": 8,
+          "oa": 1,
+          "ra": 9,
+          "sa": 3,
+          "y#": 15,
+          "yc": 67,
+          "yd": 84,
+          "ye": 73,
+          "yf": 39,
+          "yi": 12,
+          "yk": 2412,
+          "yl": 415,
+          "yo": 13,
+          "yp": 205,
+          "yq": 2,
+          "yr": 84,
+          "ys": 15,
+          "yt": 1172,
+          "yy": 11
+        }
+      },
+      "primary": {
+        "combined": {
+          "abstain_0": 478,
+          "abstain_1": 122,
+          "covered": 5012,
+          "covered_by_cell": {
+            "lk": 210,
+            "ll": 128,
+            "lr": 25,
+            "lt": 127,
+            "nk": 335,
+            "nl": 189,
+            "nr": 28,
+            "nt": 282,
+            "rd": 9,
+            "rk": 165,
+            "rl": 136,
+            "rr": 25,
+            "rt": 159,
+            "yc": 31,
+            "yd": 45,
+            "yk": 1786,
+            "yl": 338,
+            "yp": 134,
+            "yr": 49,
+            "yt": 811
+          },
+          "eligible": 5612,
+          "error_positions": [],
+          "error_share": 0.0,
+          "errors": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "net_shortening": 3194,
+          "ones": 3316,
+          "oracle": {
+            "all_cells": 114,
+            "irreducible_error_if_every_slot_decoded": 0,
+            "max_markers": 3316,
+            "max_share": 1.0,
+            "mixed_cells": 0,
+            "n": 5612,
+            "ones": 3316,
+            "ones_only": {
+              "ga": 1,
+              "la": 5,
+              "ma": 1,
+              "na": 5,
+              "ra": 1,
+              "sa": 2,
+              "y#": 9,
+              "yc": 31,
+              "yd": 45,
+              "ye": 48,
+              "yf": 20,
+              "yi": 8,
+              "yk": 1786,
+              "yl": 338,
+              "yo": 6,
+              "yp": 134,
+              "yq": 2,
+              "yr": 49,
+              "ys": 9,
+              "yt": 811,
+              "yy": 5
+            }
+          },
+          "remaining_markers": 122,
+          "removed_q_share": 0.9632087,
+          "share_covered": 0.8930862,
+          "true_negative": 1818,
+          "true_positive": 3194
+        },
+        "parts": {
+          "M": {
+            "abstain_0": 107,
+            "abstain_1": 24,
+            "covered": 2071,
+            "covered_by_cell": {
+              "lk": 71,
+              "ll": 94,
+              "lr": 15,
+              "lt": 40,
+              "nk": 80,
+              "nl": 109,
+              "nr": 9,
+              "nt": 53,
+              "rk": 44,
+              "rl": 77,
+              "rr": 9,
+              "rt": 28,
+              "yc": 6,
+              "yd": 6,
+              "yk": 830,
+              "yl": 248,
+              "yp": 36,
+              "yr": 24,
+              "yt": 292
+            },
+            "eligible": 2202,
+            "error_positions": [],
+            "error_share": 0.0,
+            "errors": 0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "net_shortening": 1442,
+            "ones": 1466,
+            "oracle": {
+              "all_cells": 66,
+              "irreducible_error_if_every_slot_decoded": 0,
+              "max_markers": 1466,
+              "max_share": 1.0,
+              "mixed_cells": 0,
+              "n": 2202,
+              "ones": 1466,
+              "ones_only": {
+                "y#": 4,
+                "yc": 6,
+                "yd": 6,
+                "ye": 8,
+                "yf": 7,
+                "yi": 1,
+                "yk": 830,
+                "yl": 248,
+                "yo": 1,
+                "yp": 36,
+                "yq": 1,
+                "yr": 24,
+                "ys": 1,
+                "yt": 292,
+                "yy": 1
+              }
+            },
+            "remaining_markers": 24,
+            "removed_q_share": 0.9836289,
+            "share_covered": 0.9405086,
+            "true_negative": 629,
+            "true_positive": 1442
+          },
+          "T": {
+            "abstain_0": 371,
+            "abstain_1": 98,
+            "covered": 2941,
+            "covered_by_cell": {
+              "lk": 139,
+              "ll": 34,
+              "lr": 10,
+              "lt": 87,
+              "nk": 255,
+              "nl": 80,
+              "nr": 19,
+              "nt": 229,
+              "rd": 9,
+              "rk": 121,
+              "rl": 59,
+              "rr": 16,
+              "rt": 131,
+              "yc": 25,
+              "yd": 39,
+              "yk": 956,
+              "yl": 90,
+              "yp": 98,
+              "yr": 25,
+              "yt": 519
+            },
+            "eligible": 3410,
+            "error_positions": [],
+            "error_share": 0.0,
+            "errors": 0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "net_shortening": 1752,
+            "ones": 1850,
+            "oracle": {
+              "all_cells": 107,
+              "irreducible_error_if_every_slot_decoded": 0,
+              "max_markers": 1850,
+              "max_share": 1.0,
+              "mixed_cells": 0,
+              "n": 3410,
+              "ones": 1850,
+              "ones_only": {
+                "ga": 1,
+                "la": 5,
+                "ma": 1,
+                "na": 5,
+                "ra": 1,
+                "sa": 2,
+                "y#": 5,
+                "yc": 25,
+                "yd": 39,
+                "ye": 40,
+                "yf": 13,
+                "yi": 7,
+                "yk": 956,
+                "yl": 90,
+                "yo": 5,
+                "yp": 98,
+                "yq": 1,
+                "yr": 25,
+                "ys": 8,
+                "yt": 519,
+                "yy": 4
+              }
+            },
+            "remaining_markers": 98,
+            "removed_q_share": 0.947027,
+            "share_covered": 0.8624633,
+            "true_negative": 1189,
+            "true_positive": 1752
+          }
+        },
+        "roundtrip_lines": 1801,
+        "tested_sheets": [
+          "M/1",
+          "M/2",
+          "M/3",
+          "M/4",
+          "M/5",
+          "T/1",
+          "T/2",
+          "T/3",
+          "T/4",
+          "T/5",
+          "T/6"
+        ]
+      }
+    }
+  }
+}

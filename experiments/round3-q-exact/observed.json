@@ -1,0 +1,1555 @@
+{
+  "IT": {
+    "internal": {
+      "combined": {
+        "abstain_0": 692,
+        "abstain_1": 411,
+        "covered": 24,
+        "covered_by_cell": {
+          "nl": 24
+        },
+        "eligible": 1127,
+        "error_positions": [
+          [
+            "f38v",
+            7,
+            2,
+            "nl",
+            0,
+            1
+          ]
+        ],
+        "error_share": 0.0416667,
+        "errors": 1,
+        "false_negative": 1,
+        "false_positive": 0,
+        "net_shortening": 0,
+        "ones": 412,
+        "oracle": {
+          "all_cells": 105,
+          "irreducible_error_if_every_slot_decoded": 312,
+          "max_markers": 24,
+          "max_share": 0.0582524,
+          "mixed_cells": 50,
+          "n": 1127,
+          "ones": 412,
+          "ones_only": {
+            "ds": 1,
+            "kf": 1,
+            "la": 1,
+            "lo": 1,
+            "ma": 1,
+            "mo": 1,
+            "o#": 1,
+            "oc": 1,
+            "ok": 9,
+            "os": 1,
+            "re": 1,
+            "sy": 1,
+            "ya": 2,
+            "yo": 2
+          }
+        },
+        "remaining_markers": 412,
+        "removed_q_share": 0.0,
+        "share_covered": 0.0212955,
+        "true_negative": 23,
+        "true_positive": 0
+      },
+      "parts": {
+        "A": {
+          "abstain_0": 474,
+          "abstain_1": 299,
+          "covered": 14,
+          "covered_by_cell": {
+            "nl": 14
+          },
+          "eligible": 787,
+          "error_positions": [
+            [
+              "f38v",
+              7,
+              2,
+              "nl",
+              0,
+              1
+            ]
+          ],
+          "error_share": 0.0714286,
+          "errors": 1,
+          "false_negative": 1,
+          "false_positive": 0,
+          "net_shortening": 0,
+          "ones": 300,
+          "oracle": {
+            "all_cells": 99,
+            "irreducible_error_if_every_slot_decoded": 206,
+            "max_markers": 27,
+            "max_share": 0.09,
+            "mixed_cells": 36,
+            "n": 787,
+            "ones": 300,
+            "ones_only": {
+              "la": 1,
+              "lo": 1,
+              "ma": 1,
+              "mo": 1,
+              "na": 1,
+              "o#": 1,
+              "oc": 1,
+              "ok": 8,
+              "os": 1,
+              "re": 1,
+              "sy": 1,
+              "ya": 2,
+              "ye": 5,
+              "yo": 1,
+              "yy": 1
+            }
+          },
+          "remaining_markers": 300,
+          "removed_q_share": 0.0,
+          "share_covered": 0.0177891,
+          "true_negative": 13,
+          "true_positive": 0
+        },
+        "B": {
+          "abstain_0": 218,
+          "abstain_1": 112,
+          "covered": 10,
+          "covered_by_cell": {
+            "nl": 10
+          },
+          "eligible": 340,
+          "error_positions": [],
+          "error_share": 0.0,
+          "errors": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "net_shortening": 0,
+          "ones": 112,
+          "oracle": {
+            "all_cells": 53,
+            "irreducible_error_if_every_slot_decoded": 91,
+            "max_markers": 9,
+            "max_share": 0.0803571,
+            "mixed_cells": 18,
+            "n": 340,
+            "ones": 112,
+            "ones_only": {
+              "ds": 1,
+              "et": 1,
+              "hk": 1,
+              "kf": 1,
+              "ok": 1,
+              "sk": 2,
+              "st": 1,
+              "yo": 1
+            }
+          },
+          "remaining_markers": 112,
+          "removed_q_share": 0.0,
+          "share_covered": 0.0294118,
+          "true_negative": 10,
+          "true_positive": 0
+        }
+      },
+      "roundtrip_lines": 669,
+      "tested_sheets": [
+        "B/2",
+        "B/4",
+        "C/1",
+        "C/3",
+        "E/3",
+        "F/2",
+        "F/3",
+        "G/3",
+        "G/4",
+        "O/2",
+        "Q/1",
+        "Q/2"
+      ]
+    },
+    "oracle_all": {
+      "all_cells": 159,
+      "irreducible_error_if_every_slot_decoded": 2983,
+      "max_markers": 29,
+      "max_share": 0.0064088,
+      "mixed_cells": 99,
+      "n": 10725,
+      "ones": 4525,
+      "ones_only": {
+        "ar": 1,
+        "ct": 1,
+        "df": 2,
+        "er": 1,
+        "fp": 1,
+        "ik": 1,
+        "kf": 1,
+        "mf": 1,
+        "mo": 1,
+        "oo": 1,
+        "os": 2,
+        "sy": 1,
+        "yo": 15
+      }
+    },
+    "primary": {
+      "combined": {
+        "abstain_0": 3549,
+        "abstain_1": 3124,
+        "covered": 82,
+        "covered_by_cell": {
+          "yr": 82
+        },
+        "eligible": 6755,
+        "error_positions": [
+          [
+            "f75r",
+            20,
+            3,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f75v",
+            45,
+            4,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f76r",
+            11,
+            2,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f78v",
+            18,
+            9,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f79v",
+            2,
+            7,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f80v",
+            20,
+            2,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f103r",
+            11,
+            8,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f112r",
+            17,
+            5,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f112v",
+            1,
+            8,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f115r",
+            42,
+            6,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f116r",
+            32,
+            4,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f116r",
+            47,
+            3,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f116r",
+            49,
+            9,
+            "yr",
+            0,
+            1
+          ]
+        ],
+        "error_share": 0.1585366,
+        "errors": 13,
+        "false_negative": 13,
+        "false_positive": 0,
+        "net_shortening": 0,
+        "ones": 3137,
+        "oracle": {
+          "all_cells": 126,
+          "irreducible_error_if_every_slot_decoded": 1798,
+          "max_markers": 18,
+          "max_share": 0.005738,
+          "mixed_cells": 66,
+          "n": 6755,
+          "ones": 3137,
+          "ones_only": {
+            "ar": 1,
+            "ct": 1,
+            "dd": 4,
+            "fp": 1,
+            "ik": 1,
+            "o#": 2,
+            "oa": 1,
+            "ro": 1,
+            "yo": 6
+          }
+        },
+        "remaining_markers": 3137,
+        "removed_q_share": 0.0,
+        "share_covered": 0.0121392,
+        "true_negative": 69,
+        "true_positive": 0
+      },
+      "parts": {
+        "M": {
+          "abstain_0": 1265,
+          "abstain_1": 1370,
+          "covered": 41,
+          "covered_by_cell": {
+            "yr": 41
+          },
+          "eligible": 2676,
+          "error_positions": [
+            [
+              "f75r",
+              20,
+              3,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f75v",
+              45,
+              4,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f76r",
+              11,
+              2,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f78v",
+              18,
+              9,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f79v",
+              2,
+              7,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f80v",
+              20,
+              2,
+              "yr",
+              0,
+              1
+            ]
+          ],
+          "error_share": 0.1463415,
+          "errors": 6,
+          "false_negative": 6,
+          "false_positive": 0,
+          "net_shortening": 0,
+          "ones": 1376,
+          "oracle": {
+            "all_cells": 73,
+            "irreducible_error_if_every_slot_decoded": 606,
+            "max_markers": 25,
+            "max_share": 0.0181686,
+            "mixed_cells": 31,
+            "n": 2676,
+            "ones": 1376,
+            "ones_only": {
+              "ar": 1,
+              "ct": 1,
+              "dc": 1,
+              "ik": 1,
+              "y#": 8,
+              "ye": 9,
+              "yo": 2,
+              "yy": 2
+            }
+          },
+          "remaining_markers": 1376,
+          "removed_q_share": 0.0,
+          "share_covered": 0.0153214,
+          "true_negative": 35,
+          "true_positive": 0
+        },
+        "T": {
+          "abstain_0": 2284,
+          "abstain_1": 1754,
+          "covered": 41,
+          "covered_by_cell": {
+            "yr": 41
+          },
+          "eligible": 4079,
+          "error_positions": [
+            [
+              "f103r",
+              11,
+              8,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f112r",
+              17,
+              5,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f112v",
+              1,
+              8,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f115r",
+              42,
+              6,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f116r",
+              32,
+              4,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f116r",
+              47,
+              3,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f116r",
+              49,
+              9,
+              "yr",
+              0,
+              1
+            ]
+          ],
+          "error_share": 0.1707317,
+          "errors": 7,
+          "false_negative": 7,
+          "false_positive": 0,
+          "net_shortening": 0,
+          "ones": 1761,
+          "oracle": {
+            "all_cells": 117,
+            "irreducible_error_if_every_slot_decoded": 1146,
+            "max_markers": 14,
+            "max_share": 0.00795,
+            "mixed_cells": 63,
+            "n": 4079,
+            "ones": 1761,
+            "ones_only": {
+              "dd": 4,
+              "fp": 1,
+              "l#": 1,
+              "o#": 2,
+              "oa": 1,
+              "ro": 1,
+              "yo": 4
+            }
+          },
+          "remaining_markers": 1761,
+          "removed_q_share": 0.0,
+          "share_covered": 0.0100515,
+          "true_negative": 34,
+          "true_positive": 0
+        }
+      },
+      "roundtrip_lines": 1800,
+      "tested_sheets": [
+        "M/1",
+        "M/2",
+        "M/3",
+        "M/4",
+        "M/5",
+        "T/1",
+        "T/2",
+        "T/3",
+        "T/4",
+        "T/5",
+        "T/6"
+      ]
+    }
+  },
+  "RF": {
+    "internal": {
+      "combined": {
+        "abstain_0": 537,
+        "abstain_1": 309,
+        "covered": 21,
+        "covered_by_cell": {
+          "nl": 21
+        },
+        "eligible": 867,
+        "error_positions": [
+          [
+            "f38v",
+            7,
+            2,
+            "nl",
+            0,
+            1
+          ]
+        ],
+        "error_share": 0.047619,
+        "errors": 1,
+        "false_negative": 1,
+        "false_positive": 0,
+        "net_shortening": 0,
+        "ones": 310,
+        "oracle": {
+          "all_cells": 98,
+          "irreducible_error_if_every_slot_decoded": 236,
+          "max_markers": 21,
+          "max_share": 0.0677419,
+          "mixed_cells": 44,
+          "n": 867,
+          "ones": 310,
+          "ones_only": {
+            "kf": 1,
+            "la": 1,
+            "lo": 1,
+            "mo": 1,
+            "oc": 1,
+            "of": 1,
+            "ok": 7,
+            "os": 1,
+            "sy": 1,
+            "ya": 2,
+            "yi": 1,
+            "yo": 2,
+            "yy": 1
+          }
+        },
+        "remaining_markers": 310,
+        "removed_q_share": 0.0,
+        "share_covered": 0.0242215,
+        "true_negative": 20,
+        "true_positive": 0
+      },
+      "parts": {
+        "A": {
+          "abstain_0": 402,
+          "abstain_1": 246,
+          "covered": 13,
+          "covered_by_cell": {
+            "nl": 13
+          },
+          "eligible": 661,
+          "error_positions": [
+            [
+              "f38v",
+              7,
+              2,
+              "nl",
+              0,
+              1
+            ]
+          ],
+          "error_share": 0.0769231,
+          "errors": 1,
+          "false_negative": 1,
+          "false_positive": 0,
+          "net_shortening": 0,
+          "ones": 247,
+          "oracle": {
+            "all_cells": 93,
+            "irreducible_error_if_every_slot_decoded": 176,
+            "max_markers": 19,
+            "max_share": 0.0769231,
+            "mixed_cells": 38,
+            "n": 661,
+            "ones": 247,
+            "ones_only": {
+              "la": 1,
+              "lo": 1,
+              "mo": 1,
+              "na": 1,
+              "oc": 1,
+              "of": 1,
+              "ok": 7,
+              "os": 1,
+              "sy": 1,
+              "ya": 2,
+              "yo": 1,
+              "yy": 1
+            }
+          },
+          "remaining_markers": 247,
+          "removed_q_share": 0.0,
+          "share_covered": 0.0196672,
+          "true_negative": 12,
+          "true_positive": 0
+        },
+        "B": {
+          "abstain_0": 135,
+          "abstain_1": 63,
+          "covered": 8,
+          "covered_by_cell": {
+            "nl": 8
+          },
+          "eligible": 206,
+          "error_positions": [],
+          "error_share": 0.0,
+          "errors": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "net_shortening": 0,
+          "ones": 63,
+          "oracle": {
+            "all_cells": 43,
+            "irreducible_error_if_every_slot_decoded": 47,
+            "max_markers": 8,
+            "max_share": 0.1269841,
+            "mixed_cells": 12,
+            "n": 206,
+            "ones": 63,
+            "ones_only": {
+              "et": 1,
+              "kf": 1,
+              "od": 1,
+              "sk": 2,
+              "yc": 1,
+              "yi": 1,
+              "yo": 1
+            }
+          },
+          "remaining_markers": 63,
+          "removed_q_share": 0.0,
+          "share_covered": 0.038835,
+          "true_negative": 8,
+          "true_positive": 0
+        }
+      },
+      "roundtrip_lines": 669,
+      "tested_sheets": [
+        "B/2",
+        "B/4",
+        "C/1",
+        "C/3",
+        "E/3",
+        "F/2",
+        "F/3",
+        "G/3",
+        "G/4",
+        "O/2",
+        "Q/1",
+        "Q/2"
+      ]
+    },
+    "oracle_all": {
+      "all_cells": 158,
+      "irreducible_error_if_every_slot_decoded": 2194,
+      "max_markers": 36,
+      "max_share": 0.0111077,
+      "mixed_cells": 89,
+      "n": 7913,
+      "ones": 3241,
+      "ones_only": {
+        "bt": 1,
+        "df": 1,
+        "e#": 1,
+        "er": 1,
+        "fp": 1,
+        "ik": 1,
+        "jk": 1,
+        "kf": 1,
+        "lo": 5,
+        "oc": 4,
+        "of": 2,
+        "oo": 1,
+        "os": 2,
+        "sy": 1,
+        "ut": 1,
+        "yo": 12
+      }
+    },
+    "primary": {
+      "combined": {
+        "abstain_0": 2609,
+        "abstain_1": 2172,
+        "covered": 50,
+        "covered_by_cell": {
+          "yr": 50
+        },
+        "eligible": 4831,
+        "error_positions": [
+          [
+            "f75r",
+            20,
+            3,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f75v",
+            45,
+            4,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f76r",
+            11,
+            2,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f78v",
+            18,
+            9,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f103r",
+            11,
+            7,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f112r",
+            17,
+            5,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f112v",
+            1,
+            7,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f116r",
+            32,
+            4,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f116r",
+            35,
+            10,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f116r",
+            49,
+            9,
+            "yr",
+            0,
+            1
+          ]
+        ],
+        "error_share": 0.2,
+        "errors": 10,
+        "false_negative": 10,
+        "false_positive": 0,
+        "net_shortening": 0,
+        "ones": 2182,
+        "oracle": {
+          "all_cells": 128,
+          "irreducible_error_if_every_slot_decoded": 1277,
+          "max_markers": 17,
+          "max_share": 0.007791,
+          "mixed_cells": 60,
+          "n": 4831,
+          "ones": 2182,
+          "ones_only": {
+            "dd": 4,
+            "e#": 1,
+            "fp": 1,
+            "ik": 1,
+            "jk": 1,
+            "oa": 1,
+            "op": 1,
+            "ro": 1,
+            "ut": 1,
+            "yo": 5
+          }
+        },
+        "remaining_markers": 2182,
+        "removed_q_share": 0.0,
+        "share_covered": 0.0103498,
+        "true_negative": 40,
+        "true_positive": 0
+      },
+      "parts": {
+        "M": {
+          "abstain_0": 920,
+          "abstain_1": 921,
+          "covered": 25,
+          "covered_by_cell": {
+            "yr": 25
+          },
+          "eligible": 1866,
+          "error_positions": [
+            [
+              "f75r",
+              20,
+              3,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f75v",
+              45,
+              4,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f76r",
+              11,
+              2,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f78v",
+              18,
+              9,
+              "yr",
+              0,
+              1
+            ]
+          ],
+          "error_share": 0.16,
+          "errors": 4,
+          "false_negative": 4,
+          "false_positive": 0,
+          "net_shortening": 0,
+          "ones": 925,
+          "oracle": {
+            "all_cells": 69,
+            "irreducible_error_if_every_slot_decoded": 419,
+            "max_markers": 12,
+            "max_share": 0.012973,
+            "mixed_cells": 27,
+            "n": 1866,
+            "ones": 925,
+            "ones_only": {
+              "ik": 1,
+              "y#": 5,
+              "ya": 1,
+              "ye": 3,
+              "yo": 1,
+              "yy": 1
+            }
+          },
+          "remaining_markers": 925,
+          "removed_q_share": 0.0,
+          "share_covered": 0.0133976,
+          "true_negative": 21,
+          "true_positive": 0
+        },
+        "T": {
+          "abstain_0": 1689,
+          "abstain_1": 1251,
+          "covered": 25,
+          "covered_by_cell": {
+            "yr": 25
+          },
+          "eligible": 2965,
+          "error_positions": [
+            [
+              "f103r",
+              11,
+              7,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f112r",
+              17,
+              5,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f112v",
+              1,
+              7,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f116r",
+              32,
+              4,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f116r",
+              35,
+              10,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f116r",
+              49,
+              9,
+              "yr",
+              0,
+              1
+            ]
+          ],
+          "error_share": 0.24,
+          "errors": 6,
+          "false_negative": 6,
+          "false_positive": 0,
+          "net_shortening": 0,
+          "ones": 1257,
+          "oracle": {
+            "all_cells": 121,
+            "irreducible_error_if_every_slot_decoded": 838,
+            "max_markers": 16,
+            "max_share": 0.0127287,
+            "mixed_cells": 58,
+            "n": 2965,
+            "ones": 1257,
+            "ones_only": {
+              "dd": 4,
+              "e#": 1,
+              "fp": 1,
+              "jk": 1,
+              "l#": 1,
+              "oa": 1,
+              "op": 1,
+              "ro": 1,
+              "ut": 1,
+              "yo": 4
+            }
+          },
+          "remaining_markers": 1257,
+          "removed_q_share": 0.0,
+          "share_covered": 0.0084317,
+          "true_negative": 19,
+          "true_positive": 0
+        }
+      },
+      "roundtrip_lines": 1801,
+      "tested_sheets": [
+        "M/1",
+        "M/2",
+        "M/3",
+        "M/4",
+        "M/5",
+        "T/1",
+        "T/2",
+        "T/3",
+        "T/4",
+        "T/5",
+        "T/6"
+      ]
+    }
+  },
+  "ZL": {
+    "internal": {
+      "combined": {
+        "abstain_0": 573,
+        "abstain_1": 342,
+        "covered": 18,
+        "covered_by_cell": {
+          "nl": 18
+        },
+        "eligible": 933,
+        "error_positions": [
+          [
+            "f38v",
+            7,
+            2,
+            "nl",
+            0,
+            1
+          ]
+        ],
+        "error_share": 0.0555556,
+        "errors": 1,
+        "false_negative": 1,
+        "false_positive": 0,
+        "net_shortening": 0,
+        "ones": 343,
+        "oracle": {
+          "all_cells": 95,
+          "irreducible_error_if_every_slot_decoded": 271,
+          "max_markers": 28,
+          "max_share": 0.0816327,
+          "mixed_cells": 38,
+          "n": 933,
+          "ones": 343,
+          "ones_only": {
+            "ds": 1,
+            "et": 1,
+            "kf": 1,
+            "lc": 10,
+            "lo": 1,
+            "mo": 1,
+            "oc": 1,
+            "ok": 4,
+            "ol": 1,
+            "os": 1,
+            "re": 1,
+            "sy": 1,
+            "ya": 2,
+            "yi": 1,
+            "yo": 1
+          }
+        },
+        "remaining_markers": 343,
+        "removed_q_share": 0.0,
+        "share_covered": 0.0192926,
+        "true_negative": 17,
+        "true_positive": 0
+      },
+      "parts": {
+        "A": {
+          "abstain_0": 395,
+          "abstain_1": 242,
+          "covered": 11,
+          "covered_by_cell": {
+            "nl": 11
+          },
+          "eligible": 648,
+          "error_positions": [
+            [
+              "f38v",
+              7,
+              2,
+              "nl",
+              0,
+              1
+            ]
+          ],
+          "error_share": 0.0909091,
+          "errors": 1,
+          "false_negative": 1,
+          "false_positive": 0,
+          "net_shortening": 0,
+          "ones": 243,
+          "oracle": {
+            "all_cells": 84,
+            "irreducible_error_if_every_slot_decoded": 174,
+            "max_markers": 23,
+            "max_share": 0.0946502,
+            "mixed_cells": 31,
+            "n": 648,
+            "ones": 243,
+            "ones_only": {
+              "lc": 10,
+              "lo": 1,
+              "mo": 1,
+              "oc": 1,
+              "ok": 4,
+              "ol": 1,
+              "os": 1,
+              "re": 1,
+              "sy": 1,
+              "ya": 2
+            }
+          },
+          "remaining_markers": 243,
+          "removed_q_share": 0.0,
+          "share_covered": 0.0169753,
+          "true_negative": 10,
+          "true_positive": 0
+        },
+        "B": {
+          "abstain_0": 178,
+          "abstain_1": 100,
+          "covered": 7,
+          "covered_by_cell": {
+            "nl": 7
+          },
+          "eligible": 285,
+          "error_positions": [],
+          "error_share": 0.0,
+          "errors": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "net_shortening": 0,
+          "ones": 100,
+          "oracle": {
+            "all_cells": 50,
+            "irreducible_error_if_every_slot_decoded": 81,
+            "max_markers": 9,
+            "max_share": 0.09,
+            "mixed_cells": 17,
+            "n": 285,
+            "ones": 100,
+            "ones_only": {
+              "ds": 1,
+              "et": 1,
+              "hk": 1,
+              "kf": 1,
+              "od": 1,
+              "sk": 2,
+              "yi": 1,
+              "yo": 1
+            }
+          },
+          "remaining_markers": 100,
+          "removed_q_share": 0.0,
+          "share_covered": 0.0245614,
+          "true_negative": 7,
+          "true_positive": 0
+        }
+      },
+      "roundtrip_lines": 669,
+      "tested_sheets": [
+        "B/2",
+        "B/4",
+        "C/1",
+        "C/3",
+        "E/3",
+        "F/2",
+        "F/3",
+        "G/3",
+        "G/4",
+        "O/2",
+        "Q/1",
+        "Q/2"
+      ]
+    },
+    "oracle_all": {
+      "all_cells": 148,
+      "irreducible_error_if_every_slot_decoded": 2498,
+      "max_markers": 24,
+      "max_share": 0.0061146,
+      "mixed_cells": 86,
+      "n": 8816,
+      "ones": 3925,
+      "ones_only": {
+        "df": 2,
+        "er": 1,
+        "fp": 1,
+        "ik": 1,
+        "kf": 1,
+        "lo": 4,
+        "mo": 1,
+        "ny": 1,
+        "oc": 4,
+        "of": 1,
+        "oo": 1,
+        "os": 2,
+        "ry": 2,
+        "sy": 1,
+        "ut": 1
+      }
+    },
+    "primary": {
+      "combined": {
+        "abstain_0": 2815,
+        "abstain_1": 2748,
+        "covered": 49,
+        "covered_by_cell": {
+          "yr": 49
+        },
+        "eligible": 5612,
+        "error_positions": [
+          [
+            "f75v",
+            45,
+            4,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f76r",
+            11,
+            2,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f78v",
+            18,
+            8,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f79v",
+            2,
+            7,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f103r",
+            11,
+            7,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f112r",
+            17,
+            5,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f112v",
+            1,
+            6,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f115r",
+            42,
+            6,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f116r",
+            35,
+            10,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f116r",
+            47,
+            3,
+            "yr",
+            0,
+            1
+          ],
+          [
+            "f116r",
+            49,
+            8,
+            "yr",
+            0,
+            1
+          ]
+        ],
+        "error_share": 0.2244898,
+        "errors": 11,
+        "false_negative": 11,
+        "false_positive": 0,
+        "net_shortening": 0,
+        "ones": 2759,
+        "oracle": {
+          "all_cells": 114,
+          "irreducible_error_if_every_slot_decoded": 1497,
+          "max_markers": 12,
+          "max_share": 0.0043494,
+          "mixed_cells": 61,
+          "n": 5612,
+          "ones": 2759,
+          "ones_only": {
+            "dd": 4,
+            "fp": 1,
+            "ik": 1,
+            "lf": 1,
+            "op": 2,
+            "ro": 1,
+            "si": 1,
+            "ut": 1
+          }
+        },
+        "remaining_markers": 2759,
+        "removed_q_share": 0.0,
+        "share_covered": 0.0087313,
+        "true_negative": 38,
+        "true_positive": 0
+      },
+      "parts": {
+        "M": {
+          "abstain_0": 987,
+          "abstain_1": 1191,
+          "covered": 24,
+          "covered_by_cell": {
+            "yr": 24
+          },
+          "eligible": 2202,
+          "error_positions": [
+            [
+              "f75v",
+              45,
+              4,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f76r",
+              11,
+              2,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f78v",
+              18,
+              8,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f79v",
+              2,
+              7,
+              "yr",
+              0,
+              1
+            ]
+          ],
+          "error_share": 0.1666667,
+          "errors": 4,
+          "false_negative": 4,
+          "false_positive": 0,
+          "net_shortening": 0,
+          "ones": 1195,
+          "oracle": {
+            "all_cells": 66,
+            "irreducible_error_if_every_slot_decoded": 486,
+            "max_markers": 18,
+            "max_share": 0.0150628,
+            "mixed_cells": 27,
+            "n": 2202,
+            "ones": 1195,
+            "ones_only": {
+              "dc": 1,
+              "ik": 1,
+              "y#": 4,
+              "ya": 1,
+              "ye": 8,
+              "yi": 1,
+              "yo": 1,
+              "yy": 1
+            }
+          },
+          "remaining_markers": 1195,
+          "removed_q_share": 0.0,
+          "share_covered": 0.0108992,
+          "true_negative": 20,
+          "true_positive": 0
+        },
+        "T": {
+          "abstain_0": 1828,
+          "abstain_1": 1557,
+          "covered": 25,
+          "covered_by_cell": {
+            "yr": 25
+          },
+          "eligible": 3410,
+          "error_positions": [
+            [
+              "f103r",
+              11,
+              7,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f112r",
+              17,
+              5,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f112v",
+              1,
+              6,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f115r",
+              42,
+              6,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f116r",
+              35,
+              10,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f116r",
+              47,
+              3,
+              "yr",
+              0,
+              1
+            ],
+            [
+              "f116r",
+              49,
+              8,
+              "yr",
+              0,
+              1
+            ]
+          ],
+          "error_share": 0.28,
+          "errors": 7,
+          "false_negative": 7,
+          "false_positive": 0,
+          "net_shortening": 0,
+          "ones": 1564,
+          "oracle": {
+            "all_cells": 107,
+            "irreducible_error_if_every_slot_decoded": 980,
+            "max_markers": 12,
+            "max_share": 0.0076726,
+            "mixed_cells": 58,
+            "n": 3410,
+            "ones": 1564,
+            "ones_only": {
+              "dd": 4,
+              "fp": 1,
+              "l#": 1,
+              "lf": 1,
+              "op": 2,
+              "ro": 1,
+              "si": 1,
+              "ut": 1
+            }
+          },
+          "remaining_markers": 1564,
+          "removed_q_share": 0.0,
+          "share_covered": 0.0073314,
+          "true_negative": 18,
+          "true_positive": 0
+        }
+      },
+      "roundtrip_lines": 1801,
+      "tested_sheets": [
+        "M/1",
+        "M/2",
+        "M/3",
+        "M/4",
+        "M/5",
+        "T/1",
+        "T/2",
+        "T/3",
+        "T/4",
+        "T/5",
+        "T/6"
+      ]
+    }
+  }
+}
