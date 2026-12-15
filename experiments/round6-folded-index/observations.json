@@ -1,0 +1,49 @@
+{
+ "wellcome_positive":{
+  "shelfmark":"Wellcome Collection MS.8932. John Somer, Kalendar ad meridiem Oxonie. Wellcome dates this artefact 1415–20; a separate technical dye-study uses 1387–1405. Do not pick exact year or proven identical time to the Voynich manuscript.",
+  "physical_model":"Jacqui Carey inspected object; folded/partly opened/open archive photos identify an attached-bottom tab, downwards leaf flips, two vertical and one horizontal fold. Guide paper models document compartment identity, but text transcribed only from original Wellcome photographs. The cover-carrying tabs themselves are tucked away.",
+  "exterior_to_open_states": [
+   {"action":"folded, with tab at base","visible":["V(vi)"],"role":"one isolated external title; original training 06, held 16"},
+   {"action":"one wing opened","visible":["V(iii)","V(iv)"],"role":"intermediate partly revealed, not the whole normal reading spread; explicit in Carey's physical model and original leaf-1 photo 02"},
+   {"action":"both side wings opened, shorter height","visible":["V(iii)","V(ii)","V(i)"],"role":"three adjacent panels jointly display one month's full-width entry, not three month entries"},
+   {"action":"horizontal fold fully opened, recto reading face","visible":["R(i)","R(ii)","R(iii)","R(iv)","R(v)","R(vi)"],"role":"upper three adjoining panels serve second month, lower three serve third month"},
+   {"action":"turn two-fold state over without changing tab-at-base","visible":["V(v)"],"role":"this records V(v) can become available on the alternate view; not claiming it is necessarily the only bit of parchment visible"}
+  ],
+  "fixed_month_heading_slot":"Every full month row features a large gold KL at the body heading, and the first emitted calendrical row writes the month name; surrounding columns carry cycle/ordinal data. Read the first month-specific name, not the same stock heading KL in all rows. Both exterior and interior label different month entries. Three fields here are not a guessed repeated string: match the independently known Latin lexeme/month; abbreviations differ.",
+  "training_quarter":{
+   "role":"First chronological complete month leaf, documents January–March; Wellcome scan 0-index 06–09",
+   "exterior":[["Ianuarius","JAN"],["Februarius","FEB"],["Marcius","MAR"]],
+   "interior_open_routing":[{"photo":7,"side":"V partial","rows":[["Ianuar'","JAN"]]},
+     {"photo":8,"side":"R open","rows":[["Febru'","FEB"],["Marcius","MAR"]]}],
+   "unfolded_opposite_title_photo":9,
+   "unfolded_opposite_note":"Title visible upside-down compared with the normal reading pose in the flat overview. Same title position physically exposed when tightly folded."
+  },
+  "held_quarter":{
+   "role":"Last complete chronological month leaf, documents October–December; Wellcome scan 0-index 16–19",
+   "exterior":[["October","OCT"],["Nouēber","NOV"],["Decemb'","DEC"]],
+   "interior_open_routing":[{"photo":17,"side":"V partial","rows":[["Octob'","OCT"]]},
+     {"photo":18,"side":"R open","rows":[["Nouembr'","NOV"],["Decembr'","DEC"]]}],
+   "unfolded_opposite_title_photo":19,
+   "scope":"Independent leaf within same book and scribe, not a second independent manuscript tradition. Usual calendar order is prior knowledge; what is predicted and confirmed is the position in the physical opening sequence, not the existence of an expected month somewhere."
+  },
+  "internal_different_field_negative":{
+   "role":"First noncalendar/introductory canon leaf with same folding geometry; Wellcome scan 01–05. Closed 01 displays a distinctive single compact named Canon rubric about the calendar; open views reveal continuous prose rather than three month-title fields. How a title looks doesn't ensure three compartments each form an independent named record."
+  }
+ },
+ "native_q9":{
+  "surface_assignments":"With the conventional current positions from the previous independent physical model, f67r1 first exterior, f68v1 last exterior; f67r2 + f68v2 are the first inner pair. f67v and f68r scans reviewed as wider wings, not used to pick a different start.",
+  "first_exterior_compartment_usable":true,
+  "first_exterior_isolated_compact_rubric_visible":false,
+  "why":"f67r1 four ordinary adjacent lines, one continuous paragraph above large own diagram of armed wheel and several placed captions; not three separately marked names or a short physically isolated title beyond the body. Folio and quire marks excluded. f68v1 other external face has graphics and circular/radial writing rather than an isolated rubric. Either side is viewable, so not an archival-visibility artifact.",
+  "local_heading_counterexample":"f67r2 actually has differentiated (some red) labels and geometric sectors in its own single radial illustration. Real headings may exist in native codex. Those 12 radial sections are not the three hidden fold compartments of the historical format; no independent externally named routing units established.",
+  "fold_paired_index_test_eligible":false
+ },
+ "native_q14":{
+  "surface_assignments":"With previously retained fold choice and present foliation constraints, shows f85r1 exterior front and f86v3 exterior rear; inner first pair f85r2 / f86v5. This is one qualified physical modeling choice, not proof of original order or normalization.",
+  "first_exterior_compartment_usable":true,
+  "first_exterior_isolated_compact_rubric_visible":false,
+  "why":"f85r1 is a normal full writing panel, 35 lines in 8 paragraphs and a large lower margin, no reserved visible-first title field for other fold-selected records. On zoom, decorative/stroked first line runs directly into body unlike exterior model; one centered terminal line does not qualify. f86v3 whole other panel includes graphics and local writing, not a separated external title window.",
+  "fully_open_loose_image":"Other face shows a single nine-rosette drawing crossing the fold lines; that does not rule out subject headings but is different from twelve separately indexed fold-time views. No duplicated geometry-based three heading lanes to test independent of labels.",
+  "fold_paired_index_test_eligible":false
+ }
+}
