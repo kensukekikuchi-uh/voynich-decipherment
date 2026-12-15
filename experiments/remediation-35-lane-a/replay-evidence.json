@@ -1,0 +1,304 @@
+{
+  "A069_external_five_original_image_check": "not run",
+  "A069_public_descriptions_exact_sha256": {
+    "21031442": "8f7dea7b9bc9f059b823eb7d1d552037d3784a29995dff2477516a0653c46243",
+    "21214925": "b7c8a4fd0b0c32a1936e27da4460b2e6c8c998956dd8c2ad662f6561518ebb47",
+    "21215257": "5009f630dd907d036d0998645950b7f784739c9c7e1cfeaa395e96d978b41202"
+  },
+  "external_png_A073_sha256": "aef12755fbed4bbdfd277d467128ffdd4d354c91e5e8e6c739123ca9afce4575",
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "python": "3.12.16",
+  "replay_date_utc": "2026-12-16",
+  "runs": {
+    "A025-clean": {
+      "command": "python3 -B verify.py --external",
+      "error_kind": "FileNotFoundError: [Errno 2] No such file or directory: 'LOCK'",
+      "error_location": {
+        "function": "open",
+        "line": 1013,
+        "script": "pathlib.py"
+      },
+      "exit": 1,
+      "stderr_sha256": "702f42562e7f95e8ed009dbdd43dc3c36465c18553e65597f9b9a1bc06f3061e",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A025-restored": {
+      "command": "python3 -B verify.py --external",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "e2f8d1b3732f320ef7c59dcddc943b1a3dcd17e93b8075ee335ef489a8d0da51"
+    },
+    "A037-clean": {
+      "command": "python3 -B audit.py",
+      "error_kind": "FileNotFoundError: [Errno 2] No such file or directory: 'A037/experiments/round15-king/START'",
+      "error_location": {
+        "function": "open",
+        "line": 1013,
+        "script": "pathlib.py"
+      },
+      "exit": 1,
+      "stderr_sha256": "402c41788f7b5beb19821263960bfcdc02f286cccbaaf5f2132f8ca8fda75631",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A037-restored": {
+      "command": "python3 -B audit.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "906edeae6a37ffc578748c1320672d515677d064d19926b75c4db812f62050e7"
+    },
+    "A041-clean": {
+      "command": "python3 -B audit.py",
+      "error_kind": "FileNotFoundError: [Errno 2] No such file or directory: 'A041/experiments/round16-richter/START'",
+      "error_location": {
+        "function": "open",
+        "line": 1013,
+        "script": "pathlib.py"
+      },
+      "exit": 1,
+      "stderr_sha256": "e9d01ce1ef01400f419b1605d1ef08bf26a81323dcd104c6da18ecb85e4672b1",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A041-restored": {
+      "command": "python3 -B audit.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "cff3181c4114fb5c291f8f1285e71b9507fed6fa10e772f97d9f1377eb6ac5f5"
+    },
+    "A049-anchor": {
+      "command": "python3 -B anchor.py",
+      "error_kind": "AssertionError",
+      "error_location": {
+        "function": "lock",
+        "line": 6,
+        "script": "anchor.py"
+      },
+      "exit": 1,
+      "stderr_sha256": "c6cb4cf552c60a8afe2e07e957a469ace264feec37088876b08dedd86b9dc976",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A049-blindcheck": {
+      "command": "python3 -B blindcheck.py",
+      "error_kind": "AssertionError",
+      "error_location": {
+        "function": "lock",
+        "line": 6,
+        "script": "anchor.py"
+      },
+      "exit": 1,
+      "stderr_sha256": "2bfa121a8030a566dacc5685c214660cdfd0e7d28efb2508198369df5505051f",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A049-clean": {
+      "command": "python3 -B evaluate.py",
+      "error_kind": "FileNotFoundError: [Errno 2] No such file or directory: 'A049/experiments/round18-chornyi-transfer/START'",
+      "error_location": {
+        "function": "open",
+        "line": 1013,
+        "script": "pathlib.py"
+      },
+      "exit": 1,
+      "stderr_sha256": "1a81bb17544e4811728ebec4585ff5009af99824e7737dd72afc9bea2b08d3ba",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A049-keys": {
+      "command": "python3 -B keys.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "08c1419e1641db71546fd7b0ef18fc97f85b6bf8a697d41f12be0ae336fe9add"
+    },
+    "A049-restored": {
+      "command": "python3 -B evaluate.py",
+      "error_kind": "AssertionError",
+      "error_location": {
+        "function": "lock",
+        "line": 6,
+        "script": "anchor.py"
+      },
+      "exit": 1,
+      "stderr_sha256": "a093f1ee4bcb0c619642ab30835ffbfc8d271fc78655ff85b550c3a46ab03426",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A049-second-anchor": {
+      "command": "python3 -B anchor.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "da41beb625925595fcd9cbbcf57feb75e647dc4bb23abdda9508942388ff801d"
+    },
+    "A049-second-blindcheck": {
+      "command": "python3 -B blindcheck.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "293647808c993a5398c76fca5b496b7406aec6f7a35e1dafc461587a0c8fdd98"
+    },
+    "A049-second-evaluate": {
+      "command": "python3 -B evaluate.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "f15c46b27837b9e1b4978a608ecb02d29396bb2eaa2e9d21d5e4dd938b665275"
+    },
+    "A049-second-keys": {
+      "command": "python3 -B keys.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "08c1419e1641db71546fd7b0ef18fc97f85b6bf8a697d41f12be0ae336fe9add"
+    },
+    "A069-alphabet": {
+      "command": "python3 -B alphabet.py + cmp",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "dd1c3d8b8cb028b9533c4c062bf6abd4c21b1b55f734bb123c00c4a41e9a2ff3"
+    },
+    "A069-clean": {
+      "command": "python3 -B verify.py",
+      "error_kind": "FileNotFoundError: [Errno 2] No such file or directory: 'LOCK'",
+      "error_location": {
+        "function": "open",
+        "line": 1013,
+        "script": "pathlib.py"
+      },
+      "exit": 1,
+      "stderr_sha256": "92303fcebf2b12791748c84cd4c3da62f4caa7622a34c3aa6d43b6f1b6f9fbbc",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A069-parallel": {
+      "command": "python3 -B parallel.py + cmp",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "10494f89d05800e9c4542c909e61eeecf1056fe0208cf0b7c3abe0bc3af9dc7a"
+    },
+    "A069-position": {
+      "command": "python3 -B position.py + cmp",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "170eae4d14560081713379c24c01df23d17f459107b44abebaf45c6bc4fa8277"
+    },
+    "A069-restored": {
+      "command": "python3 -B verify.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "69d128c8351649eb95dd78af9f4a0d95ea6ffd4c14f829d8b70cd694e2fba498"
+    },
+    "A069-runs": {
+      "command": "python3 -B runs.py + cmp",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "5f259b0338a10e6b4b683cba553947c7ca30df709820807b926b95b6bb05e68a"
+    },
+    "A073-actual": {
+      "command": "python3 -B actual.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "922bb2f8b1933d2565d97b363e36eb5a2b6d7e7ca57bf8c8462688d8dc7ecb74"
+    },
+    "A073-clean": {
+      "command": "python3 -B exact.py",
+      "error_kind": "FileNotFoundError: [Errno 2] No such file or directory: 'A073/experiments/round23-maximov/LOCK'",
+      "error_location": {
+        "function": "open",
+        "line": 1013,
+        "script": "pathlib.py"
+      },
+      "exit": 1,
+      "stderr_sha256": "7b5e0021a01a0922f7305c47c10518aad9acddab927d726261a588d510c8cd16",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A073-lexicon": {
+      "command": "python3 -B lexicon.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "56df1a7e87e5ee03106d26c289e167f9b4e8049839c3685dc3077381973354f0"
+    },
+    "A073-png": {
+      "command": "python3 -B review.py --check-png",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "12ac8aaeaba1890da1714d0b61466171d64dbacee37d7888c0d836e03498dc5b"
+    },
+    "A073-restored": {
+      "command": "python3 -B exact.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "36e210a551e7c3f5cec0caaa00016434d570f527579116c1e944470ab1e00ec3"
+    },
+    "A073-review": {
+      "command": "python3 -B review.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "12ac8aaeaba1890da1714d0b61466171d64dbacee37d7888c0d836e03498dc5b"
+    },
+    "A101-base": {
+      "command": "python3 -B context.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "3602da1feff422a28c1f56cf6aad7179690b359132a8146f71c5e34980b4943d"
+    },
+    "A113-base": {
+      "command": "python3 -B audit.py + result hash",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "4b75ad8501d4bd5b14242a51550aa775edad4adcfbdb19dd38b053b83120393e"
+    },
+    "A113-sources": {
+      "command": "python3 -B sources.py --images",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "f64f6b03d359b5627cf44f66ed9219734506304c232f3224ab8541621c77022c"
+    },
+    "A121-base": {
+      "command": "python3 -B verify.py",
+      "exit": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "5b66e0a1a19ff8d2c8963df10c525ba84a43dc2d4d6d75cdfecd4ef526d0fcbe"
+    }
+  },
+  "unchanged_selected_results": {
+    "A025": {
+      "adjudication.json": "7fba93aaceabefd008af872f37d0cafa3089e8f3897c1bc1b0629e38154ae35d",
+      "audit.json": "25ff1dfbf9b7b8313b09c1d2917c05acefdd9799725d878b3466025277eae2db",
+      "extension.json": "d73d46e2d7b1a0bd1673f70d7a4a073a6aca819283a63cf5d02d0602f99050d2",
+      "image_key.json": "7eec73de9d7df144bee0f285facfeedaf6760f42568238e9896bf0502fd04fa3",
+      "individual.json": "bac641f7b530237d66238c480fb0adf51aa08af9cf29b70f728a5d0bfc849c19",
+      "quantities.json": "147b49cb07b0e777c22a7325375ee578b260f433d9a2f0f6c074ec91522825d5"
+    },
+    "A037": {
+      "PRE.json": "2ac578d4e00f7d46588c5698b4878678a95c87aadb3746d65f810c45a3f514fc",
+      "result.json": "705290161a705520da1ff1d88cd40a2baa7ae3fdd216d919e42fdb76c5f60757"
+    },
+    "A041": {
+      "result.json": "5e3168ec639b00c11dffbbd1d6f20e15698f6df35046a4d53348ebafa640248b"
+    },
+    "A049": {
+      "anchor.json": "f3111c83b735436f4f1033f264ab1399e4ac54345c082bf777df3b17a32abadf",
+      "keys.json": "b5fb563faa0854f986b04bf4433b9eb9db8b693b88a3ad38cba746154368f576",
+      "readers.json": "89e6e9d57a705ca8cbd77c945a663a19eeabccbba80e3816f4a33770d378256b",
+      "result.json": "b82d44b3dd8dbc349bc2b04878a55393000e459f702fba6dd178bc5ae4db2922"
+    },
+    "A069": {
+      "alphabet.json": "dd1c3d8b8cb028b9533c4c062bf6abd4c21b1b55f734bb123c00c4a41e9a2ff3",
+      "parallel.json": "10494f89d05800e9c4542c909e61eeecf1056fe0208cf0b7c3abe0bc3af9dc7a",
+      "position.json": "170eae4d14560081713379c24c01df23d17f459107b44abebaf45c6bc4fa8277",
+      "runs.json": "5f259b0338a10e6b4b683cba553947c7ca30df709820807b926b95b6bb05e68a"
+    },
+    "A073": {
+      "exact.json": "501bb8ddab2f9cf7d88b5f59f441d970e0e2153ad5d7e3367b576b953f52c9aa",
+      "marks.json": "c41fb1919283fcf78c673ebea3e95d7e42cc6b2af5dbba3e8d2c4eb86bb93aad",
+      "positions.json": "a9540bbca66735d4f366dbfd6f558effcdc8365a3ca64b92a18fc17c65abf661",
+      "review.json": "9ce91b43f6328ad9a7d46d63a5fb5f4896cf30d1a0172ebcca33bf551d826f64"
+    },
+    "A101": {
+      "scores.json": "29fb13b50ea2e1da5de1a22a9403959016d17171312bc3c0eecbf0ea04b5bb1f"
+    },
+    "A113": {
+      "results.json": "4b75ad8501d4bd5b14242a51550aa775edad4adcfbdb19dd38b053b83120393e"
+    },
+    "A121": {
+      "checked.json": "d5abbac0a5d42b0dcdfc2361ec73d908c7e23e5ce1cabfa9b461d3b1b73532d4",
+      "observations.json": "5680a92544e18b6819382024b8ab553138bc07c37f5a9f53b1cd3ac09a66cbd8"
+    }
+  },
+  "viewed_new_bytes": {
+    "A041": "public preview = figure 1 only, not figure 4",
+    "A113": "same f193r/v codex leaves at larger resolution; no new independent positive; see README"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "A025": {
+    "archive_entries_verified": 21,
+    "archive_manifest_sha256": "a988bd1cfa2bd47e658c94676980d587042b3a8b5c183fa3ce4c02ef2eab4b5f",
+    "case": "round13-eva-daylight",
+    "missing_markers_in_clean": {
+      "LOCK": "aaaa0da84d3ec79c0ebb2b9d8e86d53769a8343b24776851cb377b2d9f04c443",
+      "LOCK2": "f3b885240f18d7fa9b4d05120a8c3f1cb077dd4958a4f37f30bce0e6a26670af",
+      "LOCK3": "93fe973d3efc352d18a4ac91d7ceda8c48630c72a2233b7f3a963a2cedfc8f2d",
+      "LOCK4": "2377ab15089da528dd06170658bccd68578f31d77acecd8a545afde35622bb54",
+      "LOCK5": "655d474b9da95c3f17ca36fcebdc4f19ceb0d70556205d6cfb019afbfd792dca"
+    },
+    "original_block": "要再検証",
+    "pin": "2f45b5aa49e36ad5539f06df978fbc09fdd30542",
+    "recovered_dependencies": {},
+    "recovered_main": {
+      "round13-eva-daylight/LOCK": {
+        "bytes": 74,
+        "sha256": "aaaa0da84d3ec79c0ebb2b9d8e86d53769a8343b24776851cb377b2d9f04c443"
+      },
+      "round13-eva-daylight/LOCK2": {
+        "bytes": 465,
+        "sha256": "f3b885240f18d7fa9b4d05120a8c3f1cb077dd4958a4f37f30bce0e6a26670af"
+      },
+      "round13-eva-daylight/LOCK3": {
+        "bytes": 466,
+        "sha256": "93fe973d3efc352d18a4ac91d7ceda8c48630c72a2233b7f3a963a2cedfc8f2d"
+      },
+      "round13-eva-daylight/LOCK4": {
+        "bytes": 380,
+        "sha256": "2377ab15089da528dd06170658bccd68578f31d77acecd8a545afde35622bb54"
+      },
+      "round13-eva-daylight/LOCK5": {
+        "bytes": 232,
+        "sha256": "655d474b9da95c3f17ca36fcebdc4f19ceb0d70556205d6cfb019afbfd792dca"
+      }
+    },
+    "upstream_manifest_sha256": "35de316e9c81a1c79356fea56dc7596ba5ef953922af4dafa080b21619b8dc41"
+  },
+  "A037": {
+    "archive_entries_verified": 6,
+    "archive_manifest_sha256": "86cbe2f232ad9494912e87176e2d9386217ff5af756befdfc15a615756a72a27",
+    "case": "round15-king",
+    "missing_markers_in_clean": {
+      "SECONDARY-START": "70afdca3d31123441fd7ded2688542e123fb62865bb909ca18a12faf0ec676ac",
+      "START": "7b4975809b7360bfeb80076934844cd0e9681be3fb4b559706d8efee9d23bdd2"
+    },
+    "original_block": "資料不足・ブロック",
+    "pin": "d40408f8181edde546c18b4048a9b3a35574604b",
+    "recovered_dependencies": {
+      "round12-hannig-terms/START": {
+        "bytes": 781,
+        "sha256": "86d6fe0fb9713a9f7ea01e53db4877ec2a6f14efb55c127d44d77f04b4e1bfd1"
+      }
+    },
+    "recovered_main": {
+      "round15-king/SECONDARY-START": {
+        "bytes": 151,
+        "sha256": "70afdca3d31123441fd7ded2688542e123fb62865bb909ca18a12faf0ec676ac"
+      },
+      "round15-king/START": {
+        "bytes": 149,
+        "sha256": "7b4975809b7360bfeb80076934844cd0e9681be3fb4b559706d8efee9d23bdd2"
+      }
+    },
+    "upstream_manifest_sha256": "4779425c69778af61c1e4ad42df31407eef88415aab2d9372b18e3e3f6406d29"
+  },
+  "A041": {
+    "archive_entries_verified": 4,
+    "archive_manifest_sha256": "7d82743f8bb997122454aa5b35e65f8e16bedf5edf4aae36b4077afe6b9da7ab",
+    "case": "round16-richter",
+    "missing_markers_in_clean": {
+      "START": "453a30abd9679e5ce4e5463de77437601baacf54b76d076594f282b012413a17"
+    },
+    "original_block": "資料不足・ブロック",
+    "pin": "b79a8d8c42cd814894e258eba79ad99f220911c1",
+    "recovered_dependencies": {
+      "round12-hannig-terms/START": {
+        "bytes": 781,
+        "sha256": "86d6fe0fb9713a9f7ea01e53db4877ec2a6f14efb55c127d44d77f04b4e1bfd1"
+      }
+    },
+    "recovered_main": {
+      "round16-richter/START": {
+        "bytes": 760,
+        "sha256": "453a30abd9679e5ce4e5463de77437601baacf54b76d076594f282b012413a17"
+      }
+    },
+    "upstream_manifest_sha256": "3d28ed12dbbc8c9a79701b366a5613dc4caf9ddb31b7bd69061c74fec719d997"
+  },
+  "A049": {
+    "archive_entries_verified": 11,
+    "archive_manifest_sha256": "1b15b2c709cfddfb13343d32c177ec36c5a745e44dee3394d07785a43c9827b9",
+    "case": "round18-chornyi-transfer",
+    "missing_markers_in_clean": {
+      "READER-START": "cbcd97b5e2d710bf2ac0b23c38d305366395359ecc7ac2348feb21e87e54d5a7",
+      "START": "7ec12b6b518bef2853b6c83dc62d27d3b60b323eb08999ce309cbfc06c694c40"
+    },
+    "original_block": "要再検証",
+    "pin": "b5552e6176c701b07188526ce542d89a58cce47b",
+    "recovered_dependencies": {
+      "round12-hannig-terms/START": {
+        "bytes": 781,
+        "sha256": "86d6fe0fb9713a9f7ea01e53db4877ec2a6f14efb55c127d44d77f04b4e1bfd1"
+      },
+      "round17-chornyi/START": {
+        "bytes": 351,
+        "sha256": "d705cf1a9593285e2e96937a447bbe24de7a6390236e0bebad0b66e73a56fc57"
+      }
+    },
+    "recovered_main": {
+      "round18-chornyi-transfer/READER-START": {
+        "bytes": 154,
+        "sha256": "cbcd97b5e2d710bf2ac0b23c38d305366395359ecc7ac2348feb21e87e54d5a7"
+      },
+      "round18-chornyi-transfer/START": {
+        "bytes": 414,
+        "sha256": "7ec12b6b518bef2853b6c83dc62d27d3b60b323eb08999ce309cbfc06c694c40"
+      }
+    },
+    "upstream_manifest_sha256": "bfaba38ec77a02d35656a3f6d231be9752af893cab03373e00fbe6d7a36956af"
+  },
+  "A069": {
+    "archive_entries_verified": 11,
+    "archive_manifest_sha256": "8649e8179aa602da26c0afdafa981e6b363f24603e6990550f4416641c366910",
+    "case": "round21-gisclon",
+    "missing_markers_in_clean": {
+      "LOCK": "16692b2bca430d7a94f870871e72aebf79a725168ad40afd2dd71ee26d38136c"
+    },
+    "original_block": "要再検証",
+    "pin": "90ff449a2abeac0739b66aeb38131faa4bfeae0e",
+    "recovered_dependencies": {},
+    "recovered_main": {
+      "round21-gisclon/LOCK": {
+        "bytes": 74,
+        "sha256": "16692b2bca430d7a94f870871e72aebf79a725168ad40afd2dd71ee26d38136c"
+      }
+    },
+    "upstream_manifest_sha256": "f5cc9845a4c170830a403d58676c6d83c8a8d0a2013c24e43a4c9cec5eb86b97"
+  },
+  "A073": {
+    "archive_entries_verified": 14,
+    "archive_manifest_sha256": "97c87f6c6abc99a87824457e73c54773e0a89d1a3bbc62ba7c1acd66819ded02",
+    "case": "round23-maximov",
+    "missing_markers_in_clean": {
+      "LOCK": "aa58908717c3f16a1e8c7b2501e03336edcff9337c74750c4633fa626cb5a6cb",
+      "LOCK2": "574d5836f3701130245c3b36b7cbcc62163e8619b54410f588b8e6ac5ab49ae1"
+    },
+    "original_block": "要再検証",
+    "pin": "8a978d26c0333b854a6cc0f93ef1e9ae1429f1be",
+    "recovered_dependencies": {},
+    "recovered_main": {
+      "round23-maximov/LOCK": {
+        "bytes": 152,
+        "sha256": "aa58908717c3f16a1e8c7b2501e03336edcff9337c74750c4633fa626cb5a6cb"
+      },
+      "round23-maximov/LOCK2": {
+        "bytes": 228,
+        "sha256": "574d5836f3701130245c3b36b7cbcc62163e8619b54410f588b8e6ac5ab49ae1"
+      }
+    },
+    "upstream_manifest_sha256": "9320af3b881c4a0ac678ffed7473abd0baf8ddd5bea50a63b1af63a0ce4fb3c5"
+  },
+  "A101": {
+    "archive_entries_verified": 4,
+    "archive_manifest_sha256": "28dfaaaba77a91a2ad962dbf7cd36bf5f0c1595b37bde817710361c57f9c789c",
+    "case": "round4-bench-context",
+    "missing_markers_in_clean": {},
+    "original_block": "資料不足・ブロック",
+    "pin": "9910c6095f2e30df9125d01d14db9d96b23734c8",
+    "recovered_dependencies": {},
+    "recovered_main": {}
+  },
+  "A113": {
+    "archive_entries_verified": 10,
+    "archive_manifest_sha256": "d2b25986d392d6b51c1eca7a8728627b3c42709ed2073fafb0be369abdae4666",
+    "case": "round4-legend-register",
+    "missing_markers_in_clean": {},
+    "original_block": "資料不足・ブロック",
+    "pin": "b631913e70cd21312e8292b4b91d9ed98c492f2e",
+    "recovered_dependencies": {},
+    "recovered_main": {}
+  },
+  "A121": {
+    "archive_entries_verified": 7,
+    "archive_manifest_sha256": "c567028831214194a64fd171a268e9613d9e88812688d1fdebcc6bdb6d999d74",
+    "case": "round4-root-control",
+    "missing_markers_in_clean": {},
+    "original_block": "資料不足・ブロック",
+    "pin": "bb09ada1cbc5635a79db23662f43127748c4fbad",
+    "recovered_dependencies": {},
+    "recovered_main": {}
+  }
+}
