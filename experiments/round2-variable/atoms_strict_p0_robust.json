@@ -1,0 +1,230 @@
+{
+  "cap": 23,
+  "depth_limit": null,
+  "layout": {
+    "lines": 1862,
+    "glyphs": 51482,
+    "groups": 36,
+    "pages": 149,
+    "comma_lines": 506,
+    "comma_glyphs": 16023,
+    "layout_hash": "2ca0741e7cf6151fa2ce545cfa0eb008042c50dd4d630eacf180c99a36dbd99b"
+  },
+  "stats": {
+    "nodes": 19,
+    "forced": 8,
+    "branches": 5,
+    "pruned": 4
+  },
+  "solutions": [
+    {
+      "internal": [],
+      "leaf": [
+        "C",
+        "Q",
+        "S",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "h",
+        "i",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "y"
+      ],
+      "observed": {
+        "C": 3340,
+        "Q": 2061,
+        "S": 1668,
+        "a": 3798,
+        "c": 857,
+        "d": 3620,
+        "e": 6305,
+        "f": 115,
+        "h": 857,
+        "i": 3387,
+        "k": 3762,
+        "l": 3384,
+        "m": 108,
+        "n": 1883,
+        "o": 5686,
+        "p": 371,
+        "q": 99,
+        "r": 1863,
+        "s": 573,
+        "t": 2053,
+        "y": 5692
+      },
+      "types": 21,
+      "occurrences": 51482,
+      "raw": 51482,
+      "longest": 1,
+      "multi_fraction": 0.0,
+      "ratio_units_per_raw": 1.0
+    },
+    {
+      "internal": [
+        "c",
+        "cf",
+        "ck",
+        "cp",
+        "ct"
+      ],
+      "leaf": [
+        "C",
+        "Q",
+        "S",
+        "a",
+        "cfh",
+        "ckh",
+        "cph",
+        "cth",
+        "d",
+        "e",
+        "f",
+        "i",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "y"
+      ],
+      "observed": {
+        "C": 3340,
+        "Q": 2061,
+        "S": 1668,
+        "a": 3798,
+        "cfh": 23,
+        "ckh": 383,
+        "cph": 65,
+        "cth": 386,
+        "d": 3620,
+        "e": 6305,
+        "f": 92,
+        "i": 3387,
+        "k": 3379,
+        "l": 3384,
+        "m": 108,
+        "n": 1883,
+        "o": 5686,
+        "p": 306,
+        "q": 99,
+        "r": 1863,
+        "s": 573,
+        "t": 1667,
+        "y": 5692
+      },
+      "types": 23,
+      "occurrences": 49768,
+      "raw": 51482,
+      "longest": 3,
+      "multi_fraction": 0.04993978477914611,
+      "ratio_units_per_raw": 0.9667068101472359
+    }
+  ],
+  "proof": {
+    "must": [
+      "C",
+      "Q",
+      "S",
+      "d",
+      "o",
+      "y"
+    ],
+    "after": {
+      "must": [
+        "a",
+        "e",
+        "k",
+        "l",
+        "r",
+        "s",
+        "t"
+      ],
+      "after": {
+        "must": [
+          "f",
+          "i",
+          "m",
+          "n",
+          "p",
+          "q"
+        ],
+        "after": {
+          "choice": "c",
+          "stop": {
+            "must": [
+              "h"
+            ],
+            "after": {
+              "solution": 0
+            }
+          },
+          "extend": {
+            "choice": "ct",
+            "stop": {
+              "overflow": 24
+            },
+            "extend": {
+              "must": [
+                "cth"
+              ],
+              "after": {
+                "choice": "ck",
+                "stop": {
+                  "overflow": 24
+                },
+                "extend": {
+                  "must": [
+                    "ckh"
+                  ],
+                  "after": {
+                    "choice": "cp",
+                    "stop": {
+                      "overflow": 24
+                    },
+                    "extend": {
+                      "must": [
+                        "cph"
+                      ],
+                      "after": {
+                        "choice": "cf",
+                        "stop": {
+                          "overflow": 24
+                        },
+                        "extend": {
+                          "must": [
+                            "cfh"
+                          ],
+                          "after": {
+                            "solution": 1
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

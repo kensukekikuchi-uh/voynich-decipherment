@@ -1,0 +1,110 @@
+{
+  "cap": 23,
+  "depth_limit": null,
+  "layout": {
+    "lines": 1950,
+    "glyphs": 54475,
+    "groups": 36,
+    "pages": 152,
+    "comma_lines": 514,
+    "comma_glyphs": 16639,
+    "layout_hash": "8de4921be30ca9557859cfa1b86bd1bfc934a91bf89daa79022cd206176a0640"
+  },
+  "stats": {
+    "nodes": 4,
+    "forced": 3
+  },
+  "solutions": [
+    {
+      "internal": [],
+      "leaf": [
+        "C",
+        "Q",
+        "S",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "h",
+        "i",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "y"
+      ],
+      "observed": {
+        "C": 2165,
+        "Q": 2149,
+        "S": 1342,
+        "a": 3891,
+        "c": 2128,
+        "d": 3755,
+        "e": 6504,
+        "f": 119,
+        "h": 2495,
+        "i": 3481,
+        "k": 3842,
+        "l": 3460,
+        "m": 109,
+        "n": 1936,
+        "o": 5785,
+        "p": 382,
+        "q": 85,
+        "r": 1900,
+        "s": 950,
+        "t": 2120,
+        "y": 5877
+      },
+      "types": 21,
+      "occurrences": 54475,
+      "raw": 54475,
+      "longest": 1,
+      "multi_fraction": 0.0,
+      "ratio_units_per_raw": 1.0
+    }
+  ],
+  "proof": {
+    "must": [
+      "C",
+      "Q",
+      "S",
+      "d",
+      "o",
+      "s",
+      "y"
+    ],
+    "after": {
+      "must": [
+        "a",
+        "c",
+        "e",
+        "f",
+        "h",
+        "k",
+        "l",
+        "p",
+        "q",
+        "r",
+        "t"
+      ],
+      "after": {
+        "must": [
+          "i",
+          "m",
+          "n"
+        ],
+        "after": {
+          "solution": 0
+        }
+      }
+    }
+  }
+}
