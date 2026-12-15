@@ -1,0 +1,442 @@
+{
+ "committed": {
+  "PLAN.md": "1fbfbbbdac9d978b41ecbc6540af0a65d42c3317f7be5614ce7958f696c4a271",
+  "PREDICTIONS.md": "3b60d1a6c6fc67ba1ae6de46d1447e645a95c3fdd45988cd89732770bf9e4a47",
+  "REGISTER.md": "d711e4fa35075e4f9ea46791eafc6ca51361755013feaed323d1b932a855e93f",
+  "inventory.json": "16b52be8a297b6c7f9b4a34ae4108effcc2fe802d7a178225b93bf9e6a7353a0"
+ },
+ "common_strict": {
+  "any_hit": 4,
+  "ge": 4,
+  "n": 6,
+  "reference": "RS0N?",
+  "rows": {
+   "23": {
+    "code": "RS0N?",
+    "matches": [
+     "part",
+     "root"
+    ],
+    "part_and_trait": true,
+    "total": 2
+   },
+   "24": {
+    "code": "BMUNF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "25": {
+    "code": "BSDNF",
+    "matches": [
+     "root"
+    ],
+    "part_and_trait": false,
+    "total": 1
+   },
+   "26": {
+    "code": "BSDNC",
+    "matches": [
+     "root"
+    ],
+    "part_and_trait": false,
+    "total": 1
+   },
+   "28": {
+    "code": "RM0NF",
+    "matches": [
+     "part"
+    ],
+    "part_and_trait": false,
+    "total": 1
+   },
+   "30": {
+    "code": "BMDNF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   }
+  },
+  "satisfying": 1,
+  "target": 25,
+  "target_meets": false,
+  "target_score": 1
+ },
+ "common_unblinded": {
+  "any_hit": 6,
+  "ge": 6,
+  "n": 10,
+  "reference": "RS0N?",
+  "rows": {
+   "23": {
+    "code": "RS0N?",
+    "matches": [
+     "part",
+     "root"
+    ],
+    "part_and_trait": true,
+    "total": 2
+   },
+   "24": {
+    "code": "BMUNF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "25": {
+    "code": "BSDNF",
+    "matches": [
+     "root"
+    ],
+    "part_and_trait": false,
+    "total": 1
+   },
+   "26": {
+    "code": "BSDNC",
+    "matches": [
+     "root"
+    ],
+    "part_and_trait": false,
+    "total": 1
+   },
+   "27": {
+    "code": "BSDNF",
+    "matches": [
+     "root"
+    ],
+    "part_and_trait": false,
+    "total": 1
+   },
+   "28": {
+    "code": "RM0NF",
+    "matches": [
+     "part"
+    ],
+    "part_and_trait": false,
+    "total": 1
+   },
+   "29": {
+    "code": "BSUNC",
+    "matches": [
+     "root"
+    ],
+    "part_and_trait": false,
+    "total": 1
+   },
+   "30": {
+    "code": "BMDNF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "31": {
+    "code": "BMUNF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "32": {
+    "code": "BM?Y?",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   }
+  },
+  "satisfying": 1,
+  "target": 25,
+  "target_meets": false,
+  "target_score": 1
+ },
+ "files": {
+  "reference.png": "9c448d3076071769f8d9321f431cbdd26c7487e1a227c2bb45e17ab535c61b18",
+  "set.png": "0b14fbd4a3558c6b895e7fc8432ad5171355a3da379673aee5d2942a1f8219aa"
+ },
+ "full_scope": {
+  "IT2a-n.txt": [
+   [
+    "f67r1.9",
+    "Ri"
+   ],
+   [
+    "f88r.5",
+    "Lf"
+   ],
+   [
+    "f99v.9",
+    "Lf"
+   ]
+  ],
+  "RF1b-e.txt": [
+   [
+    "f67r1.9",
+    "Ri"
+   ],
+   [
+    "f88r.5",
+    "Lf"
+   ],
+   [
+    "f99v.9",
+    "Lf"
+   ]
+  ],
+  "ZL3b-n.txt": [
+   [
+    "f67r1.9",
+    "Ri"
+   ],
+   [
+    "f88r.5",
+    "Lf"
+   ],
+   [
+    "f99v.9",
+    "Lf"
+   ]
+  ]
+ },
+ "key": {
+  "A": 12,
+  "B": 1,
+  "C": 7,
+  "D": 10,
+  "E": 6,
+  "F": 5,
+  "G": 3,
+  "H": 4,
+  "I": 8,
+  "J": 2,
+  "K": 9,
+  "L": 11
+ },
+ "main": {
+  "any_hit": 3,
+  "ge": 1,
+  "n": 12,
+  "reference": "RS0N?",
+  "rows": {
+   "A": {
+    "code": "??UN?",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "B": {
+    "code": "BF?NF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "C": {
+    "code": "?F??C",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "D": {
+    "code": "BFUNF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "E": {
+    "code": "BMDNC",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "F": {
+    "code": "BFUNF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "G": {
+    "code": "?F?NF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "H": {
+    "code": "RS0N?",
+    "matches": [
+     "part",
+     "root"
+    ],
+    "part_and_trait": true,
+    "total": 2
+   },
+   "I": {
+    "code": "?M?N?",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "J": {
+    "code": "RM0NF",
+    "matches": [
+     "part"
+    ],
+    "part_and_trait": false,
+    "total": 1
+   },
+   "K": {
+    "code": "BSUNF",
+    "matches": [
+     "root"
+    ],
+    "part_and_trait": false,
+    "total": 1
+   },
+   "L": {
+    "code": "BF??F",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   }
+  },
+  "satisfying": 1,
+  "target": "H",
+  "target_meets": true,
+  "target_score": 2
+ },
+ "row": {
+  "any_hit": 2,
+  "ge": 1,
+  "n": 5,
+  "reference": "RS0N?",
+  "rows": {
+   "B": {
+    "code": "BF?NF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "F": {
+    "code": "BFUNF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "G": {
+    "code": "?F?NF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "H": {
+    "code": "RS0N?",
+    "matches": [
+     "part",
+     "root"
+    ],
+    "part_and_trait": true,
+    "total": 2
+   },
+   "J": {
+    "code": "RM0NF",
+    "matches": [
+     "part"
+    ],
+    "part_and_trait": false,
+    "total": 1
+   }
+  },
+  "satisfying": 1,
+  "target": "H",
+  "target_meets": true,
+  "target_score": 2
+ },
+ "weaker_alt_J": {
+  "any_hit": 3,
+  "ge": 2,
+  "n": 12,
+  "reference": "RS0N?",
+  "rows": {
+   "A": {
+    "code": "??UN?",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "B": {
+    "code": "BF?NF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "C": {
+    "code": "?F??C",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "D": {
+    "code": "BFUNF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "E": {
+    "code": "BMDNC",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "F": {
+    "code": "BFUNF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "G": {
+    "code": "?F?NF",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "H": {
+    "code": "RS0N?",
+    "matches": [
+     "part",
+     "root"
+    ],
+    "part_and_trait": true,
+    "total": 2
+   },
+   "I": {
+    "code": "?M?N?",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   },
+   "J": {
+    "code": "RS0NF",
+    "matches": [
+     "part",
+     "root"
+    ],
+    "part_and_trait": true,
+    "total": 2
+   },
+   "K": {
+    "code": "BSUNF",
+    "matches": [
+     "root"
+    ],
+    "part_and_trait": false,
+    "total": 1
+   },
+   "L": {
+    "code": "BF??F",
+    "matches": [],
+    "part_and_trait": false,
+    "total": 0
+   }
+  },
+  "satisfying": 2,
+  "target": "H",
+  "target_meets": true,
+  "target_score": 2
+ }
+}

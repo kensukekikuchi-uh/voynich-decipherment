@@ -1,0 +1,261 @@
+{
+ "admitted_by_file": [
+  159,
+  169,
+  150
+ ],
+ "controls": "passed",
+ "cross_repeats": 4,
+ "distinct": 99,
+ "distinct_repeats": 5,
+ "files": {
+  "IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+  "RF1b-e.txt": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782",
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+ },
+ "lf_loci": [
+  194,
+  195,
+  194
+ ],
+ "primary": 0,
+ "repeats": [
+  {
+   "cross": 1,
+   "decoy_slots": [],
+   "form": "otoky",
+   "lf": [
+    2,
+    2,
+    2
+   ],
+   "p0": [
+    0,
+    0,
+    0
+   ],
+   "primary": false,
+   "proposed": null,
+   "reason": [
+    "both seen"
+   ],
+   "signs": 5,
+   "sites": [
+    {
+     "flags": "",
+     "locus": "f88r.5",
+     "order": 4,
+     "panel": "f88r",
+     "seen": true,
+     "sheet": "O2"
+    },
+    {
+     "flags": "102",
+     "locus": "f99v.9",
+     "order": 103,
+     "panel": "f99v",
+     "seen": true,
+     "sheet": "S1"
+    }
+   ],
+   "unseen": 0
+  },
+  {
+   "cross": 1,
+   "decoy_slots": [
+    "f89r1.2",
+    "f89r1.3",
+    "f89r1.5",
+    "f89r1.13",
+    "f89r1.25"
+   ],
+   "form": "otoldy",
+   "lf": [
+    3,
+    3,
+    2
+   ],
+   "p0": [
+    5,
+    6,
+    6
+   ],
+   "primary": false,
+   "proposed": [
+    "f99v.2",
+    "f89r1.4"
+   ],
+   "reason": [
+    "frequent"
+   ],
+   "signs": 6,
+   "sites": [
+    {
+     "flags": "",
+     "locus": "f89r1.4",
+     "order": 25,
+     "panel": "f89r1",
+     "seen": false,
+     "sheet": "O2"
+    },
+    {
+     "flags": "95b",
+     "locus": "f99v.2",
+     "order": 96,
+     "panel": "f99v",
+     "seen": true,
+     "sheet": "S1"
+    }
+   ],
+   "unseen": 1
+  },
+  {
+   "cross": 1,
+   "decoy_slots": [],
+   "form": "otaly",
+   "lf": [
+    2,
+    2,
+    2
+   ],
+   "p0": [
+    8,
+    10,
+    10
+   ],
+   "primary": false,
+   "proposed": null,
+   "reason": [
+    "frequent",
+    "both seen"
+   ],
+   "signs": 5,
+   "sites": [
+    {
+     "flags": "",
+     "locus": "f88r.6",
+     "order": 5,
+     "panel": "f88r",
+     "seen": true,
+     "sheet": "O2"
+    },
+    {
+     "flags": "99",
+     "locus": "f99v.6",
+     "order": 100,
+     "panel": "f99v",
+     "seen": true,
+     "sheet": "S1"
+    }
+   ],
+   "unseen": 0
+  },
+  {
+   "cross": 1,
+   "decoy_slots": [],
+   "form": "okol",
+   "lf": [
+    3,
+    2,
+    2
+   ],
+   "p0": [
+    53,
+    67,
+    60
+   ],
+   "primary": false,
+   "proposed": null,
+   "reason": [
+    "frequent",
+    "both seen"
+   ],
+   "signs": 4,
+   "sites": [
+    {
+     "flags": "",
+     "locus": "f88r.15",
+     "order": 8,
+     "panel": "f88r",
+     "seen": true,
+     "sheet": "O2"
+    },
+    {
+     "flags": "",
+     "locus": "f101v.10",
+     "order": 156,
+     "panel": "f101v",
+     "seen": true,
+     "sheet": "S2"
+    }
+   ],
+   "unseen": 0
+  },
+  {
+   "cross": 0,
+   "decoy_slots": [],
+   "form": "oky",
+   "lf": [
+    2,
+    2,
+    2
+   ],
+   "p0": [
+    80,
+    91,
+    87
+   ],
+   "primary": false,
+   "proposed": null,
+   "reason": [
+    "short",
+    "frequent",
+    "same sheet"
+   ],
+   "signs": 3,
+   "sites": [
+    {
+     "flags": "70",
+     "locus": "f99r.4",
+     "order": 68,
+     "panel": "f99r",
+     "seen": true,
+     "sheet": "S1"
+    },
+    {
+     "flags": "84",
+     "locus": "f99r.24",
+     "order": 83,
+     "panel": "f99r",
+     "seen": true,
+     "sheet": "S1"
+    }
+   ],
+   "unseen": 0
+  }
+ ],
+ "sheets": {
+  "O2": [
+   "f88r",
+   "f88v",
+   "f89r1",
+   "f89r2",
+   "f89v1",
+   "f89v2"
+  ],
+  "S1": [
+   "f102r1",
+   "f102r2",
+   "f102v1",
+   "f102v2",
+   "f99r",
+   "f99v"
+  ],
+  "S2": [
+   "f100r",
+   "f100v",
+   "f101v"
+  ]
+ },
+ "three_agree": 104
+}
