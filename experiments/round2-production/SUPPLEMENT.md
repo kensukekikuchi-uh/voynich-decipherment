@@ -1,0 +1,8 @@
+# Supplementary direction check, locked after observing PLAN B primary and before calculating the directional contrasts
+
+The last→first 40-word Y-shaped join ranked above the other four across ZL, IT, RF, yet at 20 words this individual advantage fell away. Test whether the observed transition is stronger in the physical *direction* rather than simply due to a similar vocabulary across the sheet. For the same Q13 pages, IDF, clean words, width 40 (also 20 and 80), compute all four 5×5 matrices: last→first, first→last (equivalent to reverse for symmetric cosine), first→first, last→last. Primary directional contrast = physical diagonal mean of last→first minus the mean of the three other diagonals; compare this single fixed contrast to the 120 right-side permutations. Also compute lexical similarity for whole pages. Since alternative tests are prompted by the original observation, these are exploratory diagnostics, not independent confirmation.
+
+The hand-control windows count ordinary P0 lines only (f105r.10, f114r.34 are Pr and excluded, per plan). Where the alternate transcription has a different P0 row set, skip its page in the alternate-text test.
+
+Optional exploratory correction map: use the full set of 12 already selected photographs listed in René Zandbergen's "Apparent lack of corrections", https://voynich.nu/writing.html. Recover corresponding source coordinates by image correlation, excluding weak or ambiguous matches. Treat as source-selected emendation *candidates*, not ground truth or an estimate of incidence. Compare the f112r clip with the ZL note: even if they differ, keep both. No count of personal scribal errors.
+
