@@ -1,0 +1,3544 @@
+{
+ "demo": {
+  "commit": "eb35478089cfd4b74d83faa886fde5d6109574de",
+  "csv_records": 100,
+  "types": 90,
+  "all_simulated": true,
+  "noninjectivity_if_payload_hidden": [
+   90,
+   1
+  ],
+  "exact_round_trips": 90,
+  "single_example": [
+   [
+    "qokeedy",
+    "Noun",
+    "simulated meaning for qokeedy"
+   ],
+   [
+    "chedy",
+    "Unknown",
+    "❓ chedy"
+   ],
+   [
+    "qokaiin",
+    "Unknown",
+    "❓ qokaiin"
+   ],
+   [
+    "ol",
+    "Unknown",
+    "❓ ol"
+   ],
+   [
+    "daiin",
+    "Unknown",
+    "❓ daiin"
+   ]
+  ],
+  "part_of_speech_matches": 1,
+  "target_gloss_matches": 0,
+  "CSV_sizes": [
+   5,
+   2,
+   2
+  ],
+  "test1_exact_text": [
+   [
+    "T1-001",
+    false
+   ],
+   [
+    "T1-002",
+    false
+   ],
+   [
+    "T1-003",
+    false
+   ],
+   [
+    "T1-004",
+    false
+   ],
+   [
+    "T1-005",
+    false
+   ]
+  ],
+  "test2_demonstration": [
+   [
+    "T2-001",
+    [
+     [
+      "qokeedy",
+      "Noun",
+      "simulated meaning for qokeedy"
+     ],
+     [
+      "chedal",
+      "Unknown",
+      "❓ chedal"
+     ],
+     [
+      "okeedy",
+      "Unknown",
+      "❓ okeedy"
+     ],
+     [
+      "qokaiin",
+      "Unknown",
+      "❓ qokaiin"
+     ]
+    ]
+   ],
+   [
+    "T2-002",
+    [
+     [
+      "cheol",
+      "Unknown",
+      "❓ cheol"
+     ],
+     [
+      "lchedy",
+      "Unknown",
+      "❓ lchedy"
+     ],
+     [
+      "qotedy",
+      "Unknown",
+      "❓ qotedy"
+     ],
+     [
+      "choraiin",
+      "Unknown",
+      "❓ choraiin"
+     ]
+    ]
+   ]
+  ],
+  "test3_lookup_prompt_as_single_value": [
+   [
+    "T3-001",
+    null
+   ],
+   [
+    "T3-002",
+    null
+   ]
+  ]
+ },
+ "queries": {
+  "T2-001": [
+   "qokeedy",
+   "chedal",
+   "okeedy",
+   "qokaiin"
+  ],
+  "T2-002": [
+   "cheol",
+   "lchedy",
+   "qotedy",
+   "choraiin"
+  ],
+  "T3-001": [
+   "qokeedy",
+   "chedal",
+   "qokaiin",
+   "choraiin"
+  ],
+  "T3-002": [
+   "cheol",
+   "lchedy",
+   "qotedy"
+  ],
+  "synthetic1": [
+   "chedy",
+   "qokedy",
+   "qokaiin",
+   "ol",
+   "shol"
+  ],
+  "synthetic2": [
+   "dain",
+   "qokeedy",
+   "okaiin",
+   "ol",
+   "chedy"
+  ],
+  "control": [
+   "kor",
+   "shedy",
+   "otedy",
+   "qotedy",
+   "otedar"
+  ]
+ },
+ "control_row": "f84v.3",
+ "native": {
+  "IT": {
+   "file": [
+    "structure/IT2a-n.txt",
+    "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5"
+   ],
+   "loci": 51,
+   "tests": {
+    "cited": {
+     "unspaced_f84v": [],
+     "unspaced_entire": [],
+     "split": {
+      "windows": 333,
+      "same_row_windows": 163,
+      "exact": [],
+      "min_changed": 3,
+      "where_n": 2,
+      "example": [
+       [
+        [
+         "f84v.25",
+         4
+        ],
+        [
+         "f84v.26",
+         2
+        ],
+        [
+         "okal",
+         "chedy",
+         "chedy",
+         "ol",
+         "qokar"
+        ]
+       ],
+       [
+        [
+         "f84v.38",
+         2
+        ],
+        [
+         "f84v.38",
+         6
+        ],
+        [
+         "qokeedy",
+         "okedy",
+         "dolor",
+         "ol",
+         "chedy"
+        ]
+       ]
+      ]
+     },
+     "fused": {
+      "windows": 333,
+      "same_row_windows": 163,
+      "exact": [],
+      "min_changed": 3,
+      "where_n": 2,
+      "example": [
+       [
+        [
+         "f84v.25",
+         4
+        ],
+        [
+         "f84v.26",
+         2
+        ],
+        [
+         "okal",
+         "chedy",
+         "chedy",
+         "ol",
+         "qokar"
+        ]
+       ],
+       [
+        [
+         "f84v.38",
+         2
+        ],
+        [
+         "f84v.38",
+         6
+        ],
+        [
+         "qokeedy",
+         "okedy",
+         "dolor",
+         "ol",
+         "chedy"
+        ]
+       ]
+      ]
+     }
+    },
+    "control": {
+     "unspaced_f84v": [
+      "f84v.3"
+     ],
+     "unspaced_entire": [
+      "f84v.3"
+     ],
+     "split": {
+      "windows": 333,
+      "same_row_windows": 163,
+      "exact": [
+       [
+        [
+         "f84v.3",
+         1
+        ],
+        [
+         "f84v.3",
+         5
+        ]
+       ]
+      ],
+      "min_changed": 0,
+      "where_n": 1,
+      "example": [
+       [
+        [
+         "f84v.3",
+         1
+        ],
+        [
+         "f84v.3",
+         5
+        ],
+        [
+         "kor",
+         "shedy",
+         "otedy",
+         "qotedy",
+         "otedar"
+        ]
+       ]
+      ]
+     },
+     "fused": {
+      "windows": 333,
+      "same_row_windows": 163,
+      "exact": [
+       [
+        [
+         "f84v.3",
+         1
+        ],
+        [
+         "f84v.3",
+         5
+        ]
+       ]
+      ],
+      "min_changed": 0,
+      "where_n": 1,
+      "example": [
+       [
+        [
+         "f84v.3",
+         1
+        ],
+        [
+         "f84v.3",
+         5
+        ],
+        [
+         "kor",
+         "shedy",
+         "otedy",
+         "qotedy",
+         "otedar"
+        ]
+       ]
+      ]
+     }
+    },
+    "T2-001": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "T2-002": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "T3-001": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "T3-002": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "synthetic1": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "synthetic2": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "1-1": {
+     "unspaced_f84v_end_rows_n": 6,
+     "unspaced_all_end_rows_n": 263,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.8",
+        3
+       ],
+       [
+        "f84v.8",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.10",
+        4
+       ],
+       [
+        "f84v.10",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        2
+       ],
+       [
+        "f84v.15",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.18",
+        2
+       ],
+       [
+        "f84v.18",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.20",
+        5
+       ],
+       [
+        "f84v.20",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        2
+       ],
+       [
+        "f84v.38",
+        2
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.8",
+        3
+       ],
+       [
+        "f84v.8",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.10",
+        4
+       ],
+       [
+        "f84v.10",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        2
+       ],
+       [
+        "f84v.15",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.18",
+        2
+       ],
+       [
+        "f84v.18",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.20",
+        5
+       ],
+       [
+        "f84v.20",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        2
+       ],
+       [
+        "f84v.38",
+        2
+       ]
+      ]
+     ]
+    },
+    "1-2": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 7,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "1-3": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "1-4": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "2-2": {
+     "unspaced_f84v_end_rows_n": 15,
+     "unspaced_all_end_rows_n": 971,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.13",
+        2
+       ],
+       [
+        "f84v.13",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        12
+       ],
+       [
+        "f84v.14",
+        12
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        8
+       ],
+       [
+        "f84v.15",
+        8
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        3
+       ],
+       [
+        "f84v.16",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        3
+       ],
+       [
+        "f84v.17",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        7
+       ],
+       [
+        "f84v.17",
+        7
+       ]
+      ],
+      [
+       [
+        "f84v.25",
+        5
+       ],
+       [
+        "f84v.25",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.25",
+        6
+       ],
+       [
+        "f84v.25",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.34",
+        3
+       ],
+       [
+        "f84v.34",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        8
+       ],
+       [
+        "f84v.35",
+        8
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        6
+       ],
+       [
+        "f84v.38",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.41",
+        6
+       ],
+       [
+        "f84v.41",
+        6
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.13",
+        2
+       ],
+       [
+        "f84v.13",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        12
+       ],
+       [
+        "f84v.14",
+        12
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        8
+       ],
+       [
+        "f84v.15",
+        8
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        3
+       ],
+       [
+        "f84v.16",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        3
+       ],
+       [
+        "f84v.17",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        7
+       ],
+       [
+        "f84v.17",
+        7
+       ]
+      ],
+      [
+       [
+        "f84v.25",
+        5
+       ],
+       [
+        "f84v.25",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.25",
+        6
+       ],
+       [
+        "f84v.25",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.34",
+        3
+       ],
+       [
+        "f84v.34",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        8
+       ],
+       [
+        "f84v.35",
+        8
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        6
+       ],
+       [
+        "f84v.38",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.41",
+        6
+       ],
+       [
+        "f84v.41",
+        6
+       ]
+      ]
+     ]
+    },
+    "2-3": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 28,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "2-4": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 1,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "2-5": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "3-3": {
+     "unspaced_f84v_end_rows_n": 2,
+     "unspaced_all_end_rows_n": 253,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.25",
+        1
+       ],
+       [
+        "f84v.25",
+        1
+       ]
+      ],
+      [
+       [
+        "f84v.37",
+        2
+       ],
+       [
+        "f84v.37",
+        2
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.25",
+        1
+       ],
+       [
+        "f84v.25",
+        1
+       ]
+      ],
+      [
+       [
+        "f84v.37",
+        2
+       ],
+       [
+        "f84v.37",
+        2
+       ]
+      ]
+     ]
+    },
+    "3-4": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 21,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "3-5": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "4-4": {
+     "unspaced_f84v_end_rows_n": 36,
+     "unspaced_all_end_rows_n": 3061,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.7",
+        2
+       ],
+       [
+        "f84v.7",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        3
+       ],
+       [
+        "f84v.11",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        4
+       ],
+       [
+        "f84v.14",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        11
+       ],
+       [
+        "f84v.14",
+        11
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        6
+       ],
+       [
+        "f84v.15",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        2
+       ],
+       [
+        "f84v.16",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        11
+       ],
+       [
+        "f84v.16",
+        11
+       ]
+      ],
+      [
+       [
+        "f84v.18",
+        10
+       ],
+       [
+        "f84v.18",
+        10
+       ]
+      ],
+      [
+       [
+        "f84v.26",
+        1
+       ],
+       [
+        "f84v.26",
+        1
+       ]
+      ],
+      [
+       [
+        "f84v.30",
+        2
+       ],
+       [
+        "f84v.30",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.34",
+        2
+       ],
+       [
+        "f84v.34",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        2
+       ],
+       [
+        "f84v.35",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        5
+       ],
+       [
+        "f84v.35",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.36",
+        8
+       ],
+       [
+        "f84v.36",
+        8
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        5
+       ],
+       [
+        "f84v.38",
+        5
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.7",
+        2
+       ],
+       [
+        "f84v.7",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        3
+       ],
+       [
+        "f84v.11",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        4
+       ],
+       [
+        "f84v.14",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        11
+       ],
+       [
+        "f84v.14",
+        11
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        6
+       ],
+       [
+        "f84v.15",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        2
+       ],
+       [
+        "f84v.16",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        11
+       ],
+       [
+        "f84v.16",
+        11
+       ]
+      ],
+      [
+       [
+        "f84v.18",
+        10
+       ],
+       [
+        "f84v.18",
+        10
+       ]
+      ],
+      [
+       [
+        "f84v.26",
+        1
+       ],
+       [
+        "f84v.26",
+        1
+       ]
+      ],
+      [
+       [
+        "f84v.30",
+        2
+       ],
+       [
+        "f84v.30",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.34",
+        2
+       ],
+       [
+        "f84v.34",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        2
+       ],
+       [
+        "f84v.35",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        5
+       ],
+       [
+        "f84v.35",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.36",
+        8
+       ],
+       [
+        "f84v.36",
+        8
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        5
+       ],
+       [
+        "f84v.38",
+        5
+       ]
+      ]
+     ]
+    },
+    "4-5": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 168,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "5-5": {
+     "unspaced_f84v_end_rows_n": 9,
+     "unspaced_all_end_rows_n": 1156,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.4",
+        6
+       ],
+       [
+        "f84v.4",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        5
+       ],
+       [
+        "f84v.11",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        9
+       ],
+       [
+        "f84v.11",
+        9
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        3
+       ],
+       [
+        "f84v.15",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        4
+       ],
+       [
+        "f84v.17",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.28",
+        6
+       ],
+       [
+        "f84v.28",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.29",
+        4
+       ],
+       [
+        "f84v.29",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.31",
+        2
+       ],
+       [
+        "f84v.31",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.37",
+        6
+       ],
+       [
+        "f84v.37",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.40",
+        6
+       ],
+       [
+        "f84v.40",
+        6
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.4",
+        6
+       ],
+       [
+        "f84v.4",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        5
+       ],
+       [
+        "f84v.11",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        9
+       ],
+       [
+        "f84v.11",
+        9
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        3
+       ],
+       [
+        "f84v.15",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        4
+       ],
+       [
+        "f84v.17",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.28",
+        6
+       ],
+       [
+        "f84v.28",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.29",
+        4
+       ],
+       [
+        "f84v.29",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.31",
+        2
+       ],
+       [
+        "f84v.31",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.37",
+        6
+       ],
+       [
+        "f84v.37",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.40",
+        6
+       ],
+       [
+        "f84v.40",
+        6
+       ]
+      ]
+     ]
+    }
+   },
+   "query_minimum": [
+    8,
+    "qokedyshedydaindaiin",
+    "====D==S====DDS==D=DD=====",
+    [
+     "f84v.28"
+    ]
+   ],
+   "single_locus_minimum": [
+    8,
+    "qokedyshedydaindaiin",
+    "====D==S====DDS==D=DD=====",
+    [
+     "f84v.28"
+    ]
+   ],
+   "permutations_f84v": 0,
+   "permutations_any_face": 0
+  },
+  "ZL": {
+   "file": [
+    "ZL3b-n.txt",
+    "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+   ],
+   "loci": 51,
+   "tests": {
+    "cited": {
+     "unspaced_f84v": [],
+     "unspaced_entire": [],
+     "split": {
+      "windows": 337,
+      "same_row_windows": 166,
+      "exact": [],
+      "min_changed": 3,
+      "where_n": 2,
+      "example": [
+       [
+        [
+         "f84v.25",
+         4
+        ],
+        [
+         "f84v.26",
+         2
+        ],
+        [
+         "okal",
+         "chedy",
+         "chedy",
+         "ol",
+         "qokar"
+        ]
+       ],
+       [
+        [
+         "f84v.38",
+         2
+        ],
+        [
+         "f84v.38",
+         6
+        ],
+        [
+         "qokeedy",
+         "okedy",
+         "dolor",
+         "ol",
+         "chedy"
+        ]
+       ]
+      ]
+     },
+     "fused": {
+      "windows": 316,
+      "same_row_windows": 146,
+      "exact": [],
+      "min_changed": 3,
+      "where_n": 1,
+      "example": [
+       [
+        [
+         "f84v.38",
+         2
+        ],
+        [
+         "f84v.38",
+         6
+        ],
+        [
+         "qokeedy",
+         "okedy",
+         "dolor",
+         "ol",
+         "chedy"
+        ]
+       ]
+      ]
+     }
+    },
+    "control": {
+     "unspaced_f84v": [
+      "f84v.3"
+     ],
+     "unspaced_entire": [
+      "f84v.3"
+     ],
+     "split": {
+      "windows": 337,
+      "same_row_windows": 166,
+      "exact": [
+       [
+        [
+         "f84v.3",
+         1
+        ],
+        [
+         "f84v.3",
+         5
+        ]
+       ]
+      ],
+      "min_changed": 0,
+      "where_n": 1,
+      "example": [
+       [
+        [
+         "f84v.3",
+         1
+        ],
+        [
+         "f84v.3",
+         5
+        ],
+        [
+         "kor",
+         "shedy",
+         "otedy",
+         "qotedy",
+         "otedar"
+        ]
+       ]
+      ]
+     },
+     "fused": {
+      "windows": 316,
+      "same_row_windows": 146,
+      "exact": [
+       [
+        [
+         "f84v.3",
+         1
+        ],
+        [
+         "f84v.3",
+         5
+        ]
+       ]
+      ],
+      "min_changed": 0,
+      "where_n": 1,
+      "example": [
+       [
+        [
+         "f84v.3",
+         1
+        ],
+        [
+         "f84v.3",
+         5
+        ],
+        [
+         "kor",
+         "shedy",
+         "otedy",
+         "qotedy",
+         "otedar"
+        ]
+       ]
+      ]
+     }
+    },
+    "T2-001": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "T2-002": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "T3-001": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "T3-002": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "synthetic1": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "synthetic2": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "1-1": {
+     "unspaced_f84v_end_rows_n": 5,
+     "unspaced_all_end_rows_n": 269,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.8",
+        3
+       ],
+       [
+        "f84v.8",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.10",
+        4
+       ],
+       [
+        "f84v.10",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.18",
+        2
+       ],
+       [
+        "f84v.18",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        2
+       ],
+       [
+        "f84v.38",
+        2
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.8",
+        3
+       ],
+       [
+        "f84v.8",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.10",
+        4
+       ],
+       [
+        "f84v.10",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.18",
+        2
+       ],
+       [
+        "f84v.18",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        2
+       ],
+       [
+        "f84v.38",
+        2
+       ]
+      ]
+     ]
+    },
+    "1-2": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 7,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "1-3": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "1-4": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "2-2": {
+     "unspaced_f84v_end_rows_n": 16,
+     "unspaced_all_end_rows_n": 973,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.13",
+        2
+       ],
+       [
+        "f84v.13",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        12
+       ],
+       [
+        "f84v.14",
+        12
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        9
+       ],
+       [
+        "f84v.15",
+        9
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        3
+       ],
+       [
+        "f84v.16",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        3
+       ],
+       [
+        "f84v.17",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        7
+       ],
+       [
+        "f84v.17",
+        7
+       ]
+      ],
+      [
+       [
+        "f84v.25",
+        5
+       ],
+       [
+        "f84v.25",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.25",
+        6
+       ],
+       [
+        "f84v.25",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.34",
+        3
+       ],
+       [
+        "f84v.34",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        8
+       ],
+       [
+        "f84v.35",
+        8
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        6
+       ],
+       [
+        "f84v.38",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.41",
+        5
+       ],
+       [
+        "f84v.41",
+        5
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.13",
+        2
+       ],
+       [
+        "f84v.13",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        12
+       ],
+       [
+        "f84v.14",
+        12
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        7
+       ],
+       [
+        "f84v.15",
+        7
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        3
+       ],
+       [
+        "f84v.16",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        3
+       ],
+       [
+        "f84v.17",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        7
+       ],
+       [
+        "f84v.17",
+        7
+       ]
+      ],
+      [
+       [
+        "f84v.25",
+        5
+       ],
+       [
+        "f84v.25",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.34",
+        3
+       ],
+       [
+        "f84v.34",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        7
+       ],
+       [
+        "f84v.35",
+        7
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        6
+       ],
+       [
+        "f84v.38",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.41",
+        5
+       ],
+       [
+        "f84v.41",
+        5
+       ]
+      ]
+     ]
+    },
+    "2-3": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 27,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "2-4": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 1,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "2-5": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "3-3": {
+     "unspaced_f84v_end_rows_n": 1,
+     "unspaced_all_end_rows_n": 258,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.37",
+        2
+       ],
+       [
+        "f84v.37",
+        2
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.37",
+        2
+       ],
+       [
+        "f84v.37",
+        2
+       ]
+      ]
+     ]
+    },
+    "3-4": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 22,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "3-5": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "4-4": {
+     "unspaced_f84v_end_rows_n": 36,
+     "unspaced_all_end_rows_n": 3089,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.7",
+        2
+       ],
+       [
+        "f84v.7",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        3
+       ],
+       [
+        "f84v.11",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        4
+       ],
+       [
+        "f84v.14",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        11
+       ],
+       [
+        "f84v.14",
+        11
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        7
+       ],
+       [
+        "f84v.15",
+        7
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        2
+       ],
+       [
+        "f84v.16",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        11
+       ],
+       [
+        "f84v.16",
+        11
+       ]
+      ],
+      [
+       [
+        "f84v.18",
+        10
+       ],
+       [
+        "f84v.18",
+        10
+       ]
+      ],
+      [
+       [
+        "f84v.26",
+        1
+       ],
+       [
+        "f84v.26",
+        1
+       ]
+      ],
+      [
+       [
+        "f84v.30",
+        2
+       ],
+       [
+        "f84v.30",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.34",
+        2
+       ],
+       [
+        "f84v.34",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        2
+       ],
+       [
+        "f84v.35",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.36",
+        8
+       ],
+       [
+        "f84v.36",
+        8
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        5
+       ],
+       [
+        "f84v.38",
+        5
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.11",
+        3
+       ],
+       [
+        "f84v.11",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        4
+       ],
+       [
+        "f84v.14",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        11
+       ],
+       [
+        "f84v.14",
+        11
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        5
+       ],
+       [
+        "f84v.15",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        2
+       ],
+       [
+        "f84v.16",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.18",
+        10
+       ],
+       [
+        "f84v.18",
+        10
+       ]
+      ],
+      [
+       [
+        "f84v.26",
+        1
+       ],
+       [
+        "f84v.26",
+        1
+       ]
+      ],
+      [
+       [
+        "f84v.30",
+        2
+       ],
+       [
+        "f84v.30",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.34",
+        2
+       ],
+       [
+        "f84v.34",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        2
+       ],
+       [
+        "f84v.35",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.36",
+        7
+       ],
+       [
+        "f84v.36",
+        7
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        5
+       ],
+       [
+        "f84v.38",
+        5
+       ]
+      ]
+     ]
+    },
+    "4-5": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 164,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "5-5": {
+     "unspaced_f84v_end_rows_n": 9,
+     "unspaced_all_end_rows_n": 1189,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.4",
+        6
+       ],
+       [
+        "f84v.4",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        5
+       ],
+       [
+        "f84v.11",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        9
+       ],
+       [
+        "f84v.11",
+        9
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        4
+       ],
+       [
+        "f84v.15",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        4
+       ],
+       [
+        "f84v.17",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.28",
+        6
+       ],
+       [
+        "f84v.28",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.29",
+        4
+       ],
+       [
+        "f84v.29",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.31",
+        2
+       ],
+       [
+        "f84v.31",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.37",
+        6
+       ],
+       [
+        "f84v.37",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.40",
+        6
+       ],
+       [
+        "f84v.40",
+        6
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.11",
+        5
+       ],
+       [
+        "f84v.11",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        9
+       ],
+       [
+        "f84v.11",
+        9
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        4
+       ],
+       [
+        "f84v.17",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.28",
+        6
+       ],
+       [
+        "f84v.28",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.29",
+        4
+       ],
+       [
+        "f84v.29",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.31",
+        2
+       ],
+       [
+        "f84v.31",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.37",
+        6
+       ],
+       [
+        "f84v.37",
+        6
+       ]
+      ]
+     ]
+    }
+   },
+   "query_minimum": [
+    8,
+    "qokedyshedydaindaiin",
+    "====D==S====DDS==D=DD=====",
+    [
+     "f84v.28"
+    ]
+   ],
+   "single_locus_minimum": [
+    8,
+    "qokedyshedydaindaiin",
+    "====D==S====DDS==D=DD=====",
+    [
+     "f84v.28"
+    ]
+   ],
+   "permutations_f84v": 0,
+   "permutations_any_face": 0
+  },
+  "RF": {
+   "file": [
+    "structure/RF1b-e.txt",
+    "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782"
+   ],
+   "loci": 51,
+   "tests": {
+    "cited": {
+     "unspaced_f84v": [],
+     "unspaced_entire": [],
+     "split": {
+      "windows": 339,
+      "same_row_windows": 169,
+      "exact": [],
+      "min_changed": 3,
+      "where_n": 2,
+      "example": [
+       [
+        [
+         "f84v.25",
+         4
+        ],
+        [
+         "f84v.26",
+         2
+        ],
+        [
+         "okal",
+         "chedy",
+         "chedy",
+         "ol",
+         "qokar"
+        ]
+       ],
+       [
+        [
+         "f84v.38",
+         2
+        ],
+        [
+         "f84v.38",
+         6
+        ],
+        [
+         "qokeedy",
+         "oke@152;y",
+         "dolor",
+         "ol",
+         "chedy"
+        ]
+       ]
+      ]
+     },
+     "fused": {
+      "windows": 331,
+      "same_row_windows": 161,
+      "exact": [],
+      "min_changed": 3,
+      "where_n": 2,
+      "example": [
+       [
+        [
+         "f84v.25",
+         4
+        ],
+        [
+         "f84v.26",
+         2
+        ],
+        [
+         "okal",
+         "chedy",
+         "chedy",
+         "ol",
+         "qokar"
+        ]
+       ],
+       [
+        [
+         "f84v.38",
+         2
+        ],
+        [
+         "f84v.38",
+         6
+        ],
+        [
+         "qokeedy",
+         "oke@152;y",
+         "dolor",
+         "ol",
+         "chedy"
+        ]
+       ]
+      ]
+     }
+    },
+    "control": {
+     "unspaced_f84v": [],
+     "unspaced_entire": [],
+     "split": {
+      "windows": 339,
+      "same_row_windows": 169,
+      "exact": [],
+      "min_changed": 2,
+      "where_n": 1,
+      "example": [
+       [
+        [
+         "f84v.3",
+         1
+        ],
+        [
+         "f84v.3",
+         5
+        ],
+        [
+         "kor",
+         "{ch'}edy",
+         "ote@152;y",
+         "qotedy",
+         "otedar"
+        ]
+       ]
+      ]
+     },
+     "fused": {
+      "windows": 331,
+      "same_row_windows": 161,
+      "exact": [],
+      "min_changed": 2,
+      "where_n": 1,
+      "example": [
+       [
+        [
+         "f84v.3",
+         1
+        ],
+        [
+         "f84v.3",
+         5
+        ],
+        [
+         "kor",
+         "{ch'}edy",
+         "ote@152;y",
+         "qotedy",
+         "otedar"
+        ]
+       ]
+      ]
+     }
+    },
+    "T2-001": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "T2-002": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "T3-001": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "T3-002": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "synthetic1": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "synthetic2": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "1-1": {
+     "unspaced_f84v_end_rows_n": 6,
+     "unspaced_all_end_rows_n": 268,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.10",
+        4
+       ],
+       [
+        "f84v.10",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.20",
+        5
+       ],
+       [
+        "f84v.20",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        2
+       ],
+       [
+        "f84v.38",
+        2
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.10",
+        4
+       ],
+       [
+        "f84v.10",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.20",
+        5
+       ],
+       [
+        "f84v.20",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        2
+       ],
+       [
+        "f84v.38",
+        2
+       ]
+      ]
+     ]
+    },
+    "1-2": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 7,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "1-3": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "1-4": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "2-2": {
+     "unspaced_f84v_end_rows_n": 18,
+     "unspaced_all_end_rows_n": 1037,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.13",
+        2
+       ],
+       [
+        "f84v.13",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        9
+       ],
+       [
+        "f84v.15",
+        9
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        3
+       ],
+       [
+        "f84v.16",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        3
+       ],
+       [
+        "f84v.17",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.25",
+        5
+       ],
+       [
+        "f84v.25",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.25",
+        6
+       ],
+       [
+        "f84v.25",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.26",
+        7
+       ],
+       [
+        "f84v.26",
+        7
+       ]
+      ],
+      [
+       [
+        "f84v.34",
+        3
+       ],
+       [
+        "f84v.34",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        8
+       ],
+       [
+        "f84v.35",
+        8
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        6
+       ],
+       [
+        "f84v.38",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.41",
+        5
+       ],
+       [
+        "f84v.41",
+        5
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.13",
+        2
+       ],
+       [
+        "f84v.13",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        9
+       ],
+       [
+        "f84v.15",
+        9
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        3
+       ],
+       [
+        "f84v.16",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        3
+       ],
+       [
+        "f84v.17",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.25",
+        5
+       ],
+       [
+        "f84v.25",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.25",
+        6
+       ],
+       [
+        "f84v.25",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.34",
+        3
+       ],
+       [
+        "f84v.34",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        7
+       ],
+       [
+        "f84v.35",
+        7
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        6
+       ],
+       [
+        "f84v.38",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.41",
+        5
+       ],
+       [
+        "f84v.41",
+        5
+       ]
+      ]
+     ]
+    },
+    "2-3": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 31,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "2-4": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 2,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "2-5": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "3-3": {
+     "unspaced_f84v_end_rows_n": 1,
+     "unspaced_all_end_rows_n": 256,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.37",
+        2
+       ],
+       [
+        "f84v.37",
+        2
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.37",
+        2
+       ],
+       [
+        "f84v.37",
+        2
+       ]
+      ]
+     ]
+    },
+    "3-4": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 22,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "3-5": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 0,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "4-4": {
+     "unspaced_f84v_end_rows_n": 38,
+     "unspaced_all_end_rows_n": 3251,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.2",
+        4
+       ],
+       [
+        "f84v.2",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.3",
+        8
+       ],
+       [
+        "f84v.3",
+        8
+       ]
+      ],
+      [
+       [
+        "f84v.7",
+        2
+       ],
+       [
+        "f84v.7",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        3
+       ],
+       [
+        "f84v.11",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        4
+       ],
+       [
+        "f84v.14",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        11
+       ],
+       [
+        "f84v.14",
+        11
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        7
+       ],
+       [
+        "f84v.15",
+        7
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        2
+       ],
+       [
+        "f84v.16",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        10
+       ],
+       [
+        "f84v.16",
+        10
+       ]
+      ],
+      [
+       [
+        "f84v.18",
+        10
+       ],
+       [
+        "f84v.18",
+        10
+       ]
+      ],
+      [
+       [
+        "f84v.23",
+        7
+       ],
+       [
+        "f84v.23",
+        7
+       ]
+      ],
+      [
+       [
+        "f84v.24",
+        4
+       ],
+       [
+        "f84v.24",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.26",
+        1
+       ],
+       [
+        "f84v.26",
+        1
+       ]
+      ],
+      [
+       [
+        "f84v.26",
+        6
+       ],
+       [
+        "f84v.26",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.30",
+        2
+       ],
+       [
+        "f84v.30",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.34",
+        2
+       ],
+       [
+        "f84v.34",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        2
+       ],
+       [
+        "f84v.35",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.36",
+        8
+       ],
+       [
+        "f84v.36",
+        8
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        5
+       ],
+       [
+        "f84v.38",
+        5
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.7",
+        2
+       ],
+       [
+        "f84v.7",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        3
+       ],
+       [
+        "f84v.11",
+        3
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        4
+       ],
+       [
+        "f84v.14",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.14",
+        11
+       ],
+       [
+        "f84v.14",
+        11
+       ]
+      ],
+      [
+       [
+        "f84v.15",
+        7
+       ],
+       [
+        "f84v.15",
+        7
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        2
+       ],
+       [
+        "f84v.16",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.16",
+        10
+       ],
+       [
+        "f84v.16",
+        10
+       ]
+      ],
+      [
+       [
+        "f84v.18",
+        10
+       ],
+       [
+        "f84v.18",
+        10
+       ]
+      ],
+      [
+       [
+        "f84v.26",
+        1
+       ],
+       [
+        "f84v.26",
+        1
+       ]
+      ],
+      [
+       [
+        "f84v.30",
+        2
+       ],
+       [
+        "f84v.30",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.34",
+        2
+       ],
+       [
+        "f84v.34",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.35",
+        2
+       ],
+       [
+        "f84v.35",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.36",
+        8
+       ],
+       [
+        "f84v.36",
+        8
+       ]
+      ],
+      [
+       [
+        "f84v.38",
+        5
+       ],
+       [
+        "f84v.38",
+        5
+       ]
+      ]
+     ]
+    },
+    "4-5": {
+     "unspaced_f84v_end_rows_n": 0,
+     "unspaced_all_end_rows_n": 167,
+     "split_exact_starts": [],
+     "fused_exact_starts": []
+    },
+    "5-5": {
+     "unspaced_f84v_end_rows_n": 9,
+     "unspaced_all_end_rows_n": 1194,
+     "split_exact_starts": [
+      [
+       [
+        "f84v.4",
+        6
+       ],
+       [
+        "f84v.4",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        5
+       ],
+       [
+        "f84v.11",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        4
+       ],
+       [
+        "f84v.17",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.29",
+        4
+       ],
+       [
+        "f84v.29",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.31",
+        2
+       ],
+       [
+        "f84v.31",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.37",
+        6
+       ],
+       [
+        "f84v.37",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.40",
+        6
+       ],
+       [
+        "f84v.40",
+        6
+       ]
+      ]
+     ],
+     "fused_exact_starts": [
+      [
+       [
+        "f84v.4",
+        6
+       ],
+       [
+        "f84v.4",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.11",
+        5
+       ],
+       [
+        "f84v.11",
+        5
+       ]
+      ],
+      [
+       [
+        "f84v.17",
+        4
+       ],
+       [
+        "f84v.17",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.29",
+        4
+       ],
+       [
+        "f84v.29",
+        4
+       ]
+      ],
+      [
+       [
+        "f84v.31",
+        2
+       ],
+       [
+        "f84v.31",
+        2
+       ]
+      ],
+      [
+       [
+        "f84v.37",
+        6
+       ],
+       [
+        "f84v.37",
+        6
+       ]
+      ],
+      [
+       [
+        "f84v.40",
+        6
+       ],
+       [
+        "f84v.40",
+        6
+       ]
+      ]
+     ]
+    }
+   },
+   "query_minimum": [
+    8,
+    "qoke?yshedydain?aiin",
+    "====?D=S====DDS==D=?DD====",
+    [
+     "f84v.28"
+    ]
+   ],
+   "single_locus_minimum": [
+    8,
+    "qoke?yshedydain?aiin",
+    "====?D=S====DDS==D=?DD====",
+    [
+     "f84v.28"
+    ]
+   ],
+   "permutations_f84v": 0,
+   "permutations_any_face": 0
+  }
+ }
+}
