@@ -1,0 +1,108 @@
+{
+  "P1": {
+    "exact": 12,
+    "pred_tokens": 138,
+    "pub_tokens": 142,
+    "total": 15,
+    "without_spaces": 15,
+    "word_edits": 8
+  },
+  "P2": {
+    "exact": 8,
+    "pred_tokens": 93,
+    "pub_tokens": 94,
+    "total": 10,
+    "without_spaces": 9,
+    "word_edits": 3
+  },
+  "P3": {
+    "exact": 12,
+    "pred_tokens": 136,
+    "pub_tokens": 137,
+    "total": 16,
+    "without_spaces": 13,
+    "word_edits": 5
+  },
+  "all_rows": {
+    "exact": 32,
+    "pred_tokens": 367,
+    "pub_tokens": 373,
+    "total": 41,
+    "without_spaces": 37,
+    "word_edits": 16
+  },
+  "authors_metrics": [
+    373,
+    1914,
+    1650,
+    29
+  ],
+  "authors_published_hashes": [
+    "f0a1383586cad2c126130ed8a5fc7593562976394e64d1e07268b101bbde7da5",
+    "e51247b52511230d5aef48a67874bc9af38c2a930533d47f9d19b65fd49d2b6f",
+    "5585027a4d55bbefd93d4f87ffef7f7599cf6cf3227ce418169660040849ef98",
+    "ade78d019baaf5541be34ba889cf33f0271b2edc9327bbbd1fd22e1f197e056c"
+  ],
+  "bound": {
+    "possible_input_units_max": 25,
+    "printed_characters": 1842,
+    "printed_letter_types": 19
+  },
+  "controls": {
+    "same_mechanical_P2": 10,
+    "shuffled_mechanical_P2": 0,
+    "shuffled_printed_P2": 0
+  },
+  "different_character_rows": [
+    24,
+    33,
+    36,
+    39
+  ],
+  "edition_checks": {
+    "IT": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "RF": "eb857a1f353b18983fbc25b954e1bbce227a26d99cefabfda9206ff9b57644d2",
+    "VT": "e13ba5e073cae54722bc095db8eb9a1aa9c7105f45a70f66a0aad236077f2426",
+    "ZL": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+  },
+  "inverse": {
+    "dictionary_entries": 283,
+    "fixed": 194617600085349233113353027808813608428370,
+    "minimum": 1649,
+    "nonempty_short_outputs": 18017,
+    "short_comparisons": 18278,
+    "unrestricted": 19246976706688548246163661003046366923092992717600,
+    "unrestricted_slots": 373
+  },
+  "native_IT": {
+    "letters": 1914,
+    "tokens": 367,
+    "types": 25,
+    "units": 1658
+  },
+  "pure_spacing_rows": [
+    3,
+    7,
+    9,
+    23,
+    41
+  ],
+  "rank": {
+    "classes": 5,
+    "max_score": [
+      12,
+      -8
+    ],
+    "winner_edition_types": [
+      {
+        "ITjoin": 722,
+        "ITsplit": 722,
+        "VTjoin": 722,
+        "VTsplit": 722
+      }
+    ],
+    "winners": [
+      2888
+    ]
+  }
+}
