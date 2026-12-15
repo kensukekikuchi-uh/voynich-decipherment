@@ -1,0 +1,59 @@
+{
+  "control_f353v_receiver": {
+    "direct": {
+      "cyclic_percentile_95": 0.102249,
+      "fit": 0.152257,
+      "held": 0.0468,
+      "max_cyclic": 0.112222,
+      "max_shift": 80,
+      "rank": 66,
+      "shifts": 140,
+      "source_dx": 21,
+      "source_dy": 13
+    },
+    "mirrored": {
+      "cyclic_percentile_95": 0.797234,
+      "fit": 0.903914,
+      "held": 0.649501,
+      "max_cyclic": 0.85504,
+      "max_shift": 132,
+      "rank": 15,
+      "shifts": 140,
+      "source_dx": 20,
+      "source_dy": 4
+    },
+    "test": [
+      65,
+      920,
+      205,
+      1490
+    ],
+    "train": [
+      65,
+      320,
+      205,
+      860
+    ]
+  },
+  "f354r_other_bands": [
+    {
+      "direct": 0.033318,
+      "mirrored": -0.00601,
+      "recto_contrast_sd": 2.432863,
+      "y_offset": -1050
+    },
+    {
+      "direct": 0.060439,
+      "mirrored": 0.59421,
+      "recto_contrast_sd": 3.998304,
+      "y_offset": 0
+    },
+    {
+      "direct": -0.097572,
+      "mirrored": -0.022531,
+      "recto_contrast_sd": 2.842835,
+      "y_offset": 620
+    }
+  ],
+  "plan": "acea4d00ae803675cffdd98fed9570172d8d522889641a679b812f278787d148"
+}

@@ -1,0 +1,74 @@
+{
+  "fit": {
+    "different_leaf_353r": {
+      "direct": {
+        "cyclic_percentile_95": 0.054507,
+        "fit": 0.201467,
+        "held": -0.041492,
+        "max_cyclic": 0.069217,
+        "max_shift": 434,
+        "rank": 642,
+        "shifts": 750,
+        "source_dx": -56,
+        "source_dy": -53
+      },
+      "mirrored": {
+        "cyclic_percentile_95": 0.053781,
+        "fit": 0.234025,
+        "held": 0.010775,
+        "max_cyclic": 0.07656,
+        "max_shift": 393,
+        "rank": 248,
+        "shifts": 750,
+        "source_dx": 27,
+        "source_dy": -53
+      }
+    },
+    "same_leaf_354v": {
+      "direct": {
+        "cyclic_percentile_95": 0.121149,
+        "fit": 0.20758,
+        "held": 0.060439,
+        "max_cyclic": 0.156255,
+        "max_shift": 342,
+        "rank": 419,
+        "shifts": 750,
+        "source_dx": 4,
+        "source_dy": 11
+      },
+      "mirrored": {
+        "cyclic_percentile_95": 0.237946,
+        "fit": 0.649882,
+        "held": 0.59421,
+        "max_cyclic": 0.641627,
+        "max_shift": 747,
+        "rank": 7,
+        "shifts": 750,
+        "source_dx": -13,
+        "source_dy": 5
+      }
+    }
+  },
+  "plan_sha256": "5b5e51cca7073450414b8d804b33d945abde30c0152e3a287cd08da78a29a158",
+  "satisfies": {
+    "different_leaf_353r": false,
+    "same_leaf_354v": true
+  },
+  "source_hashes": {
+    "557-354r.jpg": "92a18d2c6888056b9280bf693b6eb3376eb564178537cf71241ba8e6f594fb2e",
+    "557-354v.jpg": "fbb45ff2fb1eafa6992a90600b7d4917f07c08e968d0a421983f9a970b2504e3",
+    "b-arch.jpg": "be6f90f9eea325001d174bc267ec2104e3f5ae80ca406962bcf72b5adbe74e79"
+  },
+  "test": [
+    335,
+    1268,
+    1085,
+    1404
+  ],
+  "train": [
+    335,
+    1155,
+    1085,
+    1246
+  ]
+}
