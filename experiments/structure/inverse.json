@@ -1,0 +1,1248 @@
+{
+  "ZL": {
+    "words": 30807,
+    "normalized_input_hash": "15cd4d9e423f75e5eb8f538916d520dcf1182bbe1cc5bc17ba1e522b9eacc545",
+    "within": {
+      "n": 25793,
+      "groups": 204,
+      "movable": 25793,
+      "observed": 0.171345,
+      "null": 0.010915,
+      "delta": 0.16043,
+      "null_95": [
+        0.009357,
+        0.012411
+      ],
+      "z": 200.579,
+      "p_plus": 0.002,
+      "p_minus": 1.0
+    },
+    "within_unframed": {
+      "n": 25793,
+      "groups": 204,
+      "movable": 25793,
+      "observed": 0.130514,
+      "null": 0.013693,
+      "delta": 0.116821,
+      "null_95": [
+        0.012098,
+        0.015572
+      ],
+      "z": 125.162,
+      "p_plus": 0.002,
+      "p_minus": 1.0
+    },
+    "line": {
+      "n": 2910,
+      "groups": 203,
+      "movable": 2910,
+      "observed": 0.040787,
+      "null": 0.043166,
+      "delta": -0.002379,
+      "null_95": [
+        0.035859,
+        0.050744
+      ],
+      "z": -0.62,
+      "p_plus": 0.718,
+      "p_minus": 0.284
+    },
+    "line_unframed": {
+      "n": 2910,
+      "groups": 203,
+      "movable": 2910,
+      "observed": 0.068695,
+      "null": 0.063631,
+      "delta": 0.005064,
+      "null_95": [
+        0.053168,
+        0.073857
+      ],
+      "z": 0.989,
+      "p_plus": 0.152,
+      "p_minus": 0.85
+    },
+    "opener": {
+      "n": 2300,
+      "repeat": {
+        "obs": 0.092609,
+        "mu": 0.178068,
+        "z": -11.4764,
+        "p2": 0.002,
+        "lo_hi": [
+          0.163674,
+          0.191739
+        ]
+      },
+      "cycle": {
+        "forward": 276,
+        "total": 439,
+        "counts": {
+          "dq": 113,
+          "qy": 63,
+          "yd": 100,
+          "qd": 63,
+          "yq": 32,
+          "dy": 68
+        },
+        "share": {
+          "obs": 0.628702,
+          "mu": 0.50475,
+          "z": 5.4394,
+          "p2": 0.002,
+          "lo_hi": [
+            0.459492,
+            0.55088
+          ]
+        },
+        "signed": {
+          "obs": 0.04913,
+          "mu": 0.001586,
+          "z": 6.2485,
+          "p2": 0.002,
+          "lo_hi": [
+            -0.013043,
+            0.017196
+          ]
+        }
+      },
+      "qq": {
+        "obs": 15.0,
+        "mu": 75.044088,
+        "z": -8.9816,
+        "p2": 0.002,
+        "lo_hi": [
+          63.0,
+          88.0
+        ]
+      }
+    },
+    "search": {
+      "train_n": 15088,
+      "selection_n": 648,
+      "test_n": 546,
+      "selection_top": [
+        [
+          0.05135,
+          "strip_y",
+          "strip_qo"
+        ],
+        [
+          0.04241,
+          "m_l_g_n",
+          "strip_qo"
+        ],
+        [
+          0.04015,
+          "minus1",
+          "strip_ydos"
+        ],
+        [
+          0.03725,
+          "m_l_g_n",
+          "surface"
+        ],
+        [
+          0.03387,
+          "strip_y",
+          "surface"
+        ]
+      ],
+      "selected": {
+        "boundary": {
+          "n": 546,
+          "used": 546,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": -0.06918,
+          "shuffled": -0.09849,
+          "delta": 0.02931,
+          "CI_folio": [
+            -0.02403,
+            0.07804
+          ],
+          "CI_quire": [
+            -0.01875,
+            0.07206
+          ],
+          "positive_folios": 12,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.02931
+          ],
+          "p_plus": 0.112,
+          "p_minus": 0.8885
+        },
+        "within": {
+          "n": 4869,
+          "used": 4869,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": 0.12666,
+          "shuffled": -0.12961,
+          "delta": 0.25627,
+          "CI_folio": [
+            0.20135,
+            0.30072
+          ],
+          "CI_quire": [
+            0.19068,
+            0.29087
+          ],
+          "positive_folios": 19,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.25627
+          ],
+          "p_plus": 0.002,
+          "p_minus": 1.0
+        }
+      },
+      "surface": {
+        "boundary": {
+          "n": 546,
+          "used": 546,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": -0.05855,
+          "shuffled": -0.06614,
+          "delta": 0.00759,
+          "CI_folio": [
+            -0.04168,
+            0.05338
+          ],
+          "CI_quire": [
+            -0.03733,
+            0.04501
+          ],
+          "positive_folios": 8,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.00759
+          ],
+          "p_plus": 0.375,
+          "p_minus": 0.6255
+        },
+        "within": {
+          "n": 4869,
+          "used": 4869,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": 0.1321,
+          "shuffled": -0.15498,
+          "delta": 0.28707,
+          "CI_folio": [
+            0.22719,
+            0.33247
+          ],
+          "CI_quire": [
+            0.20659,
+            0.33289
+          ],
+          "positive_folios": 19,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.28707
+          ],
+          "p_plus": 0.002,
+          "p_minus": 1.0
+        }
+      },
+      "drop_one_both": {
+        "boundary": {
+          "n": 546,
+          "used": 546,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": -0.19958,
+          "shuffled": -0.20034,
+          "delta": 0.00076,
+          "CI_folio": [
+            -0.04335,
+            0.04576
+          ],
+          "CI_quire": [
+            -0.02792,
+            0.03359
+          ],
+          "positive_folios": 8,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.00076
+          ],
+          "p_plus": 0.4985,
+          "p_minus": 0.502
+        },
+        "within": {
+          "n": 4869,
+          "used": 4869,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": 0.07968,
+          "shuffled": -0.12629,
+          "delta": 0.20597,
+          "CI_folio": [
+            0.15632,
+            0.2409
+          ],
+          "CI_quire": [
+            0.13534,
+            0.23882
+          ],
+          "positive_folios": 19,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.20597
+          ],
+          "p_plus": 0.002,
+          "p_minus": 1.0
+        }
+      }
+    }
+  },
+  "IT": {
+    "words": 33383,
+    "normalized_input_hash": "98f5503d2ba65661f8b56dd53d9bffc172b0cad1f33265a5583104c344b4d873",
+    "within": {
+      "n": 28690,
+      "groups": 204,
+      "movable": 28690,
+      "observed": 0.185577,
+      "null": 0.009522,
+      "delta": 0.176055,
+      "null_95": [
+        0.008184,
+        0.011075
+      ],
+      "z": 234.602,
+      "p_plus": 0.002,
+      "p_minus": 1.0
+    },
+    "line": {
+      "n": 3122,
+      "groups": 203,
+      "movable": 3122,
+      "observed": 0.037524,
+      "null": 0.038972,
+      "delta": -0.001448,
+      "null_95": [
+        0.032543,
+        0.047033
+      ],
+      "z": -0.386,
+      "p_plus": 0.602,
+      "p_minus": 0.4
+    },
+    "opener": {
+      "n": 2417,
+      "repeat": {
+        "obs": 0.092263,
+        "mu": 0.175878,
+        "z": -11.7497,
+        "p2": 0.002,
+        "lo_hi": [
+          0.161771,
+          0.189491
+        ]
+      },
+      "cycle": {
+        "forward": 295,
+        "total": 460,
+        "counts": {
+          "dq": 119,
+          "qy": 71,
+          "yd": 105,
+          "qd": 64,
+          "yq": 32,
+          "dy": 69
+        },
+        "share": {
+          "obs": 0.641304,
+          "mu": 0.505327,
+          "z": 5.8499,
+          "p2": 0.002,
+          "lo_hi": [
+            0.460096,
+            0.552126
+          ]
+        },
+        "signed": {
+          "obs": 0.053786,
+          "mu": 0.001772,
+          "z": 6.7025,
+          "p2": 0.002,
+          "lo_hi": [
+            -0.013467,
+            0.017791
+          ]
+        }
+      },
+      "qq": {
+        "obs": 16.0,
+        "mu": 81.438878,
+        "z": -9.5894,
+        "p2": 0.002,
+        "lo_hi": [
+          68.0,
+          94.0
+        ]
+      }
+    },
+    "search": {
+      "train_n": 16819,
+      "selection_n": 694,
+      "test_n": 580,
+      "selection_top": [
+        [
+          0.03434,
+          "minus1",
+          "strip_ydos"
+        ],
+        [
+          0.03386,
+          "m_r_g_n",
+          "strip_ydos"
+        ],
+        [
+          0.03295,
+          "m_l_g_n",
+          "strip_ydos"
+        ],
+        [
+          0.03267,
+          "strip_y",
+          "strip_qo"
+        ],
+        [
+          0.03066,
+          "surface",
+          "strip_ydos"
+        ]
+      ],
+      "selected": {
+        "boundary": {
+          "n": 580,
+          "used": 580,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": -0.11488,
+          "shuffled": -0.13495,
+          "delta": 0.02007,
+          "CI_folio": [
+            -0.02558,
+            0.06772
+          ],
+          "CI_quire": [
+            -0.02509,
+            0.06543
+          ],
+          "positive_folios": 12,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.02007
+          ],
+          "p_plus": 0.1865,
+          "p_minus": 0.814
+        },
+        "within": {
+          "n": 5426,
+          "used": 5426,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": 0.06978,
+          "shuffled": -0.08642,
+          "delta": 0.15621,
+          "CI_folio": [
+            0.1092,
+            0.19111
+          ],
+          "CI_quire": [
+            0.08668,
+            0.19235
+          ],
+          "positive_folios": 18,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.15621
+          ],
+          "p_plus": 0.002,
+          "p_minus": 1.0
+        }
+      },
+      "surface": {
+        "boundary": {
+          "n": 580,
+          "used": 580,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": -0.06582,
+          "shuffled": -0.06734,
+          "delta": 0.00152,
+          "CI_folio": [
+            -0.04489,
+            0.04578
+          ],
+          "CI_quire": [
+            -0.04619,
+            0.03518
+          ],
+          "positive_folios": 7,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.00152
+          ],
+          "p_plus": 0.4715,
+          "p_minus": 0.529
+        },
+        "within": {
+          "n": 5426,
+          "used": 5426,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": 0.14934,
+          "shuffled": -0.1724,
+          "delta": 0.32173,
+          "CI_folio": [
+            0.2564,
+            0.379
+          ],
+          "CI_quire": [
+            0.23486,
+            0.37132
+          ],
+          "positive_folios": 19,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.32173
+          ],
+          "p_plus": 0.002,
+          "p_minus": 1.0
+        }
+      },
+      "drop_one_both": {
+        "boundary": {
+          "n": 580,
+          "used": 580,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": -0.23664,
+          "shuffled": -0.231,
+          "delta": -0.00564,
+          "CI_folio": [
+            -0.05305,
+            0.04426
+          ],
+          "CI_quire": [
+            -0.04339,
+            0.02918
+          ],
+          "positive_folios": 9,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.00564
+          ],
+          "p_plus": 0.6025,
+          "p_minus": 0.398
+        },
+        "within": {
+          "n": 5426,
+          "used": 5426,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": 0.08474,
+          "shuffled": -0.13483,
+          "delta": 0.21957,
+          "CI_folio": [
+            0.16599,
+            0.25772
+          ],
+          "CI_quire": [
+            0.14671,
+            0.25373
+          ],
+          "positive_folios": 19,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.21957
+          ],
+          "p_plus": 0.002,
+          "p_minus": 1.0
+        }
+      }
+    }
+  },
+  "Latin": {
+    "words": 30807,
+    "normalized_input_hash": "5645f1df085d314a344e90c8c2b5d5e06a9973998b84be2b2955542607ce5715",
+    "within": {
+      "n": 25793,
+      "groups": 204,
+      "movable": 25793,
+      "observed": 0.027373,
+      "null": 0.009907,
+      "delta": 0.017466,
+      "null_95": [
+        0.008643,
+        0.01127
+      ],
+      "z": 23.972,
+      "p_plus": 0.002,
+      "p_minus": 1.0
+    },
+    "within_unframed": {
+      "n": 25793,
+      "groups": 204,
+      "movable": 25793,
+      "observed": 0.020499,
+      "null": 0.012768,
+      "delta": 0.007731,
+      "null_95": [
+        0.011261,
+        0.014262
+      ],
+      "z": 9.87,
+      "p_plus": 0.002,
+      "p_minus": 1.0
+    },
+    "line": {
+      "n": 2910,
+      "groups": 203,
+      "movable": 2910,
+      "observed": 0.095667,
+      "null": 0.074353,
+      "delta": 0.021314,
+      "null_95": [
+        0.064055,
+        0.0852
+      ],
+      "z": 3.8,
+      "p_plus": 0.002,
+      "p_minus": 1.0
+    },
+    "line_unframed": {
+      "n": 2910,
+      "groups": 203,
+      "movable": 2910,
+      "observed": 0.100737,
+      "null": 0.090882,
+      "delta": 0.009855,
+      "null_95": [
+        0.080744,
+        0.10342
+      ],
+      "z": 1.715,
+      "p_plus": 0.052,
+      "p_minus": 0.95
+    },
+    "opener": {
+      "n": 2300,
+      "repeat": {
+        "obs": 0.065217,
+        "mu": 0.066685,
+        "z": -0.3003,
+        "p2": 0.816,
+        "lo_hi": [
+          0.057152,
+          0.076087
+        ]
+      },
+      "cycle": {
+        "forward": 2,
+        "total": 6,
+        "counts": {
+          "dq": 2,
+          "qy": 0,
+          "yd": 0,
+          "qd": 4,
+          "yq": 0,
+          "dy": 0
+        },
+        "share": {
+          "obs": 0.333333,
+          "mu": 0.552107,
+          "z": -1.2835,
+          "p2": 0.24,
+          "lo_hi": [
+            0.25,
+            0.882639
+          ]
+        },
+        "signed": {
+          "obs": -0.00087,
+          "mu": 0.000398,
+          "z": -1.0229,
+          "p2": 0.372,
+          "lo_hi": [
+            -0.002174,
+            0.003043
+          ]
+        }
+      },
+      "qq": {
+        "obs": 10.0,
+        "mu": 7.965932,
+        "z": 0.8057,
+        "p2": 0.448,
+        "lo_hi": [
+          4.0,
+          13.0
+        ]
+      }
+    },
+    "search": {
+      "train_n": 15088,
+      "selection_n": 648,
+      "test_n": 546,
+      "selection_top": [
+        [
+          0.06761,
+          "strip_coda",
+          "mirror"
+        ],
+        [
+          0.0579,
+          "strip_mg",
+          "strip_ydos"
+        ],
+        [
+          0.05444,
+          "surface",
+          "strip_ydos"
+        ],
+        [
+          0.05444,
+          "strip_y",
+          "strip_ydos"
+        ],
+        [
+          0.05437,
+          "strip_mg",
+          "strip_head"
+        ]
+      ],
+      "selected": {
+        "boundary": {
+          "n": 546,
+          "used": 546,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": 0.00665,
+          "shuffled": -0.03185,
+          "delta": 0.0385,
+          "CI_folio": [
+            0.01423,
+            0.06619
+          ],
+          "CI_quire": [
+            0.02207,
+            0.05834
+          ],
+          "positive_folios": 14,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0385
+          ],
+          "p_plus": 0.0065,
+          "p_minus": 0.994
+        },
+        "within": {
+          "n": 4869,
+          "used": 4869,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": 0.02967,
+          "shuffled": -0.04003,
+          "delta": 0.0697,
+          "CI_folio": [
+            0.05891,
+            0.0794
+          ],
+          "CI_quire": [
+            0.05754,
+            0.08028
+          ],
+          "positive_folios": 19,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0697
+          ],
+          "p_plus": 0.002,
+          "p_minus": 1.0
+        }
+      },
+      "surface": {
+        "boundary": {
+          "n": 546,
+          "used": 546,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": 0.00337,
+          "shuffled": -0.01965,
+          "delta": 0.02302,
+          "CI_folio": [
+            0.007,
+            0.04048
+          ],
+          "CI_quire": [
+            0.01046,
+            0.04213
+          ],
+          "positive_folios": 13,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.02302
+          ],
+          "p_plus": 0.015,
+          "p_minus": 0.9855
+        },
+        "within": {
+          "n": 4869,
+          "used": 4869,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": 0.00996,
+          "shuffled": -0.02175,
+          "delta": 0.03171,
+          "CI_folio": [
+            0.02469,
+            0.03704
+          ],
+          "CI_quire": [
+            0.02385,
+            0.03729
+          ],
+          "positive_folios": 18,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.03171
+          ],
+          "p_plus": 0.002,
+          "p_minus": 1.0
+        }
+      },
+      "drop_one_both": {
+        "boundary": {
+          "n": 546,
+          "used": 546,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": -0.0109,
+          "shuffled": -0.02026,
+          "delta": 0.00936,
+          "CI_folio": [
+            -0.00605,
+            0.02647
+          ],
+          "CI_quire": [
+            -0.00219,
+            0.02057
+          ],
+          "positive_folios": 10,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.00936
+          ],
+          "p_plus": 0.176,
+          "p_minus": 0.8245
+        },
+        "within": {
+          "n": 4869,
+          "used": 4869,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": -0.00578,
+          "shuffled": -0.01847,
+          "delta": 0.01269,
+          "CI_folio": [
+            0.00608,
+            0.01774
+          ],
+          "CI_quire": [
+            0.0059,
+            0.01731
+          ],
+          "positive_folios": 16,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.01269
+          ],
+          "p_plus": 0.004,
+          "p_minus": 0.998
+        }
+      }
+    }
+  },
+  "FramedLatin": {
+    "words": 30807,
+    "normalized_input_hash": "63ee9802fde4b928b9da94da87bdfa4591fcae6967a9976debee247ce905515a",
+    "within": {
+      "n": 25793,
+      "groups": 204,
+      "movable": 25793,
+      "observed": 0.162394,
+      "null": 8.4e-05,
+      "delta": 0.162311,
+      "null_95": [
+        5e-06,
+        0.000269
+      ],
+      "z": 2403.208,
+      "p_plus": 0.002,
+      "p_minus": 1.0
+    },
+    "within_unframed": {
+      "n": 25793,
+      "groups": 204,
+      "movable": 25793,
+      "observed": 0.027373,
+      "null": 0.009919,
+      "delta": 0.017454,
+      "null_95": [
+        0.008611,
+        0.011554
+      ],
+      "z": 24.153,
+      "p_plus": 0.002,
+      "p_minus": 1.0
+    },
+    "line": {
+      "n": 2910,
+      "groups": 203,
+      "movable": 2910,
+      "observed": 0.00186,
+      "null": 0.003929,
+      "delta": -0.002069,
+      "null_95": [
+        0.00168,
+        0.006958
+      ],
+      "z": -1.478,
+      "p_plus": 0.948,
+      "p_minus": 0.054
+    },
+    "line_unframed": {
+      "n": 2910,
+      "groups": 203,
+      "movable": 2910,
+      "observed": 0.095667,
+      "null": 0.074332,
+      "delta": 0.021335,
+      "null_95": [
+        0.064084,
+        0.085516
+      ],
+      "z": 3.828,
+      "p_plus": 0.004,
+      "p_minus": 0.998
+    },
+    "opener": {
+      "n": 2300,
+      "repeat": {
+        "obs": 0.087391,
+        "mu": 0.159203,
+        "z": -9.8182,
+        "p2": 0.002,
+        "lo_hi": [
+          0.144543,
+          0.174587
+        ]
+      },
+      "cycle": {
+        "forward": 258,
+        "total": 414,
+        "counts": {
+          "dq": 94,
+          "qy": 79,
+          "yd": 85,
+          "qd": 57,
+          "yq": 49,
+          "dy": 50
+        },
+        "share": {
+          "obs": 0.623188,
+          "mu": 0.495346,
+          "z": 5.3018,
+          "p2": 0.002,
+          "lo_hi": [
+            0.447675,
+            0.538697
+          ]
+        },
+        "signed": {
+          "obs": 0.044348,
+          "mu": -0.001531,
+          "z": 5.7204,
+          "p2": 0.002,
+          "lo_hi": [
+            -0.016957,
+            0.013283
+          ]
+        }
+      },
+      "qq": {
+        "obs": 38.0,
+        "mu": 64.655311,
+        "z": -4.1143,
+        "p2": 0.002,
+        "lo_hi": [
+          51.45,
+          77.0
+        ]
+      }
+    },
+    "search": {
+      "train_n": 15088,
+      "selection_n": 648,
+      "test_n": 546,
+      "selection_top": [
+        [
+          0.04925,
+          "minus3",
+          "minus1"
+        ],
+        [
+          0.04586,
+          "minus1",
+          "minus1"
+        ],
+        [
+          0.04082,
+          "minus1",
+          "strip_ydos"
+        ],
+        [
+          0.03928,
+          "minus1",
+          "strip_head"
+        ],
+        [
+          0.03845,
+          "minus3",
+          "strip_head"
+        ]
+      ],
+      "selected": {
+        "boundary": {
+          "n": 546,
+          "used": 546,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": -0.01378,
+          "shuffled": -0.02459,
+          "delta": 0.01081,
+          "CI_folio": [
+            -0.0106,
+            0.02833
+          ],
+          "CI_quire": [
+            -0.01559,
+            0.03036
+          ],
+          "positive_folios": 12,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.01081
+          ],
+          "p_plus": 0.177,
+          "p_minus": 0.8235
+        },
+        "within": {
+          "n": 4869,
+          "used": 4869,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": -0.00253,
+          "shuffled": -0.03047,
+          "delta": 0.02794,
+          "CI_folio": [
+            0.01949,
+            0.03513
+          ],
+          "CI_quire": [
+            0.01692,
+            0.03486
+          ],
+          "positive_folios": 17,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.02794
+          ],
+          "p_plus": 0.002,
+          "p_minus": 1.0
+        }
+      },
+      "surface": {
+        "boundary": {
+          "n": 546,
+          "used": 546,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": -4.03834,
+          "shuffled": -4.06402,
+          "delta": 0.02568,
+          "CI_folio": [
+            -0.09328,
+            0.16423
+          ],
+          "CI_quire": [
+            -0.09702,
+            0.18914
+          ],
+          "positive_folios": 11,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.02568
+          ],
+          "p_plus": 0.287,
+          "p_minus": 0.7135
+        },
+        "within": {
+          "n": 4869,
+          "used": 4869,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": 0.17782,
+          "shuffled": -0.16279,
+          "delta": 0.34062,
+          "CI_folio": [
+            0.32458,
+            0.35658
+          ],
+          "CI_quire": [
+            0.32676,
+            0.35326
+          ],
+          "positive_folios": 19,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.34062
+          ],
+          "p_plus": 0.002,
+          "p_minus": 1.0
+        }
+      },
+      "drop_one_both": {
+        "boundary": {
+          "n": 546,
+          "used": 546,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": 0.00337,
+          "shuffled": -0.01965,
+          "delta": 0.02302,
+          "CI_folio": [
+            0.00669,
+            0.04041
+          ],
+          "CI_quire": [
+            0.01039,
+            0.04254
+          ],
+          "positive_folios": 13,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.02302
+          ],
+          "p_plus": 0.013,
+          "p_minus": 0.9875
+        },
+        "within": {
+          "n": 4869,
+          "used": 4869,
+          "folios": 19,
+          "quires": 13,
+          "uncentered": 0.00996,
+          "shuffled": -0.02175,
+          "delta": 0.03171,
+          "CI_folio": [
+            0.02463,
+            0.03693
+          ],
+          "CI_quire": [
+            0.02361,
+            0.03725
+          ],
+          "positive_folios": 18,
+          "folds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.03171
+          ],
+          "p_plus": 0.002,
+          "p_minus": 1.0
+        }
+      }
+    }
+  }
+}

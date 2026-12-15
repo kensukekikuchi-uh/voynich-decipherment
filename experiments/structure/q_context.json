@@ -1,0 +1,1532 @@
+{
+  "ZL": {
+    "eligible": 7149,
+    "collision": {
+      "groups": 6985,
+      "variable": 38,
+      "cases": 94,
+      "same_line_groups": 3
+    },
+    "any": {
+      "groups": 4215,
+      "varied_markers": 2746,
+      "informative_strata": 419,
+      "n": 2300,
+      "folios": 50,
+      "qo_after_y": [
+        961,
+        1356
+      ],
+      "qo_after_other": [
+        278,
+        944
+      ],
+      "expected_overlap": 775.43,
+      "common_OR": 4.4794,
+      "CI_folio": [
+        3.568,
+        5.609
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 42
+    },
+    "same_index": {
+      "groups": 6115,
+      "varied_markers": 881,
+      "informative_strata": 194,
+      "n": 566,
+      "folios": 38,
+      "qo_after_y": [
+        237,
+        309
+      ],
+      "qo_after_other": [
+        68,
+        257
+      ],
+      "expected_overlap": 171.54,
+      "common_OR": 4.9697,
+      "CI_folio": [
+        3.603,
+        7.319
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 35
+    },
+    "same_line": {
+      "groups": 6786,
+      "varied_markers": 280,
+      "informative_strata": 59,
+      "n": 129,
+      "folios": 23,
+      "qo_after_y": [
+        53,
+        65
+      ],
+      "qo_after_other": [
+        10,
+        64
+      ],
+      "expected_overlap": 32.0,
+      "common_OR": 6.04,
+      "CI_folio": [
+        3.222,
+        16.625
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 19
+    },
+    "same_index_and_size": {
+      "groups": 6848,
+      "varied_markers": 254,
+      "informative_strata": 59,
+      "n": 132,
+      "folios": 25,
+      "qo_after_y": [
+        59,
+        71
+      ],
+      "qo_after_other": [
+        9,
+        61
+      ],
+      "expected_overlap": 37.33,
+      "common_OR": 6.0,
+      "CI_folio": [
+        3.484,
+        14.457
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 23
+    },
+    "hand": {
+      "1": {
+        "groups": 959,
+        "varied_markers": 163,
+        "informative_strata": 30,
+        "n": 106,
+        "folios": 14,
+        "qo_after_y": [
+          30,
+          47
+        ],
+        "qo_after_other": [
+          21,
+          59
+        ],
+        "expected_overlap": 23.16,
+        "common_OR": 2.5421,
+        "CI_folio": [
+          0.987,
+          6.401
+        ],
+        "p_plus": 0.0155,
+        "positive_folios": 9
+      },
+      "2": {
+        "groups": 1346,
+        "varied_markers": 1111,
+        "informative_strata": 159,
+        "n": 921,
+        "folios": 20,
+        "qo_after_y": [
+          425,
+          580
+        ],
+        "qo_after_other": [
+          83,
+          341
+        ],
+        "expected_overlap": 344.34,
+        "common_OR": 6.552,
+        "CI_folio": [
+          4.364,
+          9.267
+        ],
+        "p_plus": 0.00025,
+        "positive_folios": 17
+      },
+      "3": {
+        "groups": 1776,
+        "varied_markers": 1438,
+        "informative_strata": 224,
+        "n": 1255,
+        "folios": 15,
+        "qo_after_y": [
+          499,
+          720
+        ],
+        "qo_after_other": [
+          172,
+          535
+        ],
+        "expected_overlap": 403.46,
+        "common_OR": 3.796,
+        "CI_folio": [
+          2.976,
+          4.8
+        ],
+        "p_plus": 0.00025,
+        "positive_folios": 14
+      },
+      "4": {
+        "groups": 41,
+        "n": 0
+      },
+      "5": {
+        "groups": 93,
+        "varied_markers": 32,
+        "informative_strata": 6,
+        "n": 18,
+        "folios": 2,
+        "qo_after_y": [
+          7,
+          9
+        ],
+        "qo_after_other": [
+          2,
+          9
+        ],
+        "expected_overlap": 4.47,
+        "common_OR": 13.6667,
+        "CI_folio": [
+          11.167,
+          13.667
+        ],
+        "p_plus": 0.0475,
+        "positive_folios": 2
+      }
+    },
+    "residual": {
+      "prev_last": {
+        "n": 1500,
+        "groups": 376,
+        "movable": 1500,
+        "observed": 0.010599,
+        "null": 0.010599,
+        "delta": 0.0,
+        "null_95": [
+          0.010599,
+          0.010599
+        ],
+        "z": null,
+        "p_plus": 1.0,
+        "p_minus": 1.0
+      },
+      "prev_penultimate": {
+        "n": 1500,
+        "groups": 376,
+        "movable": 1500,
+        "observed": 0.017097,
+        "null": 0.016033,
+        "delta": 0.001063,
+        "null_95": [
+          0.012946,
+          0.020493
+        ],
+        "z": 0.542,
+        "p_plus": 0.27,
+        "p_minus": 0.731
+      },
+      "prev_first": {
+        "n": 1500,
+        "groups": 376,
+        "movable": 1500,
+        "observed": 0.019305,
+        "null": 0.007928,
+        "delta": 0.011377,
+        "null_95": [
+          0.003292,
+          0.014445
+        ],
+        "z": 3.962,
+        "p_plus": 0.001,
+        "p_minus": 1.0
+      },
+      "prev2_last": {
+        "n": 1500,
+        "groups": 376,
+        "movable": 1500,
+        "observed": 0.006891,
+        "null": 0.006559,
+        "delta": 0.000332,
+        "null_95": [
+          0.003276,
+          0.011418
+        ],
+        "z": 0.152,
+        "p_plus": 0.39,
+        "p_minus": 0.611
+      },
+      "next_first": {
+        "n": 1500,
+        "groups": 376,
+        "movable": 1500,
+        "observed": 0.012718,
+        "null": 0.007308,
+        "delta": 0.00541,
+        "null_95": [
+          0.003236,
+          0.013403
+        ],
+        "z": 2.03,
+        "p_plus": 0.04,
+        "p_minus": 0.961
+      },
+      "next_last": {
+        "n": 1500,
+        "groups": 376,
+        "movable": 1500,
+        "observed": 0.003874,
+        "null": 0.00483,
+        "delta": -0.000957,
+        "null_95": [
+          0.002252,
+          0.008951
+        ],
+        "z": -0.526,
+        "p_plus": 0.657,
+        "p_minus": 0.344
+      },
+      "next_pair": {
+        "n": 1500,
+        "groups": 376,
+        "movable": 1500,
+        "observed": 0.045495,
+        "null": 0.043745,
+        "delta": 0.00175,
+        "null_95": [
+          0.033541,
+          0.054808
+        ],
+        "z": 0.332,
+        "p_plus": 0.364,
+        "p_minus": 0.637
+      }
+    }
+  },
+  "IT": {
+    "eligible": 8046,
+    "collision": {
+      "groups": 7833,
+      "variable": 57,
+      "cases": 141,
+      "same_line_groups": 3
+    },
+    "any": {
+      "groups": 4519,
+      "varied_markers": 3282,
+      "informative_strata": 485,
+      "n": 2774,
+      "folios": 58,
+      "qo_after_y": [
+        1143,
+        1624
+      ],
+      "qo_after_other": [
+        324,
+        1150
+      ],
+      "expected_overlap": 909.96,
+      "common_OR": 4.9416,
+      "CI_folio": [
+        3.964,
+        6.186
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 48
+    },
+    "same_index": {
+      "groups": 6824,
+      "varied_markers": 1056,
+      "informative_strata": 229,
+      "n": 681,
+      "folios": 37,
+      "qo_after_y": [
+        287,
+        371
+      ],
+      "qo_after_other": [
+        73,
+        310
+      ],
+      "expected_overlap": 203.56,
+      "common_OR": 5.5271,
+      "CI_folio": [
+        4.226,
+        7.31
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 32
+    },
+    "same_line": {
+      "groups": 7582,
+      "varied_markers": 369,
+      "informative_strata": 88,
+      "n": 195,
+      "folios": 32,
+      "qo_after_y": [
+        82,
+        98
+      ],
+      "qo_after_other": [
+        13,
+        97
+      ],
+      "expected_overlap": 47.92,
+      "common_OR": 8.3036,
+      "CI_folio": [
+        4.544,
+        21.456
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 28
+    },
+    "same_index_and_size": {
+      "groups": 7671,
+      "varied_markers": 326,
+      "informative_strata": 72,
+      "n": 162,
+      "folios": 28,
+      "qo_after_y": [
+        69,
+        83
+      ],
+      "qo_after_other": [
+        16,
+        79
+      ],
+      "expected_overlap": 44.15,
+      "common_OR": 5.4507,
+      "CI_folio": [
+        3.261,
+        10.144
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 24
+    },
+    "hand": {
+      "1": {
+        "groups": 1071,
+        "varied_markers": 210,
+        "informative_strata": 42,
+        "n": 135,
+        "folios": 19,
+        "qo_after_y": [
+          46,
+          66
+        ],
+        "qo_after_other": [
+          21,
+          69
+        ],
+        "expected_overlap": 33.48,
+        "common_OR": 3.5097,
+        "CI_folio": [
+          1.955,
+          7.151
+        ],
+        "p_plus": 0.00025,
+        "positive_folios": 14
+      },
+      "2": {
+        "groups": 1406,
+        "varied_markers": 1338,
+        "informative_strata": 182,
+        "n": 1145,
+        "folios": 22,
+        "qo_after_y": [
+          517,
+          710
+        ],
+        "qo_after_other": [
+          101,
+          435
+        ],
+        "expected_overlap": 413.32,
+        "common_OR": 7.4354,
+        "CI_folio": [
+          4.902,
+          10.322
+        ],
+        "p_plus": 0.00025,
+        "positive_folios": 17
+      },
+      "3": {
+        "groups": 1883,
+        "varied_markers": 1691,
+        "informative_strata": 251,
+        "n": 1462,
+        "folios": 15,
+        "qo_after_y": [
+          569,
+          832
+        ],
+        "qo_after_other": [
+          196,
+          630
+        ],
+        "expected_overlap": 454.19,
+        "common_OR": 4.1319,
+        "CI_folio": [
+          3.191,
+          5.194
+        ],
+        "p_plus": 0.00025,
+        "positive_folios": 14
+      },
+      "4": {
+        "groups": 46,
+        "n": 0
+      },
+      "5": {
+        "groups": 113,
+        "varied_markers": 41,
+        "informative_strata": 10,
+        "n": 32,
+        "folios": 3,
+        "qo_after_y": [
+          11,
+          16
+        ],
+        "qo_after_other": [
+          6,
+          16
+        ],
+        "expected_overlap": 8.97,
+        "common_OR": 2.4878,
+        "CI_folio": [
+          1.5,
+          4.5
+        ],
+        "p_plus": 0.161,
+        "positive_folios": 3
+      }
+    },
+    "residual": {
+      "prev_last": {
+        "n": 1793,
+        "groups": 438,
+        "movable": 1793,
+        "observed": 0.015657,
+        "null": 0.015657,
+        "delta": 0.0,
+        "null_95": [
+          0.015657,
+          0.015657
+        ],
+        "z": null,
+        "p_plus": 1.0,
+        "p_minus": 1.0
+      },
+      "prev_penultimate": {
+        "n": 1793,
+        "groups": 438,
+        "movable": 1793,
+        "observed": 0.021484,
+        "null": 0.02016,
+        "delta": 0.001324,
+        "null_95": [
+          0.016846,
+          0.024702
+        ],
+        "z": 0.669,
+        "p_plus": 0.225,
+        "p_minus": 0.776
+      },
+      "prev_first": {
+        "n": 1793,
+        "groups": 438,
+        "movable": 1793,
+        "observed": 0.022707,
+        "null": 0.008458,
+        "delta": 0.014248,
+        "null_95": [
+          0.003882,
+          0.014599
+        ],
+        "z": 5.24,
+        "p_plus": 0.001,
+        "p_minus": 1.0
+      },
+      "prev2_last": {
+        "n": 1793,
+        "groups": 438,
+        "movable": 1793,
+        "observed": 0.004252,
+        "null": 0.006559,
+        "delta": -0.002307,
+        "null_95": [
+          0.003326,
+          0.010802
+        ],
+        "z": -1.179,
+        "p_plus": 0.889,
+        "p_minus": 0.112
+      },
+      "next_first": {
+        "n": 1793,
+        "groups": 438,
+        "movable": 1793,
+        "observed": 0.013098,
+        "null": 0.006342,
+        "delta": 0.006755,
+        "null_95": [
+          0.0028,
+          0.011565
+        ],
+        "z": 2.966,
+        "p_plus": 0.006,
+        "p_minus": 0.995
+      },
+      "next_last": {
+        "n": 1793,
+        "groups": 438,
+        "movable": 1793,
+        "observed": 0.005707,
+        "null": 0.004812,
+        "delta": 0.000895,
+        "null_95": [
+          0.002536,
+          0.008442
+        ],
+        "z": 0.563,
+        "p_plus": 0.242,
+        "p_minus": 0.759
+      },
+      "next_pair": {
+        "n": 1793,
+        "groups": 438,
+        "movable": 1793,
+        "observed": 0.043576,
+        "null": 0.042801,
+        "delta": 0.000775,
+        "null_95": [
+          0.034021,
+          0.053254
+        ],
+        "z": 0.161,
+        "p_plus": 0.422,
+        "p_minus": 0.579
+      }
+    }
+  },
+  "RF": {
+    "eligible": 5054,
+    "collision": {
+      "groups": 4992,
+      "variable": 12,
+      "cases": 28,
+      "same_line_groups": 0
+    },
+    "any": {
+      "groups": 3222,
+      "varied_markers": 1601,
+      "informative_strata": 266,
+      "n": 1303,
+      "folios": 45,
+      "qo_after_y": [
+        491,
+        713
+      ],
+      "qo_after_other": [
+        158,
+        590
+      ],
+      "expected_overlap": 380.98,
+      "common_OR": 4.505,
+      "CI_folio": [
+        3.391,
+        5.79
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 35
+    },
+    "same_index": {
+      "groups": 4504,
+      "varied_markers": 476,
+      "informative_strata": 109,
+      "n": 285,
+      "folios": 34,
+      "qo_after_y": [
+        115,
+        147
+      ],
+      "qo_after_other": [
+        31,
+        138
+      ],
+      "expected_overlap": 77.57,
+      "common_OR": 5.4126,
+      "CI_folio": [
+        3.622,
+        8.61
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 32
+    },
+    "same_line": {
+      "groups": 4839,
+      "varied_markers": 161,
+      "informative_strata": 41,
+      "n": 90,
+      "folios": 22,
+      "qo_after_y": [
+        37,
+        44
+      ],
+      "qo_after_other": [
+        7,
+        46
+      ],
+      "expected_overlap": 21.58,
+      "common_OR": 7.1667,
+      "CI_folio": [
+        2.9,
+        36.662
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 19
+    },
+    "same_index_and_size": {
+      "groups": 4914,
+      "varied_markers": 131,
+      "informative_strata": 34,
+      "n": 79,
+      "folios": 19,
+      "qo_after_y": [
+        33,
+        41
+      ],
+      "qo_after_other": [
+        8,
+        38
+      ],
+      "expected_overlap": 21.17,
+      "common_OR": 6.0714,
+      "CI_folio": [
+        2.952,
+        19.357
+      ],
+      "p_plus": 0.0005,
+      "positive_folios": 16
+    },
+    "hand": {
+      "1": {
+        "groups": 860,
+        "varied_markers": 115,
+        "informative_strata": 22,
+        "n": 75,
+        "folios": 13,
+        "qo_after_y": [
+          20,
+          33
+        ],
+        "qo_after_other": [
+          17,
+          42
+        ],
+        "expected_overlap": 16.0,
+        "common_OR": 2.0959,
+        "CI_folio": [
+          0.965,
+          6.068
+        ],
+        "p_plus": 0.07225,
+        "positive_folios": 8
+      },
+      "2": {
+        "groups": 926,
+        "varied_markers": 590,
+        "informative_strata": 93,
+        "n": 480,
+        "folios": 16,
+        "qo_after_y": [
+          187,
+          271
+        ],
+        "qo_after_other": [
+          51,
+          209
+        ],
+        "expected_overlap": 146.62,
+        "common_OR": 5.6542,
+        "CI_folio": [
+          3.348,
+          9.447
+        ],
+        "p_plus": 0.00025,
+        "positive_folios": 14
+      },
+      "3": {
+        "groups": 1334,
+        "varied_markers": 884,
+        "informative_strata": 149,
+        "n": 744,
+        "folios": 15,
+        "qo_after_y": [
+          283,
+          407
+        ],
+        "qo_after_other": [
+          89,
+          337
+        ],
+        "expected_overlap": 217.36,
+        "common_OR": 4.5359,
+        "CI_folio": [
+          3.196,
+          6.122
+        ],
+        "p_plus": 0.00025,
+        "positive_folios": 13
+      },
+      "4": {
+        "groups": 36,
+        "n": 0
+      },
+      "5": {
+        "groups": 66,
+        "varied_markers": 12,
+        "informative_strata": 2,
+        "n": 4,
+        "folios": 1,
+        "qo_after_y": [
+          1,
+          2
+        ],
+        "qo_after_other": [
+          1,
+          2
+        ],
+        "expected_overlap": 1.0,
+        "common_OR": 1.0,
+        "CI_folio": [
+          1.0,
+          1.0
+        ],
+        "p_plus": 0.75,
+        "positive_folios": 0
+      }
+    },
+    "residual": {
+      "prev_last": {
+        "n": 811,
+        "groups": 242,
+        "movable": 811,
+        "observed": 0.00703,
+        "null": 0.00703,
+        "delta": 0.0,
+        "null_95": [
+          0.00703,
+          0.00703
+        ],
+        "z": null,
+        "p_plus": 1.0,
+        "p_minus": 1.0
+      },
+      "prev_penultimate": {
+        "n": 811,
+        "groups": 242,
+        "movable": 811,
+        "observed": 0.021564,
+        "null": 0.015787,
+        "delta": 0.005777,
+        "null_95": [
+          0.010332,
+          0.023382
+        ],
+        "z": 1.718,
+        "p_plus": 0.052,
+        "p_minus": 0.949
+      },
+      "prev_first": {
+        "n": 811,
+        "groups": 242,
+        "movable": 811,
+        "observed": 0.026912,
+        "null": 0.014885,
+        "delta": 0.012027,
+        "null_95": [
+          0.006079,
+          0.026224
+        ],
+        "z": 2.376,
+        "p_plus": 0.018,
+        "p_minus": 0.983
+      },
+      "prev2_last": {
+        "n": 811,
+        "groups": 242,
+        "movable": 811,
+        "observed": 0.009238,
+        "null": 0.00886,
+        "delta": 0.000377,
+        "null_95": [
+          0.002678,
+          0.019362
+        ],
+        "z": 0.089,
+        "p_plus": 0.409,
+        "p_minus": 0.592
+      },
+      "next_first": {
+        "n": 811,
+        "groups": 242,
+        "movable": 811,
+        "observed": 0.01704,
+        "null": 0.012263,
+        "delta": 0.004778,
+        "null_95": [
+          0.005107,
+          0.021623
+        ],
+        "z": 1.111,
+        "p_plus": 0.13,
+        "p_minus": 0.871
+      },
+      "next_last": {
+        "n": 811,
+        "groups": 242,
+        "movable": 811,
+        "observed": 0.012363,
+        "null": 0.009936,
+        "delta": 0.002428,
+        "null_95": [
+          0.004614,
+          0.017098
+        ],
+        "z": 0.738,
+        "p_plus": 0.217,
+        "p_minus": 0.784
+      },
+      "next_pair": {
+        "n": 811,
+        "groups": 242,
+        "movable": 811,
+        "observed": 0.060968,
+        "null": 0.068908,
+        "delta": -0.00794,
+        "null_95": [
+          0.053483,
+          0.087031
+        ],
+        "z": -0.901,
+        "p_plus": 0.81,
+        "p_minus": 0.191
+      }
+    }
+  },
+  "VT": {
+    "eligible": 8527,
+    "collision": {
+      "groups": 8310,
+      "variable": 57,
+      "cases": 141,
+      "same_line_groups": 3
+    },
+    "any": {
+      "groups": 4860,
+      "varied_markers": 3397,
+      "informative_strata": 507,
+      "n": 2864,
+      "folios": 61,
+      "qo_after_y": [
+        1175,
+        1670
+      ],
+      "qo_after_other": [
+        335,
+        1194
+      ],
+      "expected_overlap": 935.49,
+      "common_OR": 4.7921,
+      "CI_folio": [
+        3.85,
+        6.032
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 50
+    },
+    "same_index": {
+      "groups": 7270,
+      "varied_markers": 1085,
+      "informative_strata": 235,
+      "n": 700,
+      "folios": 38,
+      "qo_after_y": [
+        294,
+        379
+      ],
+      "qo_after_other": [
+        75,
+        321
+      ],
+      "expected_overlap": 207.9,
+      "common_OR": 5.5678,
+      "CI_folio": [
+        4.25,
+        7.457
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 33
+    },
+    "same_line": {
+      "groups": 8037,
+      "varied_markers": 377,
+      "informative_strata": 91,
+      "n": 201,
+      "folios": 34,
+      "qo_after_y": [
+        83,
+        101
+      ],
+      "qo_after_other": [
+        15,
+        100
+      ],
+      "expected_overlap": 49.42,
+      "common_OR": 6.9265,
+      "CI_folio": [
+        3.87,
+        14.706
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 29
+    },
+    "same_index_and_size": {
+      "groups": 8143,
+      "varied_markers": 332,
+      "informative_strata": 74,
+      "n": 166,
+      "folios": 28,
+      "qo_after_y": [
+        71,
+        85
+      ],
+      "qo_after_other": [
+        16,
+        81
+      ],
+      "expected_overlap": 45.15,
+      "common_OR": 5.6299,
+      "CI_folio": [
+        3.421,
+        10.027
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 25
+    },
+    "hand": {
+      "1": {
+        "groups": 1283,
+        "varied_markers": 239,
+        "informative_strata": 50,
+        "n": 156,
+        "folios": 22,
+        "qo_after_y": [
+          51,
+          77
+        ],
+        "qo_after_other": [
+          26,
+          79
+        ],
+        "expected_overlap": 39.06,
+        "common_OR": 2.586,
+        "CI_folio": [
+          1.543,
+          5.02
+        ],
+        "p_plus": 0.00075,
+        "positive_folios": 16
+      },
+      "2": {
+        "groups": 1489,
+        "varied_markers": 1410,
+        "informative_strata": 192,
+        "n": 1200,
+        "folios": 22,
+        "qo_after_y": [
+          539,
+          739
+        ],
+        "qo_after_other": [
+          105,
+          461
+        ],
+        "expected_overlap": 430.09,
+        "common_OR": 7.4315,
+        "CI_folio": [
+          5.0,
+          10.17
+        ],
+        "p_plus": 0.00025,
+        "positive_folios": 17
+      },
+      "3": {
+        "groups": 1904,
+        "varied_markers": 1701,
+        "informative_strata": 253,
+        "n": 1472,
+        "folios": 15,
+        "qo_after_y": [
+          573,
+          836
+        ],
+        "qo_after_other": [
+          197,
+          636
+        ],
+        "expected_overlap": 456.37,
+        "common_OR": 4.1666,
+        "CI_folio": [
+          3.236,
+          5.239
+        ],
+        "p_plus": 0.00025,
+        "positive_folios": 14
+      },
+      "4": {
+        "groups": 48,
+        "n": 0
+      },
+      "5": {
+        "groups": 136,
+        "varied_markers": 45,
+        "informative_strata": 12,
+        "n": 36,
+        "folios": 3,
+        "qo_after_y": [
+          12,
+          18
+        ],
+        "qo_after_other": [
+          7,
+          18
+        ],
+        "expected_overlap": 9.97,
+        "common_OR": 2.0893,
+        "CI_folio": [
+          1.5,
+          2.323
+        ],
+        "p_plus": 0.20025,
+        "positive_folios": 3
+      }
+    },
+    "residual": {
+      "prev_last": {
+        "n": 1839,
+        "groups": 451,
+        "movable": 1839,
+        "observed": 0.015401,
+        "null": 0.015401,
+        "delta": 0.0,
+        "null_95": [
+          0.015401,
+          0.015401
+        ],
+        "z": null,
+        "p_plus": 1.0,
+        "p_minus": 1.0
+      },
+      "prev_penultimate": {
+        "n": 1839,
+        "groups": 451,
+        "movable": 1839,
+        "observed": 0.023339,
+        "null": 0.020011,
+        "delta": 0.003327,
+        "null_95": [
+          0.016726,
+          0.024221
+        ],
+        "z": 1.649,
+        "p_plus": 0.061,
+        "p_minus": 0.94
+      },
+      "prev_first": {
+        "n": 1839,
+        "groups": 451,
+        "movable": 1839,
+        "observed": 0.022358,
+        "null": 0.008642,
+        "delta": 0.013716,
+        "null_95": [
+          0.004273,
+          0.01438
+        ],
+        "z": 5.273,
+        "p_plus": 0.001,
+        "p_minus": 1.0
+      },
+      "prev2_last": {
+        "n": 1839,
+        "groups": 451,
+        "movable": 1839,
+        "observed": 0.00414,
+        "null": 0.006348,
+        "delta": -0.002208,
+        "null_95": [
+          0.003192,
+          0.010722
+        ],
+        "z": -1.108,
+        "p_plus": 0.886,
+        "p_minus": 0.115
+      },
+      "next_first": {
+        "n": 1839,
+        "groups": 451,
+        "movable": 1839,
+        "observed": 0.013281,
+        "null": 0.006407,
+        "delta": 0.006873,
+        "null_95": [
+          0.002759,
+          0.011396
+        ],
+        "z": 3.012,
+        "p_plus": 0.009,
+        "p_minus": 0.992
+      },
+      "next_last": {
+        "n": 1839,
+        "groups": 451,
+        "movable": 1839,
+        "observed": 0.006042,
+        "null": 0.005339,
+        "delta": 0.000703,
+        "null_95": [
+          0.00295,
+          0.009419
+        ],
+        "z": 0.415,
+        "p_plus": 0.302,
+        "p_minus": 0.699
+      },
+      "next_pair": {
+        "n": 1839,
+        "groups": 451,
+        "movable": 1839,
+        "observed": 0.04337,
+        "null": 0.042349,
+        "delta": 0.001022,
+        "null_95": [
+          0.033735,
+          0.052488
+        ],
+        "z": 0.208,
+        "p_plus": 0.407,
+        "p_minus": 0.594
+      }
+    }
+  },
+  "ZL_split": {
+    "eligible": 6443,
+    "collision": {
+      "groups": 6278,
+      "variable": 38,
+      "cases": 95,
+      "same_line_groups": 3
+    },
+    "any": {
+      "groups": 3764,
+      "varied_markers": 2478,
+      "informative_strata": 376,
+      "n": 2065,
+      "folios": 46,
+      "qo_after_y": [
+        874,
+        1224
+      ],
+      "qo_after_other": [
+        252,
+        841
+      ],
+      "expected_overlap": 705.74,
+      "common_OR": 4.625,
+      "CI_folio": [
+        3.624,
+        5.927
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 40
+    },
+    "same_index": {
+      "groups": 5553,
+      "varied_markers": 797,
+      "informative_strata": 176,
+      "n": 497,
+      "folios": 33,
+      "qo_after_y": [
+        207,
+        272
+      ],
+      "qo_after_other": [
+        58,
+        225
+      ],
+      "expected_overlap": 149.84,
+      "common_OR": 4.6374,
+      "CI_folio": [
+        3.387,
+        6.724
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 29
+    },
+    "same_line": {
+      "groups": 6110,
+      "varied_markers": 254,
+      "informative_strata": 54,
+      "n": 117,
+      "folios": 23,
+      "qo_after_y": [
+        48,
+        59
+      ],
+      "qo_after_other": [
+        9,
+        58
+      ],
+      "expected_overlap": 28.83,
+      "common_OR": 6.2273,
+      "CI_folio": [
+        3.387,
+        18.029
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 20
+    },
+    "same_index_and_size": {
+      "groups": 6183,
+      "varied_markers": 231,
+      "informative_strata": 60,
+      "n": 124,
+      "folios": 26,
+      "qo_after_y": [
+        50,
+        62
+      ],
+      "qo_after_other": [
+        13,
+        62
+      ],
+      "expected_overlap": 31.33,
+      "common_OR": 4.3939,
+      "CI_folio": [
+        2.375,
+        9.389
+      ],
+      "p_plus": 0.00025,
+      "positive_folios": 19
+    },
+    "hand": {
+      "1": {
+        "groups": 863,
+        "varied_markers": 134,
+        "informative_strata": 23,
+        "n": 84,
+        "folios": 11,
+        "qo_after_y": [
+          24,
+          38
+        ],
+        "qo_after_other": [
+          19,
+          46
+        ],
+        "expected_overlap": 19.47,
+        "common_OR": 2.1784,
+        "CI_folio": [
+          0.87,
+          6.211
+        ],
+        "p_plus": 0.05725,
+        "positive_folios": 8
+      },
+      "2": {
+        "groups": 1188,
+        "varied_markers": 1002,
+        "informative_strata": 145,
+        "n": 826,
+        "folios": 19,
+        "qo_after_y": [
+          376,
+          513
+        ],
+        "qo_after_other": [
+          76,
+          313
+        ],
+        "expected_overlap": 302.18,
+        "common_OR": 6.7507,
+        "CI_folio": [
+          4.352,
+          9.489
+        ],
+        "p_plus": 0.00025,
+        "positive_folios": 16
+      },
+      "3": {
+        "groups": 1592,
+        "varied_markers": 1308,
+        "informative_strata": 202,
+        "n": 1137,
+        "folios": 15,
+        "qo_after_y": [
+          467,
+          664
+        ],
+        "qo_after_other": [
+          155,
+          473
+        ],
+        "expected_overlap": 379.62,
+        "common_OR": 3.9582,
+        "CI_folio": [
+          2.998,
+          5.281
+        ],
+        "p_plus": 0.00025,
+        "positive_folios": 14
+      },
+      "4": {
+        "groups": 40,
+        "n": 0
+      },
+      "5": {
+        "groups": 81,
+        "varied_markers": 32,
+        "informative_strata": 6,
+        "n": 18,
+        "folios": 2,
+        "qo_after_y": [
+          7,
+          9
+        ],
+        "qo_after_other": [
+          2,
+          9
+        ],
+        "expected_overlap": 4.47,
+        "common_OR": 13.6667,
+        "CI_folio": [
+          11.167,
+          13.667
+        ],
+        "p_plus": 0.0475,
+        "positive_folios": 2
+      }
+    },
+    "residual": {
+      "prev_last": {
+        "n": 1360,
+        "groups": 340,
+        "movable": 1360,
+        "observed": 0.010438,
+        "null": 0.010438,
+        "delta": 0.0,
+        "null_95": [
+          0.010438,
+          0.010438
+        ],
+        "z": null,
+        "p_plus": 1.0,
+        "p_minus": 1.0
+      },
+      "prev_penultimate": {
+        "n": 1360,
+        "groups": 340,
+        "movable": 1360,
+        "observed": 0.017247,
+        "null": 0.015537,
+        "delta": 0.00171,
+        "null_95": [
+          0.012277,
+          0.019991
+        ],
+        "z": 0.848,
+        "p_plus": 0.196,
+        "p_minus": 0.805
+      },
+      "prev_first": {
+        "n": 1360,
+        "groups": 340,
+        "movable": 1360,
+        "observed": 0.019867,
+        "null": 0.008806,
+        "delta": 0.011061,
+        "null_95": [
+          0.003288,
+          0.01571
+        ],
+        "z": 3.39,
+        "p_plus": 0.004,
+        "p_minus": 0.997
+      },
+      "prev2_last": {
+        "n": 1360,
+        "groups": 340,
+        "movable": 1360,
+        "observed": 0.006453,
+        "null": 0.00545,
+        "delta": 0.001003,
+        "null_95": [
+          0.001909,
+          0.010422
+        ],
+        "z": 0.451,
+        "p_plus": 0.294,
+        "p_minus": 0.707
+      },
+      "next_first": {
+        "n": 1360,
+        "groups": 340,
+        "movable": 1360,
+        "observed": 0.012875,
+        "null": 0.007894,
+        "delta": 0.004981,
+        "null_95": [
+          0.003653,
+          0.013956
+        ],
+        "z": 1.803,
+        "p_plus": 0.05,
+        "p_minus": 0.951
+      },
+      "next_last": {
+        "n": 1360,
+        "groups": 340,
+        "movable": 1360,
+        "observed": 0.007672,
+        "null": 0.006863,
+        "delta": 0.000809,
+        "null_95": [
+          0.003273,
+          0.0123
+        ],
+        "z": 0.344,
+        "p_plus": 0.333,
+        "p_minus": 0.668
+      },
+      "next_pair": {
+        "n": 1360,
+        "groups": 340,
+        "movable": 1360,
+        "observed": 0.048046,
+        "null": 0.051848,
+        "delta": -0.003802,
+        "null_95": [
+          0.040658,
+          0.06504
+        ],
+        "z": -0.599,
+        "p_plus": 0.708,
+        "p_minus": 0.293
+      }
+    }
+  }
+}
