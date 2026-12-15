@@ -1,0 +1,403 @@
+{
+  "commit": "ba3ffea6d517721b389e22af3a67f78db3674e73",
+  "member_SHA256": {
+    "HANDOFF.md": "a7933311b29829971717a2f990d0524382d442ced7d93da0a8d576b0b21a40b9",
+    "Handoff.md": "a7933311b29829971717a2f990d0524382d442ced7d93da0a8d576b0b21a40b9",
+    "LICENSE": "69a15fa3d576b00f8ffebb0b086b7f20376911a57c8a0e5b2e95f21e06e3b7cb",
+    "README.md": "ffff505ea23f777ab0ebbed23effa3f190cadc039260eaff1909ac7e9e44eaec",
+    "data/voynich_eva_takahashi.txt": "6d5192a4c8f092b057c1c73d235047290e600644a2adfbd5a2ef7a15c47edcdd",
+    "generate_corpus.py": "b721bfb3a411a430906ddcc7a52e23af11f40ed11c2a0041ac6840d2ca4658df",
+    "results/voynich_corpus.json": "ccb5e98653529d92187774bfb0678df0267f3f7024ef9234b267552b820746af",
+    "voynich_corpus.json": "ccb5e98653529d92187774bfb0678df0267f3f7024ef9234b267552b820746af",
+    "voynich_folio_decode.py": "fa5a2920f2052bf33cd1bc16a03504185b0c92713083f0459dc26dd00573e201",
+    "voynich_reader.html": "ca01195ab4cb652ae2669bf4c8a3e3d33cc83584ecbd7cb70a12bbda20378020",
+    "voynich_wordnet_bridge.py": "e823b1cfa244f9ef6204639984dd4db5c33dcbe33ec2f7ee3426f730c4283c7a"
+  },
+  "source_count": 11,
+  "absent_referenced": [
+    "voynich_reverse_match.py",
+    "voynich_phoneme_map.py"
+  ],
+  "map_rows": 141,
+  "map_unique": 138,
+  "duplicate_keys": [
+    "al",
+    "cheo",
+    "sheo"
+  ],
+  "HANDOFF_counts": [
+    18034,
+    37024
+  ],
+  "archive_counts": [
+    18039,
+    37024
+  ],
+  "reported_decoded": 18039,
+  "independently_rendered": [
+    18039,
+    37024
+  ],
+  "face_headers": 257,
+  "nonempty_faces": 225,
+  "rules": {
+    "unassigned": 18985,
+    "direct": 16487,
+    "prefix_k": 204,
+    "noqo": 486,
+    "prefix_t": 411,
+    "prefix_p": 237,
+    "prefix_op": 214
+  },
+  "source_slots_verified": 37024,
+  "gloss_confidence_discrepancy_count": 0,
+  "first_discrepancies": [],
+  "qok_examples": [
+    {
+      "eva": "qokedy",
+      "printed_count": 265,
+      "observed_count": 265,
+      "printed_gloss": "accede",
+      "implemented_gloss": "accede"
+    },
+    {
+      "eva": "qokeedy",
+      "printed_count": 301,
+      "observed_count": 301,
+      "printed_gloss": "acceede",
+      "implemented_gloss": "acceede"
+    },
+    {
+      "eva": "qokaiin",
+      "printed_count": 262,
+      "observed_count": 262,
+      "printed_gloss": "occhigione",
+      "implemented_gloss": "occhigione"
+    },
+    {
+      "eva": "qokain",
+      "printed_count": 277,
+      "observed_count": 277,
+      "printed_gloss": "occhigion",
+      "implemented_gloss": "occhigion"
+    },
+    {
+      "eva": "qokal",
+      "printed_count": 188,
+      "observed_count": 188,
+      "printed_gloss": "occhial",
+      "implemented_gloss": "occhial"
+    },
+    {
+      "eva": "qokar",
+      "printed_count": 149,
+      "observed_count": 149,
+      "printed_gloss": "occhiar",
+      "implemented_gloss": "occhiar"
+    },
+    {
+      "eva": "qokchy",
+      "printed_count": 68,
+      "observed_count": 68,
+      "printed_gloss": "occhi che",
+      "implemented_gloss": "occhi che"
+    },
+    {
+      "eva": "qokchedy",
+      "printed_count": 39,
+      "observed_count": 39,
+      "printed_gloss": "occhi chiede",
+      "implemented_gloss": "occhi chiede"
+    }
+  ],
+  "eye_inventory": {
+    "kaiin": {
+      "occurrences": 65,
+      "italian": "occhigione",
+      "rule": "noqo"
+    },
+    "kain": {
+      "occurrences": 46,
+      "italian": "occhigion",
+      "rule": "noqo"
+    },
+    "okaiin": {
+      "occurrences": 209,
+      "italian": "occhigione",
+      "rule": "direct"
+    },
+    "okain": {
+      "occurrences": 141,
+      "italian": "occhigion",
+      "rule": "direct"
+    },
+    "qokaiin": {
+      "occurrences": 262,
+      "italian": "occhigione",
+      "rule": "direct"
+    },
+    "qokain": {
+      "occurrences": 277,
+      "italian": "occhigion",
+      "rule": "direct"
+    }
+  },
+  "eye_direct": 889,
+  "eye_all": 1000,
+  "eye_archive": 1000,
+  "target": "f77v.P.25;H",
+  "ordered_slots": [
+    {
+      "i": 1,
+      "EVA": "shey",
+      "Italian": "sciede",
+      "confidence": 3,
+      "rule": "direct",
+      "archive": "sciede"
+    },
+    {
+      "i": 2,
+      "EVA": "ol",
+      "Italian": "lo",
+      "confidence": 5,
+      "rule": "direct",
+      "archive": "lo"
+    },
+    {
+      "i": 3,
+      "EVA": "sheey",
+      "Italian": "sciede",
+      "confidence": 3,
+      "rule": "direct",
+      "archive": "sciede"
+    },
+    {
+      "i": 4,
+      "EVA": "qokedy",
+      "Italian": "accede",
+      "confidence": 5,
+      "rule": "direct",
+      "archive": "accede"
+    },
+    {
+      "i": 5,
+      "EVA": "lchedy",
+      "Italian": "la chiede",
+      "confidence": 2,
+      "rule": "direct",
+      "archive": "la chiede"
+    },
+    {
+      "i": 6,
+      "EVA": "qokaiin",
+      "Italian": "occhigione",
+      "confidence": 5,
+      "rule": "direct",
+      "archive": "occhigione"
+    },
+    {
+      "i": 7,
+      "EVA": "dal",
+      "Italian": "dalla",
+      "confidence": 3,
+      "rule": "direct",
+      "archive": "dalla"
+    },
+    {
+      "i": 8,
+      "EVA": "daiin",
+      "Italian": "d'ogni",
+      "confidence": 5,
+      "rule": "direct",
+      "archive": "d'ogni"
+    },
+    {
+      "i": 9,
+      "EVA": "chedy",
+      "Italian": "chiede",
+      "confidence": 5,
+      "rule": "direct",
+      "archive": "chiede"
+    }
+  ],
+  "blind": [
+    {
+      "exact_certain": 12,
+      "uncertain": [],
+      "prefer_same": 12,
+      "target_w1_w3": [
+        "shey",
+        "sheey"
+      ]
+    },
+    {
+      "exact_certain": 10,
+      "uncertain": [
+        5,
+        7
+      ],
+      "prefer_same": 12,
+      "target_w1_w3": [
+        "shey?",
+        "sheey"
+      ]
+    }
+  ],
+  "ivtff_SHA256": {
+    "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "structure/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "structure/RF1b-e.txt": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782"
+  },
+  "ivtff": {
+    "ZL3b-n.txt": {
+      "P0_count": 37,
+      "ordinal25": 30,
+      "kind": "+P0",
+      "sequence": "shey.ol.sheey.qokedy.lchedy.qokaiin.dal.daiin.chedy",
+      "total": 9,
+      "equal_slots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "other_raw_25": "lchor.oiiin.shedy.qokaiin.saiin.dal.sheedy.qokeedy.[r:s]al",
+      "whole_exact_locations": [
+        30
+      ]
+    },
+    "structure/IT2a-n.txt": {
+      "P0_count": 37,
+      "ordinal25": 30,
+      "kind": "+P0",
+      "sequence": "shey.ol.sheey.qokedy.lchedy.qokaiin.dal.daiin.chedy",
+      "total": 9,
+      "equal_slots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "other_raw_25": "lchor.oiin.shedy.qokaiin.saiin.dal.sheedy.qokeedy.ral",
+      "whole_exact_locations": [
+        30
+      ]
+    },
+    "structure/RF1b-e.txt": {
+      "P0_count": 37,
+      "ordinal25": 30,
+      "kind": "+P0",
+      "sequence": "shey.ol.sheey.qokedy.lche@152;y.qokaiin.@152;al.daiin.chedy",
+      "total": 9,
+      "equal_slots": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "other_raw_25": "lchor.oiiin.she@152;y.qokaiin.saiin.dal.sheedy.qokeedy.ral",
+      "whole_exact_locations": []
+    }
+  },
+  "swapped_same_gloss": "sheey ol shey qokedy lchedy qokaiin dal daiin chedy",
+  "direct_reverse": {
+    "choices": [
+      [
+        "shedy",
+        "sheedy",
+        "sheey",
+        "shey"
+      ],
+      [
+        "ol"
+      ],
+      [
+        "shedy",
+        "sheedy",
+        "sheey",
+        "shey"
+      ],
+      [
+        "qokedy",
+        "qokeey"
+      ],
+      [
+        "lchedy"
+      ],
+      [
+        "okaiin",
+        "qokaiin"
+      ],
+      [
+        "dal"
+      ],
+      [
+        "daiin",
+        "dain"
+      ],
+      [
+        "chedy"
+      ]
+    ],
+    "distinct_sequences": 128,
+    "with_identical_sciede_spellings": 32
+  },
+  "observed_reverse": {
+    "choices": [
+      [
+        "shedy",
+        "sheedy",
+        "sheey",
+        "shey"
+      ],
+      [
+        "ol"
+      ],
+      [
+        "shedy",
+        "sheedy",
+        "sheey",
+        "shey"
+      ],
+      [
+        "kedy",
+        "keey",
+        "qokedy",
+        "qokeey"
+      ],
+      [
+        "lchedy"
+      ],
+      [
+        "kaiin",
+        "okaiin",
+        "qokaiin"
+      ],
+      [
+        "dal"
+      ],
+      [
+        "daiin",
+        "dain"
+      ],
+      [
+        "chedy"
+      ]
+    ],
+    "distinct_sequences": 384,
+    "with_identical_sciede_spellings": 96
+  }
+}
