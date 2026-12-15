@@ -1,0 +1,534 @@
+{
+ "distinct_public": 18935,
+ "ambig": {
+  "1": 18830,
+  "2": 101,
+  "3": 4
+ },
+ "trials": {
+  "Astrolabium": {
+   "first": {
+    "training": {
+     "n": 150,
+     "empty": 88,
+     "first_missing": [
+      [
+       "pisces",
+       1,
+       "otalalg"
+      ]
+     ],
+     "trigger": "training input not in public two-cell language"
+    },
+    "held_n": 119,
+    "held_distinct": 60,
+    "literal_train": {
+     "n": 150,
+     "correct": 1,
+     "wrong": 59,
+     "unresolved": 2,
+     "missing": 88,
+     "left": 5,
+     "right": 3,
+     "only_one": 6,
+     "unseen_n": 150,
+     "unseen_correct": 1,
+     "seen_n": 0,
+     "seen_correct": 0,
+     "both_unforced": 90,
+     "is_ambiguous": 2
+    },
+    "literal_held": {
+     "n": 119,
+     "correct": 0,
+     "wrong": 68,
+     "unresolved": 1,
+     "missing": 50,
+     "left": 5,
+     "right": 10,
+     "only_one": 15,
+     "unseen_n": 31,
+     "unseen_correct": 0,
+     "seen_n": 88,
+     "seen_correct": 0,
+     "both_unforced": 51,
+     "is_ambiguous": 1
+    },
+    "literal_leaf_disjoint": {
+     "n": 60,
+     "correct": 0,
+     "wrong": 40,
+     "unresolved": 0,
+     "missing": 20,
+     "left": 1,
+     "right": 6,
+     "only_one": 7,
+     "unseen_n": 14,
+     "unseen_correct": 0,
+     "seen_n": 46,
+     "seen_correct": 0,
+     "both_unforced": 20,
+     "is_ambiguous": 0
+    },
+    "masked_held": null
+   },
+   "raw": {
+    "training": {
+     "n": 1,
+     "empty": 1,
+     "first_missing": [
+      [
+       "pisces",
+       30,
+       "otolal"
+      ]
+     ],
+     "trigger": "training input not in public two-cell language"
+    },
+    "held_n": 0,
+    "held_distinct": 0,
+    "literal_train": {
+     "n": 1,
+     "correct": 0,
+     "wrong": 0,
+     "unresolved": 0,
+     "missing": 1,
+     "left": 0,
+     "right": 0,
+     "only_one": 0,
+     "unseen_n": 1,
+     "unseen_correct": 0,
+     "seen_n": 0,
+     "seen_correct": 0,
+     "both_unforced": 1,
+     "is_ambiguous": 0
+    },
+    "literal_held": {
+     "n": 0,
+     "correct": 0,
+     "wrong": 0,
+     "unresolved": 0,
+     "missing": 0,
+     "left": 0,
+     "right": 0,
+     "only_one": 0,
+     "unseen_n": 0,
+     "unseen_correct": 0,
+     "seen_n": 0,
+     "seen_correct": 0,
+     "both_unforced": 0,
+     "is_ambiguous": 0
+    },
+    "literal_leaf_disjoint": {
+     "n": 0,
+     "correct": 0,
+     "wrong": 0,
+     "unresolved": 0,
+     "missing": 0,
+     "left": 0,
+     "right": 0,
+     "only_one": 0,
+     "unseen_n": 0,
+     "unseen_correct": 0,
+     "seen_n": 0,
+     "seen_correct": 0,
+     "both_unforced": 0,
+     "is_ambiguous": 0
+    },
+    "masked_held": null
+   },
+   "single": {
+    "training": {
+     "n": 103,
+     "empty": 72,
+     "first_missing": [
+      [
+       "pisces",
+       1,
+       "otalalg"
+      ]
+     ],
+     "trigger": "training input not in public two-cell language"
+    },
+    "held_n": 103,
+    "held_distinct": 55,
+    "literal_train": {
+     "n": 103,
+     "correct": 1,
+     "wrong": 29,
+     "unresolved": 1,
+     "missing": 72,
+     "left": 2,
+     "right": 3,
+     "only_one": 3,
+     "unseen_n": 103,
+     "unseen_correct": 1,
+     "seen_n": 0,
+     "seen_correct": 0,
+     "both_unforced": 73,
+     "is_ambiguous": 1
+    },
+    "literal_held": {
+     "n": 103,
+     "correct": 0,
+     "wrong": 62,
+     "unresolved": 1,
+     "missing": 40,
+     "left": 5,
+     "right": 9,
+     "only_one": 14,
+     "unseen_n": 36,
+     "unseen_correct": 0,
+     "seen_n": 67,
+     "seen_correct": 0,
+     "both_unforced": 41,
+     "is_ambiguous": 1
+    },
+    "literal_leaf_disjoint": {
+     "n": 55,
+     "correct": 0,
+     "wrong": 38,
+     "unresolved": 0,
+     "missing": 17,
+     "left": 1,
+     "right": 6,
+     "only_one": 7,
+     "unseen_n": 20,
+     "unseen_correct": 0,
+     "seen_n": 35,
+     "seen_correct": 0,
+     "both_unforced": 17,
+     "is_ambiguous": 0
+    },
+    "masked_held": null
+   },
+   "both": {
+    "training": {
+     "n": 69,
+     "empty": 48,
+     "first_missing": [
+      [
+       "pisces",
+       1,
+       "otalalg"
+      ]
+     ],
+     "trigger": "training input not in public two-cell language"
+    },
+    "held_n": 75,
+    "held_distinct": 39,
+    "literal_train": {
+     "n": 69,
+     "correct": 0,
+     "wrong": 20,
+     "unresolved": 1,
+     "missing": 48,
+     "left": 1,
+     "right": 1,
+     "only_one": 2,
+     "unseen_n": 69,
+     "unseen_correct": 0,
+     "seen_n": 0,
+     "seen_correct": 0,
+     "both_unforced": 49,
+     "is_ambiguous": 1
+    },
+    "literal_held": {
+     "n": 75,
+     "correct": 0,
+     "wrong": 48,
+     "unresolved": 1,
+     "missing": 26,
+     "left": 4,
+     "right": 8,
+     "only_one": 12,
+     "unseen_n": 33,
+     "unseen_correct": 0,
+     "seen_n": 42,
+     "seen_correct": 0,
+     "both_unforced": 27,
+     "is_ambiguous": 1
+    },
+    "literal_leaf_disjoint": {
+     "n": 39,
+     "correct": 0,
+     "wrong": 28,
+     "unresolved": 0,
+     "missing": 11,
+     "left": 1,
+     "right": 5,
+     "only_one": 6,
+     "unseen_n": 17,
+     "unseen_correct": 0,
+     "seen_n": 22,
+     "seen_correct": 0,
+     "both_unforced": 11,
+     "is_ambiguous": 0
+    },
+    "masked_held": null
+   }
+  },
+  "Vic": {
+   "first": {
+    "training": {
+     "n": 150,
+     "empty": 88,
+     "first_missing": [
+      [
+       "pisces",
+       1,
+       "otalalg"
+      ]
+     ],
+     "trigger": "training input not in public two-cell language"
+    },
+    "held_n": 120,
+    "held_distinct": 60,
+    "literal_train": {
+     "n": 150,
+     "correct": 0,
+     "wrong": 60,
+     "unresolved": 2,
+     "missing": 88,
+     "left": 3,
+     "right": 4,
+     "only_one": 7,
+     "unseen_n": 150,
+     "unseen_correct": 0,
+     "seen_n": 0,
+     "seen_correct": 0,
+     "both_unforced": 90,
+     "is_ambiguous": 2
+    },
+    "literal_held": {
+     "n": 120,
+     "correct": 0,
+     "wrong": 69,
+     "unresolved": 1,
+     "missing": 50,
+     "left": 1,
+     "right": 5,
+     "only_one": 6,
+     "unseen_n": 53,
+     "unseen_correct": 0,
+     "seen_n": 67,
+     "seen_correct": 0,
+     "both_unforced": 51,
+     "is_ambiguous": 1
+    },
+    "literal_leaf_disjoint": {
+     "n": 60,
+     "correct": 0,
+     "wrong": 40,
+     "unresolved": 0,
+     "missing": 20,
+     "left": 0,
+     "right": 2,
+     "only_one": 2,
+     "unseen_n": 24,
+     "unseen_correct": 0,
+     "seen_n": 36,
+     "seen_correct": 0,
+     "both_unforced": 20,
+     "is_ambiguous": 0
+    },
+    "masked_held": null
+   },
+   "raw": {
+    "training": {
+     "n": 1,
+     "empty": 1,
+     "first_missing": [
+      [
+       "pisces",
+       30,
+       "otolal"
+      ]
+     ],
+     "trigger": "training input not in public two-cell language"
+    },
+    "held_n": 0,
+    "held_distinct": 0,
+    "literal_train": {
+     "n": 1,
+     "correct": 0,
+     "wrong": 0,
+     "unresolved": 0,
+     "missing": 1,
+     "left": 0,
+     "right": 0,
+     "only_one": 0,
+     "unseen_n": 1,
+     "unseen_correct": 0,
+     "seen_n": 0,
+     "seen_correct": 0,
+     "both_unforced": 1,
+     "is_ambiguous": 0
+    },
+    "literal_held": {
+     "n": 0,
+     "correct": 0,
+     "wrong": 0,
+     "unresolved": 0,
+     "missing": 0,
+     "left": 0,
+     "right": 0,
+     "only_one": 0,
+     "unseen_n": 0,
+     "unseen_correct": 0,
+     "seen_n": 0,
+     "seen_correct": 0,
+     "both_unforced": 0,
+     "is_ambiguous": 0
+    },
+    "literal_leaf_disjoint": {
+     "n": 0,
+     "correct": 0,
+     "wrong": 0,
+     "unresolved": 0,
+     "missing": 0,
+     "left": 0,
+     "right": 0,
+     "only_one": 0,
+     "unseen_n": 0,
+     "unseen_correct": 0,
+     "seen_n": 0,
+     "seen_correct": 0,
+     "both_unforced": 0,
+     "is_ambiguous": 0
+    },
+    "masked_held": null
+   },
+   "single": {
+    "training": {
+     "n": 103,
+     "empty": 72,
+     "first_missing": [
+      [
+       "pisces",
+       1,
+       "otalalg"
+      ]
+     ],
+     "trigger": "training input not in public two-cell language"
+    },
+    "held_n": 104,
+    "held_distinct": 55,
+    "literal_train": {
+     "n": 103,
+     "correct": 0,
+     "wrong": 30,
+     "unresolved": 1,
+     "missing": 72,
+     "left": 1,
+     "right": 3,
+     "only_one": 4,
+     "unseen_n": 103,
+     "unseen_correct": 0,
+     "seen_n": 0,
+     "seen_correct": 0,
+     "both_unforced": 73,
+     "is_ambiguous": 1
+    },
+    "literal_held": {
+     "n": 104,
+     "correct": 0,
+     "wrong": 63,
+     "unresolved": 1,
+     "missing": 40,
+     "left": 1,
+     "right": 4,
+     "only_one": 5,
+     "unseen_n": 48,
+     "unseen_correct": 0,
+     "seen_n": 56,
+     "seen_correct": 0,
+     "both_unforced": 41,
+     "is_ambiguous": 1
+    },
+    "literal_leaf_disjoint": {
+     "n": 55,
+     "correct": 0,
+     "wrong": 38,
+     "unresolved": 0,
+     "missing": 17,
+     "left": 0,
+     "right": 1,
+     "only_one": 1,
+     "unseen_n": 23,
+     "unseen_correct": 0,
+     "seen_n": 32,
+     "seen_correct": 0,
+     "both_unforced": 17,
+     "is_ambiguous": 0
+    },
+    "masked_held": null
+   },
+   "both": {
+    "training": {
+     "n": 69,
+     "empty": 48,
+     "first_missing": [
+      [
+       "pisces",
+       1,
+       "otalalg"
+      ]
+     ],
+     "trigger": "training input not in public two-cell language"
+    },
+    "held_n": 76,
+    "held_distinct": 39,
+    "literal_train": {
+     "n": 69,
+     "correct": 0,
+     "wrong": 20,
+     "unresolved": 1,
+     "missing": 48,
+     "left": 0,
+     "right": 2,
+     "only_one": 2,
+     "unseen_n": 69,
+     "unseen_correct": 0,
+     "seen_n": 0,
+     "seen_correct": 0,
+     "both_unforced": 49,
+     "is_ambiguous": 1
+    },
+    "literal_held": {
+     "n": 76,
+     "correct": 0,
+     "wrong": 49,
+     "unresolved": 1,
+     "missing": 26,
+     "left": 1,
+     "right": 3,
+     "only_one": 4,
+     "unseen_n": 38,
+     "unseen_correct": 0,
+     "seen_n": 38,
+     "seen_correct": 0,
+     "both_unforced": 27,
+     "is_ambiguous": 1
+    },
+    "literal_leaf_disjoint": {
+     "n": 39,
+     "correct": 0,
+     "wrong": 28,
+     "unresolved": 0,
+     "missing": 11,
+     "left": 0,
+     "right": 1,
+     "only_one": 1,
+     "unseen_n": 17,
+     "unseen_correct": 0,
+     "seen_n": 22,
+     "seen_correct": 0,
+     "both_unforced": 11,
+     "is_ambiguous": 0
+    },
+    "masked_held": null
+   }
+  }
+ }
+}

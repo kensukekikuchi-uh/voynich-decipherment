@@ -1,0 +1,832 @@
+{
+ "pooled": {
+  "trim": {
+   "faces": 12,
+   "all": 344,
+   "valid": 266,
+   "observed": {
+    "both": 31,
+    "head": 251,
+    "tail": 266,
+    "pre_only": 220,
+    "suf_only": 235,
+    "one": 455,
+    "comparable": 2964
+   },
+   "tests": {
+    "pool": {
+     "one": {
+      "mean": 355.431,
+      "min": 312,
+      "max": 422,
+      "ge": 0,
+      "n": 1000
+     },
+     "both": {
+      "mean": 15.523,
+      "min": 6,
+      "max": 31,
+      "ge": 1,
+      "n": 1000
+     },
+     "pre_only": {
+      "mean": 149.208,
+      "min": 117,
+      "max": 188,
+      "ge": 0,
+      "n": 1000
+     },
+     "suf_only": {
+      "mean": 206.223,
+      "min": 162,
+      "max": 252,
+      "ge": 32,
+      "n": 1000
+     },
+     "comparable": {
+      "mean": 2965.22,
+      "min": 2865,
+      "max": 3092,
+      "ge": 490,
+      "n": 1000
+     }
+    },
+    "in_face": {
+     "one": {
+      "mean": 455,
+      "min": 455,
+      "max": 455,
+      "ge": 1000,
+      "n": 1000
+     },
+     "both": {
+      "mean": 31,
+      "min": 31,
+      "max": 31,
+      "ge": 1000,
+      "n": 1000
+     },
+     "pre_only": {
+      "mean": 220,
+      "min": 220,
+      "max": 220,
+      "ge": 1000,
+      "n": 1000
+     },
+     "suf_only": {
+      "mean": 235,
+      "min": 235,
+      "max": 235,
+      "ge": 1000,
+      "n": 1000
+     },
+     "comparable": {
+      "mean": 2964,
+      "min": 2964,
+      "max": 2964,
+      "ge": 1000,
+      "n": 1000
+     }
+    },
+    "fixed_margins": {
+     "one": {
+      "mean": 471.076,
+      "min": 441,
+      "max": 489,
+      "ge": 986,
+      "n": 1000
+     },
+     "both": {
+      "mean": 22.962,
+      "min": 14,
+      "max": 38,
+      "ge": 22,
+      "n": 1000
+     },
+     "pre_only": {
+      "mean": 228.038,
+      "min": 213,
+      "max": 237,
+      "ge": 986,
+      "n": 1000
+     },
+     "suf_only": {
+      "mean": 243.038,
+      "min": 228,
+      "max": 252,
+      "ge": 986,
+      "n": 1000
+     },
+     "comparable": {
+      "mean": 2964,
+      "min": 2964,
+      "max": 2964,
+      "ge": 1000,
+      "n": 1000
+     }
+    }
+   }
+  },
+  "raw": {
+   "faces": 12,
+   "all": 344,
+   "valid": 297,
+   "observed": {
+    "both": 61,
+    "head": 686,
+    "tail": 323,
+    "pre_only": 625,
+    "suf_only": 262,
+    "one": 887,
+    "comparable": 3707
+   },
+   "tests": {
+    "pool": {
+     "one": {
+      "mean": 712.128,
+      "min": 644,
+      "max": 796,
+      "ge": 0,
+      "n": 1000
+     },
+     "both": {
+      "mean": 44.134,
+      "min": 27,
+      "max": 66,
+      "ge": 5,
+      "n": 1000
+     },
+     "pre_only": {
+      "mean": 488.552,
+      "min": 428,
+      "max": 584,
+      "ge": 0,
+      "n": 1000
+     },
+     "suf_only": {
+      "mean": 223.576,
+      "min": 182,
+      "max": 272,
+      "ge": 7,
+      "n": 1000
+     },
+     "comparable": {
+      "mean": 3697.134,
+      "min": 3622,
+      "max": 3825,
+      "ge": 356,
+      "n": 1000
+     }
+    },
+    "in_face": {
+     "one": {
+      "mean": 887,
+      "min": 887,
+      "max": 887,
+      "ge": 1000,
+      "n": 1000
+     },
+     "both": {
+      "mean": 61,
+      "min": 61,
+      "max": 61,
+      "ge": 1000,
+      "n": 1000
+     },
+     "pre_only": {
+      "mean": 625,
+      "min": 625,
+      "max": 625,
+      "ge": 1000,
+      "n": 1000
+     },
+     "suf_only": {
+      "mean": 262,
+      "min": 262,
+      "max": 262,
+      "ge": 1000,
+      "n": 1000
+     },
+     "comparable": {
+      "mean": 3707,
+      "min": 3707,
+      "max": 3707,
+      "ge": 1000,
+      "n": 1000
+     }
+    },
+    "fixed_margins": {
+     "one": {
+      "mean": 889.326,
+      "min": 849,
+      "max": 921,
+      "ge": 618,
+      "n": 1000
+     },
+     "both": {
+      "mean": 59.837,
+      "min": 44,
+      "max": 80,
+      "ge": 449,
+      "n": 1000
+     },
+     "pre_only": {
+      "mean": 626.163,
+      "min": 606,
+      "max": 642,
+      "ge": 618,
+      "n": 1000
+     },
+     "suf_only": {
+      "mean": 263.163,
+      "min": 243,
+      "max": 279,
+      "ge": 618,
+      "n": 1000
+     },
+     "comparable": {
+      "mean": 3707,
+      "min": 3707,
+      "max": 3707,
+      "ge": 1000,
+      "n": 1000
+     }
+    }
+   }
+  }
+ },
+ "ordered": {
+  "Astrolabium": {
+   "ari": {
+    "mean": -3.163350426762963e-05,
+    "foreign_mean": 0.0020013943892417375,
+    "by": {
+     "pisces": -0.004299020778600428,
+     "aries": -0.01785441782389745,
+     "taurus": -0.022560752228599344,
+     "cancer": -0.0070347971214758664,
+     "leo": 0.03242800280964645,
+     "virgo": 0.018195779137678298,
+     "libra": -0.01325719762009344,
+     "scorpio": -0.020978818347773178,
+     "sagittarius": 0.03507652043470629
+    },
+    "components": {
+     "pisces": 11,
+     "aries": 7,
+     "taurus": 10,
+     "cancer": 9,
+     "leo": 12,
+     "virgo": 5,
+     "libra": 12,
+     "scorpio": 12,
+     "sagittarius": 12
+    },
+    "null_mean": -3.086970381825283e-05,
+    "n": 3000,
+    "tail": 1462,
+    "plus1_p": 0.4875041652782406
+   },
+   "diagnostics": {
+    "first": {
+     "n": 3886,
+     "comparable": 2697,
+     "metrics": {
+      "one": {
+       "both": 7,
+       "predicted": 420,
+       "true": 116,
+       "precision": 0.016666666666666666,
+       "recall": 0.0603448275862069
+      },
+      "either": {
+       "both": 7,
+       "predicted": 452,
+       "true": 116,
+       "precision": 0.015486725663716814,
+       "recall": 0.0603448275862069
+      },
+      "head": {
+       "both": 20,
+       "predicted": 244,
+       "true": 373,
+       "precision": 0.08196721311475409,
+       "recall": 0.05361930294906166
+      },
+      "tail": {
+       "both": 34,
+       "predicted": 240,
+       "true": 457,
+       "precision": 0.14166666666666666,
+       "recall": 0.07439824945295405
+      },
+      "class": {
+       "both": 47,
+       "predicted": 1574,
+       "true": 116,
+       "precision": 0.02986022871664549,
+       "recall": 0.4051724137931034
+      },
+      "head_to_pair": {
+       "both": 3,
+       "predicted": 244,
+       "true": 116,
+       "precision": 0.012295081967213115,
+       "recall": 0.02586206896551724
+      },
+      "tail_to_pair": {
+       "both": 4,
+       "predicted": 240,
+       "true": 116,
+       "precision": 0.016666666666666666,
+       "recall": 0.034482758620689655
+      },
+      "both": {
+       "both": 0,
+       "predicted": 32,
+       "true": 116,
+       "precision": 0.0,
+       "recall": 0.0
+      }
+     },
+     "own": -3.163350426762963e-05
+    },
+    "raw": {
+     "n": 3886,
+     "comparable": 0,
+     "metrics": {
+      "one": {
+       "both": 0,
+       "predicted": 0,
+       "true": 116,
+       "precision": null,
+       "recall": 0.0
+      },
+      "either": {
+       "both": 0,
+       "predicted": 0,
+       "true": 116,
+       "precision": null,
+       "recall": 0.0
+      },
+      "head": {
+       "both": 0,
+       "predicted": 0,
+       "true": 373,
+       "precision": null,
+       "recall": 0.0
+      },
+      "tail": {
+       "both": 0,
+       "predicted": 0,
+       "true": 457,
+       "precision": null,
+       "recall": 0.0
+      },
+      "class": {
+       "both": 0,
+       "predicted": 0,
+       "true": 116,
+       "precision": null,
+       "recall": 0.0
+      },
+      "head_to_pair": {
+       "both": 0,
+       "predicted": 0,
+       "true": 116,
+       "precision": null,
+       "recall": 0.0
+      },
+      "tail_to_pair": {
+       "both": 0,
+       "predicted": 0,
+       "true": 116,
+       "precision": null,
+       "recall": 0.0
+      },
+      "both": {
+       "both": 0,
+       "predicted": 0,
+       "true": 116,
+       "precision": null,
+       "recall": 0.0
+      }
+     },
+     "own": 0.0
+    },
+    "single": {
+     "n": 3886,
+     "comparable": 1772,
+     "metrics": {
+      "one": {
+       "both": 7,
+       "predicted": 282,
+       "true": 116,
+       "precision": 0.024822695035460994,
+       "recall": 0.0603448275862069
+      },
+      "either": {
+       "both": 7,
+       "predicted": 306,
+       "true": 116,
+       "precision": 0.02287581699346405,
+       "recall": 0.0603448275862069
+      },
+      "head": {
+       "both": 15,
+       "predicted": 174,
+       "true": 373,
+       "precision": 0.08620689655172414,
+       "recall": 0.040214477211796246
+      },
+      "tail": {
+       "both": 26,
+       "predicted": 156,
+       "true": 457,
+       "precision": 0.16666666666666666,
+       "recall": 0.05689277899343545
+      },
+      "class": {
+       "both": 25,
+       "predicted": 952,
+       "true": 116,
+       "precision": 0.026260504201680673,
+       "recall": 0.21551724137931033
+      },
+      "head_to_pair": {
+       "both": 3,
+       "predicted": 174,
+       "true": 116,
+       "precision": 0.017241379310344827,
+       "recall": 0.02586206896551724
+      },
+      "tail_to_pair": {
+       "both": 4,
+       "predicted": 156,
+       "true": 116,
+       "precision": 0.02564102564102564,
+       "recall": 0.034482758620689655
+      },
+      "both": {
+       "both": 0,
+       "predicted": 24,
+       "true": 116,
+       "precision": 0.0,
+       "recall": 0.0
+      }
+     },
+     "own": -0.001572982396045688
+    },
+    "both": {
+     "n": 3886,
+     "comparable": 850,
+     "metrics": {
+      "one": {
+       "both": 4,
+       "predicted": 133,
+       "true": 116,
+       "precision": 0.03007518796992481,
+       "recall": 0.034482758620689655
+      },
+      "either": {
+       "both": 4,
+       "predicted": 141,
+       "true": 116,
+       "precision": 0.028368794326241134,
+       "recall": 0.034482758620689655
+      },
+      "head": {
+       "both": 7,
+       "predicted": 80,
+       "true": 373,
+       "precision": 0.0875,
+       "recall": 0.01876675603217158
+      },
+      "tail": {
+       "both": 12,
+       "predicted": 69,
+       "true": 457,
+       "precision": 0.17391304347826086,
+       "recall": 0.0262582056892779
+      },
+      "class": {
+       "both": 8,
+       "predicted": 351,
+       "true": 116,
+       "precision": 0.022792022792022793,
+       "recall": 0.06896551724137931
+      },
+      "head_to_pair": {
+       "both": 1,
+       "predicted": 80,
+       "true": 116,
+       "precision": 0.0125,
+       "recall": 0.008620689655172414
+      },
+      "tail_to_pair": {
+       "both": 3,
+       "predicted": 69,
+       "true": 116,
+       "precision": 0.043478260869565216,
+       "recall": 0.02586206896551724
+      },
+      "both": {
+       "both": 0,
+       "predicted": 8,
+       "true": 116,
+       "precision": 0.0,
+       "recall": 0.0
+      }
+     },
+     "own": 0.002930246998683578
+    }
+   }
+  },
+  "Vic": {
+   "ari": {
+    "mean": -0.004480183904890607,
+    "foreign_mean": 0.015340176169110972,
+    "by": {
+     "pisces": -0.02410672683130197,
+     "aries": 0.08355905770335713,
+     "taurus": -0.026163414111087288,
+     "cancer": -0.0018283785446809998,
+     "leo": -0.03982694245243881,
+     "virgo": -0.019953735030764634,
+     "libra": 0.01777673362308627,
+     "scorpio": 0.03555949707485232,
+     "sagittarius": -0.06533774657503748
+    },
+    "components": {
+     "pisces": 11,
+     "aries": 7,
+     "taurus": 10,
+     "cancer": 9,
+     "leo": 12,
+     "virgo": 5,
+     "libra": 12,
+     "scorpio": 12,
+     "sagittarius": 12
+    },
+    "null_mean": 0.00019459404057881592,
+    "n": 3000,
+    "tail": 1899,
+    "plus1_p": 0.6331222925691437
+   },
+   "diagnostics": {
+    "first": {
+     "n": 3915,
+     "comparable": 2719,
+     "metrics": {
+      "one": {
+       "both": 44,
+       "predicted": 428,
+       "true": 353,
+       "precision": 0.102803738317757,
+       "recall": 0.12464589235127478
+      },
+      "either": {
+       "both": 48,
+       "predicted": 460,
+       "true": 353,
+       "precision": 0.10434782608695652,
+       "recall": 0.1359773371104816
+      },
+      "head": {
+       "both": 37,
+       "predicted": 248,
+       "true": 480,
+       "precision": 0.14919354838709678,
+       "recall": 0.07708333333333334
+      },
+      "tail": {
+       "both": 44,
+       "predicted": 244,
+       "true": 623,
+       "precision": 0.18032786885245902,
+       "recall": 0.07062600321027288
+      },
+      "class": {
+       "both": 157,
+       "predicted": 1592,
+       "true": 353,
+       "precision": 0.0986180904522613,
+       "recall": 0.4447592067988669
+      },
+      "head_to_pair": {
+       "both": 31,
+       "predicted": 248,
+       "true": 353,
+       "precision": 0.125,
+       "recall": 0.08781869688385269
+      },
+      "tail_to_pair": {
+       "both": 21,
+       "predicted": 244,
+       "true": 353,
+       "precision": 0.0860655737704918,
+       "recall": 0.059490084985835696
+      },
+      "both": {
+       "both": 4,
+       "predicted": 32,
+       "true": 353,
+       "precision": 0.125,
+       "recall": 0.0113314447592068
+      }
+     },
+     "own": -0.004480183904890607
+    },
+    "raw": {
+     "n": 3915,
+     "comparable": 0,
+     "metrics": {
+      "one": {
+       "both": 0,
+       "predicted": 0,
+       "true": 353,
+       "precision": null,
+       "recall": 0.0
+      },
+      "either": {
+       "both": 0,
+       "predicted": 0,
+       "true": 353,
+       "precision": null,
+       "recall": 0.0
+      },
+      "head": {
+       "both": 0,
+       "predicted": 0,
+       "true": 480,
+       "precision": null,
+       "recall": 0.0
+      },
+      "tail": {
+       "both": 0,
+       "predicted": 0,
+       "true": 623,
+       "precision": null,
+       "recall": 0.0
+      },
+      "class": {
+       "both": 0,
+       "predicted": 0,
+       "true": 353,
+       "precision": null,
+       "recall": 0.0
+      },
+      "head_to_pair": {
+       "both": 0,
+       "predicted": 0,
+       "true": 353,
+       "precision": null,
+       "recall": 0.0
+      },
+      "tail_to_pair": {
+       "both": 0,
+       "predicted": 0,
+       "true": 353,
+       "precision": null,
+       "recall": 0.0
+      },
+      "both": {
+       "both": 0,
+       "predicted": 0,
+       "true": 353,
+       "precision": null,
+       "recall": 0.0
+      }
+     },
+     "own": 0.0
+    },
+    "single": {
+     "n": 3915,
+     "comparable": 1793,
+     "metrics": {
+      "one": {
+       "both": 28,
+       "predicted": 289,
+       "true": 353,
+       "precision": 0.09688581314878893,
+       "recall": 0.07932011331444759
+      },
+      "either": {
+       "both": 30,
+       "predicted": 313,
+       "true": 353,
+       "precision": 0.09584664536741214,
+       "recall": 0.08498583569405099
+      },
+      "head": {
+       "both": 22,
+       "predicted": 178,
+       "true": 480,
+       "precision": 0.12359550561797752,
+       "recall": 0.04583333333333333
+      },
+      "tail": {
+       "both": 31,
+       "predicted": 159,
+       "true": 623,
+       "precision": 0.1949685534591195,
+       "recall": 0.04975922953451043
+      },
+      "class": {
+       "both": 95,
+       "predicted": 969,
+       "true": 353,
+       "precision": 0.09803921568627451,
+       "recall": 0.26912181303116145
+      },
+      "head_to_pair": {
+       "both": 18,
+       "predicted": 178,
+       "true": 353,
+       "precision": 0.10112359550561797,
+       "recall": 0.05099150141643059
+      },
+      "tail_to_pair": {
+       "both": 14,
+       "predicted": 159,
+       "true": 353,
+       "precision": 0.0880503144654088,
+       "recall": 0.039660056657223795
+      },
+      "both": {
+       "both": 2,
+       "predicted": 24,
+       "true": 353,
+       "precision": 0.08333333333333333,
+       "recall": 0.0056657223796034
+      }
+     },
+     "own": -0.017234627784492716
+    },
+    "both": {
+     "n": 3915,
+     "comparable": 868,
+     "metrics": {
+      "one": {
+       "both": 14,
+       "predicted": 138,
+       "true": 353,
+       "precision": 0.10144927536231885,
+       "recall": 0.039660056657223795
+      },
+      "either": {
+       "both": 15,
+       "predicted": 146,
+       "true": 353,
+       "precision": 0.10273972602739725,
+       "recall": 0.042492917847025496
+      },
+      "head": {
+       "both": 9,
+       "predicted": 83,
+       "true": 480,
+       "precision": 0.10843373493975904,
+       "recall": 0.01875
+      },
+      "tail": {
+       "both": 18,
+       "predicted": 71,
+       "true": 623,
+       "precision": 0.2535211267605634,
+       "recall": 0.028892455858747994
+      },
+      "class": {
+       "both": 29,
+       "predicted": 366,
+       "true": 353,
+       "precision": 0.07923497267759563,
+       "recall": 0.0821529745042493
+      },
+      "head_to_pair": {
+       "both": 7,
+       "predicted": 83,
+       "true": 353,
+       "precision": 0.08433734939759036,
+       "recall": 0.019830028328611898
+      },
+      "tail_to_pair": {
+       "both": 9,
+       "predicted": 71,
+       "true": 353,
+       "precision": 0.1267605633802817,
+       "recall": 0.025495750708215296
+      },
+      "both": {
+       "both": 1,
+       "predicted": 8,
+       "true": 353,
+       "precision": 0.125,
+       "recall": 0.0028328611898017
+      }
+     },
+     "own": -0.028351440422072056
+    }
+   }
+  }
+ }
+}
