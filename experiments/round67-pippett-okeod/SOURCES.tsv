@@ -1,0 +1,11 @@
+role	source_id	url	fingerprint	note
+claim	Pippett anchor-audit.md	https://github.com/johnpippett/voynich/blob/b6e1d9100100d0d52b29819e7e1d3c7d769e84c6/docs/research/anchor-audit.md	Git blob 7bb2157aade9ee4b8bcdf13a262259176f9039db	Lunar-mansion names section; .14/.18 repeated; blind physical attempt was unresolved; no key fitted.
+primary	Beinecke MS408 1006199	https://collections.library.yale.edu/iiif/2/1006199/full/full/0/default.jpg	709419c3c6861c216b1746261884e08a38f1b5a2b052ad129e78cdd73697b5e9	8886x3876; left f69v only. f70 and other panels not used.
+transcript	ZL3b-n	https://www.voynich.nu/data/ZL3b-n.txt	bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc	Ri .4–.31; clock comments are not glyphs.
+transcript	IT2a-n	https://www.voynich.nu/data/IT2a-n.txt	7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5	Ri .4–.31; same physical image tradition, not independent folio.
+crosswalk	Stolfi q10 f069v_tr	https://www.voynich.nu/q10/f069v_tr.txt	-	1998 legacy independent notation: H/V/U are historical transcriptions, not blind new ratings. H.1 starts just clockwise from the large gap.
+history	Ambrosiana M.28 sup. catalogue	https://ptolemaeus.badw.de/ms/642	-	copied fourteenth century; table of ff.92r–92v and chapter incipit.
+history	Pingree 1986 print, Warburg source 1	https://resources.warburg.sas.ac.uk/pdf/fbh295b2205454.pdf#page=51	-	Indexed transcription version A of printed li to liii. Used for printed-list count; original Ambrosiana leaf was not inspected.
+history	Pingree 1986 print, Warburg source 2	https://commons.warburg.sas.ac.uk/downloads/8g84mm241?locale=de#page=51	-	Indexed transcription version B of the same edition and pages, not a second historical witness. PDF pixel retrieval was not confirmed.
+coordinates	R5 locations	../round5-mansions-lexical/location.json	8c87206b331c5f419a0e27c8e078c0e2abe1b77a071f8eba8b430657f1cf0cb4	Reference centre and pre-existing axes. .14/.18 had interpolated axes and no word box. Own cap rerun from raw independent of word readings.
+blind	neutral sheet	output not redistributed	9200104553e745fb3ffb069a03ec27ee0d2e53b90e154bb6b27fb3216212c264	Use rebuild_geometry.py to reproduce. Map frozen 45690884dce881e9e170f25ecdc40113eea1982e37d5921a28f68669be54b299.
