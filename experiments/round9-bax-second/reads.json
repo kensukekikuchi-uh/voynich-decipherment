@@ -1,0 +1,9 @@
+{
+ "protocol": "Two separate AI workers were sent only /blindpair9/demo.png then test.png. A/B defined by top and bottom rows, not EVA labels. Score red center, use ? on uncertain cases, no use of quota or other sources. Public names and task hypotheses were not supplied for this reading.",
+ "demo_sha256":"bfabadd1d35b7facd3b538b906a1c379aaf584435946a439f8a802821febdd79",
+ "test_sha256":"aa9523421cc9b6e685a55f8a82db820da4cf54b3500cc5ff8a0fd2cc8bfec821",
+ "readers": [
+  {"id":"R1", "rows":["AABAB","AAABB","BBB?A","ABBAB","?BABA"], "observations":"14 weak loop difficult to separate. 21 very faint. 20 and 24 weak leaning B. General exposure to the MS; no particular recollection of these crops."},
+  {"id":"R2", "rows":["AABAB","AAABB","BBB?A","ABBAB","?BABA"], "observations":"14 round but lower right unclear. 21 very faint. 20 and 24 low confidence. Prior viewing of some illustrations; no individual crop recognized."}
+ ]
+}
