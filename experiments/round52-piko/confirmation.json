@@ -1,0 +1,39 @@
+{
+  "CROWN_targets": [
+    7,
+    9
+  ],
+  "HLOOKUP_short": [
+    {
+      "LF_1based": 7,
+      "n": 26,
+      "n_equal_after_LF_as_space": 26,
+      "trailing_ASCII_space": true
+    },
+    {
+      "LF_1based": 6,
+      "n": 26,
+      "n_equal_after_LF_as_space": 26,
+      "trailing_ASCII_space": false
+    }
+  ],
+  "blind": "kktt?kkkttkt",
+  "exact_across_editions": {
+    "r": [
+      12,
+      13,
+      18,
+      25
+    ],
+    "v": [
+      12,
+      18
+    ]
+  },
+  "exhaustive_small": 42,
+  "monotone_unique": {
+    "r": 192,
+    "v": 192
+  },
+  "sum_permutations": 1124000727777607680000
+}
