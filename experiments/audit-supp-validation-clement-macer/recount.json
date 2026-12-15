@@ -1,0 +1,235 @@
+{
+  "sources": {
+    "author_data_meta": "ZL.txt (Zandbergen-Landini v2b, 2022)",
+    "chapter_ingredients_rebuilt": 77,
+    "candidate_initial_rows": 100,
+    "exclusion": {
+      "no-name": 81
+    }
+  },
+  "inventory": {
+    "chapter_rows": [
+      [
+        "f9v",
+        40
+      ],
+      [
+        "f29r",
+        20
+      ],
+      [
+        "f44v",
+        8
+      ],
+      [
+        "f48v",
+        7
+      ],
+      [
+        "f51v",
+        24
+      ],
+      [
+        "f34v",
+        6
+      ],
+      [
+        "f3v",
+        57
+      ],
+      [
+        "f41v",
+        29
+      ],
+      [
+        "f45r",
+        28
+      ],
+      [
+        "f6v",
+        6
+      ],
+      [
+        "f22r",
+        58
+      ],
+      [
+        "f37r",
+        47
+      ],
+      [
+        "f41r",
+        38
+      ],
+      [
+        "f5v",
+        62
+      ],
+      [
+        "f6r",
+        76
+      ],
+      [
+        "f93r",
+        76
+      ],
+      [
+        "f28r",
+        41
+      ],
+      [
+        "f27v",
+        76
+      ],
+      [
+        "f65v",
+        53
+      ]
+    ],
+    "distinct_chapters": 16,
+    "number_of_distinct_folios": 19,
+    "eligible_root_columns": 135,
+    "eligible_lat_columns": 17,
+    "eligible_column_names": [
+      "I_acetum",
+      "I_aqua",
+      "I_lac",
+      "I_lens",
+      "I_mel",
+      "I_nitrum",
+      "I_oleum",
+      "I_origanum",
+      "I_ovum",
+      "I_piper",
+      "I_plantago",
+      "I_sal",
+      "I_succus",
+      "I_thus",
+      "I_vesica",
+      "I_vinum",
+      "P_adeps"
+    ],
+    "exact": [
+      [
+        [
+          "cht"
+        ],
+        [
+          "I_piper"
+        ],
+        [
+          3,
+          16
+        ]
+      ]
+    ],
+    "unique": [
+      [
+        "cht",
+        "I_piper",
+        [
+          "f48v",
+          "f28r"
+        ]
+      ]
+    ],
+    "cht_global_tokens": 36
+  },
+  "null": {
+    "seed": 551215,
+    "root_rare_pattern_count": {
+      "2": 42,
+      "3": 21,
+      "4": 13,
+      "5": 10,
+      "6": 5,
+      "7": 9,
+      "8": 2,
+      "9": 4,
+      "10": 2,
+      "11": 2,
+      "13": 2,
+      "15": 3,
+      "17": 1,
+      "18": 2
+    },
+    "latin_rare_pattern_count": {
+      "2": 4,
+      "3": 3,
+      "5": 1,
+      "6": 2,
+      "8": 1,
+      "9": 1,
+      "11": 1,
+      "13": 1,
+      "15": 1
+    },
+    "conditional_expectation": 1.0496441123376108,
+    "selected_two_face_only": 0.005847953216374269,
+    "exchange_all": {
+      "dist": {
+        "0": 29868,
+        "1": 41956,
+        "2": 21985,
+        "3": 5519,
+        "4": 642,
+        "5": 28,
+        "6": 1
+      },
+      "ge": 70131,
+      "B": 99999,
+      "plus_one": 0.70132
+    },
+    "sensitivity_hold_repeated_chapters_fixed": {
+      "singleton_rows": 14,
+      "fixed_rows": [
+        [
+          "f34v",
+          6
+        ],
+        [
+          "f6v",
+          6
+        ],
+        [
+          "f6r",
+          76
+        ],
+        [
+          "f93r",
+          76
+        ],
+        [
+          "f27v",
+          76
+        ]
+      ],
+      "test": {
+        "dist": {
+          "0": 45884,
+          "1": 40894,
+          "2": 12104,
+          "3": 1100,
+          "4": 17
+        },
+        "ge": 54115,
+        "B": 99999,
+        "plus_one": 0.54116
+      }
+    }
+  },
+  "sensitivity": {
+    "change_one_Latin_piper_cell_f48v": {
+      "piper_left_raw": [
+        "f28r"
+      ],
+      "piper_column_eligible": false,
+      "remaining_unique": []
+    },
+    "leave_out_both_discovery_pages": {
+      "n": 17,
+      "cht_other_rows": 0,
+      "piper_other_rows": 0
+    }
+  }
+}
