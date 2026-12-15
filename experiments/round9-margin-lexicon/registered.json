@@ -1,0 +1,136 @@
+{
+  "inputs": {
+    "mje-meta.xml": {
+      "source": "https://services.cudl.lib.cam.ac.uk/v1/metadata/tei/MS-JESUS-COLLEGE-Q-D-00001/",
+      "sha256": "6ab326723ca1484e4027ffaf76db0ede06123072223e46fee73a221fc2751c72"
+    },
+    "mje-manifest.json": {
+      "source": "https://cudl.lib.cam.ac.uk/iiif/MS-JESUS-COLLEGE-Q-D-00001",
+      "sha256": "08c4f68461154624ecb6c827e2e690d22f283fc1005e08c5c16cf1bd005a79a8"
+    },
+    "mje159.jpg": {
+      "source": "https://images.lib.cam.ac.uk/iiif/MS-JESUS-COLLEGE-Q-D-00001-000-00319.jp2/full/2100,/0/default.jpg",
+      "sha256": "bab89cfd29d9b9388505fba0aa6b891f2cad6a8b86c120fff317ca0f121adf8c"
+    },
+    "mje139.jpg": {
+      "source": "https://images.lib.cam.ac.uk/iiif/MS-JESUS-COLLEGE-Q-D-00001-000-00279.jp2/full/2100,/0/default.jpg",
+      "sha256": "28548ca6932b12701abda384e85042e91393af8c5c0d182fe066ce3f8eb46497"
+    },
+    "mje159-detail.jpg": {
+      "source": "https://images.lib.cam.ac.uk/iiif/MS-JESUS-COLLEGE-Q-D-00001-000-00319.jp2/840,7100,1460,660/full/0/default.jpg",
+      "sha256": "c670edf0f2e06f0612663b67e462eb8f0c578c50862083b27ff936f83c3a78d2"
+    },
+    "mje139-detail.jpg": {
+      "source": "https://images.lib.cam.ac.uk/iiif/MS-JESUS-COLLEGE-Q-D-00001-000-00279.jp2/640,2850,3560,704/2000,/0/default.jpg",
+      "sha256": "27f27313b6effaa2bf79fefb982e47fa046cef936497c1ad64b0eef876ed0454"
+    },
+    "mje139-l.jpg": {
+      "source": "https://images.lib.cam.ac.uk/iiif/MS-JESUS-COLLEGE-Q-D-00001-000-00279.jp2/620,2840,1880,728/full/0/default.jpg",
+      "sha256": "7ffe8e3f84f0ff9e9a095f2f043efd67d6b556b11fe8c7750cbcb3f5fd62f724"
+    },
+    "mje139-r.jpg": {
+      "source": "https://images.lib.cam.ac.uk/iiif/MS-JESUS-COLLEGE-Q-D-00001-000-00279.jp2/2410,2840,1850,728/full/0/default.jpg",
+      "sha256": "402742ba22f5ec5c674de517ed6ace4a161aa1745bafa339dc7f6487af2f0bd4"
+    }
+  },
+  "spec": {
+    "L1": {
+      "suffix": "159-detail",
+      "box": [
+        192,
+        289,
+        667,
+        512
+      ],
+      "pixel_sha256": "039f4aabb66f7d4663ef6d387f08f45e783007f1a8574202fec84e279c7c6ec0"
+    },
+    "R1": {
+      "suffix": "159-detail",
+      "box": [
+        825,
+        371,
+        1228,
+        650
+      ],
+      "pixel_sha256": "c0fc1b4625d628749bd928a407af45c6548f1051b66aca8d8cf2b40e21cae864"
+    },
+    "L2": {
+      "suffix": "139-l",
+      "box": [
+        566,
+        380,
+        1320,
+        556
+      ],
+      "pixel_sha256": "2431b0d776ef7f823625f5a4dca56c8263b3cfa307ed70421f426a427cd21fd0"
+    },
+    "R2": {
+      "suffix": "139-detail",
+      "box": [
+        894,
+        206,
+        1190,
+        308
+      ],
+      "pixel_sha256": "ad991b75a7d2947636f7b507eddc25ed17fad3ac78dd949c7959ac547f997e78"
+    },
+    "L3": {
+      "suffix": "139-r",
+      "box": [
+        375,
+        381,
+        1563,
+        560
+      ],
+      "pixel_sha256": "8cccdc7f14c23fd5da87c8eedc774bca910963d28a5cd0962496a483a8dcc77b"
+    },
+    "R3": {
+      "suffix": "139-l",
+      "box": [
+        322,
+        532,
+        1147,
+        706
+      ],
+      "pixel_sha256": "11fecfb75b9c1edc6848369f7aef7eccafe94ad8700a5563db51f1db174b2576"
+    },
+    "L4": {
+      "suffix": "139-l",
+      "box": [
+        1197,
+        535,
+        1798,
+        693
+      ],
+      "pixel_sha256": "c9f620c087789965d3c8c98a5dbb4924d7fb67ec08804020ac06b5e5265cb71a"
+    },
+    "R4": {
+      "suffix": "139-r",
+      "box": [
+        350,
+        522,
+        936,
+        683
+      ],
+      "pixel_sha256": "2b863444c50dac12cfbe936e00014176e6ed118e35d07db4257f08a77f025eef"
+    }
+  },
+  "pairs": [
+    [
+      "L1",
+      "R1"
+    ],
+    [
+      "L2",
+      "R2"
+    ],
+    [
+      "L3",
+      "R3"
+    ],
+    [
+      "L4",
+      "R4"
+    ]
+  ]
+}
