@@ -1,0 +1,22 @@
+{
+ "notes": ["Schema decided before contour fit. No reference-date inference. Local priors are rounded from visible contour thumbnails; every 15-degree site is listed even when not legible. Missing is not evidence of no line. Each lane is a separate observed ink or paint edge, not presumed the same ruling."],
+ "figures": {
+ "f57v": {"file":"57crop.jpg","seed":[960,1132],"noted_image_center":[961,1126],"lanes":{
+   "upper_rail_second_ring":{"kind":"dark","guess":[860,851,844,842,839,839,845,849,852,857,858,862,860,860,858,853,848,850,847,849,853,847,853,855],"halfwidth":15},
+   "lower_rail_second_ring":{"kind":"dark","guess":[758,756,756,759,762,770,776,771,769,763,771,773,773,778,782,783,783,778,775,772,772,775,776,777],"halfwidth":12}}},
+ "f67r2": {"file":"67r.jpg","seed":[3690,1470],"noted_image_center":[3684,1484],"lanes":{
+   "upper_rail_inside_red_text":{"kind":"dark","guess":[1017,1021,1021,1026,1031,1034,1037,1038,1042,1049,1054,1060,1060,1067,1068,1064,1060,1057,1054,1050,1046,1042,1039,1032],"halfwidth":16},
+   "lower_rail_inside_red_text":{"kind":"dark","guess":[988,991,993,999,1001,1005,1009,1010,1015,1020,1029,1032,1034,1038,1040,1040,1038,1030,1027,1024,1018,1009,1004,1000],"halfwidth":16}}},
+ "f68r3": {"file":"68r.jpg","seed":[5945,1844],"noted_image_center":null,"lanes":{
+   "central_yellow_moon_stroke":{"kind":"yellow","guess":[230,225,217,206,195,181,170,161,154,150,149,148,150,151,155,160,172,182,193,206,219,228,230,232],"halfwidth":45},
+   "faint_outer_contour_uncertain":{"kind":"dark","guess":[1352,1357,1353,1330,1308,1284,1274,1270,1265,1261,1265,1245,1244,1250,1262,1279,1283,1311,1332,1350,1366,1371,1372,1371],"halfwidth":17}}},
+ "Wellcome438_52": {"file":"ms438-p52.jpg","seed":[609,783],"noted_image_center":null,"lanes":{
+   "outer_red_rail":{"kind":"red","guess":[248,249,251,251,250,246,243,244,245,243,244,246,247,247,245,246,245,246,246,244,243,243,245,246],"halfwidth":13},
+   "red_rail_below_letters":{"kind":"red","guess":[194,194,195,195,195,194,193,193,195,195,194,192,192,190,190,191,192,195,193,194,196,194,197,193],"halfwidth":10}}}
+ },
+ "rounding_support": {
+  "wellcome_expected_boundary_angles_deg": [-5.6,6.5,19.1,31.1,45.3,56.2,69.4,80.3,91.6,104.8,117.8,130.5,143.7,154.5,165.3,174.6,185.0,194.4,207.6,219.0,229.4,241.7,257.2,269.5,282.6,294.4,309.5,324.1,337.1],
+  "notes": "28 written cells plus one blank spacer. Endpoint normalizing -5.6 to 354.4 creates 29 intervals; not 28 equally marked physical angles.",
+  "negative_Oresme_drawn_slots": 0
+ }
+}
