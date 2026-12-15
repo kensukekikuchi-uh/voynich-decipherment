@@ -1,0 +1,176 @@
+{
+  "A015": {
+    "archive_commit": "e42a3a2e5f0c08ed83408e8a744d005c1c3b7f2a",
+    "baseline": "archived",
+    "baseline_entries_verified": 4,
+    "case": "round11-vatne",
+    "decision": "要再検証",
+    "excluded_from_git": {
+      "LOCK": "d3d643c280b0ffb96ab8f06b25aacab282e64e20a3ea2b1a17df92e13848abe4"
+    },
+    "pinned_manifest_sha256": "af14a6dd92819228bb765741b820b28826ea2891f28a6585c82928fc16151709",
+    "prior_table": "audit-voynich-max-validation/findings.tsv",
+    "prior_table_sha256": "36ec6a23d01a57bf43f2cf8f33f310a8afefa613056806f2ea941c19b693a43d",
+    "restored_files": {
+      "LOCK": {
+        "bytes": 74,
+        "sha256": "d3d643c280b0ffb96ab8f06b25aacab282e64e20a3ea2b1a17df92e13848abe4"
+      }
+    },
+    "upstream_manifest_sha256": "ca51b47d0d4f0e58b7964468d74bbfb6d476cc491448e1c013d3e7ec10dd29be"
+  },
+  "A035": {
+    "archive_commit": "a4aa29c6c48d919795699a828846c59e472217a0",
+    "baseline": "archived",
+    "baseline_entries_verified": 29,
+    "case": "round15-averyanov",
+    "decision": "要再検証",
+    "excluded_from_git": {
+      "CLOCK.lock": "17bd69a407855f4bf44cfcc675a36deae6de947249a40153c3cb756e805683fc",
+      "LOCK": "7e6df30e502fdc481a8f7b51815de47bc7dbfc6d6a604d65452a908e17332920",
+      "counterfactuals.jsonl.gz": "c976180a1a1a7a11a8b659c6b01fa0762e8ff42fbc70729fff983e57a1ff4294"
+    },
+    "pinned_manifest_sha256": "abf8f141610311bb06992bcd6b686bb31f0427fb185b8ba575a9ebbe2f882d4d",
+    "prior_table": "audit-voynich-max-validation/findings.tsv",
+    "prior_table_sha256": "36ec6a23d01a57bf43f2cf8f33f310a8afefa613056806f2ea941c19b693a43d",
+    "restored_files": {
+      "CLOCK.lock": {
+        "bytes": 146,
+        "sha256": "17bd69a407855f4bf44cfcc675a36deae6de947249a40153c3cb756e805683fc"
+      },
+      "LOCK": {
+        "bytes": 74,
+        "sha256": "7e6df30e502fdc481a8f7b51815de47bc7dbfc6d6a604d65452a908e17332920"
+      },
+      "counterfactuals.jsonl.gz": {
+        "bytes": 115140,
+        "sha256": "c976180a1a1a7a11a8b659c6b01fa0762e8ff42fbc70729fff983e57a1ff4294"
+      }
+    },
+    "upstream_manifest_sha256": "8d7f91e048fef97d7fe6675c366f29a9b4459690cbed16df46f8882aa25a48af"
+  },
+  "A055": {
+    "archive_commit": "7c46dfc243aadef472cb0c0b3c69c65a336801f7",
+    "baseline": "archived",
+    "baseline_entries_verified": 8,
+    "case": "round19-ruthenian",
+    "decision": "要再検証",
+    "excluded_from_git": {
+      "BLIND": "d1c557be2a6c1318f4268a397f9ab6aaafacfe9a1d0a1aa884254866a93435a7",
+      "START": "0b5f6aebebcfd67aacd48ed7e950854adf4314c6827830f93aa9827b5c336687"
+    },
+    "pinned_manifest_sha256": "2e5def61a8a7effcde0f2dab4496311ee1e5dd34f608929ff2d6fc45a18ae116",
+    "prior_table": "audit-voynich-max-validation/findings.tsv",
+    "prior_table_sha256": "36ec6a23d01a57bf43f2cf8f33f310a8afefa613056806f2ea941c19b693a43d",
+    "restored_dependencies": {
+      "round12-hannig-terms": {
+        "START": {
+          "bytes": 781,
+          "sha256": "86d6fe0fb9713a9f7ea01e53db4877ec2a6f14efb55c127d44d77f04b4e1bfd1"
+        }
+      },
+      "round17-chornyi": {
+        "START": {
+          "bytes": 351,
+          "sha256": "d705cf1a9593285e2e96937a447bbe24de7a6390236e0bebad0b66e73a56fc57"
+        }
+      },
+      "round18-chornyi-transfer": {
+        "ANCHOR": {
+          "bytes": 226,
+          "sha256": "3993d76798376e6f00db40064c6e2724e10658f311ea1c0d1659b50ae93ec180"
+        },
+        "READER-START": {
+          "bytes": 154,
+          "sha256": "cbcd97b5e2d710bf2ac0b23c38d305366395359ecc7ac2348feb21e87e54d5a7"
+        },
+        "READERS": {
+          "bytes": 314,
+          "sha256": "f14c2a52be27c650ab434dda5f31ba6a6892dd658d8a7177259817cb5050abe0"
+        },
+        "START": {
+          "bytes": 414,
+          "sha256": "7ec12b6b518bef2853b6c83dc62d27d3b60b323eb08999ce309cbfc06c694c40"
+        },
+        "nested_manifest": {
+          "after": "bfaba38ec77a02d35656a3f6d231be9752af893cab03373e00fbe6d7a36956af",
+          "before": "1b15b2c709cfddfb13343d32c177ec36c5a745e44dee3394d07785a43c9827b9"
+        }
+      }
+    },
+    "restored_files": {
+      "BLIND": {
+        "bytes": 230,
+        "sha256": "d1c557be2a6c1318f4268a397f9ab6aaafacfe9a1d0a1aa884254866a93435a7"
+      },
+      "START": {
+        "bytes": 659,
+        "sha256": "0b5f6aebebcfd67aacd48ed7e950854adf4314c6827830f93aa9827b5c336687"
+      }
+    },
+    "upstream_manifest_sha256": "70ed36577c16b8620a70f93f7cd870a9359ad8c78afe7d759ec488d71060fd92"
+  },
+  "A058": {
+    "archive_commit": "577dcfdeb4f2ea65240ef6ccace1edd40780b7f0",
+    "baseline": "archived",
+    "baseline_entries_verified": 13,
+    "case": "round2-marginal",
+    "decision": "要再検証",
+    "excluded_from_git": {},
+    "pinned_manifest_sha256": "06c61f77969c70ead3578ae2eae7e87e1ed40d0b23e9586403ae03afbe63ef7e",
+    "prior_table": "audit-voynich-max-text/audit.tsv",
+    "prior_table_sha256": "5d0f1d79b5730aab9f8999d3eb5e1166acc827e69cb4ec36df22de73a719ec2c",
+    "restored_files": {},
+    "upstream_manifest_sha256": "3523515a61b40efd93c5590d61400e44a6ad993441c40a3caa834047941cf0b5"
+  },
+  "A139": {
+    "archive_commit": "328cb5e89db2d43df18467f67d7abce1f518a370",
+    "baseline": "archived",
+    "baseline_entries_verified": 20,
+    "case": "round6-kt-choice",
+    "decision": "要再検証",
+    "excluded_from_git": {},
+    "pinned_manifest_sha256": "59c7586c443a56d6b689ace024c0f7ea7b3e23471f716d88567392df01d39041",
+    "prior_table": "audit-voynich-max-validation/findings.tsv",
+    "prior_table_sha256": "36ec6a23d01a57bf43f2cf8f33f310a8afefa613056806f2ea941c19b693a43d",
+    "restored_files": {},
+    "upstream_manifest_sha256": "ccc01371f6f898e5c35adc495dcbae228a7696d33dc81be699a9e3c1ad660050"
+  },
+  "A146": {
+    "archive_commit": "0f5b2dc63a0e0566e027b00717563625aaa1dc48",
+    "baseline": "archived",
+    "baseline_entries_verified": 6,
+    "case": "round7-mixed-notes",
+    "decision": "資料不足・ブロック",
+    "excluded_from_git": {},
+    "pinned_manifest_sha256": "70c4789ba1ee055c7ab7694a558850c2ba891c4196b92cac7899c1f9c968a4c6",
+    "prior_table": "audit-voynich-max-text/audit.tsv",
+    "prior_table_sha256": "5d0f1d79b5730aab9f8999d3eb5e1166acc827e69cb4ec36df22de73a719ec2c",
+    "restored_files": {},
+    "upstream_manifest_sha256": "8fa305f89355078fc59c6d33d803da37612498ab515a1e75f33458bd502029cd"
+  },
+  "A166": {
+    "archive_commit": "-",
+    "baseline": "frozen-local",
+    "baseline_entries_verified": 10,
+    "case": "round15-marland",
+    "decision": "資料不足・ブロック",
+    "frozen_source_note": "current local bytes exactly match original audit baseline; later Git was not substituted",
+    "later_archive_ref_not_baseline": "4549390f3ef4c5081f0280fc8343906b44e6dbc2",
+    "pinned_manifest_sha256": "de998556964e16308a8cb51fecf93df1620754baca36ecadb7bf40473af03b5a",
+    "prior_table": "audit-voynich-max-text/audit.tsv",
+    "prior_table_sha256": "5d0f1d79b5730aab9f8999d3eb5e1166acc827e69cb4ec36df22de73a719ec2c"
+  },
+  "A171": {
+    "archive_commit": "-",
+    "baseline": "frozen-local",
+    "baseline_entries_verified": 18,
+    "case": "round24-mueller",
+    "decision": "資料不足・ブロック",
+    "frozen_source_note": "current local bytes exactly match original audit baseline; later Git was not substituted",
+    "later_archive_ref_not_baseline": null,
+    "pinned_manifest_sha256": "cbc967d02409999d8771131a1b6e47d010c6c32a8fa2e3cfe2101a20e61b558c",
+    "prior_table": "audit-voynich-max-validation/findings.tsv",
+    "prior_table_sha256": "36ec6a23d01a57bf43f2cf8f33f310a8afefa613056806f2ea941c19b693a43d"
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "also_verified": {
+    "A015_fresh_replay_stdout_sha256": "f91ccb8cd41eb593183a652d10a81f523aea8dfb7fa6fac4fc7a835ee0bf7edf",
+    "A015_fresh_sources": {
+      "key.pdf": "6b47bb1043063bf764f086b0a1f3a15c6110d747abe1ee8799ad374f4c548b6e",
+      "list.pdf": "575d319aa5901df91cd3c3fd863801b46e20bab488d5f59f79ea2a82deed96e8",
+      "syon.pdf": "994718419c97d05a6d0595fed9066c4330a49174a3e0c8520b977c35f6e61b2e"
+    },
+    "A035_generated": {
+      "counterfactuals.jsonl.gz": "c976180a1a1a7a11a8b659c6b01fa0762e8ff42fbc70729fff983e57a1ff4294",
+      "power.json": "4f6aa0a4b906cc6552f07dd2feaefe8ba04b6ebd60d63da11f8978f17d0d3d16",
+      "recovery.json": "06e43e801e44287ac54a27bc18b1c477b2ad6f6dc6fe8a620588e4ef619029d8"
+    },
+    "A035_generated_raw_sha256": "26cff6b233b13d111271189780b5112988d3ff4dbcbcd6c6644a57a299f23fc4",
+    "A058_A086_archived_manifest_sha256": "a6a6009c39e96d27c5e6b94a70800c1a60764bd8571c3853438b5dec1fd81916",
+    "A058_f93r_crossings": [
+      {
+        "box": [
+          879,
+          517,
+          924,
+          632
+        ],
+        "misplaced_80px": [
+          -0.010765375,
+          0.080678963
+        ],
+        "registered_dark_stroke_corr": 0.829472142
+      },
+      {
+        "box": [
+          946,
+          2142,
+          1027,
+          2181
+        ],
+        "misplaced_80px": [
+          0.004382919,
+          0.058043769
+        ],
+        "registered_dark_stroke_corr": 0.803879201
+      }
+    ],
+    "A058_f93r_expected_from_archive": "9afa8851fdfeaf224a2b4c8d3c4b6aa2e54333af113709d79cdc6d3aab5d5f18",
+    "A058_f93r_optical_counterexample": {
+      "bands": 22,
+      "equal_after_8bit": true,
+      "max_abs_difference": 0.0,
+      "opaque_layer_control_mean_difference": 0.429271298
+    },
+    "A058_f93r_stain_recomputed_sha256": "9afa8851fdfeaf224a2b4c8d3c4b6aa2e54333af113709d79cdc6d3aab5d5f18",
+    "A139_8thread_differences": [
+      {
+        "absolute_difference": 3.637978807091713e-12,
+        "blas_1": 22797.586874130167,
+        "blas_8": 22797.58687413017,
+        "json_path": [
+          "structure",
+          "IT",
+          "S3",
+          "prefix",
+          "conditionalVariance"
+        ]
+      },
+      {
+        "absolute_difference": 5.551115123125783e-17,
+        "blas_1": 0.29803555262763787,
+        "blas_8": 0.2980355526276378,
+        "json_path": [
+          "structure",
+          "IT",
+          "S3",
+          "prefix",
+          "z"
+        ]
+      }
+    ],
+    "A139_chart_images": {
+      "demo": "d0e3662a77aa0f6048b3beeed97f5a0fb7dbc699f2221e7f73af6f064ad30489",
+      "trial": "439622dadf5c509414668db5787bb13867439f25d48bf87fee7b762c0b45dafa"
+    },
+    "A139_chart_registered_sha256": "b41bbdd17269a93181e61007e4bbaa8732657230ce8de31f9fd11c8a56b8c59c",
+    "A166_fresh_web_pages": {
+      "browser.html": "df26285fab0ed7c5739a96a05f8171392b6295eccb3322911bbd523f97f9f32a",
+      "dictionary.html": "855664c9480185553c8d61fd7111bfb20f20b5a04c80531abe0db32ee639f404",
+      "methodology.html": "7858c30076e6130c6ef0730fa21b3de2806ac7eb402612ac215cbcebc07f8263",
+      "paper.html": "e128cd19b141b408fd58ee4dabad8067df424ba955902127b3e9c9eca4341fa3",
+      "terms.html": "c03756fe9aa12319d343fcf54b6d6b050c5d53217d56f3bd5f113069358d8b50",
+      "viewer.html": "b5455cdeccec81f7fb99b326c9569a240c6b1ae39f0556fd1178f3251fdb6903"
+    },
+    "A166_later_manifest_not_baseline_sha256": "5714c949504b7783d5327330442e7b9ceb4e1d8c72fcc7fa8faa15d2e6f5bfc9",
+    "A171_fresh_description": "d0fd13b21dd36a699ba826e7c74bd9cb07a910e63e17efb925380a44b4f7dda1"
+  },
+  "date_utc": "2026-12-16",
+  "output_hash_checks": {
+    "A015": {
+      "gate.json": "a1866f497a5b5f3bb3657466d3a619ca9b8fd151e50ea735223dec899b5a9347"
+    },
+    "A035": {
+      "achieved.json": "c52269bf6c69d2c14e96e75dd644e159ece1602609e683c1a1b93273e92a66da",
+      "bounds.json": "754f1ab7047b3fa63f23d271bdfe0c2d0f73f4ce661246f7ccc12d37f3fa235a",
+      "grid.json": "004290239c165e9bfecd0f13c6ab01328cd08ba6a8d061405057e3e1f8b3d3d6",
+      "optima.json": "f9ec77de0df3aaaf627dc49f4c9a1086f981767bae61c17cc09b9d898c9ba2aa",
+      "positions.json": "3c03a6f0d60a76b43729ed1d7f91e82ec10a2445e099195706d079e4a0ff1464",
+      "power.json": "4f6aa0a4b906cc6552f07dd2feaefe8ba04b6ebd60d63da11f8978f17d0d3d16",
+      "proxy.json": "d4434058591cc0bcd7636921ba6b7cae1be0efee6a2951bff44cfed2b81df07b",
+      "recovery.json": "06e43e801e44287ac54a27bc18b1c477b2ad6f6dc6fe8a620588e4ef619029d8",
+      "toys.json": "75cf86b29e98081e96e447e5b54ee05781c4817c2a095d9e04eec3d0d67c1f13"
+    },
+    "A055": {
+      "masked.json": "346745767712683d5501770ae43ae6d8e7b5a9158b70ec9741bdf3deeef75905",
+      "scores.json": "715ae660da9a2a12f350608b169cefc3f662a62ba7062ec80d187d8bc46bf91a"
+    },
+    "A058": {
+      "anchor.json": "b9b5e594ab54b48b6c954de86ff9a16bea78af98a31f19ab84e97be240ab40a6",
+      "controls.json": "d1deea41aa644b53daba17abc344129da0036c0e7d2aae124eccc51a94f8b931",
+      "glyph.json": "ba76a81d8bf07deddf2166669588e13074532d67113515ab595b1ca7e44664e5",
+      "layout.json": "1c37bbb8b402f8caa9f647000115e2fd1e1baff575993653d71a1aa28101cb96",
+      "order.json": "9087e37e14e723022371df3111a9b44ca169c623cb093d09e49ca6fc40fa9f5a",
+      "register.json": "5438bd43bc9bad0b0b9bafc3f58d24301ac6b53b3c124c2a3a190e65ef71bd84"
+    },
+    "A139": {
+      "localized.json": "402fb771b7ed8931b305c1ae885283909edcfa41186faf92922ba047f6ce75fe",
+      "registered.json": "b41bbdd17269a93181e61007e4bbaa8732657230ce8de31f9fd11c8a56b8c59c",
+      "scores.json": "8f5d4ca0f6e94f32805df160be235a0340d525d2641b916aa2ef3b2419c9e806",
+      "sensitivity.json": "69ca28400cffb93600073916064ad7366c47868e2d6e259ecb9cc2ef35cf2d25",
+      "visual.json": "dedab0401205b22e630d130704ba72c208fea12e5e32451332c827f1b1816d87"
+    },
+    "A146": {
+      "observations.json": "cb6abf6d6f634e6c0ed7bf75a6e794a168a5f202de82dc37e9fcfc1e721a1459"
+    },
+    "A166": {
+      "input.json": "1d5ac5ab0ed21a6086ea5a98941e8ed09777e1012d64593ebedcc7ec5f049f2f"
+    },
+    "A171": {
+      "control.json": "e490bd8351ada51144abca16e352076e6259d3a242e610666e878860dc88b122",
+      "projection.json": "12afc2a6eeb27914fb8e7b942b930f0660257b7a82de7e4d90f814e9c194f822",
+      "reduction.json": "4d91aa8e281698b134c9b0b062256a679ac963ff9d138f0de1551b5097e199a3",
+      "shifts.json": "0248a1d0d075c51f85431461a415820ac1656837201bb347dbcd037fdc7c3696",
+      "study.json": "f6765362c8a94b4c4854f71e85895299f7676d3348d4cd0f03457d7bb892e2c4"
+    }
+  },
+  "tests": {
+    "A015-replay": {
+      "exit": 0,
+      "script": "gate.py",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "f91ccb8cd41eb593183a652d10a81f523aea8dfb7fa6fac4fc7a835ee0bf7edf"
+    },
+    "A035-clean": {
+      "exit": 1,
+      "last_diagnostic": "FileNotFoundError: [Errno 2] No such file or directory: 'stage/A035/experiments/round15-averyanov/counterfactuals.jsonl.gz'",
+      "script": "verify.py --archive exact.zip --experiments --toys",
+      "stderr_sha256": "f044fddc27fc2bb76a5066e2e7897662e6d03787fb276c88aa8eb2ffe90f19e1",
+      "stdout_sha256": "9d9637ff2b4dccf5a62c67fd754299c130517db6b65059ffbf07540ae94057fe"
+    },
+    "A035-generate": {
+      "exit": 0,
+      "script": "recover.py (only clean archived scripts)",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "d0533279d8138439b78b07b8af230f53a0f265ad1c0bde45b4435b0abd2c7958"
+    },
+    "A035-only-generated": {
+      "exit": 0,
+      "script": "verify.py --archive exact.zip --experiments --toys (only regenerated gzip added to clean archive)",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "a4f416c4e824008422241573830d16613bb16b2708d72de790e49f943098584a"
+    },
+    "A035-overlay": {
+      "exit": 0,
+      "script": "verify.py --archive exact.zip --experiments --toys",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "a4f416c4e824008422241573830d16613bb16b2708d72de790e49f943098584a"
+    },
+    "A055-clean": {
+      "exit": 1,
+      "last_diagnostic": "FileNotFoundError: [Errno 2] No such file or directory: 'stage/A055/experiments/round19-ruthenian/BLIND'",
+      "script": "verify.py",
+      "stderr_sha256": "5b3ef93a0cdf7c9e7665bf2d6a51a2caee0fa7fb1fff4eb3656400aac0e19b25",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A055-direct-only": {
+      "exit": 1,
+      "last_diagnostic": "AssertionError",
+      "script": "verify.py",
+      "stderr_sha256": "e1f71abea17951f45ba0e2ef03372fe3d1016605f47641f118bbb88cb3003e09",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A055-overlay": {
+      "exit": 0,
+      "script": "verify.py",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "3b768a0ca68b966a13bbdbbb073a41dcbd600c916a0c5c7b664d51952ea06b23"
+    },
+    "A055-photo-verified": {
+      "exit": 0,
+      "script": "photos.py (same expected hash, correct raw path)",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "8bb106d43424ab3ea2dfffe22dfe4a3fa8fcf78256e82bcf2ed6bb9eb855a172"
+    },
+    "A055-photos": {
+      "exit": 1,
+      "last_diagnostic": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/8b115cbb0687/voy_marginal/1006098.jpg'",
+      "script": "photos.py (first trial had wrong source path)",
+      "stderr_sha256": "26de527c434a2b24f3ddfd09cffff6f904313c30c7c0837a5097a31419886456",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A058-anchor": {
+      "exit": 0,
+      "script": "anchor.py",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "f1adf3963279f1f3ecb911ef3a118fab047dd2e2eb0ce98768b522f56a2fd1ef"
+    },
+    "A058-controls": {
+      "exit": 0,
+      "script": "controls.py",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "67d720eaa8dd6e8959f01d3aa5f6c7dff64f5314cdde2078527a362370df6695"
+    },
+    "A058-cross-process": {
+      "exit": 0,
+      "script": "A086 measure.py (Yale RGB freshly obtained and Lazarus processed hash verified)",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "4e1f6ed1739729864a0f80580220e1cadb213d09050a619cc808743d634fa026"
+    },
+    "A058-glyph": {
+      "exit": 0,
+      "script": "glyph.py",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "f436f1622bb9b54ffd8454e9f3e36ef2dae23ac29eb2ffdab58db266ac6cfdd1"
+    },
+    "A058-layout": {
+      "exit": 0,
+      "script": "layout.py",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "149511c71cdeaa9a8e3b207bdab2a1bd98662b97470f6bce468528927c571b9d"
+    },
+    "A058-order": {
+      "exit": 0,
+      "script": "order.py",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "e2a7cfa052931b88a4e5fb0dc91e78ec4d376c598935b4b6be1b7c613941ac6a"
+    },
+    "A058-register": {
+      "exit": 0,
+      "script": "register.py",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "88d7ecd7be2775e72da0389b7beb8e1c2c4001e05f067962118201450b98a61a"
+    },
+    "A139-assess": {
+      "exit": 1,
+      "last_diagnostic": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/8b115cbb0687/voynich-decipherment/editions/htr.zip'",
+      "script": "assess.py --check (first trial had missing htr.zip path)",
+      "stderr_sha256": "01a64e02ab37182d42bc881fa12ef1a0896c050f9f0ae1636a1d0a2bd4d76775",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A139-assess-verified": {
+      "exit": 0,
+      "script": "assess.py --check (correct pinned htr.zip)",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "12e0adfec2821911543ce109040ecbcd12cfab5d63c62e94d24d1e73e677e8ca"
+    },
+    "A139-chart": {
+      "exit": 0,
+      "script": "chart.py + cmp registered.json",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "238a5376fc79a7a6ab512634838cde5bdfbfafc55ad444905dfe9e582048016a"
+    },
+    "A139-imageAudit": {
+      "exit": 0,
+      "script": "imageAudit.py --check",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "9ab228cc7877beeff933b609c4b962daa6e2b28b086ff8b8b24b79a01d97caae"
+    },
+    "A139-localized": {
+      "exit": 0,
+      "script": "localized.py --check",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "6abc97cff5cba92842a6e2a26f1f151a4d263f229618d5aaae5bd721810ec8a4"
+    },
+    "A139-sensitivity": {
+      "exit": 0,
+      "script": "sensitivity.py --check (BLAS=1, seed=0)",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "c091467b3660dd40ef4ecd4a5ffab27ab2df659f757aa83c75eb1f81f301bcb6"
+    },
+    "A139-sensitivity-eight": {
+      "exit": 0,
+      "script": "sensitivity.py (BLAS=8, seed=0; write separate experiment copy)",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "fbd3f93d8446d4bdf1da223341c9db09bf947e0c7ab085a9afeebe617618ae00"
+    },
+    "A139-sensitivity-seed-one": {
+      "exit": 0,
+      "script": "sensitivity.py --check (BLAS=1, seed=1)",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "c091467b3660dd40ef4ecd4a5ffab27ab2df659f757aa83c75eb1f81f301bcb6"
+    },
+    "A146-observe": {
+      "exit": 0,
+      "script": "observe.py + cmp observations.json",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "30760721de0a0119d80ef95184be17464e674c80e85a87eed97432f7009cef7a"
+    },
+    "A166-replay": {
+      "exit": 0,
+      "script": "verify.py --external --image",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "ff5ec5559eed6be001c59cdab5e20e3072a5e07b91fb20d4126fbe8275892b12"
+    },
+    "A171-control": {
+      "exit": 0,
+      "script": "control.py | cmp - control.json",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A171-projection": {
+      "exit": 0,
+      "script": "projection.py | cmp - projection.json",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A171-reduction": {
+      "exit": 0,
+      "script": "reduction.py | cmp - reduction.json",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A171-shifts": {
+      "exit": 0,
+      "script": "shifts.py | cmp - shifts.json",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A171-study": {
+      "exit": 0,
+      "script": "study.py | cmp - study.json",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "A171-verify": {
+      "exit": 0,
+      "script": "verify.py",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "a9d98e0fab38c93142952bfbf0ce184d1e2ec0d75d72d3206131902b755ef110"
+    }
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "pymupdf": "1.26.6",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  }
+}
