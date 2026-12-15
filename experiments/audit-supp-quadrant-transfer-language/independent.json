@@ -1,0 +1,755 @@
+{
+  "Walters_known_control": {
+    "max_fixed_angular_after_normalization": 1,
+    "max_fixed_angular_literal": 1,
+    "max_fixed_angular_slots_without_lexical_names": 2,
+    "set_overlap_after_one_disclosed_normalization": 4,
+    "set_overlap_literal": 3
+  },
+  "box_geometry": {
+    "chdy": {
+      "exact_sectors_with_8deg": [
+        "N"
+      ],
+      "exact_sectors_without_margin": [
+        "N"
+      ],
+      "stats": [
+        346.15930450834435,
+        923.8235762308732,
+        342.26011319095875,
+        349.9460903117656
+      ]
+    },
+    "fields": [
+      "center_angle",
+      "center_radius",
+      "min_rect_corner_angle",
+      "max_rect_corner_angle"
+    ],
+    "oraiin": {
+      "exact_sectors_with_8deg": [
+        "N",
+        "E"
+      ],
+      "exact_sectors_without_margin": [
+        "N",
+        "E"
+      ],
+      "stats": [
+        34.6364701948007,
+        957.1270814264948,
+        29.221882150511565,
+        40.088870112145685
+      ]
+    }
+  },
+  "editions": {
+    "IT": {
+      "A_readable_by_section": [
+        19,
+        27,
+        25,
+        35
+      ],
+      "B_all_readable": 140,
+      "B_annotations_for_two_exploratory_candidates": {
+        "chdy": {
+          "can_be_unassigned": false,
+          "choice_set": [
+            "N"
+          ],
+          "positions": [
+            "f86v4.3.w8"
+          ],
+          "ring": 3
+        },
+        "oraiin": {
+          "can_be_unassigned": false,
+          "choice_set": [
+            "E",
+            "N"
+          ],
+          "positions": [
+            "f86v4.2.w12"
+          ],
+          "ring": 2
+        }
+      },
+      "B_center_assigned": 129,
+      "B_strict_stable_assigned_under_exact_8deg": 92,
+      "H_locked_8_rows": {
+        "join": {
+          "E": {
+            "denominator": 7,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              5,
+              6
+            ]
+          },
+          "N": {
+            "denominator": 11,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              3,
+              4
+            ]
+          },
+          "S": {
+            "denominator": 8,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              7,
+              8
+            ]
+          },
+          "W": {
+            "denominator": 10,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              9,
+              10
+            ]
+          }
+        },
+        "split": {
+          "E": {
+            "denominator": 7,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              5,
+              6
+            ]
+          },
+          "N": {
+            "denominator": 11,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              3,
+              4
+            ]
+          },
+          "S": {
+            "denominator": 8,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              7,
+              8
+            ]
+          },
+          "W": {
+            "denominator": 10,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              9,
+              10
+            ]
+          }
+        },
+        "strict": {
+          "E": {
+            "denominator": 7,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              5,
+              6
+            ]
+          },
+          "N": {
+            "denominator": 11,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              3,
+              4
+            ]
+          },
+          "S": {
+            "denominator": 8,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              7,
+              8
+            ]
+          },
+          "W": {
+            "denominator": 10,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              9,
+              10
+            ]
+          }
+        }
+      },
+      "center_unique": {
+        "all": {
+          "ENWS": {
+            "score": 1,
+            "unique_words_if_all_optima": {
+              "N": "oraiin"
+            }
+          },
+          "ESWN": {
+            "score": 3,
+            "unique_words_if_all_optima": {
+              "N": "oraiin",
+              "W": "chdy"
+            }
+          },
+          "NESW": {
+            "score": 1,
+            "unique_words_if_all_optima": {
+              "W": "chckhy"
+            }
+          },
+          "NWSE": {
+            "score": 0,
+            "unique_words_if_all_optima": {}
+          },
+          "SENW": {
+            "score": 2,
+            "unique_words_if_all_optima": {
+              "N": "qotor",
+              "W": "chckhy"
+            }
+          },
+          "SWNE": {
+            "score": 1,
+            "unique_words_if_all_optima": {
+              "N": "qotor"
+            }
+          },
+          "WNES": {
+            "score": 1,
+            "unique_words_if_all_optima": {
+              "N": "dair"
+            }
+          },
+          "WSEN": {
+            "score": 3,
+            "unique_words_if_all_optima": {
+              "N": "dair",
+              "W": "chdy"
+            }
+          }
+        },
+        "canonical_ESWN": {
+          "score": 3,
+          "unique_words_if_all_optima": {
+            "N": "oraiin",
+            "W": "chdy"
+          }
+        },
+        "max": 3,
+        "n_best": 2
+      },
+      "exact_8deg_liberal_unfiltered": {
+        "all": {
+          "ENWS": {
+            "score": 4,
+            "unique_words_if_all_optima": {}
+          },
+          "ESWN": {
+            "score": 4,
+            "unique_words_if_all_optima": {}
+          },
+          "NESW": {
+            "score": 4,
+            "unique_words_if_all_optima": {}
+          },
+          "NWSE": {
+            "score": 4,
+            "unique_words_if_all_optima": {}
+          },
+          "SENW": {
+            "score": 4,
+            "unique_words_if_all_optima": {}
+          },
+          "SWNE": {
+            "score": 4,
+            "unique_words_if_all_optima": {}
+          },
+          "WNES": {
+            "score": 4,
+            "unique_words_if_all_optima": {}
+          },
+          "WSEN": {
+            "score": 4,
+            "unique_words_if_all_optima": {}
+          }
+        },
+        "canonical_ESWN": {
+          "score": 4,
+          "unique_words_if_all_optima": {}
+        },
+        "max": 4,
+        "n_best": 8
+      },
+      "exact_8deg_only_stable_unique": {
+        "all": {
+          "ENWS": {
+            "score": 0,
+            "unique_words_if_all_optima": {}
+          },
+          "ESWN": {
+            "score": 2,
+            "unique_words_if_all_optima": {
+              "E": "sheos",
+              "W": "chdy"
+            }
+          },
+          "NESW": {
+            "score": 0,
+            "unique_words_if_all_optima": {}
+          },
+          "NWSE": {
+            "score": 0,
+            "unique_words_if_all_optima": {}
+          },
+          "SENW": {
+            "score": 1,
+            "unique_words_if_all_optima": {
+              "N": "qotor"
+            }
+          },
+          "SWNE": {
+            "score": 1,
+            "unique_words_if_all_optima": {
+              "N": "qotor"
+            }
+          },
+          "WNES": {
+            "score": 0,
+            "unique_words_if_all_optima": {}
+          },
+          "WSEN": {
+            "score": 2,
+            "unique_words_if_all_optima": {
+              "E": "sheos",
+              "W": "chdy"
+            }
+          }
+        },
+        "canonical_ESWN": {
+          "score": 2,
+          "unique_words_if_all_optima": {
+            "E": "sheos",
+            "W": "chdy"
+          }
+        },
+        "max": 2,
+        "n_best": 2
+      }
+    },
+    "ZL": {
+      "A_readable_by_section": [
+        13,
+        22,
+        21,
+        28
+      ],
+      "B_all_readable": 120,
+      "B_annotations_for_two_exploratory_candidates": {
+        "chdy": {
+          "can_be_unassigned": false,
+          "choice_set": [
+            "N"
+          ],
+          "positions": [
+            "f86v4.3.w8"
+          ],
+          "ring": 3
+        },
+        "oraiin": {
+          "can_be_unassigned": false,
+          "choice_set": [
+            "E",
+            "N"
+          ],
+          "positions": [
+            "f86v4.2.w12"
+          ],
+          "ring": 2
+        }
+      },
+      "B_center_assigned": 120,
+      "B_strict_stable_assigned_under_exact_8deg": 90,
+      "H_locked_8_rows": {
+        "join": {
+          "E": {
+            "denominator": 6,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              5,
+              6
+            ]
+          },
+          "N": {
+            "denominator": 9,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              3,
+              4
+            ]
+          },
+          "S": {
+            "denominator": 8,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              7,
+              8
+            ]
+          },
+          "W": {
+            "denominator": 7,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              9,
+              10
+            ]
+          }
+        },
+        "split": {
+          "E": {
+            "denominator": 6,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              5,
+              6
+            ]
+          },
+          "N": {
+            "denominator": 9,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              3,
+              4
+            ]
+          },
+          "S": {
+            "denominator": 8,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              7,
+              8
+            ]
+          },
+          "W": {
+            "denominator": 7,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              9,
+              10
+            ]
+          }
+        },
+        "strict": {
+          "E": {
+            "denominator": 6,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              5,
+              6
+            ]
+          },
+          "N": {
+            "denominator": 9,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              3,
+              4
+            ]
+          },
+          "S": {
+            "denominator": 8,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              7,
+              8
+            ]
+          },
+          "W": {
+            "denominator": 7,
+            "known_pair": {
+              "chdy": 0,
+              "oraiin": 0
+            },
+            "line_ids": [
+              9,
+              10
+            ]
+          }
+        }
+      },
+      "center_unique": {
+        "all": {
+          "ENWS": {
+            "score": 1,
+            "unique_words_if_all_optima": {
+              "N": "oraiin"
+            }
+          },
+          "ESWN": {
+            "score": 3,
+            "unique_words_if_all_optima": {
+              "N": "oraiin",
+              "W": "chdy"
+            }
+          },
+          "NESW": {
+            "score": 2,
+            "unique_words_if_all_optima": {
+              "N": "olkar",
+              "W": "chckhy"
+            }
+          },
+          "NWSE": {
+            "score": 1,
+            "unique_words_if_all_optima": {
+              "N": "olkar"
+            }
+          },
+          "SENW": {
+            "score": 1,
+            "unique_words_if_all_optima": {
+              "W": "chckhy"
+            }
+          },
+          "SWNE": {
+            "score": 0,
+            "unique_words_if_all_optima": {}
+          },
+          "WNES": {
+            "score": 0,
+            "unique_words_if_all_optima": {}
+          },
+          "WSEN": {
+            "score": 2,
+            "unique_words_if_all_optima": {
+              "W": "chdy"
+            }
+          }
+        },
+        "canonical_ESWN": {
+          "score": 3,
+          "unique_words_if_all_optima": {
+            "N": "oraiin",
+            "W": "chdy"
+          }
+        },
+        "max": 3,
+        "n_best": 1
+      },
+      "exact_8deg_liberal_unfiltered": {
+        "all": {
+          "ENWS": {
+            "score": 4,
+            "unique_words_if_all_optima": {
+              "N": "oraiin",
+              "S": "chedy"
+            }
+          },
+          "ESWN": {
+            "score": 4,
+            "unique_words_if_all_optima": {
+              "N": "oraiin",
+              "S": "chedy",
+              "W": "chdy"
+            }
+          },
+          "NESW": {
+            "score": 4,
+            "unique_words_if_all_optima": {}
+          },
+          "NWSE": {
+            "score": 4,
+            "unique_words_if_all_optima": {}
+          },
+          "SENW": {
+            "score": 3,
+            "unique_words_if_all_optima": {
+              "S": "oteey"
+            }
+          },
+          "SWNE": {
+            "score": 3,
+            "unique_words_if_all_optima": {
+              "S": "oteey"
+            }
+          },
+          "WNES": {
+            "score": 3,
+            "unique_words_if_all_optima": {}
+          },
+          "WSEN": {
+            "score": 3,
+            "unique_words_if_all_optima": {
+              "W": "chdy"
+            }
+          }
+        },
+        "canonical_ESWN": {
+          "score": 4,
+          "unique_words_if_all_optima": {
+            "N": "oraiin",
+            "S": "chedy",
+            "W": "chdy"
+          }
+        },
+        "max": 4,
+        "n_best": 4
+      },
+      "exact_8deg_only_stable_unique": {
+        "all": {
+          "ENWS": {
+            "score": 0,
+            "unique_words_if_all_optima": {}
+          },
+          "ESWN": {
+            "score": 2,
+            "unique_words_if_all_optima": {
+              "E": "sheos",
+              "W": "chdy"
+            }
+          },
+          "NESW": {
+            "score": 1,
+            "unique_words_if_all_optima": {
+              "N": "olkar"
+            }
+          },
+          "NWSE": {
+            "score": 1,
+            "unique_words_if_all_optima": {
+              "N": "olkar"
+            }
+          },
+          "SENW": {
+            "score": 0,
+            "unique_words_if_all_optima": {}
+          },
+          "SWNE": {
+            "score": 0,
+            "unique_words_if_all_optima": {}
+          },
+          "WNES": {
+            "score": 0,
+            "unique_words_if_all_optima": {}
+          },
+          "WSEN": {
+            "score": 2,
+            "unique_words_if_all_optima": {
+              "E": "sheos",
+              "W": "chdy"
+            }
+          }
+        },
+        "canonical_ESWN": {
+          "score": 2,
+          "unique_words_if_all_optima": {
+            "E": "sheos",
+            "W": "chdy"
+          }
+        },
+        "max": 2,
+        "n_best": 2
+      }
+    }
+  },
+  "head_rays_deg": [
+    345.1764970523743,
+    81.5310476677116,
+    172.0166841210667,
+    244.47512103292277
+  ],
+  "inputs_sha256": {
+    "A_B_shared_image": "dde619e85e35601b9206051389873f6cb092a17f04a8fcd02b32fe3961ea37ce",
+    "IT": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "W49": "96fcfe23d3df46f005ef62c0199943009e36cf325a000c58b40c0d29fb6b5986",
+    "W73": "09e9d14d16d3a7290a76da0a06db5cf17ff0dc2953c1b3bb526547d5f8f625f9",
+    "ZL": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "atlas": "ab1a2a3d9d559a04412c9c694636c92eedcbcd67dcf467a6bf56312b5af59fc6",
+    "other_sheet_H": "4799e8ebd8d968ea28dae919cfb86065566662b4e77c8b429d12e3e6e685638b"
+  },
+  "original_frozen_manifest": "fc5fd0ee76c75a1bc250d79e02baaca705d0653ee70592404f8b55039eecbe19",
+  "sector_cuts_to_next_deg": [
+    33.35377236004297,
+    126.77386589438916,
+    208.24590257699475,
+    294.82580904264853
+  ],
+  "sheets_independent_as_units": {
+    "A_equals_B_images": true,
+    "H_image_distinct": true
+  }
+}
