@@ -1,0 +1,222 @@
+{
+ "GC": {
+  "alphabet": "non-EVA",
+  "controls": {},
+  "f2r": [
+   "f2r.1",
+   "f2r.2",
+   "f2r.3",
+   "f2r.4",
+   "f2r.5",
+   "f2r.6",
+   "f2r.7",
+   "f2r.8",
+   "f2r.9",
+   "f2r.10",
+   "f2r.11",
+   "f2r.12",
+   "f2r.13"
+  ],
+  "loci": 5367,
+  "sha256": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f",
+  "source": "https://www.voynich.nu/data/GC2a-n.txt"
+ },
+ "IT": {
+  "alphabet": "EVA",
+  "controls": {},
+  "exact": {
+   "ios.an.on": [],
+   "ytoail": []
+  },
+  "f2r": [
+   "f2r.1",
+   "f2r.2",
+   "f2r.3",
+   "f2r.4",
+   "f2r.5",
+   "f2r.6",
+   "f2r.7",
+   "f2r.8",
+   "f2r.9",
+   "f2r.10",
+   "f2r.11",
+   "f2r.12",
+   "f2r.13"
+  ],
+  "literalAnywhere": {
+   "ios.an.on": [],
+   "ytoail": []
+  },
+  "loci": 5215,
+  "relaxed": {
+   "ios.an.on": [],
+   "ytoail": []
+  },
+  "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+  "source": "https://www.voynich.nu/data/IT2a-n.txt"
+ },
+ "RF": {
+  "alphabet": "EVA",
+  "controls": {
+   "f2r.14": "ytoail",
+   "f2r.15": "ios.an.on"
+  },
+  "exact": {
+   "ios.an.on": [
+    "f2r.15,@L0"
+   ],
+   "ytoail": [
+    "f2r.14,@Lp"
+   ]
+  },
+  "f2r": [
+   "f2r.1",
+   "f2r.2",
+   "f2r.3",
+   "f2r.4",
+   "f2r.5",
+   "f2r.6",
+   "f2r.7",
+   "f2r.8",
+   "f2r.9",
+   "f2r.10",
+   "f2r.11",
+   "f2r.12",
+   "f2r.13",
+   "f2r.14",
+   "f2r.15"
+  ],
+  "literalAnywhere": {
+   "ios.an.on": [
+    "f2r.15,@L0"
+   ],
+   "ytoail": [
+    "f2r.14,@Lp"
+   ]
+  },
+  "loci": 5385,
+  "relaxed": {
+   "ios.an.on": [
+    "f2r.15,@L0"
+   ],
+   "ytoail": [
+    "f2r.14,@Lp"
+   ]
+  },
+  "sha256": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782",
+  "source": "https://www.voynich.nu/data/RF1b-e.txt"
+ },
+ "VT": {
+  "alphabet": "EVA",
+  "controls": {},
+  "exact": {
+   "ios.an.on": [],
+   "ytoail": []
+  },
+  "f2r": [
+   "f2r.1",
+   "f2r.2",
+   "f2r.3",
+   "f2r.4",
+   "f2r.5",
+   "f2r.6",
+   "f2r.7",
+   "f2r.8",
+   "f2r.9",
+   "f2r.10",
+   "f2r.11",
+   "f2r.12",
+   "f2r.13"
+  ],
+  "literalAnywhere": {
+   "ios.an.on": [],
+   "ytoail": []
+  },
+  "loci": 5207,
+  "relaxed": {
+   "ios.an.on": [],
+   "ytoail": []
+  },
+  "sha256": "e13ba5e073cae54722bc095db8eb9a1aa9c7105f45a70f66a0aad236077f2426",
+  "source": "https://www.voynich.nu/data/VT0e-n.txt"
+ },
+ "ZL": {
+  "alphabet": "EVA",
+  "controls": {
+   "f2r.14": "ytoail",
+   "f2r.15": "ios.an.on"
+  },
+  "exact": {
+   "ios.an.on": [
+    "f2r.15,@L0"
+   ],
+   "ytoail": [
+    "f2r.14,@Lp"
+   ]
+  },
+  "f2r": [
+   "f2r.1",
+   "f2r.2",
+   "f2r.3",
+   "f2r.4",
+   "f2r.5",
+   "f2r.6",
+   "f2r.7",
+   "f2r.8",
+   "f2r.9",
+   "f2r.10",
+   "f2r.11",
+   "f2r.12",
+   "f2r.13",
+   "f2r.14",
+   "f2r.15"
+  ],
+  "literalAnywhere": {
+   "ios.an.on": [
+    "f2r.15,@L0"
+   ],
+   "ytoail": [
+    "f2r.14,@Lp"
+   ]
+  },
+  "loci": 5385,
+  "relaxed": {
+   "ios.an.on": [
+    "f2r.15,@L0"
+   ],
+   "ytoail": [
+    "f2r.14,@Lp"
+   ]
+  },
+  "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "source": "https://www.voynich.nu/data/ZL3b-n.txt"
+ },
+ "bodyGeometry": {
+  "inkHeightQuartiles": [
+   54.0,
+   68.0,
+   85.5
+  ],
+  "loci": [
+   "f2r.1",
+   "f2r.10",
+   "f2r.11",
+   "f2r.12",
+   "f2r.13",
+   "f2r.2",
+   "f2r.3",
+   "f2r.4",
+   "f2r.5",
+   "f2r.6",
+   "f2r.7",
+   "f2r.8",
+   "f2r.9"
+  ],
+  "nWords": 95,
+  "yAnchorToNextQuarter": [
+   75.5,
+   83.0,
+   84.8
+  ]
+ }
+}
