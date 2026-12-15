@@ -1,0 +1,2392 @@
+{
+  "author": {
+    "annex_line_type": [
+      [
+        1,
+        5614,
+        "H"
+      ],
+      [
+        2,
+        5624,
+        "H"
+      ],
+      [
+        3,
+        5634,
+        "S"
+      ],
+      [
+        4,
+        5648,
+        "H"
+      ],
+      [
+        5,
+        5657,
+        "H"
+      ],
+      [
+        6,
+        5667,
+        "S"
+      ],
+      [
+        7,
+        5682,
+        "S"
+      ],
+      [
+        8,
+        5692,
+        "S"
+      ],
+      [
+        9,
+        5702,
+        "S"
+      ],
+      [
+        10,
+        5717,
+        "*"
+      ],
+      [
+        11,
+        5727,
+        "S"
+      ],
+      [
+        12,
+        5741,
+        "S"
+      ],
+      [
+        13,
+        5750,
+        "S"
+      ],
+      [
+        14,
+        5756,
+        "S"
+      ]
+    ],
+    "example_term_counts": {
+      "f103r": 6,
+      "f104v": 6
+    },
+    "model": "HHSHHSSSS*SSSS",
+    "n": 5775
+  },
+  "cohorts": {
+    "f103r": {
+      "IT_n": 18,
+      "ZL_n": 18,
+      "same_starts": true,
+      "stars": 19
+    },
+    "f103v": {
+      "IT_n": 13,
+      "ZL_n": 13,
+      "same_starts": true,
+      "stars": 14
+    },
+    "f104r": {
+      "IT_n": 13,
+      "ZL_n": 13,
+      "same_starts": true,
+      "stars": 13
+    },
+    "f104v": {
+      "IT_n": 13,
+      "ZL_n": 13,
+      "same_starts": true,
+      "stars": 13
+    },
+    "f105r": {
+      "IT_n": 10,
+      "ZL_n": 10,
+      "same_starts": true,
+      "stars": 10
+    },
+    "f105v": {
+      "IT_n": 10,
+      "ZL_n": 10,
+      "same_starts": true,
+      "stars": 10
+    },
+    "f106r": {
+      "IT_n": 15,
+      "ZL_n": 15,
+      "same_starts": true,
+      "stars": 16
+    },
+    "f106v": {
+      "IT_n": 15,
+      "ZL_n": 15,
+      "same_starts": true,
+      "stars": 14
+    },
+    "f107r": {
+      "IT_n": 15,
+      "ZL_n": 14,
+      "same_starts": false,
+      "stars": 15
+    },
+    "f107v": {
+      "IT_n": 15,
+      "ZL_n": 15,
+      "same_starts": true,
+      "stars": 15
+    },
+    "f108r": {
+      "IT_n": 16,
+      "ZL_n": 14,
+      "same_starts": false,
+      "stars": 16
+    },
+    "f108v": {
+      "IT_n": 9,
+      "ZL_n": 7,
+      "same_starts": false,
+      "stars": 16
+    },
+    "f111r": {
+      "IT_n": 6,
+      "ZL_n": 6,
+      "same_starts": true,
+      "stars": 17
+    },
+    "f111v": {
+      "IT_n": 7,
+      "ZL_n": 8,
+      "same_starts": false,
+      "stars": 19
+    },
+    "f112r": {
+      "IT_n": 10,
+      "ZL_n": 11,
+      "same_starts": false,
+      "stars": 12
+    },
+    "f112v": {
+      "IT_n": 13,
+      "ZL_n": 13,
+      "same_starts": false,
+      "stars": 13
+    },
+    "f113r": {
+      "IT_n": 16,
+      "ZL_n": 16,
+      "same_starts": true,
+      "stars": 16
+    },
+    "f113v": {
+      "IT_n": 15,
+      "ZL_n": 15,
+      "same_starts": true,
+      "stars": 15
+    },
+    "f114r": {
+      "IT_n": 11,
+      "ZL_n": 13,
+      "same_starts": false,
+      "stars": 13
+    },
+    "f114v": {
+      "IT_n": 11,
+      "ZL_n": 12,
+      "same_starts": false,
+      "stars": 12
+    },
+    "f115r": {
+      "IT_n": 13,
+      "ZL_n": 13,
+      "same_starts": true,
+      "stars": 13
+    },
+    "f115v": {
+      "IT_n": 13,
+      "ZL_n": 13,
+      "same_starts": true,
+      "stars": 13
+    },
+    "f116r": {
+      "IT_n": 8,
+      "ZL_n": 8,
+      "same_starts": true,
+      "stars": 10
+    }
+  },
+  "equal": [
+    "f104r",
+    "f104v",
+    "f105r",
+    "f105v",
+    "f107v",
+    "f112v",
+    "f113r",
+    "f113v",
+    "f114r",
+    "f114v",
+    "f115r",
+    "f115v"
+  ],
+  "examples": {
+    "f103r": {
+      "IT": {
+        "join": {
+          "as_gapless_substring": false,
+          "freestanding_connector": 0,
+          "freestanding_first": 0,
+          "n_raw_groups": 525,
+          "ordered_matched_prefix_count": 0
+        },
+        "split": {
+          "as_gapless_substring": false,
+          "freestanding_connector": 0,
+          "freestanding_first": 0,
+          "n_raw_groups": 525,
+          "ordered_matched_prefix_count": 0
+        }
+      },
+      "RF": {
+        "join": {
+          "as_gapless_substring": false,
+          "freestanding_connector": 0,
+          "freestanding_first": 0,
+          "n_raw_groups": 522,
+          "ordered_matched_prefix_count": 0
+        },
+        "split": {
+          "as_gapless_substring": false,
+          "freestanding_connector": 0,
+          "freestanding_first": 0,
+          "n_raw_groups": 532,
+          "ordered_matched_prefix_count": 0
+        }
+      },
+      "ZL": {
+        "join": {
+          "as_gapless_substring": false,
+          "freestanding_connector": 0,
+          "freestanding_first": 0,
+          "n_raw_groups": 499,
+          "ordered_matched_prefix_count": 0
+        },
+        "split": {
+          "as_gapless_substring": false,
+          "freestanding_connector": 0,
+          "freestanding_first": 0,
+          "n_raw_groups": 532,
+          "ordered_matched_prefix_count": 0
+        }
+      }
+    },
+    "f104v": {
+      "IT": {
+        "join": {
+          "as_gapless_substring": false,
+          "freestanding_connector": 0,
+          "freestanding_first": 0,
+          "n_raw_groups": 458,
+          "ordered_matched_prefix_count": 0
+        },
+        "split": {
+          "as_gapless_substring": false,
+          "freestanding_connector": 0,
+          "freestanding_first": 0,
+          "n_raw_groups": 458,
+          "ordered_matched_prefix_count": 0
+        }
+      },
+      "RF": {
+        "join": {
+          "as_gapless_substring": false,
+          "freestanding_connector": 0,
+          "freestanding_first": 0,
+          "n_raw_groups": 467,
+          "ordered_matched_prefix_count": 0
+        },
+        "split": {
+          "as_gapless_substring": false,
+          "freestanding_connector": 0,
+          "freestanding_first": 0,
+          "n_raw_groups": 483,
+          "ordered_matched_prefix_count": 0
+        }
+      },
+      "ZL": {
+        "join": {
+          "as_gapless_substring": false,
+          "freestanding_connector": 0,
+          "freestanding_first": 0,
+          "n_raw_groups": 438,
+          "ordered_matched_prefix_count": 0
+        },
+        "split": {
+          "as_gapless_substring": false,
+          "freestanding_connector": 0,
+          "freestanding_first": 0,
+          "n_raw_groups": 477,
+          "ordered_matched_prefix_count": 0
+        }
+      }
+    }
+  },
+  "f103r_observed": "SHHSHSHHSHHSHSHHSHH",
+  "gradients": {
+    "order": [
+      {
+        "H": 3,
+        "S": 3
+      },
+      {
+        "H": 4,
+        "S": 2
+      }
+    ],
+    "physical_bottom": {
+      "H": 2,
+      "S": 1
+    },
+    "physical_top": {
+      "H": 4,
+      "S": 3
+    }
+  },
+  "held": [
+    "f113r",
+    "f113v",
+    "f115r",
+    "f115v"
+  ],
+  "input_count": 22,
+  "last_para": {
+    "IT": {
+      "join": {
+        "B_by_line": [
+          4,
+          5,
+          3
+        ],
+        "per_para": {
+          "A": 0,
+          "A0": 0,
+          "A1": 0,
+          "B": 12,
+          "B0": 12,
+          "missing": 0,
+          "n": 25
+        },
+        "rows": [
+          52,
+          53,
+          54
+        ]
+      },
+      "split": {
+        "B_by_line": [
+          4,
+          5,
+          3
+        ],
+        "per_para": {
+          "A": 0,
+          "A0": 0,
+          "A1": 0,
+          "B": 12,
+          "B0": 12,
+          "missing": 0,
+          "n": 25
+        },
+        "rows": [
+          52,
+          53,
+          54
+        ]
+      }
+    },
+    "RF": {
+      "join": {
+        "B_by_line": [
+          4,
+          5,
+          3
+        ],
+        "per_para": {
+          "A": 0,
+          "A0": 0,
+          "A1": 0,
+          "B": 12,
+          "B0": 12,
+          "missing": 0,
+          "n": 24
+        },
+        "rows": [
+          52,
+          53,
+          54
+        ]
+      },
+      "split": {
+        "B_by_line": [
+          4,
+          5,
+          3
+        ],
+        "per_para": {
+          "A": 0,
+          "A0": 0,
+          "A1": 0,
+          "B": 12,
+          "B0": 12,
+          "missing": 0,
+          "n": 24
+        },
+        "rows": [
+          52,
+          53,
+          54
+        ]
+      }
+    },
+    "ZL": {
+      "join": {
+        "B_by_line": [
+          4,
+          5,
+          3
+        ],
+        "per_para": {
+          "A": 0,
+          "A0": 0,
+          "A1": 0,
+          "B": 12,
+          "B0": 12,
+          "missing": 0,
+          "n": 24
+        },
+        "rows": [
+          52,
+          53,
+          54
+        ]
+      },
+      "split": {
+        "B_by_line": [
+          4,
+          5,
+          3
+        ],
+        "per_para": {
+          "A": 0,
+          "A0": 0,
+          "A1": 0,
+          "B": 12,
+          "B0": 12,
+          "missing": 0,
+          "n": 25
+        },
+        "rows": [
+          52,
+          53,
+          54
+        ]
+      }
+    }
+  },
+  "model_matches": {
+    "forward": {
+      "at_minimum": 67,
+      "histogram": {
+        "4": 67,
+        "5": 462,
+        "6": 1383,
+        "7": 2702,
+        "8": 3454,
+        "9": 2449,
+        "10": 925,
+        "11": 173,
+        "12": 13
+      },
+      "minimum": 4,
+      "tested": 11628
+    },
+    "reverse": {
+      "at_minimum": 26,
+      "histogram": {
+        "2": 26,
+        "3": 284,
+        "4": 1071,
+        "5": 1823,
+        "6": 2538,
+        "7": 2812,
+        "8": 2077,
+        "9": 838,
+        "10": 149,
+        "11": 10
+      },
+      "minimum": 2,
+      "tested": 11628
+    }
+  },
+  "named": {
+    "f103r": {
+      "IT": {
+        "all": {
+          "A": {
+            "max": "19819/1403556",
+            "min": "-3779/218736",
+            "positive": 9,
+            "used": 19
+          },
+          "A0": {
+            "max": "19891/4210668",
+            "min": "-27485/4210668",
+            "positive": 12,
+            "used": 19
+          },
+          "B": {
+            "max": "47229874/763183575",
+            "min": "-50803166/763183575",
+            "positive": 14,
+            "used": 19
+          },
+          "tested": 19
+        },
+        "near": {
+          "A": {
+            "max": null,
+            "min": null,
+            "positive": 0,
+            "used": 0
+          },
+          "A0": {
+            "max": null,
+            "min": null,
+            "positive": 0,
+            "used": 0
+          },
+          "B": {
+            "max": null,
+            "min": null,
+            "positive": 0,
+            "used": 0
+          },
+          "tested": 0
+        },
+        "nearest": {
+          "A": {
+            "max": "-3779/218736",
+            "min": "-3779/218736",
+            "positive": 0,
+            "used": 1
+          },
+          "A0": {
+            "max": "-3407/656208",
+            "min": "-3407/656208",
+            "positive": 0,
+            "used": 1
+          },
+          "B": {
+            "max": "-98151913/3092380200",
+            "min": "-98151913/3092380200",
+            "positive": 0,
+            "used": 1
+          },
+          "tested": 1
+        },
+        "nearest_unmapped": [
+          [
+            4
+          ]
+        ],
+        "paragraph_count": 18,
+        "star_count": 19,
+        "starts": [
+          1,
+          5,
+          8,
+          13,
+          16,
+          18,
+          21,
+          24,
+          27,
+          30,
+          33,
+          35,
+          37,
+          40,
+          43,
+          45,
+          48,
+          52
+        ]
+      },
+      "ZL": {
+        "all": {
+          "A": {
+            "max": "114794033/7962699360",
+            "min": "-23398513/1240940160",
+            "positive": 9,
+            "used": 19
+          },
+          "A0": {
+            "max": "421013/93678816",
+            "min": "-718315/93678816",
+            "positive": 12,
+            "used": 19
+          },
+          "B": {
+            "max": "6043557736861/92805261040800",
+            "min": "-5951919658259/92805261040800",
+            "positive": 14,
+            "used": 19
+          },
+          "tested": 19
+        },
+        "near": {
+          "A": {
+            "max": null,
+            "min": null,
+            "positive": 0,
+            "used": 0
+          },
+          "A0": {
+            "max": null,
+            "min": null,
+            "positive": 0,
+            "used": 0
+          },
+          "B": {
+            "max": null,
+            "min": null,
+            "positive": 0,
+            "used": 0
+          },
+          "tested": 0
+        },
+        "nearest": {
+          "A": {
+            "max": "-23398513/1240940160",
+            "min": "-23398513/1240940160",
+            "positive": 0,
+            "used": 1
+          },
+          "A0": {
+            "max": "-88381/14599296",
+            "min": "-88381/14599296",
+            "positive": 0,
+            "used": 1
+          },
+          "B": {
+            "max": "-67444007171/2066165366400",
+            "min": "-67444007171/2066165366400",
+            "positive": 0,
+            "used": 1
+          },
+          "tested": 1
+        },
+        "nearest_unmapped": [
+          [
+            4
+          ]
+        ],
+        "paragraph_count": 18,
+        "star_count": 19,
+        "starts": [
+          1,
+          5,
+          8,
+          13,
+          16,
+          18,
+          21,
+          24,
+          27,
+          30,
+          33,
+          35,
+          37,
+          40,
+          43,
+          45,
+          48,
+          52
+        ]
+      }
+    },
+    "f104r": {
+      "IT": {
+        "all": {
+          "A": {
+            "max": "3382783/1419961200",
+            "min": "3382783/1419961200",
+            "positive": 1,
+            "used": 1
+          },
+          "A0": {
+            "max": "93747/24911600",
+            "min": "93747/24911600",
+            "positive": 1,
+            "used": 1
+          },
+          "B": {
+            "max": "-205345533/3921797600",
+            "min": "-205345533/3921797600",
+            "positive": 0,
+            "used": 1
+          },
+          "tested": 1
+        },
+        "near": {
+          "A": {
+            "max": "3382783/1419961200",
+            "min": "3382783/1419961200",
+            "positive": 1,
+            "used": 1
+          },
+          "A0": {
+            "max": "93747/24911600",
+            "min": "93747/24911600",
+            "positive": 1,
+            "used": 1
+          },
+          "B": {
+            "max": "-205345533/3921797600",
+            "min": "-205345533/3921797600",
+            "positive": 0,
+            "used": 1
+          },
+          "tested": 1
+        },
+        "nearest": {
+          "A": {
+            "max": "3382783/1419961200",
+            "min": "3382783/1419961200",
+            "positive": 1,
+            "used": 1
+          },
+          "A0": {
+            "max": "93747/24911600",
+            "min": "93747/24911600",
+            "positive": 1,
+            "used": 1
+          },
+          "B": {
+            "max": "-205345533/3921797600",
+            "min": "-205345533/3921797600",
+            "positive": 0,
+            "used": 1
+          },
+          "tested": 1
+        },
+        "nearest_unmapped": [
+          []
+        ],
+        "paragraph_count": 13,
+        "star_count": 13,
+        "starts": [
+          1,
+          5,
+          10,
+          12,
+          16,
+          19,
+          22,
+          27,
+          30,
+          34,
+          36,
+          39,
+          43
+        ]
+      },
+      "ZL": {
+        "all": {
+          "A": {
+            "max": "-130651/211629600",
+            "min": "-130651/211629600",
+            "positive": 0,
+            "used": 1
+          },
+          "A0": {
+            "max": "180701/22276800",
+            "min": "180701/22276800",
+            "positive": 1,
+            "used": 1
+          },
+          "B": {
+            "max": "-1061889287/21480404400",
+            "min": "-1061889287/21480404400",
+            "positive": 0,
+            "used": 1
+          },
+          "tested": 1
+        },
+        "near": {
+          "A": {
+            "max": "-130651/211629600",
+            "min": "-130651/211629600",
+            "positive": 0,
+            "used": 1
+          },
+          "A0": {
+            "max": "180701/22276800",
+            "min": "180701/22276800",
+            "positive": 1,
+            "used": 1
+          },
+          "B": {
+            "max": "-1061889287/21480404400",
+            "min": "-1061889287/21480404400",
+            "positive": 0,
+            "used": 1
+          },
+          "tested": 1
+        },
+        "nearest": {
+          "A": {
+            "max": "-130651/211629600",
+            "min": "-130651/211629600",
+            "positive": 0,
+            "used": 1
+          },
+          "A0": {
+            "max": "180701/22276800",
+            "min": "180701/22276800",
+            "positive": 1,
+            "used": 1
+          },
+          "B": {
+            "max": "-1061889287/21480404400",
+            "min": "-1061889287/21480404400",
+            "positive": 0,
+            "used": 1
+          },
+          "tested": 1
+        },
+        "nearest_unmapped": [
+          []
+        ],
+        "paragraph_count": 13,
+        "star_count": 13,
+        "starts": [
+          1,
+          5,
+          10,
+          12,
+          16,
+          19,
+          22,
+          27,
+          30,
+          34,
+          36,
+          39,
+          43
+        ]
+      }
+    },
+    "f108v": {
+      "IT": {
+        "all": {
+          "A": {
+            "max": "43031033/558026400",
+            "min": "-47748671/582016320",
+            "positive": 6716,
+            "used": 11430
+          },
+          "A0": {
+            "max": "11485/210576",
+            "min": "-320939/6527856",
+            "positive": 5121,
+            "used": 11430
+          },
+          "B": {
+            "max": "6478145873/34597636800",
+            "min": "-5209565857/34597636800",
+            "positive": 5489,
+            "used": 11430
+          },
+          "tested": 11440
+        },
+        "near": {
+          "A": {
+            "max": null,
+            "min": null,
+            "positive": 0,
+            "used": 0
+          },
+          "A0": {
+            "max": null,
+            "min": null,
+            "positive": 0,
+            "used": 0
+          },
+          "B": {
+            "max": null,
+            "min": null,
+            "positive": 0,
+            "used": 0
+          },
+          "tested": 0
+        },
+        "nearest": {
+          "A": {
+            "max": "374063783/13839054720",
+            "min": "374063783/13839054720",
+            "positive": 1,
+            "used": 1
+          },
+          "A0": {
+            "max": "102277/8703808",
+            "min": "102277/8703808",
+            "positive": 1,
+            "used": 1
+          },
+          "B": {
+            "max": "2903023987/318298258560",
+            "min": "2903023987/318298258560",
+            "positive": 1,
+            "used": 1
+          },
+          "tested": 1
+        },
+        "nearest_unmapped": [
+          [
+            7,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        ],
+        "paragraph_count": 9,
+        "star_count": 16,
+        "starts": [
+          1,
+          5,
+          7,
+          12,
+          15,
+          20,
+          28,
+          30,
+          34
+        ]
+      },
+      "ZL": {
+        "all": {
+          "A": {
+            "max": "185947/2582160",
+            "min": "-14321/194880",
+            "positive": 6396,
+            "used": 11312
+          },
+          "A0": {
+            "max": "336/7337",
+            "min": "-211/4640",
+            "positive": 4812,
+            "used": 11312
+          },
+          "B": {
+            "max": "45484597/261314592",
+            "min": "-27407113/163321620",
+            "positive": 5736,
+            "used": 11312
+          },
+          "tested": 11440
+        },
+        "near": {
+          "A": {
+            "max": "354637/7746480",
+            "min": "354637/7746480",
+            "positive": 1,
+            "used": 1
+          },
+          "A0": {
+            "max": "269/13920",
+            "min": "269/13920",
+            "positive": 1,
+            "used": 1
+          },
+          "B": {
+            "max": "-1111619/36150240",
+            "min": "-1111619/36150240",
+            "positive": 0,
+            "used": 1
+          },
+          "tested": 1
+        },
+        "nearest": {
+          "A": {
+            "max": "354637/7746480",
+            "min": "354637/7746480",
+            "positive": 1,
+            "used": 1
+          },
+          "A0": {
+            "max": "269/13920",
+            "min": "269/13920",
+            "positive": 1,
+            "used": 1
+          },
+          "B": {
+            "max": "-1111619/36150240",
+            "min": "-1111619/36150240",
+            "positive": 0,
+            "used": 1
+          },
+          "tested": 1
+        },
+        "nearest_unmapped": [
+          [
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        ],
+        "paragraph_count": 7,
+        "star_count": 16,
+        "starts": [
+          1,
+          5,
+          7,
+          12,
+          15,
+          20,
+          30
+        ]
+      }
+    }
+  },
+  "paragraph_counts_audited": 1084,
+  "posthoc": {
+    "IT/split": {
+      "R-only": {
+        "A": null,
+        "B": null
+      },
+      "unflagged_versos": {
+        "A": {
+          "counts": {
+            "?": {},
+            "H": {
+              "missing": 0,
+              "nonempty": 9,
+              "occurrences": 14,
+              "paragraphs": 13,
+              "readable": 361
+            },
+            "S": {
+              "missing": 1,
+              "nonempty": 9,
+              "occurrences": 18,
+              "paragraphs": 15,
+              "readable": 519
+            }
+          },
+          "examined": 195,
+          "ge": 34,
+          "mean": "2427766871/272578924800",
+          "per_face": {
+            "f113v": "2137/846720",
+            "f115v": "111631703/7301221200"
+          },
+          "percentage_points": 0.890665656848317,
+          "tie": 2
+        },
+        "B": {
+          "counts": {
+            "?": {},
+            "H": {
+              "missing": 0,
+              "nonempty": 13,
+              "occurrences": 51,
+              "paragraphs": 13,
+              "readable": 361
+            },
+            "S": {
+              "missing": 1,
+              "nonempty": 15,
+              "occurrences": 80,
+              "paragraphs": 15,
+              "readable": 519
+            }
+          },
+          "examined": 195,
+          "ge": 56,
+          "mean": "17747971/1793282400",
+          "per_face": {
+            "f113v": "-85577/7936110",
+            "f115v": "1562750227/51108548400"
+          },
+          "percentage_points": 0.9896919191310861,
+          "tie": 1
+        }
+      }
+    },
+    "ZL/split": {
+      "R-only": {
+        "A": null,
+        "B": null
+      },
+      "unflagged_versos": {
+        "A": {
+          "counts": {
+            "?": {},
+            "H": {
+              "missing": 7,
+              "nonempty": 9,
+              "occurrences": 13,
+              "paragraphs": 13,
+              "readable": 366
+            },
+            "S": {
+              "missing": 16,
+              "nonempty": 9,
+              "occurrences": 18,
+              "paragraphs": 15,
+              "readable": 523
+            }
+          },
+          "examined": 195,
+          "ge": 30,
+          "mean": "2915808821/372791764800",
+          "per_face": {
+            "f113v": "-388665/276142048",
+            "f115v": "457684/26842725"
+          },
+          "percentage_points": 0.7821548371821758,
+          "tie": 2
+        },
+        "B": {
+          "counts": {
+            "?": {},
+            "H": {
+              "missing": 7,
+              "nonempty": 13,
+              "occurrences": 52,
+              "paragraphs": 13,
+              "readable": 366
+            },
+            "S": {
+              "missing": 16,
+              "nonempty": 15,
+              "occurrences": 80,
+              "paragraphs": 15,
+              "readable": 523
+            }
+          },
+          "examined": 195,
+          "ge": 74,
+          "mean": "17458007159/3485603000880",
+          "per_face": {
+            "f113v": "-467730628/24205576395",
+            "f115v": "252025/8589672"
+          },
+          "percentage_points": 0.5008604581357208,
+          "tie": 1
+        }
+      }
+    }
+  },
+  "reader_audit": {
+    "duplicate_consistent_by_reader": {
+      "G": 9,
+      "S": 9
+    },
+    "mode_counts": {
+      "binary": {
+        "?": 4,
+        "H": 89,
+        "S": 98
+      },
+      "detail": {
+        "?": 7,
+        "D": 85,
+        "H": 89,
+        "R": 10
+      },
+      "readerG": {
+        "H": 93,
+        "S": 98
+      },
+      "readerS": {
+        "?": 3,
+        "H": 89,
+        "S": 99
+      },
+      "strict": {
+        "?": 92,
+        "H": 89,
+        "S": 10
+      }
+    },
+    "physical": 191,
+    "tile_multiplicity": {
+      "1": 182,
+      "2": 9
+    }
+  },
+  "rotations": {
+    "IT/join": {
+      "A": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 4,
+            "paragraphs": 1,
+            "readable": 29
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 21,
+            "occurrences": 30,
+            "paragraphs": 26,
+            "readable": 773
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 21,
+            "occurrences": 39,
+            "paragraphs": 30,
+            "readable": 1040
+          }
+        },
+        "examined": 40560,
+        "ge": 16952,
+        "mean": "11624838582023/6469279169633280",
+        "per_face": {
+          "f113r": "2917729/259705600",
+          "f113v": "2137/846720",
+          "f115r": "-8171491/373804200",
+          "f115v": "111631703/7301221200"
+        },
+        "percentage_points": 0.1796929499748574,
+        "tie": 16
+      },
+      "A0": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 1,
+            "paragraphs": 1,
+            "readable": 29
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 8,
+            "occurrences": 9,
+            "paragraphs": 26,
+            "readable": 773
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 7,
+            "occurrences": 8,
+            "paragraphs": 30,
+            "readable": 1040
+          }
+        },
+        "examined": 40560,
+        "ge": 2416,
+        "mean": "115901491/18231333120",
+        "per_face": {
+          "f113r": "149/11968",
+          "f113v": "1/210",
+          "f115r": "1121/234360",
+          "f115v": "5/1456"
+        },
+        "percentage_points": 0.6357269116697485,
+        "tie": 192
+      },
+      "A1": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 1,
+            "paragraphs": 1,
+            "readable": 29
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 6,
+            "occurrences": 7,
+            "paragraphs": 26,
+            "readable": 773
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 5,
+            "occurrences": 6,
+            "paragraphs": 30,
+            "readable": 1040
+          }
+        },
+        "examined": 40560,
+        "ge": 3952,
+        "mean": "8268019/1402410240",
+        "per_face": {
+          "f113r": "149/11968",
+          "f113v": "1/210",
+          "f115r": "1493/234360",
+          "f115v": "0"
+        },
+        "percentage_points": 0.5895578030006398,
+        "tie": 416
+      },
+      "B": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 10,
+            "paragraphs": 1,
+            "readable": 29
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 26,
+            "occurrences": 122,
+            "paragraphs": 26,
+            "readable": 773
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 30,
+            "occurrences": 177,
+            "paragraphs": 30,
+            "readable": 1040
+          }
+        },
+        "examined": 40560,
+        "ge": 9392,
+        "mean": "280423336863611/20003692169260800",
+        "per_face": {
+          "f113r": "6066178571/119010091200",
+          "f113v": "-85577/7936110",
+          "f115r": "-5491741/373804200",
+          "f115v": "1562750227/51108548400"
+        },
+        "percentage_points": 1.401857889487676,
+        "tie": 8
+      },
+      "B0": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 10,
+            "paragraphs": 1,
+            "readable": 29
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 26,
+            "occurrences": 122,
+            "paragraphs": 26,
+            "readable": 773
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 30,
+            "occurrences": 176,
+            "paragraphs": 30,
+            "readable": 1040
+          }
+        },
+        "examined": 40560,
+        "ge": 9928,
+        "mean": "268900472710811/20003692169260800",
+        "per_face": {
+          "f113r": "6066178571/119010091200",
+          "f113v": "-85577/7936110",
+          "f115r": "-6353041/373804200",
+          "f115v": "1562750227/51108548400"
+        },
+        "percentage_points": 1.3442542028517315,
+        "tie": 8
+      }
+    },
+    "IT/split": {
+      "A": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 4,
+            "paragraphs": 1,
+            "readable": 29
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 21,
+            "occurrences": 30,
+            "paragraphs": 26,
+            "readable": 773
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 21,
+            "occurrences": 39,
+            "paragraphs": 30,
+            "readable": 1040
+          }
+        },
+        "examined": 40560,
+        "ge": 16952,
+        "mean": "11624838582023/6469279169633280",
+        "per_face": {
+          "f113r": "2917729/259705600",
+          "f113v": "2137/846720",
+          "f115r": "-8171491/373804200",
+          "f115v": "111631703/7301221200"
+        },
+        "percentage_points": 0.1796929499748574,
+        "tie": 16
+      },
+      "A0": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 1,
+            "paragraphs": 1,
+            "readable": 29
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 8,
+            "occurrences": 9,
+            "paragraphs": 26,
+            "readable": 773
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 7,
+            "occurrences": 8,
+            "paragraphs": 30,
+            "readable": 1040
+          }
+        },
+        "examined": 40560,
+        "ge": 2416,
+        "mean": "115901491/18231333120",
+        "per_face": {
+          "f113r": "149/11968",
+          "f113v": "1/210",
+          "f115r": "1121/234360",
+          "f115v": "5/1456"
+        },
+        "percentage_points": 0.6357269116697485,
+        "tie": 192
+      },
+      "A1": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 1,
+            "paragraphs": 1,
+            "readable": 29
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 6,
+            "occurrences": 7,
+            "paragraphs": 26,
+            "readable": 773
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 5,
+            "occurrences": 6,
+            "paragraphs": 30,
+            "readable": 1040
+          }
+        },
+        "examined": 40560,
+        "ge": 3952,
+        "mean": "8268019/1402410240",
+        "per_face": {
+          "f113r": "149/11968",
+          "f113v": "1/210",
+          "f115r": "1493/234360",
+          "f115v": "0"
+        },
+        "percentage_points": 0.5895578030006398,
+        "tie": 416
+      },
+      "B": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 10,
+            "paragraphs": 1,
+            "readable": 29
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 26,
+            "occurrences": 122,
+            "paragraphs": 26,
+            "readable": 773
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 30,
+            "occurrences": 177,
+            "paragraphs": 30,
+            "readable": 1040
+          }
+        },
+        "examined": 40560,
+        "ge": 9392,
+        "mean": "280423336863611/20003692169260800",
+        "per_face": {
+          "f113r": "6066178571/119010091200",
+          "f113v": "-85577/7936110",
+          "f115r": "-5491741/373804200",
+          "f115v": "1562750227/51108548400"
+        },
+        "percentage_points": 1.401857889487676,
+        "tie": 8
+      },
+      "B0": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 10,
+            "paragraphs": 1,
+            "readable": 29
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 26,
+            "occurrences": 122,
+            "paragraphs": 26,
+            "readable": 773
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 30,
+            "occurrences": 176,
+            "paragraphs": 30,
+            "readable": 1040
+          }
+        },
+        "examined": 40560,
+        "ge": 9928,
+        "mean": "268900472710811/20003692169260800",
+        "per_face": {
+          "f113r": "6066178571/119010091200",
+          "f113v": "-85577/7936110",
+          "f115r": "-6353041/373804200",
+          "f115v": "1562750227/51108548400"
+        },
+        "percentage_points": 1.3442542028517315,
+        "tie": 8
+      }
+    },
+    "RF/join": {
+      "A": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 4,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 21,
+            "occurrences": 30,
+            "paragraphs": 26,
+            "readable": 771
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 21,
+            "occurrences": 38,
+            "paragraphs": 30,
+            "readable": 1043
+          }
+        },
+        "examined": 40560,
+        "ge": 15304,
+        "mean": "326396804933284357/122691051422959219200",
+        "per_face": {
+          "f113r": "16152733/1285901760",
+          "f113v": "48707/11822720",
+          "f115r": "-1775317/79776144",
+          "f115v": "12757503710641/786829631351400"
+        },
+        "percentage_points": 0.26603146777842807,
+        "tie": 16
+      },
+      "A0": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 1,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 7,
+            "occurrences": 8,
+            "paragraphs": 26,
+            "readable": 771
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 7,
+            "occurrences": 8,
+            "paragraphs": 30,
+            "readable": 1043
+          }
+        },
+        "examined": 40560,
+        "ge": 2656,
+        "mean": "81567245657/16526703473280",
+        "per_face": {
+          "f113r": "4/561",
+          "f113v": "457/101920",
+          "f115r": "8035/1734264",
+          "f115v": "187/53508"
+        },
+        "percentage_points": 0.4935481887774902,
+        "tie": 192
+      },
+      "A1": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 1,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 5,
+            "occurrences": 6,
+            "paragraphs": 26,
+            "readable": 771
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 6,
+            "occurrences": 7,
+            "paragraphs": 30,
+            "readable": 1043
+          }
+        },
+        "examined": 40560,
+        "ge": 7696,
+        "mean": "34590319/12761933184",
+        "per_face": {
+          "f113r": "4/561",
+          "f113v": "457/101920",
+          "f115r": "-181/234360",
+          "f115v": "0"
+        },
+        "percentage_points": 0.27104294076203805,
+        "tie": 416
+      },
+      "B": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 10,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 26,
+            "occurrences": 124,
+            "paragraphs": 26,
+            "readable": 771
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 30,
+            "occurrences": 178,
+            "paragraphs": 30,
+            "readable": 1043
+          }
+        },
+        "examined": 40560,
+        "ge": 13064,
+        "mean": "1170541892362457287/130241269972064401920",
+        "per_face": {
+          "f113r": "6740940021/138020122240",
+          "f113v": "-313844301/21003062080",
+          "f115r": "-11852023/797761440",
+          "f115v": "5321823468149/314731852540560"
+        },
+        "percentage_points": 0.8987488317746964,
+        "tie": 8
+      },
+      "B0": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 10,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 26,
+            "occurrences": 123,
+            "paragraphs": 26,
+            "readable": 771
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 30,
+            "occurrences": 176,
+            "paragraphs": 30,
+            "readable": 1043
+          }
+        },
+        "examined": 40560,
+        "ge": 13160,
+        "mean": "1094590791999041527/130241269972064401920",
+        "per_face": {
+          "f113r": "18654409583/414060366720",
+          "f113v": "-234885421/21003062080",
+          "f115r": "-13690183/797761440",
+          "f115v": "5321823468149/314731852540560"
+        },
+        "percentage_points": 0.840433137847797,
+        "tie": 8
+      }
+    },
+    "RF/split": {
+      "A": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 4,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 21,
+            "occurrences": 30,
+            "paragraphs": 26,
+            "readable": 784
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 21,
+            "occurrences": 38,
+            "paragraphs": 30,
+            "readable": 1058
+          }
+        },
+        "examined": 40560,
+        "ge": 16088,
+        "mean": "8794178645801538967/3823803167437808755200",
+        "per_face": {
+          "f113r": "894379/78738660",
+          "f113v": "202947/48200320",
+          "f115r": "-12143433343/564974112780",
+          "f115v": "24725645083/1634875288200"
+        },
+        "percentage_points": 0.22998512895982032,
+        "tie": 16
+      },
+      "A0": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 1,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 8,
+            "occurrences": 9,
+            "paragraphs": 26,
+            "readable": 784
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 7,
+            "occurrences": 8,
+            "paragraphs": 30,
+            "readable": 1058
+          }
+        },
+        "examined": 40560,
+        "ge": 2416,
+        "mean": "35755752479/5900914369728",
+        "per_face": {
+          "f113r": "107/9108",
+          "f113v": "941/207760",
+          "f115r": "213877/46611180",
+          "f115v": "65/19278"
+        },
+        "percentage_points": 0.6059357963645242,
+        "tie": 192
+      },
+      "A1": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 1,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 6,
+            "occurrences": 7,
+            "paragraphs": 26,
+            "readable": 784
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 6,
+            "occurrences": 7,
+            "paragraphs": 30,
+            "readable": 1058
+          }
+        },
+        "examined": 40560,
+        "ge": 6864,
+        "mean": "118768499/30448474560",
+        "per_face": {
+          "f113r": "107/9108",
+          "f113v": "941/207760",
+          "f115r": "-331/490644",
+          "f115v": "0"
+        },
+        "percentage_points": 0.39006387254626396,
+        "tie": 416
+      },
+      "B": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 10,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 26,
+            "occurrences": 124,
+            "paragraphs": 26,
+            "readable": 784
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 30,
+            "occurrences": 178,
+            "paragraphs": 30,
+            "readable": 1058
+          }
+        },
+        "examined": 40560,
+        "ge": 12680,
+        "mean": "8243986700276718151/837594979533996203520",
+        "per_face": {
+          "f113r": "502591/9959040",
+          "f113v": "-14131128509717/931716836930880",
+          "f115r": "-35044495729/2259896451120",
+          "f115v": "55479478787/2833783832880"
+        },
+        "percentage_points": 0.9842449992791668,
+        "tie": 8
+      },
+      "B0": {
+        "counts": {
+          "?": {
+            "missing": 0,
+            "nonempty": 1,
+            "occurrences": 10,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 0,
+            "nonempty": 26,
+            "occurrences": 122,
+            "paragraphs": 26,
+            "readable": 784
+          },
+          "S": {
+            "missing": 1,
+            "nonempty": 30,
+            "occurrences": 176,
+            "paragraphs": 30,
+            "readable": 1058
+          }
+        },
+        "examined": 40560,
+        "ge": 11920,
+        "mean": "1698921036050353067/167518995906799240704",
+        "per_face": {
+          "f113r": "5113541/109549440",
+          "f113v": "-10628433634037/931716836930880",
+          "f115r": "-32275380553/2259896451120",
+          "f115v": "55479478787/2833783832880"
+        },
+        "percentage_points": 1.0141662005875225,
+        "tie": 8
+      }
+    },
+    "ZL/join": {
+      "A": {
+        "counts": {
+          "?": {
+            "missing": 1,
+            "nonempty": 1,
+            "occurrences": 4,
+            "paragraphs": 1,
+            "readable": 27
+          },
+          "H": {
+            "missing": 19,
+            "nonempty": 21,
+            "occurrences": 29,
+            "paragraphs": 26,
+            "readable": 721
+          },
+          "S": {
+            "missing": 22,
+            "nonempty": 21,
+            "occurrences": 39,
+            "paragraphs": 30,
+            "readable": 966
+          }
+        },
+        "examined": 40560,
+        "ge": 18120,
+        "mean": "286992782619937/255373158968928000",
+        "per_face": {
+          "f113r": "168911/11930100",
+          "f113v": "-1499/448448",
+          "f115r": "-1485683/61795125",
+          "f115v": "24585068773/1387294431600"
+        },
+        "percentage_points": 0.11238173337349688,
+        "tie": 32
+      },
+      "A0": {
+        "counts": {
+          "?": {
+            "missing": 1,
+            "nonempty": 1,
+            "occurrences": 1,
+            "paragraphs": 1,
+            "readable": 27
+          },
+          "H": {
+            "missing": 19,
+            "nonempty": 6,
+            "occurrences": 7,
+            "paragraphs": 26,
+            "readable": 721
+          },
+          "S": {
+            "missing": 22,
+            "nonempty": 7,
+            "occurrences": 8,
+            "paragraphs": 30,
+            "readable": 966
+          }
+        },
+        "examined": 40560,
+        "ge": 4656,
+        "mean": "178120334611/45567089568000",
+        "per_face": {
+          "f113r": "1/128",
+          "f113v": "1759/384384",
+          "f115r": "-34837/52967250",
+          "f115v": "185/47376"
+        },
+        "percentage_points": 0.39089688698504677,
+        "tie": 192
+      },
+      "A1": {
+        "counts": {
+          "?": {
+            "missing": 1,
+            "nonempty": 1,
+            "occurrences": 1,
+            "paragraphs": 1,
+            "readable": 27
+          },
+          "H": {
+            "missing": 19,
+            "nonempty": 5,
+            "occurrences": 6,
+            "paragraphs": 26,
+            "readable": 721
+          },
+          "S": {
+            "missing": 22,
+            "nonempty": 6,
+            "occurrences": 7,
+            "paragraphs": 30,
+            "readable": 966
+          }
+        },
+        "examined": 40560,
+        "ge": 7696,
+        "mean": "2843324513/969512544000",
+        "per_face": {
+          "f113r": "1/128",
+          "f113v": "1759/384384",
+          "f115r": "-34837/52967250",
+          "f115v": "0"
+        },
+        "percentage_points": 0.2932736178192244,
+        "tie": 416
+      },
+      "B": {
+        "counts": {
+          "?": {
+            "missing": 1,
+            "nonempty": 1,
+            "occurrences": 8,
+            "paragraphs": 1,
+            "readable": 27
+          },
+          "H": {
+            "missing": 19,
+            "nonempty": 26,
+            "occurrences": 121,
+            "paragraphs": 26,
+            "readable": 721
+          },
+          "S": {
+            "missing": 22,
+            "nonempty": 30,
+            "occurrences": 175,
+            "paragraphs": 30,
+            "readable": 966
+          }
+        },
+        "examined": 40560,
+        "ge": 7536,
+        "mean": "404186399525221793/27047348489056896000",
+        "per_face": {
+          "f113r": "147961268207/3250331884800",
+          "f113v": "-1540461199/99488188800",
+          "f115r": "-151261/61795125",
+          "f115v": "2790576538/86705901975"
+        },
+        "percentage_points": 1.4943660732169433,
+        "tie": 8
+      },
+      "B0": {
+        "counts": {
+          "?": {
+            "missing": 1,
+            "nonempty": 1,
+            "occurrences": 8,
+            "paragraphs": 1,
+            "readable": 27
+          },
+          "H": {
+            "missing": 19,
+            "nonempty": 26,
+            "occurrences": 121,
+            "paragraphs": 26,
+            "readable": 721
+          },
+          "S": {
+            "missing": 22,
+            "nonempty": 30,
+            "occurrences": 174,
+            "paragraphs": 30,
+            "readable": 966
+          }
+        },
+        "examined": 40560,
+        "ge": 8040,
+        "mean": "387813912546373793/27047348489056896000",
+        "per_face": {
+          "f113r": "147961268207/3250331884800",
+          "f113v": "-1540461199/99488188800",
+          "f115r": "-300886/61795125",
+          "f115v": "2790576538/86705901975"
+        },
+        "percentage_points": 1.4338333855656116,
+        "tie": 8
+      }
+    },
+    "ZL/split": {
+      "A": {
+        "counts": {
+          "?": {
+            "missing": 1,
+            "nonempty": 1,
+            "occurrences": 4,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 19,
+            "nonempty": 21,
+            "occurrences": 29,
+            "paragraphs": 26,
+            "readable": 772
+          },
+          "S": {
+            "missing": 22,
+            "nonempty": 21,
+            "occurrences": 39,
+            "paragraphs": 30,
+            "readable": 1058
+          }
+        },
+        "examined": 40560,
+        "ge": 15040,
+        "mean": "11922028871/4214618007600",
+        "per_face": {
+          "f113r": "1359383/82162080",
+          "f113v": "-388665/276142048",
+          "f115r": "-1147473923/54973278360",
+          "f115v": "457684/26842725"
+        },
+        "percentage_points": 0.2828732959784642,
+        "tie": 16
+      },
+      "A0": {
+        "counts": {
+          "?": {
+            "missing": 1,
+            "nonempty": 1,
+            "occurrences": 1,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 19,
+            "nonempty": 7,
+            "occurrences": 8,
+            "paragraphs": 26,
+            "readable": 772
+          },
+          "S": {
+            "missing": 22,
+            "nonempty": 8,
+            "occurrences": 9,
+            "paragraphs": 30,
+            "readable": 1058
+          }
+        },
+        "examined": 40560,
+        "ge": 6672,
+        "mean": "70626787423/18391060396800",
+        "per_face": {
+          "f113r": "173/20160",
+          "f113v": "-469947/276142048",
+          "f115r": "79453/16121196",
+          "f115v": "97/27300"
+        },
+        "percentage_points": 0.3840278151404956,
+        "tie": 192
+      },
+      "A1": {
+        "counts": {
+          "?": {
+            "missing": 1,
+            "nonempty": 1,
+            "occurrences": 1,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 19,
+            "nonempty": 5,
+            "occurrences": 6,
+            "paragraphs": 26,
+            "readable": 772
+          },
+          "S": {
+            "missing": 22,
+            "nonempty": 7,
+            "occurrences": 8,
+            "paragraphs": 30,
+            "readable": 1058
+          }
+        },
+        "examined": 40560,
+        "ge": 13832,
+        "mean": "159122279/99411137280",
+        "per_face": {
+          "f113r": "173/20160",
+          "f113v": "-469947/276142048",
+          "f115r": "-1039/2178540",
+          "f115v": "0"
+        },
+        "percentage_points": 0.16006484117752162,
+        "tie": 416
+      },
+      "B": {
+        "counts": {
+          "?": {
+            "missing": 1,
+            "nonempty": 1,
+            "occurrences": 9,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 19,
+            "nonempty": 26,
+            "occurrences": 121,
+            "paragraphs": 26,
+            "readable": 772
+          },
+          "S": {
+            "missing": 22,
+            "nonempty": 30,
+            "occurrences": 177,
+            "paragraphs": 30,
+            "readable": 1058
+          }
+        },
+        "examined": 40560,
+        "ge": 10240,
+        "mean": "2294131317971/217208102791680",
+        "per_face": {
+          "f113r": "300263/7303296",
+          "f113v": "-467730628/24205576395",
+          "f115r": "-54258287/6108142040",
+          "f115v": "252025/8589672"
+        },
+        "percentage_points": 1.0561904866740888,
+        "tie": 8
+      },
+      "B0": {
+        "counts": {
+          "?": {
+            "missing": 1,
+            "nonempty": 1,
+            "occurrences": 9,
+            "paragraphs": 1,
+            "readable": 30
+          },
+          "H": {
+            "missing": 19,
+            "nonempty": 26,
+            "occurrences": 120,
+            "paragraphs": 26,
+            "readable": 772
+          },
+          "S": {
+            "missing": 22,
+            "nonempty": 30,
+            "occurrences": 175,
+            "paragraphs": 30,
+            "readable": 1058
+          }
+        },
+        "examined": 40560,
+        "ge": 10168,
+        "mean": "39258977957/3949238232576",
+        "per_face": {
+          "f113r": "272599/7303296",
+          "f113v": "-3050257127/193644611160",
+          "f115r": "-12509807/1121903640",
+          "f115v": "252025/8589672"
+        },
+        "percentage_points": 0.9940898888592052,
+        "tie": 8
+      }
+    }
+  },
+  "upper_bound": {
+    "f103r": {
+      "A": {
+        "always_absent": [
+          10,
+          15,
+          18
+        ],
+        "counts": {
+          "5": 6,
+          "6": 7,
+          "7": 6
+        },
+        "order_best": 5,
+        "possible": 9,
+        "unordered_floor": 2
+      },
+      "A0": {
+        "always_absent": [
+          10,
+          15,
+          18
+        ],
+        "counts": {
+          "5": 6,
+          "6": 7,
+          "7": 6
+        },
+        "order_best": 5,
+        "possible": 9,
+        "unordered_floor": 2
+      }
+    },
+    "f104r": {
+      "A": {
+        "always_absent": [],
+        "counts": {
+          "0": 1
+        },
+        "order_best": 0,
+        "possible": 11,
+        "unordered_floor": 0
+      },
+      "A0": {
+        "always_absent": [],
+        "counts": {
+          "0": 1
+        },
+        "order_best": 0,
+        "possible": 9,
+        "unordered_floor": 0
+      }
+    }
+  }
+}

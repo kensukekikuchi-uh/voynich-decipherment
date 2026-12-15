@@ -1,0 +1,10 @@
+material	primary source or fixed relative location	expected digest / observation
+old manifest	../round49-roncero/SHA256SUMS	6d93d70249914929914d88aaefb44df300ff62b0fe0138175232627c82ac225b
+author HTML (external primary)	https://www.academia.edu/145399022/EN_Functional_Reconstruction_of_the_Voynich_Manuscript_lc_1_	d848c7f3567464b6c0c4e951c2e61660e178533eeb52b4404e1c5dc26e071c36
+body first plain notranslate div (5775 lines)	extract with lxml (same HTML)	87a5f95555b3cc5f30025d396e00339119b07989fc5584ad44a7319a4305b978
+f103r	https://collections.library.yale.edu/iiif/2/1006254/full/full/0/default.jpg	28a65644ebf9a16dc41c073e6535117d924765fae6af474dbd1e3fe2b167beda
+f103r audit image areas	same photograph: x226–476; y70–900,840–1730,1680–2505,2450–3270; previous last paragraph xyxy 186,2930,2390,3240	layout and fill, unblinded, not extra reader
+four f113/f115 strip sources	../round49-roncero/SOURCES.json; tiles.json	only original areas around specified centers; review rather than replacement ratings
+source catalogue	https://www.voynich.nu/q20/index.html	322002b8c8da66a5f1d2d4c05ab4e4bfca8233bb05751fbac5a7be88cea33201
+original pipeline	actual separate working copy, Python3.12.16 lxml6.1.1 Pillow13.0.0; verify -> sheets/tokens/colors/trial/named/extra -> sha256sum -c	25/25 manifest verified after byte replay, no original writes
+independent audit	independent.py plus supplied original inputs	independent from source scripts; 1084 paragraph records verified; moments from 4-face phase differences exactly reproduced
