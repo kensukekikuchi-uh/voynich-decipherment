@@ -1,0 +1,4494 @@
+{
+  "UD": {
+    "counts": {
+      "acuta": 1,
+      "acutare": 0,
+      "acutum": 2,
+      "acutus": 2,
+      "aer": 42,
+      "aera": 5,
+      "aere": 27,
+      "aerem": 14,
+      "aeri": 4,
+      "aeris": 46,
+      "aerus": 0,
+      "aes": 9,
+      "ara": 4,
+      "aram": 6,
+      "area": 15,
+      "areae": 4,
+      "aream": 6,
+      "ari": 0,
+      "aria": 0,
+      "ariae": 0,
+      "ariam": 0,
+      "arie": 0,
+      "aries": 4,
+      "arietis": 0,
+      "aris": 2,
+      "arius": 14,
+      "piger": 1,
+      "pigrella": 0,
+      "pigrello": 0,
+      "pigri": 2,
+      "pigro": 0
+    },
+    "files": {
+      "la_ittb-ud-test.conllu": {
+        "counts": {},
+        "integer_units": 29842
+      },
+      "la_ittb-ud-train.conllu": {
+        "counts": {
+          "aer": 37,
+          "aera": 1,
+          "aere": 19,
+          "aerem": 10,
+          "aeri": 4,
+          "aeris": 39,
+          "aes": 2,
+          "ara": 1,
+          "arius": 14
+        },
+        "integer_units": 390787
+      },
+      "la_llct-ud-test.conllu": {
+        "counts": {},
+        "integer_units": 24079
+      },
+      "la_llct-ud-train.conllu": {
+        "counts": {
+          "area": 11
+        },
+        "integer_units": 194143
+      },
+      "la_perseus-ud-test.conllu": {
+        "counts": {
+          "acuta": 1,
+          "acutum": 1,
+          "aere": 1,
+          "aes": 1,
+          "ara": 1,
+          "area": 1,
+          "aries": 1
+        },
+        "integer_units": 10964
+      },
+      "la_perseus-ud-train.conllu": {
+        "counts": {
+          "aere": 2,
+          "aes": 1,
+          "ara": 1,
+          "aram": 2,
+          "aris": 2
+        },
+        "integer_units": 18259
+      },
+      "la_proiel-ud-test.conllu": {
+        "counts": {
+          "aeris": 3,
+          "aes": 1
+        },
+        "integer_units": 14091
+      },
+      "la_proiel-ud-train.conllu": {
+        "counts": {
+          "acutum": 1,
+          "acutus": 2,
+          "aer": 4,
+          "aera": 3,
+          "aere": 5,
+          "aerem": 3,
+          "aeris": 3,
+          "aes": 4,
+          "aram": 4,
+          "area": 3,
+          "areae": 4,
+          "aream": 6,
+          "aries": 2,
+          "piger": 1,
+          "pigri": 2
+        },
+        "integer_units": 177558
+      },
+      "la_udante-ud-test.conllu": {
+        "counts": {
+          "aer": 1,
+          "ara": 1
+        },
+        "integer_units": 13476
+      },
+      "la_udante-ud-train.conllu": {
+        "counts": {
+          "aera": 1,
+          "aerem": 1,
+          "aeris": 1,
+          "aries": 1
+        },
+        "integer_units": 30463
+      }
+    },
+    "lemmas": {
+      "acuta acutus ADJ": 1,
+      "acutum acutus ADJ": 2,
+      "acutus acutus ADJ": 2,
+      "aer aer NOUN": 42,
+      "aera aer NOUN": 4,
+      "aera aes NOUN": 1,
+      "aere aer NOUN": 20,
+      "aere aes NOUN": 7,
+      "aerem aer NOUN": 14,
+      "aeri aer NOUN": 3,
+      "aeri aes NOUN": 1,
+      "aeris aer NOUN": 44,
+      "aeris aes NOUN": 2,
+      "aes aes NOUN": 9,
+      "ara ara NOUN": 3,
+      "ara ara X": 1,
+      "aram Aram PROPN": 3,
+      "aram ara NOUN": 3,
+      "area area NOUN": 14,
+      "area area PROPN": 1,
+      "areae area NOUN": 4,
+      "aream area NOUN": 6,
+      "aries aries NOUN": 4,
+      "aris ara NOUN": 2,
+      "arius arius NOUN": 4,
+      "arius arius PROPN": 10,
+      "piger piger ADJ": 1,
+      "pigri piger ADJ": 2
+    },
+    "phrases": {
+      "acutare aer": [],
+      "aer area": [],
+      "aer aria": [],
+      "aer de fumo": [
+        [
+          "la_proiel-ud-train.conllu",
+          139414,
+          "33739",
+          "8"
+        ]
+      ],
+      "aera loquentes": [
+        [
+          "la_proiel-ud-train.conllu",
+          116393,
+          "28418",
+          "5"
+        ]
+      ],
+      "aerem verberans": [
+        [
+          "la_proiel-ud-train.conllu",
+          113727,
+          "28220",
+          "6"
+        ]
+      ],
+      "area aer": [],
+      "aria aer": [],
+      "aria pigrello": [],
+      "ecce aries": []
+    },
+    "samples": {
+      "acuta": [
+        [
+          "la_perseus-ud-test.conllu",
+          2501,
+          "phi0959.phi006.perseus-lat1.tb.xml@159",
+          "9",
+          "acuta",
+          "acutus",
+          "Case=Abl|Gender=Fem|Number=Sing"
+        ]
+      ],
+      "acutum": [
+        [
+          "la_perseus-ud-test.conllu",
+          5612,
+          "phi0972.phi001.perseus-lat1.xml@185",
+          "22",
+          "acutum",
+          "acutus",
+          "Case=Acc|Gender=Neut|Number=Sing"
+        ],
+        [
+          "la_proiel-ud-train.conllu",
+          249388,
+          "86500",
+          "12",
+          "acutum",
+          "acutus",
+          "Case=Nom|Degree=Pos|Gender=Neut|Number=Sing"
+        ]
+      ],
+      "acutus": [
+        [
+          "la_proiel-ud-train.conllu",
+          145054,
+          "34102",
+          "7",
+          "acutus",
+          "acutus",
+          "Case=Nom|Degree=Pos|Gender=Masc|Number=Sing"
+        ],
+        [
+          "la_proiel-ud-train.conllu",
+          189439,
+          "77605",
+          "3",
+          "acutus",
+          "acutus",
+          "Case=Nom|Degree=Pos|Gender=Masc|Number=Sing"
+        ]
+      ],
+      "aer": [
+        [
+          "la_ittb-ud-train.conllu",
+          35299,
+          "train-s1796",
+          "7",
+          "aer",
+          "aer",
+          "Case=Nom|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ],
+        [
+          "la_ittb-ud-train.conllu",
+          79210,
+          "train-s4019",
+          "1",
+          "aer",
+          "aer",
+          "Case=Nom|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ],
+        [
+          "la_ittb-ud-train.conllu",
+          94215,
+          "train-s4778",
+          "11",
+          "aer",
+          "aer",
+          "Case=Nom|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ]
+      ],
+      "aera": [
+        [
+          "la_ittb-ud-train.conllu",
+          474719,
+          "train-s22432",
+          "18",
+          "aera",
+          "aer",
+          "Case=Acc|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ],
+        [
+          "la_proiel-ud-train.conllu",
+          57951,
+          "18017",
+          "8",
+          "aera",
+          "aes",
+          "Case=Acc|Gender=Neut|Number=Plur"
+        ],
+        [
+          "la_proiel-ud-train.conllu",
+          116392,
+          "28418",
+          "4",
+          "aera",
+          "aer",
+          "Case=Acc|Gender=Masc|Number=Sing"
+        ]
+      ],
+      "aere": [
+        [
+          "la_ittb-ud-train.conllu",
+          12677,
+          "train-s677",
+          "31",
+          "aere",
+          "aer",
+          "Case=Abl|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ],
+        [
+          "la_ittb-ud-train.conllu",
+          37087,
+          "train-s1882",
+          "10",
+          "aere",
+          "aes",
+          "Case=Abl|Gender=Neut|InflClass=IndEurX|Number=Sing"
+        ],
+        [
+          "la_ittb-ud-train.conllu",
+          45282,
+          "train-s2305",
+          "18",
+          "aere",
+          "aer",
+          "Case=Abl|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ]
+      ],
+      "aerem": [
+        [
+          "la_ittb-ud-train.conllu",
+          3186,
+          "train-s174",
+          "10",
+          "aerem",
+          "aer",
+          "Case=Acc|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ],
+        [
+          "la_ittb-ud-train.conllu",
+          11129,
+          "train-s596",
+          "46",
+          "aerem",
+          "aer",
+          "Case=Acc|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ],
+        [
+          "la_ittb-ud-train.conllu",
+          44744,
+          "train-s2271",
+          "11",
+          "aerem",
+          "aer",
+          "Case=Acc|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ]
+      ],
+      "aeri": [
+        [
+          "la_ittb-ud-train.conllu",
+          47811,
+          "train-s2439",
+          "30",
+          "aeri",
+          "aer",
+          "Case=Dat|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ],
+        [
+          "la_ittb-ud-train.conllu",
+          48341,
+          "train-s2465",
+          "27",
+          "aeri",
+          "aes",
+          "Case=Dat|Gender=Neut|InflClass=IndEurX|Number=Sing"
+        ],
+        [
+          "la_ittb-ud-train.conllu",
+          101443,
+          "train-s5120",
+          "8",
+          "aeri",
+          "aer",
+          "Case=Dat|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ]
+      ],
+      "aeris": [
+        [
+          "la_ittb-ud-train.conllu",
+          46754,
+          "train-s2379",
+          "9",
+          "aeris",
+          "aer",
+          "Case=Gen|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ],
+        [
+          "la_ittb-ud-train.conllu",
+          77570,
+          "train-s3945",
+          "33",
+          "aeris",
+          "aer",
+          "Case=Gen|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ],
+        [
+          "la_ittb-ud-train.conllu",
+          79590,
+          "train-s4036",
+          "3",
+          "aeris",
+          "aer",
+          "Case=Gen|Gender=Masc|InflClass=IndEurX|Number=Sing"
+        ]
+      ],
+      "aes": [
+        [
+          "la_ittb-ud-train.conllu",
+          48348,
+          "train-s2466",
+          "2",
+          "aes",
+          "aes",
+          "Case=Acc|Gender=Neut|InflClass=IndEurX|Number=Sing"
+        ],
+        [
+          "la_ittb-ud-train.conllu",
+          48423,
+          "train-s2470",
+          "19",
+          "aes",
+          "aes",
+          "Case=Nom|Gender=Neut|InflClass=IndEurX|Number=Sing"
+        ],
+        [
+          "la_perseus-ud-test.conllu",
+          7935,
+          "phi0972.phi001.perseus-lat1.xml@575",
+          "6",
+          "aes",
+          "aes",
+          "Case=Acc|Gender=Neut|Number=Sing"
+        ]
+      ],
+      "ara": [
+        [
+          "la_ittb-ud-train.conllu",
+          460422,
+          "train-s21697",
+          "10",
+          "ara",
+          "ara",
+          "Case=Abl|Gender=Fem|InflClass=IndEurA|Number=Sing"
+        ],
+        [
+          "la_perseus-ud-test.conllu",
+          13695,
+          "phi0975.phi001.perseus-lat1.tb.xml@196",
+          "3",
+          "ara",
+          "ara",
+          "Case=Abl|Gender=Fem|Number=Sing"
+        ],
+        [
+          "la_perseus-ud-train.conllu",
+          3975,
+          "phi1348.abo012.perseus-lat1.tb.xml@2",
+          "13",
+          "ara",
+          "ara",
+          "Case=Nom|Gender=Fem|Number=Sing"
+        ]
+      ],
+      "aram": [
+        [
+          "la_perseus-ud-train.conllu",
+          3507,
+          "phi1221.phi007.perseus-lat1.tb.xml@39",
+          "1",
+          "Aram",
+          "ara",
+          "Case=Acc|Gender=Fem|Number=Sing"
+        ],
+        [
+          "la_perseus-ud-train.conllu",
+          4635,
+          "phi1348.abo012.perseus-lat1.tb.xml@72",
+          "10",
+          "aram",
+          "ara",
+          "Case=Acc|Gender=Fem|Number=Sing"
+        ],
+        [
+          "la_proiel-ud-train.conllu",
+          72,
+          "12673",
+          "4",
+          "Aram",
+          "Aram",
+          "_"
+        ]
+      ],
+      "area": [
+        [
+          "la_llct-ud-train.conllu",
+          64356,
+          "train-s2107",
+          "7",
+          "area",
+          "area",
+          "Case=Acc|Gender=Fem|Number=Sing"
+        ],
+        [
+          "la_llct-ud-train.conllu",
+          69909,
+          "train-s2283",
+          "57",
+          "Area",
+          "area",
+          "Case=Acc|Gender=Fem|Number=Sing"
+        ],
+        [
+          "la_llct-ud-train.conllu",
+          76933,
+          "train-s2545",
+          "52",
+          "area",
+          "area",
+          "Case=Acc|Gender=Fem|Number=Sing"
+        ]
+      ],
+      "areae": [
+        [
+          "la_proiel-ud-train.conllu",
+          153193,
+          "160102",
+          "1",
+          "Areae",
+          "area",
+          "Case=Nom|Gender=Fem|Number=Plur"
+        ],
+        [
+          "la_proiel-ud-train.conllu",
+          158693,
+          "160495",
+          "12",
+          "areae",
+          "area",
+          "Case=Nom|Gender=Fem|Number=Plur"
+        ],
+        [
+          "la_proiel-ud-train.conllu",
+          186537,
+          "77415",
+          "41",
+          "areae",
+          "area",
+          "Case=Gen|Gender=Fem|Number=Sing"
+        ]
+      ],
+      "aream": [
+        [
+          "la_proiel-ud-train.conllu",
+          1581,
+          "12786",
+          "3",
+          "aream",
+          "area",
+          "Case=Acc|Gender=Fem|Number=Sing"
+        ],
+        [
+          "la_proiel-ud-train.conllu",
+          41776,
+          "48076",
+          "8",
+          "aream",
+          "area",
+          "Case=Acc|Gender=Fem|Number=Sing"
+        ],
+        [
+          "la_proiel-ud-train.conllu",
+          153254,
+          "160105",
+          "16",
+          "aream",
+          "area",
+          "Case=Acc|Gender=Fem|Number=Sing"
+        ]
+      ],
+      "aries": [
+        [
+          "la_perseus-ud-test.conllu",
+          5586,
+          "phi0972.phi001.perseus-lat1.xml@184",
+          "19",
+          "aries",
+          "aries",
+          "Case=Nom|Gender=Fem|Number=Sing"
+        ],
+        [
+          "la_proiel-ud-train.conllu",
+          225062,
+          "53135",
+          "18",
+          "aries",
+          "aries",
+          "Case=Nom|Gender=Masc|Number=Sing"
+        ],
+        [
+          "la_proiel-ud-train.conllu",
+          242749,
+          "86173",
+          "20",
+          "aries",
+          "aries",
+          "Case=Nom|Gender=Masc|Number=Sing"
+        ]
+      ],
+      "aris": [
+        [
+          "la_perseus-ud-train.conllu",
+          20638,
+          "phi0631.phi001.perseus-lat1.tb.xml@529",
+          "14",
+          "aris",
+          "ara",
+          "Case=Dat|Gender=Fem|Number=Plur"
+        ],
+        [
+          "la_perseus-ud-train.conllu",
+          22026,
+          "phi0631.phi001.perseus-lat1.tb.xml@674",
+          "26",
+          "aris",
+          "ara",
+          "Case=Abl|Gender=Fem|Number=Plur"
+        ]
+      ],
+      "arius": [
+        [
+          "la_ittb-ud-train.conllu",
+          338485,
+          "train-s16044",
+          "23",
+          "arius",
+          "arius",
+          "Case=Nom|Gender=Masc|InflClass=IndEurO|NameType=Giv|Number=Sing"
+        ],
+        [
+          "la_ittb-ud-train.conllu",
+          371515,
+          "train-s17423",
+          "1",
+          "arius",
+          "arius",
+          "Case=Nom|Gender=Masc|InflClass=IndEurO|Number=Sing"
+        ],
+        [
+          "la_ittb-ud-train.conllu",
+          371536,
+          "train-s17424",
+          "3",
+          "arius",
+          "arius",
+          "Case=Nom|Gender=Masc|InflClass=IndEurO|NameType=Giv|Number=Sing"
+        ]
+      ],
+      "piger": [
+        [
+          "la_proiel-ud-train.conllu",
+          19929,
+          "14323",
+          "4",
+          "piger",
+          "piger",
+          "Case=Voc|Degree=Pos|Gender=Masc|Number=Sing"
+        ]
+      ],
+      "pigri": [
+        [
+          "la_proiel-ud-train.conllu",
+          106326,
+          "27086",
+          "3",
+          "pigri",
+          "piger",
+          "Case=Nom|Degree=Pos|Gender=Masc|Number=Plur"
+        ],
+        [
+          "la_proiel-ud-train.conllu",
+          136062,
+          "30998",
+          "7",
+          "pigri",
+          "piger",
+          "Case=Nom|Degree=Pos|Gender=Masc|Number=Plur"
+        ]
+      ]
+    },
+    "total": 903662
+  },
+  "WW2016": {
+    "direct": {
+      "acuta": [
+        [
+          695,
+          546,
+          "ADJ",
+          "NOM S F POS",
+          "POS"
+        ],
+        [
+          695,
+          550,
+          "ADJ",
+          "ABL S F POS",
+          "POS"
+        ],
+        [
+          695,
+          551,
+          "ADJ",
+          "VOC S F POS",
+          "POS"
+        ],
+        [
+          695,
+          565,
+          "ADJ",
+          "NOM P N POS",
+          "POS"
+        ],
+        [
+          695,
+          567,
+          "ADJ",
+          "ACC P N POS",
+          "POS"
+        ],
+        [
+          695,
+          568,
+          "ADJ",
+          "VOC P N POS",
+          "POS"
+        ],
+        [
+          696,
+          546,
+          "ADJ",
+          "NOM S F POS",
+          "X"
+        ],
+        [
+          696,
+          550,
+          "ADJ",
+          "ABL S F POS",
+          "X"
+        ],
+        [
+          696,
+          551,
+          "ADJ",
+          "VOC S F POS",
+          "X"
+        ],
+        [
+          696,
+          565,
+          "ADJ",
+          "NOM P N POS",
+          "X"
+        ],
+        [
+          696,
+          567,
+          "ADJ",
+          "ACC P N POS",
+          "X"
+        ],
+        [
+          696,
+          568,
+          "ADJ",
+          "VOC P N POS",
+          "X"
+        ]
+      ],
+      "acutare": [
+        [
+          699,
+          537,
+          "ADJ",
+          "VOC S M POS",
+          "POS"
+        ]
+      ],
+      "acutum": [
+        [
+          695,
+          535,
+          "ADJ",
+          "ACC S M POS",
+          "POS"
+        ],
+        [
+          695,
+          558,
+          "ADJ",
+          "NOM S N POS",
+          "POS"
+        ],
+        [
+          695,
+          561,
+          "ADJ",
+          "ACC S N POS",
+          "POS"
+        ],
+        [
+          695,
+          563,
+          "ADJ",
+          "VOC S N POS",
+          "POS"
+        ],
+        [
+          696,
+          535,
+          "ADJ",
+          "ACC S M POS",
+          "X"
+        ],
+        [
+          696,
+          558,
+          "ADJ",
+          "NOM S N POS",
+          "X"
+        ],
+        [
+          696,
+          561,
+          "ADJ",
+          "ACC S N POS",
+          "X"
+        ],
+        [
+          696,
+          563,
+          "ADJ",
+          "VOC S N POS",
+          "X"
+        ]
+      ],
+      "acutus": [
+        [
+          695,
+          532,
+          "ADJ",
+          "NOM S M POS",
+          "POS"
+        ],
+        [
+          696,
+          532,
+          "ADJ",
+          "NOM S M POS",
+          "X"
+        ]
+      ],
+      "aer": [
+        [
+          2010,
+          280,
+          "N",
+          "NOM S X",
+          "C"
+        ],
+        [
+          2010,
+          281,
+          "N",
+          "VOC S X",
+          "C"
+        ]
+      ],
+      "aera": [
+        [
+          2008,
+          64,
+          "N",
+          "NOM S C",
+          "F"
+        ],
+        [
+          2008,
+          66,
+          "N",
+          "VOC S C",
+          "F"
+        ],
+        [
+          2008,
+          72,
+          "N",
+          "ABL S C",
+          "F"
+        ],
+        [
+          2009,
+          64,
+          "N",
+          "NOM S C",
+          "F"
+        ],
+        [
+          2009,
+          66,
+          "N",
+          "VOC S C",
+          "F"
+        ],
+        [
+          2009,
+          72,
+          "N",
+          "ABL S C",
+          "F"
+        ],
+        [
+          2010,
+          359,
+          "N",
+          "ACC S C",
+          "C"
+        ],
+        [
+          2062,
+          311,
+          "N",
+          "NOM P N",
+          "N"
+        ],
+        [
+          2062,
+          312,
+          "N",
+          "VOC P N",
+          "N"
+        ],
+        [
+          2062,
+          315,
+          "N",
+          "ACC P N",
+          "N"
+        ]
+      ],
+      "aere": [
+        [
+          2010,
+          285,
+          "N",
+          "LOC S X",
+          "C"
+        ],
+        [
+          2010,
+          287,
+          "N",
+          "DAT S X",
+          "C"
+        ],
+        [
+          2010,
+          288,
+          "N",
+          "ABL S C",
+          "C"
+        ],
+        [
+          2062,
+          285,
+          "N",
+          "LOC S X",
+          "N"
+        ],
+        [
+          2062,
+          287,
+          "N",
+          "DAT S X",
+          "N"
+        ],
+        [
+          2062,
+          308,
+          "N",
+          "ABL S N",
+          "N"
+        ]
+      ],
+      "aerem": [
+        [
+          2010,
+          360,
+          "N",
+          "ACC S C",
+          "C"
+        ]
+      ],
+      "aeri": [
+        [
+          2010,
+          284,
+          "N",
+          "LOC S X",
+          "C"
+        ],
+        [
+          2010,
+          286,
+          "N",
+          "DAT S X",
+          "C"
+        ],
+        [
+          2062,
+          284,
+          "N",
+          "LOC S X",
+          "N"
+        ],
+        [
+          2062,
+          286,
+          "N",
+          "DAT S X",
+          "N"
+        ]
+      ],
+      "aeris": [
+        [
+          2008,
+          80,
+          "N",
+          "LOC P C",
+          "F"
+        ],
+        [
+          2008,
+          81,
+          "N",
+          "DAT P C",
+          "F"
+        ],
+        [
+          2008,
+          83,
+          "N",
+          "ABL P C",
+          "F"
+        ],
+        [
+          2009,
+          80,
+          "N",
+          "LOC P C",
+          "F"
+        ],
+        [
+          2009,
+          81,
+          "N",
+          "DAT P C",
+          "F"
+        ],
+        [
+          2009,
+          83,
+          "N",
+          "ABL P C",
+          "F"
+        ],
+        [
+          2010,
+          282,
+          "N",
+          "GEN S X",
+          "C"
+        ],
+        [
+          2010,
+          292,
+          "N",
+          "NOM P C",
+          "C"
+        ],
+        [
+          2010,
+          358,
+          "N",
+          "GEN S C",
+          "C"
+        ],
+        [
+          2062,
+          282,
+          "N",
+          "GEN S X",
+          "N"
+        ]
+      ],
+      "aerus": [],
+      "aes": [
+        [
+          2062,
+          280,
+          "N",
+          "NOM S X",
+          "N"
+        ],
+        [
+          2062,
+          281,
+          "N",
+          "VOC S X",
+          "N"
+        ],
+        [
+          2062,
+          309,
+          "N",
+          "ACC S N",
+          "N"
+        ]
+      ],
+      "ara": [
+        [
+          4393,
+          64,
+          "N",
+          "NOM S C",
+          "F"
+        ],
+        [
+          4393,
+          66,
+          "N",
+          "VOC S C",
+          "F"
+        ],
+        [
+          4393,
+          72,
+          "N",
+          "ABL S C",
+          "F"
+        ],
+        [
+          4394,
+          173,
+          "N",
+          "NOM P N",
+          "N"
+        ],
+        [
+          4394,
+          174,
+          "N",
+          "VOC P N",
+          "N"
+        ],
+        [
+          4394,
+          175,
+          "N",
+          "ACC P N",
+          "N"
+        ],
+        [
+          4396,
+          173,
+          "N",
+          "NOM P N",
+          "N"
+        ],
+        [
+          4396,
+          174,
+          "N",
+          "VOC P N",
+          "N"
+        ],
+        [
+          4396,
+          175,
+          "N",
+          "ACC P N",
+          "N"
+        ],
+        [
+          4397,
+          1062,
+          "V",
+          "PRES ACTIVE IMP 2 S",
+          "TRANS"
+        ]
+      ],
+      "aram": [
+        [
+          4393,
+          74,
+          "N",
+          "ACC S C",
+          "F"
+        ]
+      ],
+      "area": [
+        [
+          4635,
+          64,
+          "N",
+          "NOM S C",
+          "F"
+        ],
+        [
+          4635,
+          66,
+          "N",
+          "VOC S C",
+          "F"
+        ],
+        [
+          4635,
+          72,
+          "N",
+          "ABL S C",
+          "F"
+        ],
+        [
+          4636,
+          64,
+          "N",
+          "NOM S C",
+          "F"
+        ],
+        [
+          4636,
+          66,
+          "N",
+          "VOC S C",
+          "F"
+        ],
+        [
+          4636,
+          72,
+          "N",
+          "ABL S C",
+          "F"
+        ]
+      ],
+      "areae": [
+        [
+          4635,
+          67,
+          "N",
+          "GEN S C",
+          "F"
+        ],
+        [
+          4635,
+          69,
+          "N",
+          "LOC S C",
+          "F"
+        ],
+        [
+          4635,
+          70,
+          "N",
+          "DAT S C",
+          "F"
+        ],
+        [
+          4635,
+          76,
+          "N",
+          "NOM P C",
+          "F"
+        ],
+        [
+          4635,
+          77,
+          "N",
+          "VOC P C",
+          "F"
+        ],
+        [
+          4636,
+          67,
+          "N",
+          "GEN S C",
+          "F"
+        ],
+        [
+          4636,
+          69,
+          "N",
+          "LOC S C",
+          "F"
+        ],
+        [
+          4636,
+          70,
+          "N",
+          "DAT S C",
+          "F"
+        ],
+        [
+          4636,
+          76,
+          "N",
+          "NOM P C",
+          "F"
+        ],
+        [
+          4636,
+          77,
+          "N",
+          "VOC P C",
+          "F"
+        ]
+      ],
+      "aream": [
+        [
+          4398,
+          1163,
+          "V",
+          "PRES ACTIVE SUB 1 S",
+          "INTRANS"
+        ],
+        [
+          4635,
+          74,
+          "N",
+          "ACC S C",
+          "F"
+        ],
+        [
+          4636,
+          74,
+          "N",
+          "ACC S C",
+          "F"
+        ]
+      ],
+      "ari": [
+        [
+          4394,
+          143,
+          "N",
+          "LOC S X",
+          "N"
+        ],
+        [
+          4394,
+          170,
+          "N",
+          "GEN S N",
+          "N"
+        ],
+        [
+          4395,
+          143,
+          "N",
+          "LOC S X",
+          "F"
+        ],
+        [
+          4395,
+          150,
+          "N",
+          "NOM P C",
+          "F"
+        ],
+        [
+          4395,
+          152,
+          "N",
+          "VOC P C",
+          "F"
+        ],
+        [
+          4395,
+          223,
+          "N",
+          "GEN S X",
+          "F"
+        ],
+        [
+          4396,
+          143,
+          "N",
+          "LOC S X",
+          "N"
+        ],
+        [
+          4396,
+          253,
+          "N",
+          "GEN S N",
+          "N"
+        ]
+      ],
+      "aria": [
+        [
+          4722,
+          64,
+          "N",
+          "NOM S C",
+          "F"
+        ],
+        [
+          4722,
+          66,
+          "N",
+          "VOC S C",
+          "F"
+        ],
+        [
+          4722,
+          72,
+          "N",
+          "ABL S C",
+          "F"
+        ]
+      ],
+      "ariae": [
+        [
+          4722,
+          67,
+          "N",
+          "GEN S C",
+          "F"
+        ],
+        [
+          4722,
+          69,
+          "N",
+          "LOC S C",
+          "F"
+        ],
+        [
+          4722,
+          70,
+          "N",
+          "DAT S C",
+          "F"
+        ],
+        [
+          4722,
+          76,
+          "N",
+          "NOM P C",
+          "F"
+        ],
+        [
+          4722,
+          77,
+          "N",
+          "VOC P C",
+          "F"
+        ]
+      ],
+      "ariam": [
+        [
+          4722,
+          74,
+          "N",
+          "ACC S C",
+          "F"
+        ]
+      ],
+      "arie": [],
+      "aries": [
+        [
+          4735,
+          280,
+          "N",
+          "NOM S X",
+          "M"
+        ],
+        [
+          4735,
+          281,
+          "N",
+          "VOC S X",
+          "M"
+        ]
+      ],
+      "arietis": [
+        [
+          4735,
+          282,
+          "N",
+          "GEN S X",
+          "M"
+        ],
+        [
+          4735,
+          292,
+          "N",
+          "NOM P C",
+          "M"
+        ],
+        [
+          4735,
+          300,
+          "N",
+          "ACC P C",
+          "M"
+        ]
+      ],
+      "aris": [
+        [
+          4393,
+          80,
+          "N",
+          "LOC P C",
+          "F"
+        ],
+        [
+          4393,
+          81,
+          "N",
+          "DAT P C",
+          "F"
+        ],
+        [
+          4393,
+          83,
+          "N",
+          "ABL P C",
+          "F"
+        ],
+        [
+          4394,
+          155,
+          "N",
+          "LOC P X",
+          "N"
+        ],
+        [
+          4394,
+          156,
+          "N",
+          "DAT P X",
+          "N"
+        ],
+        [
+          4394,
+          157,
+          "N",
+          "ABL P X",
+          "N"
+        ],
+        [
+          4395,
+          155,
+          "N",
+          "LOC P X",
+          "F"
+        ],
+        [
+          4395,
+          156,
+          "N",
+          "DAT P X",
+          "F"
+        ],
+        [
+          4395,
+          157,
+          "N",
+          "ABL P X",
+          "F"
+        ],
+        [
+          4396,
+          155,
+          "N",
+          "LOC P X",
+          "N"
+        ],
+        [
+          4396,
+          156,
+          "N",
+          "DAT P X",
+          "N"
+        ],
+        [
+          4396,
+          157,
+          "N",
+          "ABL P X",
+          "N"
+        ],
+        [
+          4749,
+          280,
+          "N",
+          "NOM S X",
+          "F"
+        ],
+        [
+          4749,
+          281,
+          "N",
+          "VOC S X",
+          "F"
+        ]
+      ],
+      "arius": [],
+      "piger": [
+        [
+          30517,
+          660,
+          "ADJ",
+          "NOM S M POS",
+          "POS"
+        ],
+        [
+          30517,
+          663,
+          "ADJ",
+          "VOC S M POS",
+          "POS"
+        ]
+      ],
+      "pigrella": [],
+      "pigrello": [],
+      "pigri": [
+        [
+          30517,
+          539,
+          "ADJ",
+          "NOM P M POS",
+          "POS"
+        ],
+        [
+          30517,
+          544,
+          "ADJ",
+          "VOC P M POS",
+          "POS"
+        ],
+        [
+          30517,
+          661,
+          "ADJ",
+          "GEN S M POS",
+          "POS"
+        ],
+        [
+          30517,
+          669,
+          "ADJ",
+          "GEN S N POS",
+          "POS"
+        ]
+      ],
+      "pigro": [
+        [
+          30517,
+          536,
+          "ADJ",
+          "ABL S M POS",
+          "POS"
+        ],
+        [
+          30517,
+          562,
+          "ADJ",
+          "ABL S N POS",
+          "POS"
+        ],
+        [
+          30517,
+          662,
+          "ADJ",
+          "DAT S M POS",
+          "POS"
+        ],
+        [
+          30517,
+          670,
+          "ADJ",
+          "DAT S N POS",
+          "POS"
+        ],
+        [
+          30526,
+          917,
+          "V",
+          "PRES ACTIVE IND 1 S",
+          "INTRANS"
+        ],
+        [
+          30527,
+          917,
+          "V",
+          "PRES ACTIVE IND 1 S",
+          "DEP"
+        ]
+      ]
+    },
+    "matches": {
+      "@peedain": {
+        "petroleo": [
+          30362
+        ]
+      },
+      "aiir": {
+        "aeer": [
+          1867
+        ],
+        "aeera": [
+          1867
+        ],
+        "aeere": [
+          1867
+        ],
+        "aeeri": [
+          1867
+        ],
+        "aer": [
+          2010
+        ],
+        "aera": [
+          2008,
+          2009,
+          2010,
+          2062
+        ],
+        "aerae": [
+          2008,
+          2009
+        ],
+        "aerai": [
+          2008,
+          2009
+        ],
+        "aere": [
+          2010,
+          2062
+        ],
+        "aerea": [
+          2021,
+          2022
+        ],
+        "aereae": [
+          2021,
+          2022
+        ],
+        "aeree": [
+          2020,
+          2021,
+          2022
+        ],
+        "aerei": [
+          2020,
+          2021,
+          2022
+        ],
+        "aereo": [
+          2020,
+          2021,
+          2022
+        ],
+        "aeri": [
+          2010,
+          2062
+        ],
+        "aeria": [
+          2023
+        ],
+        "aeriae": [
+          2023
+        ],
+        "aerie": [
+          2023
+        ],
+        "aerii": [
+          2023
+        ],
+        "aerio": [
+          2023
+        ],
+        "aero": [
+          2034
+        ],
+        "ear": [
+          18639
+        ],
+        "eare": [
+          18638
+        ],
+        "eari": [
+          18638
+        ],
+        "eer": [
+          18638
+        ],
+        "eere": [
+          18638
+        ],
+        "eiera": [
+          18874
+        ],
+        "eiero": [
+          18874
+        ],
+        "eor": [
+          18638,
+          18639
+        ],
+        "era": [
+          19328
+        ],
+        "erae": [
+          19328
+        ],
+        "erai": [
+          19328
+        ],
+        "ere": [
+          19329,
+          19353
+        ],
+        "eri": [
+          19329,
+          19353
+        ],
+        "ero": [
+          19329,
+          19356
+        ],
+        "erra": [
+          19361
+        ],
+        "erraa": [
+          19362
+        ],
+        "errai": [
+          19362
+        ],
+        "errao": [
+          19362
+        ],
+        "erro": [
+          19361,
+          19366
+        ],
+        "haere": [
+          21886
+        ],
+        "haereo": [
+          21886
+        ],
+        "hera": [
+          22075
+        ],
+        "herae": [
+          22075
+        ],
+        "herai": [
+          22075
+        ],
+        "here": [
+          22076,
+          22077
+        ],
+        "hereo": [
+          22077
+        ],
+        "heri": [
+          22076
+        ],
+        "hero": [
+          22076
+        ],
+        "heroa": [
+          22116,
+          22127
+        ],
+        "heroae": [
+          22116
+        ],
+        "heroe": [
+          22116,
+          22126,
+          22127
+        ],
+        "heroi": [
+          22116,
+          22126,
+          22127
+        ],
+        "heroo": [
+          22116
+        ],
+        "hier": [
+          22155
+        ],
+        "hiera": [
+          22177,
+          22178,
+          22179,
+          22180,
+          22181
+        ],
+        "hierae": [
+          22177,
+          22178,
+          22179,
+          22180,
+          22181
+        ],
+        "hierai": [
+          22177
+        ],
+        "hiere": [
+          22155,
+          22178,
+          22180
+        ],
+        "hieri": [
+          22178,
+          22179,
+          22180,
+          22181
+        ],
+        "hiero": [
+          22178,
+          22180,
+          22181
+        ],
+        "iere": [
+          18639
+        ]
+      },
+      "ar": {
+        "ara": [
+          4393,
+          4394,
+          4396,
+          4397
+        ],
+        "arae": [
+          4393
+        ],
+        "arai": [
+          4393
+        ],
+        "are": [
+          4395,
+          4398
+        ],
+        "area": [
+          4635,
+          4636
+        ],
+        "areae": [
+          4635,
+          4636
+        ],
+        "areai": [
+          4635,
+          4636
+        ],
+        "areo": [
+          4398
+        ],
+        "ari": [
+          4394,
+          4395,
+          4396
+        ],
+        "aria": [
+          4722
+        ],
+        "ariae": [
+          4722
+        ],
+        "ariai": [
+          4722
+        ],
+        "aro": [
+          4394,
+          4395,
+          4396,
+          4397
+        ],
+        "aroe": [
+          4395
+        ],
+        "arra": [
+          4842
+        ],
+        "arrae": [
+          4842
+        ],
+        "arrai": [
+          4842
+        ],
+        "arrha": [
+          4857
+        ],
+        "arrhae": [
+          4857
+        ],
+        "arrhai": [
+          4857
+        ],
+        "ear": [
+          18639
+        ],
+        "eare": [
+          18638
+        ],
+        "eari": [
+          18638
+        ],
+        "hara": [
+          21931,
+          21932
+        ],
+        "harae": [
+          21931
+        ],
+        "harai": [
+          21931
+        ],
+        "hari": [
+          21932
+        ],
+        "haro": [
+          21932
+        ],
+        "hiare": [
+          22155
+        ],
+        "hiari": [
+          22155
+        ],
+        "iar": [
+          18639
+        ],
+        "iare": [
+          18639
+        ]
+      },
+      "opchdain": {},
+      "qokar": {
+        "acutara": [
+          699
+        ],
+        "acutarae": [
+          699
+        ],
+        "acutare": [
+          699
+        ],
+        "acutari": [
+          699
+        ],
+        "acutaro": [
+          699
+        ],
+        "coaddar": [
+          10587
+        ],
+        "coaddare": [
+          10587
+        ],
+        "coaudiar": [
+          10645
+        ],
+        "coaudiare": [
+          10645
+        ],
+        "cohabitare": [
+          10880
+        ],
+        "cohabitari": [
+          10880
+        ],
+        "cotaria": [
+          14590
+        ],
+        "cotariae": [
+          14590
+        ],
+        "cotariai": [
+          14590
+        ],
+        "coutar": [
+          14626
+        ],
+        "coutare": [
+          14626
+        ],
+        "cudar": [
+          15068
+        ],
+        "cudare": [
+          15068
+        ],
+        "cydara": [
+          15454
+        ],
+        "cydari": [
+          15454
+        ],
+        "cydaro": [
+          15454
+        ],
+        "equitare": [
+          19322
+        ],
+        "equitari": [
+          19322
+        ],
+        "quatiar": [
+          32731
+        ],
+        "quatiare": [
+          32731
+        ]
+      }
+    },
+    "regular_heads": {
+      "ADJ": 9158,
+      "N": 19622,
+      "V": 7791
+    }
+  },
+  "WWlater": {
+    "direct": {
+      "acuta": [
+        [
+          695,
+          567,
+          "ADJ",
+          "NOM S F POS",
+          "POS"
+        ],
+        [
+          695,
+          571,
+          "ADJ",
+          "ABL S F POS",
+          "POS"
+        ],
+        [
+          695,
+          572,
+          "ADJ",
+          "VOC S F POS",
+          "POS"
+        ],
+        [
+          695,
+          586,
+          "ADJ",
+          "NOM P N POS",
+          "POS"
+        ],
+        [
+          695,
+          588,
+          "ADJ",
+          "ACC P N POS",
+          "POS"
+        ],
+        [
+          695,
+          589,
+          "ADJ",
+          "VOC P N POS",
+          "POS"
+        ],
+        [
+          696,
+          567,
+          "ADJ",
+          "NOM S F POS",
+          "X"
+        ],
+        [
+          696,
+          571,
+          "ADJ",
+          "ABL S F POS",
+          "X"
+        ],
+        [
+          696,
+          572,
+          "ADJ",
+          "VOC S F POS",
+          "X"
+        ],
+        [
+          696,
+          586,
+          "ADJ",
+          "NOM P N POS",
+          "X"
+        ],
+        [
+          696,
+          588,
+          "ADJ",
+          "ACC P N POS",
+          "X"
+        ],
+        [
+          696,
+          589,
+          "ADJ",
+          "VOC P N POS",
+          "X"
+        ]
+      ],
+      "acutare": [
+        [
+          699,
+          558,
+          "ADJ",
+          "VOC S M POS",
+          "POS"
+        ]
+      ],
+      "acutum": [
+        [
+          695,
+          556,
+          "ADJ",
+          "ACC S M POS",
+          "POS"
+        ],
+        [
+          695,
+          579,
+          "ADJ",
+          "NOM S N POS",
+          "POS"
+        ],
+        [
+          695,
+          582,
+          "ADJ",
+          "ACC S N POS",
+          "POS"
+        ],
+        [
+          695,
+          584,
+          "ADJ",
+          "VOC S N POS",
+          "POS"
+        ],
+        [
+          696,
+          556,
+          "ADJ",
+          "ACC S M POS",
+          "X"
+        ],
+        [
+          696,
+          579,
+          "ADJ",
+          "NOM S N POS",
+          "X"
+        ],
+        [
+          696,
+          582,
+          "ADJ",
+          "ACC S N POS",
+          "X"
+        ],
+        [
+          696,
+          584,
+          "ADJ",
+          "VOC S N POS",
+          "X"
+        ]
+      ],
+      "acutus": [
+        [
+          695,
+          553,
+          "ADJ",
+          "NOM S M POS",
+          "POS"
+        ],
+        [
+          696,
+          553,
+          "ADJ",
+          "NOM S M POS",
+          "X"
+        ]
+      ],
+      "aer": [
+        [
+          2010,
+          288,
+          "N",
+          "NOM S X",
+          "C"
+        ],
+        [
+          2010,
+          289,
+          "N",
+          "VOC S X",
+          "C"
+        ]
+      ],
+      "aera": [
+        [
+          2008,
+          64,
+          "N",
+          "NOM S C",
+          "F"
+        ],
+        [
+          2008,
+          66,
+          "N",
+          "VOC S C",
+          "F"
+        ],
+        [
+          2008,
+          72,
+          "N",
+          "ABL S C",
+          "F"
+        ],
+        [
+          2009,
+          64,
+          "N",
+          "NOM S C",
+          "F"
+        ],
+        [
+          2009,
+          66,
+          "N",
+          "VOC S C",
+          "F"
+        ],
+        [
+          2009,
+          72,
+          "N",
+          "ABL S C",
+          "F"
+        ],
+        [
+          2010,
+          367,
+          "N",
+          "ACC S C",
+          "C"
+        ],
+        [
+          2062,
+          319,
+          "N",
+          "NOM P N",
+          "N"
+        ],
+        [
+          2062,
+          320,
+          "N",
+          "VOC P N",
+          "N"
+        ],
+        [
+          2062,
+          323,
+          "N",
+          "ACC P N",
+          "N"
+        ]
+      ],
+      "aere": [
+        [
+          2010,
+          293,
+          "N",
+          "LOC S X",
+          "C"
+        ],
+        [
+          2010,
+          295,
+          "N",
+          "DAT S X",
+          "C"
+        ],
+        [
+          2010,
+          296,
+          "N",
+          "ABL S C",
+          "C"
+        ],
+        [
+          2062,
+          293,
+          "N",
+          "LOC S X",
+          "N"
+        ],
+        [
+          2062,
+          295,
+          "N",
+          "DAT S X",
+          "N"
+        ],
+        [
+          2062,
+          316,
+          "N",
+          "ABL S N",
+          "N"
+        ]
+      ],
+      "aerem": [
+        [
+          2010,
+          368,
+          "N",
+          "ACC S C",
+          "C"
+        ]
+      ],
+      "aeri": [
+        [
+          2010,
+          292,
+          "N",
+          "LOC S X",
+          "C"
+        ],
+        [
+          2010,
+          294,
+          "N",
+          "DAT S X",
+          "C"
+        ],
+        [
+          2062,
+          292,
+          "N",
+          "LOC S X",
+          "N"
+        ],
+        [
+          2062,
+          294,
+          "N",
+          "DAT S X",
+          "N"
+        ]
+      ],
+      "aeris": [
+        [
+          2008,
+          80,
+          "N",
+          "LOC P C",
+          "F"
+        ],
+        [
+          2008,
+          81,
+          "N",
+          "DAT P C",
+          "F"
+        ],
+        [
+          2008,
+          83,
+          "N",
+          "ABL P C",
+          "F"
+        ],
+        [
+          2009,
+          80,
+          "N",
+          "LOC P C",
+          "F"
+        ],
+        [
+          2009,
+          81,
+          "N",
+          "DAT P C",
+          "F"
+        ],
+        [
+          2009,
+          83,
+          "N",
+          "ABL P C",
+          "F"
+        ],
+        [
+          2010,
+          290,
+          "N",
+          "GEN S X",
+          "C"
+        ],
+        [
+          2010,
+          300,
+          "N",
+          "NOM P C",
+          "C"
+        ],
+        [
+          2010,
+          366,
+          "N",
+          "GEN S C",
+          "C"
+        ],
+        [
+          2062,
+          290,
+          "N",
+          "GEN S X",
+          "N"
+        ]
+      ],
+      "aerus": [],
+      "aes": [
+        [
+          2062,
+          288,
+          "N",
+          "NOM S X",
+          "N"
+        ],
+        [
+          2062,
+          289,
+          "N",
+          "VOC S X",
+          "N"
+        ],
+        [
+          2062,
+          317,
+          "N",
+          "ACC S N",
+          "N"
+        ]
+      ],
+      "ara": [
+        [
+          4394,
+          64,
+          "N",
+          "NOM S C",
+          "F"
+        ],
+        [
+          4394,
+          66,
+          "N",
+          "VOC S C",
+          "F"
+        ],
+        [
+          4394,
+          72,
+          "N",
+          "ABL S C",
+          "F"
+        ],
+        [
+          4395,
+          173,
+          "N",
+          "NOM P N",
+          "N"
+        ],
+        [
+          4395,
+          174,
+          "N",
+          "VOC P N",
+          "N"
+        ],
+        [
+          4395,
+          175,
+          "N",
+          "ACC P N",
+          "N"
+        ],
+        [
+          4397,
+          173,
+          "N",
+          "NOM P N",
+          "N"
+        ],
+        [
+          4397,
+          174,
+          "N",
+          "VOC P N",
+          "N"
+        ],
+        [
+          4397,
+          175,
+          "N",
+          "ACC P N",
+          "N"
+        ],
+        [
+          4398,
+          1083,
+          "V",
+          "PRES ACTIVE IMP 2 S",
+          "TRANS"
+        ]
+      ],
+      "aram": [
+        [
+          4394,
+          74,
+          "N",
+          "ACC S C",
+          "F"
+        ]
+      ],
+      "area": [
+        [
+          4636,
+          64,
+          "N",
+          "NOM S C",
+          "F"
+        ],
+        [
+          4636,
+          66,
+          "N",
+          "VOC S C",
+          "F"
+        ],
+        [
+          4636,
+          72,
+          "N",
+          "ABL S C",
+          "F"
+        ],
+        [
+          4637,
+          64,
+          "N",
+          "NOM S C",
+          "F"
+        ],
+        [
+          4637,
+          66,
+          "N",
+          "VOC S C",
+          "F"
+        ],
+        [
+          4637,
+          72,
+          "N",
+          "ABL S C",
+          "F"
+        ]
+      ],
+      "areae": [
+        [
+          4636,
+          67,
+          "N",
+          "GEN S C",
+          "F"
+        ],
+        [
+          4636,
+          69,
+          "N",
+          "LOC S C",
+          "F"
+        ],
+        [
+          4636,
+          70,
+          "N",
+          "DAT S C",
+          "F"
+        ],
+        [
+          4636,
+          76,
+          "N",
+          "NOM P C",
+          "F"
+        ],
+        [
+          4636,
+          77,
+          "N",
+          "VOC P C",
+          "F"
+        ],
+        [
+          4637,
+          67,
+          "N",
+          "GEN S C",
+          "F"
+        ],
+        [
+          4637,
+          69,
+          "N",
+          "LOC S C",
+          "F"
+        ],
+        [
+          4637,
+          70,
+          "N",
+          "DAT S C",
+          "F"
+        ],
+        [
+          4637,
+          76,
+          "N",
+          "NOM P C",
+          "F"
+        ],
+        [
+          4637,
+          77,
+          "N",
+          "VOC P C",
+          "F"
+        ]
+      ],
+      "aream": [
+        [
+          4399,
+          1184,
+          "V",
+          "PRES ACTIVE SUB 1 S",
+          "INTRANS"
+        ],
+        [
+          4636,
+          74,
+          "N",
+          "ACC S C",
+          "F"
+        ],
+        [
+          4637,
+          74,
+          "N",
+          "ACC S C",
+          "F"
+        ]
+      ],
+      "ari": [
+        [
+          4395,
+          143,
+          "N",
+          "LOC S X",
+          "N"
+        ],
+        [
+          4395,
+          170,
+          "N",
+          "GEN S N",
+          "N"
+        ],
+        [
+          4396,
+          143,
+          "N",
+          "LOC S X",
+          "F"
+        ],
+        [
+          4396,
+          150,
+          "N",
+          "NOM P C",
+          "F"
+        ],
+        [
+          4396,
+          152,
+          "N",
+          "VOC P C",
+          "F"
+        ],
+        [
+          4396,
+          223,
+          "N",
+          "GEN S X",
+          "F"
+        ],
+        [
+          4397,
+          143,
+          "N",
+          "LOC S X",
+          "N"
+        ],
+        [
+          4397,
+          260,
+          "N",
+          "GEN S N",
+          "N"
+        ]
+      ],
+      "aria": [
+        [
+          4723,
+          64,
+          "N",
+          "NOM S C",
+          "F"
+        ],
+        [
+          4723,
+          66,
+          "N",
+          "VOC S C",
+          "F"
+        ],
+        [
+          4723,
+          72,
+          "N",
+          "ABL S C",
+          "F"
+        ]
+      ],
+      "ariae": [
+        [
+          4723,
+          67,
+          "N",
+          "GEN S C",
+          "F"
+        ],
+        [
+          4723,
+          69,
+          "N",
+          "LOC S C",
+          "F"
+        ],
+        [
+          4723,
+          70,
+          "N",
+          "DAT S C",
+          "F"
+        ],
+        [
+          4723,
+          76,
+          "N",
+          "NOM P C",
+          "F"
+        ],
+        [
+          4723,
+          77,
+          "N",
+          "VOC P C",
+          "F"
+        ]
+      ],
+      "ariam": [
+        [
+          4723,
+          74,
+          "N",
+          "ACC S C",
+          "F"
+        ]
+      ],
+      "arie": [],
+      "aries": [
+        [
+          4736,
+          288,
+          "N",
+          "NOM S X",
+          "M"
+        ],
+        [
+          4736,
+          289,
+          "N",
+          "VOC S X",
+          "M"
+        ]
+      ],
+      "arietis": [
+        [
+          4736,
+          290,
+          "N",
+          "GEN S X",
+          "M"
+        ],
+        [
+          4736,
+          300,
+          "N",
+          "NOM P C",
+          "M"
+        ],
+        [
+          4736,
+          308,
+          "N",
+          "ACC P C",
+          "M"
+        ]
+      ],
+      "aris": [
+        [
+          4394,
+          80,
+          "N",
+          "LOC P C",
+          "F"
+        ],
+        [
+          4394,
+          81,
+          "N",
+          "DAT P C",
+          "F"
+        ],
+        [
+          4394,
+          83,
+          "N",
+          "ABL P C",
+          "F"
+        ],
+        [
+          4395,
+          155,
+          "N",
+          "LOC P X",
+          "N"
+        ],
+        [
+          4395,
+          156,
+          "N",
+          "DAT P X",
+          "N"
+        ],
+        [
+          4395,
+          157,
+          "N",
+          "ABL P X",
+          "N"
+        ],
+        [
+          4396,
+          155,
+          "N",
+          "LOC P X",
+          "F"
+        ],
+        [
+          4396,
+          156,
+          "N",
+          "DAT P X",
+          "F"
+        ],
+        [
+          4396,
+          157,
+          "N",
+          "ABL P X",
+          "F"
+        ],
+        [
+          4397,
+          155,
+          "N",
+          "LOC P X",
+          "N"
+        ],
+        [
+          4397,
+          156,
+          "N",
+          "DAT P X",
+          "N"
+        ],
+        [
+          4397,
+          157,
+          "N",
+          "ABL P X",
+          "N"
+        ],
+        [
+          4750,
+          288,
+          "N",
+          "NOM S X",
+          "F"
+        ],
+        [
+          4750,
+          289,
+          "N",
+          "VOC S X",
+          "F"
+        ]
+      ],
+      "arius": [],
+      "piger": [
+        [
+          30517,
+          681,
+          "ADJ",
+          "NOM S M POS",
+          "POS"
+        ],
+        [
+          30517,
+          684,
+          "ADJ",
+          "VOC S M POS",
+          "POS"
+        ]
+      ],
+      "pigrella": [],
+      "pigrello": [],
+      "pigri": [
+        [
+          30517,
+          560,
+          "ADJ",
+          "NOM P M POS",
+          "POS"
+        ],
+        [
+          30517,
+          565,
+          "ADJ",
+          "VOC P M POS",
+          "POS"
+        ],
+        [
+          30517,
+          682,
+          "ADJ",
+          "GEN S M POS",
+          "POS"
+        ],
+        [
+          30517,
+          690,
+          "ADJ",
+          "GEN S N POS",
+          "POS"
+        ]
+      ],
+      "pigro": [
+        [
+          30517,
+          557,
+          "ADJ",
+          "ABL S M POS",
+          "POS"
+        ],
+        [
+          30517,
+          583,
+          "ADJ",
+          "ABL S N POS",
+          "POS"
+        ],
+        [
+          30517,
+          683,
+          "ADJ",
+          "DAT S M POS",
+          "POS"
+        ],
+        [
+          30517,
+          691,
+          "ADJ",
+          "DAT S N POS",
+          "POS"
+        ],
+        [
+          30526,
+          938,
+          "V",
+          "PRES ACTIVE IND 1 S",
+          "INTRANS"
+        ],
+        [
+          30527,
+          938,
+          "V",
+          "PRES ACTIVE IND 1 S",
+          "DEP"
+        ]
+      ]
+    },
+    "matches": {
+      "@peedain": {
+        "petroleo": [
+          30362
+        ]
+      },
+      "aiir": {
+        "aeer": [
+          1867
+        ],
+        "aeera": [
+          1867
+        ],
+        "aeere": [
+          1867
+        ],
+        "aeeri": [
+          1867
+        ],
+        "aer": [
+          2010
+        ],
+        "aera": [
+          2008,
+          2009,
+          2010,
+          2062
+        ],
+        "aerae": [
+          2008,
+          2009
+        ],
+        "aerai": [
+          2008,
+          2009
+        ],
+        "aere": [
+          2010,
+          2062
+        ],
+        "aerea": [
+          2021,
+          2022
+        ],
+        "aereae": [
+          2021,
+          2022
+        ],
+        "aeree": [
+          2020,
+          2021,
+          2022
+        ],
+        "aerei": [
+          2020,
+          2021,
+          2022
+        ],
+        "aereo": [
+          2020,
+          2021,
+          2022
+        ],
+        "aeri": [
+          2010,
+          2062
+        ],
+        "aeria": [
+          2023
+        ],
+        "aeriae": [
+          2023
+        ],
+        "aerie": [
+          2023
+        ],
+        "aerii": [
+          2023
+        ],
+        "aerio": [
+          2023
+        ],
+        "aero": [
+          2034
+        ],
+        "ear": [
+          18638
+        ],
+        "eare": [
+          18637
+        ],
+        "eari": [
+          18637
+        ],
+        "eer": [
+          18637
+        ],
+        "eere": [
+          18637
+        ],
+        "eiera": [
+          18873
+        ],
+        "eiero": [
+          18873
+        ],
+        "eor": [
+          18637,
+          18638
+        ],
+        "era": [
+          19327
+        ],
+        "erae": [
+          19327
+        ],
+        "erai": [
+          19327
+        ],
+        "ere": [
+          19328,
+          19352
+        ],
+        "eri": [
+          19328,
+          19352
+        ],
+        "ero": [
+          19328,
+          19355
+        ],
+        "erra": [
+          19360
+        ],
+        "erraa": [
+          19361
+        ],
+        "errai": [
+          19361
+        ],
+        "errao": [
+          19361
+        ],
+        "erro": [
+          19360,
+          19365
+        ],
+        "haere": [
+          21886
+        ],
+        "haereo": [
+          21886
+        ],
+        "hera": [
+          22075
+        ],
+        "herae": [
+          22075
+        ],
+        "herai": [
+          22075
+        ],
+        "here": [
+          22076,
+          22077
+        ],
+        "hereo": [
+          22077
+        ],
+        "heri": [
+          22076
+        ],
+        "hero": [
+          22076
+        ],
+        "heroa": [
+          22116,
+          22127
+        ],
+        "heroae": [
+          22116
+        ],
+        "heroe": [
+          22116,
+          22126,
+          22127
+        ],
+        "heroi": [
+          22116,
+          22126,
+          22127
+        ],
+        "heroo": [
+          22116
+        ],
+        "hier": [
+          22155
+        ],
+        "hiera": [
+          22177,
+          22178,
+          22179,
+          22180,
+          22181
+        ],
+        "hierae": [
+          22177,
+          22178,
+          22179,
+          22180,
+          22181
+        ],
+        "hierai": [
+          22177
+        ],
+        "hiere": [
+          22155,
+          22178,
+          22180
+        ],
+        "hieri": [
+          22178,
+          22179,
+          22180,
+          22181
+        ],
+        "hiero": [
+          22178,
+          22180,
+          22181
+        ],
+        "iere": [
+          18638
+        ]
+      },
+      "ar": {
+        "ara": [
+          4394,
+          4395,
+          4397,
+          4398
+        ],
+        "arae": [
+          4394
+        ],
+        "arai": [
+          4394
+        ],
+        "are": [
+          4396,
+          4399
+        ],
+        "area": [
+          4636,
+          4637
+        ],
+        "areae": [
+          4636,
+          4637
+        ],
+        "areai": [
+          4636,
+          4637
+        ],
+        "areo": [
+          4399
+        ],
+        "ari": [
+          4395,
+          4396,
+          4397
+        ],
+        "aria": [
+          4723
+        ],
+        "ariae": [
+          4723
+        ],
+        "ariai": [
+          4723
+        ],
+        "aro": [
+          4395,
+          4396,
+          4397,
+          4398
+        ],
+        "aroe": [
+          4396
+        ],
+        "arra": [
+          4843
+        ],
+        "arrae": [
+          4843
+        ],
+        "arrai": [
+          4843
+        ],
+        "arrha": [
+          4858
+        ],
+        "arrhae": [
+          4858
+        ],
+        "arrhai": [
+          4858
+        ],
+        "ear": [
+          18638
+        ],
+        "eare": [
+          18637
+        ],
+        "eari": [
+          18637
+        ],
+        "hara": [
+          21931,
+          21932
+        ],
+        "harae": [
+          21931
+        ],
+        "harai": [
+          21931
+        ],
+        "hari": [
+          21932
+        ],
+        "haro": [
+          21932
+        ],
+        "hiare": [
+          22155
+        ],
+        "hiari": [
+          22155
+        ],
+        "iar": [
+          18638
+        ],
+        "iare": [
+          18638
+        ]
+      },
+      "opchdain": {},
+      "qokar": {
+        "acutara": [
+          699
+        ],
+        "acutarae": [
+          699
+        ],
+        "acutare": [
+          699
+        ],
+        "acutari": [
+          699
+        ],
+        "acutaro": [
+          699
+        ],
+        "coaddar": [
+          10586
+        ],
+        "coaddare": [
+          10586
+        ],
+        "coaudiar": [
+          10644
+        ],
+        "coaudiare": [
+          10644
+        ],
+        "cohabitare": [
+          10879
+        ],
+        "cohabitari": [
+          10879
+        ],
+        "cotaria": [
+          14589
+        ],
+        "cotariae": [
+          14589
+        ],
+        "cotariai": [
+          14589
+        ],
+        "coutar": [
+          14625
+        ],
+        "coutare": [
+          14625
+        ],
+        "cudar": [
+          15067
+        ],
+        "cudare": [
+          15067
+        ],
+        "cydara": [
+          15453
+        ],
+        "cydari": [
+          15453
+        ],
+        "cydaro": [
+          15453
+        ],
+        "equitare": [
+          19321
+        ],
+        "equitari": [
+          19321
+        ],
+        "quatiar": [
+          32730
+        ],
+        "quatiare": [
+          32730
+        ]
+      }
+    },
+    "regular_heads": {
+      "ADJ": 9159,
+      "N": 19619,
+      "V": 7791
+    }
+  },
+  "physical": {
+    "m66c141f.jpg": [
+      "https://www.e-rara.ch/i3f/v20/1752479/canvas/11348322",
+      "[141]"
+    ],
+    "m66c145f.jpg": [
+      "https://www.e-rara.ch/i3f/v20/1752479/canvas/11348326",
+      "[145]"
+    ],
+    "m66c146f.jpg": [
+      "https://www.e-rara.ch/i3f/v20/1752479/canvas/11348327",
+      "[146]"
+    ],
+    "m66c61f.jpg": [
+      "https://www.e-rara.ch/i3f/v20/1752479/canvas/11348242",
+      "[61]"
+    ],
+    "m66g278.jpg": [
+      "(0278)",
+      "Daniel (Dn)"
+    ],
+    "m66g521.jpg": [
+      "(0521)",
+      "Epistula beati Pauli apostoli ad Corinthios I (1 Cor) mit Prolog"
+    ],
+    "m66g524.jpg": [
+      "(0524)",
+      "Epistula beati Pauli apostoli ad Corinthios I (1 Cor) mit Prolog"
+    ],
+    "m66g628.jpg": [
+      "(0628)",
+      "Apocalypsis beati Ioannis apostoli (Ap) mit Prolog"
+    ]
+  },
+  "readings": {
+    "IT2a-n.txt": {
+      "criteria": {
+        "join": {
+          "groups": {
+            "aiir": 19,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 289,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 18
+          },
+          "nonempty_segments": 34491,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.40",
+                "P0",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ],
+              [
+                "f105v.33",
+                "P0",
+                9
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups": {
+            "aiir": 19,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 289,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 18
+          },
+          "nonempty_segments": 34491,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.40",
+                "P0",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ],
+              [
+                "f105v.33",
+                "P0",
+                9
+              ]
+            ]
+          }
+        },
+        "strong": {
+          "groups": {
+            "aiir": 19,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 289,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 18
+          },
+          "nonempty_segments": 34491,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.40",
+                "P0",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ],
+              [
+                "f105v.33",
+                "P0",
+                9
+              ]
+            ]
+          }
+        }
+      },
+      "f105": [
+        "ar",
+        "aiir",
+        "al"
+      ],
+      "f39": [
+        "ar",
+        "aiir",
+        "okair"
+      ],
+      "kinds": {
+        "P0": 3884,
+        "P1": 72,
+        "Pb": 123,
+        "Pc": 17,
+        "Pr": 12,
+        "Pt": 10
+      },
+      "line_final4": "qokar.aiir.ar.opchdain",
+      "loc": "f115r.40",
+      "strong": true
+    },
+    "RF1b-e.txt": {
+      "criteria": {
+        "join": {
+          "groups": {
+            "aiir": 20,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 305,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 20
+          },
+          "nonempty_segments": 34067,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.40",
+                "P0",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups": {
+            "aiir": 22,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 343,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 20
+          },
+          "nonempty_segments": 34659,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.40",
+                "P0",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ]
+            ]
+          }
+        },
+        "strong": {
+          "groups": {
+            "aiir": 20,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 305,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 20
+          },
+          "nonempty_segments": 34067,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.40",
+                "P0",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ]
+            ]
+          }
+        }
+      },
+      "f105": [
+        "or",
+        "aiir",
+        "al"
+      ],
+      "f39": [
+        "ar",
+        "aiir",
+        "okair"
+      ],
+      "kinds": {
+        "P0": 3885,
+        "P1": 72,
+        "Pb": 134,
+        "Pc": 17,
+        "Pr": 12,
+        "Pt": 10
+      },
+      "line_final4": "qokar.aiir.ar.opchdain",
+      "loc": "f115r.40",
+      "strong": true
+    },
+    "RF1b-er.txt": {
+      "criteria": {
+        "join": {
+          "groups": {
+            "aiir": 20,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 337,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 20
+          },
+          "nonempty_segments": 34067,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.40",
+                "P0",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups": {
+            "aiir": 22,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 379,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 20
+          },
+          "nonempty_segments": 34659,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.40",
+                "P0",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ]
+            ]
+          }
+        },
+        "strong": {
+          "groups": {
+            "aiir": 20,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 337,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 20
+          },
+          "nonempty_segments": 34067,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.40",
+                "P0",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ]
+            ]
+          }
+        }
+      },
+      "f105": [
+        "or",
+        "aiir",
+        "al"
+      ],
+      "f39": [
+        "ar",
+        "aiir",
+        "okair"
+      ],
+      "kinds": {
+        "P0": 3885,
+        "P1": 72,
+        "Pb": 134,
+        "Pc": 17,
+        "Pr": 12,
+        "Pt": 10
+      },
+      "line_final4": "qokar.aiir.ar.opchdain",
+      "loc": "f115r.40",
+      "strong": true
+    },
+    "Stolfi-H": {
+      "criteria": {
+        "join": {
+          "groups": {
+            "aiir": 19,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 274,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 15
+          },
+          "nonempty_segments": 32852,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.P.39",
+                "P",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.P.10",
+                "P",
+                3
+              ],
+              [
+                "f105v.P.33",
+                "P",
+                9
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups": {
+            "aiir": 19,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 274,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 15
+          },
+          "nonempty_segments": 32852,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.P.39",
+                "P",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.P.10",
+                "P",
+                3
+              ],
+              [
+                "f105v.P.33",
+                "P",
+                9
+              ]
+            ]
+          }
+        },
+        "strong": {
+          "groups": {
+            "aiir": 19,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 274,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 15
+          },
+          "nonempty_segments": 32852,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.P.39",
+                "P",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.P.10",
+                "P",
+                3
+              ],
+              [
+                "f105v.P.33",
+                "P",
+                9
+              ]
+            ]
+          }
+        }
+      },
+      "f105": [
+        "ar",
+        "aiir",
+        "al"
+      ],
+      "f39": [
+        "ar",
+        "aiir",
+        "okair"
+      ],
+      "kinds": {
+        "P": 3383,
+        "P1": 187,
+        "P2": 212,
+        "P3": 66,
+        "P4": 21
+      },
+      "line_final4": "qokar.aiir.ar.opchdain",
+      "loc": "f115r.P.39",
+      "strong": true
+    },
+    "VT0e-n.txt": {
+      "criteria": {
+        "join": {
+          "groups": {
+            "aiir": 19,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 291,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 18
+          },
+          "nonempty_segments": 34486,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.40",
+                "P0",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ],
+              [
+                "f105v.33",
+                "P0",
+                9
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups": {
+            "aiir": 19,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 291,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 18
+          },
+          "nonempty_segments": 34486,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.40",
+                "P0",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ],
+              [
+                "f105v.33",
+                "P0",
+                9
+              ]
+            ]
+          }
+        },
+        "strong": {
+          "groups": {
+            "aiir": 19,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 291,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 18
+          },
+          "nonempty_segments": 34486,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.40",
+                "P0",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ],
+              [
+                "f105v.33",
+                "P0",
+                9
+              ]
+            ]
+          }
+        }
+      },
+      "f105": [
+        "ar",
+        "aiir",
+        "al"
+      ],
+      "f39": [
+        "ar",
+        "aiir",
+        "okair"
+      ],
+      "kinds": {
+        "P0": 3884,
+        "P1": 72,
+        "Pb": 123,
+        "Pc": 17,
+        "Pr": 12,
+        "Pt": 10
+      },
+      "line_final4": "qokar.aiir.ar.opchdain",
+      "loc": "f115r.40",
+      "strong": true
+    },
+    "m47fixzl.txt": {
+      "criteria": {
+        "join": {
+          "groups": {
+            "aiir": 14,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 230,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 10
+          },
+          "nonempty_segments": 32612,
+          "pairs": {
+            "aiir.ar": [],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups": {
+            "aiir": 22,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 326,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 18
+          },
+          "nonempty_segments": 35075,
+          "pairs": {
+            "aiir.ar": [
+              [
+                "f115r.40",
+                "P0",
+                8
+              ]
+            ],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ]
+            ]
+          }
+        },
+        "strong": {
+          "groups": {
+            "aiir": 14,
+            "aiirar": 0,
+            "aiirf": 0,
+            "aiirl": 0,
+            "aiiry": 1,
+            "ar": 229,
+            "araiir": 0,
+            "arf": 0,
+            "ary": 9
+          },
+          "nonempty_segments": 32612,
+          "pairs": {
+            "aiir.ar": [],
+            "ar.aiir": [
+              [
+                "f39r.10",
+                "P0",
+                3
+              ]
+            ]
+          }
+        }
+      },
+      "f105": [
+        "or",
+        "aiir",
+        "al"
+      ],
+      "f39": [
+        "ar",
+        "aiir",
+        "okair"
+      ],
+      "kinds": {
+        "P0": 3885,
+        "P1": 72,
+        "Pb": 134,
+        "Pc": 17,
+        "Pr": 12,
+        "Pt": 10
+      },
+      "line_final4": "qokar,aiir.ar.opchdain",
+      "loc": "f115r.40",
+      "strong": false
+    }
+  },
+  "suffix": {
+    "adjective_control": [
+      [
+        534,
+        "ADJ 1 1 DAT S M POS",
+        "o"
+      ],
+      [
+        536,
+        "ADJ 1 0 ABL S M POS",
+        "o"
+      ],
+      [
+        546,
+        "ADJ 1 0 NOM S F POS",
+        "a"
+      ],
+      [
+        547,
+        "ADJ 1 1 GEN S F POS",
+        "ae"
+      ],
+      [
+        548,
+        "ADJ 1 1 DAT S F POS",
+        "ae"
+      ],
+      [
+        549,
+        "ADJ 1 0 ACC S F POS",
+        "am"
+      ],
+      [
+        550,
+        "ADJ 1 0 ABL S F POS",
+        "a"
+      ],
+      [
+        551,
+        "ADJ 1 0 VOC S F POS",
+        "a"
+      ],
+      [
+        560,
+        "ADJ 1 1 DAT S N POS",
+        "o"
+      ],
+      [
+        562,
+        "ADJ 1 0 ABL S N POS",
+        "o"
+      ]
+    ],
+    "native_ell": [
+      [
+        723,
+        "N 2 N 1 1 F x 0"
+      ],
+      [
+        726,
+        "N 2 N 2 1 M x 0"
+      ],
+      [
+        729,
+        "N 2 N 2 2 N x 0"
+      ]
+    ]
+  },
+  "surface": {
+    "@peedain": [
+      "pigrello"
+    ],
+    "aiir": [
+      "aer",
+      "aera",
+      "aere",
+      "aeri"
+    ],
+    "aiir_expanded_I": [
+      "aer",
+      "aera",
+      "aere",
+      "aeri"
+    ],
+    "aiir_read_aiiry_suffix": [
+      "aeris",
+      "aerus"
+    ],
+    "aiirl": [
+      "aerem"
+    ],
+    "ar": [
+      "ara",
+      "area",
+      "areae",
+      "ari",
+      "aria",
+      "ariae",
+      "arie"
+    ],
+    "ar_extra_gap": [
+      "aer",
+      "aera",
+      "aere",
+      "aeri",
+      "ara",
+      "area",
+      "areae",
+      "ari",
+      "aria",
+      "ariae",
+      "arie"
+    ],
+    "ar_read_ary_S": [
+      "aries",
+      "aris"
+    ],
+    "ar_read_ary_suffix": [
+      "aris",
+      "arius"
+    ],
+    "arf": [
+      "aries",
+      "aris"
+    ],
+    "opchdain": [],
+    "qokar": [
+      "acutare"
+    ]
+  }
+}
