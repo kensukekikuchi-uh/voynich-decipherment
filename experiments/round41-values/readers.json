@@ -1,0 +1,118 @@
+{
+  "locked_train": [
+    [
+      "iii",
+      "xxvii",
+      "xxv",
+      "i"
+    ],
+    [
+      "iii",
+      "iii",
+      "xxii",
+      "iii"
+    ]
+  ],
+  "heldout": {
+    "34": [
+      23,
+      "iii",
+      "iii",
+      "xxii",
+      "iiii"
+    ],
+    "36": [
+      23,
+      "iii",
+      "iii",
+      "xxii",
+      "iiii"
+    ],
+    "41": [
+      22,
+      "ii",
+      "xiii",
+      "xviii",
+      "iii"
+    ],
+    "42": [
+      23,
+      "ii",
+      "ii",
+      "v",
+      "ii"
+    ],
+    "43": "continuous text, no wheel",
+    "44": [
+      23,
+      "3",
+      "2",
+      "22",
+      "4?"
+    ],
+    "45": "rectangular number table",
+    "46": "rectangular number table"
+  },
+  "training_comment": "#32 and #40 were seen before the lock. Latin readings by position and shape, use i for dotted minims below, distinction between i/j is not a numeric distinction. On #41 after u/v and x I see a z/3 form immediately, not a slot between; no y supplied. Cursive forms and shape of the Arabic 4 are tentative.",
+  "exposure": "#34,36,41,42 prior small overviews, not first exposure. #43–46 no pre-lock visual exposure. The two readers are other AI runs, not independent human experts. They were told physical locations first 3 clockwise pairs from the cross and last inked one, not proposed readings, no outside text.",
+  "crosscheck_v": {
+    "32": [
+      "A iij",
+      "b xxviij",
+      "c xxv",
+      "z i"
+    ],
+    "41": [
+      "A iij",
+      "b xiij",
+      "c xviiij?",
+      "z iij"
+    ],
+    "note": "Warned of single dots and uncertainty in 41.3. Reader retained as first observation. For 3000-wide BSB copies the assistant sees in 32 b two not three following-v dots, 41 a two dots, c three, so reader vs primary differs."
+  },
+  "crosscheck_t": {
+    "40": [
+      "a iij?",
+      "b iij?",
+      "c ??i[j?]",
+      "z? ij?"
+    ],
+    "42": [
+      "a ij?",
+      "b ij?",
+      "c v?",
+      "z? ij?"
+    ],
+    "note": "Duplication of curls not read as x by second reader for 40.c; early minim count on 40.z not reproduced. High-res inspection of #40 shows three dots at z."
+  },
+  "tiles": {
+    "key": [
+      "M1",
+      "Q3M",
+      "D1",
+      "Q3D",
+      "Q1M",
+      "D2",
+      "Q2M",
+      "X",
+      "Q4M",
+      "Q4D",
+      "Q2D",
+      "Q1D"
+    ],
+    "validator": "?mddmdm?mddd",
+    "witness": "?mddmdmdmddd"
+  },
+  "tile_notes": {
+    "file": "m41signs.png",
+    "sha256": "a55624e76b88e52f0a2718efa305f23555dc4b9dedb40d17ce991aa876686d75",
+    "rule": "Image only. Center of each clipping. d if small bowl holds at base, m if distinct additional long down-left tail from right of bowl, ? if uncertain. Not told locations or distribution. This is a morphological score; not an instruction about the proposed word. Q1–Q4 mark position 3 (ZL first-choice d) or 8 (m) of the f57v.3 repeated ring; D1,D2 and M1 are same-hand comparisons within f17r, respectively .10 dar and dcheor and .1 daram. X is f17r.10 last group initial. Upper band on one strip is outside capture radius, not ink.",
+    "validator": "No prior location recognition. 01 has weak arc, m possible, insufficient; 08 unclear loop and no clear long tail; 06 separate shape below; 11 lower curve weak.",
+    "witness": "No prior location recognition. 01 insufficient faint return, m possible. 06 unrelated ghost. 07 distinguishes separate lower line. 08 d low confidence, short right trace but no visible continuous long left tail. 11 pale lower loop only."
+  },
+  "body_unaided": {
+    "source": "1006106.jpg; rectangle [1020,1340,1320,1442] enlarged to ymax=1482 before final assessment to include potential downstroke. Readers not shown transcripts or candidate letter names, asked to read last central group and describe first form.",
+    "l": "doy? or dos?; top eye nearly closed, lower loop weak with short right leg. Lower cut extension revealed a very faint line going down-left which might not be connected.",
+    "s": "dos, alternative terminal r; near 1150–1175 upper loop thin, lower loop displaced left; no certain long return under baseline. The gap prior to cluster is uncertain."
+  }
+}
