@@ -1,0 +1,14 @@
+id	leaf	source_snapshot	observed	material_variation_and_scope
+BSB32	f14v	m41v32.jpg, m41full32.jpg	cross and common cell rules; a=iii, b=xxvii primary, c=xxv, z=i	Calibration; 28 read in b by one separate reader; no strict match to the held pads in either case.
+BSB34	f15v	m41v34.jpg	cross and common cell rules; a,b,c,z=3,3,22,4; two rows	Count 23 as source; seen downsampled beforehand; terminal cluster appears one minim more than BSB40.
+BSB36	f16v	m41v36.jpg	cross and common cell rules; a,b,c,z=3,3,22,4	Count 23 as source; seen downsampled beforehand; terminal cluster appears one minim more than BSB40.
+BSB40	f18v	m41v40.jpg, m41full40.jpg	cross and common cell rules; a,b,c,z=3,3,22,3	Calibration; separate masked reader uncertain about c/z; 3000px page displays z as three rather than four plausible minims.
+BSB41	f19r	m41v41.jpg, m41full41.jpg	cross, adjacent x/z-looking final cells; the b cluster is x plus three minims	Count 22 as source; seen downsampled beforehand. a=2 versus 3 is disputed; c=18 tentative. b differs from both calibration keys, so a dispute cannot restore a match.
+BSB42	f19v	m41v42.jpg	cross and common cell rules; c=v shape, not the a/b-like minim clusters	Count 23 as source; seen downsampled beforehand; exact full-pad mismatch does not hinge on last-letter reading.
+BSB43	f20r	m41v43.jpg	continuous text, no qualifying wheel	Initially unseen.
+BSB44	f20v	m41v44.jpg	cross and common cell rules; a=Arabic 3, b=2, c=22, z=4?	Count 23 as source; initially unseen; b differs from both calibration keys even if z unknown and script normalized to integers.
+BSB45	f21r	m41v45.jpg	non-circular aligned columns	Initially unseen; not a missing numeric reading.
+BSB46	f21v	m41v46.jpg	non-circular aligned columns	Initially unseen; not a missing numeric reading.
+BSB48	f22v	m40cg48.jpg	bottom rubric over two lines of special letter shapes without per-form numeric values	same-codex negative structural comparison from R40; image SHA 23ee8ef2919a2954220fa8ff8764d3032965a673a7764a73f101c28a7921eddb.
+Yale1006187	f57v	m40ring.jpg	ring of widely spaced forms repeated around the center; neighboring bands of continuous lettering	No clear common cell dividers and unique start with distinct paired number cells; a wheel resemblance is not a lookup key.
+Yale1006106	f17r.10	1006106.jpg	x1020-1320 y1340-1482, initial crossing/small bowl and faint unconnected candidate stroke	First-stage observation already recorded as body_unaided.l; original lower extent y1442 then extended. No new independent vote.
