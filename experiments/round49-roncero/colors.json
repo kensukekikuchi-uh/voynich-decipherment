@@ -1,0 +1,541 @@
+{
+ "colors": {
+  "Ronly": {
+   "f103r": "SHHSHSHHSHHSHSHHSHH",
+   "f104r": "SHSSH?H?H?H?H",
+   "f104v": "?H?H?H???H?H?",
+   "f105r": "??H?H?H?H?",
+   "f105v": "?H?H?H?H?H",
+   "f107v": "?H?H?H?H?H?H?H?",
+   "f108v": "?H?H?H?H??H???H?",
+   "f112v": "?H?H?H?H?H?H?",
+   "f113r": "H?H?H?H?H?H?H?H?",
+   "f113v": "?H?H?H?H?H?H?H?",
+   "f114r": "?H?H?H?H?H?H?",
+   "f114v": "H?H?H?H?H?H?",
+   "f115r": "?H????H?H?H?H",
+   "f115v": "?H?H?H?H?H?H?"
+  },
+  "both": {
+   "f103r": "SHHSHSHHSHHSHSHHSHH",
+   "f104r": "SHSSHSHSHSHSH",
+   "f104v": "SHSHSHS?SHSHS",
+   "f105r": "SSHSHSHSHS",
+   "f105v": "SHSHSHSHSH",
+   "f107v": "SHSHSHSHSHSHSHS",
+   "f108v": "SHSHSHSH?SHS?SHS",
+   "f112v": "SHSHSHSHSHSHS",
+   "f113r": "HSHSHSHSHSHSHSHS",
+   "f113v": "SHSHSHSHSHSHSHS",
+   "f114r": "SHSHSHSHSHSHS",
+   "f114v": "HSHSHSHSHSHS",
+   "f115r": "SHS?SSHSHSHSH",
+   "f115v": "SHSHSHSHSHSHS"
+  },
+  "detail": {
+   "f103r": "RHHRHRHHRHHRHRHHRHH",
+   "f104r": "RHRRH?H?HDHDH",
+   "f104v": "DHDHDHD?DHDHD",
+   "f105r": "DDH?HDHDHD",
+   "f105v": "DHDHDHDHDH",
+   "f107v": "DHDHDHDHDHDHDHD",
+   "f108v": "DHDHDHDH?DHD?DHD",
+   "f112v": "DHDHDHDHDHDHD",
+   "f113r": "HDHDHDHDHDHDHDHD",
+   "f113v": "DHDHDHDHDHDHDHD",
+   "f114r": "DHDHDHDHDHDHD",
+   "f114v": "HDHDHDHDHDHD",
+   "f115r": "DHD?DDHDHDHDH",
+   "f115v": "DHDHDHDHDHDHD"
+  },
+  "readerG": {
+   "f103r": "SHHSHSHHSHHSHSHHSHH",
+   "f104r": "SHSSHSHSHSHSH",
+   "f104v": "SHSHSHSHSHSHS",
+   "f105r": "SSHSHSHSHS",
+   "f105v": "SHSHSHSHSH",
+   "f107v": "SHSHSHSHSHSHSHS",
+   "f108v": "SHSHSHSHHSHSHSHS",
+   "f112v": "SHSHSHSHSHSHS",
+   "f113r": "HSHSHSHSHSHSHSHS",
+   "f113v": "SHSHSHSHSHSHSHS",
+   "f114r": "SHSHSHSHSHSHS",
+   "f114v": "HSHSHSHSHSHS",
+   "f115r": "SHSHSSHSHSHSH",
+   "f115v": "SHSHSHSHSHSHS"
+  },
+  "readerS": {
+   "f103r": "SHHSHSHHSHHSHSHHSHH",
+   "f104r": "SHSSHSHSHSHSH",
+   "f104v": "SHSHSHSSSHSHS",
+   "f105r": "SSHSHSHSHS",
+   "f105v": "SHSHSHSHSH",
+   "f107v": "SHSHSHSHSHSHSHS",
+   "f108v": "SHSHSHSH?SHS?SHS",
+   "f112v": "SHSHSHSHSHSHS",
+   "f113r": "HSHSHSHSHSHSHSHS",
+   "f113v": "SHSHSHSHSHSHSHS",
+   "f114r": "SHSHSHSHSHSHS",
+   "f114v": "HSHSHSHSHSHS",
+   "f115r": "SHS?SSHSHSHSH",
+   "f115v": "SHSHSHSHSHSHS"
+  }
+ },
+ "counts": {
+  "Ronly": {
+   "?": 92,
+   "H": 89,
+   "S": 10
+  },
+  "both": {
+   "?": 4,
+   "H": 89,
+   "S": 98
+  },
+  "detail": {
+   "?": 7,
+   "D": 85,
+   "H": 89,
+   "R": 10
+  },
+  "readerG": {
+   "H": 93,
+   "S": 98
+  },
+  "readerS": {
+   "?": 3,
+   "H": 89,
+   "S": 99
+  }
+ },
+ "differences": {
+  "47": "?H",
+  "69": "DR",
+  "97": "DH",
+  "125": "DR",
+  "140": "?H",
+  "142": "DR",
+  "173": "?H"
+ },
+ "duplicateAgreements": {
+  "G": 9,
+  "S": 9
+ },
+ "duplicates": [
+  [
+   3,
+   50
+  ],
+  [
+   11,
+   141
+  ],
+  [
+   14,
+   22
+  ],
+  [
+   61,
+   127
+  ],
+  [
+   94,
+   159
+  ],
+  [
+   129,
+   181
+  ],
+  [
+   158,
+   191
+  ],
+  [
+   163,
+   198
+  ],
+  [
+   168,
+   178
+  ]
+ ],
+ "f103r": {
+  "Ronly": {
+   "forward": {
+    "best": {
+     "errors": [
+      6,
+      8,
+      12,
+      13
+     ],
+     "seen": "HHSHHHSHSHSHHS",
+     "stars": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    "hist": {
+     "4": 67,
+     "5": 462,
+     "6": 1383,
+     "7": 2702,
+     "8": 3454,
+     "9": 2449,
+     "10": 925,
+     "11": 173,
+     "12": 13
+    },
+    "matches": 0,
+    "minimum": 4,
+    "total": 11628
+   },
+   "gradient": {
+    "bottomByHeight": "SHH",
+    "counts": {
+     "H": 12,
+     "S": 7
+    },
+    "first": "SHHSHS",
+    "last": "SHHSHH",
+    "topByHeight": "SHHSHSH"
+   },
+   "reverse": {
+    "best": {
+     "errors": [
+      7,
+      9
+     ],
+     "seen": "HHSHHSHSHHSSSS",
+     "stars": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      16,
+      19
+     ]
+    },
+    "hist": {
+     "2": 26,
+     "3": 284,
+     "4": 1071,
+     "5": 1823,
+     "6": 2538,
+     "7": 2812,
+     "8": 2077,
+     "9": 838,
+     "10": 149,
+     "11": 10
+    },
+    "matches": 0,
+    "minimum": 2,
+    "total": 11628
+   },
+   "stars": "SHHSHSHHSHHSHSHHSHH"
+  },
+  "both": {
+   "forward": {
+    "best": {
+     "errors": [
+      6,
+      8,
+      12,
+      13
+     ],
+     "seen": "HHSHHHSHSHSHHS",
+     "stars": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    "hist": {
+     "4": 67,
+     "5": 462,
+     "6": 1383,
+     "7": 2702,
+     "8": 3454,
+     "9": 2449,
+     "10": 925,
+     "11": 173,
+     "12": 13
+    },
+    "matches": 0,
+    "minimum": 4,
+    "total": 11628
+   },
+   "gradient": {
+    "bottomByHeight": "SHH",
+    "counts": {
+     "H": 12,
+     "S": 7
+    },
+    "first": "SHHSHS",
+    "last": "SHHSHH",
+    "topByHeight": "SHHSHSH"
+   },
+   "reverse": {
+    "best": {
+     "errors": [
+      7,
+      9
+     ],
+     "seen": "HHSHHSHSHHSSSS",
+     "stars": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      16,
+      19
+     ]
+    },
+    "hist": {
+     "2": 26,
+     "3": 284,
+     "4": 1071,
+     "5": 1823,
+     "6": 2538,
+     "7": 2812,
+     "8": 2077,
+     "9": 838,
+     "10": 149,
+     "11": 10
+    },
+    "matches": 0,
+    "minimum": 2,
+    "total": 11628
+   },
+   "stars": "SHHSHSHHSHHSHSHHSHH"
+  },
+  "readerG": {
+   "forward": {
+    "best": {
+     "errors": [
+      6,
+      8,
+      12,
+      13
+     ],
+     "seen": "HHSHHHSHSHSHHS",
+     "stars": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    "hist": {
+     "4": 67,
+     "5": 462,
+     "6": 1383,
+     "7": 2702,
+     "8": 3454,
+     "9": 2449,
+     "10": 925,
+     "11": 173,
+     "12": 13
+    },
+    "matches": 0,
+    "minimum": 4,
+    "total": 11628
+   },
+   "gradient": {
+    "bottomByHeight": "SHH",
+    "counts": {
+     "H": 12,
+     "S": 7
+    },
+    "first": "SHHSHS",
+    "last": "SHHSHH",
+    "topByHeight": "SHHSHSH"
+   },
+   "reverse": {
+    "best": {
+     "errors": [
+      7,
+      9
+     ],
+     "seen": "HHSHHSHSHHSSSS",
+     "stars": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      16,
+      19
+     ]
+    },
+    "hist": {
+     "2": 26,
+     "3": 284,
+     "4": 1071,
+     "5": 1823,
+     "6": 2538,
+     "7": 2812,
+     "8": 2077,
+     "9": 838,
+     "10": 149,
+     "11": 10
+    },
+    "matches": 0,
+    "minimum": 2,
+    "total": 11628
+   },
+   "stars": "SHHSHSHHSHHSHSHHSHH"
+  },
+  "readerS": {
+   "forward": {
+    "best": {
+     "errors": [
+      6,
+      8,
+      12,
+      13
+     ],
+     "seen": "HHSHHHSHSHSHHS",
+     "stars": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    "hist": {
+     "4": 67,
+     "5": 462,
+     "6": 1383,
+     "7": 2702,
+     "8": 3454,
+     "9": 2449,
+     "10": 925,
+     "11": 173,
+     "12": 13
+    },
+    "matches": 0,
+    "minimum": 4,
+    "total": 11628
+   },
+   "gradient": {
+    "bottomByHeight": "SHH",
+    "counts": {
+     "H": 12,
+     "S": 7
+    },
+    "first": "SHHSHS",
+    "last": "SHHSHH",
+    "topByHeight": "SHHSHSH"
+   },
+   "reverse": {
+    "best": {
+     "errors": [
+      7,
+      9
+     ],
+     "seen": "HHSHHSHSHHSSSS",
+     "stars": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      16,
+      19
+     ]
+    },
+    "hist": {
+     "2": 26,
+     "3": 284,
+     "4": 1071,
+     "5": 1823,
+     "6": 2538,
+     "7": 2812,
+     "8": 2077,
+     "9": 838,
+     "10": 149,
+     "11": 10
+    },
+    "matches": 0,
+    "minimum": 2,
+    "total": 11628
+   },
+   "stars": "SHHSHSHHSHHSHSHHSHH"
+  }
+ },
+ "model": "HHSHHSSSS*SSSS"
+}
