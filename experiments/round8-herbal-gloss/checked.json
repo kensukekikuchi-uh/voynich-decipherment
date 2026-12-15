@@ -1,0 +1,196 @@
+{
+  "sources": {
+    "mn539-x.json": {
+      "url": "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/manifest.json",
+      "sha256": "de000767459164dda7fd0c61d7b68ab29f3efb69ecf0fadf9a7f0391106496ec"
+    },
+    "m539-007r.jpg": {
+      "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/cpg539/4/007r.jpg",
+      "sha256": "e6e520e00e184d71876bdb6feaf7f2c8ec48b1b32d961e9944439b94eea82067"
+    },
+    "m539-007v.jpg": {
+      "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/cpg539/4/007v.jpg",
+      "sha256": "faf98e201172b1947ccfc5227bbf366f2781220de086adeb99910c6cc022fffb"
+    },
+    "m539-008r.jpg": {
+      "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/cpg539/4/008r.jpg",
+      "sha256": "5b8f1c3e4cef418786949823fe7fccdd3db63d748014ebae57015525eeae7a6e"
+    },
+    "m539-051v.jpg": {
+      "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/cpg539/4/051v.jpg",
+      "sha256": "4a959d3684bcdcc22e14b1e641f2436ac2a4d38cf67ba5d097ce7be2ef3120c4"
+    }
+  },
+  "manifest_ranges": [
+    {
+      "@id": "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/range/r3",
+      "@type": "sc:Range",
+      "canvases": [
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0019",
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0020",
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0021"
+      ],
+      "label": "Lat.-dt. Pflanzennamen-Synonymwörterbuch"
+    },
+    {
+      "@id": "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/range/r7",
+      "@type": "sc:Range",
+      "canvases": [
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0112",
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0113",
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0114",
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0115",
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0116",
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0117",
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0118",
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0119",
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0120",
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0121",
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0122",
+        "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg539/canvas/0123"
+      ],
+      "label": "Lat.-dt. Pflanzennamen-Synonymwörterbuch (Nachtrag)"
+    }
+  ],
+  "reader": {
+    "train": {
+      "folio": "007r",
+      "crop": [
+        260,
+        1125,
+        1470,
+        2040
+      ],
+      "pixel_sha256": "e0445df1d299ad19bc75cd51d5e3fa08f33c668248cb17e1a38694d1bbf04794"
+    },
+    "left": {
+      "folio": "007v",
+      "crop": [
+        365,
+        236,
+        666,
+        721
+      ],
+      "pixel_sha256": "3c2fd0825c28e752d7cdbd00fa8c6c884d71584c708e3918c2f17b273fbbdd78"
+    },
+    "right": {
+      "folio": "007v",
+      "crop": [
+        680,
+        236,
+        939,
+        721
+      ],
+      "pixel_sha256": "981afa28e23b9e2d53ed0b1a1fb9567d891d62346b2cd45636c3c16ba13326f1"
+    }
+  },
+  "predicted": [
+    "Heilziest",
+    "Ochsenzunge",
+    "Kohl",
+    "Mangold",
+    "?",
+    "Pfeffer",
+    "Nelkenwurz",
+    "Braunelle"
+  ],
+  "attested_right": [
+    "betonie",
+    "ossenzung",
+    "romsch kolle",
+    "beysgrese",
+    "binsange",
+    "pfeffer",
+    "",
+    ""
+  ],
+  "modern_right_not_diplomatic": [
+    "Heil-Ziest",
+    "Ochsenzunge",
+    "Gemüse-Kohl",
+    "Mangold",
+    "Melisse",
+    "Pfeffer",
+    "",
+    ""
+  ],
+  "literal": {
+    "hits": [
+      6
+    ],
+    "n": 1,
+    "total": 8,
+    "rotation_match_counts": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "permutations": 40320,
+    "hist": {
+      "0": 35280,
+      "1": 5040
+    },
+    "at_least": 5040
+  },
+  "modern_gloss_only": {
+    "hits": [
+      1,
+      2,
+      4,
+      6
+    ],
+    "n": 4,
+    "total": 8,
+    "rotation_match_counts": [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "permutations": 40320,
+    "hist": {
+      "0": 24024,
+      "1": 12864,
+      "2": 3024,
+      "3": 384,
+      "4": 24
+    },
+    "at_least": 24
+  },
+  "semantic_without_hyphen_variance": {
+    "hits": [
+      2,
+      4,
+      6
+    ],
+    "n": 3,
+    "total": 8,
+    "rotation_match_counts": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "permutations": 40320,
+    "hist": {
+      "0": 27240,
+      "1": 11160,
+      "2": 1800,
+      "3": 120
+    },
+    "at_least": 120
+  }
+}
