@@ -1,0 +1,11042 @@
+{
+ "public": {
+  "targets": {
+   "pchdoiin": {
+    "claimed": [
+     "pch",
+     "do",
+     "iin"
+    ],
+    "input": "pchdoiin",
+    "fields": [
+     "pch",
+     "",
+     "doiin"
+    ],
+    "color": "Y",
+    "kind": "no_stem",
+    "exact_eligible": [],
+    "rejoined": "pchdoiin",
+    "roundtrip": true,
+    "exact_claim": false
+   },
+   "qotchedy": {
+    "claimed": [
+     "qot",
+     "che",
+     "dy"
+    ],
+    "input": "qotchedy",
+    "fields": [
+     "qot",
+     "chedy",
+     ""
+    ],
+    "color": "G",
+    "kind": "direct",
+    "exact_eligible": [
+     [
+      "qot",
+      "chedy",
+      ""
+     ],
+     [
+      "qot",
+      "ched",
+      "y"
+     ]
+    ],
+    "rejoined": "qotchedy",
+    "roundtrip": true,
+    "exact_claim": false
+   },
+   "otcheodar": {
+    "claimed": [
+     "ot",
+     "che",
+     "odar"
+    ],
+    "input": "otcheodar",
+    "fields": [
+     "ot",
+     "cheo",
+     "dar"
+    ],
+    "color": "G",
+    "kind": "direct",
+    "exact_eligible": [
+     [
+      "ot",
+      "cheo",
+      "dar"
+     ]
+    ],
+    "rejoined": "otcheodar",
+    "roundtrip": true,
+    "exact_claim": false
+   }
+  },
+  "alternative": {
+   "input": "pchdaiin",
+   "fields": [
+    "pch",
+    "aiin",
+    "d"
+   ],
+   "color": "G",
+   "kind": "order_or_copy_loss",
+   "exact_eligible": [],
+   "rejoined": "pchaiind",
+   "roundtrip": false
+  },
+  "prefixes": [
+   "oeees",
+   "pch",
+   "qot",
+   "qok",
+   "ol",
+   "ot",
+   "sa"
+  ],
+  "stems": [
+   "cheey",
+   "chedy",
+   "kaiin",
+   "ched",
+   "aiin",
+   "cheo"
+  ],
+  "locks": [
+   "loeees",
+   "oeees",
+   "sfheo"
+  ],
+  "positive": {
+   "positive_pairs": 42,
+   "control_collision": [
+    "qotcheeyz",
+    "qotzcheey",
+    "qotcheeycheeyz"
+   ],
+   "shared_fields": [
+    "qot",
+    "cheey",
+    "z"
+   ]
+  },
+  "reported": {
+   "botany": [
+    406,
+    184,
+    87.0,
+    88.0
+   ],
+   "pharm": [
+    568,
+    231,
+    90.45,
+    92.71
+   ],
+   "bath": [
+    1401,
+    412,
+    94.12,
+    95.79
+   ],
+   "cosmo": [
+    312,
+    115,
+    96.34,
+    97.06
+   ]
+  },
+  "pages": {
+   "botany": [
+    "f50r",
+    "f53r",
+    "f2v",
+    "f3v"
+   ],
+   "pharm": [
+    "f104v",
+    "f103r",
+    "f112v"
+   ],
+   "bath": [
+    "f78v",
+    "f80r",
+    "f81r",
+    "f83v"
+   ],
+   "cosmo": [
+    "f68r2",
+    "f72v3"
+   ]
+  },
+  "held": [
+   "f105r",
+   "f105v",
+   "f106r",
+   "f106v",
+   "f107r",
+   "f107v",
+   "f108r",
+   "f108v",
+   "f111r",
+   "f111v",
+   "f113r",
+   "f113v",
+   "f114r",
+   "f114v",
+   "f115r",
+   "f115v",
+   "f116r"
+  ]
+ },
+ "results": {
+  "IT": {
+   "input": [
+    "structure/IT2a-n.txt",
+    "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5"
+   ],
+   "header_raw": "pchdoiin.opcheedy.orar.oltcheey.opchedy.ol.ear.aiir.aly.cheodaiin.cheekain.dam",
+   "start_count": 710,
+   "as_code": {
+    "botany": {
+     "n": 277,
+     "types": 217,
+     "class_counts": {
+      "R": 180,
+      "Y": 90,
+      "G": 7
+     },
+     "rate": 35.0181,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f50r": {
+       "n": 87,
+       "types": 73,
+       "class_counts": {
+        "R": 49,
+        "Y": 33,
+        "G": 5
+       },
+       "rate": 43.6782
+      },
+      "f53r": {
+       "n": 52,
+       "types": 48,
+       "class_counts": {
+        "R": 34,
+        "Y": 18
+       },
+       "rate": 34.6154
+      },
+      "f2v": {
+       "n": 55,
+       "types": 44,
+       "class_counts": {
+        "R": 36,
+        "Y": 17,
+        "G": 2
+       },
+       "rate": 34.5455
+      },
+      "f3v": {
+       "n": 83,
+       "types": 73,
+       "class_counts": {
+        "Y": 22,
+        "R": 61
+       },
+       "rate": 26.506
+      }
+     }
+    },
+    "pharm": {
+     "n": 1398,
+     "types": 682,
+     "class_counts": {
+      "Y": 647,
+      "R": 681,
+      "G": 70
+     },
+     "rate": 51.2876,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f104v": {
+       "n": 458,
+       "types": 311,
+       "class_counts": {
+        "Y": 225,
+        "R": 201,
+        "G": 32
+       },
+       "rate": 56.1135
+      },
+      "f103r": {
+       "n": 525,
+       "types": 290,
+       "class_counts": {
+        "G": 13,
+        "R": 285,
+        "Y": 227
+       },
+       "rate": 45.7143
+      },
+      "f112v": {
+       "n": 415,
+       "types": 254,
+       "class_counts": {
+        "R": 195,
+        "Y": 195,
+        "G": 25
+       },
+       "rate": 53.012
+      }
+     }
+    },
+    "bath": {
+     "n": 1200,
+     "types": 468,
+     "class_counts": {
+      "R": 565,
+      "G": 45,
+      "Y": 590
+     },
+     "rate": 52.9167,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f78v": {
+       "n": 292,
+       "types": 157,
+       "class_counts": {
+        "R": 142,
+        "G": 9,
+        "Y": 141
+       },
+       "rate": 51.3699
+      },
+      "f80r": {
+       "n": 440,
+       "types": 237,
+       "class_counts": {
+        "R": 213,
+        "Y": 215,
+        "G": 12
+       },
+       "rate": 51.5909
+      },
+      "f81r": {
+       "n": 207,
+       "types": 128,
+       "class_counts": {
+        "R": 90,
+        "Y": 108,
+        "G": 9
+       },
+       "rate": 56.5217
+      },
+      "f83v": {
+       "n": 261,
+       "types": 150,
+       "class_counts": {
+        "R": 120,
+        "Y": 126,
+        "G": 15
+       },
+       "rate": 54.023
+      }
+     }
+    },
+    "cosmo": {
+     "n": 201,
+     "types": 184,
+     "class_counts": {
+      "R": 139,
+      "G": 3,
+      "Y": 59
+     },
+     "rate": 30.8458,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f68r2": {
+       "n": 80,
+       "types": 75,
+       "class_counts": {
+        "R": 54,
+        "G": 2,
+        "Y": 24
+       },
+       "rate": 32.5
+      },
+      "f72v3": {
+       "n": 121,
+       "types": 112,
+       "class_counts": {
+        "R": 85,
+        "Y": 35,
+        "G": 1
+       },
+       "rate": 29.7521
+      }
+     }
+    },
+    "positions": {
+     "pchdoiin": {
+      "count": 1,
+      "first": [
+       [
+        "f104v.1",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.1",
+         1
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "qotchedy": {
+      "count": 24,
+      "first": [
+       [
+        "f66r.79",
+        7
+       ],
+       [
+        "f78r.36",
+        1
+       ],
+       [
+        "f83r.15",
+        8
+       ]
+      ],
+      "held_count": 12,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.8",
+         8
+        ],
+        [
+         "f104v.20",
+         7
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "otcheodar": {
+      "count": 1,
+      "first": [
+       [
+        "f68r2.24",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": [
+        [
+         "f68r2.24",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "all": {
+     "n": 7984,
+     "types": 2579,
+     "class_counts": {
+      "Y": 3670,
+      "R": 3940,
+      "G": 374
+     },
+     "rate": 50.6513,
+     "green_kinds": {
+      "direct": 279,
+      "stem_lost_after_prefix": 56,
+      "order_or_copy_loss": 36,
+      "lock": 3
+     },
+     "green_detail": {
+      "some_possible": 280,
+      "reported_fields_ordered": 279,
+      "no_residue": 267,
+      "reported_ordered_nonempty_residue": 12,
+      "no_reported_stem": 59,
+      "misplaced_fields": 36
+     },
+     "first": {
+      "direct": [
+       "f105r.8",
+       5,
+       {
+        "input": "qokaiin",
+        "fields": [
+         "qok",
+         "aiin",
+         ""
+        ],
+        "color": "G",
+        "kind": "direct",
+        "exact_eligible": [
+         [
+          "qok",
+          "aiin",
+          ""
+         ]
+        ],
+        "rejoined": "qokaiin",
+        "roundtrip": true
+       }
+      ],
+      "stem_lost_after_prefix": [
+       "f105r.19",
+       4,
+       {
+        "input": "saiin",
+        "fields": [
+         "sa",
+         "",
+         "iin"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "saiin",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105r.20",
+       7,
+       {
+        "input": "olfaiin",
+        "fields": [
+         "ol",
+         "aiin",
+         "f"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "olaiinf",
+        "roundtrip": false
+       }
+      ],
+      "lock": [
+       "f105v.9",
+       2,
+       {
+        "input": "qoeees",
+        "fields": [
+         "",
+         "",
+         "qoeees"
+        ],
+        "color": "G",
+        "kind": "lock",
+        "exact_eligible": [],
+        "rejoined": "qoeees",
+        "roundtrip": true
+       }
+      ]
+     },
+     "field_collisions": [
+      [
+       [
+        "",
+        "ched",
+        "l"
+       ],
+       [
+        "chedl",
+        "lched"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "d"
+       ],
+       [
+        "cheod",
+        "dcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "dain"
+       ],
+       [
+        "cheodain",
+        "dcheoain"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "k"
+       ],
+       [
+        "cheok",
+        "kcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "l"
+       ],
+       [
+        "cheol",
+        "lcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "or"
+       ],
+       [
+        "cheoor",
+        "orcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "r"
+       ],
+       [
+        "cheor",
+        "rcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "y"
+       ],
+       [
+        "cheoy",
+        "ycheo"
+       ]
+      ]
+     ]
+    },
+    "pch": {
+     "n": 75,
+     "types": 52,
+     "class_counts": {
+      "G": 36,
+      "Y": 39
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 32,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 32,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "initial_possible": 205,
+    "initial": {
+     "n": 205,
+     "types": 182,
+     "class_counts": {
+      "Y": 60,
+      "R": 125,
+      "G": 20
+     },
+     "rate": 39.0244,
+     "green_kinds": {
+      "stem_lost_after_prefix": 16,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 16,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "initial_pch": {
+     "n": 39,
+     "types": 33,
+     "class_counts": {
+      "G": 20,
+      "Y": 19
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 16,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 16,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "per_face": {
+     "f105r": {
+      "body": {
+       "n": 362,
+       "types": 269,
+       "class_counts": {
+        "Y": 154,
+        "R": 194,
+        "G": 14
+       },
+       "rate": 46.4088
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 2,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f105v": {
+      "body": {
+       "n": 390,
+       "types": 283,
+       "class_counts": {
+        "R": 182,
+        "G": 25,
+        "Y": 183
+       },
+       "rate": 53.3333
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 3,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f106r": {
+      "body": {
+       "n": 421,
+       "types": 297,
+       "class_counts": {
+        "R": 201,
+        "G": 25,
+        "Y": 195
+       },
+       "rate": 52.2565
+      },
+      "pch": {
+       "n": 5,
+       "types": 4,
+       "class_counts": {
+        "G": 4,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f106v": {
+      "body": {
+       "n": 449,
+       "types": 308,
+       "class_counts": {
+        "R": 225,
+        "Y": 198,
+        "G": 26
+       },
+       "rate": 49.8886
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f107r": {
+      "body": {
+       "n": 488,
+       "types": 316,
+       "class_counts": {
+        "Y": 225,
+        "R": 235,
+        "G": 28
+       },
+       "rate": 51.8443
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     },
+     "f107v": {
+      "body": {
+       "n": 455,
+       "types": 256,
+       "class_counts": {
+        "R": 202,
+        "Y": 226,
+        "G": 27
+       },
+       "rate": 55.6044
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f108r": {
+      "body": {
+       "n": 491,
+       "types": 277,
+       "class_counts": {
+        "R": 250,
+        "Y": 230,
+        "G": 11
+       },
+       "rate": 49.0835
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 3,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f108v": {
+      "body": {
+       "n": 566,
+       "types": 298,
+       "class_counts": {
+        "G": 13,
+        "Y": 278,
+        "R": 275
+       },
+       "rate": 51.4134
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f111r": {
+      "body": {
+       "n": 615,
+       "types": 355,
+       "class_counts": {
+        "R": 324,
+        "Y": 272,
+        "G": 19
+       },
+       "rate": 47.3171
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 3,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f111v": {
+      "body": {
+       "n": 561,
+       "types": 306,
+       "class_counts": {
+        "R": 313,
+        "Y": 234,
+        "G": 14
+       },
+       "rate": 44.2068
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f113r": {
+      "body": {
+       "n": 518,
+       "types": 369,
+       "class_counts": {
+        "Y": 226,
+        "R": 268,
+        "G": 24
+       },
+       "rate": 48.2625
+      },
+      "pch": {
+       "n": 9,
+       "types": 8,
+       "class_counts": {
+        "Y": 4,
+        "G": 5
+       },
+       "rate": 100.0
+      }
+     },
+     "f113v": {
+      "body": {
+       "n": 482,
+       "types": 308,
+       "class_counts": {
+        "R": 195,
+        "Y": 250,
+        "G": 37
+       },
+       "rate": 59.5436
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f114r": {
+      "body": {
+       "n": 442,
+       "types": 315,
+       "class_counts": {
+        "Y": 206,
+        "R": 205,
+        "G": 31
+       },
+       "rate": 53.6199
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f114v": {
+      "body": {
+       "n": 362,
+       "types": 268,
+       "class_counts": {
+        "Y": 185,
+        "R": 138,
+        "G": 39
+       },
+       "rate": 61.8785
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "Y": 3,
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f115r": {
+      "body": {
+       "n": 444,
+       "types": 312,
+       "class_counts": {
+        "R": 196,
+        "Y": 223,
+        "G": 25
+       },
+       "rate": 55.8559
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 2,
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f115v": {
+      "body": {
+       "n": 399,
+       "types": 312,
+       "class_counts": {
+        "Y": 171,
+        "G": 13,
+        "R": 215
+       },
+       "rate": 46.1153
+      },
+      "pch": {
+       "n": 8,
+       "types": 8,
+       "class_counts": {
+        "Y": 7,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f116r": {
+      "body": {
+       "n": 539,
+       "types": 269,
+       "class_counts": {
+        "R": 322,
+        "Y": 214,
+        "G": 3
+       },
+       "rate": 40.2597
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     }
+    }
+   },
+   "clean_split": {
+    "botany": {
+     "n": 289,
+     "types": 221,
+     "class_counts": {
+      "R": 190,
+      "Y": 92,
+      "G": 7
+     },
+     "rate": 34.2561,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f50r": {
+       "n": 89,
+       "types": 75,
+       "class_counts": {
+        "R": 51,
+        "Y": 33,
+        "G": 5
+       },
+       "rate": 42.6966
+      },
+      "f53r": {
+       "n": 56,
+       "types": 51,
+       "class_counts": {
+        "R": 37,
+        "Y": 19
+       },
+       "rate": 33.9286
+      },
+      "f2v": {
+       "n": 61,
+       "types": 47,
+       "class_counts": {
+        "R": 41,
+        "Y": 18,
+        "G": 2
+       },
+       "rate": 32.7869
+      },
+      "f3v": {
+       "n": 83,
+       "types": 73,
+       "class_counts": {
+        "Y": 22,
+        "R": 61
+       },
+       "rate": 26.506
+      }
+     }
+    },
+    "pharm": {
+     "n": 1395,
+     "types": 679,
+     "class_counts": {
+      "Y": 645,
+      "R": 680,
+      "G": 70
+     },
+     "rate": 51.2545,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f104v": {
+       "n": 458,
+       "types": 311,
+       "class_counts": {
+        "Y": 225,
+        "R": 201,
+        "G": 32
+       },
+       "rate": 56.1135
+      },
+      "f103r": {
+       "n": 522,
+       "types": 287,
+       "class_counts": {
+        "G": 13,
+        "R": 284,
+        "Y": 225
+       },
+       "rate": 45.5939
+      },
+      "f112v": {
+       "n": 415,
+       "types": 254,
+       "class_counts": {
+        "R": 195,
+        "Y": 195,
+        "G": 25
+       },
+       "rate": 53.012
+      }
+     }
+    },
+    "bath": {
+     "n": 1202,
+     "types": 468,
+     "class_counts": {
+      "R": 566,
+      "G": 45,
+      "Y": 591
+     },
+     "rate": 52.9118,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f78v": {
+       "n": 292,
+       "types": 157,
+       "class_counts": {
+        "R": 142,
+        "G": 9,
+        "Y": 141
+       },
+       "rate": 51.3699
+      },
+      "f80r": {
+       "n": 441,
+       "types": 238,
+       "class_counts": {
+        "R": 213,
+        "Y": 216,
+        "G": 12
+       },
+       "rate": 51.7007
+      },
+      "f81r": {
+       "n": 207,
+       "types": 128,
+       "class_counts": {
+        "R": 90,
+        "Y": 108,
+        "G": 9
+       },
+       "rate": 56.5217
+      },
+      "f83v": {
+       "n": 262,
+       "types": 149,
+       "class_counts": {
+        "R": 121,
+        "Y": 126,
+        "G": 15
+       },
+       "rate": 53.8168
+      }
+     }
+    },
+    "cosmo": {
+     "n": 191,
+     "types": 174,
+     "class_counts": {
+      "R": 130,
+      "G": 3,
+      "Y": 58
+     },
+     "rate": 31.9372,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f68r2": {
+       "n": 80,
+       "types": 75,
+       "class_counts": {
+        "R": 53,
+        "G": 2,
+        "Y": 25
+       },
+       "rate": 33.75
+      },
+      "f72v3": {
+       "n": 111,
+       "types": 102,
+       "class_counts": {
+        "R": 77,
+        "Y": 33,
+        "G": 1
+       },
+       "rate": 30.6306
+      }
+     }
+    },
+    "positions": {
+     "pchdoiin": {
+      "count": 1,
+      "first": [
+       [
+        "f104v.1",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.1",
+         1
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "qotchedy": {
+      "count": 24,
+      "first": [
+       [
+        "f66r.79",
+        7
+       ],
+       [
+        "f78r.36",
+        1
+       ],
+       [
+        "f83r.15",
+        8
+       ]
+      ],
+      "held_count": 12,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.8",
+         8
+        ],
+        [
+         "f104v.20",
+         7
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "otcheodar": {
+      "count": 1,
+      "first": [
+       [
+        "f68r2.24",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": [
+        [
+         "f68r2.24",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "all": {
+     "n": 7980,
+     "types": 2575,
+     "class_counts": {
+      "Y": 3669,
+      "R": 3937,
+      "G": 374
+     },
+     "rate": 50.6642,
+     "green_kinds": {
+      "direct": 279,
+      "stem_lost_after_prefix": 56,
+      "order_or_copy_loss": 36,
+      "lock": 3
+     },
+     "green_detail": {
+      "some_possible": 280,
+      "reported_fields_ordered": 279,
+      "no_residue": 267,
+      "reported_ordered_nonempty_residue": 12,
+      "no_reported_stem": 59,
+      "misplaced_fields": 36
+     },
+     "first": {
+      "direct": [
+       "f105r.8",
+       5,
+       {
+        "input": "qokaiin",
+        "fields": [
+         "qok",
+         "aiin",
+         ""
+        ],
+        "color": "G",
+        "kind": "direct",
+        "exact_eligible": [
+         [
+          "qok",
+          "aiin",
+          ""
+         ]
+        ],
+        "rejoined": "qokaiin",
+        "roundtrip": true
+       }
+      ],
+      "stem_lost_after_prefix": [
+       "f105r.19",
+       4,
+       {
+        "input": "saiin",
+        "fields": [
+         "sa",
+         "",
+         "iin"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "saiin",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105r.20",
+       7,
+       {
+        "input": "olfaiin",
+        "fields": [
+         "ol",
+         "aiin",
+         "f"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "olaiinf",
+        "roundtrip": false
+       }
+      ],
+      "lock": [
+       "f105v.9",
+       2,
+       {
+        "input": "qoeees",
+        "fields": [
+         "",
+         "",
+         "qoeees"
+        ],
+        "color": "G",
+        "kind": "lock",
+        "exact_eligible": [],
+        "rejoined": "qoeees",
+        "roundtrip": true
+       }
+      ]
+     },
+     "field_collisions": [
+      [
+       [
+        "",
+        "ched",
+        "l"
+       ],
+       [
+        "chedl",
+        "lched"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "d"
+       ],
+       [
+        "cheod",
+        "dcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "dain"
+       ],
+       [
+        "cheodain",
+        "dcheoain"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "k"
+       ],
+       [
+        "cheok",
+        "kcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "l"
+       ],
+       [
+        "cheol",
+        "lcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "or"
+       ],
+       [
+        "cheoor",
+        "orcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "r"
+       ],
+       [
+        "cheor",
+        "rcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "y"
+       ],
+       [
+        "cheoy",
+        "ycheo"
+       ]
+      ]
+     ]
+    },
+    "pch": {
+     "n": 75,
+     "types": 52,
+     "class_counts": {
+      "G": 36,
+      "Y": 39
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 32,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 32,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "initial_possible": 205,
+    "initial": {
+     "n": 205,
+     "types": 182,
+     "class_counts": {
+      "Y": 60,
+      "R": 125,
+      "G": 20
+     },
+     "rate": 39.0244,
+     "green_kinds": {
+      "stem_lost_after_prefix": 16,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 16,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "initial_pch": {
+     "n": 39,
+     "types": 33,
+     "class_counts": {
+      "G": 20,
+      "Y": 19
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 16,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 16,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "per_face": {
+     "f105r": {
+      "body": {
+       "n": 362,
+       "types": 269,
+       "class_counts": {
+        "Y": 154,
+        "R": 194,
+        "G": 14
+       },
+       "rate": 46.4088
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 2,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f105v": {
+      "body": {
+       "n": 390,
+       "types": 283,
+       "class_counts": {
+        "R": 182,
+        "G": 25,
+        "Y": 183
+       },
+       "rate": 53.3333
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 3,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f106r": {
+      "body": {
+       "n": 421,
+       "types": 297,
+       "class_counts": {
+        "R": 201,
+        "G": 25,
+        "Y": 195
+       },
+       "rate": 52.2565
+      },
+      "pch": {
+       "n": 5,
+       "types": 4,
+       "class_counts": {
+        "G": 4,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f106v": {
+      "body": {
+       "n": 449,
+       "types": 308,
+       "class_counts": {
+        "R": 225,
+        "Y": 198,
+        "G": 26
+       },
+       "rate": 49.8886
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f107r": {
+      "body": {
+       "n": 488,
+       "types": 316,
+       "class_counts": {
+        "Y": 225,
+        "R": 235,
+        "G": 28
+       },
+       "rate": 51.8443
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     },
+     "f107v": {
+      "body": {
+       "n": 455,
+       "types": 256,
+       "class_counts": {
+        "R": 202,
+        "Y": 226,
+        "G": 27
+       },
+       "rate": 55.6044
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f108r": {
+      "body": {
+       "n": 491,
+       "types": 277,
+       "class_counts": {
+        "R": 250,
+        "Y": 230,
+        "G": 11
+       },
+       "rate": 49.0835
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 3,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f108v": {
+      "body": {
+       "n": 566,
+       "types": 298,
+       "class_counts": {
+        "G": 13,
+        "Y": 278,
+        "R": 275
+       },
+       "rate": 51.4134
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f111r": {
+      "body": {
+       "n": 614,
+       "types": 354,
+       "class_counts": {
+        "R": 323,
+        "Y": 272,
+        "G": 19
+       },
+       "rate": 47.3941
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 3,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f111v": {
+      "body": {
+       "n": 561,
+       "types": 306,
+       "class_counts": {
+        "R": 313,
+        "Y": 234,
+        "G": 14
+       },
+       "rate": 44.2068
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f113r": {
+      "body": {
+       "n": 518,
+       "types": 369,
+       "class_counts": {
+        "Y": 226,
+        "R": 268,
+        "G": 24
+       },
+       "rate": 48.2625
+      },
+      "pch": {
+       "n": 9,
+       "types": 8,
+       "class_counts": {
+        "Y": 4,
+        "G": 5
+       },
+       "rate": 100.0
+      }
+     },
+     "f113v": {
+      "body": {
+       "n": 481,
+       "types": 307,
+       "class_counts": {
+        "R": 194,
+        "Y": 250,
+        "G": 37
+       },
+       "rate": 59.6674
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f114r": {
+      "body": {
+       "n": 442,
+       "types": 315,
+       "class_counts": {
+        "Y": 206,
+        "R": 205,
+        "G": 31
+       },
+       "rate": 53.6199
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f114v": {
+      "body": {
+       "n": 362,
+       "types": 268,
+       "class_counts": {
+        "Y": 185,
+        "R": 138,
+        "G": 39
+       },
+       "rate": 61.8785
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "Y": 3,
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f115r": {
+      "body": {
+       "n": 444,
+       "types": 312,
+       "class_counts": {
+        "R": 196,
+        "Y": 223,
+        "G": 25
+       },
+       "rate": 55.8559
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 2,
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f115v": {
+      "body": {
+       "n": 399,
+       "types": 312,
+       "class_counts": {
+        "Y": 171,
+        "G": 13,
+        "R": 215
+       },
+       "rate": 46.1153
+      },
+      "pch": {
+       "n": 8,
+       "types": 8,
+       "class_counts": {
+        "Y": 7,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f116r": {
+      "body": {
+       "n": 537,
+       "types": 267,
+       "class_counts": {
+        "R": 321,
+        "Y": 213,
+        "G": 3
+       },
+       "rate": 40.2235
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     }
+    }
+   },
+   "clean_join": {
+    "botany": {
+     "n": 289,
+     "types": 221,
+     "class_counts": {
+      "R": 190,
+      "Y": 92,
+      "G": 7
+     },
+     "rate": 34.2561,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f50r": {
+       "n": 89,
+       "types": 75,
+       "class_counts": {
+        "R": 51,
+        "Y": 33,
+        "G": 5
+       },
+       "rate": 42.6966
+      },
+      "f53r": {
+       "n": 56,
+       "types": 51,
+       "class_counts": {
+        "R": 37,
+        "Y": 19
+       },
+       "rate": 33.9286
+      },
+      "f2v": {
+       "n": 61,
+       "types": 47,
+       "class_counts": {
+        "R": 41,
+        "Y": 18,
+        "G": 2
+       },
+       "rate": 32.7869
+      },
+      "f3v": {
+       "n": 83,
+       "types": 73,
+       "class_counts": {
+        "Y": 22,
+        "R": 61
+       },
+       "rate": 26.506
+      }
+     }
+    },
+    "pharm": {
+     "n": 1395,
+     "types": 679,
+     "class_counts": {
+      "Y": 645,
+      "R": 680,
+      "G": 70
+     },
+     "rate": 51.2545,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f104v": {
+       "n": 458,
+       "types": 311,
+       "class_counts": {
+        "Y": 225,
+        "R": 201,
+        "G": 32
+       },
+       "rate": 56.1135
+      },
+      "f103r": {
+       "n": 522,
+       "types": 287,
+       "class_counts": {
+        "G": 13,
+        "R": 284,
+        "Y": 225
+       },
+       "rate": 45.5939
+      },
+      "f112v": {
+       "n": 415,
+       "types": 254,
+       "class_counts": {
+        "R": 195,
+        "Y": 195,
+        "G": 25
+       },
+       "rate": 53.012
+      }
+     }
+    },
+    "bath": {
+     "n": 1202,
+     "types": 468,
+     "class_counts": {
+      "R": 566,
+      "G": 45,
+      "Y": 591
+     },
+     "rate": 52.9118,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f78v": {
+       "n": 292,
+       "types": 157,
+       "class_counts": {
+        "R": 142,
+        "G": 9,
+        "Y": 141
+       },
+       "rate": 51.3699
+      },
+      "f80r": {
+       "n": 441,
+       "types": 238,
+       "class_counts": {
+        "R": 213,
+        "Y": 216,
+        "G": 12
+       },
+       "rate": 51.7007
+      },
+      "f81r": {
+       "n": 207,
+       "types": 128,
+       "class_counts": {
+        "R": 90,
+        "Y": 108,
+        "G": 9
+       },
+       "rate": 56.5217
+      },
+      "f83v": {
+       "n": 262,
+       "types": 149,
+       "class_counts": {
+        "R": 121,
+        "Y": 126,
+        "G": 15
+       },
+       "rate": 53.8168
+      }
+     }
+    },
+    "cosmo": {
+     "n": 191,
+     "types": 174,
+     "class_counts": {
+      "R": 130,
+      "G": 3,
+      "Y": 58
+     },
+     "rate": 31.9372,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f68r2": {
+       "n": 80,
+       "types": 75,
+       "class_counts": {
+        "R": 53,
+        "G": 2,
+        "Y": 25
+       },
+       "rate": 33.75
+      },
+      "f72v3": {
+       "n": 111,
+       "types": 102,
+       "class_counts": {
+        "R": 77,
+        "Y": 33,
+        "G": 1
+       },
+       "rate": 30.6306
+      }
+     }
+    },
+    "positions": {
+     "pchdoiin": {
+      "count": 1,
+      "first": [
+       [
+        "f104v.1",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.1",
+         1
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "qotchedy": {
+      "count": 24,
+      "first": [
+       [
+        "f66r.79",
+        7
+       ],
+       [
+        "f78r.36",
+        1
+       ],
+       [
+        "f83r.15",
+        8
+       ]
+      ],
+      "held_count": 12,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.8",
+         8
+        ],
+        [
+         "f104v.20",
+         7
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "otcheodar": {
+      "count": 1,
+      "first": [
+       [
+        "f68r2.24",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": [
+        [
+         "f68r2.24",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "all": {
+     "n": 7980,
+     "types": 2575,
+     "class_counts": {
+      "Y": 3669,
+      "R": 3937,
+      "G": 374
+     },
+     "rate": 50.6642,
+     "green_kinds": {
+      "direct": 279,
+      "stem_lost_after_prefix": 56,
+      "order_or_copy_loss": 36,
+      "lock": 3
+     },
+     "green_detail": {
+      "some_possible": 280,
+      "reported_fields_ordered": 279,
+      "no_residue": 267,
+      "reported_ordered_nonempty_residue": 12,
+      "no_reported_stem": 59,
+      "misplaced_fields": 36
+     },
+     "first": {
+      "direct": [
+       "f105r.8",
+       5,
+       {
+        "input": "qokaiin",
+        "fields": [
+         "qok",
+         "aiin",
+         ""
+        ],
+        "color": "G",
+        "kind": "direct",
+        "exact_eligible": [
+         [
+          "qok",
+          "aiin",
+          ""
+         ]
+        ],
+        "rejoined": "qokaiin",
+        "roundtrip": true
+       }
+      ],
+      "stem_lost_after_prefix": [
+       "f105r.19",
+       4,
+       {
+        "input": "saiin",
+        "fields": [
+         "sa",
+         "",
+         "iin"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "saiin",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105r.20",
+       7,
+       {
+        "input": "olfaiin",
+        "fields": [
+         "ol",
+         "aiin",
+         "f"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "olaiinf",
+        "roundtrip": false
+       }
+      ],
+      "lock": [
+       "f105v.9",
+       2,
+       {
+        "input": "qoeees",
+        "fields": [
+         "",
+         "",
+         "qoeees"
+        ],
+        "color": "G",
+        "kind": "lock",
+        "exact_eligible": [],
+        "rejoined": "qoeees",
+        "roundtrip": true
+       }
+      ]
+     },
+     "field_collisions": [
+      [
+       [
+        "",
+        "ched",
+        "l"
+       ],
+       [
+        "chedl",
+        "lched"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "d"
+       ],
+       [
+        "cheod",
+        "dcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "dain"
+       ],
+       [
+        "cheodain",
+        "dcheoain"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "k"
+       ],
+       [
+        "cheok",
+        "kcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "l"
+       ],
+       [
+        "cheol",
+        "lcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "or"
+       ],
+       [
+        "cheoor",
+        "orcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "r"
+       ],
+       [
+        "cheor",
+        "rcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "y"
+       ],
+       [
+        "cheoy",
+        "ycheo"
+       ]
+      ]
+     ]
+    },
+    "pch": {
+     "n": 75,
+     "types": 52,
+     "class_counts": {
+      "G": 36,
+      "Y": 39
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 32,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 32,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "initial_possible": 205,
+    "initial": {
+     "n": 205,
+     "types": 182,
+     "class_counts": {
+      "Y": 60,
+      "R": 125,
+      "G": 20
+     },
+     "rate": 39.0244,
+     "green_kinds": {
+      "stem_lost_after_prefix": 16,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 16,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "initial_pch": {
+     "n": 39,
+     "types": 33,
+     "class_counts": {
+      "G": 20,
+      "Y": 19
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 16,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 16,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "per_face": {
+     "f105r": {
+      "body": {
+       "n": 362,
+       "types": 269,
+       "class_counts": {
+        "Y": 154,
+        "R": 194,
+        "G": 14
+       },
+       "rate": 46.4088
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 2,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f105v": {
+      "body": {
+       "n": 390,
+       "types": 283,
+       "class_counts": {
+        "R": 182,
+        "G": 25,
+        "Y": 183
+       },
+       "rate": 53.3333
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 3,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f106r": {
+      "body": {
+       "n": 421,
+       "types": 297,
+       "class_counts": {
+        "R": 201,
+        "G": 25,
+        "Y": 195
+       },
+       "rate": 52.2565
+      },
+      "pch": {
+       "n": 5,
+       "types": 4,
+       "class_counts": {
+        "G": 4,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f106v": {
+      "body": {
+       "n": 449,
+       "types": 308,
+       "class_counts": {
+        "R": 225,
+        "Y": 198,
+        "G": 26
+       },
+       "rate": 49.8886
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f107r": {
+      "body": {
+       "n": 488,
+       "types": 316,
+       "class_counts": {
+        "Y": 225,
+        "R": 235,
+        "G": 28
+       },
+       "rate": 51.8443
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     },
+     "f107v": {
+      "body": {
+       "n": 455,
+       "types": 256,
+       "class_counts": {
+        "R": 202,
+        "Y": 226,
+        "G": 27
+       },
+       "rate": 55.6044
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f108r": {
+      "body": {
+       "n": 491,
+       "types": 277,
+       "class_counts": {
+        "R": 250,
+        "Y": 230,
+        "G": 11
+       },
+       "rate": 49.0835
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 3,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f108v": {
+      "body": {
+       "n": 566,
+       "types": 298,
+       "class_counts": {
+        "G": 13,
+        "Y": 278,
+        "R": 275
+       },
+       "rate": 51.4134
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f111r": {
+      "body": {
+       "n": 614,
+       "types": 354,
+       "class_counts": {
+        "R": 323,
+        "Y": 272,
+        "G": 19
+       },
+       "rate": 47.3941
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 3,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f111v": {
+      "body": {
+       "n": 561,
+       "types": 306,
+       "class_counts": {
+        "R": 313,
+        "Y": 234,
+        "G": 14
+       },
+       "rate": 44.2068
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f113r": {
+      "body": {
+       "n": 518,
+       "types": 369,
+       "class_counts": {
+        "Y": 226,
+        "R": 268,
+        "G": 24
+       },
+       "rate": 48.2625
+      },
+      "pch": {
+       "n": 9,
+       "types": 8,
+       "class_counts": {
+        "Y": 4,
+        "G": 5
+       },
+       "rate": 100.0
+      }
+     },
+     "f113v": {
+      "body": {
+       "n": 481,
+       "types": 307,
+       "class_counts": {
+        "R": 194,
+        "Y": 250,
+        "G": 37
+       },
+       "rate": 59.6674
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f114r": {
+      "body": {
+       "n": 442,
+       "types": 315,
+       "class_counts": {
+        "Y": 206,
+        "R": 205,
+        "G": 31
+       },
+       "rate": 53.6199
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f114v": {
+      "body": {
+       "n": 362,
+       "types": 268,
+       "class_counts": {
+        "Y": 185,
+        "R": 138,
+        "G": 39
+       },
+       "rate": 61.8785
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "Y": 3,
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f115r": {
+      "body": {
+       "n": 444,
+       "types": 312,
+       "class_counts": {
+        "R": 196,
+        "Y": 223,
+        "G": 25
+       },
+       "rate": 55.8559
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 2,
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f115v": {
+      "body": {
+       "n": 399,
+       "types": 312,
+       "class_counts": {
+        "Y": 171,
+        "G": 13,
+        "R": 215
+       },
+       "rate": 46.1153
+      },
+      "pch": {
+       "n": 8,
+       "types": 8,
+       "class_counts": {
+        "Y": 7,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f116r": {
+      "body": {
+       "n": 537,
+       "types": 267,
+       "class_counts": {
+        "R": 321,
+        "Y": 213,
+        "G": 3
+       },
+       "rate": 40.2235
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     }
+    }
+   }
+  },
+  "ZL": {
+   "input": [
+    "ZL3b-n.txt",
+    "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+   ],
+   "header_raw": "pchdoiin.opcheedy.orar.oltcheey.opchedy.ol.ear.aiir,aly.cheodaiin.cheekain.dam",
+   "start_count": 701,
+   "as_code": {
+    "botany": {
+     "n": 267,
+     "types": 218,
+     "class_counts": {
+      "R": 171,
+      "Y": 90,
+      "G": 6
+     },
+     "rate": 35.9551,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f50r": {
+       "n": 86,
+       "types": 74,
+       "class_counts": {
+        "R": 48,
+        "Y": 34,
+        "G": 4
+       },
+       "rate": 44.186
+      },
+      "f53r": {
+       "n": 52,
+       "types": 48,
+       "class_counts": {
+        "R": 32,
+        "Y": 20
+       },
+       "rate": 38.4615
+      },
+      "f2v": {
+       "n": 48,
+       "types": 40,
+       "class_counts": {
+        "R": 32,
+        "Y": 14,
+        "G": 2
+       },
+       "rate": 33.3333
+      },
+      "f3v": {
+       "n": 81,
+       "types": 72,
+       "class_counts": {
+        "Y": 22,
+        "R": 59
+       },
+       "rate": 27.1605
+      }
+     }
+    },
+    "pharm": {
+     "n": 1330,
+     "types": 725,
+     "class_counts": {
+      "Y": 610,
+      "R": 647,
+      "G": 73
+     },
+     "rate": 51.3534,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f104v": {
+       "n": 438,
+       "types": 316,
+       "class_counts": {
+        "Y": 212,
+        "R": 194,
+        "G": 32
+       },
+       "rate": 55.7078
+      },
+      "f103r": {
+       "n": 499,
+       "types": 297,
+       "class_counts": {
+        "G": 16,
+        "R": 267,
+        "Y": 216
+       },
+       "rate": 46.493
+      },
+      "f112v": {
+       "n": 393,
+       "types": 262,
+       "class_counts": {
+        "R": 186,
+        "Y": 182,
+        "G": 25
+       },
+       "rate": 52.6718
+      }
+     }
+    },
+    "bath": {
+     "n": 1128,
+     "types": 508,
+     "class_counts": {
+      "R": 532,
+      "G": 50,
+      "Y": 546
+     },
+     "rate": 52.8369,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f78v": {
+       "n": 268,
+       "types": 165,
+       "class_counts": {
+        "R": 130,
+        "G": 10,
+        "Y": 128
+       },
+       "rate": 51.4925
+      },
+      "f80r": {
+       "n": 420,
+       "types": 236,
+       "class_counts": {
+        "R": 205,
+        "Y": 203,
+        "G": 12
+       },
+       "rate": 51.1905
+      },
+      "f81r": {
+       "n": 194,
+       "types": 130,
+       "class_counts": {
+        "R": 86,
+        "Y": 96,
+        "G": 12
+       },
+       "rate": 55.6701
+      },
+      "f83v": {
+       "n": 246,
+       "types": 150,
+       "class_counts": {
+        "R": 111,
+        "Y": 119,
+        "G": 16
+       },
+       "rate": 54.878
+      }
+     }
+    },
+    "cosmo": {
+     "n": 187,
+     "types": 170,
+     "class_counts": {
+      "R": 120,
+      "G": 4,
+      "Y": 63
+     },
+     "rate": 35.8289,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f68r2": {
+       "n": 79,
+       "types": 76,
+       "class_counts": {
+        "R": 54,
+        "G": 2,
+        "Y": 23
+       },
+       "rate": 31.6456
+      },
+      "f72v3": {
+       "n": 108,
+       "types": 99,
+       "class_counts": {
+        "R": 66,
+        "Y": 40,
+        "G": 2
+       },
+       "rate": 38.8889
+      }
+     }
+    },
+    "positions": {
+     "pchdoiin": {
+      "count": 1,
+      "first": [
+       [
+        "f104v.1",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.1",
+         1
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "qotchedy": {
+      "count": 24,
+      "first": [
+       [
+        "f41r.1",
+        5
+       ],
+       [
+        "f66r.79",
+        6
+       ],
+       [
+        "f78r.36",
+        1
+       ]
+      ],
+      "held_count": 12,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.8",
+         8
+        ],
+        [
+         "f104v.20",
+         7
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "otcheodar": {
+      "count": 1,
+      "first": [
+       [
+        "f68r2.24",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": [
+        [
+         "f68r2.24",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "all": {
+     "n": 7545,
+     "types": 2912,
+     "class_counts": {
+      "Y": 3450,
+      "R": 3684,
+      "G": 411
+     },
+     "rate": 51.173,
+     "green_kinds": {
+      "stem_lost_after_prefix": 54,
+      "direct": 275,
+      "order_or_copy_loss": 79,
+      "lock": 3
+     },
+     "green_detail": {
+      "no_reported_stem": 57,
+      "some_possible": 276,
+      "reported_fields_ordered": 275,
+      "no_residue": 265,
+      "reported_ordered_nonempty_residue": 10,
+      "misplaced_fields": 79
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.7",
+       9,
+       {
+        "input": "saiin",
+        "fields": [
+         "sa",
+         "",
+         "iin"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "saiin",
+        "roundtrip": true
+       }
+      ],
+      "direct": [
+       "f105r.8",
+       4,
+       {
+        "input": "qokaiin",
+        "fields": [
+         "qok",
+         "aiin",
+         ""
+        ],
+        "color": "G",
+        "kind": "direct",
+        "exact_eligible": [
+         [
+          "qok",
+          "aiin",
+          ""
+         ]
+        ],
+        "rejoined": "qokaiin",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105r.20",
+       6,
+       {
+        "input": "olfaiin",
+        "fields": [
+         "ol",
+         "aiin",
+         "f"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "olaiinf",
+        "roundtrip": false
+       }
+      ],
+      "lock": [
+       "f105v.9",
+       2,
+       {
+        "input": "qoeees",
+        "fields": [
+         "",
+         "",
+         "qoeees"
+        ],
+        "color": "G",
+        "kind": "lock",
+        "exact_eligible": [],
+        "rejoined": "qoeees",
+        "roundtrip": true
+       }
+      ]
+     },
+     "field_collisions": [
+      [
+       [
+        "",
+        "aiin",
+        "y"
+       ],
+       [
+        "aiiny",
+        "yaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "d"
+       ],
+       [
+        "cheod",
+        "dcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "k"
+       ],
+       [
+        "cheok",
+        "kcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "l"
+       ],
+       [
+        "cheol",
+        "lcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "r"
+       ],
+       [
+        "cheor",
+        "rcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "y,l"
+       ],
+       [
+        "y,cheol",
+        "ycheo,l"
+       ]
+      ]
+     ]
+    },
+    "pch": {
+     "n": 69,
+     "types": 53,
+     "class_counts": {
+      "G": 36,
+      "Y": 33
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 31,
+      "order_or_copy_loss": 5
+     },
+     "green_detail": {
+      "no_reported_stem": 31,
+      "misplaced_fields": 5
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "initial_possible": 204,
+    "initial": {
+     "n": 204,
+     "types": 186,
+     "class_counts": {
+      "Y": 63,
+      "R": 119,
+      "G": 22
+     },
+     "rate": 41.6667,
+     "green_kinds": {
+      "stem_lost_after_prefix": 18,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 18,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "initial_pch": {
+     "n": 40,
+     "types": 35,
+     "class_counts": {
+      "G": 22,
+      "Y": 18
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 18,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 18,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "per_face": {
+     "f105r": {
+      "body": {
+       "n": 349,
+       "types": 274,
+       "class_counts": {
+        "Y": 147,
+        "R": 188,
+        "G": 14
+       },
+       "rate": 46.1318
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f105v": {
+      "body": {
+       "n": 373,
+       "types": 277,
+       "class_counts": {
+        "R": 171,
+        "G": 26,
+        "Y": 176
+       },
+       "rate": 54.1555
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 3,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f106r": {
+      "body": {
+       "n": 398,
+       "types": 302,
+       "class_counts": {
+        "R": 186,
+        "G": 31,
+        "Y": 181
+       },
+       "rate": 53.2663
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 4
+       },
+       "rate": 100.0
+      }
+     },
+     "f106v": {
+      "body": {
+       "n": 408,
+       "types": 303,
+       "class_counts": {
+        "R": 203,
+        "G": 29,
+        "Y": 176
+       },
+       "rate": 50.2451
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f107r": {
+      "body": {
+       "n": 452,
+       "types": 323,
+       "class_counts": {
+        "Y": 208,
+        "R": 213,
+        "G": 31
+       },
+       "rate": 52.8761
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f107v": {
+      "body": {
+       "n": 431,
+       "types": 269,
+       "class_counts": {
+        "R": 190,
+        "Y": 211,
+        "G": 30
+       },
+       "rate": 55.9165
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f108r": {
+      "body": {
+       "n": 463,
+       "types": 285,
+       "class_counts": {
+        "R": 237,
+        "Y": 212,
+        "G": 14
+       },
+       "rate": 48.8121
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 3,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f108v": {
+      "body": {
+       "n": 535,
+       "types": 306,
+       "class_counts": {
+        "G": 14,
+        "Y": 258,
+        "R": 263
+       },
+       "rate": 50.8411
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f111r": {
+      "body": {
+       "n": 574,
+       "types": 365,
+       "class_counts": {
+        "R": 301,
+        "Y": 252,
+        "G": 21
+       },
+       "rate": 47.561
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f111v": {
+      "body": {
+       "n": 522,
+       "types": 312,
+       "class_counts": {
+        "R": 289,
+        "Y": 216,
+        "G": 17
+       },
+       "rate": 44.636
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f113r": {
+      "body": {
+       "n": 491,
+       "types": 366,
+       "class_counts": {
+        "Y": 212,
+        "R": 254,
+        "G": 25
+       },
+       "rate": 48.2688
+      },
+      "pch": {
+       "n": 9,
+       "types": 8,
+       "class_counts": {
+        "Y": 3,
+        "G": 6
+       },
+       "rate": 100.0
+      }
+     },
+     "f113v": {
+      "body": {
+       "n": 453,
+       "types": 318,
+       "class_counts": {
+        "R": 189,
+        "Y": 225,
+        "G": 39
+       },
+       "rate": 58.2781
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "Y": 2,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f114r": {
+      "body": {
+       "n": 411,
+       "types": 320,
+       "class_counts": {
+        "Y": 192,
+        "R": 185,
+        "G": 34
+       },
+       "rate": 54.9878
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f114v": {
+      "body": {
+       "n": 354,
+       "types": 269,
+       "class_counts": {
+        "Y": 180,
+        "R": 133,
+        "G": 41
+       },
+       "rate": 62.4294
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "Y": 3,
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f115r": {
+      "body": {
+       "n": 432,
+       "types": 316,
+       "class_counts": {
+        "R": 190,
+        "Y": 215,
+        "G": 27
+       },
+       "rate": 56.0185
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 2,
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f115v": {
+      "body": {
+       "n": 380,
+       "types": 308,
+       "class_counts": {
+        "Y": 172,
+        "G": 13,
+        "R": 195
+       },
+       "rate": 48.6842
+      },
+      "pch": {
+       "n": 6,
+       "types": 6,
+       "class_counts": {
+        "Y": 5,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f116r": {
+      "body": {
+       "n": 519,
+       "types": 277,
+       "class_counts": {
+        "R": 297,
+        "Y": 217,
+        "G": 5
+       },
+       "rate": 42.7746
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     }
+    }
+   },
+   "clean_split": {
+    "botany": {
+     "n": 287,
+     "types": 213,
+     "class_counts": {
+      "R": 182,
+      "Y": 100,
+      "G": 5
+     },
+     "rate": 36.5854,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f50r": {
+       "n": 88,
+       "types": 74,
+       "class_counts": {
+        "R": 48,
+        "Y": 37,
+        "G": 3
+       },
+       "rate": 45.4545
+      },
+      "f53r": {
+       "n": 55,
+       "types": 51,
+       "class_counts": {
+        "R": 33,
+        "Y": 22
+       },
+       "rate": 40.0
+      },
+      "f2v": {
+       "n": 60,
+       "types": 46,
+       "class_counts": {
+        "R": 41,
+        "Y": 17,
+        "G": 2
+       },
+       "rate": 31.6667
+      },
+      "f3v": {
+       "n": 84,
+       "types": 74,
+       "class_counts": {
+        "Y": 24,
+        "R": 60
+       },
+       "rate": 28.5714
+      }
+     }
+    },
+    "pharm": {
+     "n": 1381,
+     "types": 648,
+     "class_counts": {
+      "Y": 649,
+      "R": 660,
+      "G": 72
+     },
+     "rate": 52.2085,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f104v": {
+       "n": 462,
+       "types": 298,
+       "class_counts": {
+        "Y": 233,
+        "R": 198,
+        "G": 31
+       },
+       "rate": 57.1429
+      },
+      "f103r": {
+       "n": 512,
+       "types": 275,
+       "class_counts": {
+        "G": 16,
+        "R": 273,
+        "Y": 223
+       },
+       "rate": 46.6797
+      },
+      "f112v": {
+       "n": 407,
+       "types": 252,
+       "class_counts": {
+        "R": 189,
+        "Y": 193,
+        "G": 25
+       },
+       "rate": 53.5627
+      }
+     }
+    },
+    "bath": {
+     "n": 1194,
+     "types": 453,
+     "class_counts": {
+      "G": 43,
+      "Y": 610,
+      "R": 541
+     },
+     "rate": 54.6901,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f78v": {
+       "n": 291,
+       "types": 157,
+       "class_counts": {
+        "G": 8,
+        "Y": 148,
+        "R": 135
+       },
+       "rate": 53.6082
+      },
+      "f80r": {
+       "n": 437,
+       "types": 229,
+       "class_counts": {
+        "R": 202,
+        "Y": 223,
+        "G": 12
+       },
+       "rate": 53.7757
+      },
+      "f81r": {
+       "n": 209,
+       "types": 128,
+       "class_counts": {
+        "R": 89,
+        "Y": 112,
+        "G": 8
+       },
+       "rate": 57.4163
+      },
+      "f83v": {
+       "n": 257,
+       "types": 142,
+       "class_counts": {
+        "R": 115,
+        "Y": 127,
+        "G": 15
+       },
+       "rate": 55.2529
+      }
+     }
+    },
+    "cosmo": {
+     "n": 186,
+     "types": 162,
+     "class_counts": {
+      "R": 116,
+      "G": 4,
+      "Y": 66
+     },
+     "rate": 37.6344,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f68r2": {
+       "n": 76,
+       "types": 72,
+       "class_counts": {
+        "R": 48,
+        "G": 2,
+        "Y": 26
+       },
+       "rate": 36.8421
+      },
+      "f72v3": {
+       "n": 110,
+       "types": 95,
+       "class_counts": {
+        "R": 68,
+        "Y": 40,
+        "G": 2
+       },
+       "rate": 38.1818
+      }
+     }
+    },
+    "positions": {
+     "pchdoiin": {
+      "count": 1,
+      "first": [
+       [
+        "f104v.1",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.1",
+         1
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "qotchedy": {
+      "count": 25,
+      "first": [
+       [
+        "f41r.1",
+        7
+       ],
+       [
+        "f66r.79",
+        7
+       ],
+       [
+        "f78r.36",
+        1
+       ]
+      ],
+      "held_count": 12,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.8",
+         8
+        ],
+        [
+         "f104v.20",
+         7
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "otcheodar": {
+      "count": 1,
+      "first": [
+       [
+        "f68r2.24",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": [
+        [
+         "f68r2.24",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "all": {
+     "n": 7956,
+     "types": 2448,
+     "class_counts": {
+      "R": 3770,
+      "Y": 3806,
+      "G": 380
+     },
+     "rate": 52.6144,
+     "green_kinds": {
+      "stem_lost_after_prefix": 55,
+      "direct": 279,
+      "order_or_copy_loss": 43,
+      "lock": 3
+     },
+     "green_detail": {
+      "no_reported_stem": 58,
+      "some_possible": 280,
+      "reported_fields_ordered": 279,
+      "no_residue": 269,
+      "reported_ordered_nonempty_residue": 10,
+      "misplaced_fields": 43
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.7",
+       9,
+       {
+        "input": "saiin",
+        "fields": [
+         "sa",
+         "",
+         "iin"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "saiin",
+        "roundtrip": true
+       }
+      ],
+      "direct": [
+       "f105r.8",
+       5,
+       {
+        "input": "qokaiin",
+        "fields": [
+         "qok",
+         "aiin",
+         ""
+        ],
+        "color": "G",
+        "kind": "direct",
+        "exact_eligible": [
+         [
+          "qok",
+          "aiin",
+          ""
+         ]
+        ],
+        "rejoined": "qokaiin",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105r.20",
+       8,
+       {
+        "input": "olfaiin",
+        "fields": [
+         "ol",
+         "aiin",
+         "f"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "olaiinf",
+        "roundtrip": false
+       }
+      ],
+      "lock": [
+       "f105v.9",
+       2,
+       {
+        "input": "qoeees",
+        "fields": [
+         "",
+         "",
+         "qoeees"
+        ],
+        "color": "G",
+        "kind": "lock",
+        "exact_eligible": [],
+        "rejoined": "qoeees",
+        "roundtrip": true
+       }
+      ]
+     },
+     "field_collisions": [
+      [
+       [
+        "",
+        "aiin",
+        "os"
+       ],
+       [
+        "aiinos",
+        "osaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "aiin",
+        "y"
+       ],
+       [
+        "aiiny",
+        "yaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "ched",
+        "l"
+       ],
+       [
+        "chedl",
+        "lched"
+       ]
+      ],
+      [
+       [
+        "",
+        "chedy",
+        "o"
+       ],
+       [
+        "chedyo",
+        "ochedy"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "d"
+       ],
+       [
+        "cheod",
+        "dcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "k"
+       ],
+       [
+        "cheok",
+        "kcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "l"
+       ],
+       [
+        "cheol",
+        "lcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "r"
+       ],
+       [
+        "cheor",
+        "rcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "t"
+       ],
+       [
+        "cheot",
+        "tcheo"
+       ]
+      ]
+     ]
+    },
+    "pch": {
+     "n": 69,
+     "types": 49,
+     "class_counts": {
+      "G": 36,
+      "Y": 33
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 32,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 32,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "initial_possible": 204,
+    "initial": {
+     "n": 195,
+     "types": 175,
+     "class_counts": {
+      "R": 115,
+      "G": 22,
+      "Y": 58
+     },
+     "rate": 41.0256,
+     "green_kinds": {
+      "stem_lost_after_prefix": 18,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 18,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "initial_pch": {
+     "n": 37,
+     "types": 32,
+     "class_counts": {
+      "G": 22,
+      "Y": 15
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 18,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 18,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "per_face": {
+     "f105r": {
+      "body": {
+       "n": 362,
+       "types": 259,
+       "class_counts": {
+        "R": 189,
+        "Y": 158,
+        "G": 15
+       },
+       "rate": 47.7901
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f105v": {
+      "body": {
+       "n": 390,
+       "types": 276,
+       "class_counts": {
+        "R": 177,
+        "G": 26,
+        "Y": 187
+       },
+       "rate": 54.6154
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 3,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f106r": {
+      "body": {
+       "n": 424,
+       "types": 299,
+       "class_counts": {
+        "R": 196,
+        "G": 26,
+        "Y": 202
+       },
+       "rate": 53.7736
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 4,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f106v": {
+      "body": {
+       "n": 437,
+       "types": 308,
+       "class_counts": {
+        "R": 218,
+        "G": 27,
+        "Y": 192
+       },
+       "rate": 50.1144
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f107r": {
+      "body": {
+       "n": 476,
+       "types": 308,
+       "class_counts": {
+        "Y": 230,
+        "R": 219,
+        "G": 27
+       },
+       "rate": 53.9916
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f107v": {
+      "body": {
+       "n": 457,
+       "types": 255,
+       "class_counts": {
+        "R": 196,
+        "Y": 234,
+        "G": 27
+       },
+       "rate": 57.1116
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f108r": {
+      "body": {
+       "n": 484,
+       "types": 271,
+       "class_counts": {
+        "R": 242,
+        "Y": 229,
+        "G": 13
+       },
+       "rate": 50.0
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 3,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f108v": {
+      "body": {
+       "n": 564,
+       "types": 288,
+       "class_counts": {
+        "G": 13,
+        "Y": 282,
+        "R": 269
+       },
+       "rate": 52.305
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f111r": {
+      "body": {
+       "n": 610,
+       "types": 345,
+       "class_counts": {
+        "R": 306,
+        "Y": 284,
+        "G": 20
+       },
+       "rate": 49.8361
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 3,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f111v": {
+      "body": {
+       "n": 554,
+       "types": 294,
+       "class_counts": {
+        "R": 299,
+        "Y": 239,
+        "G": 16
+       },
+       "rate": 46.0289
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f113r": {
+      "body": {
+       "n": 518,
+       "types": 361,
+       "class_counts": {
+        "R": 261,
+        "Y": 232,
+        "G": 25
+       },
+       "rate": 49.6139
+      },
+      "pch": {
+       "n": 8,
+       "types": 7,
+       "class_counts": {
+        "Y": 2,
+        "G": 6
+       },
+       "rate": 100.0
+      }
+     },
+     "f113v": {
+      "body": {
+       "n": 489,
+       "types": 306,
+       "class_counts": {
+        "R": 187,
+        "Y": 269,
+        "G": 33
+       },
+       "rate": 61.7587
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 1,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f114r": {
+      "body": {
+       "n": 436,
+       "types": 303,
+       "class_counts": {
+        "Y": 214,
+        "R": 191,
+        "G": 31
+       },
+       "rate": 56.1927
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f114v": {
+      "body": {
+       "n": 367,
+       "types": 259,
+       "class_counts": {
+        "Y": 198,
+        "R": 131,
+        "G": 38
+       },
+       "rate": 64.3052
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "Y": 3,
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f115r": {
+      "body": {
+       "n": 453,
+       "types": 305,
+       "class_counts": {
+        "R": 195,
+        "Y": 233,
+        "G": 25
+       },
+       "rate": 56.9536
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 2,
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f115v": {
+      "body": {
+       "n": 400,
+       "types": 307,
+       "class_counts": {
+        "Y": 187,
+        "G": 13,
+        "R": 200
+       },
+       "rate": 50.0
+      },
+      "pch": {
+       "n": 8,
+       "types": 8,
+       "class_counts": {
+        "Y": 7,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f116r": {
+      "body": {
+       "n": 535,
+       "types": 258,
+       "class_counts": {
+        "R": 294,
+        "Y": 236,
+        "G": 5
+       },
+       "rate": 45.0467
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     }
+    }
+   },
+   "clean_join": {
+    "botany": {
+     "n": 266,
+     "types": 210,
+     "class_counts": {
+      "R": 170,
+      "Y": 89,
+      "G": 7
+     },
+     "rate": 36.0902,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f50r": {
+       "n": 83,
+       "types": 71,
+       "class_counts": {
+        "R": 46,
+        "Y": 32,
+        "G": 5
+       },
+       "rate": 44.5783
+      },
+      "f53r": {
+       "n": 50,
+       "types": 46,
+       "class_counts": {
+        "Y": 20,
+        "R": 30
+       },
+       "rate": 40.0
+      },
+      "f2v": {
+       "n": 53,
+       "types": 42,
+       "class_counts": {
+        "R": 36,
+        "Y": 15,
+        "G": 2
+       },
+       "rate": 32.0755
+      },
+      "f3v": {
+       "n": 80,
+       "types": 70,
+       "class_counts": {
+        "Y": 22,
+        "R": 58
+       },
+       "rate": 27.5
+      }
+     }
+    },
+    "pharm": {
+     "n": 1282,
+     "types": 668,
+     "class_counts": {
+      "Y": 600,
+      "R": 609,
+      "G": 73
+     },
+     "rate": 52.4961,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f104v": {
+       "n": 423,
+       "types": 299,
+       "class_counts": {
+        "Y": 209,
+        "R": 183,
+        "G": 31
+       },
+       "rate": 56.7376
+      },
+      "f103r": {
+       "n": 479,
+       "types": 274,
+       "class_counts": {
+        "G": 17,
+        "R": 252,
+        "Y": 210
+       },
+       "rate": 47.3904
+      },
+      "f112v": {
+       "n": 380,
+       "types": 248,
+       "class_counts": {
+        "R": 174,
+        "Y": 181,
+        "G": 25
+       },
+       "rate": 54.2105
+      }
+     }
+    },
+    "bath": {
+     "n": 1113,
+     "types": 479,
+     "class_counts": {
+      "G": 50,
+      "Y": 544,
+      "R": 519
+     },
+     "rate": 53.3693,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f78v": {
+       "n": 265,
+       "types": 158,
+       "class_counts": {
+        "G": 10,
+        "Y": 128,
+        "R": 127
+       },
+       "rate": 52.0755
+      },
+      "f80r": {
+       "n": 412,
+       "types": 227,
+       "class_counts": {
+        "R": 197,
+        "Y": 203,
+        "G": 12
+       },
+       "rate": 52.1845
+      },
+      "f81r": {
+       "n": 193,
+       "types": 128,
+       "class_counts": {
+        "R": 85,
+        "Y": 96,
+        "G": 12
+       },
+       "rate": 55.9585
+      },
+      "f83v": {
+       "n": 243,
+       "types": 145,
+       "class_counts": {
+        "R": 110,
+        "Y": 117,
+        "G": 16
+       },
+       "rate": 54.7325
+      }
+     }
+    },
+    "cosmo": {
+     "n": 173,
+     "types": 155,
+     "class_counts": {
+      "R": 108,
+      "G": 4,
+      "Y": 61
+     },
+     "rate": 37.5723,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f68r2": {
+       "n": 74,
+       "types": 71,
+       "class_counts": {
+        "R": 48,
+        "G": 2,
+        "Y": 24
+       },
+       "rate": 35.1351
+      },
+      "f72v3": {
+       "n": 99,
+       "types": 90,
+       "class_counts": {
+        "R": 60,
+        "Y": 37,
+        "G": 2
+       },
+       "rate": 39.3939
+      }
+     }
+    },
+    "positions": {
+     "pchdoiin": {
+      "count": 1,
+      "first": [
+       [
+        "f104v.1",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.1",
+         1
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "qotchedy": {
+      "count": 24,
+      "first": [
+       [
+        "f41r.1",
+        6
+       ],
+       [
+        "f66r.79",
+        6
+       ],
+       [
+        "f78r.36",
+        1
+       ]
+      ],
+      "held_count": 12,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.8",
+         8
+        ],
+        [
+         "f104v.20",
+         7
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "otcheodar": {
+      "count": 1,
+      "first": [
+       [
+        "f68r2.24",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": [
+        [
+         "f68r2.24",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "all": {
+     "n": 7361,
+     "types": 2638,
+     "class_counts": {
+      "R": 3531,
+      "Y": 3416,
+      "G": 414
+     },
+     "rate": 52.031,
+     "green_kinds": {
+      "stem_lost_after_prefix": 56,
+      "direct": 288,
+      "order_or_copy_loss": 67,
+      "lock": 3
+     },
+     "green_detail": {
+      "no_reported_stem": 59,
+      "some_possible": 289,
+      "reported_fields_ordered": 288,
+      "no_residue": 274,
+      "reported_ordered_nonempty_residue": 14,
+      "misplaced_fields": 67
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.7",
+       9,
+       {
+        "input": "saiin",
+        "fields": [
+         "sa",
+         "",
+         "iin"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "saiin",
+        "roundtrip": true
+       }
+      ],
+      "direct": [
+       "f105r.8",
+       4,
+       {
+        "input": "qokaiin",
+        "fields": [
+         "qok",
+         "aiin",
+         ""
+        ],
+        "color": "G",
+        "kind": "direct",
+        "exact_eligible": [
+         [
+          "qok",
+          "aiin",
+          ""
+         ]
+        ],
+        "rejoined": "qokaiin",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105r.20",
+       6,
+       {
+        "input": "olfaiin",
+        "fields": [
+         "ol",
+         "aiin",
+         "f"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "olaiinf",
+        "roundtrip": false
+       }
+      ],
+      "lock": [
+       "f105v.9",
+       2,
+       {
+        "input": "qoeees",
+        "fields": [
+         "",
+         "",
+         "qoeees"
+        ],
+        "color": "G",
+        "kind": "lock",
+        "exact_eligible": [],
+        "rejoined": "qoeees",
+        "roundtrip": true
+       }
+      ]
+     },
+     "field_collisions": [
+      [
+       [
+        "",
+        "aiin",
+        "y"
+       ],
+       [
+        "aiiny",
+        "yaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "d"
+       ],
+       [
+        "cheod",
+        "dcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "k"
+       ],
+       [
+        "cheok",
+        "kcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "l"
+       ],
+       [
+        "cheol",
+        "lcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "or"
+       ],
+       [
+        "cheoor",
+        "orcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "r"
+       ],
+       [
+        "cheor",
+        "rcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "y"
+       ],
+       [
+        "cheoy",
+        "ycheo"
+       ]
+      ]
+     ]
+    },
+    "pch": {
+     "n": 65,
+     "types": 49,
+     "class_counts": {
+      "G": 36,
+      "Y": 29
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 31,
+      "order_or_copy_loss": 5
+     },
+     "green_detail": {
+      "no_reported_stem": 31,
+      "misplaced_fields": 5
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "initial_possible": 204,
+    "initial": {
+     "n": 195,
+     "types": 177,
+     "class_counts": {
+      "R": 115,
+      "G": 22,
+      "Y": 58
+     },
+     "rate": 41.0256,
+     "green_kinds": {
+      "stem_lost_after_prefix": 18,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 18,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "initial_pch": {
+     "n": 37,
+     "types": 32,
+     "class_counts": {
+      "G": 22,
+      "Y": 15
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 18,
+      "order_or_copy_loss": 4
+     },
+     "green_detail": {
+      "no_reported_stem": 18,
+      "misplaced_fields": 4
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "per_face": {
+     "f105r": {
+      "body": {
+       "n": 340,
+       "types": 262,
+       "class_counts": {
+        "R": 181,
+        "Y": 144,
+        "G": 15
+       },
+       "rate": 46.7647
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f105v": {
+      "body": {
+       "n": 364,
+       "types": 268,
+       "class_counts": {
+        "R": 163,
+        "G": 26,
+        "Y": 175
+       },
+       "rate": 55.2198
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 3,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f106r": {
+      "body": {
+       "n": 390,
+       "types": 294,
+       "class_counts": {
+        "R": 180,
+        "G": 31,
+        "Y": 179
+       },
+       "rate": 53.8462
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 4
+       },
+       "rate": 100.0
+      }
+     },
+     "f106v": {
+      "body": {
+       "n": 401,
+       "types": 294,
+       "class_counts": {
+        "R": 197,
+        "G": 29,
+        "Y": 175
+       },
+       "rate": 50.8728
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f107r": {
+      "body": {
+       "n": 441,
+       "types": 307,
+       "class_counts": {
+        "Y": 208,
+        "R": 202,
+        "G": 31
+       },
+       "rate": 54.195
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f107v": {
+      "body": {
+       "n": 426,
+       "types": 261,
+       "class_counts": {
+        "R": 185,
+        "Y": 211,
+        "G": 30
+       },
+       "rate": 56.5728
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f108r": {
+      "body": {
+       "n": 453,
+       "types": 273,
+       "class_counts": {
+        "R": 230,
+        "Y": 209,
+        "G": 14
+       },
+       "rate": 49.2274
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 3,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f108v": {
+      "body": {
+       "n": 523,
+       "types": 291,
+       "class_counts": {
+        "G": 14,
+        "Y": 254,
+        "R": 255
+       },
+       "rate": 51.2428
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f111r": {
+      "body": {
+       "n": 560,
+       "types": 349,
+       "class_counts": {
+        "R": 288,
+        "Y": 251,
+        "G": 21
+       },
+       "rate": 48.5714
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f111v": {
+      "body": {
+       "n": 508,
+       "types": 295,
+       "class_counts": {
+        "R": 276,
+        "Y": 215,
+        "G": 17
+       },
+       "rate": 45.6693
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f113r": {
+      "body": {
+       "n": 480,
+       "types": 354,
+       "class_counts": {
+        "R": 243,
+        "Y": 211,
+        "G": 26
+       },
+       "rate": 49.375
+      },
+      "pch": {
+       "n": 8,
+       "types": 7,
+       "class_counts": {
+        "Y": 2,
+        "G": 6
+       },
+       "rate": 100.0
+      }
+     },
+     "f113v": {
+      "body": {
+       "n": 440,
+       "types": 295,
+       "class_counts": {
+        "R": 178,
+        "Y": 222,
+        "G": 40
+       },
+       "rate": 59.5455
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 1,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f114r": {
+      "body": {
+       "n": 395,
+       "types": 301,
+       "class_counts": {
+        "Y": 189,
+        "R": 172,
+        "G": 34
+       },
+       "rate": 56.4557
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f114v": {
+      "body": {
+       "n": 345,
+       "types": 256,
+       "class_counts": {
+        "Y": 178,
+        "R": 126,
+        "G": 41
+       },
+       "rate": 63.4783
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "Y": 3,
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f115r": {
+      "body": {
+       "n": 424,
+       "types": 308,
+       "class_counts": {
+        "R": 186,
+        "Y": 211,
+        "G": 27
+       },
+       "rate": 56.1321
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 2,
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f115v": {
+      "body": {
+       "n": 370,
+       "types": 298,
+       "class_counts": {
+        "Y": 171,
+        "G": 13,
+        "R": 186
+       },
+       "rate": 49.7297
+      },
+      "pch": {
+       "n": 6,
+       "types": 6,
+       "class_counts": {
+        "Y": 5,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f116r": {
+      "body": {
+       "n": 501,
+       "types": 255,
+       "class_counts": {
+        "R": 283,
+        "Y": 213,
+        "G": 5
+       },
+       "rate": 43.513
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     }
+    }
+   }
+  },
+  "RF": {
+   "input": [
+    "structure/RF1b-e.txt",
+    "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782"
+   ],
+   "header_raw": "pchd@221;iin.opcheedy.or,ar.oltcheey.opchedy.ol.ear.aiir.aly.cheodaiin.cheekain.dom",
+   "start_count": 0,
+   "as_code": {
+    "botany": {
+     "n": 273,
+     "types": 217,
+     "class_counts": {
+      "R": 179,
+      "Y": 89,
+      "G": 5
+     },
+     "rate": 34.4322,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f50r": {
+       "n": 87,
+       "types": 76,
+       "class_counts": {
+        "R": 53,
+        "Y": 31,
+        "G": 3
+       },
+       "rate": 39.0805
+      },
+      "f53r": {
+       "n": 53,
+       "types": 49,
+       "class_counts": {
+        "R": 33,
+        "Y": 20
+       },
+       "rate": 37.7358
+      },
+      "f2v": {
+       "n": 50,
+       "types": 39,
+       "class_counts": {
+        "R": 33,
+        "Y": 15,
+        "G": 2
+       },
+       "rate": 34.0
+      },
+      "f3v": {
+       "n": 83,
+       "types": 74,
+       "class_counts": {
+        "Y": 23,
+        "R": 60
+       },
+       "rate": 27.7108
+      }
+     }
+    },
+    "pharm": {
+     "n": 1398,
+     "types": 750,
+     "class_counts": {
+      "Y": 623,
+      "R": 709,
+      "G": 66
+     },
+     "rate": 49.2847,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f104v": {
+       "n": 467,
+       "types": 320,
+       "class_counts": {
+        "Y": 223,
+        "R": 214,
+        "G": 30
+       },
+       "rate": 54.1756
+      },
+      "f103r": {
+       "n": 522,
+       "types": 309,
+       "class_counts": {
+        "G": 15,
+        "R": 287,
+        "Y": 220
+       },
+       "rate": 45.0192
+      },
+      "f112v": {
+       "n": 409,
+       "types": 285,
+       "class_counts": {
+        "R": 208,
+        "Y": 180,
+        "G": 21
+       },
+       "rate": 49.1443
+      }
+     }
+    },
+    "bath": {
+     "n": 1195,
+     "types": 547,
+     "class_counts": {
+      "R": 585,
+      "G": 37,
+      "Y": 573
+     },
+     "rate": 51.046,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f78v": {
+       "n": 289,
+       "types": 181,
+       "class_counts": {
+        "R": 147,
+        "G": 8,
+        "Y": 134
+       },
+       "rate": 49.1349
+      },
+      "f80r": {
+       "n": 438,
+       "types": 262,
+       "class_counts": {
+        "R": 218,
+        "Y": 210,
+        "G": 10
+       },
+       "rate": 50.2283
+      },
+      "f81r": {
+       "n": 209,
+       "types": 145,
+       "class_counts": {
+        "R": 94,
+        "Y": 110,
+        "G": 5
+       },
+       "rate": 55.0239
+      },
+      "f83v": {
+       "n": 259,
+       "types": 159,
+       "class_counts": {
+        "R": 126,
+        "Y": 119,
+        "G": 14
+       },
+       "rate": 51.3514
+      }
+     }
+    },
+    "cosmo": {
+     "n": 197,
+     "types": 180,
+     "class_counts": {
+      "R": 134,
+      "G": 4,
+      "Y": 59
+     },
+     "rate": 31.9797,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f68r2": {
+       "n": 79,
+       "types": 76,
+       "class_counts": {
+        "R": 55,
+        "G": 2,
+        "Y": 22
+       },
+       "rate": 30.3797
+      },
+      "f72v3": {
+       "n": 118,
+       "types": 109,
+       "class_counts": {
+        "R": 79,
+        "Y": 37,
+        "G": 2
+       },
+       "rate": 33.0508
+      }
+     }
+    },
+    "positions": {
+     "pchdoiin": {
+      "count": 0,
+      "first": [],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "qotchedy": {
+      "count": 18,
+      "first": [
+       [
+        "f66r.79",
+        7
+       ],
+       [
+        "f78r.36",
+        1
+       ],
+       [
+        "f84r.25",
+        2
+       ]
+      ],
+      "held_count": 10,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.20",
+         7
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "otcheodar": {
+      "count": 1,
+      "first": [
+       [
+        "f68r2.24",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": [
+        [
+         "f68r2.24",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "all": {
+     "n": 7926,
+     "types": 2996,
+     "class_counts": {
+      "Y": 3553,
+      "R": 4001,
+      "G": 372
+     },
+     "rate": 49.5206,
+     "green_kinds": {
+      "stem_lost_after_prefix": 53,
+      "direct": 267,
+      "order_or_copy_loss": 49,
+      "lock": 3
+     },
+     "green_detail": {
+      "no_reported_stem": 56,
+      "some_possible": 268,
+      "reported_fields_ordered": 267,
+      "no_residue": 252,
+      "reported_ordered_nonempty_residue": 15,
+      "misplaced_fields": 49
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.7",
+       9,
+       {
+        "input": "saiin",
+        "fields": [
+         "sa",
+         "",
+         "iin"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "saiin",
+        "roundtrip": true
+       }
+      ],
+      "direct": [
+       "f105r.8",
+       5,
+       {
+        "input": "qokaiin",
+        "fields": [
+         "qok",
+         "aiin",
+         ""
+        ],
+        "color": "G",
+        "kind": "direct",
+        "exact_eligible": [
+         [
+          "qok",
+          "aiin",
+          ""
+         ]
+        ],
+        "rejoined": "qokaiin",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105r.20",
+       8,
+       {
+        "input": "olfaiin",
+        "fields": [
+         "ol",
+         "aiin",
+         "f"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "olaiinf",
+        "roundtrip": false
+       }
+      ],
+      "lock": [
+       "f105v.9",
+       2,
+       {
+        "input": "qoeees",
+        "fields": [
+         "",
+         "",
+         "qoeees"
+        ],
+        "color": "G",
+        "kind": "lock",
+        "exact_eligible": [],
+        "rejoined": "qoeees",
+        "roundtrip": true
+       }
+      ]
+     },
+     "field_collisions": [
+      [
+       [
+        "",
+        "aiin",
+        "al"
+       ],
+       [
+        "aiinal",
+        "alaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "aiin",
+        "os"
+       ],
+       [
+        "aiinos",
+        "osaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "aiin",
+        "y"
+       ],
+       [
+        "aiiny",
+        "yaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "d"
+       ],
+       [
+        "cheod",
+        "dcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "k"
+       ],
+       [
+        "cheok",
+        "kcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "l"
+       ],
+       [
+        "cheol",
+        "lcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "t"
+       ],
+       [
+        "cheot",
+        "tcheo"
+       ]
+      ]
+     ]
+    },
+    "pch": {
+     "n": 72,
+     "types": 56,
+     "class_counts": {
+      "G": 36,
+      "Y": 36
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 31,
+      "order_or_copy_loss": 5
+     },
+     "green_detail": {
+      "no_reported_stem": 31,
+      "misplaced_fields": 5
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "per_face": {
+     "f105r": {
+      "body": {
+       "n": 363,
+       "types": 288,
+       "class_counts": {
+        "Y": 153,
+        "R": 197,
+        "G": 13
+       },
+       "rate": 45.73
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f105v": {
+      "body": {
+       "n": 392,
+       "types": 283,
+       "class_counts": {
+        "R": 184,
+        "G": 26,
+        "Y": 182
+       },
+       "rate": 53.0612
+      },
+      "pch": {
+       "n": 6,
+       "types": 6,
+       "class_counts": {
+        "G": 4,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f106r": {
+      "body": {
+       "n": 420,
+       "types": 320,
+       "class_counts": {
+        "R": 200,
+        "G": 25,
+        "Y": 195
+       },
+       "rate": 52.381
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 4,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f106v": {
+      "body": {
+       "n": 439,
+       "types": 332,
+       "class_counts": {
+        "R": 233,
+        "G": 28,
+        "Y": 178
+       },
+       "rate": 46.9248
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f107r": {
+      "body": {
+       "n": 481,
+       "types": 329,
+       "class_counts": {
+        "Y": 217,
+        "R": 235,
+        "G": 29
+       },
+       "rate": 51.1435
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f107v": {
+      "body": {
+       "n": 448,
+       "types": 272,
+       "class_counts": {
+        "R": 203,
+        "Y": 220,
+        "G": 25
+       },
+       "rate": 54.6875
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f108r": {
+      "body": {
+       "n": 486,
+       "types": 304,
+       "class_counts": {
+        "R": 261,
+        "Y": 212,
+        "G": 13
+       },
+       "rate": 46.2963
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 3,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f108v": {
+      "body": {
+       "n": 558,
+       "types": 327,
+       "class_counts": {
+        "G": 12,
+        "Y": 271,
+        "R": 275
+       },
+       "rate": 50.7168
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f111r": {
+      "body": {
+       "n": 602,
+       "types": 390,
+       "class_counts": {
+        "R": 335,
+        "Y": 250,
+        "G": 17
+       },
+       "rate": 44.3522
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 1,
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f111v": {
+      "body": {
+       "n": 553,
+       "types": 321,
+       "class_counts": {
+        "R": 320,
+        "Y": 216,
+        "G": 17
+       },
+       "rate": 42.1338
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f113r": {
+      "body": {
+       "n": 511,
+       "types": 378,
+       "class_counts": {
+        "Y": 213,
+        "R": 275,
+        "G": 23
+       },
+       "rate": 46.184
+      },
+      "pch": {
+       "n": 9,
+       "types": 9,
+       "class_counts": {
+        "Y": 3,
+        "G": 6
+       },
+       "rate": 100.0
+      }
+     },
+     "f113v": {
+      "body": {
+       "n": 480,
+       "types": 325,
+       "class_counts": {
+        "R": 201,
+        "Y": 243,
+        "G": 36
+       },
+       "rate": 58.125
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f114r": {
+      "body": {
+       "n": 440,
+       "types": 330,
+       "class_counts": {
+        "Y": 206,
+        "R": 204,
+        "G": 30
+       },
+       "rate": 53.6364
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f114v": {
+      "body": {
+       "n": 364,
+       "types": 278,
+       "class_counts": {
+        "Y": 184,
+        "R": 143,
+        "G": 37
+       },
+       "rate": 60.7143
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "Y": 3,
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f115r": {
+      "body": {
+       "n": 452,
+       "types": 325,
+       "class_counts": {
+        "R": 206,
+        "Y": 218,
+        "G": 28
+       },
+       "rate": 54.4248
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 2,
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f115v": {
+      "body": {
+       "n": 402,
+       "types": 330,
+       "class_counts": {
+        "Y": 182,
+        "G": 10,
+        "R": 210
+       },
+       "rate": 47.7612
+      },
+      "pch": {
+       "n": 7,
+       "types": 7,
+       "class_counts": {
+        "Y": 6,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f116r": {
+      "body": {
+       "n": 535,
+       "types": 295,
+       "class_counts": {
+        "R": 319,
+        "Y": 213,
+        "G": 3
+       },
+       "rate": 40.3738
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     }
+    }
+   },
+   "clean_split": {
+    "botany": {
+     "n": 258,
+     "types": 197,
+     "class_counts": {
+      "R": 171,
+      "G": 5,
+      "Y": 82
+     },
+     "rate": 33.7209,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f50r": {
+       "n": 72,
+       "types": 62,
+       "class_counts": {
+        "R": 45,
+        "G": 3,
+        "Y": 24
+       },
+       "rate": 37.5
+      },
+      "f53r": {
+       "n": 52,
+       "types": 48,
+       "class_counts": {
+        "R": 31,
+        "Y": 21
+       },
+       "rate": 40.3846
+      },
+      "f2v": {
+       "n": 53,
+       "types": 39,
+       "class_counts": {
+        "R": 36,
+        "Y": 15,
+        "G": 2
+       },
+       "rate": 32.0755
+      },
+      "f3v": {
+       "n": 81,
+       "types": 72,
+       "class_counts": {
+        "Y": 22,
+        "R": 59
+       },
+       "rate": 27.1605
+      }
+     }
+    },
+    "pharm": {
+     "n": 1245,
+     "types": 596,
+     "class_counts": {
+      "R": 582,
+      "Y": 598,
+      "G": 65
+     },
+     "rate": 53.253,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f104v": {
+       "n": 442,
+       "types": 276,
+       "class_counts": {
+        "R": 186,
+        "Y": 226,
+        "G": 30
+       },
+       "rate": 57.9186
+      },
+      "f103r": {
+       "n": 463,
+       "types": 257,
+       "class_counts": {
+        "G": 14,
+        "R": 238,
+        "Y": 211
+       },
+       "rate": 48.5961
+      },
+      "f112v": {
+       "n": 340,
+       "types": 222,
+       "class_counts": {
+        "R": 158,
+        "Y": 161,
+        "G": 21
+       },
+       "rate": 53.5294
+      }
+     }
+    },
+    "bath": {
+     "n": 1054,
+     "types": 424,
+     "class_counts": {
+      "G": 35,
+      "Y": 545,
+      "R": 474
+     },
+     "rate": 55.0285,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f78v": {
+       "n": 247,
+       "types": 140,
+       "class_counts": {
+        "G": 8,
+        "Y": 127,
+        "R": 112
+       },
+       "rate": 54.6559
+      },
+      "f80r": {
+       "n": 397,
+       "types": 220,
+       "class_counts": {
+        "R": 184,
+        "Y": 203,
+        "G": 10
+       },
+       "rate": 53.6524
+      },
+      "f81r": {
+       "n": 178,
+       "types": 111,
+       "class_counts": {
+        "R": 74,
+        "G": 4,
+        "Y": 100
+       },
+       "rate": 58.427
+      },
+      "f83v": {
+       "n": 232,
+       "types": 137,
+       "class_counts": {
+        "R": 104,
+        "Y": 115,
+        "G": 13
+       },
+       "rate": 55.1724
+      }
+     }
+    },
+    "cosmo": {
+     "n": 181,
+     "types": 164,
+     "class_counts": {
+      "R": 121,
+      "G": 4,
+      "Y": 56
+     },
+     "rate": 33.1492,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f68r2": {
+       "n": 73,
+       "types": 70,
+       "class_counts": {
+        "R": 50,
+        "G": 2,
+        "Y": 21
+       },
+       "rate": 31.5068
+      },
+      "f72v3": {
+       "n": 108,
+       "types": 99,
+       "class_counts": {
+        "R": 71,
+        "Y": 35,
+        "G": 2
+       },
+       "rate": 34.2593
+      }
+     }
+    },
+    "positions": {
+     "pchdoiin": {
+      "count": 0,
+      "first": [],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "qotchedy": {
+      "count": 18,
+      "first": [
+       [
+        "f66r.79",
+        7
+       ],
+       [
+        "f78r.36",
+        1
+       ],
+       [
+        "f84r.25",
+        2
+       ]
+      ],
+      "held_count": 10,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.20",
+         7
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "otcheodar": {
+      "count": 1,
+      "first": [
+       [
+        "f68r2.24",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": [
+        [
+         "f68r2.24",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "all": {
+     "n": 7182,
+     "types": 2345,
+     "class_counts": {
+      "Y": 3391,
+      "R": 3434,
+      "G": 357
+     },
+     "rate": 52.186,
+     "green_kinds": {
+      "stem_lost_after_prefix": 52,
+      "direct": 265,
+      "order_or_copy_loss": 37,
+      "lock": 3
+     },
+     "green_detail": {
+      "no_reported_stem": 55,
+      "some_possible": 266,
+      "reported_fields_ordered": 265,
+      "no_residue": 254,
+      "reported_ordered_nonempty_residue": 11,
+      "misplaced_fields": 37
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.7",
+       9,
+       {
+        "input": "saiin",
+        "fields": [
+         "sa",
+         "",
+         "iin"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "saiin",
+        "roundtrip": true
+       }
+      ],
+      "direct": [
+       "f105r.8",
+       5,
+       {
+        "input": "qokaiin",
+        "fields": [
+         "qok",
+         "aiin",
+         ""
+        ],
+        "color": "G",
+        "kind": "direct",
+        "exact_eligible": [
+         [
+          "qok",
+          "aiin",
+          ""
+         ]
+        ],
+        "rejoined": "qokaiin",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105r.20",
+       8,
+       {
+        "input": "olfaiin",
+        "fields": [
+         "ol",
+         "aiin",
+         "f"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "olaiinf",
+        "roundtrip": false
+       }
+      ],
+      "lock": [
+       "f105v.9",
+       2,
+       {
+        "input": "qoeees",
+        "fields": [
+         "",
+         "",
+         "qoeees"
+        ],
+        "color": "G",
+        "kind": "lock",
+        "exact_eligible": [],
+        "rejoined": "qoeees",
+        "roundtrip": true
+       }
+      ]
+     },
+     "field_collisions": [
+      [
+       [
+        "",
+        "aiin",
+        "al"
+       ],
+       [
+        "aiinal",
+        "alaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "aiin",
+        "os"
+       ],
+       [
+        "aiinos",
+        "osaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "aiin",
+        "y"
+       ],
+       [
+        "aiiny",
+        "yaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "d"
+       ],
+       [
+        "cheod",
+        "dcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "k"
+       ],
+       [
+        "cheok",
+        "kcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "l"
+       ],
+       [
+        "cheol",
+        "lcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "t"
+       ],
+       [
+        "cheot",
+        "tcheo"
+       ]
+      ]
+     ]
+    },
+    "pch": {
+     "n": 68,
+     "types": 52,
+     "class_counts": {
+      "G": 35,
+      "Y": 33
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 30,
+      "order_or_copy_loss": 5
+     },
+     "green_detail": {
+      "no_reported_stem": 30,
+      "misplaced_fields": 5
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "per_face": {
+     "f105r": {
+      "body": {
+       "n": 315,
+       "types": 240,
+       "class_counts": {
+        "Y": 137,
+        "R": 165,
+        "G": 13
+       },
+       "rate": 47.619
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f105v": {
+      "body": {
+       "n": 365,
+       "types": 253,
+       "class_counts": {
+        "R": 163,
+        "G": 26,
+        "Y": 176
+       },
+       "rate": 55.3425
+      },
+      "pch": {
+       "n": 6,
+       "types": 6,
+       "class_counts": {
+        "G": 4,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f106r": {
+      "body": {
+       "n": 379,
+       "types": 271,
+       "class_counts": {
+        "R": 171,
+        "G": 24,
+        "Y": 184
+       },
+       "rate": 54.8813
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 4,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f106v": {
+      "body": {
+       "n": 385,
+       "types": 274,
+       "class_counts": {
+        "R": 193,
+        "G": 28,
+        "Y": 164
+       },
+       "rate": 49.8701
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f107r": {
+      "body": {
+       "n": 456,
+       "types": 286,
+       "class_counts": {
+        "Y": 223,
+        "R": 205,
+        "G": 28
+       },
+       "rate": 55.0439
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     },
+     "f107v": {
+      "body": {
+       "n": 404,
+       "types": 228,
+       "class_counts": {
+        "R": 173,
+        "Y": 207,
+        "G": 24
+       },
+       "rate": 57.1782
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f108r": {
+      "body": {
+       "n": 430,
+       "types": 260,
+       "class_counts": {
+        "R": 218,
+        "Y": 201,
+        "G": 11
+       },
+       "rate": 49.3023
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 3,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f108v": {
+      "body": {
+       "n": 502,
+       "types": 267,
+       "class_counts": {
+        "G": 12,
+        "Y": 250,
+        "R": 240
+       },
+       "rate": 52.1912
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f111r": {
+      "body": {
+       "n": 509,
+       "types": 307,
+       "class_counts": {
+        "R": 258,
+        "Y": 236,
+        "G": 15
+       },
+       "rate": 49.3124
+      },
+      "pch": {
+       "n": 1,
+       "types": 1,
+       "class_counts": {
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f111v": {
+      "body": {
+       "n": 509,
+       "types": 274,
+       "class_counts": {
+        "R": 278,
+        "Y": 216,
+        "G": 15
+       },
+       "rate": 45.3831
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f113r": {
+      "body": {
+       "n": 458,
+       "types": 327,
+       "class_counts": {
+        "Y": 207,
+        "R": 229,
+        "G": 22
+       },
+       "rate": 50.0
+      },
+      "pch": {
+       "n": 8,
+       "types": 8,
+       "class_counts": {
+        "Y": 3,
+        "G": 5
+       },
+       "rate": 100.0
+      }
+     },
+     "f113v": {
+      "body": {
+       "n": 429,
+       "types": 275,
+       "class_counts": {
+        "R": 169,
+        "Y": 224,
+        "G": 36
+       },
+       "rate": 60.6061
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f114r": {
+      "body": {
+       "n": 409,
+       "types": 296,
+       "class_counts": {
+        "Y": 197,
+        "R": 185,
+        "G": 27
+       },
+       "rate": 54.7677
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f114v": {
+      "body": {
+       "n": 324,
+       "types": 235,
+       "class_counts": {
+        "Y": 167,
+        "R": 122,
+        "G": 35
+       },
+       "rate": 62.3457
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "Y": 3,
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f115r": {
+      "body": {
+       "n": 427,
+       "types": 289,
+       "class_counts": {
+        "R": 188,
+        "Y": 211,
+        "G": 28
+       },
+       "rate": 55.9719
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 2,
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f115v": {
+      "body": {
+       "n": 374,
+       "types": 296,
+       "class_counts": {
+        "Y": 176,
+        "G": 11,
+        "R": 187
+       },
+       "rate": 50.0
+      },
+      "pch": {
+       "n": 6,
+       "types": 6,
+       "class_counts": {
+        "Y": 5,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f116r": {
+      "body": {
+       "n": 507,
+       "types": 249,
+       "class_counts": {
+        "R": 290,
+        "Y": 215,
+        "G": 2
+       },
+       "rate": 42.8008
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     }
+    }
+   },
+   "clean_join": {
+    "botany": {
+     "n": 258,
+     "types": 197,
+     "class_counts": {
+      "R": 171,
+      "G": 5,
+      "Y": 82
+     },
+     "rate": 33.7209,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f50r": {
+       "n": 72,
+       "types": 62,
+       "class_counts": {
+        "R": 45,
+        "G": 3,
+        "Y": 24
+       },
+       "rate": 37.5
+      },
+      "f53r": {
+       "n": 52,
+       "types": 48,
+       "class_counts": {
+        "R": 31,
+        "Y": 21
+       },
+       "rate": 40.3846
+      },
+      "f2v": {
+       "n": 53,
+       "types": 39,
+       "class_counts": {
+        "R": 36,
+        "Y": 15,
+        "G": 2
+       },
+       "rate": 32.0755
+      },
+      "f3v": {
+       "n": 81,
+       "types": 72,
+       "class_counts": {
+        "Y": 22,
+        "R": 59
+       },
+       "rate": 27.1605
+      }
+     }
+    },
+    "pharm": {
+     "n": 1216,
+     "types": 604,
+     "class_counts": {
+      "R": 578,
+      "G": 65,
+      "Y": 573
+     },
+     "rate": 52.4671,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f104v": {
+       "n": 427,
+       "types": 277,
+       "class_counts": {
+        "R": 184,
+        "G": 30,
+        "Y": 213
+       },
+       "rate": 56.9087
+      },
+      "f103r": {
+       "n": 453,
+       "types": 255,
+       "class_counts": {
+        "G": 14,
+        "R": 236,
+        "Y": 203
+       },
+       "rate": 47.9029
+      },
+      "f112v": {
+       "n": 336,
+       "types": 224,
+       "class_counts": {
+        "R": 158,
+        "Y": 157,
+        "G": 21
+       },
+       "rate": 52.9762
+      }
+     }
+    },
+    "bath": {
+     "n": 1033,
+     "types": 425,
+     "class_counts": {
+      "G": 38,
+      "Y": 526,
+      "R": 469
+     },
+     "rate": 54.5983,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f78v": {
+       "n": 242,
+       "types": 136,
+       "class_counts": {
+        "G": 8,
+        "Y": 125,
+        "R": 109
+       },
+       "rate": 54.9587
+      },
+      "f80r": {
+       "n": 390,
+       "types": 221,
+       "class_counts": {
+        "R": 184,
+        "Y": 196,
+        "G": 10
+       },
+       "rate": 52.8205
+      },
+      "f81r": {
+       "n": 173,
+       "types": 111,
+       "class_counts": {
+        "R": 73,
+        "G": 5,
+        "Y": 95
+       },
+       "rate": 57.8035
+      },
+      "f83v": {
+       "n": 228,
+       "types": 136,
+       "class_counts": {
+        "R": 103,
+        "Y": 110,
+        "G": 15
+       },
+       "rate": 54.8246
+      }
+     }
+    },
+    "cosmo": {
+     "n": 177,
+     "types": 160,
+     "class_counts": {
+      "R": 119,
+      "G": 4,
+      "Y": 54
+     },
+     "rate": 32.7684,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f68r2": {
+       "n": 73,
+       "types": 70,
+       "class_counts": {
+        "R": 50,
+        "G": 2,
+        "Y": 21
+       },
+       "rate": 31.5068
+      },
+      "f72v3": {
+       "n": 104,
+       "types": 95,
+       "class_counts": {
+        "R": 69,
+        "Y": 33,
+        "G": 2
+       },
+       "rate": 33.6538
+      }
+     }
+    },
+    "positions": {
+     "pchdoiin": {
+      "count": 0,
+      "first": [],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "qotchedy": {
+      "count": 20,
+      "first": [
+       [
+        "f66r.79",
+        7
+       ],
+       [
+        "f78r.36",
+        1
+       ],
+       [
+        "f83r.31",
+        2
+       ]
+      ],
+      "held_count": 10,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.8",
+         8
+        ],
+        [
+         "f104v.20",
+         7
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "otcheodar": {
+      "count": 1,
+      "first": [
+       [
+        "f68r2.24",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": [
+        [
+         "f68r2.24",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "all": {
+     "n": 7030,
+     "types": 2387,
+     "class_counts": {
+      "Y": 3270,
+      "R": 3395,
+      "G": 365
+     },
+     "rate": 51.707,
+     "green_kinds": {
+      "stem_lost_after_prefix": 52,
+      "direct": 267,
+      "order_or_copy_loss": 43,
+      "lock": 3
+     },
+     "green_detail": {
+      "no_reported_stem": 55,
+      "some_possible": 268,
+      "reported_fields_ordered": 267,
+      "no_residue": 254,
+      "reported_ordered_nonempty_residue": 13,
+      "misplaced_fields": 43
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.7",
+       9,
+       {
+        "input": "saiin",
+        "fields": [
+         "sa",
+         "",
+         "iin"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "saiin",
+        "roundtrip": true
+       }
+      ],
+      "direct": [
+       "f105r.8",
+       5,
+       {
+        "input": "qokaiin",
+        "fields": [
+         "qok",
+         "aiin",
+         ""
+        ],
+        "color": "G",
+        "kind": "direct",
+        "exact_eligible": [
+         [
+          "qok",
+          "aiin",
+          ""
+         ]
+        ],
+        "rejoined": "qokaiin",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105r.20",
+       8,
+       {
+        "input": "olfaiin",
+        "fields": [
+         "ol",
+         "aiin",
+         "f"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "olaiinf",
+        "roundtrip": false
+       }
+      ],
+      "lock": [
+       "f105v.9",
+       2,
+       {
+        "input": "qoeees",
+        "fields": [
+         "",
+         "",
+         "qoeees"
+        ],
+        "color": "G",
+        "kind": "lock",
+        "exact_eligible": [],
+        "rejoined": "qoeees",
+        "roundtrip": true
+       }
+      ]
+     },
+     "field_collisions": [
+      [
+       [
+        "",
+        "aiin",
+        "al"
+       ],
+       [
+        "aiinal",
+        "alaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "aiin",
+        "os"
+       ],
+       [
+        "aiinos",
+        "osaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "aiin",
+        "y"
+       ],
+       [
+        "aiiny",
+        "yaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "d"
+       ],
+       [
+        "cheod",
+        "dcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "k"
+       ],
+       [
+        "cheok",
+        "kcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "l"
+       ],
+       [
+        "cheol",
+        "lcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "t"
+       ],
+       [
+        "cheot",
+        "tcheo"
+       ]
+      ]
+     ]
+    },
+    "pch": {
+     "n": 67,
+     "types": 51,
+     "class_counts": {
+      "G": 35,
+      "Y": 32
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 30,
+      "order_or_copy_loss": 5
+     },
+     "green_detail": {
+      "no_reported_stem": 30,
+      "misplaced_fields": 5
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "per_face": {
+     "f105r": {
+      "body": {
+       "n": 310,
+       "types": 239,
+       "class_counts": {
+        "Y": 132,
+        "R": 165,
+        "G": 13
+       },
+       "rate": 46.7742
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f105v": {
+      "body": {
+       "n": 360,
+       "types": 252,
+       "class_counts": {
+        "R": 160,
+        "G": 26,
+        "Y": 174
+       },
+       "rate": 55.5556
+      },
+      "pch": {
+       "n": 6,
+       "types": 6,
+       "class_counts": {
+        "G": 4,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f106r": {
+      "body": {
+       "n": 368,
+       "types": 272,
+       "class_counts": {
+        "R": 165,
+        "G": 25,
+        "Y": 178
+       },
+       "rate": 55.163
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 4,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f106v": {
+      "body": {
+       "n": 375,
+       "types": 275,
+       "class_counts": {
+        "R": 192,
+        "G": 28,
+        "Y": 155
+       },
+       "rate": 48.8
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f107r": {
+      "body": {
+       "n": 438,
+       "types": 290,
+       "class_counts": {
+        "Y": 210,
+        "R": 199,
+        "G": 29
+       },
+       "rate": 54.5662
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f107v": {
+      "body": {
+       "n": 401,
+       "types": 227,
+       "class_counts": {
+        "R": 172,
+        "Y": 204,
+        "G": 25
+       },
+       "rate": 57.1072
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f108r": {
+      "body": {
+       "n": 423,
+       "types": 262,
+       "class_counts": {
+        "R": 217,
+        "Y": 193,
+        "G": 13
+       },
+       "rate": 48.6998
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 3,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f108v": {
+      "body": {
+       "n": 487,
+       "types": 267,
+       "class_counts": {
+        "G": 12,
+        "Y": 238,
+        "R": 237
+       },
+       "rate": 51.3347
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f111r": {
+      "body": {
+       "n": 495,
+       "types": 305,
+       "class_counts": {
+        "R": 255,
+        "Y": 225,
+        "G": 15
+       },
+       "rate": 48.4848
+      },
+      "pch": {
+       "n": 1,
+       "types": 1,
+       "class_counts": {
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f111v": {
+      "body": {
+       "n": 500,
+       "types": 276,
+       "class_counts": {
+        "R": 277,
+        "Y": 206,
+        "G": 17
+       },
+       "rate": 44.6
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f113r": {
+      "body": {
+       "n": 452,
+       "types": 326,
+       "class_counts": {
+        "Y": 201,
+        "R": 229,
+        "G": 22
+       },
+       "rate": 49.3363
+      },
+      "pch": {
+       "n": 8,
+       "types": 8,
+       "class_counts": {
+        "Y": 3,
+        "G": 5
+       },
+       "rate": 100.0
+      }
+     },
+     "f113v": {
+      "body": {
+       "n": 426,
+       "types": 276,
+       "class_counts": {
+        "R": 169,
+        "Y": 221,
+        "G": 36
+       },
+       "rate": 60.3286
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f114r": {
+      "body": {
+       "n": 406,
+       "types": 297,
+       "class_counts": {
+        "Y": 195,
+        "R": 184,
+        "G": 27
+       },
+       "rate": 54.6798
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f114v": {
+      "body": {
+       "n": 320,
+       "types": 238,
+       "class_counts": {
+        "Y": 164,
+        "R": 120,
+        "G": 36
+       },
+       "rate": 62.5
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "Y": 3,
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f115r": {
+      "body": {
+       "n": 416,
+       "types": 288,
+       "class_counts": {
+        "R": 185,
+        "Y": 203,
+        "G": 28
+       },
+       "rate": 55.5288
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 2,
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f115v": {
+      "body": {
+       "n": 366,
+       "types": 295,
+       "class_counts": {
+        "Y": 169,
+        "G": 10,
+        "R": 187
+       },
+       "rate": 48.9071
+      },
+      "pch": {
+       "n": 6,
+       "types": 6,
+       "class_counts": {
+        "Y": 5,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f116r": {
+      "body": {
+       "n": 487,
+       "types": 250,
+       "class_counts": {
+        "R": 282,
+        "Y": 202,
+        "G": 3
+       },
+       "rate": 42.0945
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     }
+    }
+   }
+  },
+  "RFred": {
+   "input": [
+    "calendar/RF1b-er.txt",
+    "eb857a1f353b18983fbc25b954e1bbce227a26d99cefabfda9206ff9b57644d2"
+   ],
+   "header_raw": "pchdaiin.opcheedy.or,ar.oltcheey.opchedy.ol.ear.aiir.aly.cheodaiin.cheekain.dom",
+   "start_count": 0,
+   "as_code": {
+    "botany": {
+     "n": 273,
+     "types": 215,
+     "class_counts": {
+      "R": 175,
+      "Y": 91,
+      "G": 7
+     },
+     "rate": 35.8974,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f50r": {
+       "n": 87,
+       "types": 74,
+       "class_counts": {
+        "R": 49,
+        "Y": 33,
+        "G": 5
+       },
+       "rate": 43.6782
+      },
+      "f53r": {
+       "n": 53,
+       "types": 49,
+       "class_counts": {
+        "R": 33,
+        "Y": 20
+       },
+       "rate": 37.7358
+      },
+      "f2v": {
+       "n": 50,
+       "types": 39,
+       "class_counts": {
+        "R": 33,
+        "Y": 15,
+        "G": 2
+       },
+       "rate": 34.0
+      },
+      "f3v": {
+       "n": 83,
+       "types": 74,
+       "class_counts": {
+        "Y": 23,
+        "R": 60
+       },
+       "rate": 27.7108
+      }
+     }
+    },
+    "pharm": {
+     "n": 1398,
+     "types": 692,
+     "class_counts": {
+      "G": 75,
+      "R": 678,
+      "Y": 645
+     },
+     "rate": 51.5021,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f104v": {
+       "n": 467,
+       "types": 307,
+       "class_counts": {
+        "G": 32,
+        "R": 207,
+        "Y": 228
+       },
+       "rate": 55.6745
+      },
+      "f103r": {
+       "n": 522,
+       "types": 291,
+       "class_counts": {
+        "G": 18,
+        "R": 276,
+        "Y": 228
+       },
+       "rate": 47.1264
+      },
+      "f112v": {
+       "n": 409,
+       "types": 261,
+       "class_counts": {
+        "R": 195,
+        "Y": 189,
+        "G": 25
+       },
+       "rate": 52.3227
+      }
+     }
+    },
+    "bath": {
+     "n": 1195,
+     "types": 487,
+     "class_counts": {
+      "R": 559,
+      "G": 41,
+      "Y": 595
+     },
+     "rate": 53.2218,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f78v": {
+       "n": 289,
+       "types": 161,
+       "class_counts": {
+        "R": 138,
+        "G": 8,
+        "Y": 143
+       },
+       "rate": 52.2491
+      },
+      "f80r": {
+       "n": 438,
+       "types": 247,
+       "class_counts": {
+        "R": 213,
+        "Y": 214,
+        "G": 11
+       },
+       "rate": 51.3699
+      },
+      "f81r": {
+       "n": 209,
+       "types": 130,
+       "class_counts": {
+        "R": 89,
+        "Y": 112,
+        "G": 8
+       },
+       "rate": 57.4163
+      },
+      "f83v": {
+       "n": 259,
+       "types": 145,
+       "class_counts": {
+        "R": 119,
+        "Y": 126,
+        "G": 14
+       },
+       "rate": 54.0541
+      }
+     }
+    },
+    "cosmo": {
+     "n": 197,
+     "types": 179,
+     "class_counts": {
+      "R": 132,
+      "G": 4,
+      "Y": 61
+     },
+     "rate": 32.9949,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f68r2": {
+       "n": 79,
+       "types": 76,
+       "class_counts": {
+        "R": 54,
+        "G": 2,
+        "Y": 23
+       },
+       "rate": 31.6456
+      },
+      "f72v3": {
+       "n": 118,
+       "types": 108,
+       "class_counts": {
+        "R": 78,
+        "Y": 38,
+        "G": 2
+       },
+       "rate": 33.8983
+      }
+     }
+    },
+    "positions": {
+     "pchdoiin": {
+      "count": 0,
+      "first": [],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "qotchedy": {
+      "count": 24,
+      "first": [
+       [
+        "f41r.1",
+        5
+       ],
+       [
+        "f66r.79",
+        7
+       ],
+       [
+        "f78r.36",
+        1
+       ]
+      ],
+      "held_count": 13,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.20",
+         7
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "otcheodar": {
+      "count": 1,
+      "first": [
+       [
+        "f68r2.24",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": [
+        [
+         "f68r2.24",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "all": {
+     "n": 7926,
+     "types": 2721,
+     "class_counts": {
+      "Y": 3687,
+      "R": 3845,
+      "G": 394
+     },
+     "rate": 51.4888,
+     "green_kinds": {
+      "stem_lost_after_prefix": 56,
+      "direct": 280,
+      "order_or_copy_loss": 55,
+      "lock": 3
+     },
+     "green_detail": {
+      "no_reported_stem": 59,
+      "some_possible": 281,
+      "reported_fields_ordered": 280,
+      "no_residue": 267,
+      "reported_ordered_nonempty_residue": 13,
+      "misplaced_fields": 55
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.7",
+       9,
+       {
+        "input": "saiin",
+        "fields": [
+         "sa",
+         "",
+         "iin"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "saiin",
+        "roundtrip": true
+       }
+      ],
+      "direct": [
+       "f105r.8",
+       5,
+       {
+        "input": "qokaiin",
+        "fields": [
+         "qok",
+         "aiin",
+         ""
+        ],
+        "color": "G",
+        "kind": "direct",
+        "exact_eligible": [
+         [
+          "qok",
+          "aiin",
+          ""
+         ]
+        ],
+        "rejoined": "qokaiin",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105r.20",
+       8,
+       {
+        "input": "olfaiin",
+        "fields": [
+         "ol",
+         "aiin",
+         "f"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "olaiinf",
+        "roundtrip": false
+       }
+      ],
+      "lock": [
+       "f105v.9",
+       2,
+       {
+        "input": "qoeees",
+        "fields": [
+         "",
+         "",
+         "qoeees"
+        ],
+        "color": "G",
+        "kind": "lock",
+        "exact_eligible": [],
+        "rejoined": "qoeees",
+        "roundtrip": true
+       }
+      ]
+     },
+     "field_collisions": [
+      [
+       [
+        "",
+        "aiin",
+        "al"
+       ],
+       [
+        "aiinal",
+        "alaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "aiin",
+        "os"
+       ],
+       [
+        "aiinos",
+        "osaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "aiin",
+        "y"
+       ],
+       [
+        "aiiny",
+        "yaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "d"
+       ],
+       [
+        "cheod",
+        "dcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "k"
+       ],
+       [
+        "cheok",
+        "kcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "l"
+       ],
+       [
+        "cheol",
+        "lcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "t"
+       ],
+       [
+        "cheot",
+        "tcheo"
+       ]
+      ]
+     ]
+    },
+    "pch": {
+     "n": 72,
+     "types": 52,
+     "class_counts": {
+      "G": 38,
+      "Y": 34
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 33,
+      "order_or_copy_loss": 5
+     },
+     "green_detail": {
+      "no_reported_stem": 33,
+      "misplaced_fields": 5
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "per_face": {
+     "f105r": {
+      "body": {
+       "n": 363,
+       "types": 269,
+       "class_counts": {
+        "Y": 158,
+        "R": 191,
+        "G": 14
+       },
+       "rate": 47.3829
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f105v": {
+      "body": {
+       "n": 392,
+       "types": 279,
+       "class_counts": {
+        "R": 180,
+        "G": 26,
+        "Y": 186
+       },
+       "rate": 54.0816
+      },
+      "pch": {
+       "n": 6,
+       "types": 6,
+       "class_counts": {
+        "G": 4,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f106r": {
+      "body": {
+       "n": 420,
+       "types": 310,
+       "class_counts": {
+        "R": 197,
+        "G": 27,
+        "Y": 196
+       },
+       "rate": 53.0952
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 4,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f106v": {
+      "body": {
+       "n": 439,
+       "types": 315,
+       "class_counts": {
+        "R": 219,
+        "G": 28,
+        "Y": 192
+       },
+       "rate": 50.1139
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f107r": {
+      "body": {
+       "n": 481,
+       "types": 318,
+       "class_counts": {
+        "Y": 228,
+        "R": 224,
+        "G": 29
+       },
+       "rate": 53.4304
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f107v": {
+      "body": {
+       "n": 448,
+       "types": 262,
+       "class_counts": {
+        "R": 198,
+        "Y": 224,
+        "G": 26
+       },
+       "rate": 55.8036
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f108r": {
+      "body": {
+       "n": 486,
+       "types": 285,
+       "class_counts": {
+        "R": 245,
+        "Y": 227,
+        "G": 14
+       },
+       "rate": 49.5885
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 3,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f108v": {
+      "body": {
+       "n": 558,
+       "types": 298,
+       "class_counts": {
+        "G": 13,
+        "Y": 277,
+        "R": 268
+       },
+       "rate": 51.9713
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f111r": {
+      "body": {
+       "n": 602,
+       "types": 362,
+       "class_counts": {
+        "R": 311,
+        "Y": 271,
+        "G": 20
+       },
+       "rate": 48.3389
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f111v": {
+      "body": {
+       "n": 553,
+       "types": 309,
+       "class_counts": {
+        "R": 305,
+        "Y": 229,
+        "G": 19
+       },
+       "rate": 44.8463
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f113r": {
+      "body": {
+       "n": 511,
+       "types": 368,
+       "class_counts": {
+        "Y": 222,
+        "R": 264,
+        "G": 25
+       },
+       "rate": 48.3366
+      },
+      "pch": {
+       "n": 9,
+       "types": 8,
+       "class_counts": {
+        "Y": 3,
+        "G": 6
+       },
+       "rate": 100.0
+      }
+     },
+     "f113v": {
+      "body": {
+       "n": 480,
+       "types": 315,
+       "class_counts": {
+        "R": 193,
+        "Y": 250,
+        "G": 37
+       },
+       "rate": 59.7917
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f114r": {
+      "body": {
+       "n": 440,
+       "types": 315,
+       "class_counts": {
+        "Y": 210,
+        "R": 199,
+        "G": 31
+       },
+       "rate": 54.7727
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f114v": {
+      "body": {
+       "n": 364,
+       "types": 268,
+       "class_counts": {
+        "Y": 188,
+        "R": 137,
+        "G": 39
+       },
+       "rate": 62.3626
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "Y": 3,
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f115r": {
+      "body": {
+       "n": 452,
+       "types": 313,
+       "class_counts": {
+        "R": 200,
+        "Y": 223,
+        "G": 29
+       },
+       "rate": 55.7522
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 2,
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f115v": {
+      "body": {
+       "n": 402,
+       "types": 322,
+       "class_counts": {
+        "Y": 185,
+        "G": 13,
+        "R": 204
+       },
+       "rate": 49.2537
+      },
+      "pch": {
+       "n": 7,
+       "types": 7,
+       "class_counts": {
+        "Y": 6,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f116r": {
+      "body": {
+       "n": 535,
+       "types": 278,
+       "class_counts": {
+        "R": 310,
+        "Y": 221,
+        "G": 4
+       },
+       "rate": 42.0561
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     }
+    }
+   },
+   "clean_split": {
+    "botany": {
+     "n": 285,
+     "types": 221,
+     "class_counts": {
+      "R": 186,
+      "Y": 92,
+      "G": 7
+     },
+     "rate": 34.7368,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f50r": {
+       "n": 89,
+       "types": 76,
+       "class_counts": {
+        "R": 51,
+        "Y": 33,
+        "G": 5
+       },
+       "rate": 42.6966
+      },
+      "f53r": {
+       "n": 57,
+       "types": 53,
+       "class_counts": {
+        "R": 36,
+        "Y": 21
+       },
+       "rate": 36.8421
+      },
+      "f2v": {
+       "n": 56,
+       "types": 42,
+       "class_counts": {
+        "R": 39,
+        "Y": 15,
+        "G": 2
+       },
+       "rate": 30.3571
+      },
+      "f3v": {
+       "n": 83,
+       "types": 74,
+       "class_counts": {
+        "Y": 23,
+        "R": 60
+       },
+       "rate": 27.7108
+      }
+     }
+    },
+    "pharm": {
+     "n": 1423,
+     "types": 672,
+     "class_counts": {
+      "G": 75,
+      "R": 675,
+      "Y": 673
+     },
+     "rate": 52.565,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f104v": {
+       "n": 482,
+       "types": 301,
+       "class_counts": {
+        "G": 32,
+        "R": 207,
+        "Y": 243
+       },
+       "rate": 57.0539
+      },
+      "f103r": {
+       "n": 528,
+       "types": 287,
+       "class_counts": {
+        "G": 18,
+        "R": 273,
+        "Y": 237
+       },
+       "rate": 48.2955
+      },
+      "f112v": {
+       "n": 413,
+       "types": 259,
+       "class_counts": {
+        "R": 195,
+        "Y": 193,
+        "G": 25
+       },
+       "rate": 52.7845
+      }
+     }
+    },
+    "bath": {
+     "n": 1219,
+     "types": 476,
+     "class_counts": {
+      "R": 567,
+      "G": 39,
+      "Y": 613
+     },
+     "rate": 53.4865,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f78v": {
+       "n": 295,
+       "types": 163,
+       "class_counts": {
+        "R": 141,
+        "G": 8,
+        "Y": 146
+       },
+       "rate": 52.2034
+      },
+      "f80r": {
+       "n": 446,
+       "types": 243,
+       "class_counts": {
+        "R": 213,
+        "Y": 222,
+        "G": 11
+       },
+       "rate": 52.2422
+      },
+      "f81r": {
+       "n": 214,
+       "types": 129,
+       "class_counts": {
+        "R": 92,
+        "Y": 115,
+        "G": 7
+       },
+       "rate": 57.0093
+      },
+      "f83v": {
+       "n": 264,
+       "types": 146,
+       "class_counts": {
+        "R": 121,
+        "Y": 130,
+        "G": 13
+       },
+       "rate": 54.1667
+      }
+     }
+    },
+    "cosmo": {
+     "n": 199,
+     "types": 181,
+     "class_counts": {
+      "R": 131,
+      "G": 4,
+      "Y": 64
+     },
+     "rate": 34.1709,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f68r2": {
+       "n": 79,
+       "types": 76,
+       "class_counts": {
+        "R": 53,
+        "G": 2,
+        "Y": 24
+       },
+       "rate": 32.9114
+      },
+      "f72v3": {
+       "n": 120,
+       "types": 110,
+       "class_counts": {
+        "R": 78,
+        "Y": 40,
+        "G": 2
+       },
+       "rate": 35.0
+      }
+     }
+    },
+    "positions": {
+     "pchdoiin": {
+      "count": 0,
+      "first": [],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "qotchedy": {
+      "count": 24,
+      "first": [
+       [
+        "f41r.1",
+        6
+       ],
+       [
+        "f66r.79",
+        7
+       ],
+       [
+        "f78r.36",
+        1
+       ]
+      ],
+      "held_count": 13,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.20",
+         7
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "otcheodar": {
+      "count": 1,
+      "first": [
+       [
+        "f68r2.24",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": [
+        [
+         "f68r2.24",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "all": {
+     "n": 8072,
+     "types": 2617,
+     "class_counts": {
+      "Y": 3809,
+      "R": 3879,
+      "G": 384
+     },
+     "rate": 51.945,
+     "green_kinds": {
+      "stem_lost_after_prefix": 56,
+      "direct": 281,
+      "order_or_copy_loss": 44,
+      "lock": 3
+     },
+     "green_detail": {
+      "no_reported_stem": 59,
+      "some_possible": 282,
+      "reported_fields_ordered": 281,
+      "no_residue": 269,
+      "reported_ordered_nonempty_residue": 12,
+      "misplaced_fields": 44
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.7",
+       9,
+       {
+        "input": "saiin",
+        "fields": [
+         "sa",
+         "",
+         "iin"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "saiin",
+        "roundtrip": true
+       }
+      ],
+      "direct": [
+       "f105r.8",
+       5,
+       {
+        "input": "qokaiin",
+        "fields": [
+         "qok",
+         "aiin",
+         ""
+        ],
+        "color": "G",
+        "kind": "direct",
+        "exact_eligible": [
+         [
+          "qok",
+          "aiin",
+          ""
+         ]
+        ],
+        "rejoined": "qokaiin",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105r.20",
+       8,
+       {
+        "input": "olfaiin",
+        "fields": [
+         "ol",
+         "aiin",
+         "f"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "olaiinf",
+        "roundtrip": false
+       }
+      ],
+      "lock": [
+       "f105v.9",
+       2,
+       {
+        "input": "qoeees",
+        "fields": [
+         "",
+         "",
+         "qoeees"
+        ],
+        "color": "G",
+        "kind": "lock",
+        "exact_eligible": [],
+        "rejoined": "qoeees",
+        "roundtrip": true
+       }
+      ]
+     },
+     "field_collisions": [
+      [
+       [
+        "",
+        "aiin",
+        "al"
+       ],
+       [
+        "aiinal",
+        "alaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "aiin",
+        "os"
+       ],
+       [
+        "aiinos",
+        "osaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "aiin",
+        "y"
+       ],
+       [
+        "aiiny",
+        "yaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "d"
+       ],
+       [
+        "cheod",
+        "dcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "k"
+       ],
+       [
+        "cheok",
+        "kcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "l"
+       ],
+       [
+        "cheol",
+        "lcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "t"
+       ],
+       [
+        "cheot",
+        "tcheo"
+       ]
+      ]
+     ]
+    },
+    "pch": {
+     "n": 73,
+     "types": 53,
+     "class_counts": {
+      "G": 38,
+      "Y": 35
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 33,
+      "order_or_copy_loss": 5
+     },
+     "green_detail": {
+      "no_reported_stem": 33,
+      "misplaced_fields": 5
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "per_face": {
+     "f105r": {
+      "body": {
+       "n": 368,
+       "types": 269,
+       "class_counts": {
+        "Y": 163,
+        "R": 191,
+        "G": 14
+       },
+       "rate": 48.0978
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f105v": {
+      "body": {
+       "n": 397,
+       "types": 280,
+       "class_counts": {
+        "R": 183,
+        "G": 26,
+        "Y": 188
+       },
+       "rate": 53.9043
+      },
+      "pch": {
+       "n": 6,
+       "types": 6,
+       "class_counts": {
+        "G": 4,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f106r": {
+      "body": {
+       "n": 431,
+       "types": 308,
+       "class_counts": {
+        "R": 203,
+        "G": 25,
+        "Y": 203
+       },
+       "rate": 52.9002
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 4,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f106v": {
+      "body": {
+       "n": 449,
+       "types": 310,
+       "class_counts": {
+        "R": 221,
+        "G": 28,
+        "Y": 200
+       },
+       "rate": 50.7795
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f107r": {
+      "body": {
+       "n": 499,
+       "types": 313,
+       "class_counts": {
+        "Y": 241,
+        "R": 230,
+        "G": 28
+       },
+       "rate": 53.9078
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     },
+     "f107v": {
+      "body": {
+       "n": 451,
+       "types": 262,
+       "class_counts": {
+        "R": 199,
+        "Y": 227,
+        "G": 25
+       },
+       "rate": 55.8758
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f108r": {
+      "body": {
+       "n": 493,
+       "types": 282,
+       "class_counts": {
+        "R": 246,
+        "Y": 235,
+        "G": 12
+       },
+       "rate": 50.1014
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 3,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f108v": {
+      "body": {
+       "n": 573,
+       "types": 293,
+       "class_counts": {
+        "G": 13,
+        "Y": 289,
+        "R": 271
+       },
+       "rate": 52.7051
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f111r": {
+      "body": {
+       "n": 616,
+       "types": 360,
+       "class_counts": {
+        "R": 314,
+        "Y": 283,
+        "G": 19
+       },
+       "rate": 49.026
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f111v": {
+      "body": {
+       "n": 561,
+       "types": 305,
+       "class_counts": {
+        "R": 305,
+        "Y": 239,
+        "G": 17
+       },
+       "rate": 45.6328
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f113r": {
+      "body": {
+       "n": 517,
+       "types": 367,
+       "class_counts": {
+        "Y": 228,
+        "R": 264,
+        "G": 25
+       },
+       "rate": 48.9362
+      },
+      "pch": {
+       "n": 9,
+       "types": 8,
+       "class_counts": {
+        "Y": 3,
+        "G": 6
+       },
+       "rate": 100.0
+      }
+     },
+     "f113v": {
+      "body": {
+       "n": 482,
+       "types": 313,
+       "class_counts": {
+        "R": 192,
+        "Y": 253,
+        "G": 37
+       },
+       "rate": 60.166
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f114r": {
+      "body": {
+       "n": 443,
+       "types": 314,
+       "class_counts": {
+        "Y": 212,
+        "R": 200,
+        "G": 31
+       },
+       "rate": 54.8533
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f114v": {
+      "body": {
+       "n": 368,
+       "types": 265,
+       "class_counts": {
+        "Y": 191,
+        "R": 139,
+        "G": 38
+       },
+       "rate": 62.2283
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "Y": 3,
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f115r": {
+      "body": {
+       "n": 463,
+       "types": 310,
+       "class_counts": {
+        "R": 203,
+        "Y": 231,
+        "G": 29
+       },
+       "rate": 56.1555
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 2,
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f115v": {
+      "body": {
+       "n": 410,
+       "types": 322,
+       "class_counts": {
+        "Y": 192,
+        "G": 14,
+        "R": 204
+       },
+       "rate": 50.2439
+      },
+      "pch": {
+       "n": 7,
+       "types": 7,
+       "class_counts": {
+        "Y": 6,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f116r": {
+      "body": {
+       "n": 551,
+       "types": 271,
+       "class_counts": {
+        "R": 314,
+        "Y": 234,
+        "G": 3
+       },
+       "rate": 43.0127
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     }
+    }
+   },
+   "clean_join": {
+    "botany": {
+     "n": 285,
+     "types": 221,
+     "class_counts": {
+      "R": 186,
+      "Y": 92,
+      "G": 7
+     },
+     "rate": 34.7368,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f50r": {
+       "n": 89,
+       "types": 76,
+       "class_counts": {
+        "R": 51,
+        "Y": 33,
+        "G": 5
+       },
+       "rate": 42.6966
+      },
+      "f53r": {
+       "n": 57,
+       "types": 53,
+       "class_counts": {
+        "R": 36,
+        "Y": 21
+       },
+       "rate": 36.8421
+      },
+      "f2v": {
+       "n": 56,
+       "types": 42,
+       "class_counts": {
+        "R": 39,
+        "Y": 15,
+        "G": 2
+       },
+       "rate": 30.3571
+      },
+      "f3v": {
+       "n": 83,
+       "types": 74,
+       "class_counts": {
+        "Y": 23,
+        "R": 60
+       },
+       "rate": 27.7108
+      }
+     }
+    },
+    "pharm": {
+     "n": 1393,
+     "types": 679,
+     "class_counts": {
+      "G": 75,
+      "R": 673,
+      "Y": 645
+     },
+     "rate": 51.687,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f104v": {
+       "n": 466,
+       "types": 302,
+       "class_counts": {
+        "G": 32,
+        "R": 206,
+        "Y": 228
+       },
+       "rate": 55.794
+      },
+      "f103r": {
+       "n": 518,
+       "types": 286,
+       "class_counts": {
+        "G": 18,
+        "R": 272,
+        "Y": 228
+       },
+       "rate": 47.4903
+      },
+      "f112v": {
+       "n": 409,
+       "types": 261,
+       "class_counts": {
+        "R": 195,
+        "Y": 189,
+        "G": 25
+       },
+       "rate": 52.3227
+      }
+     }
+    },
+    "bath": {
+     "n": 1198,
+     "types": 480,
+     "class_counts": {
+      "R": 560,
+      "G": 42,
+      "Y": 596
+     },
+     "rate": 53.2554,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f78v": {
+       "n": 290,
+       "types": 160,
+       "class_counts": {
+        "R": 138,
+        "G": 8,
+        "Y": 144
+       },
+       "rate": 52.4138
+      },
+      "f80r": {
+       "n": 439,
+       "types": 245,
+       "class_counts": {
+        "R": 213,
+        "Y": 215,
+        "G": 11
+       },
+       "rate": 51.4806
+      },
+      "f81r": {
+       "n": 209,
+       "types": 130,
+       "class_counts": {
+        "R": 89,
+        "Y": 112,
+        "G": 8
+       },
+       "rate": 57.4163
+      },
+      "f83v": {
+       "n": 260,
+       "types": 145,
+       "class_counts": {
+        "R": 120,
+        "Y": 125,
+        "G": 15
+       },
+       "rate": 53.8462
+      }
+     }
+    },
+    "cosmo": {
+     "n": 195,
+     "types": 177,
+     "class_counts": {
+      "R": 129,
+      "G": 4,
+      "Y": 62
+     },
+     "rate": 33.8462,
+     "N_V_match": false,
+     "in_reported_range": false,
+     "by_face": {
+      "f68r2": {
+       "n": 79,
+       "types": 76,
+       "class_counts": {
+        "R": 53,
+        "G": 2,
+        "Y": 24
+       },
+       "rate": 32.9114
+      },
+      "f72v3": {
+       "n": 116,
+       "types": 106,
+       "class_counts": {
+        "R": 76,
+        "Y": 38,
+        "G": 2
+       },
+       "rate": 34.4828
+      }
+     }
+    },
+    "positions": {
+     "pchdoiin": {
+      "count": 0,
+      "first": [],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "qotchedy": {
+      "count": 26,
+      "first": [
+       [
+        "f41r.1",
+        6
+       ],
+       [
+        "f66r.79",
+        7
+       ],
+       [
+        "f78r.36",
+        1
+       ]
+      ],
+      "held_count": 13,
+      "in_panel": {
+       "botany": [],
+       "pharm": [
+        [
+         "f104v.8",
+         8
+        ],
+        [
+         "f104v.20",
+         7
+        ]
+       ],
+       "bath": [],
+       "cosmo": []
+      }
+     },
+     "otcheodar": {
+      "count": 1,
+      "first": [
+       [
+        "f68r2.24",
+        1
+       ]
+      ],
+      "held_count": 0,
+      "in_panel": {
+       "botany": [],
+       "pharm": [],
+       "bath": [],
+       "cosmo": [
+        [
+         "f68r2.24",
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "all": {
+     "n": 7920,
+     "types": 2666,
+     "class_counts": {
+      "Y": 3688,
+      "R": 3838,
+      "G": 394
+     },
+     "rate": 51.5404,
+     "green_kinds": {
+      "stem_lost_after_prefix": 56,
+      "direct": 284,
+      "order_or_copy_loss": 51,
+      "lock": 3
+     },
+     "green_detail": {
+      "no_reported_stem": 59,
+      "some_possible": 285,
+      "reported_fields_ordered": 284,
+      "no_residue": 270,
+      "reported_ordered_nonempty_residue": 14,
+      "misplaced_fields": 51
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.7",
+       9,
+       {
+        "input": "saiin",
+        "fields": [
+         "sa",
+         "",
+         "iin"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "saiin",
+        "roundtrip": true
+       }
+      ],
+      "direct": [
+       "f105r.8",
+       5,
+       {
+        "input": "qokaiin",
+        "fields": [
+         "qok",
+         "aiin",
+         ""
+        ],
+        "color": "G",
+        "kind": "direct",
+        "exact_eligible": [
+         [
+          "qok",
+          "aiin",
+          ""
+         ]
+        ],
+        "rejoined": "qokaiin",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105r.20",
+       8,
+       {
+        "input": "olfaiin",
+        "fields": [
+         "ol",
+         "aiin",
+         "f"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "olaiinf",
+        "roundtrip": false
+       }
+      ],
+      "lock": [
+       "f105v.9",
+       2,
+       {
+        "input": "qoeees",
+        "fields": [
+         "",
+         "",
+         "qoeees"
+        ],
+        "color": "G",
+        "kind": "lock",
+        "exact_eligible": [],
+        "rejoined": "qoeees",
+        "roundtrip": true
+       }
+      ]
+     },
+     "field_collisions": [
+      [
+       [
+        "",
+        "aiin",
+        "al"
+       ],
+       [
+        "aiinal",
+        "alaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "aiin",
+        "os"
+       ],
+       [
+        "aiinos",
+        "osaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "aiin",
+        "y"
+       ],
+       [
+        "aiiny",
+        "yaiin"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "d"
+       ],
+       [
+        "cheod",
+        "dcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "k"
+       ],
+       [
+        "cheok",
+        "kcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "l"
+       ],
+       [
+        "cheol",
+        "lcheo"
+       ]
+      ],
+      [
+       [
+        "",
+        "cheo",
+        "t"
+       ],
+       [
+        "cheot",
+        "tcheo"
+       ]
+      ]
+     ]
+    },
+    "pch": {
+     "n": 72,
+     "types": 52,
+     "class_counts": {
+      "G": 38,
+      "Y": 34
+     },
+     "rate": 100.0,
+     "green_kinds": {
+      "stem_lost_after_prefix": 33,
+      "order_or_copy_loss": 5
+     },
+     "green_detail": {
+      "no_reported_stem": 33,
+      "misplaced_fields": 5
+     },
+     "first": {
+      "stem_lost_after_prefix": [
+       "f105r.24",
+       1,
+       {
+        "input": "pcheor",
+        "fields": [
+         "pch",
+         "",
+         "eor"
+        ],
+        "color": "G",
+        "kind": "stem_lost_after_prefix",
+        "exact_eligible": [],
+        "rejoined": "pcheor",
+        "roundtrip": true
+       }
+      ],
+      "order_or_copy_loss": [
+       "f105v.14",
+       1,
+       {
+        "input": "pchedaiin",
+        "fields": [
+         "pch",
+         "aiin",
+         "ed"
+        ],
+        "color": "G",
+        "kind": "order_or_copy_loss",
+        "exact_eligible": [],
+        "rejoined": "pchaiined",
+        "roundtrip": false
+       }
+      ]
+     },
+     "field_collisions": []
+    },
+    "per_face": {
+     "f105r": {
+      "body": {
+       "n": 363,
+       "types": 268,
+       "class_counts": {
+        "Y": 158,
+        "R": 191,
+        "G": 14
+       },
+       "rate": 47.3829
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f105v": {
+      "body": {
+       "n": 392,
+       "types": 279,
+       "class_counts": {
+        "R": 180,
+        "G": 26,
+        "Y": 186
+       },
+       "rate": 54.0816
+      },
+      "pch": {
+       "n": 6,
+       "types": 6,
+       "class_counts": {
+        "G": 4,
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f106r": {
+      "body": {
+       "n": 420,
+       "types": 310,
+       "class_counts": {
+        "R": 197,
+        "G": 27,
+        "Y": 196
+       },
+       "rate": 53.0952
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 4,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f106v": {
+      "body": {
+       "n": 439,
+       "types": 314,
+       "class_counts": {
+        "R": 219,
+        "G": 28,
+        "Y": 192
+       },
+       "rate": 50.1139
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f107r": {
+      "body": {
+       "n": 481,
+       "types": 317,
+       "class_counts": {
+        "Y": 228,
+        "R": 224,
+        "G": 29
+       },
+       "rate": 53.4304
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f107v": {
+      "body": {
+       "n": 448,
+       "types": 261,
+       "class_counts": {
+        "R": 198,
+        "Y": 224,
+        "G": 26
+       },
+       "rate": 55.8036
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "Y": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f108r": {
+      "body": {
+       "n": 486,
+       "types": 285,
+       "class_counts": {
+        "R": 245,
+        "Y": 227,
+        "G": 14
+       },
+       "rate": 49.5885
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 3,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f108v": {
+      "body": {
+       "n": 558,
+       "types": 294,
+       "class_counts": {
+        "G": 13,
+        "Y": 277,
+        "R": 268
+       },
+       "rate": 51.9713
+      },
+      "pch": {
+       "n": 3,
+       "types": 3,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f111r": {
+      "body": {
+       "n": 602,
+       "types": 359,
+       "class_counts": {
+        "R": 311,
+        "Y": 271,
+        "G": 20
+       },
+       "rate": 48.3389
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "G": 3,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f111v": {
+      "body": {
+       "n": 552,
+       "types": 307,
+       "class_counts": {
+        "R": 304,
+        "Y": 229,
+        "G": 19
+       },
+       "rate": 44.9275
+      },
+      "pch": {
+       "n": 2,
+       "types": 2,
+       "class_counts": {
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f113r": {
+      "body": {
+       "n": 511,
+       "types": 367,
+       "class_counts": {
+        "Y": 222,
+        "R": 264,
+        "G": 25
+       },
+       "rate": 48.3366
+      },
+      "pch": {
+       "n": 9,
+       "types": 8,
+       "class_counts": {
+        "Y": 3,
+        "G": 6
+       },
+       "rate": 100.0
+      }
+     },
+     "f113v": {
+      "body": {
+       "n": 479,
+       "types": 314,
+       "class_counts": {
+        "R": 192,
+        "Y": 250,
+        "G": 37
+       },
+       "rate": 59.9165
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 2,
+        "Y": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f114r": {
+      "body": {
+       "n": 440,
+       "types": 315,
+       "class_counts": {
+        "Y": 210,
+        "R": 199,
+        "G": 31
+       },
+       "rate": 54.7727
+      },
+      "pch": {
+       "n": 3,
+       "types": 2,
+       "class_counts": {
+        "G": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f114v": {
+      "body": {
+       "n": 364,
+       "types": 268,
+       "class_counts": {
+        "Y": 188,
+        "R": 137,
+        "G": 39
+       },
+       "rate": 62.3626
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "Y": 3,
+        "G": 2
+       },
+       "rate": 100.0
+      }
+     },
+     "f115r": {
+      "body": {
+       "n": 452,
+       "types": 311,
+       "class_counts": {
+        "R": 199,
+        "Y": 224,
+        "G": 29
+       },
+       "rate": 55.9735
+      },
+      "pch": {
+       "n": 5,
+       "types": 5,
+       "class_counts": {
+        "G": 2,
+        "Y": 3
+       },
+       "rate": 100.0
+      }
+     },
+     "f115v": {
+      "body": {
+       "n": 402,
+       "types": 321,
+       "class_counts": {
+        "Y": 185,
+        "G": 13,
+        "R": 204
+       },
+       "rate": 49.2537
+      },
+      "pch": {
+       "n": 7,
+       "types": 7,
+       "class_counts": {
+        "Y": 6,
+        "G": 1
+       },
+       "rate": 100.0
+      }
+     },
+     "f116r": {
+      "body": {
+       "n": 531,
+       "types": 273,
+       "class_counts": {
+        "R": 306,
+        "Y": 221,
+        "G": 4
+       },
+       "rate": 42.3729
+      },
+      "pch": {
+       "n": 4,
+       "types": 4,
+       "class_counts": {
+        "Y": 4
+       },
+       "rate": 100.0
+      }
+     }
+    }
+   }
+  }
+ }
+}
