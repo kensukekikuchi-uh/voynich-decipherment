@@ -1,0 +1,69 @@
+{
+  "scale_note": "All positions in page-local preview pixels. Images have no artificial headers. Review plate publishes the coordinate overlay and thresholds. N/E/S/W mean page orientation, never original geography.",
+  "panels": {
+    "O-2-5-f193r": {
+      "image": "sortes-f193r.jpg",
+      "width": 951,
+      "height": 1501,
+      "local_h": 17,
+      "bbox_h_range": [13,21],
+      "zones": {
+        "Z0-center": [424,585],
+        "Z1-N-outer": [441,284],
+        "Z2-E-outer": [737,584],
+        "Z3-S-outer": [405,870],
+        "Z4-W-outer": [116,583],
+        "Z5-N-inner": [434,430],
+        "Z6-E-inner": [573,583],
+        "Z7-S-inner": [414,674],
+        "Z8-W-inner": [272,583]
+      },
+      "terminal_only": {
+        "zN": [441,235], "zE": [779,586], "zS": [404,930], "zW": [69,584]
+      },
+      "reference_candidate_points": [
+        [58,585,"b","confirmed"], [405,941,"c","confirmed"], [792,584,"d","confirmed"],
+        [445,588,"e","over_axis_unclear"], [592,576,"l","confirmed"],
+        [249,567,"i","reading_unclear"], [421,775,"h","confirmed"],
+        [435,633,"g","other_clear_letter_no_strict_reference"],
+        [430,665,"f","possibly_f_corroborated_prose"]
+      ]
+    },
+    "V-f67v2": {
+      "image": "voy67v-left.jpg",
+      "width": 856,
+      "height": 1060,
+      "local_h": 13,
+      "bbox_h_range": [10,16],
+      "zones": {
+        "Z0-center": [472,418],
+        "Z1-N-outer": null, "Z2-E-outer": null, "Z3-S-outer": null, "Z4-W-outer": null,
+        "Z5-N-inner": null, "Z6-E-inner": null, "Z7-S-inner": null, "Z8-W-inner": null
+      },
+      "terminal_only": {
+        "endN": [459,140], "endE": [747,392], "endS": [458,674], "endW": [222,418],
+        "squareN": [459,371], "squareE": [522,409], "squareS": [464,468], "squareW": [421,413]
+      },
+      "explanation_sectors": ["outside top 2 horizontal lines; outside bottom rotated 2 lines; outside left and right marginal writing"],
+      "geometry_notes": "Four cardinal shaft segments stop at small bulbs and palms before the faint perimeter. Intermediate diagonal shafts go inward from its edge and end in different motifs. Centre contains a painted spiral. There is no next *circle* intersected by the cardinal lines; central boundary is a square beside a painted swirl."
+    },
+    "V-f70r2": {
+      "image": "voy70r-fullpanel.jpg",
+      "width": 890,
+      "height": 766,
+      "local_h": 12,
+      "bbox_h_range": [9,16],
+      "zones": {
+        "Z0-center": [361,355],
+        "Z1-N-outer": null, "Z2-E-outer": null, "Z3-S-outer": null, "Z4-W-outer": null,
+        "Z5-N-inner": [371,178], "Z6-E-inner": [533,334],
+        "Z7-S-inner": [359,537], "Z8-W-inner": [186,344]
+      },
+      "terminal_only": {
+        "offsetNW": [240,215], "offsetNE": [470,201], "offsetSE": [491,466], "offsetSW": [233,463]
+      },
+      "explanation_sectors": ["14-line compact text block upper right"],
+      "geometry_notes": "Each of four cardinal-ish spokes reaches the innermost continuous text band's boundary but not the outer rim across all text bands. Central text rings surround a drawn face, not a point-letter at its origin. The near-cardinal spokes are scored without rotating to optimize similarity."
+    }
+  }
+}

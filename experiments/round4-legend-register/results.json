@@ -1,0 +1,146 @@
+{
+  "foxton_calibration": {
+    "cells_per_block": 49,
+    "counterpart_ink_color_flips": 49,
+    "first_7_rows_matches": 49,
+    "next_7_rows_matches": 49,
+    "shift": 5
+  },
+  "native_geometry_roles": {
+    "V-f67v2": {
+      "artificial_adjacent45_hits": 0,
+      "artificial_adjacent45_positions": 0,
+      "artificial_true_mark_replay": 1,
+      "aux_check_sectors": 8,
+      "dedicated_marks": 0,
+      "direct_mark_prose_links": [],
+      "strict_zones_measurable": 1,
+      "strict_zones_missing_unsupported": 8
+    },
+    "V-f70r2": {
+      "artificial_adjacent45_hits": 0,
+      "artificial_adjacent45_positions": 8,
+      "artificial_true_mark_replay": 5,
+      "aux_check_sectors": 4,
+      "dedicated_marks": 0,
+      "direct_mark_prose_links": [],
+      "strict_zones_measurable": 5,
+      "strict_zones_missing_unsupported": 4
+    }
+  },
+  "nonastronomical_controls": [
+    {
+      "checked_cardinals_each": 4,
+      "detached_point_ids": 0,
+      "role": "named top and lower wheel (spices and fish), red peripheral headings and body prose/outputs within sectors; Figuring a point role from shape alone would conflate the colored central hub and decorative margin stipple with a code.",
+      "wheel_count": 2
+    },
+    {
+      "detached_point_ids": 0,
+      "physical_inventory_count": 8,
+      "role": "Image-adjacent plant labels and body text without a geometrically referenced standalone point code in those slots. A group may name an object and still not be a legend for its geometry.",
+      "selection": "Top-down first four containers on left; first four distinct outlined roots in upper two rows, left-right; each matched drawn tip/edge examined in original."
+    }
+  ],
+  "source_exact_geometry_distinct_count": 1,
+  "source_exact_geometry_registered_matches": {
+    "Z0-center": [],
+    "Z1-N-outer": [],
+    "Z2-E-outer": [],
+    "Z3-S-outer": [],
+    "Z4-W-outer": [],
+    "Z5-N-inner": [],
+    "Z6-E-inner": [
+      {
+        "distance_px": 20.248,
+        "mark": "l"
+      }
+    ],
+    "Z7-S-inner": [],
+    "Z8-W-inner": []
+  },
+  "source_h_sensitivity": {
+    "13": 1,
+    "17": 1,
+    "21": 1
+  },
+  "source_if_uncertain_e_f_i_are_admitted_sensitivity_only": {
+    "distinct_count": 4,
+    "zones": {
+      "Z0-center": [
+        {
+          "distance_px": 21.213,
+          "mark": "e"
+        }
+      ],
+      "Z1-N-outer": [],
+      "Z2-E-outer": [],
+      "Z3-S-outer": [],
+      "Z4-W-outer": [],
+      "Z5-N-inner": [],
+      "Z6-E-inner": [
+        {
+          "distance_px": 20.248,
+          "mark": "l"
+        }
+      ],
+      "Z7-S-inner": [
+        {
+          "distance_px": 18.358,
+          "mark": "f"
+        }
+      ],
+      "Z8-W-inner": [
+        {
+          "distance_px": 28.018,
+          "mark": "i"
+        }
+      ]
+    }
+  },
+  "source_terminal_sensitivity_matches": {
+    "zE": [
+      {
+        "distance_px": 13.153,
+        "mark": "d"
+      }
+    ],
+    "zN": [],
+    "zS": [
+      {
+        "distance_px": 11.045,
+        "mark": "c"
+      }
+    ],
+    "zW": [
+      {
+        "distance_px": 11.045,
+        "mark": "b"
+      }
+    ]
+  },
+  "source_threshold_4_strict_references_passes": false,
+  "source_whole_register_distinct_confirmed": [
+    "b",
+    "c",
+    "d",
+    "h",
+    "l"
+  ],
+  "south_baseline_o_check": [
+    {
+      "Pb_lines": 8,
+      "edition": "ZL",
+      "f67v2_15_first_unit": "o",
+      "f67v2_15_starts_as_separate_token_o": true,
+      "free_token_o_adjacent_Pb": 0
+    },
+    {
+      "Pb_lines": 8,
+      "edition": "IT",
+      "f67v2_15_first_unit": "ocs",
+      "f67v2_15_starts_as_separate_token_o": false,
+      "free_token_o_adjacent_Pb": 0
+    }
+  ]
+}
