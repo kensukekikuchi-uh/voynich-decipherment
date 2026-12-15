@@ -1,0 +1,18 @@
+R51 independent audit replay, text-only. Source editions and explicit URLs are in the frozen R51 SOURCES.json and the version sources of R11.
+Required environments tested: Python 3.12.16, PyMuPDF 1.26.6, lxml 6.1.1, Poppler pdftotext 25.03.0.
+All script reads were of authorized fixed source files in the designated scratch environment. No network dependency at run time.
+
+Set R51 to original round51-vatne-v1, A to the present audit, C to the R51 book/image/download directory as defined in R51 SOURCES.json ("C:" entries, in particular 51Vatne.pdf), D to its image/TEI input root, R to edition/transcription root, V2 to key.pdf and list.pdf from R11's gate.json.
+  (cd "$R51" && sha256sum -c SHA256SUMS PRE LOCK CROWNS TRANSFER-LOCK PARALLEL-LOCK)
+  (cd "$A" && sha256sum -c SHA256SUMS)
+  python -B "$A/independent.py" "$R51" "$C" "$D" "$R" "$V2" | cmp "$A/independent.json" -
+R51 replay writes JSON. Do that only inside a fresh temporary clone (no git clone needed):
+  T=$(mktemp -d)
+  cp "$R51"/* "$T/"
+  (cd "$T" && export VM_ROOT="$R" VM_ASC="$C" VOY_MARG_DATA="$D" PYTHONHASHSEED=0
+    set -e
+    python -B -c 'from core import validate;validate()'
+    for task in census transfer external parallel verify fragment; do python -B "$task.py"; done
+    sha256sum -c SHA256SUMS)
+Saved audit output is counts, limited glyph-position diagnostics, and digests only; it is not a copy of any original PDF, image, or text corpus.
+
