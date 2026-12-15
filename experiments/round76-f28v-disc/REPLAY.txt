@@ -1,0 +1,18 @@
+This text-only packet leaves all source packs and Git untouched.
+Validated on Python 3.12, Pillow 13, NumPy/SciPy in the shared research environment. Script inputs are fixed by SOURCES.tsv. Unknown different versions must not be folded into results silently.
+
+- Use exact public files under inputs/ with corresponding names, except the official manifest and the independent IVT files at the path specified when replaying. No image or corpus is in this packet. Generate blind PNGs only in a temporary copy, keep key away from a first-pass observer. Judge raw scan features independently of already recorded answers.
+- In a copy of the packet:
+    sha256sum -c SHA256SUMS PLAN.sha inspection-lock
+    python -B make_blind.py
+  Compare these 2 plate SHA256 values; each plate preserves native scale then scales normally 2x. Three-initial source aliases refer to distinct human-readable positions in the packet.
+    neutral1.png 9b86a1d0edde6d3f1e5f41309abd526d4e2cbb681e16eb2ac5cff4481f11b41e
+    neutral2.png 5830b250840d20fc10ec646b04d7af2befd4788bb2e3950e36c41b553bafa33e
+  Diagram registration review coordinate convention for LANDMARKS.tsv:
+    canvas left image origin (12,29); right shot mirrors horizontally, image origin (660,29); both display areas are 624x818 pixels with native original W,H retained by frame_conv() for projecting clicked points.
+  Reproduce saved counts:
+    OPENBLAS_NUM_THREADS=1 python -B register_marks.py /path/to/inputs /path/to/ivt-root | cmp contrast.json -
+    OPENBLAS_NUM_THREADS=1 python -B compare_exports.py /path/to/inputs | cmp export-match.json -
+  IVT root paths: ZL3b-n.txt, calendar/{IT2a-n,RF1b-er,GC2a-n}.txt. IVT scanned only f28v loci, no text reproduced.
+  compare_exports.py tests the author's referenced public *published crops*, not two original digitizations. Its maximum NCC is a descriptive peak on a bounded grid, not a calibrated probability or independent sample.
+
