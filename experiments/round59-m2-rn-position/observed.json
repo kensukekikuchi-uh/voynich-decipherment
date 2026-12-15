@@ -1,0 +1,929 @@
+{
+  "fixed_controls": {
+    "known_positional_dependency": {
+      "folds": [
+        {
+          "held_fold": 0,
+          "dev_count": 1700,
+          "held_count": 1300,
+          "held_rates": {
+            "inside": {
+              "n": 517,
+              "r": 133,
+              "count": 650
+            },
+            "written_end": {
+              "n": 123,
+              "r": 527,
+              "count": 650
+            }
+          },
+          "fitted_logodds_added_written_end_inside": [
+            -1.318600467187156,
+            1.320740996623067
+          ],
+          "logloss_base_bits_per_item": 1.0090217633995096,
+          "logloss_full_bits_per_item": 0.7227279913997389,
+          "mean_gain_bits_per_item": 0.2862937719997706
+        },
+        {
+          "held_fold": 1,
+          "dev_count": 1300,
+          "held_count": 1700,
+          "held_rates": {
+            "inside": {
+              "n": 676,
+              "r": 174,
+              "count": 850
+            },
+            "written_end": {
+              "n": 175,
+              "r": 675,
+              "count": 850
+            }
+          },
+          "fitted_logodds_added_written_end_inside": [
+            -1.3704815322022985,
+            1.3404095182575513
+          ],
+          "logloss_base_bits_per_item": 1.0099849779385734,
+          "logloss_full_bits_per_item": 0.7390814708986388,
+          "mean_gain_bits_per_item": 0.2709035070399346
+        }
+      ],
+      "all_mean_gain_bits_per_item": 0.27757262185586395,
+      "whole_leaf_cluster_bootstrap_ci95": [
+        0.24852961866793594,
+        0.30702121878133026
+      ],
+      "leaves": 60,
+      "partition": {
+        "inside": {
+          "n": 1193,
+          "r": 307,
+          "count": 1500
+        },
+        "written_end": {
+          "n": 298,
+          "r": 1202,
+          "count": 1500
+        }
+      },
+      "locked_gain_gate_without_matched_effect": true
+    },
+    "known_no_positional_dependency": {
+      "folds": [
+        {
+          "held_fold": 0,
+          "dev_count": 1700,
+          "held_count": 1300,
+          "held_rates": {
+            "inside": {
+              "n": 370,
+              "r": 280,
+              "count": 650
+            },
+            "written_end": {
+              "n": 355,
+              "r": 295,
+              "count": 650
+            }
+          },
+          "fitted_logodds_added_written_end_inside": [
+            0.028321691591918066,
+            -0.02771108780244446
+          ],
+          "logloss_base_bits_per_item": 1.0065674761916146,
+          "logloss_full_bits_per_item": 1.0071632869622504,
+          "mean_gain_bits_per_item": -0.0005958107706358252
+        },
+        {
+          "held_fold": 1,
+          "dev_count": 1300,
+          "held_count": 1700,
+          "held_rates": {
+            "inside": {
+              "n": 449,
+              "r": 401,
+              "count": 850
+            },
+            "written_end": {
+              "n": 461,
+              "r": 389,
+              "count": 850
+            }
+          },
+          "fitted_logodds_added_written_end_inside": [
+            -0.046378350352199005,
+            0.045443586020095905
+          ],
+          "logloss_base_bits_per_item": 1.0097533671156427,
+          "logloss_full_bits_per_item": 1.0105778458902634,
+          "mean_gain_bits_per_item": -0.0008244787746207293
+        }
+      ],
+      "all_mean_gain_bits_per_item": -0.0007253893062253059,
+      "whole_leaf_cluster_bootstrap_ci95": [
+        -0.0016921403636732909,
+        0.00027391622234771
+      ],
+      "leaves": 60,
+      "partition": {
+        "inside": {
+          "n": 819,
+          "r": 681,
+          "count": 1500
+        },
+        "written_end": {
+          "n": 816,
+          "r": 684,
+          "count": 1500
+        }
+      },
+      "locked_gain_gate_without_matched_effect": false
+    }
+  },
+  "calibration": {
+    "readable_written_words": 37760,
+    "unreadable_written_words": 88,
+    "types": 8510,
+    "block_tokens": 50183,
+    "tokens_by_block_count": {
+      "1": 26747,
+      "2": 9725,
+      "3": 1174,
+      "4": 106,
+      "5": 8
+    },
+    "paper_table4_r_n_by_i_0_to_3": [
+      [
+        6819,
+        140
+      ],
+      [
+        610,
+        1729
+      ],
+      [
+        162,
+        4148
+      ],
+      [
+        2,
+        166
+      ]
+    ],
+    "broad_all_M2_suffixes_r_n_by_i_0_to_3": [
+      [
+        6812,
+        144
+      ],
+      [
+        622,
+        1706
+      ],
+      [
+        176,
+        4158
+      ],
+      [
+        2,
+        177
+      ]
+    ],
+    "broad_suffixes_4_and_over": {
+      "4n": 4
+    },
+    "broad_table_diff_vs_paper_unknown_validity": [
+      [
+        -7,
+        4
+      ],
+      [
+        12,
+        -23
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        0,
+        11
+      ]
+    ],
+    "author_table4_residual_sign_entropy_bits_per_observed_rn": 0.2858024070944425,
+    "author_table4_one_i_only_entropy_bits_per_observed_rn": 0.8279439884036646,
+    "broad_same_shape_after_0_1_2_3_i_by_role": {
+      "written-end": [
+        [
+          5129,
+          137
+        ],
+        [
+          466,
+          1668
+        ],
+        [
+          149,
+          4089
+        ],
+        [
+          0,
+          170
+        ]
+      ],
+      "inside": [
+        [
+          1683,
+          7
+        ],
+        [
+          156,
+          38
+        ],
+        [
+          27,
+          69
+        ],
+        [
+          2,
+          7
+        ]
+      ]
+    }
+  },
+  "prediction_tests": {
+    "RF1b-er_strict": {
+      "prediction": {
+        "folds": [
+          {
+            "held_fold": 0,
+            "dev_count": 1096,
+            "held_count": 943,
+            "held_rates": {
+              "inside": {
+                "n": 10,
+                "r": 50,
+                "count": 60
+              },
+              "written_end": {
+                "n": 708,
+                "r": 175,
+                "count": 883
+              }
+            },
+            "fitted_logodds_added_written_end_inside": [
+              0.06383871893307691,
+              -1.4307040611021082
+            ],
+            "logloss_base_bits_per_item": 0.7412286682371749,
+            "logloss_full_bits_per_item": 0.6876151122192826,
+            "mean_gain_bits_per_item": 0.0536135560178923
+          },
+          {
+            "held_fold": 1,
+            "dev_count": 943,
+            "held_count": 1096,
+            "held_rates": {
+              "inside": {
+                "n": 9,
+                "r": 48,
+                "count": 57
+              },
+              "written_end": {
+                "n": 836,
+                "r": 203,
+                "count": 1039
+              }
+            },
+            "fitted_logodds_added_written_end_inside": [
+              0.23252697478069706,
+              -1.5549598605286632
+            ],
+            "logloss_base_bits_per_item": 0.7032605555274557,
+            "logloss_full_bits_per_item": 0.6600988298035113,
+            "mean_gain_bits_per_item": 0.04316172572394442
+          }
+        ],
+        "all_mean_gain_bits_per_item": 0.047995505011430115,
+        "whole_leaf_cluster_bootstrap_ci95": [
+          0.03125504010338955,
+          0.06627631065550942
+        ],
+        "leaves": 96,
+        "partition": {
+          "inside": {
+            "n": 19,
+            "r": 98,
+            "count": 117
+          },
+          "written_end": {
+            "n": 1544,
+            "r": 378,
+            "count": 1922
+          }
+        },
+        "locked_gain_gate_without_matched_effect": true,
+        "frozen_predictions_scored_by_written_line_position": {
+          "line_interior": [
+            0.033374307269077655,
+            [
+              0.018175228752873626,
+              0.04897704465732062
+            ],
+            91
+          ],
+          "line_end": [
+            0.183943106242091,
+            [
+              0.10812326280411695,
+              0.2622697007862783
+            ],
+            67
+          ]
+        }
+      },
+      "matched": {
+        "informative_face_x_stem_strata": 45,
+        "matched_inside": 54,
+        "matched_written_end": 210,
+        "observed_inside_has_n": 5.0,
+        "expected_inside_has_n_given_margins": 26.455483405483402,
+        "common_odds_ratio_inside_to_written_end": 0.057359225024408184
+      },
+      "combined_gate": true
+    },
+    "RF1b-er_canonical": {
+      "prediction": {
+        "folds": [
+          {
+            "held_fold": 0,
+            "dev_count": 1119,
+            "held_count": 964,
+            "held_rates": {
+              "inside": {
+                "n": 14,
+                "r": 52,
+                "count": 66
+              },
+              "written_end": {
+                "n": 719,
+                "r": 179,
+                "count": 898
+              }
+            },
+            "fitted_logodds_added_written_end_inside": [
+              0.09670862138675596,
+              -1.5076184813840219
+            ],
+            "logloss_base_bits_per_item": 0.7431744667727389,
+            "logloss_full_bits_per_item": 0.6911443290312757,
+            "mean_gain_bits_per_item": 0.0520301377414633
+          },
+          {
+            "held_fold": 1,
+            "dev_count": 964,
+            "held_count": 1119,
+            "held_rates": {
+              "inside": {
+                "n": 12,
+                "r": 56,
+                "count": 68
+              },
+              "written_end": {
+                "n": 845,
+                "r": 206,
+                "count": 1051
+              }
+            },
+            "fitted_logodds_added_written_end_inside": [
+              0.2294523092099584,
+              -1.4468749045141358
+            ],
+            "logloss_base_bits_per_item": 0.7098516913264761,
+            "logloss_full_bits_per_item": 0.6627969962049884,
+            "mean_gain_bits_per_item": 0.04705469512148763
+          }
+        ],
+        "all_mean_gain_bits_per_item": 0.04935730034743563,
+        "whole_leaf_cluster_bootstrap_ci95": [
+          0.032153040797664,
+          0.06931367630155781
+        ],
+        "leaves": 96,
+        "partition": {
+          "inside": {
+            "n": 26,
+            "r": 108,
+            "count": 134
+          },
+          "written_end": {
+            "n": 1564,
+            "r": 385,
+            "count": 1949
+          }
+        },
+        "locked_gain_gate_without_matched_effect": true,
+        "frozen_predictions_scored_by_written_line_position": {
+          "line_interior": [
+            0.03429329195329788,
+            [
+              0.019049944000797674,
+              0.050059024208336744
+            ],
+            91
+          ],
+          "line_end": [
+            0.1782305831688434,
+            [
+              0.08624320442483342,
+              0.271594352042566
+            ],
+            68
+          ]
+        }
+      },
+      "matched": {
+        "informative_face_x_stem_strata": 49,
+        "matched_inside": 63,
+        "matched_written_end": 223,
+        "observed_inside_has_n": 7.0,
+        "expected_inside_has_n_given_margins": 30.72987567987568,
+        "common_odds_ratio_inside_to_written_end": 0.05793741864238432
+      }
+    },
+    "ZL3b-n_strict": {
+      "prediction": {
+        "folds": [
+          {
+            "held_fold": 0,
+            "dev_count": 994,
+            "held_count": 855,
+            "held_rates": {
+              "inside": {
+                "n": 6,
+                "r": 39,
+                "count": 45
+              },
+              "written_end": {
+                "n": 666,
+                "r": 144,
+                "count": 810
+              }
+            },
+            "fitted_logodds_added_written_end_inside": [
+              0.07410188616217056,
+              -1.417936684717545
+            ],
+            "logloss_base_bits_per_item": 0.7054945883417123,
+            "logloss_full_bits_per_item": 0.6558690000449002,
+            "mean_gain_bits_per_item": 0.04962558829681206
+          },
+          {
+            "held_fold": 1,
+            "dev_count": 855,
+            "held_count": 994,
+            "held_rates": {
+              "inside": {
+                "n": 9,
+                "r": 39,
+                "count": 48
+              },
+              "written_end": {
+                "n": 780,
+                "r": 166,
+                "count": 946
+              }
+            },
+            "fitted_logodds_added_written_end_inside": [
+              0.2262723536677212,
+              -1.5789148423910633
+            ],
+            "logloss_base_bits_per_item": 0.6680245255158664,
+            "logloss_full_bits_per_item": 0.6273512560800798,
+            "mean_gain_bits_per_item": 0.04067326943578656
+          }
+        ],
+        "all_mean_gain_bits_per_item": 0.044812930131393695,
+        "whole_leaf_cluster_bootstrap_ci95": [
+          0.028898262525342954,
+          0.06624913941440697
+        ],
+        "leaves": 95,
+        "partition": {
+          "inside": {
+            "n": 15,
+            "r": 78,
+            "count": 93
+          },
+          "written_end": {
+            "n": 1446,
+            "r": 310,
+            "count": 1756
+          }
+        },
+        "locked_gain_gate_without_matched_effect": true,
+        "frozen_predictions_scored_by_written_line_position": {
+          "line_interior": [
+            0.03283323160005529,
+            [
+              0.01929394175537801,
+              0.047728962754216876
+            ],
+            91
+          ],
+          "line_end": [
+            0.1532161804285592,
+            [
+              0.0632085577412317,
+              0.24518197582268625
+            ],
+            66
+          ]
+        }
+      },
+      "matched": {
+        "informative_face_x_stem_strata": 34,
+        "matched_inside": 40,
+        "matched_written_end": 119,
+        "observed_inside_has_n": 2.0,
+        "expected_inside_has_n_given_margins": 17.901190476190475,
+        "common_odds_ratio_inside_to_written_end": 0.01765095241597411
+      }
+    },
+    "IT2a-n_strict": {
+      "prediction": {
+        "folds": [
+          {
+            "held_fold": 0,
+            "dev_count": 1146,
+            "held_count": 965,
+            "held_rates": {
+              "inside": {
+                "n": 9,
+                "r": 41,
+                "count": 50
+              },
+              "written_end": {
+                "n": 730,
+                "r": 185,
+                "count": 915
+              }
+            },
+            "fitted_logodds_added_written_end_inside": [
+              0.09197057929572716,
+              -1.6529658635103375
+            ],
+            "logloss_base_bits_per_item": 0.7523174332002494,
+            "logloss_full_bits_per_item": 0.7086937419453407,
+            "mean_gain_bits_per_item": 0.043623691254908524
+          },
+          {
+            "held_fold": 1,
+            "dev_count": 965,
+            "held_count": 1146,
+            "held_rates": {
+              "inside": {
+                "n": 9,
+                "r": 53,
+                "count": 62
+              },
+              "written_end": {
+                "n": 880,
+                "r": 204,
+                "count": 1084
+              }
+            },
+            "fitted_logodds_added_written_end_inside": [
+              0.18930063031402866,
+              -1.4671128990388889
+            ],
+            "logloss_base_bits_per_item": 0.7060475865289478,
+            "logloss_full_bits_per_item": 0.6566303227469107,
+            "mean_gain_bits_per_item": 0.04941726378203712
+          }
+        ],
+        "all_mean_gain_bits_per_item": 0.04676885189730014,
+        "whole_leaf_cluster_bootstrap_ci95": [
+          0.03159136732914466,
+          0.0657380795983376
+        ],
+        "leaves": 95,
+        "partition": {
+          "inside": {
+            "n": 18,
+            "r": 94,
+            "count": 112
+          },
+          "written_end": {
+            "n": 1610,
+            "r": 389,
+            "count": 1999
+          }
+        },
+        "locked_gain_gate_without_matched_effect": true,
+        "frozen_predictions_scored_by_written_line_position": {
+          "line_interior": [
+            0.03519084434005941,
+            [
+              0.023173275692162057,
+              0.04838022070455457
+            ],
+            93
+          ],
+          "line_end": [
+            0.15383731984168653,
+            [
+              0.06631479523235652,
+              0.23976603612459385
+            ],
+            68
+          ]
+        }
+      },
+      "matched": {
+        "informative_face_x_stem_strata": 47,
+        "matched_inside": 60,
+        "matched_written_end": 188,
+        "observed_inside_has_n": 7.0,
+        "expected_inside_has_n_given_margins": 28.960053835053838,
+        "common_odds_ratio_inside_to_written_end": 0.07138382090173644
+      }
+    }
+  },
+  "image_address_candidates": {
+    "terminal-r": {
+      "eligible_total": 7,
+      "first_options": [
+        {
+          "face": "f31v",
+          "q": "D",
+          "idx": 4,
+          "pos": 1,
+          "last": false,
+          "w": "dair",
+          "start": 0,
+          "stop": 4,
+          "block_index": 1,
+          "stem": "dai",
+          "is_inner": 0,
+          "yn": 0
+        },
+        {
+          "face": "f57r",
+          "q": "H",
+          "idx": 8,
+          "pos": 1,
+          "last": false,
+          "w": "tair",
+          "start": 0,
+          "stop": 4,
+          "block_index": 1,
+          "stem": "tai",
+          "is_inner": 0,
+          "yn": 0
+        },
+        {
+          "face": "f104v",
+          "q": "T",
+          "idx": 3,
+          "pos": 9,
+          "last": false,
+          "w": "qotair",
+          "start": 0,
+          "stop": 6,
+          "block_index": 1,
+          "stem": "qotai",
+          "is_inner": 0,
+          "yn": 0
+        },
+        {
+          "face": "f104v",
+          "q": "T",
+          "idx": 8,
+          "pos": 5,
+          "last": false,
+          "w": "air",
+          "start": 0,
+          "stop": 3,
+          "block_index": 1,
+          "stem": "ai",
+          "is_inner": 0,
+          "yn": 0
+        },
+        {
+          "face": "f104v",
+          "q": "T",
+          "idx": 30,
+          "pos": 9,
+          "last": false,
+          "w": "lkair",
+          "start": 1,
+          "stop": 5,
+          "block_index": 2,
+          "stem": "kai",
+          "is_inner": 0,
+          "yn": 0
+        },
+        {
+          "face": "f112r",
+          "q": "T",
+          "idx": 10,
+          "pos": 1,
+          "last": false,
+          "w": "dair",
+          "start": 0,
+          "stop": 4,
+          "block_index": 1,
+          "stem": "dai",
+          "is_inner": 0,
+          "yn": 0
+        },
+        {
+          "face": "f112r",
+          "q": "T",
+          "idx": 44,
+          "pos": 7,
+          "last": false,
+          "w": "alair",
+          "start": 2,
+          "stop": 5,
+          "block_index": 2,
+          "stem": "ai",
+          "is_inner": 0,
+          "yn": 0
+        }
+      ]
+    },
+    "terminal-n": {
+      "eligible_total": 30,
+      "first_options": [
+        {
+          "face": "f7r",
+          "q": "A",
+          "idx": 7,
+          "pos": 5,
+          "last": false,
+          "w": "dain",
+          "start": 0,
+          "stop": 4,
+          "block_index": 1,
+          "stem": "dai",
+          "is_inner": 0,
+          "yn": 1
+        },
+        {
+          "face": "f7r",
+          "q": "A",
+          "idx": 8,
+          "pos": 8,
+          "last": true,
+          "w": "dain",
+          "start": 0,
+          "stop": 4,
+          "block_index": 1,
+          "stem": "dai",
+          "is_inner": 0,
+          "yn": 1
+        },
+        {
+          "face": "f31v",
+          "q": "D",
+          "idx": 10,
+          "pos": 13,
+          "last": true,
+          "w": "ain",
+          "start": 0,
+          "stop": 3,
+          "block_index": 1,
+          "stem": "ai",
+          "is_inner": 0,
+          "yn": 1
+        },
+        {
+          "face": "f77v",
+          "q": "M",
+          "idx": 16,
+          "pos": 6,
+          "last": false,
+          "w": "qokain",
+          "start": 0,
+          "stop": 6,
+          "block_index": 1,
+          "stem": "qokai",
+          "is_inner": 0,
+          "yn": 1
+        },
+        {
+          "face": "f77v",
+          "q": "M",
+          "idx": 22,
+          "pos": 4,
+          "last": false,
+          "w": "oqokain",
+          "start": 1,
+          "stop": 7,
+          "block_index": 2,
+          "stem": "qokai",
+          "is_inner": 0,
+          "yn": 1
+        },
+        {
+          "face": "f77v",
+          "q": "M",
+          "idx": 27,
+          "pos": 2,
+          "last": false,
+          "w": "qokain",
+          "start": 0,
+          "stop": 6,
+          "block_index": 1,
+          "stem": "qokai",
+          "is_inner": 0,
+          "yn": 1
+        },
+        {
+          "face": "f77v",
+          "q": "M",
+          "idx": 27,
+          "pos": 6,
+          "last": false,
+          "w": "sain",
+          "start": 0,
+          "stop": 4,
+          "block_index": 1,
+          "stem": "sai",
+          "is_inner": 0,
+          "yn": 1
+        },
+        {
+          "face": "f77v",
+          "q": "M",
+          "idx": 27,
+          "pos": 8,
+          "last": false,
+          "w": "qokain",
+          "start": 0,
+          "stop": 6,
+          "block_index": 1,
+          "stem": "qokai",
+          "is_inner": 0,
+          "yn": 1
+        }
+      ]
+    },
+    "inside-r": {
+      "eligible_total": 2,
+      "first_options": [
+        {
+          "face": "f77v",
+          "q": "M",
+          "idx": 26,
+          "pos": 1,
+          "last": false,
+          "w": "dairol",
+          "start": 0,
+          "stop": 4,
+          "block_index": 1,
+          "stem": "dai",
+          "is_inner": 1,
+          "yn": 0
+        },
+        {
+          "face": "f112r",
+          "q": "T",
+          "idx": 23,
+          "pos": 4,
+          "last": false,
+          "w": "dairiy",
+          "start": 0,
+          "stop": 4,
+          "block_index": 1,
+          "stem": "dai",
+          "is_inner": 1,
+          "yn": 0
+        }
+      ]
+    },
+    "inside-n": {
+      "eligible_total": 1,
+      "first_options": [
+        {
+          "face": "f104v",
+          "q": "T",
+          "idx": 14,
+          "pos": 7,
+          "last": true,
+          "w": "daindl",
+          "start": 0,
+          "stop": 4,
+          "block_index": 1,
+          "stem": "dai",
+          "is_inner": 1,
+          "yn": 1
+        }
+      ]
+    }
+  }
+}
