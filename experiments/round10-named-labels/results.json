@@ -1,0 +1,5040 @@
+{
+ "E1_A_free_n": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E1_A_free_r": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E1_A_tl_n": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E1_A_tl_r": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E1_B_free_n": {
+  "all_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "distribution": {
+    "0": 21234,
+    "1": 13950,
+    "2": 4260,
+    "3": 780,
+    "4": 90,
+    "5": 6
+   },
+   "greater_equal": 6,
+   "observed": 5,
+   "total": 40320
+  },
+  "extra": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min2",
+    "masks": [
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ",
+    "masks": [
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "okeos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e",
+     "k"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ2",
+    "masks": [
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "okeor",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "r"
+    ],
+    "unknown": [
+     "e",
+     "k",
+     "r"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fishIT",
+    "masks": [
+     "a|htl|i|?|o|?",
+     "a|tl|i|?|o|?",
+     "a|l|i|?|o|?",
+     "a|htl|i|?|u|?",
+     "a|tl|i|?|u|?",
+     "a|l|i|?|u|?",
+     "a|htl|i|?|uo|?",
+     "a|tl|i|?|uo|?",
+     "a|l|i|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otylal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "y",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7Z",
+    "masks": [
+     "m|o|?|n|o|s|e",
+     "m|o|?|n|o|sh|e",
+     "m|o|?|n|o|sht|e",
+     "m|u|?|n|u|s|oe",
+     "m|u|?|n|u|sh|oe",
+     "m|u|?|n|u|sht|oe",
+     "m|uo|?|n|uo|s|e",
+     "m|uo|?|n|uo|sh|e",
+     "m|uo|?|n|uo|sht|e"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "chalsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "a",
+     "l",
+     "s",
+     "a",
+     "i",
+     "n"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5Z",
+    "masks": [
+     "n|o|?|m|o|?|?|o|s|s|e|?|i",
+     "n|o|?|m|o|?|?|o|sh|sh|e|?|i",
+     "n|o|?|m|o|?|?|o|sht|sht|e|?|i",
+     "n|u|?|m|u|?|?|u|s|s|oe|?|i",
+     "n|u|?|m|u|?|?|u|sh|sh|oe|?|i",
+     "n|u|?|m|u|?|?|u|sht|sht|oe|?|i",
+     "n|uo|?|m|uo|?|?|uo|s|s|e|?|i",
+     "n|uo|?|m|uo|?|?|uo|sh|sh|e|?|i",
+     "n|uo|?|m|uo|?|?|uo|sht|sht|e|?|i"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "sarchar daiindy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "i",
+     "i",
+     "n",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "r"
+    ]
+   }
+  ],
+  "keys": [
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "s",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "htl",
+    "y": "i"
+   },
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "sh",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "sht",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "l",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "s",
+    "n": "oe",
+    "o": "a",
+    "s": "n",
+    "t": "htl",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "n": "oe",
+    "o": "a",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "sht",
+    "n": "oe",
+    "o": "a",
+    "s": "n",
+    "t": "l",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "s",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "htl",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "sht",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "l",
+    "y": "i"
+   }
+  ],
+  "n_keys": 9,
+  "other_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "distribution": {
+    "0": 11,
+    "1": 9,
+    "2": 3,
+    "3": 1
+   },
+   "greater_equal": 1,
+   "observed": 3,
+   "total": 24
+  },
+  "rows": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "28",
+    "masks": [
+     "htl|a|?|n|o|n|i",
+     "tl|a|?|n|o|n|i",
+     "l|a|?|n|o|n|i",
+     "htl|a|?|n|u|n|i",
+     "tl|a|?|n|u|n|i",
+     "l|a|?|n|u|n|i",
+     "htl|a|?|n|uo|n|i",
+     "tl|a|?|n|uo|n|i",
+     "l|a|?|n|uo|n|i"
+    ],
+    "optimistic_matches": 1,
+    "outputs": [],
+    "src": "tolsasy",
+    "target": "tlacanoni",
+    "units": [
+     "t",
+     "o",
+     "l",
+     "s",
+     "a",
+     "s",
+     "y"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min",
+    "masks": [
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fish",
+    "masks": [
+     "a|htl|a|?|o|?",
+     "a|tl|a|?|o|?",
+     "a|l|a|?|o|?",
+     "a|htl|a|?|u|?",
+     "a|tl|a|?|u|?",
+     "a|l|a|?|u|?",
+     "a|htl|a|?|uo|?",
+     "a|tl|a|?|uo|?",
+     "a|l|a|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otolal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "o",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "11",
+    "masks": [
+     "a|gu|o|?|?|a",
+     "a|gu|o|?|?|a",
+     "a|gu|o|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|uo|?|?|a",
+     "a|g|uo|?|?|a",
+     "a|g|uo|?|?|a"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "ofaldo",
+    "target": "aguocacha",
+    "units": [
+     "o",
+     "f",
+     "a",
+     "l",
+     "d",
+     "o"
+    ],
+    "unknown": [
+     "d",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "2",
+    "masks": [
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "sochorcfhy",
+    "target": "namaepi",
+    "units": [
+     "s",
+     "o",
+     "ch",
+     "o",
+     "r",
+     "cfh",
+     "y"
+    ],
+    "unknown": [
+     "cfh",
+     "r"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7",
+    "masks": [
+     "m|a|?|n|o|s|e",
+     "m|a|?|n|o|sh|e",
+     "m|a|?|n|o|sht|e",
+     "m|a|?|n|u|s|oe",
+     "m|a|?|n|u|sh|oe",
+     "m|a|?|n|u|sht|oe",
+     "m|a|?|n|uo|s|e",
+     "m|a|?|n|uo|sh|e",
+     "m|a|?|n|uo|sht|e"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "cholsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "o",
+     "l",
+     "s",
+     "a",
+     "i",
+     "n"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "14",
+    "masks": [
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "olcheom",
+    "target": "acamaaya",
+    "units": [
+     "o",
+     "l",
+     "ch",
+     "e",
+     "o",
+     "m"
+    ],
+    "unknown": [
+     "e",
+     "l",
+     "m"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5",
+    "masks": [
+     "n|o|?|m|o|?|?|o|s|s|e|?|i",
+     "n|o|?|m|o|?|?|o|sh|sh|e|?|i",
+     "n|o|?|m|o|?|?|o|sht|sht|e|?|i",
+     "n|u|?|m|u|?|?|u|s|s|oe|?|i",
+     "n|u|?|m|u|?|?|u|sh|sh|oe|?|i",
+     "n|u|?|m|u|?|?|u|sht|sht|oe|?|i",
+     "n|uo|?|m|uo|?|?|uo|s|s|e|?|i",
+     "n|uo|?|m|uo|?|?|uo|sh|sh|e|?|i",
+     "n|uo|?|m|uo|?|?|uo|sht|sht|e|?|i"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "sar char daiin dy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "i",
+     "i",
+     "n",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "r"
+    ]
+   }
+  ]
+ },
+ "E1_B_free_r": {
+  "all_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "distribution": {
+    "0": 21234,
+    "1": 13950,
+    "2": 4260,
+    "3": 780,
+    "4": 90,
+    "5": 6
+   },
+   "greater_equal": 6,
+   "observed": 5,
+   "total": 40320
+  },
+  "extra": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min2",
+    "masks": [
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ",
+    "masks": [
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "okeos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e",
+     "k"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ2",
+    "masks": [
+     "a|?|?|a|e",
+     "a|?|?|a|e",
+     "a|?|?|a|e",
+     "a|?|?|a|oe",
+     "a|?|?|a|oe",
+     "a|?|?|a|oe",
+     "a|?|?|a|e",
+     "a|?|?|a|e",
+     "a|?|?|a|e"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "okeor",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "r"
+    ],
+    "unknown": [
+     "e",
+     "k"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fishIT",
+    "masks": [
+     "a|htl|i|?|o|?",
+     "a|tl|i|?|o|?",
+     "a|l|i|?|o|?",
+     "a|htl|i|?|u|?",
+     "a|tl|i|?|u|?",
+     "a|l|i|?|u|?",
+     "a|htl|i|?|uo|?",
+     "a|tl|i|?|uo|?",
+     "a|l|i|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otylal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "y",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7Z",
+    "masks": [
+     "m|o|?|n|o|s|?",
+     "m|o|?|n|o|sh|?",
+     "m|o|?|n|o|sht|?",
+     "m|u|?|n|u|s|?",
+     "m|u|?|n|u|sh|?",
+     "m|u|?|n|u|sht|?",
+     "m|uo|?|n|uo|s|?",
+     "m|uo|?|n|uo|sh|?",
+     "m|uo|?|n|uo|sht|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "chalsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "a",
+     "l",
+     "s",
+     "a",
+     "i",
+     "n"
+    ],
+    "unknown": [
+     "l",
+     "n"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5Z",
+    "masks": [
+     "n|o|e|m|o|e|?|o|s|s|?|?|i",
+     "n|o|e|m|o|e|?|o|sh|sh|?|?|i",
+     "n|o|e|m|o|e|?|o|sht|sht|?|?|i",
+     "n|u|oe|m|u|oe|?|u|s|s|?|?|i",
+     "n|u|oe|m|u|oe|?|u|sh|sh|?|?|i",
+     "n|u|oe|m|u|oe|?|u|sht|sht|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|s|s|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|sh|sh|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|sht|sht|?|?|i"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "sarchar daiindy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "i",
+     "i",
+     "n",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "n"
+    ]
+   }
+  ],
+  "keys": [
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "s",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "htl",
+    "y": "i"
+   },
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "sh",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "sht",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "l",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "s",
+    "o": "a",
+    "r": "oe",
+    "s": "n",
+    "t": "htl",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "o": "a",
+    "r": "oe",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "sht",
+    "o": "a",
+    "r": "oe",
+    "s": "n",
+    "t": "l",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "s",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "htl",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "sht",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "l",
+    "y": "i"
+   }
+  ],
+  "n_keys": 9,
+  "other_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "distribution": {
+    "0": 11,
+    "1": 9,
+    "2": 3,
+    "3": 1
+   },
+   "greater_equal": 1,
+   "observed": 3,
+   "total": 24
+  },
+  "rows": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "28",
+    "masks": [
+     "htl|a|?|n|o|n|i",
+     "tl|a|?|n|o|n|i",
+     "l|a|?|n|o|n|i",
+     "htl|a|?|n|u|n|i",
+     "tl|a|?|n|u|n|i",
+     "l|a|?|n|u|n|i",
+     "htl|a|?|n|uo|n|i",
+     "tl|a|?|n|uo|n|i",
+     "l|a|?|n|uo|n|i"
+    ],
+    "optimistic_matches": 1,
+    "outputs": [],
+    "src": "tolsasy",
+    "target": "tlacanoni",
+    "units": [
+     "t",
+     "o",
+     "l",
+     "s",
+     "a",
+     "s",
+     "y"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min",
+    "masks": [
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fish",
+    "masks": [
+     "a|htl|a|?|o|?",
+     "a|tl|a|?|o|?",
+     "a|l|a|?|o|?",
+     "a|htl|a|?|u|?",
+     "a|tl|a|?|u|?",
+     "a|l|a|?|u|?",
+     "a|htl|a|?|uo|?",
+     "a|tl|a|?|uo|?",
+     "a|l|a|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otolal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "o",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "11",
+    "masks": [
+     "a|gu|o|?|?|a",
+     "a|gu|o|?|?|a",
+     "a|gu|o|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|uo|?|?|a",
+     "a|g|uo|?|?|a",
+     "a|g|uo|?|?|a"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "ofaldo",
+    "target": "aguocacha",
+    "units": [
+     "o",
+     "f",
+     "a",
+     "l",
+     "d",
+     "o"
+    ],
+    "unknown": [
+     "d",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "2",
+    "masks": [
+     "n|a|m|a|e|?|i",
+     "n|a|m|a|e|?|i",
+     "n|a|m|a|e|?|i",
+     "n|a|m|a|oe|?|i",
+     "n|a|m|a|oe|?|i",
+     "n|a|m|a|oe|?|i",
+     "n|a|m|a|e|?|i",
+     "n|a|m|a|e|?|i",
+     "n|a|m|a|e|?|i"
+    ],
+    "optimistic_matches": 6,
+    "outputs": [],
+    "src": "sochorcfhy",
+    "target": "namaepi",
+    "units": [
+     "s",
+     "o",
+     "ch",
+     "o",
+     "r",
+     "cfh",
+     "y"
+    ],
+    "unknown": [
+     "cfh"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7",
+    "masks": [
+     "m|a|?|n|o|s|?",
+     "m|a|?|n|o|sh|?",
+     "m|a|?|n|o|sht|?",
+     "m|a|?|n|u|s|?",
+     "m|a|?|n|u|sh|?",
+     "m|a|?|n|u|sht|?",
+     "m|a|?|n|uo|s|?",
+     "m|a|?|n|uo|sh|?",
+     "m|a|?|n|uo|sht|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "cholsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "o",
+     "l",
+     "s",
+     "a",
+     "i",
+     "n"
+    ],
+    "unknown": [
+     "l",
+     "n"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "14",
+    "masks": [
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "olcheom",
+    "target": "acamaaya",
+    "units": [
+     "o",
+     "l",
+     "ch",
+     "e",
+     "o",
+     "m"
+    ],
+    "unknown": [
+     "e",
+     "l",
+     "m"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5",
+    "masks": [
+     "n|o|e|m|o|e|?|o|s|s|?|?|i",
+     "n|o|e|m|o|e|?|o|sh|sh|?|?|i",
+     "n|o|e|m|o|e|?|o|sht|sht|?|?|i",
+     "n|u|oe|m|u|oe|?|u|s|s|?|?|i",
+     "n|u|oe|m|u|oe|?|u|sh|sh|?|?|i",
+     "n|u|oe|m|u|oe|?|u|sht|sht|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|s|s|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|sh|sh|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|sht|sht|?|?|i"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "sar char daiin dy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "i",
+     "i",
+     "n",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "n"
+    ]
+   }
+  ]
+ },
+ "E1_B_tl_n": {
+  "all_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "distribution": {
+    "0": 21234,
+    "1": 13950,
+    "2": 4260,
+    "3": 780,
+    "4": 90,
+    "5": 6
+   },
+   "greater_equal": 6,
+   "observed": 5,
+   "total": 40320
+  },
+  "extra": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min2",
+    "masks": [
+     "a|tl|?|a|n",
+     "a|tl|?|a|n",
+     "a|tl|?|a|n"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ",
+    "masks": [
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "okeos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e",
+     "k"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ2",
+    "masks": [
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "okeor",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "r"
+    ],
+    "unknown": [
+     "e",
+     "k",
+     "r"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fishIT",
+    "masks": [
+     "a|tl|i|?|o|?",
+     "a|tl|i|?|u|?",
+     "a|tl|i|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otylal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "y",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7Z",
+    "masks": [
+     "m|o|?|n|o|sh|e",
+     "m|u|?|n|u|sh|oe",
+     "m|uo|?|n|uo|sh|e"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "chalsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "a",
+     "l",
+     "s",
+     "a",
+     "i",
+     "n"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5Z",
+    "masks": [
+     "n|o|?|m|o|?|?|o|sh|sh|e|?|i",
+     "n|u|?|m|u|?|?|u|sh|sh|oe|?|i",
+     "n|uo|?|m|uo|?|?|uo|sh|sh|e|?|i"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "sarchar daiindy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "i",
+     "i",
+     "n",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "r"
+    ]
+   }
+  ],
+  "keys": [
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "sh",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "n": "oe",
+    "o": "a",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   }
+  ],
+  "n_keys": 3,
+  "other_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "distribution": {
+    "0": 11,
+    "1": 9,
+    "2": 3,
+    "3": 1
+   },
+   "greater_equal": 1,
+   "observed": 3,
+   "total": 24
+  },
+  "rows": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "28",
+    "masks": [
+     "tl|a|?|n|o|n|i",
+     "tl|a|?|n|u|n|i",
+     "tl|a|?|n|uo|n|i"
+    ],
+    "optimistic_matches": 1,
+    "outputs": [],
+    "src": "tolsasy",
+    "target": "tlacanoni",
+    "units": [
+     "t",
+     "o",
+     "l",
+     "s",
+     "a",
+     "s",
+     "y"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min",
+    "masks": [
+     "a|tl|?|a|n",
+     "a|tl|?|a|n",
+     "a|tl|?|a|n"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fish",
+    "masks": [
+     "a|tl|a|?|o|?",
+     "a|tl|a|?|u|?",
+     "a|tl|a|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otolal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "o",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "11",
+    "masks": [
+     "a|gu|o|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|uo|?|?|a"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "ofaldo",
+    "target": "aguocacha",
+    "units": [
+     "o",
+     "f",
+     "a",
+     "l",
+     "d",
+     "o"
+    ],
+    "unknown": [
+     "d",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "2",
+    "masks": [
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "sochorcfhy",
+    "target": "namaepi",
+    "units": [
+     "s",
+     "o",
+     "ch",
+     "o",
+     "r",
+     "cfh",
+     "y"
+    ],
+    "unknown": [
+     "cfh",
+     "r"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7",
+    "masks": [
+     "m|a|?|n|o|sh|e",
+     "m|a|?|n|u|sh|oe",
+     "m|a|?|n|uo|sh|e"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "cholsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "o",
+     "l",
+     "s",
+     "a",
+     "i",
+     "n"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "14",
+    "masks": [
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "olcheom",
+    "target": "acamaaya",
+    "units": [
+     "o",
+     "l",
+     "ch",
+     "e",
+     "o",
+     "m"
+    ],
+    "unknown": [
+     "e",
+     "l",
+     "m"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5",
+    "masks": [
+     "n|o|?|m|o|?|?|o|sh|sh|e|?|i",
+     "n|u|?|m|u|?|?|u|sh|sh|oe|?|i",
+     "n|uo|?|m|uo|?|?|uo|sh|sh|e|?|i"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "sar char daiin dy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "i",
+     "i",
+     "n",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "r"
+    ]
+   }
+  ]
+ },
+ "E1_B_tl_r": {
+  "all_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "distribution": {
+    "0": 21234,
+    "1": 13950,
+    "2": 4260,
+    "3": 780,
+    "4": 90,
+    "5": 6
+   },
+   "greater_equal": 6,
+   "observed": 5,
+   "total": 40320
+  },
+  "extra": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min2",
+    "masks": [
+     "a|tl|?|a|n",
+     "a|tl|?|a|n",
+     "a|tl|?|a|n"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ",
+    "masks": [
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "okeos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e",
+     "k"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ2",
+    "masks": [
+     "a|?|?|a|e",
+     "a|?|?|a|oe",
+     "a|?|?|a|e"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "okeor",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "r"
+    ],
+    "unknown": [
+     "e",
+     "k"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fishIT",
+    "masks": [
+     "a|tl|i|?|o|?",
+     "a|tl|i|?|u|?",
+     "a|tl|i|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otylal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "y",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7Z",
+    "masks": [
+     "m|o|?|n|o|sh|?",
+     "m|u|?|n|u|sh|?",
+     "m|uo|?|n|uo|sh|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "chalsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "a",
+     "l",
+     "s",
+     "a",
+     "i",
+     "n"
+    ],
+    "unknown": [
+     "l",
+     "n"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5Z",
+    "masks": [
+     "n|o|e|m|o|e|?|o|sh|sh|?|?|i",
+     "n|u|oe|m|u|oe|?|u|sh|sh|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|sh|sh|?|?|i"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "sarchar daiindy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "i",
+     "i",
+     "n",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "n"
+    ]
+   }
+  ],
+  "keys": [
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "sh",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "o": "a",
+    "r": "oe",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   }
+  ],
+  "n_keys": 3,
+  "other_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "distribution": {
+    "0": 11,
+    "1": 9,
+    "2": 3,
+    "3": 1
+   },
+   "greater_equal": 1,
+   "observed": 3,
+   "total": 24
+  },
+  "rows": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "28",
+    "masks": [
+     "tl|a|?|n|o|n|i",
+     "tl|a|?|n|u|n|i",
+     "tl|a|?|n|uo|n|i"
+    ],
+    "optimistic_matches": 1,
+    "outputs": [],
+    "src": "tolsasy",
+    "target": "tlacanoni",
+    "units": [
+     "t",
+     "o",
+     "l",
+     "s",
+     "a",
+     "s",
+     "y"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min",
+    "masks": [
+     "a|tl|?|a|n",
+     "a|tl|?|a|n",
+     "a|tl|?|a|n"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fish",
+    "masks": [
+     "a|tl|a|?|o|?",
+     "a|tl|a|?|u|?",
+     "a|tl|a|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otolal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "o",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "11",
+    "masks": [
+     "a|gu|o|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|uo|?|?|a"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "ofaldo",
+    "target": "aguocacha",
+    "units": [
+     "o",
+     "f",
+     "a",
+     "l",
+     "d",
+     "o"
+    ],
+    "unknown": [
+     "d",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "2",
+    "masks": [
+     "n|a|m|a|e|?|i",
+     "n|a|m|a|oe|?|i",
+     "n|a|m|a|e|?|i"
+    ],
+    "optimistic_matches": 2,
+    "outputs": [],
+    "src": "sochorcfhy",
+    "target": "namaepi",
+    "units": [
+     "s",
+     "o",
+     "ch",
+     "o",
+     "r",
+     "cfh",
+     "y"
+    ],
+    "unknown": [
+     "cfh"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7",
+    "masks": [
+     "m|a|?|n|o|sh|?",
+     "m|a|?|n|u|sh|?",
+     "m|a|?|n|uo|sh|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "cholsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "o",
+     "l",
+     "s",
+     "a",
+     "i",
+     "n"
+    ],
+    "unknown": [
+     "l",
+     "n"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "14",
+    "masks": [
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "olcheom",
+    "target": "acamaaya",
+    "units": [
+     "o",
+     "l",
+     "ch",
+     "e",
+     "o",
+     "m"
+    ],
+    "unknown": [
+     "e",
+     "l",
+     "m"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5",
+    "masks": [
+     "n|o|e|m|o|e|?|o|sh|sh|?|?|i",
+     "n|u|oe|m|u|oe|?|u|sh|sh|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|sh|sh|?|?|i"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "sar char daiin dy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "i",
+     "i",
+     "n",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "n"
+    ]
+   }
+  ]
+ },
+ "E2_A_free_n": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E2_A_free_r": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E2_A_tl_n": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E2_A_tl_r": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E2_B_free_n": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E2_B_free_r": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E2_B_tl_n": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E2_B_tl_r": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E3_A_free_n": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E3_A_free_r": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E3_A_tl_n": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E3_A_tl_r": {
+  "keys": [],
+  "n_keys": 0
+ },
+ "E3_B_free_n": {
+  "all_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "distribution": {
+    "0": 16687,
+    "1": 14833,
+    "2": 6489,
+    "3": 1855,
+    "4": 385,
+    "5": 63,
+    "6": 7,
+    "7": 1
+   },
+   "greater_equal": 1,
+   "observed": 7,
+   "total": 40320
+  },
+  "extra": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min2",
+    "masks": [
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ",
+    "masks": [
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "okeos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e",
+     "k"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ2",
+    "masks": [
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "okeor",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "r"
+    ],
+    "unknown": [
+     "e",
+     "k",
+     "r"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fishIT",
+    "masks": [
+     "a|htl|i|?|o|?",
+     "a|tl|i|?|o|?",
+     "a|l|i|?|o|?",
+     "a|htl|i|?|u|?",
+     "a|tl|i|?|u|?",
+     "a|l|i|?|u|?",
+     "a|htl|i|?|uo|?",
+     "a|tl|i|?|uo|?",
+     "a|l|i|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otylal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "y",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7Z",
+    "masks": [
+     "m|o|?|n|o|?",
+     "m|o|?|n|o|?",
+     "m|o|?|n|o|?",
+     "m|u|?|n|u|?",
+     "m|u|?|n|u|?",
+     "m|u|?|n|u|?",
+     "m|uo|?|n|uo|?",
+     "m|uo|?|n|uo|?",
+     "m|uo|?|n|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "chalsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "a",
+     "l",
+     "s",
+     "a",
+     "in"
+    ],
+    "unknown": [
+     "in",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5Z",
+    "masks": [
+     "n|o|?|m|o|?|?|o|s|s|e|?|i",
+     "n|o|?|m|o|?|?|o|sh|sh|e|?|i",
+     "n|o|?|m|o|?|?|o|sht|sht|e|?|i",
+     "n|u|?|m|u|?|?|u|s|s|oe|?|i",
+     "n|u|?|m|u|?|?|u|sh|sh|oe|?|i",
+     "n|u|?|m|u|?|?|u|sht|sht|oe|?|i",
+     "n|uo|?|m|uo|?|?|uo|s|s|e|?|i",
+     "n|uo|?|m|uo|?|?|uo|sh|sh|e|?|i",
+     "n|uo|?|m|uo|?|?|uo|sht|sht|e|?|i"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "sarchar daiindy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "i",
+     "i",
+     "n",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "r"
+    ]
+   }
+  ],
+  "keys": [
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "s",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "htl",
+    "y": "i"
+   },
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "sh",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "sht",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "l",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "s",
+    "n": "oe",
+    "o": "a",
+    "s": "n",
+    "t": "htl",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "n": "oe",
+    "o": "a",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "sht",
+    "n": "oe",
+    "o": "a",
+    "s": "n",
+    "t": "l",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "s",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "htl",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "sht",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "l",
+    "y": "i"
+   }
+  ],
+  "n_keys": 9,
+  "other_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "distribution": {
+    "0": 11,
+    "1": 9,
+    "2": 3,
+    "3": 1
+   },
+   "greater_equal": 1,
+   "observed": 3,
+   "total": 24
+  },
+  "rows": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "28",
+    "masks": [
+     "htl|a|?|n|o|n|i",
+     "tl|a|?|n|o|n|i",
+     "l|a|?|n|o|n|i",
+     "htl|a|?|n|u|n|i",
+     "tl|a|?|n|u|n|i",
+     "l|a|?|n|u|n|i",
+     "htl|a|?|n|uo|n|i",
+     "tl|a|?|n|uo|n|i",
+     "l|a|?|n|uo|n|i"
+    ],
+    "optimistic_matches": 1,
+    "outputs": [],
+    "src": "tolsasy",
+    "target": "tlacanoni",
+    "units": [
+     "t",
+     "o",
+     "l",
+     "s",
+     "a",
+     "s",
+     "y"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min",
+    "masks": [
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fish",
+    "masks": [
+     "a|htl|a|?|o|?",
+     "a|tl|a|?|o|?",
+     "a|l|a|?|o|?",
+     "a|htl|a|?|u|?",
+     "a|tl|a|?|u|?",
+     "a|l|a|?|u|?",
+     "a|htl|a|?|uo|?",
+     "a|tl|a|?|uo|?",
+     "a|l|a|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otolal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "o",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "11",
+    "masks": [
+     "a|gu|o|?|?|a",
+     "a|gu|o|?|?|a",
+     "a|gu|o|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|uo|?|?|a",
+     "a|g|uo|?|?|a",
+     "a|g|uo|?|?|a"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "ofaldo",
+    "target": "aguocacha",
+    "units": [
+     "o",
+     "f",
+     "a",
+     "l",
+     "d",
+     "o"
+    ],
+    "unknown": [
+     "d",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "2",
+    "masks": [
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "sochorcfhy",
+    "target": "namaepi",
+    "units": [
+     "s",
+     "o",
+     "ch",
+     "o",
+     "r",
+     "cfh",
+     "y"
+    ],
+    "unknown": [
+     "cfh",
+     "r"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7",
+    "masks": [
+     "m|a|?|n|o|?",
+     "m|a|?|n|o|?",
+     "m|a|?|n|o|?",
+     "m|a|?|n|u|?",
+     "m|a|?|n|u|?",
+     "m|a|?|n|u|?",
+     "m|a|?|n|uo|?",
+     "m|a|?|n|uo|?",
+     "m|a|?|n|uo|?"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "cholsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "o",
+     "l",
+     "s",
+     "a",
+     "in"
+    ],
+    "unknown": [
+     "in",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "14",
+    "masks": [
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "olcheom",
+    "target": "acamaaya",
+    "units": [
+     "o",
+     "l",
+     "ch",
+     "e",
+     "o",
+     "m"
+    ],
+    "unknown": [
+     "e",
+     "l",
+     "m"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5",
+    "masks": [
+     "n|o|?|m|o|?|?|o|?|?|i",
+     "n|o|?|m|o|?|?|o|?|?|i",
+     "n|o|?|m|o|?|?|o|?|?|i",
+     "n|u|?|m|u|?|?|u|?|?|i",
+     "n|u|?|m|u|?|?|u|?|?|i",
+     "n|u|?|m|u|?|?|u|?|?|i",
+     "n|uo|?|m|uo|?|?|uo|?|?|i",
+     "n|uo|?|m|uo|?|?|uo|?|?|i",
+     "n|uo|?|m|uo|?|?|uo|?|?|i"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "sar char daiin dy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "iin",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "iin",
+     "r"
+    ]
+   }
+  ]
+ },
+ "E3_B_free_r": {
+  "all_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "distribution": {
+    "0": 16687,
+    "1": 14833,
+    "2": 6489,
+    "3": 1855,
+    "4": 385,
+    "5": 63,
+    "6": 7,
+    "7": 1
+   },
+   "greater_equal": 1,
+   "observed": 7,
+   "total": 40320
+  },
+  "extra": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min2",
+    "masks": [
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ",
+    "masks": [
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "okeos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e",
+     "k"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ2",
+    "masks": [
+     "a|?|?|a|e",
+     "a|?|?|a|e",
+     "a|?|?|a|e",
+     "a|?|?|a|oe",
+     "a|?|?|a|oe",
+     "a|?|?|a|oe",
+     "a|?|?|a|e",
+     "a|?|?|a|e",
+     "a|?|?|a|e"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "okeor",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "r"
+    ],
+    "unknown": [
+     "e",
+     "k"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fishIT",
+    "masks": [
+     "a|htl|i|?|o|?",
+     "a|tl|i|?|o|?",
+     "a|l|i|?|o|?",
+     "a|htl|i|?|u|?",
+     "a|tl|i|?|u|?",
+     "a|l|i|?|u|?",
+     "a|htl|i|?|uo|?",
+     "a|tl|i|?|uo|?",
+     "a|l|i|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otylal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "y",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7Z",
+    "masks": [
+     "m|o|?|n|o|?",
+     "m|o|?|n|o|?",
+     "m|o|?|n|o|?",
+     "m|u|?|n|u|?",
+     "m|u|?|n|u|?",
+     "m|u|?|n|u|?",
+     "m|uo|?|n|uo|?",
+     "m|uo|?|n|uo|?",
+     "m|uo|?|n|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "chalsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "a",
+     "l",
+     "s",
+     "a",
+     "in"
+    ],
+    "unknown": [
+     "in",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5Z",
+    "masks": [
+     "n|o|e|m|o|e|?|o|s|s|?|?|i",
+     "n|o|e|m|o|e|?|o|sh|sh|?|?|i",
+     "n|o|e|m|o|e|?|o|sht|sht|?|?|i",
+     "n|u|oe|m|u|oe|?|u|s|s|?|?|i",
+     "n|u|oe|m|u|oe|?|u|sh|sh|?|?|i",
+     "n|u|oe|m|u|oe|?|u|sht|sht|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|s|s|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|sh|sh|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|sht|sht|?|?|i"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "sarchar daiindy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "i",
+     "i",
+     "n",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "n"
+    ]
+   }
+  ],
+  "keys": [
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "s",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "htl",
+    "y": "i"
+   },
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "sh",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "sht",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "l",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "s",
+    "o": "a",
+    "r": "oe",
+    "s": "n",
+    "t": "htl",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "o": "a",
+    "r": "oe",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "sht",
+    "o": "a",
+    "r": "oe",
+    "s": "n",
+    "t": "l",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "s",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "htl",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "sht",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "l",
+    "y": "i"
+   }
+  ],
+  "n_keys": 9,
+  "other_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "distribution": {
+    "0": 11,
+    "1": 9,
+    "2": 3,
+    "3": 1
+   },
+   "greater_equal": 1,
+   "observed": 3,
+   "total": 24
+  },
+  "rows": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "28",
+    "masks": [
+     "htl|a|?|n|o|n|i",
+     "tl|a|?|n|o|n|i",
+     "l|a|?|n|o|n|i",
+     "htl|a|?|n|u|n|i",
+     "tl|a|?|n|u|n|i",
+     "l|a|?|n|u|n|i",
+     "htl|a|?|n|uo|n|i",
+     "tl|a|?|n|uo|n|i",
+     "l|a|?|n|uo|n|i"
+    ],
+    "optimistic_matches": 1,
+    "outputs": [],
+    "src": "tolsasy",
+    "target": "tlacanoni",
+    "units": [
+     "t",
+     "o",
+     "l",
+     "s",
+     "a",
+     "s",
+     "y"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min",
+    "masks": [
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n",
+     "a|htl|?|a|n",
+     "a|tl|?|a|n",
+     "a|l|?|a|n"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fish",
+    "masks": [
+     "a|htl|a|?|o|?",
+     "a|tl|a|?|o|?",
+     "a|l|a|?|o|?",
+     "a|htl|a|?|u|?",
+     "a|tl|a|?|u|?",
+     "a|l|a|?|u|?",
+     "a|htl|a|?|uo|?",
+     "a|tl|a|?|uo|?",
+     "a|l|a|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otolal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "o",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "11",
+    "masks": [
+     "a|gu|o|?|?|a",
+     "a|gu|o|?|?|a",
+     "a|gu|o|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|uo|?|?|a",
+     "a|g|uo|?|?|a",
+     "a|g|uo|?|?|a"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "ofaldo",
+    "target": "aguocacha",
+    "units": [
+     "o",
+     "f",
+     "a",
+     "l",
+     "d",
+     "o"
+    ],
+    "unknown": [
+     "d",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "2",
+    "masks": [
+     "n|a|m|a|e|?|i",
+     "n|a|m|a|e|?|i",
+     "n|a|m|a|e|?|i",
+     "n|a|m|a|oe|?|i",
+     "n|a|m|a|oe|?|i",
+     "n|a|m|a|oe|?|i",
+     "n|a|m|a|e|?|i",
+     "n|a|m|a|e|?|i",
+     "n|a|m|a|e|?|i"
+    ],
+    "optimistic_matches": 6,
+    "outputs": [],
+    "src": "sochorcfhy",
+    "target": "namaepi",
+    "units": [
+     "s",
+     "o",
+     "ch",
+     "o",
+     "r",
+     "cfh",
+     "y"
+    ],
+    "unknown": [
+     "cfh"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7",
+    "masks": [
+     "m|a|?|n|o|?",
+     "m|a|?|n|o|?",
+     "m|a|?|n|o|?",
+     "m|a|?|n|u|?",
+     "m|a|?|n|u|?",
+     "m|a|?|n|u|?",
+     "m|a|?|n|uo|?",
+     "m|a|?|n|uo|?",
+     "m|a|?|n|uo|?"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "cholsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "o",
+     "l",
+     "s",
+     "a",
+     "in"
+    ],
+    "unknown": [
+     "in",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "14",
+    "masks": [
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?"
+    ],
+    "optimistic_matches": 9,
+    "outputs": [],
+    "src": "olcheom",
+    "target": "acamaaya",
+    "units": [
+     "o",
+     "l",
+     "ch",
+     "e",
+     "o",
+     "m"
+    ],
+    "unknown": [
+     "e",
+     "l",
+     "m"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5",
+    "masks": [
+     "n|o|e|m|o|e|?|o|?|?|i",
+     "n|o|e|m|o|e|?|o|?|?|i",
+     "n|o|e|m|o|e|?|o|?|?|i",
+     "n|u|oe|m|u|oe|?|u|?|?|i",
+     "n|u|oe|m|u|oe|?|u|?|?|i",
+     "n|u|oe|m|u|oe|?|u|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|?|?|i"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "sar char daiin dy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "iin",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "iin"
+    ]
+   }
+  ]
+ },
+ "E3_B_tl_n": {
+  "all_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "distribution": {
+    "0": 16687,
+    "1": 14833,
+    "2": 6489,
+    "3": 1855,
+    "4": 385,
+    "5": 63,
+    "6": 7,
+    "7": 1
+   },
+   "greater_equal": 1,
+   "observed": 7,
+   "total": 40320
+  },
+  "extra": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min2",
+    "masks": [
+     "a|tl|?|a|n",
+     "a|tl|?|a|n",
+     "a|tl|?|a|n"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ",
+    "masks": [
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "okeos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e",
+     "k"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ2",
+    "masks": [
+     "a|?|?|a|?",
+     "a|?|?|a|?",
+     "a|?|?|a|?"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "okeor",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "r"
+    ],
+    "unknown": [
+     "e",
+     "k",
+     "r"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fishIT",
+    "masks": [
+     "a|tl|i|?|o|?",
+     "a|tl|i|?|u|?",
+     "a|tl|i|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otylal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "y",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7Z",
+    "masks": [
+     "m|o|?|n|o|?",
+     "m|u|?|n|u|?",
+     "m|uo|?|n|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "chalsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "a",
+     "l",
+     "s",
+     "a",
+     "in"
+    ],
+    "unknown": [
+     "in",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5Z",
+    "masks": [
+     "n|o|?|m|o|?|?|o|sh|sh|e|?|i",
+     "n|u|?|m|u|?|?|u|sh|sh|oe|?|i",
+     "n|uo|?|m|uo|?|?|uo|sh|sh|e|?|i"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "sarchar daiindy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "i",
+     "i",
+     "n",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "r"
+    ]
+   }
+  ],
+  "keys": [
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "sh",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "n": "oe",
+    "o": "a",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "n": "e",
+    "o": "a",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   }
+  ],
+  "n_keys": 3,
+  "other_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "distribution": {
+    "0": 11,
+    "1": 9,
+    "2": 3,
+    "3": 1
+   },
+   "greater_equal": 1,
+   "observed": 3,
+   "total": 24
+  },
+  "rows": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "28",
+    "masks": [
+     "tl|a|?|n|o|n|i",
+     "tl|a|?|n|u|n|i",
+     "tl|a|?|n|uo|n|i"
+    ],
+    "optimistic_matches": 1,
+    "outputs": [],
+    "src": "tolsasy",
+    "target": "tlacanoni",
+    "units": [
+     "t",
+     "o",
+     "l",
+     "s",
+     "a",
+     "s",
+     "y"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min",
+    "masks": [
+     "a|tl|?|a|n",
+     "a|tl|?|a|n",
+     "a|tl|?|a|n"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fish",
+    "masks": [
+     "a|tl|a|?|o|?",
+     "a|tl|a|?|u|?",
+     "a|tl|a|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otolal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "o",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "11",
+    "masks": [
+     "a|gu|o|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|uo|?|?|a"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "ofaldo",
+    "target": "aguocacha",
+    "units": [
+     "o",
+     "f",
+     "a",
+     "l",
+     "d",
+     "o"
+    ],
+    "unknown": [
+     "d",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "2",
+    "masks": [
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i",
+     "n|a|m|a|?|?|i"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "sochorcfhy",
+    "target": "namaepi",
+    "units": [
+     "s",
+     "o",
+     "ch",
+     "o",
+     "r",
+     "cfh",
+     "y"
+    ],
+    "unknown": [
+     "cfh",
+     "r"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7",
+    "masks": [
+     "m|a|?|n|o|?",
+     "m|a|?|n|u|?",
+     "m|a|?|n|uo|?"
+    ],
+    "optimistic_matches": 1,
+    "outputs": [],
+    "src": "cholsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "o",
+     "l",
+     "s",
+     "a",
+     "in"
+    ],
+    "unknown": [
+     "in",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "14",
+    "masks": [
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "olcheom",
+    "target": "acamaaya",
+    "units": [
+     "o",
+     "l",
+     "ch",
+     "e",
+     "o",
+     "m"
+    ],
+    "unknown": [
+     "e",
+     "l",
+     "m"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5",
+    "masks": [
+     "n|o|?|m|o|?|?|o|?|?|i",
+     "n|u|?|m|u|?|?|u|?|?|i",
+     "n|uo|?|m|uo|?|?|uo|?|?|i"
+    ],
+    "optimistic_matches": 1,
+    "outputs": [],
+    "src": "sar char daiin dy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "iin",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "iin",
+     "r"
+    ]
+   }
+  ]
+ },
+ "E3_B_tl_r": {
+  "all_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "distribution": {
+    "0": 16687,
+    "1": 14833,
+    "2": 6489,
+    "3": 1855,
+    "4": 385,
+    "5": 63,
+    "6": 7,
+    "7": 1
+   },
+   "greater_equal": 1,
+   "observed": 7,
+   "total": 40320
+  },
+  "extra": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min2",
+    "masks": [
+     "a|tl|?|a|n",
+     "a|tl|?|a|n",
+     "a|tl|?|a|n"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ",
+    "masks": [
+     "a|?|?|a|n",
+     "a|?|?|a|n",
+     "a|?|?|a|n"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "okeos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e",
+     "k"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "minZ2",
+    "masks": [
+     "a|?|?|a|e",
+     "a|?|?|a|oe",
+     "a|?|?|a|e"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "okeor",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "k",
+     "e",
+     "o",
+     "r"
+    ],
+    "unknown": [
+     "e",
+     "k"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fishIT",
+    "masks": [
+     "a|tl|i|?|o|?",
+     "a|tl|i|?|u|?",
+     "a|tl|i|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otylal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "y",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7Z",
+    "masks": [
+     "m|o|?|n|o|?",
+     "m|u|?|n|u|?",
+     "m|uo|?|n|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "chalsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "a",
+     "l",
+     "s",
+     "a",
+     "in"
+    ],
+    "unknown": [
+     "in",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5Z",
+    "masks": [
+     "n|o|e|m|o|e|?|o|sh|sh|?|?|i",
+     "n|u|oe|m|u|oe|?|u|sh|sh|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|sh|sh|?|?|i"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "sarchar daiindy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "i",
+     "i",
+     "n",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "n"
+    ]
+   }
+  ],
+  "keys": [
+   {
+    "a": "o",
+    "ch": "m",
+    "f": "gu",
+    "i": "sh",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "u",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "o": "a",
+    "r": "oe",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   },
+   {
+    "a": "uo",
+    "ch": "m",
+    "f": "g",
+    "i": "sh",
+    "o": "a",
+    "r": "e",
+    "s": "n",
+    "t": "tl",
+    "y": "i"
+   }
+  ],
+  "n_keys": 3,
+  "other_foil": {
+   "binary_compatibility": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "distribution": {
+    "0": 11,
+    "1": 9,
+    "2": 3,
+    "3": 1
+   },
+   "greater_equal": 1,
+   "observed": 3,
+   "total": 24
+  },
+  "rows": [
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "28",
+    "masks": [
+     "tl|a|?|n|o|n|i",
+     "tl|a|?|n|u|n|i",
+     "tl|a|?|n|uo|n|i"
+    ],
+    "optimistic_matches": 1,
+    "outputs": [],
+    "src": "tolsasy",
+    "target": "tlacanoni",
+    "units": [
+     "t",
+     "o",
+     "l",
+     "s",
+     "a",
+     "s",
+     "y"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "min",
+    "masks": [
+     "a|tl|?|a|n",
+     "a|tl|?|a|n",
+     "a|tl|?|a|n"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "oteos",
+    "target": "atlaan",
+    "units": [
+     "o",
+     "t",
+     "e",
+     "o",
+     "s"
+    ],
+    "unknown": [
+     "e"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "fish",
+    "masks": [
+     "a|tl|a|?|o|?",
+     "a|tl|a|?|u|?",
+     "a|tl|a|?|uo|?"
+    ],
+    "optimistic_matches": 0,
+    "outputs": [],
+    "src": "otolal",
+    "target": "atlacaaca",
+    "units": [
+     "o",
+     "t",
+     "o",
+     "l",
+     "a",
+     "l"
+    ],
+    "unknown": [
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "11",
+    "masks": [
+     "a|gu|o|?|?|a",
+     "a|g|u|?|?|a",
+     "a|g|uo|?|?|a"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "ofaldo",
+    "target": "aguocacha",
+    "units": [
+     "o",
+     "f",
+     "a",
+     "l",
+     "d",
+     "o"
+    ],
+    "unknown": [
+     "d",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "2",
+    "masks": [
+     "n|a|m|a|e|?|i",
+     "n|a|m|a|oe|?|i",
+     "n|a|m|a|e|?|i"
+    ],
+    "optimistic_matches": 2,
+    "outputs": [],
+    "src": "sochorcfhy",
+    "target": "namaepi",
+    "units": [
+     "s",
+     "o",
+     "ch",
+     "o",
+     "r",
+     "cfh",
+     "y"
+    ],
+    "unknown": [
+     "cfh"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "7",
+    "masks": [
+     "m|a|?|n|o|?",
+     "m|a|?|n|u|?",
+     "m|a|?|n|uo|?"
+    ],
+    "optimistic_matches": 1,
+    "outputs": [],
+    "src": "cholsain",
+    "target": "macanol",
+    "units": [
+     "ch",
+     "o",
+     "l",
+     "s",
+     "a",
+     "in"
+    ],
+    "unknown": [
+     "in",
+     "l"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "14",
+    "masks": [
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?",
+     "a|?|m|?|a|?"
+    ],
+    "optimistic_matches": 3,
+    "outputs": [],
+    "src": "olcheom",
+    "target": "acamaaya",
+    "units": [
+     "o",
+     "l",
+     "ch",
+     "e",
+     "o",
+     "m"
+    ],
+    "unknown": [
+     "e",
+     "l",
+     "m"
+    ]
+   },
+   {
+    "closed_prediction": false,
+    "correct": false,
+    "id": "5",
+    "masks": [
+     "n|o|e|m|o|e|?|o|?|?|i",
+     "n|u|oe|m|u|oe|?|u|?|?|i",
+     "n|uo|e|m|uo|e|?|uo|?|?|i"
+    ],
+    "optimistic_matches": 1,
+    "outputs": [],
+    "src": "sar char daiin dy",
+    "target": "noemoechollchi",
+    "units": [
+     "s",
+     "a",
+     "r",
+     "ch",
+     "a",
+     "r",
+     "d",
+     "a",
+     "iin",
+     "d",
+     "y"
+    ],
+    "unknown": [
+     "d",
+     "iin"
+    ]
+   }
+  ]
+ }
+}
