@@ -1,0 +1,1302 @@
+{
+  "drop_probable_type_error_4_3": {
+    "arabic_rows": 34,
+    "final_by_unit": [
+      6,
+      4,
+      5,
+      4,
+      6,
+      6,
+      4
+    ],
+    "final_rows": 35,
+    "min_lost": 2,
+    "non_unique": {
+      "Qā": {
+        "lost": 2,
+        "multiplicities": [
+          1,
+          1,
+          3
+        ],
+        "rows": [
+          [
+            "1",
+            "2"
+          ],
+          [
+            "1",
+            "4"
+          ],
+          [
+            "2",
+            "2"
+          ],
+          [
+            "6",
+            "1b"
+          ],
+          [
+            "7",
+            "3"
+          ]
+        ]
+      }
+    },
+    "repeated_types": 2,
+    "roman_types": 29
+  },
+  "finite_diagnostic_only": {
+    "generous": {
+      "T1-3-6": false,
+      "T1-5-6": true,
+      "T1-5-6-if-final-r": false,
+      "T1-7-5": true,
+      "T1-7-5-if-final-r": false,
+      "T2-1-4": false,
+      "T2-2-2": false,
+      "r-neg-last": false,
+      "r-pos": true,
+      "r-pos-reversed": false
+    },
+    "narrow": {
+      "T1-3-6": false,
+      "T1-5-6": false,
+      "T1-5-6-if-final-r": false,
+      "T1-7-5": false,
+      "T1-7-5-if-final-r": false,
+      "T2-1-4": false,
+      "T2-2-2": false,
+      "r-neg-last": false,
+      "r-pos": true,
+      "r-pos-reversed": false
+    }
+  },
+  "known_spellings": {
+    "Q_A_rows_f2r": {
+      "5/6": "قاء",
+      "7/5": "قاع"
+    },
+    "unaltered_key_short_vowels_only_cannot_add_initial_lam_or_replace_hamza_by_ayn": {
+      "from_qa_ayn_to_liqa": 2,
+      "from_qa_hamza_to_liqa": 1
+    }
+  },
+  "ledger_replication_and_correction": {
+    "correct_one_printed_row": {
+      "f2r": {
+        "keep_hamza": {
+          "arabic_rows": 54,
+          "final_by_unit": [
+            11,
+            6,
+            8,
+            9,
+            10,
+            9,
+            6
+          ],
+          "final_rows": 59,
+          "min_lost": 2,
+          "non_unique": {
+            "Q'A'": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "5",
+                  "6"
+                ],
+                [
+                  "7",
+                  "5"
+                ]
+              ]
+            },
+            "S'": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "1",
+                  "6b"
+                ],
+                [
+                  "5",
+                  "3"
+                ]
+              ]
+            }
+          },
+          "repeated_types": 8,
+          "roman_types": 39
+        },
+        "original": {
+          "arabic_rows": 54,
+          "final_by_unit": [
+            11,
+            6,
+            8,
+            9,
+            10,
+            9,
+            6
+          ],
+          "final_rows": 59,
+          "min_lost": 2,
+          "non_unique": {
+            "Q'A'": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "5",
+                  "6"
+                ],
+                [
+                  "7",
+                  "5"
+                ]
+              ]
+            },
+            "S'": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "1",
+                  "6b"
+                ],
+                [
+                  "5",
+                  "3"
+                ]
+              ]
+            }
+          },
+          "repeated_types": 8,
+          "roman_types": 39
+        },
+        "retain_all_marks": {
+          "arabic_rows": 54,
+          "final_by_unit": [
+            11,
+            6,
+            8,
+            9,
+            10,
+            9,
+            6
+          ],
+          "final_rows": 59,
+          "min_lost": 2,
+          "non_unique": {
+            "Q'A'": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "5",
+                  "6"
+                ],
+                [
+                  "7",
+                  "5"
+                ]
+              ]
+            },
+            "S'": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "1",
+                  "6b"
+                ],
+                [
+                  "5",
+                  "3"
+                ]
+              ]
+            }
+          },
+          "repeated_types": 8,
+          "roman_types": 39
+        }
+      },
+      "f67v1": {
+        "keep_hamza": {
+          "arabic_rows": 35,
+          "final_by_unit": [
+            6,
+            4,
+            5,
+            5,
+            6,
+            6,
+            4
+          ],
+          "final_rows": 36,
+          "min_lost": 3,
+          "non_unique": {
+            "QADā": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "3",
+                  "5"
+                ],
+                [
+                  "4",
+                  "3"
+                ]
+              ]
+            },
+            "Qā": {
+              "lost": 2,
+              "multiplicities": [
+                1,
+                1,
+                3
+              ],
+              "rows": [
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "1",
+                  "4"
+                ],
+                [
+                  "2",
+                  "2"
+                ],
+                [
+                  "6",
+                  "1b"
+                ],
+                [
+                  "7",
+                  "3"
+                ]
+              ]
+            }
+          },
+          "repeated_types": 3,
+          "roman_types": 29
+        },
+        "original": {
+          "arabic_rows": 35,
+          "final_by_unit": [
+            6,
+            4,
+            5,
+            5,
+            6,
+            6,
+            4
+          ],
+          "final_rows": 36,
+          "min_lost": 3,
+          "non_unique": {
+            "QADā": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "3",
+                  "5"
+                ],
+                [
+                  "4",
+                  "3"
+                ]
+              ]
+            },
+            "Qā": {
+              "lost": 2,
+              "multiplicities": [
+                1,
+                1,
+                3
+              ],
+              "rows": [
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "1",
+                  "4"
+                ],
+                [
+                  "2",
+                  "2"
+                ],
+                [
+                  "6",
+                  "1b"
+                ],
+                [
+                  "7",
+                  "3"
+                ]
+              ]
+            }
+          },
+          "repeated_types": 3,
+          "roman_types": 29
+        },
+        "retain_all_marks": {
+          "arabic_rows": 35,
+          "final_by_unit": [
+            6,
+            4,
+            5,
+            5,
+            6,
+            6,
+            4
+          ],
+          "final_rows": 36,
+          "min_lost": 3,
+          "non_unique": {
+            "QADā": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "3",
+                  "5"
+                ],
+                [
+                  "4",
+                  "3"
+                ]
+              ]
+            },
+            "Qā": {
+              "lost": 2,
+              "multiplicities": [
+                1,
+                1,
+                3
+              ],
+              "rows": [
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "1",
+                  "4"
+                ],
+                [
+                  "2",
+                  "2"
+                ],
+                [
+                  "6",
+                  "1b"
+                ],
+                [
+                  "7",
+                  "3"
+                ]
+              ]
+            }
+          },
+          "repeated_types": 3,
+          "roman_types": 29
+        }
+      }
+    },
+    "original": {
+      "f2r": {
+        "keep_hamza": {
+          "arabic_rows": 54,
+          "final_by_unit": [
+            11,
+            6,
+            8,
+            9,
+            10,
+            9,
+            6
+          ],
+          "final_rows": 59,
+          "min_lost": 2,
+          "non_unique": {
+            "Q'A'": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "5",
+                  "6"
+                ],
+                [
+                  "7",
+                  "5"
+                ]
+              ]
+            },
+            "S'": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "1",
+                  "6b"
+                ],
+                [
+                  "5",
+                  "3"
+                ]
+              ]
+            }
+          },
+          "repeated_types": 8,
+          "roman_types": 39
+        },
+        "original": {
+          "arabic_rows": 54,
+          "final_by_unit": [
+            11,
+            6,
+            8,
+            9,
+            10,
+            9,
+            6
+          ],
+          "final_rows": 59,
+          "min_lost": 2,
+          "non_unique": {
+            "Q'A'": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "5",
+                  "6"
+                ],
+                [
+                  "7",
+                  "5"
+                ]
+              ]
+            },
+            "S'": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "1",
+                  "6b"
+                ],
+                [
+                  "5",
+                  "3"
+                ]
+              ]
+            }
+          },
+          "repeated_types": 8,
+          "roman_types": 39
+        },
+        "retain_all_marks": {
+          "arabic_rows": 54,
+          "final_by_unit": [
+            11,
+            6,
+            8,
+            9,
+            10,
+            9,
+            6
+          ],
+          "final_rows": 59,
+          "min_lost": 2,
+          "non_unique": {
+            "Q'A'": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "5",
+                  "6"
+                ],
+                [
+                  "7",
+                  "5"
+                ]
+              ]
+            },
+            "S'": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "1",
+                  "6b"
+                ],
+                [
+                  "5",
+                  "3"
+                ]
+              ]
+            }
+          },
+          "repeated_types": 8,
+          "roman_types": 39
+        }
+      },
+      "f67v1": {
+        "keep_hamza": {
+          "arabic_rows": 35,
+          "final_by_unit": [
+            6,
+            4,
+            5,
+            5,
+            6,
+            6,
+            4
+          ],
+          "final_rows": 36,
+          "min_lost": 3,
+          "non_unique": {
+            "QADā": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "3",
+                  "5"
+                ],
+                [
+                  "4",
+                  "3"
+                ]
+              ]
+            },
+            "Qā": {
+              "lost": 2,
+              "multiplicities": [
+                1,
+                1,
+                3
+              ],
+              "rows": [
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "1",
+                  "4"
+                ],
+                [
+                  "2",
+                  "2"
+                ],
+                [
+                  "6",
+                  "1b"
+                ],
+                [
+                  "7",
+                  "3"
+                ]
+              ]
+            }
+          },
+          "repeated_types": 3,
+          "roman_types": 29
+        },
+        "original": {
+          "arabic_rows": 35,
+          "final_by_unit": [
+            6,
+            4,
+            5,
+            5,
+            6,
+            6,
+            4
+          ],
+          "final_rows": 36,
+          "min_lost": 3,
+          "non_unique": {
+            "QADā": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "3",
+                  "5"
+                ],
+                [
+                  "4",
+                  "3"
+                ]
+              ]
+            },
+            "Qā": {
+              "lost": 2,
+              "multiplicities": [
+                1,
+                1,
+                3
+              ],
+              "rows": [
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "1",
+                  "4"
+                ],
+                [
+                  "2",
+                  "2"
+                ],
+                [
+                  "6",
+                  "1b"
+                ],
+                [
+                  "7",
+                  "3"
+                ]
+              ]
+            }
+          },
+          "repeated_types": 3,
+          "roman_types": 29
+        },
+        "retain_all_marks": {
+          "arabic_rows": 35,
+          "final_by_unit": [
+            6,
+            4,
+            5,
+            5,
+            6,
+            6,
+            4
+          ],
+          "final_rows": 36,
+          "min_lost": 3,
+          "non_unique": {
+            "QADā": {
+              "lost": 1,
+              "multiplicities": [
+                1,
+                1
+              ],
+              "rows": [
+                [
+                  "3",
+                  "5"
+                ],
+                [
+                  "4",
+                  "3"
+                ]
+              ]
+            },
+            "Qā": {
+              "lost": 2,
+              "multiplicities": [
+                1,
+                1,
+                3
+              ],
+              "rows": [
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "1",
+                  "4"
+                ],
+                [
+                  "2",
+                  "2"
+                ],
+                [
+                  "6",
+                  "1b"
+                ],
+                [
+                  "7",
+                  "3"
+                ]
+              ]
+            }
+          },
+          "repeated_types": 3,
+          "roman_types": 29
+        }
+      }
+    }
+  },
+  "matching_projected_rows": 95,
+  "transcription_checks": {
+    "IT2a-n.txt": {
+      "f2r": {
+        "join": {
+          "first_group": "kydainy",
+          "groups": 46,
+          "suffix_chy": {
+            "f2r.6": [
+              "dchy"
+            ]
+          },
+          "targets_5_and_7": {
+            "f2r.5": [
+              "chol"
+            ],
+            "f2r.7": [
+              "chol"
+            ]
+          },
+          "whole": {
+            "chol": {
+              "f2r.5": [
+                4
+              ],
+              "f2r.7": [
+                4
+              ]
+            },
+            "chor": {
+              "f2r.3": [
+                4
+              ]
+            },
+            "chy": {
+              "f2r.3": [
+                5
+              ]
+            }
+          }
+        },
+        "split": {
+          "first_group": "kydainy",
+          "groups": 46,
+          "suffix_chy": {
+            "f2r.6": [
+              "dchy"
+            ]
+          },
+          "targets_5_and_7": {
+            "f2r.5": [
+              "chol"
+            ],
+            "f2r.7": [
+              "chol"
+            ]
+          },
+          "whole": {
+            "chol": {
+              "f2r.5": [
+                4
+              ],
+              "f2r.7": [
+                4
+              ]
+            },
+            "chor": {
+              "f2r.3": [
+                4
+              ]
+            },
+            "chy": {
+              "f2r.3": [
+                5
+              ]
+            }
+          }
+        }
+      },
+      "f3r": {
+        "join": {
+          "groups": 36,
+          "suffix_chy": {},
+          "whole": {
+            "chol": {
+              "f3r.1": [
+                3
+              ],
+              "f3r.3": [
+                3
+              ]
+            },
+            "chor": {
+              "f3r.2": [
+                2
+              ],
+              "f3r.4": [
+                2
+              ],
+              "f3r.6": [
+                2
+              ]
+            },
+            "chy": {}
+          }
+        },
+        "split": {
+          "groups": 36,
+          "suffix_chy": {},
+          "whole": {
+            "chol": {
+              "f3r.1": [
+                3
+              ],
+              "f3r.3": [
+                3
+              ]
+            },
+            "chor": {
+              "f3r.2": [
+                2
+              ],
+              "f3r.4": [
+                2
+              ],
+              "f3r.6": [
+                2
+              ]
+            },
+            "chy": {}
+          }
+        }
+      },
+      "f67v1": {
+        "join": {
+          "groups": 26,
+          "suffix_chy": {
+            "f67v1.17": [
+              "kchochy"
+            ]
+          },
+          "whole": {
+            "chol": {},
+            "chor": {},
+            "chy": {
+              "f67v1.18": [
+                2
+              ]
+            }
+          }
+        },
+        "split": {
+          "groups": 26,
+          "suffix_chy": {
+            "f67v1.17": [
+              "kchochy"
+            ]
+          },
+          "whole": {
+            "chol": {},
+            "chor": {},
+            "chy": {
+              "f67v1.18": [
+                2
+              ]
+            }
+          }
+        }
+      }
+    },
+    "RF1b-er.txt": {
+      "f2r": {
+        "join": {
+          "first_group": "kydainy",
+          "groups": 45,
+          "suffix_chy": {
+            "f2r.6": [
+              "dchy"
+            ]
+          },
+          "targets_5_and_7": {
+            "f2r.5": [
+              "chol"
+            ],
+            "f2r.7": [
+              "chol"
+            ]
+          },
+          "whole": {
+            "chol": {
+              "f2r.5": [
+                4
+              ],
+              "f2r.7": [
+                4
+              ]
+            },
+            "chor": {
+              "f2r.3": [
+                4
+              ]
+            },
+            "chy": {
+              "f2r.3": [
+                5
+              ]
+            }
+          }
+        },
+        "split": {
+          "first_group": "kydainy",
+          "groups": 45,
+          "suffix_chy": {
+            "f2r.6": [
+              "dchy"
+            ]
+          },
+          "targets_5_and_7": {
+            "f2r.5": [
+              "chol"
+            ],
+            "f2r.7": [
+              "chol"
+            ]
+          },
+          "whole": {
+            "chol": {
+              "f2r.5": [
+                4
+              ],
+              "f2r.7": [
+                4
+              ]
+            },
+            "chor": {
+              "f2r.3": [
+                4
+              ]
+            },
+            "chy": {
+              "f2r.3": [
+                5
+              ]
+            }
+          }
+        }
+      },
+      "f3r": {
+        "join": {
+          "groups": 35,
+          "suffix_chy": {},
+          "whole": {
+            "chol": {
+              "f3r.1": [
+                3
+              ],
+              "f3r.3": [
+                3
+              ]
+            },
+            "chor": {
+              "f3r.2": [
+                2
+              ],
+              "f3r.4": [
+                2
+              ],
+              "f3r.6": [
+                2
+              ]
+            },
+            "chy": {}
+          }
+        },
+        "split": {
+          "groups": 35,
+          "suffix_chy": {},
+          "whole": {
+            "chol": {
+              "f3r.1": [
+                3
+              ],
+              "f3r.3": [
+                3
+              ]
+            },
+            "chor": {
+              "f3r.2": [
+                2
+              ],
+              "f3r.4": [
+                2
+              ],
+              "f3r.6": [
+                2
+              ]
+            },
+            "chy": {}
+          }
+        }
+      },
+      "f67v1": {
+        "join": {
+          "groups": 27,
+          "suffix_chy": {
+            "f67v1.17": [
+              "keeochy"
+            ]
+          },
+          "whole": {
+            "chol": {},
+            "chor": {},
+            "chy": {
+              "f67v1.18": [
+                2
+              ]
+            }
+          }
+        },
+        "split": {
+          "groups": 28,
+          "suffix_chy": {
+            "f67v1.17": [
+              "keeochy"
+            ]
+          },
+          "whole": {
+            "chol": {},
+            "chor": {},
+            "chy": {
+              "f67v1.18": [
+                2
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ZL3b-n.txt": {
+      "f2r": {
+        "join": {
+          "first_group": "kydainy",
+          "groups": 43,
+          "suffix_chy": {
+            "f2r.6": [
+              "dchy"
+            ]
+          },
+          "targets_5_and_7": {
+            "f2r.5": [
+              "choldan"
+            ],
+            "f2r.7": [
+              "choldan"
+            ]
+          },
+          "whole": {
+            "chol": {},
+            "chor": {
+              "f2r.3": [
+                4
+              ]
+            },
+            "chy": {
+              "f2r.3": [
+                5
+              ]
+            }
+          }
+        },
+        "split": {
+          "first_group": "kydainy",
+          "groups": 47,
+          "suffix_chy": {
+            "f2r.6": [
+              "dchy"
+            ]
+          },
+          "targets_5_and_7": {
+            "f2r.5": [
+              "chol"
+            ],
+            "f2r.7": [
+              "chol"
+            ]
+          },
+          "whole": {
+            "chol": {
+              "f2r.5": [
+                4
+              ],
+              "f2r.7": [
+                4
+              ]
+            },
+            "chor": {
+              "f2r.3": [
+                4
+              ]
+            },
+            "chy": {
+              "f2r.3": [
+                5
+              ]
+            }
+          }
+        }
+      },
+      "f3r": {
+        "join": {
+          "groups": 35,
+          "suffix_chy": {},
+          "whole": {
+            "chol": {
+              "f3r.1": [
+                3
+              ],
+              "f3r.3": [
+                3
+              ]
+            },
+            "chor": {
+              "f3r.2": [
+                2
+              ],
+              "f3r.4": [
+                2
+              ],
+              "f3r.6": [
+                2
+              ]
+            },
+            "chy": {}
+          }
+        },
+        "split": {
+          "groups": 35,
+          "suffix_chy": {},
+          "whole": {
+            "chol": {
+              "f3r.1": [
+                3
+              ],
+              "f3r.3": [
+                3
+              ]
+            },
+            "chor": {
+              "f3r.2": [
+                2
+              ],
+              "f3r.4": [
+                2
+              ],
+              "f3r.6": [
+                2
+              ]
+            },
+            "chy": {}
+          }
+        }
+      },
+      "f67v1": {
+        "join": {
+          "groups": 28,
+          "suffix_chy": {
+            "f67v1.17": [
+              "keeochy"
+            ]
+          },
+          "whole": {
+            "chol": {},
+            "chor": {},
+            "chy": {
+              "f67v1.18": [
+                2
+              ]
+            }
+          }
+        },
+        "split": {
+          "groups": 28,
+          "suffix_chy": {
+            "f67v1.17": [
+              "keeochy"
+            ]
+          },
+          "whole": {
+            "chol": {},
+            "chor": {},
+            "chy": {
+              "f67v1.18": [
+                2
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
