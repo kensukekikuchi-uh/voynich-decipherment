@@ -1,0 +1,134 @@
+{
+ "conditional_min_hours_one_error": 2.68132026,
+ "gate_pass": false,
+ "outcomes": {
+  "01": {
+   "actual": "otee?",
+   "exact_primary": false,
+   "exact_strict": false,
+   "expected": "otey",
+   "explicit_doubt": true,
+   "locus": "f73r.21",
+   "target": false
+  },
+  "02": {
+   "actual": "otey",
+   "exact_primary": false,
+   "exact_strict": false,
+   "expected": "okey",
+   "explicit_doubt": true,
+   "locus": "f72v3.5",
+   "target": false
+  },
+  "03": {
+   "actual": "otoy",
+   "exact_primary": false,
+   "exact_strict": false,
+   "expected": "otal",
+   "explicit_doubt": true,
+   "locus": "f73r.28",
+   "target": true
+  },
+  "04": {
+   "actual": "odai?",
+   "exact_primary": false,
+   "exact_strict": false,
+   "expected": "odal",
+   "explicit_doubt": true,
+   "locus": "f72v1.10",
+   "target": false
+  },
+  "05": {
+   "actual": "??o?",
+   "exact_primary": false,
+   "exact_strict": false,
+   "expected": "otam",
+   "explicit_doubt": true,
+   "locus": "f72r2.29",
+   "target": false
+  },
+  "06": {
+   "actual": "otay",
+   "exact_primary": false,
+   "exact_strict": false,
+   "expected": "okal",
+   "explicit_doubt": false,
+   "locus": "f72r2.9",
+   "target": false
+  },
+  "07": {
+   "actual": "oeey",
+   "exact_primary": true,
+   "exact_strict": false,
+   "expected": "oeey",
+   "explicit_doubt": true,
+   "locus": "f72v1.27",
+   "target": false
+  },
+  "08": {
+   "actual": "oee?",
+   "exact_primary": false,
+   "exact_strict": false,
+   "expected": "oees",
+   "explicit_doubt": true,
+   "locus": "f72v1.8",
+   "target": false
+  },
+  "09": {
+   "actual": "oke?",
+   "exact_primary": false,
+   "exact_strict": false,
+   "expected": "okal",
+   "explicit_doubt": true,
+   "locus": "f73v.27",
+   "target": false
+  },
+  "10": {
+   "actual": "okyd",
+   "exact_primary": true,
+   "exact_strict": false,
+   "expected": "okyd",
+   "explicit_doubt": true,
+   "locus": "f72r2.20",
+   "target": false
+  },
+  "11": {
+   "actual": "okay",
+   "exact_primary": false,
+   "exact_strict": false,
+   "expected": "okam",
+   "explicit_doubt": true,
+   "locus": "f72r2.25",
+   "target": false
+  },
+  "12": {
+   "actual": "otay",
+   "exact_primary": false,
+   "exact_strict": false,
+   "expected": "otal",
+   "explicit_doubt": false,
+   "locus": "f72r2.23",
+   "target": true
+  },
+  "13": {
+   "actual": "okay",
+   "exact_primary": false,
+   "exact_strict": false,
+   "expected": "okal",
+   "explicit_doubt": true,
+   "locus": "f72r2.11",
+   "target": false
+  }
+ },
+ "primary_controls": [
+  "07",
+  "10"
+ ],
+ "primary_targets": [],
+ "strict_controls": [],
+ "strict_targets": [],
+ "targets": [
+  "f72r2.23",
+  "f73r.28"
+ ]
+}
