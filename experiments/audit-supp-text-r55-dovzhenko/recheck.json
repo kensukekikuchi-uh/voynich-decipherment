@@ -1,0 +1,5719 @@
+{
+  "public_block_internal": {
+    "f1r": {
+      "n": 195,
+      "same_same_word_order": 183,
+      "same_reverse_word_order": 13,
+      "same_cluster_internal_reverse": 175,
+      "same_cluster_and_word_order_reverse": 13,
+      "mismatches": [
+        [
+          "rohck",
+          "rohkc",
+          1
+        ],
+        [
+          "ylaty",
+          "ylatop",
+          10
+        ],
+        [
+          "yrat",
+          "yarat",
+          1
+        ]
+      ],
+      "input_hash": "502b12ab0d3ec263aa2de0a57a4e51d8ce430a79530755ef549cfd621eef1f04",
+      "printed_reverse_hash": "333ca9af8a1e178020a7e611f22ff400acc6a55bdb63aa1cb660c2fdac5aa97b"
+    },
+    "f1v": {
+      "n": 80,
+      "same_same_word_order": 76,
+      "same_reverse_word_order": 6,
+      "same_cluster_internal_reverse": 73,
+      "same_cluster_and_word_order_reverse": 6,
+      "mismatches": [
+        [
+          "rohck",
+          "rohkc",
+          1
+        ],
+        [
+          "ylaty",
+          "ylatop",
+          2
+        ],
+        [
+          "yrat",
+          "yarat",
+          1
+        ]
+      ],
+      "input_hash": "47f8cb0c6ec4740046d1ae29bbbabca3f2d8434839f593461e4dac329b4238fb",
+      "printed_reverse_hash": "7da81f07d25b39f21b87acb6ac9ee5ed5f4e973fe835941f72ec8f9db8181661"
+    },
+    "f58r": {
+      "n": 290,
+      "same_same_word_order": 272,
+      "same_reverse_word_order": 20,
+      "same_cluster_internal_reverse": 260,
+      "same_cluster_and_word_order_reverse": 20,
+      "mismatches": [
+        [
+          "rohck",
+          "rohkc",
+          1
+        ],
+        [
+          "ylaty",
+          "ylatop",
+          16
+        ],
+        [
+          "yrat",
+          "yarat",
+          1
+        ]
+      ],
+      "input_hash": "ea80778ae3500dbaaa36e52b9f298c6bc1899856168bf51b88d838d08842e828",
+      "printed_reverse_hash": "b3ce6a86c028b3511897527038d636db39d4b536ab309df26632aa57b16e787a"
+    }
+  },
+  "public_short": {
+    "n": 8,
+    "same_same_word_order": 0,
+    "same_reverse_word_order": 8,
+    "same_cluster_internal_reverse": 0,
+    "same_cluster_and_word_order_reverse": 7,
+    "mismatches": [
+      [
+        "abag",
+        "yrad",
+        1
+      ],
+      [
+        "apad",
+        "sahcaf",
+        1
+      ],
+      [
+        "laky",
+        "yrad",
+        1
+      ],
+      [
+        "ra",
+        "yrad",
+        1
+      ],
+      [
+        "sahcaf",
+        "apad",
+        1
+      ],
+      [
+        "yrad",
+        "abag",
+        1
+      ],
+      [
+        "yrad",
+        "laky",
+        1
+      ],
+      [
+        "yrad",
+        "ra",
+        1
+      ]
+    ],
+    "input_hash": "89042ed4885b3c227e1849a1f755f7bfec4a22375360677836cc9aa1bae55a98",
+    "printed_reverse_hash": "90f122d38b2d4bdff129161e8cc6097beea544c5caa02391dd6b5bcbb8b36d58"
+  },
+  "public_groups_pairs": {
+    "f1r x f1v": {
+      "longest": 56,
+      "start_1_based_first8": [
+        [
+          28,
+          25
+        ]
+      ],
+      "left_slots": 195,
+      "right_slots": 80,
+      "multiset_intersection": 79
+    },
+    "f1r x f58r": {
+      "longest": 184,
+      "start_1_based_first8": [
+        [
+          12,
+          11
+        ]
+      ],
+      "left_slots": 195,
+      "right_slots": 290,
+      "multiset_intersection": 188
+    },
+    "f1v x f58r": {
+      "longest": 56,
+      "start_1_based_first8": [
+        [
+          25,
+          27
+        ]
+      ],
+      "left_slots": 80,
+      "right_slots": 290,
+      "multiset_intersection": 77
+    }
+  },
+  "pub_claim_frequency": {
+    "claims": {
+      "9": 10300,
+      "0": 9000,
+      "8": 6500,
+      "4": 1200,
+      "P": 900
+    },
+    "sum": 27900,
+    "denom": 170000,
+    "fraction": 0.16411764705882353
+  },
+  "editions": {
+    "ZL": {
+      "target": {
+        "f1r": {
+          "counts": {
+            "P0": 24,
+            "Pt": 4
+          },
+          "comparisons": {
+            "retain_para": {
+              "longest": 2,
+              "start_1_based_first8": [
+                [
+                  7,
+                  2
+                ]
+              ],
+              "left_slots": 195,
+              "right_slots": 203,
+              "multiset_intersection": 5
+            },
+            "retain_any": {
+              "longest": 2,
+              "start_1_based_first8": [
+                [
+                  7,
+                  2
+                ]
+              ],
+              "left_slots": 195,
+              "right_slots": 203,
+              "multiset_intersection": 5
+            },
+            "split_para": {
+              "longest": 2,
+              "start_1_based_first8": [
+                [
+                  7,
+                  2
+                ]
+              ],
+              "left_slots": 195,
+              "right_slots": 215,
+              "multiset_intersection": 6
+            },
+            "split_any": {
+              "longest": 2,
+              "start_1_based_first8": [
+                [
+                  7,
+                  2
+                ]
+              ],
+              "left_slots": 195,
+              "right_slots": 215,
+              "multiset_intersection": 6
+            },
+            "joined_para": {
+              "longest": 2,
+              "start_1_based_first8": [
+                [
+                  7,
+                  2
+                ]
+              ],
+              "left_slots": 195,
+              "right_slots": 203,
+              "multiset_intersection": 5
+            },
+            "joined_any": {
+              "longest": 2,
+              "start_1_based_first8": [
+                [
+                  7,
+                  2
+                ]
+              ],
+              "left_slots": 195,
+              "right_slots": 203,
+              "multiset_intersection": 5
+            }
+          },
+          "ms_first_3": [
+            "fachys",
+            "ykal",
+            "ar"
+          ],
+          "f1r_first_line_words": 10,
+          "same_surface_claim_forms": {
+            "dary": 0,
+            "dapa": 0,
+            "dapo": 0,
+            "pora": 0,
+            "chodano": 0,
+            "day": 0
+          }
+        },
+        "f1v": {
+          "counts": {
+            "P0": 10
+          },
+          "comparisons": {
+            "retain_para": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  75,
+                  3
+                ]
+              ],
+              "left_slots": 80,
+              "right_slots": 81,
+              "multiset_intersection": 1
+            },
+            "retain_any": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  75,
+                  3
+                ]
+              ],
+              "left_slots": 80,
+              "right_slots": 81,
+              "multiset_intersection": 1
+            },
+            "split_para": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  75,
+                  3
+                ],
+                [
+                  75,
+                  53
+                ]
+              ],
+              "left_slots": 80,
+              "right_slots": 92,
+              "multiset_intersection": 1
+            },
+            "split_any": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  75,
+                  3
+                ],
+                [
+                  75,
+                  53
+                ]
+              ],
+              "left_slots": 80,
+              "right_slots": 92,
+              "multiset_intersection": 1
+            },
+            "joined_para": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  75,
+                  3
+                ]
+              ],
+              "left_slots": 80,
+              "right_slots": 81,
+              "multiset_intersection": 1
+            },
+            "joined_any": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  75,
+                  3
+                ]
+              ],
+              "left_slots": 80,
+              "right_slots": 81,
+              "multiset_intersection": 1
+            }
+          },
+          "ms_first_3": [
+            "kchsy",
+            "chydaiin",
+            "ol"
+          ],
+          "f1r_first_line_words": null,
+          "same_surface_claim_forms": {
+            "dary": 0,
+            "dapa": 0,
+            "dapo": 0,
+            "pora": 0,
+            "chodano": 0,
+            "day": 0
+          }
+        },
+        "f58r": {
+          "counts": {
+            "P0": 41
+          },
+          "comparisons": {
+            "retain_para": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  39
+                ],
+                [
+                  7,
+                  276
+                ],
+                [
+                  21,
+                  319
+                ],
+                [
+                  52,
+                  187
+                ],
+                [
+                  52,
+                  229
+                ],
+                [
+                  77,
+                  113
+                ],
+                [
+                  92,
+                  319
+                ],
+                [
+                  176,
+                  319
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 344,
+              "multiset_intersection": 4
+            },
+            "retain_first36": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  39
+                ],
+                [
+                  7,
+                  276
+                ],
+                [
+                  52,
+                  187
+                ],
+                [
+                  52,
+                  229
+                ],
+                [
+                  77,
+                  113
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 308,
+              "multiset_intersection": 3
+            },
+            "retain_any": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  39
+                ],
+                [
+                  7,
+                  276
+                ],
+                [
+                  21,
+                  319
+                ],
+                [
+                  52,
+                  187
+                ],
+                [
+                  52,
+                  229
+                ],
+                [
+                  77,
+                  113
+                ],
+                [
+                  92,
+                  319
+                ],
+                [
+                  176,
+                  319
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 344,
+              "multiset_intersection": 4
+            },
+            "split_para": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  43
+                ],
+                [
+                  7,
+                  248
+                ],
+                [
+                  7,
+                  302
+                ],
+                [
+                  21,
+                  349
+                ],
+                [
+                  28,
+                  161
+                ],
+                [
+                  29,
+                  1
+                ],
+                [
+                  52,
+                  200
+                ],
+                [
+                  52,
+                  243
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 378,
+              "multiset_intersection": 6
+            },
+            "split_first36": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  43
+                ],
+                [
+                  7,
+                  248
+                ],
+                [
+                  7,
+                  302
+                ],
+                [
+                  28,
+                  161
+                ],
+                [
+                  29,
+                  1
+                ],
+                [
+                  52,
+                  200
+                ],
+                [
+                  52,
+                  243
+                ],
+                [
+                  77,
+                  124
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 336,
+              "multiset_intersection": 5
+            },
+            "split_any": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  43
+                ],
+                [
+                  7,
+                  248
+                ],
+                [
+                  7,
+                  302
+                ],
+                [
+                  21,
+                  349
+                ],
+                [
+                  28,
+                  161
+                ],
+                [
+                  29,
+                  1
+                ],
+                [
+                  52,
+                  200
+                ],
+                [
+                  52,
+                  243
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 378,
+              "multiset_intersection": 6
+            },
+            "joined_para": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  39
+                ],
+                [
+                  7,
+                  276
+                ],
+                [
+                  21,
+                  319
+                ],
+                [
+                  52,
+                  187
+                ],
+                [
+                  52,
+                  229
+                ],
+                [
+                  77,
+                  113
+                ],
+                [
+                  92,
+                  319
+                ],
+                [
+                  176,
+                  319
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 344,
+              "multiset_intersection": 4
+            },
+            "joined_first36": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  39
+                ],
+                [
+                  7,
+                  276
+                ],
+                [
+                  52,
+                  187
+                ],
+                [
+                  52,
+                  229
+                ],
+                [
+                  77,
+                  113
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 308,
+              "multiset_intersection": 3
+            },
+            "joined_any": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  39
+                ],
+                [
+                  7,
+                  276
+                ],
+                [
+                  21,
+                  319
+                ],
+                [
+                  52,
+                  187
+                ],
+                [
+                  52,
+                  229
+                ],
+                [
+                  77,
+                  113
+                ],
+                [
+                  92,
+                  319
+                ],
+                [
+                  176,
+                  319
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 344,
+              "multiset_intersection": 4
+            }
+          },
+          "ms_first_3": [
+            "kor,cholfy",
+            "shofchy",
+            "otoralchy"
+          ],
+          "f1r_first_line_words": null,
+          "same_surface_claim_forms": {
+            "dary": 0,
+            "dapa": 0,
+            "dapo": 0,
+            "pora": 0,
+            "chodano": 0,
+            "day": 0
+          }
+        }
+      },
+      "editorial_approx_gap_loci": [
+        "f34r.4",
+        "f34r.5",
+        "f34r.6",
+        "f34r.7",
+        "f34r.8",
+        "f34r.9"
+      ],
+      "cross_ms_page_paragraph": {
+        "f1r x f1v": {
+          "longest": 1,
+          "start_1_based_first8": [
+            [
+              5,
+              29
+            ],
+            [
+              5,
+              70
+            ],
+            [
+              22,
+              9
+            ],
+            [
+              34,
+              9
+            ],
+            [
+              44,
+              29
+            ],
+            [
+              44,
+              70
+            ],
+            [
+              60,
+              64
+            ],
+            [
+              72,
+              36
+            ]
+          ],
+          "left_slots": 203,
+          "right_slots": 81,
+          "multiset_intersection": 20
+        },
+        "f1r x f58r": {
+          "longest": 1,
+          "start_1_based_first8": [
+            [
+              2,
+              120
+            ],
+            [
+              2,
+              142
+            ],
+            [
+              3,
+              38
+            ],
+            [
+              3,
+              80
+            ],
+            [
+              3,
+              131
+            ],
+            [
+              3,
+              176
+            ],
+            [
+              3,
+              210
+            ],
+            [
+              3,
+              231
+            ]
+          ],
+          "left_slots": 203,
+          "right_slots": 344,
+          "multiset_intersection": 21
+        },
+        "f1v x f58r": {
+          "longest": 1,
+          "start_1_based_first8": [
+            [
+              3,
+              113
+            ],
+            [
+              5,
+              12
+            ],
+            [
+              5,
+              37
+            ],
+            [
+              5,
+              40
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              37
+            ],
+            [
+              8,
+              40
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "left_slots": 81,
+          "right_slots": 344,
+          "multiset_intersection": 18
+        }
+      },
+      "cross_ms_page_any_locus": {
+        "f1r x f1v": {
+          "longest": 1,
+          "start_1_based_first8": [
+            [
+              5,
+              29
+            ],
+            [
+              5,
+              70
+            ],
+            [
+              22,
+              9
+            ],
+            [
+              34,
+              9
+            ],
+            [
+              44,
+              29
+            ],
+            [
+              44,
+              70
+            ],
+            [
+              60,
+              64
+            ],
+            [
+              72,
+              36
+            ]
+          ],
+          "left_slots": 203,
+          "right_slots": 81,
+          "multiset_intersection": 20
+        },
+        "f1r x f58r": {
+          "longest": 1,
+          "start_1_based_first8": [
+            [
+              2,
+              120
+            ],
+            [
+              2,
+              142
+            ],
+            [
+              3,
+              38
+            ],
+            [
+              3,
+              80
+            ],
+            [
+              3,
+              131
+            ],
+            [
+              3,
+              176
+            ],
+            [
+              3,
+              210
+            ],
+            [
+              3,
+              231
+            ]
+          ],
+          "left_slots": 203,
+          "right_slots": 344,
+          "multiset_intersection": 21
+        },
+        "f1v x f58r": {
+          "longest": 1,
+          "start_1_based_first8": [
+            [
+              3,
+              113
+            ],
+            [
+              5,
+              12
+            ],
+            [
+              5,
+              37
+            ],
+            [
+              5,
+              40
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              37
+            ],
+            [
+              8,
+              40
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "left_slots": 81,
+          "right_slots": 344,
+          "multiset_intersection": 18
+        }
+      },
+      "transfers": {
+        "P0": {
+          "held_slots": 1670,
+          "held_slots_by_leaf": {
+            "f8r": 139,
+            "f24v": 82,
+            "f55r": 120,
+            "f73r": 0,
+            "f84v": 302,
+            "f88r": 126,
+            "f104v": 438,
+            "f108r": 463
+          },
+          "held_hits": {
+            "dary": [],
+            "dapa": [],
+            "dapo": [],
+            "pora": [],
+            "chodano": [],
+            "day": []
+          },
+          "all_counts": {
+            "dary": 15,
+            "dapa": 0,
+            "dapo": 0,
+            "pora": 0,
+            "chodano": 0,
+            "day": 0
+          },
+          "all_day_loci": []
+        },
+        "all": {
+          "held_slots": 1794,
+          "held_slots_by_leaf": {
+            "f8r": 144,
+            "f24v": 82,
+            "f55r": 120,
+            "f73r": 86,
+            "f84v": 320,
+            "f88r": 141,
+            "f104v": 438,
+            "f108r": 463
+          },
+          "held_hits": {
+            "dary": [
+              [
+                "f88r",
+                14,
+                1
+              ]
+            ],
+            "dapa": [],
+            "dapo": [],
+            "pora": [],
+            "chodano": [],
+            "day": []
+          },
+          "all_counts": {
+            "dary": 22,
+            "dapa": 0,
+            "dapo": 0,
+            "pora": 0,
+            "chodano": 0,
+            "day": 0
+          },
+          "all_day_loci": []
+        }
+      },
+      "frequencies": {
+        "all": {
+          "strict_all": {
+            "units": 168896,
+            "strict_word_terminal_y": [
+              13722,
+              32551
+            ],
+            "excluded_from_strict": 3721,
+            "counts": {
+              "d": 11716,
+              "y": 15668,
+              "p": 1456,
+              "o": 22435,
+              "f": 407
+            },
+            "frequency": {
+              "d": 0.06936813186813187,
+              "y": 0.092767146646457,
+              "p": 0.008620689655172414,
+              "o": 0.1328332228116711,
+              "f": 0.0024097669571807503
+            },
+            "combined": 0.3059989579386131,
+            "per_base_median": {
+              "d": 0.06641721234798878,
+              "y": 0.08904109589041095
+            },
+            "base_leaf_or_rosette_count": 103,
+            "per_base_d_y_n": {
+              "1": [
+                81,
+                100,
+                1177
+              ],
+              "10": [
+                33,
+                50,
+                576
+              ],
+              "100": [
+                41,
+                64,
+                991
+              ],
+              "101": [
+                74,
+                112,
+                1699
+              ],
+              "102": [
+                143,
+                217,
+                2442
+              ],
+              "103": [
+                242,
+                509,
+                4378
+              ],
+              "104": [
+                296,
+                319,
+                4334
+              ],
+              "105": [
+                293,
+                298,
+                3561
+              ],
+              "106": [
+                273,
+                341,
+                4117
+              ],
+              "107": [
+                170,
+                323,
+                4353
+              ],
+              "108": [
+                426,
+                523,
+                5068
+              ],
+              "11": [
+                35,
+                56,
+                398
+              ],
+              "111": [
+                305,
+                455,
+                5367
+              ],
+              "112": [
+                239,
+                350,
+                3629
+              ],
+              "113": [
+                207,
+                323,
+                4735
+              ],
+              "114": [
+                394,
+                278,
+                4002
+              ],
+              "115": [
+                337,
+                335,
+                4137
+              ],
+              "116": [
+                109,
+                234,
+                2279
+              ],
+              "13": [
+                37,
+                65,
+                547
+              ],
+              "14": [
+                48,
+                72,
+                542
+              ],
+              "15": [
+                27,
+                47,
+                633
+              ],
+              "16": [
+                36,
+                79,
+                607
+              ],
+              "17": [
+                43,
+                63,
+                944
+              ],
+              "18": [
+                44,
+                62,
+                644
+              ],
+              "19": [
+                44,
+                67,
+                618
+              ],
+              "2": [
+                37,
+                56,
+                640
+              ],
+              "20": [
+                41,
+                73,
+                752
+              ],
+              "21": [
+                26,
+                58,
+                679
+              ],
+              "22": [
+                51,
+                75,
+                763
+              ],
+              "23": [
+                53,
+                40,
+                715
+              ],
+              "24": [
+                41,
+                36,
+                782
+              ],
+              "25": [
+                31,
+                25,
+                476
+              ],
+              "26": [
+                94,
+                116,
+                801
+              ],
+              "27": [
+                41,
+                62,
+                536
+              ],
+              "28": [
+                30,
+                38,
+                617
+              ],
+              "29": [
+                25,
+                64,
+                670
+              ],
+              "3": [
+                32,
+                45,
+                883
+              ],
+              "30": [
+                38,
+                55,
+                708
+              ],
+              "31": [
+                69,
+                87,
+                882
+              ],
+              "32": [
+                58,
+                34,
+                599
+              ],
+              "33": [
+                70,
+                76,
+                705
+              ],
+              "34": [
+                114,
+                130,
+                1102
+              ],
+              "35": [
+                35,
+                51,
+                743
+              ],
+              "36": [
+                28,
+                45,
+                523
+              ],
+              "37": [
+                53,
+                47,
+                731
+              ],
+              "38": [
+                28,
+                33,
+                415
+              ],
+              "39": [
+                112,
+                118,
+                1210
+              ],
+              "4": [
+                32,
+                52,
+                630
+              ],
+              "40": [
+                56,
+                70,
+                833
+              ],
+              "41": [
+                87,
+                110,
+                753
+              ],
+              "42": [
+                42,
+                67,
+                995
+              ],
+              "43": [
+                147,
+                183,
+                1324
+              ],
+              "44": [
+                26,
+                81,
+                726
+              ],
+              "45": [
+                45,
+                63,
+                643
+              ],
+              "46": [
+                123,
+                149,
+                1154
+              ],
+              "47": [
+                45,
+                58,
+                638
+              ],
+              "48": [
+                83,
+                122,
+                936
+              ],
+              "49": [
+                64,
+                69,
+                1128
+              ],
+              "5": [
+                25,
+                31,
+                415
+              ],
+              "50": [
+                70,
+                81,
+                862
+              ],
+              "51": [
+                60,
+                68,
+                744
+              ],
+              "52": [
+                36,
+                52,
+                584
+              ],
+              "53": [
+                56,
+                59,
+                570
+              ],
+              "54": [
+                44,
+                48,
+                740
+              ],
+              "55": [
+                65,
+                74,
+                858
+              ],
+              "56": [
+                24,
+                70,
+                736
+              ],
+              "57": [
+                80,
+                65,
+                760
+              ],
+              "58": [
+                122,
+                259,
+                3155
+              ],
+              "6": [
+                34,
+                58,
+                779
+              ],
+              "65": [
+                16,
+                29,
+                174
+              ],
+              "66": [
+                200,
+                218,
+                1972
+              ],
+              "67": [
+                143,
+                201,
+                2187
+              ],
+              "68": [
+                195,
+                328,
+                2995
+              ],
+              "69": [
+                71,
+                134,
+                1069
+              ],
+              "7": [
+                45,
+                58,
+                605
+              ],
+              "70": [
+                133,
+                186,
+                2343
+              ],
+              "71": [
+                33,
+                60,
+                835
+              ],
+              "72": [
+                121,
+                275,
+                2997
+              ],
+              "73": [
+                57,
+                113,
+                859
+              ],
+              "75": [
+                296,
+                396,
+                3251
+              ],
+              "76": [
+                374,
+                494,
+                4306
+              ],
+              "77": [
+                293,
+                322,
+                3112
+              ],
+              "78": [
+                250,
+                281,
+                2392
+              ],
+              "79": [
+                184,
+                373,
+                3189
+              ],
+              "8": [
+                57,
+                69,
+                1121
+              ],
+              "80": [
+                152,
+                345,
+                3620
+              ],
+              "81": [
+                182,
+                238,
+                1956
+              ],
+              "82": [
+                220,
+                309,
+                2943
+              ],
+              "83": [
+                269,
+                294,
+                2989
+              ],
+              "84": [
+                315,
+                393,
+                2989
+              ],
+              "85": [
+                232,
+                199,
+                2298
+              ],
+              "86": [
+                392,
+                584,
+                5908
+              ],
+              "87": [
+                49,
+                67,
+                883
+              ],
+              "88": [
+                81,
+                105,
+                1316
+              ],
+              "89": [
+                221,
+                219,
+                3021
+              ],
+              "9": [
+                40,
+                69,
+                677
+              ],
+              "90": [
+                58,
+                89,
+                1226
+              ],
+              "93": [
+                86,
+                74,
+                1123
+              ],
+              "94": [
+                64,
+                76,
+                781
+              ],
+              "95": [
+                135,
+                147,
+                1661
+              ],
+              "96": [
+                38,
+                51,
+                718
+              ],
+              "99": [
+                71,
+                129,
+                1673
+              ],
+              "fRos": [
+                193,
+                148,
+                2034
+              ]
+            }
+          },
+          "strict_P0": {
+            "units": 148017,
+            "strict_word_terminal_y": [
+              12077,
+              28485
+            ],
+            "excluded_from_strict": 3094,
+            "counts": {
+              "d": 10231,
+              "y": 13678,
+              "p": 1283,
+              "o": 19150,
+              "f": 335
+            },
+            "frequency": {
+              "d": 0.06912043886850834,
+              "y": 0.09240830445151571,
+              "p": 0.008667923279082808,
+              "o": 0.12937703101670753,
+              "f": 0.002263253545200889
+            },
+            "combined": 0.3018369511610153,
+            "per_base_median": {
+              "d": 0.06644744191702205,
+              "y": 0.09115347018572825
+            },
+            "base_leaf_or_rosette_count": 98,
+            "per_base_d_y_n": {
+              "1": [
+                76,
+                97,
+                1140
+              ],
+              "10": [
+                33,
+                50,
+                576
+              ],
+              "100": [
+                31,
+                51,
+                807
+              ],
+              "101": [
+                69,
+                106,
+                1584
+              ],
+              "102": [
+                121,
+                197,
+                2216
+              ],
+              "103": [
+                242,
+                509,
+                4378
+              ],
+              "104": [
+                296,
+                319,
+                4334
+              ],
+              "105": [
+                290,
+                294,
+                3518
+              ],
+              "106": [
+                273,
+                341,
+                4117
+              ],
+              "107": [
+                170,
+                323,
+                4353
+              ],
+              "108": [
+                425,
+                521,
+                5053
+              ],
+              "11": [
+                33,
+                56,
+                396
+              ],
+              "111": [
+                305,
+                455,
+                5367
+              ],
+              "112": [
+                239,
+                350,
+                3629
+              ],
+              "113": [
+                207,
+                323,
+                4735
+              ],
+              "114": [
+                393,
+                277,
+                3987
+              ],
+              "115": [
+                337,
+                335,
+                4137
+              ],
+              "116": [
+                109,
+                233,
+                2270
+              ],
+              "13": [
+                37,
+                65,
+                547
+              ],
+              "14": [
+                48,
+                72,
+                542
+              ],
+              "15": [
+                27,
+                47,
+                633
+              ],
+              "16": [
+                33,
+                78,
+                593
+              ],
+              "17": [
+                43,
+                63,
+                933
+              ],
+              "18": [
+                44,
+                62,
+                637
+              ],
+              "19": [
+                44,
+                67,
+                613
+              ],
+              "2": [
+                37,
+                55,
+                627
+              ],
+              "20": [
+                41,
+                73,
+                752
+              ],
+              "21": [
+                26,
+                58,
+                679
+              ],
+              "22": [
+                49,
+                74,
+                747
+              ],
+              "23": [
+                53,
+                40,
+                715
+              ],
+              "24": [
+                41,
+                35,
+                773
+              ],
+              "25": [
+                30,
+                24,
+                461
+              ],
+              "26": [
+                94,
+                116,
+                801
+              ],
+              "27": [
+                41,
+                62,
+                536
+              ],
+              "28": [
+                29,
+                38,
+                605
+              ],
+              "29": [
+                25,
+                64,
+                670
+              ],
+              "3": [
+                32,
+                45,
+                883
+              ],
+              "30": [
+                38,
+                55,
+                708
+              ],
+              "31": [
+                69,
+                86,
+                870
+              ],
+              "32": [
+                58,
+                34,
+                599
+              ],
+              "33": [
+                70,
+                76,
+                705
+              ],
+              "34": [
+                114,
+                130,
+                1102
+              ],
+              "35": [
+                35,
+                51,
+                743
+              ],
+              "36": [
+                18,
+                26,
+                369
+              ],
+              "37": [
+                53,
+                47,
+                731
+              ],
+              "38": [
+                28,
+                33,
+                415
+              ],
+              "39": [
+                110,
+                116,
+                1186
+              ],
+              "4": [
+                32,
+                52,
+                630
+              ],
+              "40": [
+                54,
+                68,
+                811
+              ],
+              "41": [
+                87,
+                110,
+                753
+              ],
+              "42": [
+                37,
+                64,
+                952
+              ],
+              "43": [
+                147,
+                183,
+                1324
+              ],
+              "44": [
+                26,
+                81,
+                726
+              ],
+              "45": [
+                45,
+                63,
+                643
+              ],
+              "46": [
+                108,
+                134,
+                1024
+              ],
+              "47": [
+                45,
+                58,
+                638
+              ],
+              "48": [
+                81,
+                117,
+                888
+              ],
+              "49": [
+                63,
+                64,
+                1108
+              ],
+              "5": [
+                25,
+                31,
+                415
+              ],
+              "50": [
+                70,
+                81,
+                862
+              ],
+              "51": [
+                60,
+                68,
+                744
+              ],
+              "52": [
+                36,
+                52,
+                584
+              ],
+              "53": [
+                56,
+                59,
+                570
+              ],
+              "54": [
+                44,
+                48,
+                740
+              ],
+              "55": [
+                65,
+                74,
+                858
+              ],
+              "56": [
+                24,
+                70,
+                736
+              ],
+              "57": [
+                43,
+                43,
+                395
+              ],
+              "58": [
+                122,
+                257,
+                3138
+              ],
+              "6": [
+                34,
+                58,
+                779
+              ],
+              "65": [
+                16,
+                29,
+                170
+              ],
+              "66": [
+                194,
+                204,
+                1873
+              ],
+              "67": [
+                17,
+                37,
+                328
+              ],
+              "68": [
+                44,
+                89,
+                814
+              ],
+              "69": [
+                2,
+                21,
+                161
+              ],
+              "7": [
+                45,
+                58,
+                605
+              ],
+              "75": [
+                251,
+                329,
+                2793
+              ],
+              "76": [
+                373,
+                494,
+                4297
+              ],
+              "77": [
+                283,
+                317,
+                3022
+              ],
+              "78": [
+                245,
+                278,
+                2358
+              ],
+              "79": [
+                184,
+                373,
+                3189
+              ],
+              "8": [
+                54,
+                69,
+                1095
+              ],
+              "80": [
+                150,
+                339,
+                3568
+              ],
+              "81": [
+                182,
+                238,
+                1946
+              ],
+              "82": [
+                206,
+                297,
+                2786
+              ],
+              "83": [
+                214,
+                226,
+                2378
+              ],
+              "84": [
+                261,
+                331,
+                2545
+              ],
+              "85": [
+                165,
+                142,
+                1569
+              ],
+              "86": [
+                238,
+                393,
+                4183
+              ],
+              "87": [
+                49,
+                67,
+                883
+              ],
+              "88": [
+                66,
+                89,
+                1163
+              ],
+              "89": [
+                201,
+                194,
+                2688
+              ],
+              "9": [
+                40,
+                69,
+                666
+              ],
+              "90": [
+                57,
+                87,
+                1203
+              ],
+              "93": [
+                86,
+                74,
+                1123
+              ],
+              "94": [
+                62,
+                74,
+                774
+              ],
+              "95": [
+                135,
+                147,
+                1661
+              ],
+              "96": [
+                38,
+                51,
+                718
+              ],
+              "99": [
+                53,
+                98,
+                1368
+              ]
+            }
+          },
+          "cluster_all": {
+            "units": 151445,
+            "strict_word_terminal_y": [
+              13722,
+              32551
+            ],
+            "excluded_from_strict": 3721,
+            "counts": {
+              "d": 11716,
+              "y": 15668,
+              "p": 1268,
+              "o": 22435,
+              "f": 348
+            },
+            "frequency": {
+              "d": 0.07736141833668989,
+              "y": 0.10345670045230942,
+              "p": 0.0083726765492423,
+              "o": 0.14813958862953547,
+              "f": 0.0022978639109907887
+            },
+            "combined": 0.3396282478787679,
+            "per_base_median": {
+              "d": 0.07352545111769458,
+              "y": 0.10256410256410256
+            },
+            "base_leaf_or_rosette_count": 103
+          },
+          "cluster_P0": {
+            "units": 132095,
+            "strict_word_terminal_y": [
+              12077,
+              28485
+            ],
+            "excluded_from_strict": 3094,
+            "counts": {
+              "d": 10231,
+              "y": 13678,
+              "p": 1109,
+              "o": 19150,
+              "f": 281
+            },
+            "frequency": {
+              "d": 0.07745183390741511,
+              "y": 0.10354668988228169,
+              "p": 0.008395472955070215,
+              "o": 0.14497142208259206,
+              "f": 0.0021272568984443013
+            },
+            "combined": 0.3364926757258034,
+            "per_base_median": {
+              "d": 0.07564159915171398,
+              "y": 0.10392307692307692
+            },
+            "base_leaf_or_rosette_count": 98
+          },
+          "partial-known+first-alt_all": {
+            "units": 194262,
+            "strict_word_terminal_y": [
+              13722,
+              32551
+            ],
+            "excluded_from_strict": 3721,
+            "counts": {
+              "d": 13215,
+              "y": 17919,
+              "p": 1676,
+              "o": 25661,
+              "f": 503
+            },
+            "frequency": {
+              "d": 0.06802668561015536,
+              "y": 0.09224140593631282,
+              "p": 0.008627523653622427,
+              "o": 0.13209479980644695,
+              "f": 0.0025892866335155613
+            },
+            "combined": 0.3035797016400531,
+            "per_base_median": {
+              "d": 0.06457453228726615,
+              "y": 0.08974358974358974
+            },
+            "base_leaf_or_rosette_count": 103
+          },
+          "partial-known+first-alt_P0": {
+            "units": 169404,
+            "strict_word_terminal_y": [
+              12077,
+              28485
+            ],
+            "excluded_from_strict": 3094,
+            "counts": {
+              "d": 11483,
+              "y": 15594,
+              "p": 1470,
+              "o": 21812,
+              "f": 408
+            },
+            "frequency": {
+              "d": 0.06778470402115652,
+              "y": 0.0920521357228873,
+              "p": 0.008677481051214847,
+              "o": 0.12875729026469268,
+              "f": 0.002408443720337182
+            },
+            "combined": 0.29968005478028853,
+            "per_base_median": {
+              "d": 0.06441307630431409,
+              "y": 0.09106737776400349
+            },
+            "base_leaf_or_rosette_count": 98
+          }
+        },
+        "bath": {
+          "strict_all": {
+            "units": 30747,
+            "strict_word_terminal_y": [
+              3281,
+              5930
+            ],
+            "excluded_from_strict": 548,
+            "counts": {
+              "d": 2535,
+              "y": 3445,
+              "p": 182,
+              "o": 3614,
+              "f": 35
+            },
+            "frequency": {
+              "d": 0.08244706800663479,
+              "y": 0.1120434513936319,
+              "p": 0.0059192766773994215,
+              "o": 0.11753992259407423,
+              "f": 0.001138322437961427
+            },
+            "combined": 0.31908804110970174,
+            "per_base_median": {
+              "d": 0.09052278121388185,
+              "y": 0.11584410356256855
+            },
+            "base_leaf_or_rosette_count": 10
+          },
+          "strict_P0": {
+            "units": 28882,
+            "strict_word_terminal_y": [
+              3073,
+              5563
+            ],
+            "excluded_from_strict": 511,
+            "counts": {
+              "d": 2349,
+              "y": 3222,
+              "p": 179,
+              "o": 3351,
+              "f": 35
+            },
+            "frequency": {
+              "d": 0.08133093276088914,
+              "y": 0.1115573713731736,
+              "p": 0.006197631742954089,
+              "o": 0.1160238210650232,
+              "f": 0.0012118274357731458
+            },
+            "combined": 0.31632158437781316,
+            "per_base_median": {
+              "d": 0.08992955776440982,
+              "y": 0.11596424700833013
+            },
+            "base_leaf_or_rosette_count": 10
+          }
+        },
+        "other_than_bath": {
+          "strict_all": {
+            "units": 138149,
+            "strict_word_terminal_y": [
+              10441,
+              26621
+            ],
+            "excluded_from_strict": 3173,
+            "counts": {
+              "d": 9181,
+              "y": 12223,
+              "p": 1274,
+              "o": 18821,
+              "f": 372
+            },
+            "frequency": {
+              "d": 0.06645723096077423,
+              "y": 0.08847693432453366,
+              "p": 0.009221927049779586,
+              "o": 0.136236961541524,
+              "f": 0.0026927447900455307
+            },
+            "combined": 0.303085798666657,
+            "per_base_median": {
+              "d": 0.06631042020888997,
+              "y": 0.0865970409051349
+            },
+            "base_leaf_or_rosette_count": 93
+          },
+          "strict_P0": {
+            "units": 119135,
+            "strict_word_terminal_y": [
+              9004,
+              22922
+            ],
+            "excluded_from_strict": 2583,
+            "counts": {
+              "d": 7882,
+              "y": 10456,
+              "p": 1104,
+              "o": 15799,
+              "f": 300
+            },
+            "frequency": {
+              "d": 0.0661602383850254,
+              "y": 0.0877659797708482,
+              "p": 0.009266798170143115,
+              "o": 0.13261426113232888,
+              "f": 0.002518151676669325
+            },
+            "combined": 0.2983254291350149,
+            "per_base_median": {
+              "d": 0.06533581905350977,
+              "y": 0.08811010065802677
+            },
+            "base_leaf_or_rosette_count": 88
+          }
+        },
+        "bath_B2": {
+          "strict_all": {
+            "units": 30747,
+            "strict_word_terminal_y": [
+              3281,
+              5930
+            ],
+            "excluded_from_strict": 548,
+            "counts": {
+              "d": 2535,
+              "y": 3445,
+              "p": 182,
+              "o": 3614,
+              "f": 35
+            },
+            "frequency": {
+              "d": 0.08244706800663479,
+              "y": 0.1120434513936319,
+              "p": 0.0059192766773994215,
+              "o": 0.11753992259407423,
+              "f": 0.001138322437961427
+            },
+            "combined": 0.31908804110970174,
+            "per_base_median": {
+              "d": 0.09052278121388185,
+              "y": 0.11584410356256855
+            },
+            "base_leaf_or_rosette_count": 10
+          },
+          "strict_P0": {
+            "units": 28882,
+            "strict_word_terminal_y": [
+              3073,
+              5563
+            ],
+            "excluded_from_strict": 511,
+            "counts": {
+              "d": 2349,
+              "y": 3222,
+              "p": 179,
+              "o": 3351,
+              "f": 35
+            },
+            "frequency": {
+              "d": 0.08133093276088914,
+              "y": 0.1115573713731736,
+              "p": 0.006197631742954089,
+              "o": 0.1160238210650232,
+              "f": 0.0012118274357731458
+            },
+            "combined": 0.31632158437781316,
+            "per_base_median": {
+              "d": 0.08992955776440982,
+              "y": 0.11596424700833013
+            },
+            "base_leaf_or_rosette_count": 10
+          }
+        },
+        "other_B2": {
+          "strict_all": {
+            "units": 17937,
+            "strict_word_terminal_y": [
+              1537,
+              3549
+            ],
+            "excluded_from_strict": 391,
+            "counts": {
+              "d": 1544,
+              "y": 1867,
+              "p": 193,
+              "o": 2031,
+              "f": 74
+            },
+            "frequency": {
+              "d": 0.08607905446841724,
+              "y": 0.10408652505993199,
+              "p": 0.010759881808552155,
+              "o": 0.11322963706305403,
+              "f": 0.004125550537994091
+            },
+            "combined": 0.3182806489379495,
+            "per_base_median": {
+              "d": 0.09592638180645918,
+              "y": 0.09874423703130542
+            },
+            "base_leaf_or_rosette_count": 12
+          },
+          "strict_P0": {
+            "units": 15295,
+            "strict_word_terminal_y": [
+              1314,
+              3052
+            ],
+            "excluded_from_strict": 336,
+            "counts": {
+              "d": 1304,
+              "y": 1599,
+              "p": 162,
+              "o": 1715,
+              "f": 67
+            },
+            "frequency": {
+              "d": 0.08525661981039555,
+              "y": 0.10454396861719516,
+              "p": 0.010591696632886564,
+              "o": 0.11212814645308924,
+              "f": 0.004380516508662962
+            },
+            "combined": 0.3169009480222295,
+            "per_base_median": {
+              "d": 0.09601975769318169,
+              "y": 0.09832916593979571
+            },
+            "base_leaf_or_rosette_count": 12
+          }
+        },
+        "pharma": {
+          "strict_all": {
+            "units": 17534,
+            "strict_word_terminal_y": [
+              1138,
+              3349
+            ],
+            "excluded_from_strict": 374,
+            "counts": {
+              "d": 1061,
+              "y": 1350,
+              "p": 127,
+              "o": 3008,
+              "f": 50
+            },
+            "frequency": {
+              "d": 0.06051100718603855,
+              "y": 0.07699327021786244,
+              "p": 0.007243070605680392,
+              "o": 0.17155241245580016,
+              "f": 0.0028516026006615717
+            },
+            "combined": 0.31915136306604314,
+            "per_base_median": {
+              "d": 0.057025598645077696,
+              "y": 0.07423574533650854
+            },
+            "base_leaf_or_rosette_count": 12
+          },
+          "strict_P0": {
+            "units": 16188,
+            "strict_word_terminal_y": [
+              1048,
+              3123
+            ],
+            "excluded_from_strict": 343,
+            "counts": {
+              "d": 968,
+              "y": 1235,
+              "p": 111,
+              "o": 2736,
+              "f": 44
+            },
+            "frequency": {
+              "d": 0.05979738077588337,
+              "y": 0.07629107981220658,
+              "p": 0.006856931060044477,
+              "o": 0.16901408450704225,
+              "f": 0.0027180627625401532
+            },
+            "combined": 0.3146775389177168,
+            "per_base_median": {
+              "d": 0.05504776340911971,
+              "y": 0.07224591052131576
+            },
+            "base_leaf_or_rosette_count": 12
+          }
+        },
+        "other_than_pharma": {
+          "strict_all": {
+            "units": 151362,
+            "strict_word_terminal_y": [
+              12584,
+              29202
+            ],
+            "excluded_from_strict": 3347,
+            "counts": {
+              "d": 10655,
+              "y": 14318,
+              "p": 1329,
+              "o": 19427,
+              "f": 357
+            },
+            "frequency": {
+              "d": 0.07039415441127891,
+              "y": 0.09459441603572892,
+              "p": 0.008780275102073175,
+              "o": 0.12834793409177997,
+              "f": 0.002358584056764578
+            },
+            "combined": 0.30447536369762557,
+            "per_base_median": {
+              "d": 0.06722689075630252,
+              "y": 0.09396751740139211
+            },
+            "base_leaf_or_rosette_count": 91
+          },
+          "strict_P0": {
+            "units": 131829,
+            "strict_word_terminal_y": [
+              11029,
+              25362
+            ],
+            "excluded_from_strict": 2751,
+            "counts": {
+              "d": 9263,
+              "y": 12443,
+              "p": 1172,
+              "o": 16414,
+              "f": 291
+            },
+            "frequency": {
+              "d": 0.07026526788491151,
+              "y": 0.09438742613537233,
+              "p": 0.008890304864635247,
+              "o": 0.12450978161102641,
+              "f": 0.0022074050474478303
+            },
+            "combined": 0.30026018554339334,
+            "per_base_median": {
+              "d": 0.06706827309236948,
+              "y": 0.09507327129118368
+            },
+            "base_leaf_or_rosette_count": 86
+          }
+        },
+        "pharma_B": {
+          "strict_all": {
+            "units": 2442,
+            "strict_word_terminal_y": [
+              191,
+              467
+            ],
+            "excluded_from_strict": 34,
+            "counts": {
+              "d": 199,
+              "y": 223,
+              "p": 15,
+              "o": 279,
+              "f": 16
+            },
+            "frequency": {
+              "d": 0.08149058149058148,
+              "y": 0.09131859131859132,
+              "p": 0.006142506142506142,
+              "o": 0.11425061425061425,
+              "f": 0.006552006552006552
+            },
+            "combined": 0.29975429975429974,
+            "per_base_median": {
+              "d": 0.08161128117288924,
+              "y": 0.0929060213175501
+            },
+            "base_leaf_or_rosette_count": 2
+          },
+          "strict_P0": {
+            "units": 2435,
+            "strict_word_terminal_y": [
+              190,
+              466
+            ],
+            "excluded_from_strict": 33,
+            "counts": {
+              "d": 197,
+              "y": 221,
+              "p": 15,
+              "o": 279,
+              "f": 16
+            },
+            "frequency": {
+              "d": 0.08090349075975359,
+              "y": 0.09075975359342915,
+              "p": 0.006160164271047228,
+              "o": 0.11457905544147844,
+              "f": 0.006570841889117043
+            },
+            "combined": 0.29897330595482546,
+            "per_base_median": {
+              "d": 0.08068984936380594,
+              "y": 0.09205406910627917
+            },
+            "base_leaf_or_rosette_count": 2
+          }
+        },
+        "other_B": {
+          "strict_all": {
+            "units": 104725,
+            "strict_word_terminal_y": [
+              9313,
+              19797
+            ],
+            "excluded_from_strict": 2071,
+            "counts": {
+              "d": 7976,
+              "y": 10240,
+              "p": 950,
+              "o": 12361,
+              "f": 236
+            },
+            "frequency": {
+              "d": 0.07616137502984005,
+              "y": 0.0977798997374075,
+              "p": 0.00907137741704464,
+              "o": 0.11803294342325137,
+              "f": 0.0022535211267605635
+            },
+            "combined": 0.30329911673430415,
+            "per_base_median": {
+              "d": 0.08685555039479796,
+              "y": 0.1026431718061674
+            },
+            "base_leaf_or_rosette_count": 39
+          },
+          "strict_P0": {
+            "units": 97964,
+            "strict_word_terminal_y": [
+              8732,
+              18464
+            ],
+            "excluded_from_strict": 1879,
+            "counts": {
+              "d": 7344,
+              "y": 9575,
+              "p": 887,
+              "o": 11391,
+              "f": 208
+            },
+            "frequency": {
+              "d": 0.07496631415622065,
+              "y": 0.09773998611734923,
+              "p": 0.009054346494630681,
+              "o": 0.11627740802743865,
+              "f": 0.0021232289412437223
+            },
+            "combined": 0.30016128373688294,
+            "per_base_median": {
+              "d": 0.0854565989618722,
+              "y": 0.10287511845800157
+            },
+            "base_leaf_or_rosette_count": 38
+          }
+        },
+        "only_pharma_label": {
+          "strict_all": {
+            "units": 11142,
+            "strict_word_terminal_y": [
+              720,
+              2136
+            ],
+            "excluded_from_strict": 269,
+            "counts": {
+              "d": 631,
+              "y": 846,
+              "p": 77,
+              "o": 2046,
+              "f": 24
+            },
+            "frequency": {
+              "d": 0.056632561479088135,
+              "y": 0.07592891760904685,
+              "p": 0.006910788009334051,
+              "o": 0.1836295099623048,
+              "f": 0.002154011847065159
+            },
+            "combined": 0.325255788906839,
+            "per_base_median": {
+              "d": 0.05105679546527104,
+              "y": 0.07479977278001984
+            },
+            "base_leaf_or_rosette_count": 6
+          },
+          "strict_P0": {
+            "units": 9826,
+            "strict_word_terminal_y": [
+              632,
+              1915
+            ],
+            "excluded_from_strict": 239,
+            "counts": {
+              "d": 541,
+              "y": 735,
+              "p": 61,
+              "o": 1779,
+              "f": 18
+            },
+            "frequency": {
+              "d": 0.05505800936291472,
+              "y": 0.07480154691634439,
+              "p": 0.006208019539995929,
+              "o": 0.18105027478119276,
+              "f": 0.0018318746183594546
+            },
+            "combined": 0.31894972521880727,
+            "per_base_median": {
+              "d": 0.04908174707362433,
+              "y": 0.07190502297410192
+            },
+            "base_leaf_or_rosette_count": 6
+          }
+        },
+        "non_pharma_label": {
+          "strict_all": {
+            "units": 157754,
+            "strict_word_terminal_y": [
+              13002,
+              30415
+            ],
+            "excluded_from_strict": 3452,
+            "counts": {
+              "d": 11085,
+              "y": 14822,
+              "p": 1379,
+              "o": 20389,
+              "f": 383
+            },
+            "frequency": {
+              "d": 0.07026763188255132,
+              "y": 0.09395641314958733,
+              "p": 0.00874145821975988,
+              "o": 0.1292455341861379,
+              "f": 0.002427830673073266
+            },
+            "combined": 0.3046388681111097,
+            "per_base_median": {
+              "d": 0.06722689075630252,
+              "y": 0.09175842509175842
+            },
+            "base_leaf_or_rosette_count": 97
+          },
+          "strict_P0": {
+            "units": 138191,
+            "strict_word_terminal_y": [
+              11445,
+              26570
+            ],
+            "excluded_from_strict": 2855,
+            "counts": {
+              "d": 9690,
+              "y": 12943,
+              "p": 1222,
+              "o": 17371,
+              "f": 317
+            },
+            "frequency": {
+              "d": 0.0701203406878885,
+              "y": 0.09366022389301763,
+              "p": 0.008842833469618137,
+              "o": 0.1257028315881642,
+              "f": 0.0022939265219876835
+            },
+            "combined": 0.30062015616067617,
+            "per_base_median": {
+              "d": 0.06706827309236948,
+              "y": 0.09448936408186198
+            },
+            "base_leaf_or_rosette_count": 92
+          }
+        },
+        "only_pharma_A1": {
+          "strict_all": {
+            "units": 11142,
+            "strict_word_terminal_y": [
+              720,
+              2136
+            ],
+            "excluded_from_strict": 269,
+            "counts": {
+              "d": 631,
+              "y": 846,
+              "p": 77,
+              "o": 2046,
+              "f": 24
+            },
+            "frequency": {
+              "d": 0.056632561479088135,
+              "y": 0.07592891760904685,
+              "p": 0.006910788009334051,
+              "o": 0.1836295099623048,
+              "f": 0.002154011847065159
+            },
+            "combined": 0.325255788906839,
+            "per_base_median": {
+              "d": 0.05105679546527104,
+              "y": 0.07479977278001984
+            },
+            "base_leaf_or_rosette_count": 6
+          },
+          "strict_P0": {
+            "units": 9826,
+            "strict_word_terminal_y": [
+              632,
+              1915
+            ],
+            "excluded_from_strict": 239,
+            "counts": {
+              "d": 541,
+              "y": 735,
+              "p": 61,
+              "o": 1779,
+              "f": 18
+            },
+            "frequency": {
+              "d": 0.05505800936291472,
+              "y": 0.07480154691634439,
+              "p": 0.006208019539995929,
+              "o": 0.18105027478119276,
+              "f": 0.0018318746183594546
+            },
+            "combined": 0.31894972521880727,
+            "per_base_median": {
+              "d": 0.04908174707362433,
+              "y": 0.07190502297410192
+            },
+            "base_leaf_or_rosette_count": 6
+          }
+        },
+        "non_pharma_label_A1": {
+          "strict_all": {
+            "units": 33599,
+            "strict_word_terminal_y": [
+              2206,
+              6850
+            ],
+            "excluded_from_strict": 858,
+            "counts": {
+              "d": 1982,
+              "y": 2751,
+              "p": 282,
+              "o": 5152,
+              "f": 80
+            },
+            "frequency": {
+              "d": 0.0589898508884193,
+              "y": 0.08187743682847703,
+              "p": 0.00839310693770648,
+              "o": 0.15333789696121908,
+              "f": 0.002381023244739427
+            },
+            "combined": 0.30497931486056135,
+            "per_base_median": {
+              "d": 0.059084194977843424,
+              "y": 0.08496176720475786
+            },
+            "base_leaf_or_rosette_count": 47
+          },
+          "strict_P0": {
+            "units": 33181,
+            "strict_word_terminal_y": [
+              2181,
+              6753
+            ],
+            "excluded_from_strict": 842,
+            "counts": {
+              "d": 1948,
+              "y": 2714,
+              "p": 278,
+              "o": 5093,
+              "f": 79
+            },
+            "frequency": {
+              "d": 0.05870829691691028,
+              "y": 0.08179379765528465,
+              "p": 0.008378288779723336,
+              "o": 0.15349145595370844,
+              "f": 0.0023808806244537536
+            },
+            "combined": 0.30475271993008046,
+            "per_base_median": {
+              "d": 0.05901116427432217,
+              "y": 0.08253968253968254
+            },
+            "base_leaf_or_rosette_count": 47
+          }
+        }
+      }
+    },
+    "IT": {
+      "target": {
+        "f1r": {
+          "counts": {
+            "P0": 24,
+            "Pt": 4
+          },
+          "comparisons": {
+            "retain_para": {
+              "longest": 2,
+              "start_1_based_first8": [
+                [
+                  7,
+                  2
+                ]
+              ],
+              "left_slots": 195,
+              "right_slots": 212,
+              "multiset_intersection": 7
+            },
+            "retain_any": {
+              "longest": 2,
+              "start_1_based_first8": [
+                [
+                  7,
+                  2
+                ]
+              ],
+              "left_slots": 195,
+              "right_slots": 212,
+              "multiset_intersection": 7
+            },
+            "split_para": {
+              "longest": 2,
+              "start_1_based_first8": [
+                [
+                  7,
+                  2
+                ]
+              ],
+              "left_slots": 195,
+              "right_slots": 212,
+              "multiset_intersection": 7
+            },
+            "split_any": {
+              "longest": 2,
+              "start_1_based_first8": [
+                [
+                  7,
+                  2
+                ]
+              ],
+              "left_slots": 195,
+              "right_slots": 212,
+              "multiset_intersection": 7
+            },
+            "joined_para": {
+              "longest": 2,
+              "start_1_based_first8": [
+                [
+                  7,
+                  2
+                ]
+              ],
+              "left_slots": 195,
+              "right_slots": 212,
+              "multiset_intersection": 7
+            },
+            "joined_any": {
+              "longest": 2,
+              "start_1_based_first8": [
+                [
+                  7,
+                  2
+                ]
+              ],
+              "left_slots": 195,
+              "right_slots": 212,
+              "multiset_intersection": 7
+            }
+          },
+          "ms_first_3": [
+            "fachys",
+            "ykal",
+            "ar"
+          ],
+          "f1r_first_line_words": 10,
+          "same_surface_claim_forms": {
+            "dary": 0,
+            "dapa": 0,
+            "dapo": 0,
+            "pora": 0,
+            "chodano": 0,
+            "day": 0
+          }
+        },
+        "f1v": {
+          "counts": {
+            "P0": 10
+          },
+          "comparisons": {
+            "retain_para": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  75,
+                  3
+                ],
+                [
+                  75,
+                  51
+                ]
+              ],
+              "left_slots": 80,
+              "right_slots": 90,
+              "multiset_intersection": 1
+            },
+            "retain_any": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  75,
+                  3
+                ],
+                [
+                  75,
+                  51
+                ]
+              ],
+              "left_slots": 80,
+              "right_slots": 90,
+              "multiset_intersection": 1
+            },
+            "split_para": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  75,
+                  3
+                ],
+                [
+                  75,
+                  51
+                ]
+              ],
+              "left_slots": 80,
+              "right_slots": 90,
+              "multiset_intersection": 1
+            },
+            "split_any": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  75,
+                  3
+                ],
+                [
+                  75,
+                  51
+                ]
+              ],
+              "left_slots": 80,
+              "right_slots": 90,
+              "multiset_intersection": 1
+            },
+            "joined_para": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  75,
+                  3
+                ],
+                [
+                  75,
+                  51
+                ]
+              ],
+              "left_slots": 80,
+              "right_slots": 90,
+              "multiset_intersection": 1
+            },
+            "joined_any": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  75,
+                  3
+                ],
+                [
+                  75,
+                  51
+                ]
+              ],
+              "left_slots": 80,
+              "right_slots": 90,
+              "multiset_intersection": 1
+            }
+          },
+          "ms_first_3": [
+            "kchsy",
+            "chadaiin",
+            "ol"
+          ],
+          "f1r_first_line_words": null,
+          "same_surface_claim_forms": {
+            "dary": 0,
+            "dapa": 0,
+            "dapo": 0,
+            "pora": 0,
+            "chodano": 0,
+            "day": 0
+          }
+        },
+        "f58r": {
+          "counts": {
+            "P0": 41
+          },
+          "comparisons": {
+            "retain_para": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  42
+                ],
+                [
+                  7,
+                  245
+                ],
+                [
+                  7,
+                  296
+                ],
+                [
+                  21,
+                  341
+                ],
+                [
+                  29,
+                  1
+                ],
+                [
+                  52,
+                  197
+                ],
+                [
+                  52,
+                  240
+                ],
+                [
+                  77,
+                  120
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 367,
+              "multiset_intersection": 5
+            },
+            "retain_first36": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  42
+                ],
+                [
+                  7,
+                  245
+                ],
+                [
+                  7,
+                  296
+                ],
+                [
+                  29,
+                  1
+                ],
+                [
+                  52,
+                  197
+                ],
+                [
+                  52,
+                  240
+                ],
+                [
+                  77,
+                  120
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 329,
+              "multiset_intersection": 4
+            },
+            "retain_any": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  42
+                ],
+                [
+                  7,
+                  245
+                ],
+                [
+                  7,
+                  296
+                ],
+                [
+                  21,
+                  341
+                ],
+                [
+                  29,
+                  1
+                ],
+                [
+                  52,
+                  197
+                ],
+                [
+                  52,
+                  240
+                ],
+                [
+                  77,
+                  120
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 367,
+              "multiset_intersection": 5
+            },
+            "split_para": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  42
+                ],
+                [
+                  7,
+                  245
+                ],
+                [
+                  7,
+                  296
+                ],
+                [
+                  21,
+                  341
+                ],
+                [
+                  29,
+                  1
+                ],
+                [
+                  52,
+                  197
+                ],
+                [
+                  52,
+                  240
+                ],
+                [
+                  77,
+                  120
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 367,
+              "multiset_intersection": 5
+            },
+            "split_first36": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  42
+                ],
+                [
+                  7,
+                  245
+                ],
+                [
+                  7,
+                  296
+                ],
+                [
+                  29,
+                  1
+                ],
+                [
+                  52,
+                  197
+                ],
+                [
+                  52,
+                  240
+                ],
+                [
+                  77,
+                  120
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 329,
+              "multiset_intersection": 4
+            },
+            "split_any": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  42
+                ],
+                [
+                  7,
+                  245
+                ],
+                [
+                  7,
+                  296
+                ],
+                [
+                  21,
+                  341
+                ],
+                [
+                  29,
+                  1
+                ],
+                [
+                  52,
+                  197
+                ],
+                [
+                  52,
+                  240
+                ],
+                [
+                  77,
+                  120
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 367,
+              "multiset_intersection": 5
+            },
+            "joined_para": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  42
+                ],
+                [
+                  7,
+                  245
+                ],
+                [
+                  7,
+                  296
+                ],
+                [
+                  21,
+                  341
+                ],
+                [
+                  29,
+                  1
+                ],
+                [
+                  52,
+                  197
+                ],
+                [
+                  52,
+                  240
+                ],
+                [
+                  77,
+                  120
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 367,
+              "multiset_intersection": 5
+            },
+            "joined_first36": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  42
+                ],
+                [
+                  7,
+                  245
+                ],
+                [
+                  7,
+                  296
+                ],
+                [
+                  29,
+                  1
+                ],
+                [
+                  52,
+                  197
+                ],
+                [
+                  52,
+                  240
+                ],
+                [
+                  77,
+                  120
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 329,
+              "multiset_intersection": 4
+            },
+            "joined_any": {
+              "longest": 1,
+              "start_1_based_first8": [
+                [
+                  7,
+                  42
+                ],
+                [
+                  7,
+                  245
+                ],
+                [
+                  7,
+                  296
+                ],
+                [
+                  21,
+                  341
+                ],
+                [
+                  29,
+                  1
+                ],
+                [
+                  52,
+                  197
+                ],
+                [
+                  52,
+                  240
+                ],
+                [
+                  77,
+                  120
+                ]
+              ],
+              "left_slots": 290,
+              "right_slots": 367,
+              "multiset_intersection": 5
+            }
+          },
+          "ms_first_3": [
+            "kor",
+            "cholfy",
+            "shopchy"
+          ],
+          "f1r_first_line_words": null,
+          "same_surface_claim_forms": {
+            "dary": 0,
+            "dapa": 0,
+            "dapo": 0,
+            "pora": 0,
+            "chodano": 0,
+            "day": 0
+          }
+        }
+      },
+      "editorial_approx_gap_loci": [],
+      "cross_ms_page_paragraph": {
+        "f1r x f1v": {
+          "longest": 1,
+          "start_1_based_first8": [
+            [
+              5,
+              32
+            ],
+            [
+              5,
+              43
+            ],
+            [
+              5,
+              63
+            ],
+            [
+              5,
+              79
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              24,
+              10
+            ],
+            [
+              36,
+              72
+            ],
+            [
+              38,
+              10
+            ]
+          ],
+          "left_slots": 212,
+          "right_slots": 90,
+          "multiset_intersection": 26
+        },
+        "f1r x f58r": {
+          "longest": 1,
+          "start_1_based_first8": [
+            [
+              2,
+              128
+            ],
+            [
+              2,
+              152
+            ],
+            [
+              3,
+              41
+            ],
+            [
+              3,
+              85
+            ],
+            [
+              3,
+              104
+            ],
+            [
+              3,
+              140
+            ],
+            [
+              3,
+              186
+            ],
+            [
+              3,
+              220
+            ]
+          ],
+          "left_slots": 212,
+          "right_slots": 367,
+          "multiset_intersection": 31
+        },
+        "f1v x f58r": {
+          "longest": 1,
+          "start_1_based_first8": [
+            [
+              3,
+              120
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              5,
+              40
+            ],
+            [
+              5,
+              43
+            ],
+            [
+              5,
+              248
+            ],
+            [
+              7,
+              86
+            ],
+            [
+              7,
+              250
+            ],
+            [
+              9,
+              14
+            ]
+          ],
+          "left_slots": 90,
+          "right_slots": 367,
+          "multiset_intersection": 22
+        }
+      },
+      "cross_ms_page_any_locus": {
+        "f1r x f1v": {
+          "longest": 1,
+          "start_1_based_first8": [
+            [
+              5,
+              32
+            ],
+            [
+              5,
+              43
+            ],
+            [
+              5,
+              63
+            ],
+            [
+              5,
+              79
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              24,
+              10
+            ],
+            [
+              36,
+              72
+            ],
+            [
+              38,
+              10
+            ]
+          ],
+          "left_slots": 212,
+          "right_slots": 90,
+          "multiset_intersection": 26
+        },
+        "f1r x f58r": {
+          "longest": 1,
+          "start_1_based_first8": [
+            [
+              2,
+              128
+            ],
+            [
+              2,
+              152
+            ],
+            [
+              3,
+              41
+            ],
+            [
+              3,
+              85
+            ],
+            [
+              3,
+              104
+            ],
+            [
+              3,
+              140
+            ],
+            [
+              3,
+              186
+            ],
+            [
+              3,
+              220
+            ]
+          ],
+          "left_slots": 212,
+          "right_slots": 367,
+          "multiset_intersection": 31
+        },
+        "f1v x f58r": {
+          "longest": 1,
+          "start_1_based_first8": [
+            [
+              3,
+              120
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              5,
+              40
+            ],
+            [
+              5,
+              43
+            ],
+            [
+              5,
+              248
+            ],
+            [
+              7,
+              86
+            ],
+            [
+              7,
+              250
+            ],
+            [
+              9,
+              14
+            ]
+          ],
+          "left_slots": 90,
+          "right_slots": 367,
+          "multiset_intersection": 22
+        }
+      },
+      "transfers": {
+        "P0": {
+          "held_slots": 1746,
+          "held_slots_by_leaf": {
+            "f8r": 141,
+            "f24v": 80,
+            "f55r": 124,
+            "f73r": 0,
+            "f84v": 318,
+            "f88r": 134,
+            "f104v": 458,
+            "f108r": 491
+          },
+          "held_hits": {
+            "dary": [],
+            "dapa": [],
+            "dapo": [],
+            "pora": [],
+            "chodano": [],
+            "day": []
+          },
+          "all_counts": {
+            "dary": 18,
+            "dapa": 0,
+            "dapo": 0,
+            "pora": 0,
+            "chodano": 0,
+            "day": 1
+          },
+          "all_day_loci": [
+            [
+              "f80r",
+              17,
+              13
+            ]
+          ]
+        },
+        "all": {
+          "held_slots": 1882,
+          "held_slots_by_leaf": {
+            "f8r": 146,
+            "f24v": 80,
+            "f55r": 124,
+            "f73r": 96,
+            "f84v": 337,
+            "f88r": 150,
+            "f104v": 458,
+            "f108r": 491
+          },
+          "held_hits": {
+            "dary": [
+              [
+                "f88r",
+                14,
+                1
+              ]
+            ],
+            "dapa": [],
+            "dapo": [],
+            "pora": [],
+            "chodano": [],
+            "day": []
+          },
+          "all_counts": {
+            "dary": 24,
+            "dapa": 0,
+            "dapo": 0,
+            "pora": 0,
+            "chodano": 0,
+            "day": 1
+          },
+          "all_day_loci": [
+            [
+              "f80r",
+              17,
+              13
+            ]
+          ]
+        }
+      },
+      "frequencies": {
+        "all": {
+          "strict_all": {
+            "units": 191009,
+            "strict_word_terminal_y": [
+              15383,
+              37759
+            ],
+            "excluded_from_strict": 160,
+            "counts": {
+              "d": 12940,
+              "y": 17611,
+              "p": 1627,
+              "o": 25368,
+              "f": 503
+            },
+            "frequency": {
+              "d": 0.06774549890319305,
+              "y": 0.09219984398640901,
+              "p": 0.008517923239219094,
+              "o": 0.13281049584051013,
+              "f": 0.0026333837672570404
+            },
+            "combined": 0.30390714573658834,
+            "per_base_median": {
+              "d": 0.06562158980835489,
+              "y": 0.08897508741258742
+            },
+            "base_leaf_or_rosette_count": 102,
+            "per_base_d_y_n": {
+              "1": [
+                93,
+                113,
+                1350
+              ],
+              "10": [
+                37,
+                63,
+                704
+              ],
+              "100": [
+                45,
+                73,
+                1120
+              ],
+              "101": [
+                87,
+                128,
+                1946
+              ],
+              "102": [
+                159,
+                254,
+                2782
+              ],
+              "103": [
+                267,
+                570,
+                4992
+              ],
+              "104": [
+                327,
+                364,
+                4966
+              ],
+              "105": [
+                324,
+                326,
+                4001
+              ],
+              "106": [
+                302,
+                375,
+                4707
+              ],
+              "107": [
+                182,
+                362,
+                4902
+              ],
+              "108": [
+                471,
+                568,
+                5688
+              ],
+              "11": [
+                45,
+                64,
+                462
+              ],
+              "111": [
+                348,
+                516,
+                6154
+              ],
+              "112": [
+                268,
+                392,
+                4198
+              ],
+              "113": [
+                229,
+                366,
+                5438
+              ],
+              "114": [
+                436,
+                314,
+                4607
+              ],
+              "115": [
+                362,
+                381,
+                4684
+              ],
+              "116": [
+                118,
+                259,
+                2552
+              ],
+              "13": [
+                45,
+                77,
+                644
+              ],
+              "14": [
+                66,
+                104,
+                681
+              ],
+              "15": [
+                29,
+                54,
+                737
+              ],
+              "16": [
+                42,
+                101,
+                743
+              ],
+              "17": [
+                51,
+                71,
+                1004
+              ],
+              "18": [
+                48,
+                69,
+                711
+              ],
+              "19": [
+                49,
+                76,
+                709
+              ],
+              "2": [
+                48,
+                63,
+                743
+              ],
+              "20": [
+                47,
+                82,
+                864
+              ],
+              "21": [
+                27,
+                69,
+                780
+              ],
+              "22": [
+                61,
+                89,
+                890
+              ],
+              "23": [
+                62,
+                54,
+                878
+              ],
+              "24": [
+                45,
+                37,
+                855
+              ],
+              "25": [
+                34,
+                31,
+                539
+              ],
+              "26": [
+                98,
+                125,
+                884
+              ],
+              "27": [
+                50,
+                71,
+                672
+              ],
+              "28": [
+                34,
+                43,
+                654
+              ],
+              "29": [
+                28,
+                74,
+                734
+              ],
+              "3": [
+                35,
+                49,
+                946
+              ],
+              "30": [
+                40,
+                64,
+                828
+              ],
+              "31": [
+                75,
+                96,
+                1048
+              ],
+              "32": [
+                66,
+                39,
+                735
+              ],
+              "33": [
+                81,
+                86,
+                808
+              ],
+              "34": [
+                120,
+                148,
+                1261
+              ],
+              "35": [
+                41,
+                59,
+                880
+              ],
+              "36": [
+                36,
+                61,
+                626
+              ],
+              "37": [
+                59,
+                60,
+                832
+              ],
+              "38": [
+                32,
+                34,
+                466
+              ],
+              "39": [
+                124,
+                134,
+                1393
+              ],
+              "4": [
+                37,
+                65,
+                744
+              ],
+              "40": [
+                62,
+                80,
+                937
+              ],
+              "41": [
+                102,
+                129,
+                889
+              ],
+              "42": [
+                51,
+                79,
+                1199
+              ],
+              "43": [
+                167,
+                218,
+                1500
+              ],
+              "44": [
+                33,
+                96,
+                820
+              ],
+              "45": [
+                50,
+                74,
+                766
+              ],
+              "46": [
+                139,
+                167,
+                1342
+              ],
+              "47": [
+                47,
+                66,
+                749
+              ],
+              "48": [
+                100,
+                140,
+                1058
+              ],
+              "49": [
+                78,
+                80,
+                1332
+              ],
+              "5": [
+                28,
+                39,
+                495
+              ],
+              "50": [
+                77,
+                91,
+                972
+              ],
+              "51": [
+                73,
+                83,
+                899
+              ],
+              "52": [
+                42,
+                62,
+                709
+              ],
+              "53": [
+                61,
+                63,
+                661
+              ],
+              "54": [
+                56,
+                56,
+                883
+              ],
+              "55": [
+                74,
+                86,
+                1022
+              ],
+              "56": [
+                28,
+                85,
+                935
+              ],
+              "57": [
+                94,
+                81,
+                937
+              ],
+              "58": [
+                136,
+                296,
+                3722
+              ],
+              "6": [
+                41,
+                67,
+                904
+              ],
+              "65": [
+                21,
+                34,
+                224
+              ],
+              "66": [
+                226,
+                242,
+                2262
+              ],
+              "67": [
+                156,
+                207,
+                2379
+              ],
+              "68": [
+                216,
+                343,
+                3284
+              ],
+              "69": [
+                90,
+                161,
+                1333
+              ],
+              "7": [
+                51,
+                62,
+                709
+              ],
+              "70": [
+                163,
+                231,
+                2816
+              ],
+              "71": [
+                37,
+                73,
+                966
+              ],
+              "72": [
+                137,
+                319,
+                3666
+              ],
+              "73": [
+                63,
+                128,
+                1026
+              ],
+              "75": [
+                331,
+                451,
+                3671
+              ],
+              "76": [
+                408,
+                548,
+                4848
+              ],
+              "77": [
+                322,
+                347,
+                3475
+              ],
+              "78": [
+                294,
+                327,
+                2801
+              ],
+              "79": [
+                212,
+                429,
+                3660
+              ],
+              "8": [
+                63,
+                83,
+                1280
+              ],
+              "80": [
+                168,
+                392,
+                4066
+              ],
+              "81": [
+                203,
+                270,
+                2217
+              ],
+              "82": [
+                238,
+                340,
+                3235
+              ],
+              "83": [
+                291,
+                326,
+                3258
+              ],
+              "84": [
+                358,
+                450,
+                3429
+              ],
+              "85": [
+                256,
+                222,
+                2581
+              ],
+              "86": [
+                439,
+                646,
+                6685
+              ],
+              "87": [
+                56,
+                78,
+                1019
+              ],
+              "88": [
+                94,
+                118,
+                1536
+              ],
+              "89": [
+                259,
+                250,
+                3506
+              ],
+              "9": [
+                46,
+                86,
+                796
+              ],
+              "90": [
+                64,
+                105,
+                1410
+              ],
+              "93": [
+                89,
+                77,
+                1222
+              ],
+              "94": [
+                72,
+                87,
+                882
+              ],
+              "95": [
+                147,
+                165,
+                1825
+              ],
+              "96": [
+                42,
+                55,
+                776
+              ],
+              "99": [
+                79,
+                148,
+                1893
+              ]
+            }
+          },
+          "strict_P0": {
+            "units": 169144,
+            "strict_word_terminal_y": [
+              13673,
+              33383
+            ],
+            "excluded_from_strict": 72,
+            "counts": {
+              "d": 11475,
+              "y": 15513,
+              "p": 1471,
+              "o": 21952,
+              "f": 424
+            },
+            "frequency": {
+              "d": 0.06784160242160527,
+              "y": 0.09171475192735185,
+              "p": 0.008696731778839333,
+              "o": 0.12978290687225086,
+              "f": 0.002506739819325545
+            },
+            "combined": 0.3005427328193728,
+            "per_base_median": {
+              "d": 0.06493855620253788,
+              "y": 0.09066002490660025
+            },
+            "base_leaf_or_rosette_count": 98,
+            "per_base_d_y_n": {
+              "1": [
+                88,
+                110,
+                1313
+              ],
+              "10": [
+                37,
+                63,
+                704
+              ],
+              "100": [
+                35,
+                59,
+                917
+              ],
+              "101": [
+                82,
+                120,
+                1823
+              ],
+              "102": [
+                138,
+                232,
+                2570
+              ],
+              "103": [
+                267,
+                570,
+                4992
+              ],
+              "104": [
+                327,
+                364,
+                4966
+              ],
+              "105": [
+                321,
+                322,
+                3958
+              ],
+              "106": [
+                302,
+                375,
+                4707
+              ],
+              "107": [
+                182,
+                362,
+                4902
+              ],
+              "108": [
+                469,
+                565,
+                5666
+              ],
+              "11": [
+                45,
+                64,
+                462
+              ],
+              "111": [
+                348,
+                516,
+                6154
+              ],
+              "112": [
+                268,
+                392,
+                4198
+              ],
+              "113": [
+                229,
+                366,
+                5438
+              ],
+              "114": [
+                435,
+                312,
+                4581
+              ],
+              "115": [
+                362,
+                381,
+                4684
+              ],
+              "116": [
+                118,
+                259,
+                2552
+              ],
+              "13": [
+                45,
+                77,
+                644
+              ],
+              "14": [
+                66,
+                104,
+                681
+              ],
+              "15": [
+                29,
+                54,
+                737
+              ],
+              "16": [
+                39,
+                100,
+                729
+              ],
+              "17": [
+                51,
+                71,
+                1004
+              ],
+              "18": [
+                48,
+                67,
+                696
+              ],
+              "19": [
+                49,
+                76,
+                691
+              ],
+              "2": [
+                48,
+                63,
+                743
+              ],
+              "20": [
+                47,
+                82,
+                864
+              ],
+              "21": [
+                27,
+                69,
+                780
+              ],
+              "22": [
+                59,
+                88,
+                874
+              ],
+              "23": [
+                62,
+                54,
+                878
+              ],
+              "24": [
+                45,
+                36,
+                846
+              ],
+              "25": [
+                33,
+                30,
+                524
+              ],
+              "26": [
+                98,
+                125,
+                884
+              ],
+              "27": [
+                49,
+                70,
+                663
+              ],
+              "28": [
+                33,
+                43,
+                642
+              ],
+              "29": [
+                28,
+                74,
+                734
+              ],
+              "3": [
+                35,
+                49,
+                946
+              ],
+              "30": [
+                40,
+                64,
+                828
+              ],
+              "31": [
+                75,
+                95,
+                1036
+              ],
+              "32": [
+                66,
+                39,
+                735
+              ],
+              "33": [
+                81,
+                86,
+                808
+              ],
+              "34": [
+                120,
+                148,
+                1261
+              ],
+              "35": [
+                41,
+                59,
+                880
+              ],
+              "36": [
+                23,
+                37,
+                443
+              ],
+              "37": [
+                59,
+                60,
+                832
+              ],
+              "38": [
+                32,
+                34,
+                466
+              ],
+              "39": [
+                122,
+                132,
+                1369
+              ],
+              "4": [
+                37,
+                65,
+                744
+              ],
+              "40": [
+                60,
+                78,
+                915
+              ],
+              "41": [
+                101,
+                129,
+                881
+              ],
+              "42": [
+                46,
+                76,
+                1143
+              ],
+              "43": [
+                167,
+                218,
+                1500
+              ],
+              "44": [
+                33,
+                96,
+                820
+              ],
+              "45": [
+                50,
+                74,
+                766
+              ],
+              "46": [
+                123,
+                150,
+                1197
+              ],
+              "47": [
+                47,
+                66,
+                749
+              ],
+              "48": [
+                96,
+                135,
+                1005
+              ],
+              "49": [
+                77,
+                75,
+                1312
+              ],
+              "5": [
+                28,
+                39,
+                495
+              ],
+              "50": [
+                77,
+                91,
+                972
+              ],
+              "51": [
+                73,
+                83,
+                899
+              ],
+              "52": [
+                42,
+                62,
+                709
+              ],
+              "53": [
+                61,
+                63,
+                661
+              ],
+              "54": [
+                56,
+                56,
+                883
+              ],
+              "55": [
+                74,
+                86,
+                1022
+              ],
+              "56": [
+                28,
+                85,
+                935
+              ],
+              "57": [
+                51,
+                54,
+                485
+              ],
+              "58": [
+                136,
+                294,
+                3705
+              ],
+              "6": [
+                41,
+                67,
+                904
+              ],
+              "65": [
+                20,
+                34,
+                212
+              ],
+              "66": [
+                220,
+                227,
+                2139
+              ],
+              "67": [
+                18,
+                37,
+                359
+              ],
+              "68": [
+                46,
+                90,
+                845
+              ],
+              "69": [
+                2,
+                20,
+                174
+              ],
+              "7": [
+                51,
+                62,
+                709
+              ],
+              "75": [
+                282,
+                376,
+                3152
+              ],
+              "76": [
+                407,
+                548,
+                4839
+              ],
+              "77": [
+                310,
+                341,
+                3356
+              ],
+              "78": [
+                287,
+                322,
+                2747
+              ],
+              "79": [
+                212,
+                429,
+                3660
+              ],
+              "8": [
+                61,
+                83,
+                1253
+              ],
+              "80": [
+                166,
+                385,
+                4014
+              ],
+              "81": [
+                203,
+                270,
+                2207
+              ],
+              "82": [
+                222,
+                324,
+                3050
+              ],
+              "83": [
+                231,
+                251,
+                2596
+              ],
+              "84": [
+                297,
+                378,
+                2922
+              ],
+              "85": [
+                182,
+                160,
+                1743
+              ],
+              "86": [
+                270,
+                436,
+                4744
+              ],
+              "87": [
+                56,
+                78,
+                1019
+              ],
+              "88": [
+                77,
+                101,
+                1365
+              ],
+              "89": [
+                231,
+                218,
+                3113
+              ],
+              "9": [
+                46,
+                85,
+                779
+              ],
+              "90": [
+                63,
+                103,
+                1387
+              ],
+              "93": [
+                89,
+                77,
+                1222
+              ],
+              "94": [
+                69,
+                84,
+                867
+              ],
+              "95": [
+                147,
+                165,
+                1825
+              ],
+              "96": [
+                42,
+                55,
+                776
+              ],
+              "99": [
+                61,
+                114,
+                1563
+              ]
+            }
+          },
+          "cluster_all": {
+            "units": 171250,
+            "strict_word_terminal_y": [
+              15383,
+              37759
+            ],
+            "excluded_from_strict": 160,
+            "counts": {
+              "d": 12940,
+              "y": 17611,
+              "p": 1410,
+              "o": 25368,
+              "f": 429
+            },
+            "frequency": {
+              "d": 0.07556204379562044,
+              "y": 0.10283795620437956,
+              "p": 0.008233576642335766,
+              "o": 0.14813430656934307,
+              "f": 0.002505109489051095
+            },
+            "combined": 0.3372729927007299,
+            "per_base_median": {
+              "d": 0.0738115585941673,
+              "y": 0.10231554924716818
+            },
+            "base_leaf_or_rosette_count": 102
+          },
+          "cluster_P0": {
+            "units": 151073,
+            "strict_word_terminal_y": [
+              13673,
+              33383
+            ],
+            "excluded_from_strict": 72,
+            "counts": {
+              "d": 11475,
+              "y": 15513,
+              "p": 1270,
+              "o": 21952,
+              "f": 358
+            },
+            "frequency": {
+              "d": 0.07595665671562754,
+              "y": 0.10268545669974119,
+              "p": 0.00840653194151172,
+              "o": 0.14530723557485453,
+              "f": 0.0023697153031977916
+            },
+            "combined": 0.33472559623493275,
+            "per_base_median": {
+              "d": 0.07417063981595706,
+              "y": 0.10325189426147421
+            },
+            "base_leaf_or_rosette_count": 98
+          },
+          "partial-known+first-alt_all": {
+            "units": 191545,
+            "strict_word_terminal_y": [
+              15383,
+              37759
+            ],
+            "excluded_from_strict": 160,
+            "counts": {
+              "d": 12973,
+              "y": 17655,
+              "p": 1630,
+              "o": 25468,
+              "f": 505
+            },
+            "frequency": {
+              "d": 0.06772821008118196,
+              "y": 0.0921715523767261,
+              "p": 0.008509749667180036,
+              "o": 0.1329609230207001,
+              "f": 0.002636456185230625
+            },
+            "combined": 0.3040068913310188,
+            "per_base_median": {
+              "d": 0.06564852620420633,
+              "y": 0.08897508741258742
+            },
+            "base_leaf_or_rosette_count": 102
+          },
+          "partial-known+first-alt_P0": {
+            "units": 169405,
+            "strict_word_terminal_y": [
+              13673,
+              33383
+            ],
+            "excluded_from_strict": 72,
+            "counts": {
+              "d": 11488,
+              "y": 15533,
+              "p": 1474,
+              "o": 22000,
+              "f": 425
+            },
+            "frequency": {
+              "d": 0.0678138189545763,
+              "y": 0.09169150851509696,
+              "p": 0.0087010418818807,
+              "o": 0.12986629674448807,
+              "f": 0.002508780732563974
+            },
+            "combined": 0.300581446828606,
+            "per_base_median": {
+              "d": 0.06493855620253788,
+              "y": 0.09066002490660025
+            },
+            "base_leaf_or_rosette_count": 98
+          }
+        },
+        "bath": {
+          "strict_all": {
+            "units": 34660,
+            "strict_word_terminal_y": [
+              3681,
+              6911
+            ],
+            "excluded_from_strict": 4,
+            "counts": {
+              "d": 2825,
+              "y": 3880,
+              "p": 209,
+              "o": 4139,
+              "f": 40
+            },
+            "frequency": {
+              "d": 0.08150605885747259,
+              "y": 0.11194460473167916,
+              "p": 0.00603000577034045,
+              "o": 0.11941719561454125,
+              "f": 0.001154068090017311
+            },
+            "combined": 0.3200519330640508,
+            "per_base_median": {
+              "d": 0.08974238381260118,
+              "y": 0.11489016181161135
+            },
+            "base_leaf_or_rosette_count": 10
+          },
+          "strict_P0": {
+            "units": 32543,
+            "strict_word_terminal_y": [
+              3444,
+              6487
+            ],
+            "excluded_from_strict": 2,
+            "counts": {
+              "d": 2617,
+              "y": 3624,
+              "p": 206,
+              "o": 3829,
+              "f": 40
+            },
+            "frequency": {
+              "d": 0.08041667947023938,
+              "y": 0.11136035399317826,
+              "p": 0.006330086347294349,
+              "o": 0.11765971176597118,
+              "f": 0.0012291429800571551
+            },
+            "combined": 0.31699597455674033,
+            "per_base_median": {
+              "d": 0.08922502796179987,
+              "y": 0.11522982664755962
+            },
+            "base_leaf_or_rosette_count": 10
+          }
+        },
+        "other_than_bath": {
+          "strict_all": {
+            "units": 156349,
+            "strict_word_terminal_y": [
+              11702,
+              30848
+            ],
+            "excluded_from_strict": 156,
+            "counts": {
+              "d": 10115,
+              "y": 13731,
+              "p": 1418,
+              "o": 21229,
+              "f": 463
+            },
+            "frequency": {
+              "d": 0.06469500924214418,
+              "y": 0.08782275550211387,
+              "p": 0.009069453594202713,
+              "o": 0.1357795700644072,
+              "f": 0.0029613237053003217
+            },
+            "combined": 0.3003281121081683,
+            "per_base_median": {
+              "d": 0.064381361512778,
+              "y": 0.08719070622811186
+            },
+            "base_leaf_or_rosette_count": 92
+          },
+          "strict_P0": {
+            "units": 136601,
+            "strict_word_terminal_y": [
+              10229,
+              26896
+            ],
+            "excluded_from_strict": 70,
+            "counts": {
+              "d": 8858,
+              "y": 11889,
+              "p": 1265,
+              "o": 18123,
+              "f": 384
+            },
+            "frequency": {
+              "d": 0.06484579175847907,
+              "y": 0.08703450194361681,
+              "p": 0.00926054714094333,
+              "o": 0.13267106390143557,
+              "f": 0.0028111068000966316
+            },
+            "combined": 0.29662301154457144,
+            "per_base_median": {
+              "d": 0.06363004116181087,
+              "y": 0.087782299295158
+            },
+            "base_leaf_or_rosette_count": 88
+          }
+        },
+        "bath_B2": {
+          "strict_all": {
+            "units": 34660,
+            "strict_word_terminal_y": [
+              3681,
+              6911
+            ],
+            "excluded_from_strict": 4,
+            "counts": {
+              "d": 2825,
+              "y": 3880,
+              "p": 209,
+              "o": 4139,
+              "f": 40
+            },
+            "frequency": {
+              "d": 0.08150605885747259,
+              "y": 0.11194460473167916,
+              "p": 0.00603000577034045,
+              "o": 0.11941719561454125,
+              "f": 0.001154068090017311
+            },
+            "combined": 0.3200519330640508,
+            "per_base_median": {
+              "d": 0.08974238381260118,
+              "y": 0.11489016181161135
+            },
+            "base_leaf_or_rosette_count": 10
+          },
+          "strict_P0": {
+            "units": 32543,
+            "strict_word_terminal_y": [
+              3444,
+              6487
+            ],
+            "excluded_from_strict": 2,
+            "counts": {
+              "d": 2617,
+              "y": 3624,
+              "p": 206,
+              "o": 3829,
+              "f": 40
+            },
+            "frequency": {
+              "d": 0.08041667947023938,
+              "y": 0.11136035399317826,
+              "p": 0.006330086347294349,
+              "o": 0.11765971176597118,
+              "f": 0.0012291429800571551
+            },
+            "combined": 0.31699597455674033,
+            "per_base_median": {
+              "d": 0.08922502796179987,
+              "y": 0.11522982664755962
+            },
+            "base_leaf_or_rosette_count": 10
+          }
+        },
+        "other_B2": {
+          "strict_all": {
+            "units": 20433,
+            "strict_word_terminal_y": [
+              1723,
+              4120
+            ],
+            "excluded_from_strict": 12,
+            "counts": {
+              "d": 1712,
+              "y": 2099,
+              "p": 219,
+              "o": 2309,
+              "f": 93
+            },
+            "frequency": {
+              "d": 0.08378603239857094,
+              "y": 0.10272598247932266,
+              "p": 0.0107179562472471,
+              "o": 0.11300347477120344,
+              "f": 0.004551460872118632
+            },
+            "combined": 0.31478490676846277,
+            "per_base_median": {
+              "d": 0.0920895402582187,
+              "y": 0.09641475891048361
+            },
+            "base_leaf_or_rosette_count": 12
+          },
+          "strict_P0": {
+            "units": 17451,
+            "strict_word_terminal_y": [
+              1483,
+              3549
+            ],
+            "excluded_from_strict": 7,
+            "counts": {
+              "d": 1449,
+              "y": 1805,
+              "p": 184,
+              "o": 1951,
+              "f": 83
+            },
+            "frequency": {
+              "d": 0.08303249097472924,
+              "y": 0.10343246805340668,
+              "p": 0.010543808377743396,
+              "o": 0.11179875078792047,
+              "f": 0.004756174431264684
+            },
+            "combined": 0.31356369262506445,
+            "per_base_median": {
+              "d": 0.09213935627978537,
+              "y": 0.09502107212317423
+            },
+            "base_leaf_or_rosette_count": 12
+          }
+        },
+        "pharma": {
+          "strict_all": {
+            "units": 19917,
+            "strict_word_terminal_y": [
+              1297,
+              3932
+            ],
+            "excluded_from_strict": 40,
+            "counts": {
+              "d": 1193,
+              "y": 1538,
+              "p": 140,
+              "o": 3438,
+              "f": 63
+            },
+            "frequency": {
+              "d": 0.05989857910327861,
+              "y": 0.07722046492945725,
+              "p": 0.007029171059898579,
+              "o": 0.17261635788522367,
+              "f": 0.0031631269769543608
+            },
+            "combined": 0.31992769995481246,
+            "per_base_median": {
+              "d": 0.05605448315224254,
+              "y": 0.0755068590399432
+            },
+            "base_leaf_or_rosette_count": 12
+          },
+          "strict_P0": {
+            "units": 18447,
+            "strict_word_terminal_y": [
+              1194,
+              3671
+            ],
+            "excluded_from_strict": 29,
+            "counts": {
+              "d": 1090,
+              "y": 1406,
+              "p": 123,
+              "o": 3132,
+              "f": 55
+            },
+            "frequency": {
+              "d": 0.059088198623082344,
+              "y": 0.07621835528812274,
+              "p": 0.006667750853797365,
+              "o": 0.1697837046674256,
+              "f": 0.0029815146094215863
+            },
+            "combined": 0.3147395240418496,
+            "per_base_median": {
+              "d": 0.054539775199053044,
+              "y": 0.073464667130694
+            },
+            "base_leaf_or_rosette_count": 12
+          }
+        },
+        "other_than_pharma": {
+          "strict_all": {
+            "units": 171092,
+            "strict_word_terminal_y": [
+              14086,
+              33827
+            ],
+            "excluded_from_strict": 120,
+            "counts": {
+              "d": 11747,
+              "y": 16073,
+              "p": 1487,
+              "o": 21930,
+              "f": 440
+            },
+            "frequency": {
+              "d": 0.06865896710541697,
+              "y": 0.09394360928623197,
+              "p": 0.008691230449115095,
+              "o": 0.12817665349636453,
+              "f": 0.0025717158020246416
+            },
+            "combined": 0.3020421761391532,
+            "per_base_median": {
+              "d": 0.06581060590823937,
+              "y": 0.09196392938719017
+            },
+            "base_leaf_or_rosette_count": 90
+          },
+          "strict_P0": {
+            "units": 150697,
+            "strict_word_terminal_y": [
+              12479,
+              29712
+            ],
+            "excluded_from_strict": 43,
+            "counts": {
+              "d": 10385,
+              "y": 14107,
+              "p": 1348,
+              "o": 18820,
+              "f": 369
+            },
+            "frequency": {
+              "d": 0.06891311704944358,
+              "y": 0.09361168437327883,
+              "p": 0.008945101760486273,
+              "o": 0.12488636137414813,
+              "f": 0.0024486220694506194
+            },
+            "combined": 0.29880488662680743,
+            "per_base_median": {
+              "d": 0.06571076764622383,
+              "y": 0.09285130214557386
+            },
+            "base_leaf_or_rosette_count": 86
+          }
+        },
+        "pharma_B": {
+          "strict_all": {
+            "units": 2707,
+            "strict_word_terminal_y": [
+              221,
+              546
+            ],
+            "excluded_from_strict": 0,
+            "counts": {
+              "d": 219,
+              "y": 252,
+              "p": 20,
+              "o": 311,
+              "f": 15
+            },
+            "frequency": {
+              "d": 0.08090136682674548,
+              "y": 0.09309198374584411,
+              "p": 0.007388252678241596,
+              "o": 0.11488732914665682,
+              "f": 0.005541189508681197
+            },
+            "combined": 0.3018101219061692,
+            "per_base_median": {
+              "d": 0.08109029913335197,
+              "y": 0.09452520734321126
+            },
+            "base_leaf_or_rosette_count": 2
+          },
+          "strict_P0": {
+            "units": 2692,
+            "strict_word_terminal_y": [
+              219,
+              543
+            ],
+            "excluded_from_strict": 0,
+            "counts": {
+              "d": 216,
+              "y": 249,
+              "p": 20,
+              "o": 310,
+              "f": 15
+            },
+            "frequency": {
+              "d": 0.08023774145616643,
+              "y": 0.0924962852897474,
+              "p": 0.007429420505200594,
+              "o": 0.1151560178306092,
+              "f": 0.005572065378900446
+            },
+            "combined": 0.30089153046062406,
+            "per_base_median": {
+              "d": 0.08006636014599232,
+              "y": 0.09364838602644926
+            },
+            "base_leaf_or_rosette_count": 2
+          }
+        },
+        "other_B": {
+          "strict_all": {
+            "units": 116676,
+            "strict_word_terminal_y": [
+              10279,
+              22629
+            ],
+            "excluded_from_strict": 30,
+            "counts": {
+              "d": 8650,
+              "y": 11337,
+              "p": 1058,
+              "o": 13690,
+              "f": 274
+            },
+            "frequency": {
+              "d": 0.07413692618876204,
+              "y": 0.09716651239329425,
+              "p": 0.009067846000891357,
+              "o": 0.11733347046521993,
+              "f": 0.0023483835578867974
+            },
+            "combined": 0.30005313860605437,
+            "per_base_median": {
+              "d": 0.08348216150728997,
+              "y": 0.09996037018905751
+            },
+            "base_leaf_or_rosette_count": 38
+          },
+          "strict_P0": {
+            "units": 111302,
+            "strict_word_terminal_y": [
+              9782,
+              21555
+            ],
+            "excluded_from_strict": 21,
+            "counts": {
+              "d": 8162,
+              "y": 10758,
+              "p": 1019,
+              "o": 12991,
+              "f": 258
+            },
+            "frequency": {
+              "d": 0.07333201559720401,
+              "y": 0.09665594508634166,
+              "p": 0.009155271244002804,
+              "o": 0.11671847765538804,
+              "f": 0.0023180176456847135
+            },
+            "combined": 0.29817972722862124,
+            "per_base_median": {
+              "d": 0.08344136544418229,
+              "y": 0.10060332102504407
+            },
+            "base_leaf_or_rosette_count": 38
+          }
+        },
+        "only_pharma_label": {
+          "strict_all": {
+            "units": 12783,
+            "strict_word_terminal_y": [
+              825,
+              2529
+            ],
+            "excluded_from_strict": 39,
+            "counts": {
+              "d": 723,
+              "y": 971,
+              "p": 84,
+              "o": 2352,
+              "f": 36
+            },
+            "frequency": {
+              "d": 0.05655949307674255,
+              "y": 0.07596025971994054,
+              "p": 0.006571227411405773,
+              "o": 0.18399436751936166,
+              "f": 0.002816240319173903
+            },
+            "combined": 0.32590158804662445,
+            "per_base_median": {
+              "d": 0.05093010935813329,
+              "y": 0.07406462433447424
+            },
+            "base_leaf_or_rosette_count": 6
+          },
+          "strict_P0": {
+            "units": 11351,
+            "strict_word_terminal_y": [
+              725,
+              2275
+            ],
+            "excluded_from_strict": 28,
+            "counts": {
+              "d": 624,
+              "y": 844,
+              "p": 67,
+              "o": 2053,
+              "f": 28
+            },
+            "frequency": {
+              "d": 0.054973130120694214,
+              "y": 0.0743546824068364,
+              "p": 0.005902563650779667,
+              "o": 0.18086512201568145,
+              "f": 0.0024667430182362788
+            },
+            "combined": 0.318562241212228,
+            "per_base_median": {
+              "d": 0.049338649466074434,
+              "y": 0.07148278564351215
+            },
+            "base_leaf_or_rosette_count": 6
+          }
+        },
+        "non_pharma_label": {
+          "strict_all": {
+            "units": 178226,
+            "strict_word_terminal_y": [
+              14558,
+              35230
+            ],
+            "excluded_from_strict": 121,
+            "counts": {
+              "d": 12217,
+              "y": 16640,
+              "p": 1543,
+              "o": 23016,
+              "f": 467
+            },
+            "frequency": {
+              "d": 0.06854779886211888,
+              "y": 0.09336460449092725,
+              "p": 0.008657547159224805,
+              "o": 0.12913940726942197,
+              "f": 0.002620268647672057
+            },
+            "combined": 0.30232962642936495,
+            "per_base_median": {
+              "d": 0.06581060590823937,
+              "y": 0.09066002490660025
+            },
+            "base_leaf_or_rosette_count": 96
+          },
+          "strict_P0": {
+            "units": 157793,
+            "strict_word_terminal_y": [
+              12948,
+              31108
+            ],
+            "excluded_from_strict": 44,
+            "counts": {
+              "d": 10851,
+              "y": 14669,
+              "p": 1404,
+              "o": 19899,
+              "f": 396
+            },
+            "frequency": {
+              "d": 0.0687673090694771,
+              "y": 0.09296356619114916,
+              "p": 0.008897733106031319,
+              "o": 0.12610825575279005,
+              "f": 0.0025096170299062697
+            },
+            "combined": 0.2992464811493539,
+            "per_base_median": {
+              "d": 0.06571076764622383,
+              "y": 0.09185065968523576
+            },
+            "base_leaf_or_rosette_count": 92
+          }
+        },
+        "only_pharma_A1": {
+          "strict_all": {
+            "units": 12783,
+            "strict_word_terminal_y": [
+              825,
+              2529
+            ],
+            "excluded_from_strict": 39,
+            "counts": {
+              "d": 723,
+              "y": 971,
+              "p": 84,
+              "o": 2352,
+              "f": 36
+            },
+            "frequency": {
+              "d": 0.05655949307674255,
+              "y": 0.07596025971994054,
+              "p": 0.006571227411405773,
+              "o": 0.18399436751936166,
+              "f": 0.002816240319173903
+            },
+            "combined": 0.32590158804662445,
+            "per_base_median": {
+              "d": 0.05093010935813329,
+              "y": 0.07406462433447424
+            },
+            "base_leaf_or_rosette_count": 6
+          },
+          "strict_P0": {
+            "units": 11351,
+            "strict_word_terminal_y": [
+              725,
+              2275
+            ],
+            "excluded_from_strict": 28,
+            "counts": {
+              "d": 624,
+              "y": 844,
+              "p": 67,
+              "o": 2053,
+              "f": 28
+            },
+            "frequency": {
+              "d": 0.054973130120694214,
+              "y": 0.0743546824068364,
+              "p": 0.005902563650779667,
+              "o": 0.18086512201568145,
+              "f": 0.0024667430182362788
+            },
+            "combined": 0.318562241212228,
+            "per_base_median": {
+              "d": 0.049338649466074434,
+              "y": 0.07148278564351215
+            },
+            "base_leaf_or_rosette_count": 6
+          }
+        },
+        "non_pharma_label_A1": {
+          "strict_all": {
+            "units": 38975,
+            "strict_word_terminal_y": [
+              2599,
+              8087
+            ],
+            "excluded_from_strict": 28,
+            "counts": {
+              "d": 2286,
+              "y": 3232,
+              "p": 321,
+              "o": 5962,
+              "f": 107
+            },
+            "frequency": {
+              "d": 0.058652982681205904,
+              "y": 0.08292495189223861,
+              "p": 0.008236048749198204,
+              "o": 0.15296985246953176,
+              "f": 0.002745349583066068
+            },
+            "combined": 0.30552918537524054,
+            "per_base_median": {
+              "d": 0.05778894472361809,
+              "y": 0.0847913862718708
+            },
+            "base_leaf_or_rosette_count": 47
+          },
+          "strict_P0": {
+            "units": 38504,
+            "strict_word_terminal_y": [
+              2570,
+              7984
+            ],
+            "excluded_from_strict": 22,
+            "counts": {
+              "d": 2251,
+              "y": 3187,
+              "p": 318,
+              "o": 5896,
+              "f": 106
+            },
+            "frequency": {
+              "d": 0.058461458549761064,
+              "y": 0.08277062123415749,
+              "p": 0.00825888219405776,
+              "o": 0.15312694784957406,
+              "f": 0.0027529607313525866
+            },
+            "combined": 0.305370870558903,
+            "per_base_median": {
+              "d": 0.0586890243902439,
+              "y": 0.08377760853008377
+            },
+            "base_leaf_or_rosette_count": 47
+          }
+        }
+      }
+    }
+  }
+}
