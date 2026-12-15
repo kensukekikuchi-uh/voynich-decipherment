@@ -1,0 +1,133 @@
+{
+ "attested_phrases": [
+  [
+   "בית",
+   "דין"
+  ],
+  [
+   "בעל",
+   "דין"
+  ],
+  [
+   "דין",
+   "אמת"
+  ]
+ ],
+ "diagnostic_literals": {
+  "aiin": {
+   "any": [
+    "ַיינ",
+    "אַיִנ",
+    "אַיינ",
+    "עַיִן"
+   ],
+   "greedy": [
+    "עַיִן"
+   ],
+   "prefix_or_any": [
+    "ַיינ",
+    "אַיִנ",
+    "אַיינ",
+    "עַיִן"
+   ]
+  },
+  "daiin": {
+   "any": [
+    "דַיינ",
+    "דאַיִנ",
+    "דאַיינ",
+    "דעַיִן"
+   ],
+   "greedy": [
+    "דעַיִן"
+   ],
+   "prefix_or_any": [
+    "דְַּיינ",
+    "דְּאַיִנ",
+    "דְּאַיינ",
+    "דְּעַיִן",
+    "דַיינ",
+    "דאַיִנ",
+    "דאַיינ",
+    "דעַיִן"
+   ]
+  },
+  "dain": {
+   "any": [
+    "דַינ",
+    "דאַינ"
+   ],
+   "greedy": [
+    "דַינ"
+   ],
+   "prefix_or_any": [
+    "דְַּינ",
+    "דְּאַינ",
+    "דַינ",
+    "דאַינ"
+   ]
+  }
+ },
+ "folio_test_set": [
+  "f51r",
+  "f77v",
+  "f113r"
+ ],
+ "independent_algorithm_check": {
+  "aiin": [
+   "עַיִן"
+  ]
+ },
+ "word_preimages": {
+  "אמת": {
+   "lexicon_preimage": [],
+   "zero_free_and_any_split": [
+    "amt"
+   ],
+   "zero_free_and_greedy_checked": [
+    "amt"
+   ]
+  },
+  "בית": {
+   "lexicon_preimage": [],
+   "zero_free_and_any_split": [
+    "bait",
+    "biit",
+    "bit",
+    "byt"
+   ],
+   "zero_free_and_greedy_checked": [
+    "bait",
+    "biit",
+    "bit",
+    "byt"
+   ]
+  },
+  "בעל": {
+   "lexicon_preimage": [],
+   "zero_free_and_any_split": [
+    "bol"
+   ],
+   "zero_free_and_greedy_checked": [
+    "bol"
+   ]
+  },
+  "דין": {
+   "lexicon_preimage": [
+    "daiin"
+   ],
+   "zero_free_and_any_split": [
+    "dain",
+    "diin",
+    "din",
+    "dyn"
+   ],
+   "zero_free_and_greedy_checked": [
+    "dain",
+    "diin",
+    "din",
+    "dyn"
+   ]
+  }
+ }
+}
