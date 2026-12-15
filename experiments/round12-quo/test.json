@@ -1,0 +1,1795 @@
+{
+  "IT": {
+    "heads": {
+      "43r": {
+        "fullword": {
+          "q": 0,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 0,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 17,
+          "qe": 1,
+          "qeeo": 0,
+          "qeo": 1,
+          "qo": 16,
+          "qoe": 0
+        },
+        "n": 150,
+        "types": 114
+      },
+      "43v": {
+        "fullword": {
+          "q": 0,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 0,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 10,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 10,
+          "qoe": 0
+        },
+        "n": 153,
+        "types": 125
+      },
+      "with": {
+        "fullword": {
+          "q": 0,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 29,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 5179,
+          "qe": 61,
+          "qeeo": 1,
+          "qeo": 5,
+          "qo": 5059,
+          "qoe": 113
+        },
+        "n": 33381,
+        "types": 6891
+      },
+      "without43": {
+        "fullword": {
+          "q": 0,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 29,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 5152,
+          "qe": 60,
+          "qeeo": 1,
+          "qeo": 4,
+          "qo": 5033,
+          "qoe": 113
+        },
+        "n": 33078,
+        "types": 6843
+      }
+    },
+    "illustrative_all": {
+      "leaves": 5,
+      "matched_tokens": 3,
+      "matched_types": 3,
+      "rows": [
+        {
+          "first": [],
+          "foreign": 0,
+          "i": 4,
+          "locus": "f43r.13",
+          "nleaves": 0,
+          "probe": "qokehy",
+          "tail": "kehy",
+          "w": "qeokehy"
+        },
+        {
+          "first": [
+            [
+              "f7v",
+              7,
+              "6",
+              7
+            ],
+            [
+              "f87v",
+              87,
+              "15",
+              2
+            ],
+            [
+              "f115r",
+              115,
+              "37",
+              7
+            ]
+          ],
+          "foreign": 4,
+          "i": 7,
+          "locus": "f100r.12",
+          "nleaves": 3,
+          "probe": "qos",
+          "tail": "s",
+          "w": "qeos"
+        },
+        {
+          "first": [
+            [
+              "f31r",
+              31,
+              "8",
+              5
+            ],
+            [
+              "f41r",
+              41,
+              "7",
+              4
+            ],
+            [
+              "f41v",
+              41,
+              "4",
+              1
+            ]
+          ],
+          "foreign": 28,
+          "i": 5,
+          "locus": "f107v.31",
+          "nleaves": 13,
+          "probe": "qokeody",
+          "tail": "keody",
+          "w": "qeokeody"
+        },
+        {
+          "first": [
+            [
+              "f18v",
+              18,
+              "5",
+              4
+            ],
+            [
+              "f38v",
+              38,
+              "7",
+              2
+            ],
+            [
+              "f55v",
+              55,
+              "8",
+              5
+            ]
+          ],
+          "foreign": 147,
+          "i": 3,
+          "locus": "f112r.11",
+          "nleaves": 24,
+          "probe": "qol",
+          "tail": "l",
+          "w": "qeol"
+        },
+        {
+          "first": [],
+          "foreign": 0,
+          "i": 2,
+          "locus": "f114r.43",
+          "nleaves": 0,
+          "probe": "qoodaiin",
+          "tail": "odaiin",
+          "w": "qeoodaiin"
+        }
+      ],
+      "tokens": 5,
+      "types": 5
+    },
+    "literal_all": [
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f43r.13",
+        "word": 4,
+        "word_text": "qeokehy"
+      },
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f100r.12",
+        "word": 7,
+        "word_text": "qeos"
+      },
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f107v.31",
+        "word": 5,
+        "word_text": "qeokeody"
+      },
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f112r.11",
+        "word": 3,
+        "word_text": "qeol"
+      },
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f114r.43",
+        "word": 2,
+        "word_text": "qeoodaiin"
+      }
+    ],
+    "moves": {
+      "eo->o": {
+        "leaves": 3,
+        "matched_tokens": 3,
+        "matched_types": 3,
+        "rows": [],
+        "tokens": 3,
+        "types": 3
+      },
+      "qeo->eo": {
+        "leaves": 4,
+        "matched_tokens": 1,
+        "matched_types": 1,
+        "rows": [
+          {
+            "first": [],
+            "foreign": 0,
+            "i": 7,
+            "locus": "f100r.12",
+            "nleaves": 0,
+            "probe": "eos",
+            "tail": "s",
+            "w": "qeos"
+          },
+          {
+            "first": [],
+            "foreign": 0,
+            "i": 5,
+            "locus": "f107v.31",
+            "nleaves": 0,
+            "probe": "eokeody",
+            "tail": "keody",
+            "w": "qeokeody"
+          },
+          {
+            "first": [
+              [
+                "f96v",
+                96,
+                "9",
+                1
+              ]
+            ],
+            "foreign": 1,
+            "i": 3,
+            "locus": "f112r.11",
+            "nleaves": 1,
+            "probe": "eol",
+            "tail": "l",
+            "w": "qeol"
+          },
+          {
+            "first": [],
+            "foreign": 0,
+            "i": 2,
+            "locus": "f114r.43",
+            "nleaves": 0,
+            "probe": "eoodaiin",
+            "tail": "odaiin",
+            "w": "qeoodaiin"
+          }
+        ],
+        "tokens": 4,
+        "types": 4
+      },
+      "qeo->o": {
+        "leaves": 4,
+        "matched_tokens": 3,
+        "matched_types": 3,
+        "rows": [
+          {
+            "first": [
+              [
+                "f6r",
+                6,
+                "3",
+                4
+              ],
+              [
+                "f6v",
+                6,
+                "15",
+                3
+              ],
+              [
+                "f10r",
+                10,
+                "2",
+                5
+              ]
+            ],
+            "foreign": 20,
+            "i": 7,
+            "locus": "f100r.12",
+            "nleaves": 16,
+            "probe": "os",
+            "tail": "s",
+            "w": "qeos"
+          },
+          {
+            "first": [
+              [
+                "f4v",
+                4,
+                "10",
+                3
+              ],
+              [
+                "f31v",
+                31,
+                "4",
+                4
+              ],
+              [
+                "f41v",
+                41,
+                "7",
+                8
+              ]
+            ],
+            "foreign": 25,
+            "i": 5,
+            "locus": "f107v.31",
+            "nleaves": 19,
+            "probe": "okeody",
+            "tail": "keody",
+            "w": "qeokeody"
+          },
+          {
+            "first": [
+              [
+                "f1r",
+                1,
+                "11",
+                4
+              ],
+              [
+                "f1v",
+                1,
+                "1",
+                3
+              ],
+              [
+                "f1v",
+                1,
+                "7",
+                2
+              ]
+            ],
+            "foreign": 495,
+            "i": 3,
+            "locus": "f112r.11",
+            "nleaves": 72,
+            "probe": "ol",
+            "tail": "l",
+            "w": "qeol"
+          },
+          {
+            "first": [],
+            "foreign": 0,
+            "i": 2,
+            "locus": "f114r.43",
+            "nleaves": 0,
+            "probe": "oodaiin",
+            "tail": "odaiin",
+            "w": "qeoodaiin"
+          }
+        ],
+        "tokens": 4,
+        "types": 4
+      },
+      "qeo->qo": {
+        "leaves": 4,
+        "matched_tokens": 3,
+        "matched_types": 3,
+        "rows": [
+          {
+            "first": [
+              [
+                "f7v",
+                7,
+                "6",
+                7
+              ],
+              [
+                "f87v",
+                87,
+                "15",
+                2
+              ],
+              [
+                "f115r",
+                115,
+                "37",
+                7
+              ]
+            ],
+            "foreign": 4,
+            "i": 7,
+            "locus": "f100r.12",
+            "nleaves": 3,
+            "probe": "qos",
+            "tail": "s",
+            "w": "qeos"
+          },
+          {
+            "first": [
+              [
+                "f31r",
+                31,
+                "8",
+                5
+              ],
+              [
+                "f41r",
+                41,
+                "7",
+                4
+              ],
+              [
+                "f41v",
+                41,
+                "4",
+                1
+              ]
+            ],
+            "foreign": 28,
+            "i": 5,
+            "locus": "f107v.31",
+            "nleaves": 13,
+            "probe": "qokeody",
+            "tail": "keody",
+            "w": "qeokeody"
+          },
+          {
+            "first": [
+              [
+                "f18v",
+                18,
+                "5",
+                4
+              ],
+              [
+                "f38v",
+                38,
+                "7",
+                2
+              ],
+              [
+                "f55v",
+                55,
+                "8",
+                5
+              ]
+            ],
+            "foreign": 147,
+            "i": 3,
+            "locus": "f112r.11",
+            "nleaves": 24,
+            "probe": "qol",
+            "tail": "l",
+            "w": "qeol"
+          },
+          {
+            "first": [],
+            "foreign": 0,
+            "i": 2,
+            "locus": "f114r.43",
+            "nleaves": 0,
+            "probe": "qoodaiin",
+            "tail": "odaiin",
+            "w": "qeoodaiin"
+          }
+        ],
+        "tokens": 4,
+        "types": 4
+      },
+      "qoe->qo": {
+        "leaves": 39,
+        "matched_tokens": 76,
+        "matched_types": 33,
+        "rows": [],
+        "tokens": 113,
+        "types": 53
+      }
+    },
+    "selected": {
+      "f100r.12": {
+        "n": 10,
+        "strings": {
+          "3": "qocpheeckhy",
+          "7": "qeos"
+        }
+      },
+      "f107v.31": {
+        "n": 7,
+        "strings": {
+          "5": "qeokeody",
+          "6": "qokeedy"
+        }
+      },
+      "f112r.11": {
+        "n": 8,
+        "strings": {
+          "2": "qoteey",
+          "3": "qeol",
+          "4": "qokeey",
+          "6": "qokeey",
+          "7": "qokedy"
+        }
+      },
+      "f114r.43": {
+        "n": 11,
+        "strings": {
+          "2": "qeoodaiin",
+          "8": "qotchdy",
+          "9": "qotar"
+        }
+      },
+      "f43r.13": {
+        "n": 11,
+        "strings": {
+          "2": "qosheckhhy",
+          "4": "qeokehy",
+          "5": "qotedy"
+        }
+      }
+    }
+  },
+  "RF": {
+    "heads": {
+      "43r": {
+        "fullword": {
+          "q": 0,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 0,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 12,
+          "qe": 1,
+          "qeeo": 0,
+          "qeo": 1,
+          "qo": 11,
+          "qoe": 0
+        },
+        "n": 103,
+        "types": 83
+      },
+      "43v": {
+        "fullword": {
+          "q": 0,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 0,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 8,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 8,
+          "qoe": 0
+        },
+        "n": 110,
+        "types": 97
+      },
+      "with": {
+        "fullword": {
+          "q": 0,
+          "qe": 1,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 38,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 4568,
+          "qe": 52,
+          "qeeo": 0,
+          "qeo": 2,
+          "qo": 4468,
+          "qoe": 90
+        },
+        "n": 28821,
+        "types": 6331
+      },
+      "without43": {
+        "fullword": {
+          "q": 0,
+          "qe": 1,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 38,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 4548,
+          "qe": 51,
+          "qeeo": 0,
+          "qeo": 1,
+          "qo": 4449,
+          "qoe": 90
+        },
+        "n": 28608,
+        "types": 6300
+      }
+    },
+    "illustrative_all": {
+      "leaves": 2,
+      "matched_tokens": 2,
+      "matched_types": 2,
+      "rows": [
+        {
+          "first": [
+            [
+              "f7r",
+              7,
+              "8",
+              4
+            ],
+            [
+              "f7v",
+              7,
+              "3",
+              1
+            ],
+            [
+              "f9r",
+              9,
+              "8",
+              2
+            ]
+          ],
+          "foreign": 62,
+          "i": 4,
+          "locus": "f43r.13",
+          "nleaves": 39,
+          "probe": "qokchy",
+          "tail": "kchy",
+          "w": "qeokchy"
+        },
+        {
+          "first": [
+            [
+              "f18v",
+              18,
+              "5",
+              3
+            ],
+            [
+              "f38v",
+              38,
+              "7",
+              2
+            ],
+            [
+              "f55v",
+              55,
+              "8",
+              5
+            ]
+          ],
+          "foreign": 133,
+          "i": 3,
+          "locus": "f112r.11",
+          "nleaves": 24,
+          "probe": "qol",
+          "tail": "l",
+          "w": "qeol"
+        }
+      ],
+      "tokens": 2,
+      "types": 2
+    },
+    "literal_all": [
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f43r.13",
+        "word": 4,
+        "word_text": "qeokchy"
+      },
+      {
+        "field": "P0",
+        "head": false,
+        "locus": "f100r.12",
+        "word": 6,
+        "word_text": "chqeos"
+      },
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f112r.11",
+        "word": 3,
+        "word_text": "qeol"
+      }
+    ],
+    "moves": {
+      "eo->o": {
+        "leaves": 4,
+        "matched_tokens": 4,
+        "matched_types": 4,
+        "rows": [],
+        "tokens": 4,
+        "types": 4
+      },
+      "qeo->eo": {
+        "leaves": 1,
+        "matched_tokens": 0,
+        "matched_types": 0,
+        "rows": [
+          {
+            "first": [],
+            "foreign": 0,
+            "i": 3,
+            "locus": "f112r.11",
+            "nleaves": 0,
+            "probe": "eol",
+            "tail": "l",
+            "w": "qeol"
+          }
+        ],
+        "tokens": 1,
+        "types": 1
+      },
+      "qeo->o": {
+        "leaves": 1,
+        "matched_tokens": 1,
+        "matched_types": 1,
+        "rows": [
+          {
+            "first": [
+              [
+                "f1v",
+                1,
+                "1",
+                3
+              ],
+              [
+                "f1v",
+                1,
+                "7",
+                2
+              ],
+              [
+                "f3r",
+                3,
+                "9",
+                5
+              ]
+            ],
+            "foreign": 455,
+            "i": 3,
+            "locus": "f112r.11",
+            "nleaves": 68,
+            "probe": "ol",
+            "tail": "l",
+            "w": "qeol"
+          }
+        ],
+        "tokens": 1,
+        "types": 1
+      },
+      "qeo->qo": {
+        "leaves": 1,
+        "matched_tokens": 1,
+        "matched_types": 1,
+        "rows": [
+          {
+            "first": [
+              [
+                "f18v",
+                18,
+                "5",
+                3
+              ],
+              [
+                "f38v",
+                38,
+                "7",
+                2
+              ],
+              [
+                "f55v",
+                55,
+                "8",
+                5
+              ]
+            ],
+            "foreign": 133,
+            "i": 3,
+            "locus": "f112r.11",
+            "nleaves": 24,
+            "probe": "qol",
+            "tail": "l",
+            "w": "qeol"
+          }
+        ],
+        "tokens": 1,
+        "types": 1
+      },
+      "qoe->qo": {
+        "leaves": 32,
+        "matched_tokens": 65,
+        "matched_types": 34,
+        "rows": [],
+        "tokens": 90,
+        "types": 47
+      }
+    },
+    "selected": {
+      "f100r.12": {
+        "n": 9,
+        "strings": {
+          "3": "qocpheeckhy",
+          "5": "c@132;hda@168;oto",
+          "6": "chqeos",
+          "8": "chcthh'o"
+        }
+      },
+      "f107v.31": {
+        "n": 8,
+        "strings": {
+          "4": "che@152;y",
+          "5": "qe",
+          "6": "okeo@152;y",
+          "7": "qokeedy"
+        }
+      },
+      "f112r.11": {
+        "n": 8,
+        "strings": {
+          "2": "qoteey",
+          "3": "qeol",
+          "4": "qokeey",
+          "6": "qokeey",
+          "7": "qoke@152;y"
+        }
+      },
+      "f114r.43": {
+        "n": 11,
+        "strings": {
+          "1": "ychee@152;y",
+          "2": "qoodaiin",
+          "7": "te@152;y",
+          "8": "qotchdy",
+          "9": "qotar"
+        }
+      },
+      "f43r.13": {
+        "n": 10,
+        "strings": {
+          "2": "qoch'eckhey",
+          "4": "qeokchy",
+          "5": "qote@152;y",
+          "7": "sho@152;@221;@152;y",
+          "10": "yke@152;y@152;y"
+        }
+      }
+    }
+  },
+  "VT": {
+    "heads": {
+      "43r": {
+        "fullword": {
+          "q": 0,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 0,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 17,
+          "qe": 1,
+          "qeeo": 0,
+          "qeo": 1,
+          "qo": 16,
+          "qoe": 0
+        },
+        "n": 152,
+        "types": 115
+      },
+      "43v": {
+        "fullword": {
+          "q": 0,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 0,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 10,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 10,
+          "qoe": 0
+        },
+        "n": 154,
+        "types": 126
+      },
+      "with": {
+        "fullword": {
+          "q": 0,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 29,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 5185,
+          "qe": 61,
+          "qeeo": 1,
+          "qeo": 5,
+          "qo": 5064,
+          "qoe": 113
+        },
+        "n": 33448,
+        "types": 6910
+      },
+      "without43": {
+        "fullword": {
+          "q": 0,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 29,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 5158,
+          "qe": 60,
+          "qeeo": 1,
+          "qeo": 4,
+          "qo": 5038,
+          "qoe": 113
+        },
+        "n": 33142,
+        "types": 6862
+      }
+    },
+    "illustrative_all": {
+      "leaves": 5,
+      "matched_tokens": 3,
+      "matched_types": 3,
+      "rows": [
+        {
+          "first": [],
+          "foreign": 0,
+          "i": 4,
+          "locus": "f43r.13",
+          "nleaves": 0,
+          "probe": "qokehy",
+          "tail": "kehy",
+          "w": "qeokehy"
+        },
+        {
+          "first": [
+            [
+              "f7v",
+              7,
+              "6",
+              7
+            ],
+            [
+              "f87v",
+              87,
+              "15",
+              2
+            ],
+            [
+              "f115r",
+              115,
+              "37",
+              7
+            ]
+          ],
+          "foreign": 4,
+          "i": 7,
+          "locus": "f100r.12",
+          "nleaves": 3,
+          "probe": "qos",
+          "tail": "s",
+          "w": "qeos"
+        },
+        {
+          "first": [
+            [
+              "f31r",
+              31,
+              "8",
+              5
+            ],
+            [
+              "f41r",
+              41,
+              "7",
+              4
+            ],
+            [
+              "f41v",
+              41,
+              "4",
+              1
+            ]
+          ],
+          "foreign": 28,
+          "i": 5,
+          "locus": "f107v.31",
+          "nleaves": 13,
+          "probe": "qokeody",
+          "tail": "keody",
+          "w": "qeokeody"
+        },
+        {
+          "first": [
+            [
+              "f18v",
+              18,
+              "5",
+              4
+            ],
+            [
+              "f38v",
+              38,
+              "7",
+              2
+            ],
+            [
+              "f55v",
+              55,
+              "8",
+              5
+            ]
+          ],
+          "foreign": 147,
+          "i": 3,
+          "locus": "f112r.11",
+          "nleaves": 24,
+          "probe": "qol",
+          "tail": "l",
+          "w": "qeol"
+        },
+        {
+          "first": [],
+          "foreign": 0,
+          "i": 2,
+          "locus": "f114r.43",
+          "nleaves": 0,
+          "probe": "qoodaiin",
+          "tail": "odaiin",
+          "w": "qeoodaiin"
+        }
+      ],
+      "tokens": 5,
+      "types": 5
+    },
+    "literal_all": [
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f43r.13",
+        "word": 4,
+        "word_text": "qeokehy"
+      },
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f100r.12",
+        "word": 7,
+        "word_text": "qeos"
+      },
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f107v.31",
+        "word": 5,
+        "word_text": "qeokeody"
+      },
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f112r.11",
+        "word": 3,
+        "word_text": "qeol"
+      },
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f114r.43",
+        "word": 2,
+        "word_text": "qeoodaiin"
+      }
+    ],
+    "moves": {
+      "eo->o": {
+        "leaves": 4,
+        "matched_tokens": 4,
+        "matched_types": 4,
+        "rows": [],
+        "tokens": 4,
+        "types": 4
+      },
+      "qeo->eo": {
+        "leaves": 4,
+        "matched_tokens": 1,
+        "matched_types": 1,
+        "rows": [
+          {
+            "first": [],
+            "foreign": 0,
+            "i": 7,
+            "locus": "f100r.12",
+            "nleaves": 0,
+            "probe": "eos",
+            "tail": "s",
+            "w": "qeos"
+          },
+          {
+            "first": [],
+            "foreign": 0,
+            "i": 5,
+            "locus": "f107v.31",
+            "nleaves": 0,
+            "probe": "eokeody",
+            "tail": "keody",
+            "w": "qeokeody"
+          },
+          {
+            "first": [
+              [
+                "f96v",
+                96,
+                "9",
+                1
+              ]
+            ],
+            "foreign": 1,
+            "i": 3,
+            "locus": "f112r.11",
+            "nleaves": 1,
+            "probe": "eol",
+            "tail": "l",
+            "w": "qeol"
+          },
+          {
+            "first": [],
+            "foreign": 0,
+            "i": 2,
+            "locus": "f114r.43",
+            "nleaves": 0,
+            "probe": "eoodaiin",
+            "tail": "odaiin",
+            "w": "qeoodaiin"
+          }
+        ],
+        "tokens": 4,
+        "types": 4
+      },
+      "qeo->o": {
+        "leaves": 4,
+        "matched_tokens": 3,
+        "matched_types": 3,
+        "rows": [
+          {
+            "first": [
+              [
+                "f6r",
+                6,
+                "3",
+                4
+              ],
+              [
+                "f6v",
+                6,
+                "15",
+                3
+              ],
+              [
+                "f10r",
+                10,
+                "2",
+                5
+              ]
+            ],
+            "foreign": 20,
+            "i": 7,
+            "locus": "f100r.12",
+            "nleaves": 16,
+            "probe": "os",
+            "tail": "s",
+            "w": "qeos"
+          },
+          {
+            "first": [
+              [
+                "f4v",
+                4,
+                "10",
+                3
+              ],
+              [
+                "f31v",
+                31,
+                "4",
+                4
+              ],
+              [
+                "f41v",
+                41,
+                "7",
+                8
+              ]
+            ],
+            "foreign": 25,
+            "i": 5,
+            "locus": "f107v.31",
+            "nleaves": 19,
+            "probe": "okeody",
+            "tail": "keody",
+            "w": "qeokeody"
+          },
+          {
+            "first": [
+              [
+                "f1r",
+                1,
+                "11",
+                3
+              ],
+              [
+                "f1v",
+                1,
+                "1",
+                3
+              ],
+              [
+                "f1v",
+                1,
+                "7",
+                2
+              ]
+            ],
+            "foreign": 496,
+            "i": 3,
+            "locus": "f112r.11",
+            "nleaves": 72,
+            "probe": "ol",
+            "tail": "l",
+            "w": "qeol"
+          },
+          {
+            "first": [],
+            "foreign": 0,
+            "i": 2,
+            "locus": "f114r.43",
+            "nleaves": 0,
+            "probe": "oodaiin",
+            "tail": "odaiin",
+            "w": "qeoodaiin"
+          }
+        ],
+        "tokens": 4,
+        "types": 4
+      },
+      "qeo->qo": {
+        "leaves": 4,
+        "matched_tokens": 3,
+        "matched_types": 3,
+        "rows": [
+          {
+            "first": [
+              [
+                "f7v",
+                7,
+                "6",
+                7
+              ],
+              [
+                "f87v",
+                87,
+                "15",
+                2
+              ],
+              [
+                "f115r",
+                115,
+                "37",
+                7
+              ]
+            ],
+            "foreign": 4,
+            "i": 7,
+            "locus": "f100r.12",
+            "nleaves": 3,
+            "probe": "qos",
+            "tail": "s",
+            "w": "qeos"
+          },
+          {
+            "first": [
+              [
+                "f31r",
+                31,
+                "8",
+                5
+              ],
+              [
+                "f41r",
+                41,
+                "7",
+                4
+              ],
+              [
+                "f41v",
+                41,
+                "4",
+                1
+              ]
+            ],
+            "foreign": 28,
+            "i": 5,
+            "locus": "f107v.31",
+            "nleaves": 13,
+            "probe": "qokeody",
+            "tail": "keody",
+            "w": "qeokeody"
+          },
+          {
+            "first": [
+              [
+                "f18v",
+                18,
+                "5",
+                4
+              ],
+              [
+                "f38v",
+                38,
+                "7",
+                2
+              ],
+              [
+                "f55v",
+                55,
+                "8",
+                5
+              ]
+            ],
+            "foreign": 147,
+            "i": 3,
+            "locus": "f112r.11",
+            "nleaves": 24,
+            "probe": "qol",
+            "tail": "l",
+            "w": "qeol"
+          },
+          {
+            "first": [],
+            "foreign": 0,
+            "i": 2,
+            "locus": "f114r.43",
+            "nleaves": 0,
+            "probe": "qoodaiin",
+            "tail": "odaiin",
+            "w": "qeoodaiin"
+          }
+        ],
+        "tokens": 4,
+        "types": 4
+      },
+      "qoe->qo": {
+        "leaves": 39,
+        "matched_tokens": 76,
+        "matched_types": 33,
+        "rows": [],
+        "tokens": 113,
+        "types": 53
+      }
+    },
+    "selected": {
+      "f100r.12": {
+        "n": 10,
+        "strings": {
+          "3": "qocpheeckhy",
+          "7": "qeos"
+        }
+      },
+      "f107v.31": {
+        "n": 7,
+        "strings": {
+          "5": "qeokeody",
+          "6": "qokeedy"
+        }
+      },
+      "f112r.11": {
+        "n": 8,
+        "strings": {
+          "2": "qoteey",
+          "3": "qeol",
+          "4": "qokeey",
+          "6": "qokeey",
+          "7": "qokedy"
+        }
+      },
+      "f114r.43": {
+        "n": 11,
+        "strings": {
+          "2": "qeoodaiin",
+          "8": "qotchdy",
+          "9": "qotar"
+        }
+      },
+      "f43r.13": {
+        "n": 11,
+        "strings": {
+          "2": "qosheckhhy",
+          "4": "qeokehy",
+          "5": "qotedy"
+        }
+      }
+    }
+  },
+  "ZL": {
+    "heads": {
+      "43r": {
+        "fullword": {
+          "q": 0,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 0,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 16,
+          "qe": 1,
+          "qeeo": 0,
+          "qeo": 1,
+          "qo": 15,
+          "qoe": 0
+        },
+        "n": 131,
+        "types": 101
+      },
+      "43v": {
+        "fullword": {
+          "q": 0,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 0,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 9,
+          "qe": 0,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 9,
+          "qoe": 0
+        },
+        "n": 134,
+        "types": 114
+      },
+      "with": {
+        "fullword": {
+          "q": 0,
+          "qe": 1,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 23,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 4848,
+          "qe": 50,
+          "qeeo": 1,
+          "qeo": 2,
+          "qo": 4744,
+          "qoe": 109
+        },
+        "n": 28702,
+        "types": 6183
+      },
+      "without43": {
+        "fullword": {
+          "q": 0,
+          "qe": 1,
+          "qeeo": 0,
+          "qeo": 0,
+          "qo": 23,
+          "qoe": 0
+        },
+        "initial": {
+          "q": 4823,
+          "qe": 49,
+          "qeeo": 1,
+          "qeo": 1,
+          "qo": 4720,
+          "qoe": 109
+        },
+        "n": 28437,
+        "types": 6138
+      }
+    },
+    "illustrative_all": {
+      "leaves": 2,
+      "matched_tokens": 2,
+      "matched_types": 2,
+      "rows": [
+        {
+          "first": [
+            [
+              "f3r",
+              3,
+              "13",
+              1
+            ],
+            [
+              "f3r",
+              3,
+              "14",
+              4
+            ],
+            [
+              "f17v",
+              17,
+              "8",
+              1
+            ]
+          ],
+          "foreign": 292,
+          "i": 4,
+          "locus": "f43r.13",
+          "nleaves": 47,
+          "probe": "qokeey",
+          "tail": "keey",
+          "w": "qeokeey"
+        },
+        {
+          "first": [
+            [
+              "f18v",
+              18,
+              "5",
+              3
+            ],
+            [
+              "f38v",
+              38,
+              "7",
+              2
+            ],
+            [
+              "f55v",
+              55,
+              "8",
+              5
+            ]
+          ],
+          "foreign": 106,
+          "i": 3,
+          "locus": "f112r.11",
+          "nleaves": 24,
+          "probe": "qol",
+          "tail": "l",
+          "w": "qeol"
+        }
+      ],
+      "tokens": 2,
+      "types": 2
+    },
+    "literal_all": [
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f43r.13",
+        "word": 4,
+        "word_text": "qeokeey"
+      },
+      {
+        "field": "P0",
+        "head": true,
+        "locus": "f112r.11",
+        "word": 3,
+        "word_text": "qeol"
+      }
+    ],
+    "moves": {
+      "eo->o": {
+        "leaves": 2,
+        "matched_tokens": 2,
+        "matched_types": 2,
+        "rows": [],
+        "tokens": 2,
+        "types": 2
+      },
+      "qeo->eo": {
+        "leaves": 1,
+        "matched_tokens": 0,
+        "matched_types": 0,
+        "rows": [
+          {
+            "first": [],
+            "foreign": 0,
+            "i": 3,
+            "locus": "f112r.11",
+            "nleaves": 0,
+            "probe": "eol",
+            "tail": "l",
+            "w": "qeol"
+          }
+        ],
+        "tokens": 1,
+        "types": 1
+      },
+      "qeo->o": {
+        "leaves": 1,
+        "matched_tokens": 1,
+        "matched_types": 1,
+        "rows": [
+          {
+            "first": [
+              [
+                "f1v",
+                1,
+                "1",
+                3
+              ],
+              [
+                "f3r",
+                3,
+                "9",
+                5
+              ],
+              [
+                "f4v",
+                4,
+                "2",
+                1
+              ]
+            ],
+            "foreign": 336,
+            "i": 3,
+            "locus": "f112r.11",
+            "nleaves": 62,
+            "probe": "ol",
+            "tail": "l",
+            "w": "qeol"
+          }
+        ],
+        "tokens": 1,
+        "types": 1
+      },
+      "qeo->qo": {
+        "leaves": 1,
+        "matched_tokens": 1,
+        "matched_types": 1,
+        "rows": [
+          {
+            "first": [
+              [
+                "f18v",
+                18,
+                "5",
+                3
+              ],
+              [
+                "f38v",
+                38,
+                "7",
+                2
+              ],
+              [
+                "f55v",
+                55,
+                "8",
+                5
+              ]
+            ],
+            "foreign": 106,
+            "i": 3,
+            "locus": "f112r.11",
+            "nleaves": 24,
+            "probe": "qol",
+            "tail": "l",
+            "w": "qeol"
+          }
+        ],
+        "tokens": 1,
+        "types": 1
+      },
+      "qoe->qo": {
+        "leaves": 39,
+        "matched_tokens": 77,
+        "matched_types": 32,
+        "rows": [],
+        "tokens": 109,
+        "types": 46
+      }
+    },
+    "selected": {
+      "f100r.12": {
+        "n": 9,
+        "strings": {
+          "3": "qocpheeckhy",
+          "5": "c@132;hda,@168;oto",
+          "6": "cho[?:ch]os",
+          "8": "chcthh'o"
+        }
+      },
+      "f107v.31": {
+        "n": 8,
+        "strings": {
+          "5": "qe",
+          "7": "qokeedy"
+        }
+      },
+      "f112r.11": {
+        "n": 8,
+        "strings": {
+          "2": "qoteey",
+          "3": "qeol",
+          "4": "qokeey",
+          "6": "qokeey",
+          "7": "qokedy"
+        }
+      },
+      "f114r.43": {
+        "n": 10,
+        "strings": {
+          "2": "qoodaiin",
+          "6": "oral,tedy",
+          "7": "qotchdy",
+          "8": "qotar"
+        }
+      },
+      "f43r.13": {
+        "n": 10,
+        "strings": {
+          "2": "qosheckhey",
+          "4": "qeokeey",
+          "5": "qotedy",
+          "10": "y,kedydy"
+        }
+      }
+    }
+  }
+}
