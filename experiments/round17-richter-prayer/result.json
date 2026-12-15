@@ -1,0 +1,2198 @@
+{
+  "checker": [
+    {
+      "corrupt": [
+        "homolẽ",
+        "ordẽ",
+        "homol"
+      ],
+      "corrupt_individual": [
+        false,
+        false,
+        false
+      ],
+      "corrupt_joint": false,
+      "id": "K26-lit",
+      "known_o_characters": [
+        0,
+        0,
+        0
+      ],
+      "length_preserving_real_key_retained": true,
+      "planted": [
+        "hamalẽ",
+        "ardẽ",
+        "hamal"
+      ],
+      "slot_lengths": [
+        6,
+        4,
+        5
+      ],
+      "training_key_known_characters": [
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "corrupt": [
+        "homolon",
+        "ordon",
+        "homol"
+      ],
+      "corrupt_individual": [
+        false,
+        false,
+        false
+      ],
+      "corrupt_joint": false,
+      "id": "K26-exp",
+      "known_o_characters": [
+        0,
+        0,
+        0
+      ],
+      "length_preserving_real_key_retained": true,
+      "planted": [
+        "hamalan",
+        "ardan",
+        "hamal"
+      ],
+      "slot_lengths": [
+        7,
+        5,
+        5
+      ],
+      "training_key_known_characters": [
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "corrupt": [
+        "homolon",
+        "ordon",
+        "homoll"
+      ],
+      "corrupt_individual": [
+        false,
+        false,
+        false
+      ],
+      "corrupt_joint": false,
+      "id": "K38",
+      "known_o_characters": [
+        0,
+        0,
+        0
+      ],
+      "length_preserving_real_key_retained": true,
+      "planted": [
+        "hamalan",
+        "ardan",
+        "hamall"
+      ],
+      "slot_lengths": [
+        7,
+        5,
+        6
+      ],
+      "training_key_known_characters": [
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "corrupt": [
+        "homolo",
+        "ortriko",
+        "homolriko"
+      ],
+      "corrupt_individual": [
+        false,
+        false,
+        false
+      ],
+      "corrupt_joint": false,
+      "id": "B-L",
+      "known_o_characters": [
+        0,
+        0,
+        0
+      ],
+      "length_preserving_real_key_retained": true,
+      "planted": [
+        "hamala",
+        "artrika",
+        "hamalrika"
+      ],
+      "slot_lengths": [
+        6,
+        7,
+        9
+      ],
+      "training_key_known_characters": [
+        3,
+        4,
+        4
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "inputs": [
+        "cphoy",
+        "kos",
+        "cfhol"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [
+            {
+              "@": "v",
+              "a": "d",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "el",
+              "o": "",
+              "p": "e",
+              "r": "er",
+              "s": "rdẽ",
+              "y": "elẽ"
+            },
+            {
+              "@": "v",
+              "a": "de",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "el",
+              "o": "",
+              "p": "e",
+              "r": "r",
+              "s": "rdẽ",
+              "y": "elẽ"
+            }
+          ],
+          "maps": 42331,
+          "maps_by_erased_sign_types": {
+            "1": 48,
+            "2": 752,
+            "3": 4107,
+            "4": 10036,
+            "5": 13100,
+            "6": 9620,
+            "7": 3856,
+            "8": 756,
+            "9": 56
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 56,
+            "e": 3
+          },
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 59
+        },
+        "odar:ader": {
+          "examples_not_readings": [
+            {
+              "a": "d",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "el",
+              "o": "",
+              "p": "e",
+              "r": "er",
+              "s": "rdẽ",
+              "y": "elẽ"
+            },
+            {
+              "a": "de",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "el",
+              "o": "",
+              "p": "e",
+              "r": "r",
+              "s": "rdẽ",
+              "y": "elẽ"
+            }
+          ],
+          "maps": 11325,
+          "maps_by_erased_sign_types": {
+            "1": 36,
+            "2": 456,
+            "3": 1854,
+            "4": 3420,
+            "5": 3339,
+            "6": 1737,
+            "7": 441,
+            "8": 42
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 15
+          },
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 15
+        },
+        "odar:vader": {
+          "examples_not_readings": [
+            {
+              "a": "a",
+              "c": "h",
+              "d": "v",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "el",
+              "o": "",
+              "p": "e",
+              "r": "der",
+              "s": "rdẽ",
+              "y": "elẽ"
+            },
+            {
+              "a": "ad",
+              "c": "h",
+              "d": "v",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "el",
+              "o": "",
+              "p": "e",
+              "r": "er",
+              "s": "rdẽ",
+              "y": "elẽ"
+            }
+          ],
+          "maps": 15855,
+          "maps_by_erased_sign_types": {
+            "1": 72,
+            "2": 840,
+            "3": 2976,
+            "4": 4944,
+            "5": 4404,
+            "6": 2094,
+            "7": 483,
+            "8": 42
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 21
+          },
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 21
+        }
+      },
+      "version": "T7-plain",
+      "witness": "K26-lit"
+    },
+    {
+      "inputs": [
+        "Poy",
+        "kos",
+        "Fol"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [
+            {
+              "@": "v",
+              "F": "h",
+              "P": "h",
+              "a": "d",
+              "d": "a",
+              "k": "e",
+              "l": "emel",
+              "o": "",
+              "r": "er",
+              "s": "rdẽ",
+              "y": "emelẽ"
+            },
+            {
+              "@": "v",
+              "F": "h",
+              "P": "h",
+              "a": "de",
+              "d": "a",
+              "k": "e",
+              "l": "emel",
+              "o": "",
+              "r": "r",
+              "s": "rdẽ",
+              "y": "emelẽ"
+            }
+          ],
+          "maps": 11772,
+          "maps_by_erased_sign_types": {
+            "1": 240,
+            "2": 1816,
+            "3": 3900,
+            "4": 3680,
+            "5": 1720,
+            "6": 384,
+            "7": 32
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 56,
+            "e": 3
+          },
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 59
+        },
+        "odar:ader": {
+          "examples_not_readings": [
+            {
+              "F": "h",
+              "P": "h",
+              "a": "d",
+              "d": "a",
+              "k": "e",
+              "l": "emel",
+              "o": "",
+              "r": "er",
+              "s": "rdẽ",
+              "y": "emelẽ"
+            },
+            {
+              "F": "h",
+              "P": "h",
+              "a": "de",
+              "d": "a",
+              "k": "e",
+              "l": "emel",
+              "o": "",
+              "r": "r",
+              "s": "rdẽ",
+              "y": "emelẽ"
+            }
+          ],
+          "maps": 3150,
+          "maps_by_erased_sign_types": {
+            "1": 180,
+            "2": 822,
+            "3": 1170,
+            "4": 738,
+            "5": 216,
+            "6": 24
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 15
+          },
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 15
+        },
+        "odar:vader": {
+          "examples_not_readings": [
+            {
+              "F": "h",
+              "P": "h",
+              "a": "a",
+              "d": "v",
+              "k": "e",
+              "l": "emel",
+              "o": "",
+              "r": "der",
+              "s": "rdẽ",
+              "y": "emelẽ"
+            },
+            {
+              "F": "h",
+              "P": "h",
+              "a": "ad",
+              "d": "v",
+              "k": "e",
+              "l": "emel",
+              "o": "",
+              "r": "er",
+              "s": "rdẽ",
+              "y": "emelẽ"
+            }
+          ],
+          "maps": 4410,
+          "maps_by_erased_sign_types": {
+            "1": 360,
+            "2": 1284,
+            "3": 1596,
+            "4": 906,
+            "5": 240,
+            "6": 24
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 21
+          },
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 21
+        }
+      },
+      "version": "T7-bench",
+      "witness": "K26-lit"
+    },
+    {
+      "inputs": [
+        "shol",
+        "chor",
+        "shos"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [],
+          "maps": 0,
+          "maps_by_erased_sign_types": {},
+          "minimum_erased": null,
+          "o_seed_values_surviving": {},
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 0
+        },
+        "odar:ader": {
+          "examples_not_readings": [],
+          "maps": 0,
+          "maps_by_erased_sign_types": {},
+          "minimum_erased": null,
+          "o_seed_values_surviving": {},
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 0
+        },
+        "odar:vader": {
+          "examples_not_readings": [],
+          "maps": 0,
+          "maps_by_erased_sign_types": {},
+          "minimum_erased": null,
+          "o_seed_values_surviving": {},
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 0
+        }
+      },
+      "version": "T5-plain",
+      "witness": "K26-lit"
+    },
+    {
+      "inputs": [
+        "Sol",
+        "Cor",
+        "Sos"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [
+            {
+              "@": "v",
+              "C": "erdẽ",
+              "S": "h",
+              "a": "der",
+              "d": "a",
+              "l": "emelẽ",
+              "o": "",
+              "r": "",
+              "s": "emel"
+            },
+            {
+              "@": "v",
+              "C": "erdẽ",
+              "S": "h",
+              "a": "er",
+              "d": "ad",
+              "l": "emelẽ",
+              "o": "",
+              "r": "",
+              "s": "emel"
+            }
+          ],
+          "maps": 126,
+          "maps_by_erased_sign_types": {
+            "2": 24,
+            "3": 60,
+            "4": 36,
+            "5": 6
+          },
+          "minimum_erased": 2,
+          "o_seed_values_surviving": {
+            "": 21
+          },
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 21
+        },
+        "odar:ader": {
+          "examples_not_readings": [
+            {
+              "C": "erdẽ",
+              "S": "h",
+              "a": "der",
+              "d": "a",
+              "l": "emelẽ",
+              "o": "",
+              "r": "",
+              "s": "emel"
+            },
+            {
+              "C": "erdẽ",
+              "S": "h",
+              "a": "er",
+              "d": "ad",
+              "l": "emelẽ",
+              "o": "",
+              "r": "",
+              "s": "emel"
+            }
+          ],
+          "maps": 30,
+          "maps_by_erased_sign_types": {
+            "2": 12,
+            "3": 14,
+            "4": 4
+          },
+          "minimum_erased": 2,
+          "o_seed_values_surviving": {
+            "": 5
+          },
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 5
+        },
+        "odar:vader": {
+          "examples_not_readings": [
+            {
+              "C": "erdẽ",
+              "S": "h",
+              "a": "ader",
+              "d": "v",
+              "l": "emelẽ",
+              "o": "",
+              "r": "",
+              "s": "emel"
+            },
+            {
+              "C": "erdẽ",
+              "S": "h",
+              "a": "der",
+              "d": "va",
+              "l": "emelẽ",
+              "o": "",
+              "r": "",
+              "s": "emel"
+            }
+          ],
+          "maps": 36,
+          "maps_by_erased_sign_types": {
+            "2": 16,
+            "3": 16,
+            "4": 4
+          },
+          "minimum_erased": 2,
+          "o_seed_values_surviving": {
+            "": 6
+          },
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 6
+        }
+      },
+      "version": "T5-bench",
+      "witness": "K26-lit"
+    },
+    {
+      "inputs": [
+        "cphoy",
+        "kos",
+        "cfhol"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [
+            {
+              "@": "v",
+              "a": "d",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "el",
+              "o": "",
+              "p": "e",
+              "r": "er",
+              "s": "rden",
+              "y": "elen"
+            },
+            {
+              "@": "v",
+              "a": "de",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "el",
+              "o": "",
+              "p": "e",
+              "r": "r",
+              "s": "rden",
+              "y": "elen"
+            }
+          ],
+          "maps": 59946,
+          "maps_by_erased_sign_types": {
+            "1": 96,
+            "2": 1363,
+            "3": 6853,
+            "4": 15478,
+            "5": 18488,
+            "6": 12324,
+            "7": 4480,
+            "8": 808,
+            "9": 56
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 56,
+            "e": 3
+          },
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 59
+        },
+        "odar:ader": {
+          "examples_not_readings": [
+            {
+              "a": "d",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "el",
+              "o": "",
+              "p": "e",
+              "r": "er",
+              "s": "rden",
+              "y": "elen"
+            },
+            {
+              "a": "de",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "el",
+              "o": "",
+              "p": "e",
+              "r": "r",
+              "s": "rden",
+              "y": "elen"
+            }
+          ],
+          "maps": 16020,
+          "maps_by_erased_sign_types": {
+            "1": 72,
+            "2": 804,
+            "3": 3000,
+            "4": 5064,
+            "5": 4470,
+            "6": 2088,
+            "7": 480,
+            "8": 42
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 15
+          },
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 15
+        },
+        "odar:vader": {
+          "examples_not_readings": [
+            {
+              "a": "a",
+              "c": "h",
+              "d": "v",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "el",
+              "o": "",
+              "p": "e",
+              "r": "der",
+              "s": "rden",
+              "y": "elen"
+            },
+            {
+              "a": "ad",
+              "c": "h",
+              "d": "v",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "el",
+              "o": "",
+              "p": "e",
+              "r": "er",
+              "s": "rden",
+              "y": "elen"
+            }
+          ],
+          "maps": 22428,
+          "maps_by_erased_sign_types": {
+            "1": 144,
+            "2": 1464,
+            "3": 4752,
+            "4": 7212,
+            "5": 5808,
+            "6": 2484,
+            "7": 522,
+            "8": 42
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 21
+          },
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 21
+        }
+      },
+      "version": "T7-plain",
+      "witness": "K26-exp"
+    },
+    {
+      "inputs": [
+        "Poy",
+        "kos",
+        "Fol"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [
+            {
+              "@": "v",
+              "F": "h",
+              "P": "h",
+              "a": "d",
+              "d": "a",
+              "k": "e",
+              "l": "emel",
+              "o": "",
+              "r": "er",
+              "s": "rden",
+              "y": "emelen"
+            },
+            {
+              "@": "v",
+              "F": "h",
+              "P": "h",
+              "a": "de",
+              "d": "a",
+              "k": "e",
+              "l": "emel",
+              "o": "",
+              "r": "r",
+              "s": "rden",
+              "y": "emelen"
+            }
+          ],
+          "maps": 16164,
+          "maps_by_erased_sign_types": {
+            "1": 384,
+            "2": 2834,
+            "3": 5618,
+            "4": 4832,
+            "5": 2048,
+            "6": 416,
+            "7": 32
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 56,
+            "e": 3
+          },
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 59
+        },
+        "odar:ader": {
+          "examples_not_readings": [
+            {
+              "F": "h",
+              "P": "h",
+              "a": "d",
+              "d": "a",
+              "k": "e",
+              "l": "emel",
+              "o": "",
+              "r": "er",
+              "s": "rden",
+              "y": "emelen"
+            },
+            {
+              "F": "h",
+              "P": "h",
+              "a": "de",
+              "d": "a",
+              "k": "e",
+              "l": "emel",
+              "o": "",
+              "r": "r",
+              "s": "rden",
+              "y": "emelen"
+            }
+          ],
+          "maps": 4320,
+          "maps_by_erased_sign_types": {
+            "1": 288,
+            "2": 1248,
+            "3": 1608,
+            "4": 912,
+            "5": 240,
+            "6": 24
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 15
+          },
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 15
+        },
+        "odar:vader": {
+          "examples_not_readings": [
+            {
+              "F": "h",
+              "P": "h",
+              "a": "a",
+              "d": "v",
+              "k": "e",
+              "l": "emel",
+              "o": "",
+              "r": "der",
+              "s": "rden",
+              "y": "emelen"
+            },
+            {
+              "F": "h",
+              "P": "h",
+              "a": "ad",
+              "d": "v",
+              "k": "e",
+              "l": "emel",
+              "o": "",
+              "r": "er",
+              "s": "rden",
+              "y": "emelen"
+            }
+          ],
+          "maps": 6048,
+          "maps_by_erased_sign_types": {
+            "1": 576,
+            "2": 1920,
+            "3": 2160,
+            "4": 1104,
+            "5": 264,
+            "6": 24
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 21
+          },
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 21
+        }
+      },
+      "version": "T7-bench",
+      "witness": "K26-exp"
+    },
+    {
+      "inputs": [
+        "shol",
+        "chor",
+        "shos"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [],
+          "maps": 0,
+          "maps_by_erased_sign_types": {},
+          "minimum_erased": null,
+          "o_seed_values_surviving": {},
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 0
+        },
+        "odar:ader": {
+          "examples_not_readings": [],
+          "maps": 0,
+          "maps_by_erased_sign_types": {},
+          "minimum_erased": null,
+          "o_seed_values_surviving": {},
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 0
+        },
+        "odar:vader": {
+          "examples_not_readings": [],
+          "maps": 0,
+          "maps_by_erased_sign_types": {},
+          "minimum_erased": null,
+          "o_seed_values_surviving": {},
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 0
+        }
+      },
+      "version": "T5-plain",
+      "witness": "K26-exp"
+    },
+    {
+      "inputs": [
+        "Sol",
+        "Cor",
+        "Sos"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [
+            {
+              "@": "v",
+              "C": "erden",
+              "S": "h",
+              "a": "der",
+              "d": "a",
+              "l": "emelen",
+              "o": "",
+              "r": "",
+              "s": "emel"
+            },
+            {
+              "@": "v",
+              "C": "erden",
+              "S": "h",
+              "a": "er",
+              "d": "ad",
+              "l": "emelen",
+              "o": "",
+              "r": "",
+              "s": "emel"
+            }
+          ],
+          "maps": 126,
+          "maps_by_erased_sign_types": {
+            "2": 24,
+            "3": 60,
+            "4": 36,
+            "5": 6
+          },
+          "minimum_erased": 2,
+          "o_seed_values_surviving": {
+            "": 21
+          },
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 21
+        },
+        "odar:ader": {
+          "examples_not_readings": [
+            {
+              "C": "erden",
+              "S": "h",
+              "a": "der",
+              "d": "a",
+              "l": "emelen",
+              "o": "",
+              "r": "",
+              "s": "emel"
+            },
+            {
+              "C": "erden",
+              "S": "h",
+              "a": "er",
+              "d": "ad",
+              "l": "emelen",
+              "o": "",
+              "r": "",
+              "s": "emel"
+            }
+          ],
+          "maps": 30,
+          "maps_by_erased_sign_types": {
+            "2": 12,
+            "3": 14,
+            "4": 4
+          },
+          "minimum_erased": 2,
+          "o_seed_values_surviving": {
+            "": 5
+          },
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 5
+        },
+        "odar:vader": {
+          "examples_not_readings": [
+            {
+              "C": "erden",
+              "S": "h",
+              "a": "ader",
+              "d": "v",
+              "l": "emelen",
+              "o": "",
+              "r": "",
+              "s": "emel"
+            },
+            {
+              "C": "erden",
+              "S": "h",
+              "a": "der",
+              "d": "va",
+              "l": "emelen",
+              "o": "",
+              "r": "",
+              "s": "emel"
+            }
+          ],
+          "maps": 36,
+          "maps_by_erased_sign_types": {
+            "2": 16,
+            "3": 16,
+            "4": 4
+          },
+          "minimum_erased": 2,
+          "o_seed_values_surviving": {
+            "": 6
+          },
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 6
+        }
+      },
+      "version": "T5-bench",
+      "witness": "K26-exp"
+    },
+    {
+      "inputs": [
+        "cphoy",
+        "kos",
+        "cfhol"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [
+            {
+              "@": "v",
+              "a": "d",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "ell",
+              "o": "",
+              "p": "e",
+              "r": "er",
+              "s": "rden",
+              "y": "elen"
+            },
+            {
+              "@": "v",
+              "a": "de",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "ell",
+              "o": "",
+              "p": "e",
+              "r": "r",
+              "s": "rden",
+              "y": "elen"
+            }
+          ],
+          "maps": 72714,
+          "maps_by_erased_sign_types": {
+            "1": 192,
+            "2": 2227,
+            "3": 9565,
+            "4": 19926,
+            "5": 22248,
+            "6": 13572,
+            "7": 4320,
+            "8": 632,
+            "9": 32
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 56,
+            "e": 3
+          },
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 59
+        },
+        "odar:ader": {
+          "examples_not_readings": [
+            {
+              "a": "d",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "ell",
+              "o": "",
+              "p": "e",
+              "r": "er",
+              "s": "rden",
+              "y": "elen"
+            },
+            {
+              "a": "de",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "ell",
+              "o": "",
+              "p": "e",
+              "r": "r",
+              "s": "rden",
+              "y": "elen"
+            }
+          ],
+          "maps": 19440,
+          "maps_by_erased_sign_types": {
+            "1": 144,
+            "2": 1236,
+            "3": 4026,
+            "4": 6330,
+            "5": 5148,
+            "6": 2130,
+            "7": 402,
+            "8": 24
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 15
+          },
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 15
+        },
+        "odar:vader": {
+          "examples_not_readings": [
+            {
+              "a": "a",
+              "c": "h",
+              "d": "v",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "ell",
+              "o": "",
+              "p": "e",
+              "r": "der",
+              "s": "rden",
+              "y": "elen"
+            },
+            {
+              "a": "ad",
+              "c": "h",
+              "d": "v",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "ell",
+              "o": "",
+              "p": "e",
+              "r": "er",
+              "s": "rden",
+              "y": "elen"
+            }
+          ],
+          "maps": 27216,
+          "maps_by_erased_sign_types": {
+            "1": 288,
+            "2": 2184,
+            "3": 6300,
+            "4": 8916,
+            "5": 6594,
+            "6": 2484,
+            "7": 426,
+            "8": 24
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 21
+          },
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 21
+        }
+      },
+      "version": "T7-plain",
+      "witness": "K38"
+    },
+    {
+      "inputs": [
+        "Poy",
+        "kos",
+        "Fol"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [
+            {
+              "@": "v",
+              "F": "h",
+              "P": "h",
+              "a": "d",
+              "d": "a",
+              "k": "e",
+              "l": "emell",
+              "o": "",
+              "r": "er",
+              "s": "rden",
+              "y": "emelen"
+            },
+            {
+              "@": "v",
+              "F": "h",
+              "P": "h",
+              "a": "de",
+              "d": "a",
+              "k": "e",
+              "l": "emell",
+              "o": "",
+              "r": "r",
+              "s": "rden",
+              "y": "emelen"
+            }
+          ],
+          "maps": 18852,
+          "maps_by_erased_sign_types": {
+            "1": 480,
+            "2": 3490,
+            "3": 6690,
+            "4": 5504,
+            "5": 2224,
+            "6": 432,
+            "7": 32
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 56,
+            "e": 3
+          },
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 59
+        },
+        "odar:ader": {
+          "examples_not_readings": [
+            {
+              "F": "h",
+              "P": "h",
+              "a": "d",
+              "d": "a",
+              "k": "e",
+              "l": "emell",
+              "o": "",
+              "r": "er",
+              "s": "rden",
+              "y": "emelen"
+            },
+            {
+              "F": "h",
+              "P": "h",
+              "a": "de",
+              "d": "a",
+              "k": "e",
+              "l": "emell",
+              "o": "",
+              "r": "r",
+              "s": "rden",
+              "y": "emelen"
+            }
+          ],
+          "maps": 5040,
+          "maps_by_erased_sign_types": {
+            "1": 360,
+            "2": 1524,
+            "3": 1872,
+            "4": 1008,
+            "5": 252,
+            "6": 24
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 15
+          },
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 15
+        },
+        "odar:vader": {
+          "examples_not_readings": [
+            {
+              "F": "h",
+              "P": "h",
+              "a": "a",
+              "d": "v",
+              "k": "e",
+              "l": "emell",
+              "o": "",
+              "r": "der",
+              "s": "rden",
+              "y": "emelen"
+            },
+            {
+              "F": "h",
+              "P": "h",
+              "a": "ad",
+              "d": "v",
+              "k": "e",
+              "l": "emell",
+              "o": "",
+              "r": "er",
+              "s": "rden",
+              "y": "emelen"
+            }
+          ],
+          "maps": 7056,
+          "maps_by_erased_sign_types": {
+            "1": 720,
+            "2": 2328,
+            "3": 2496,
+            "4": 1212,
+            "5": 276,
+            "6": 24
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 21
+          },
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 21
+        }
+      },
+      "version": "T7-bench",
+      "witness": "K38"
+    },
+    {
+      "inputs": [
+        "shol",
+        "chor",
+        "shos"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [],
+          "maps": 0,
+          "maps_by_erased_sign_types": {},
+          "minimum_erased": null,
+          "o_seed_values_surviving": {},
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 0
+        },
+        "odar:ader": {
+          "examples_not_readings": [],
+          "maps": 0,
+          "maps_by_erased_sign_types": {},
+          "minimum_erased": null,
+          "o_seed_values_surviving": {},
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 0
+        },
+        "odar:vader": {
+          "examples_not_readings": [],
+          "maps": 0,
+          "maps_by_erased_sign_types": {},
+          "minimum_erased": null,
+          "o_seed_values_surviving": {},
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 0
+        }
+      },
+      "version": "T5-plain",
+      "witness": "K38"
+    },
+    {
+      "inputs": [
+        "Sol",
+        "Cor",
+        "Sos"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [
+            {
+              "@": "v",
+              "C": "erden",
+              "S": "h",
+              "a": "der",
+              "d": "a",
+              "l": "emelen",
+              "o": "",
+              "r": "",
+              "s": "emell"
+            },
+            {
+              "@": "v",
+              "C": "erden",
+              "S": "h",
+              "a": "er",
+              "d": "ad",
+              "l": "emelen",
+              "o": "",
+              "r": "",
+              "s": "emell"
+            }
+          ],
+          "maps": 126,
+          "maps_by_erased_sign_types": {
+            "2": 30,
+            "3": 66,
+            "4": 27,
+            "5": 3
+          },
+          "minimum_erased": 2,
+          "o_seed_values_surviving": {
+            "": 21
+          },
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 21
+        },
+        "odar:ader": {
+          "examples_not_readings": [
+            {
+              "C": "erden",
+              "S": "h",
+              "a": "der",
+              "d": "a",
+              "l": "emelen",
+              "o": "",
+              "r": "",
+              "s": "emell"
+            },
+            {
+              "C": "erden",
+              "S": "h",
+              "a": "er",
+              "d": "ad",
+              "l": "emelen",
+              "o": "",
+              "r": "",
+              "s": "emell"
+            }
+          ],
+          "maps": 30,
+          "maps_by_erased_sign_types": {
+            "2": 15,
+            "3": 13,
+            "4": 2
+          },
+          "minimum_erased": 2,
+          "o_seed_values_surviving": {
+            "": 5
+          },
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 5
+        },
+        "odar:vader": {
+          "examples_not_readings": [
+            {
+              "C": "erden",
+              "S": "h",
+              "a": "ader",
+              "d": "v",
+              "l": "emelen",
+              "o": "",
+              "r": "",
+              "s": "emell"
+            },
+            {
+              "C": "erden",
+              "S": "h",
+              "a": "der",
+              "d": "va",
+              "l": "emelen",
+              "o": "",
+              "r": "",
+              "s": "emell"
+            }
+          ],
+          "maps": 36,
+          "maps_by_erased_sign_types": {
+            "2": 20,
+            "3": 14,
+            "4": 2
+          },
+          "minimum_erased": 2,
+          "o_seed_values_surviving": {
+            "": 6
+          },
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 6
+        }
+      },
+      "version": "T5-bench",
+      "witness": "K38"
+    },
+    {
+      "inputs": [
+        "cphoy",
+        "kos",
+        "cfhol"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [
+            {
+              "@": "v",
+              "a": "d",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "elrike",
+              "o": "",
+              "p": "e",
+              "r": "er",
+              "s": "rtrike",
+              "y": "ele"
+            },
+            {
+              "@": "v",
+              "a": "de",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "elrike",
+              "o": "",
+              "p": "e",
+              "r": "r",
+              "s": "rtrike",
+              "y": "ele"
+            }
+          ],
+          "maps": 124306,
+          "maps_by_erased_sign_types": {
+            "1": 240,
+            "2": 3392,
+            "3": 16950,
+            "4": 37056,
+            "5": 39264,
+            "6": 21008,
+            "7": 5652,
+            "8": 712,
+            "9": 32
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 56,
+            "e": 3
+          },
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 59
+        },
+        "odar:ader": {
+          "examples_not_readings": [
+            {
+              "a": "d",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "elrike",
+              "o": "",
+              "p": "e",
+              "r": "er",
+              "s": "rtrike",
+              "y": "ele"
+            },
+            {
+              "a": "de",
+              "c": "h",
+              "d": "a",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "elrike",
+              "o": "",
+              "p": "e",
+              "r": "r",
+              "s": "rtrike",
+              "y": "ele"
+            }
+          ],
+          "maps": 33240,
+          "maps_by_erased_sign_types": {
+            "1": 180,
+            "2": 2004,
+            "3": 7416,
+            "4": 11742,
+            "5": 8472,
+            "6": 2940,
+            "7": 462,
+            "8": 24
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 15
+          },
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 15
+        },
+        "odar:vader": {
+          "examples_not_readings": [
+            {
+              "a": "a",
+              "c": "h",
+              "d": "v",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "elrike",
+              "o": "",
+              "p": "e",
+              "r": "der",
+              "s": "rtrike",
+              "y": "ele"
+            },
+            {
+              "a": "ad",
+              "c": "h",
+              "d": "v",
+              "f": "e",
+              "h": "m",
+              "k": "e",
+              "l": "elrike",
+              "o": "",
+              "p": "e",
+              "r": "er",
+              "s": "rtrike",
+              "y": "ele"
+            }
+          ],
+          "maps": 46536,
+          "maps_by_erased_sign_types": {
+            "1": 360,
+            "2": 3648,
+            "3": 11724,
+            "4": 16332,
+            "5": 10608,
+            "6": 3354,
+            "7": 486,
+            "8": 24
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 21
+          },
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 21
+        }
+      },
+      "version": "T7-plain",
+      "witness": "B-L"
+    },
+    {
+      "inputs": [
+        "Poy",
+        "kos",
+        "Fol"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [
+            {
+              "@": "v",
+              "F": "h",
+              "P": "h",
+              "a": "d",
+              "d": "a",
+              "k": "e",
+              "l": "emelrike",
+              "o": "",
+              "r": "er",
+              "s": "rtrike",
+              "y": "emele"
+            },
+            {
+              "@": "v",
+              "F": "h",
+              "P": "h",
+              "a": "de",
+              "d": "a",
+              "k": "e",
+              "l": "emelrike",
+              "o": "",
+              "r": "r",
+              "s": "rtrike",
+              "y": "emele"
+            }
+          ],
+          "maps": 31414,
+          "maps_by_erased_sign_types": {
+            "1": 960,
+            "2": 6704,
+            "3": 11752,
+            "4": 8504,
+            "5": 2966,
+            "6": 496,
+            "7": 32
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 56,
+            "e": 3
+          },
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 59
+        },
+        "odar:ader": {
+          "examples_not_readings": [
+            {
+              "F": "h",
+              "P": "h",
+              "a": "d",
+              "d": "a",
+              "k": "e",
+              "l": "emelrike",
+              "o": "",
+              "r": "er",
+              "s": "rtrike",
+              "y": "emele"
+            },
+            {
+              "F": "h",
+              "P": "h",
+              "a": "de",
+              "d": "a",
+              "k": "e",
+              "l": "emelrike",
+              "o": "",
+              "r": "r",
+              "s": "rtrike",
+              "y": "emele"
+            }
+          ],
+          "maps": 8400,
+          "maps_by_erased_sign_types": {
+            "1": 720,
+            "2": 2868,
+            "3": 3072,
+            "4": 1416,
+            "5": 300,
+            "6": 24
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 15
+          },
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 15
+        },
+        "odar:vader": {
+          "examples_not_readings": [
+            {
+              "F": "h",
+              "P": "h",
+              "a": "a",
+              "d": "v",
+              "k": "e",
+              "l": "emelrike",
+              "o": "",
+              "r": "der",
+              "s": "rtrike",
+              "y": "emele"
+            },
+            {
+              "F": "h",
+              "P": "h",
+              "a": "ad",
+              "d": "v",
+              "k": "e",
+              "l": "emelrike",
+              "o": "",
+              "r": "er",
+              "s": "rtrike",
+              "y": "emele"
+            }
+          ],
+          "maps": 11760,
+          "maps_by_erased_sign_types": {
+            "1": 1440,
+            "2": 4296,
+            "3": 4008,
+            "4": 1668,
+            "5": 324,
+            "6": 24
+          },
+          "minimum_erased": 1,
+          "o_seed_values_surviving": {
+            "": 21
+          },
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 21
+        }
+      },
+      "version": "T7-bench",
+      "witness": "B-L"
+    },
+    {
+      "inputs": [
+        "shol",
+        "chor",
+        "shos"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [],
+          "maps": 0,
+          "maps_by_erased_sign_types": {},
+          "minimum_erased": null,
+          "o_seed_values_surviving": {},
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 0
+        },
+        "odar:ader": {
+          "examples_not_readings": [],
+          "maps": 0,
+          "maps_by_erased_sign_types": {},
+          "minimum_erased": null,
+          "o_seed_values_surviving": {},
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 0
+        },
+        "odar:vader": {
+          "examples_not_readings": [],
+          "maps": 0,
+          "maps_by_erased_sign_types": {},
+          "minimum_erased": null,
+          "o_seed_values_surviving": {},
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 0
+        }
+      },
+      "version": "T5-plain",
+      "witness": "B-L"
+    },
+    {
+      "inputs": [
+        "Sol",
+        "Cor",
+        "Sos"
+      ],
+      "known_seed_hits": [
+        false,
+        false,
+        false
+      ],
+      "literal_joint": false,
+      "resegmentation": {
+        "@odar:vader": {
+          "examples_not_readings": [
+            {
+              "@": "v",
+              "C": "ertrike",
+              "S": "h",
+              "a": "der",
+              "d": "a",
+              "l": "emele",
+              "o": "",
+              "r": "",
+              "s": "emelrike"
+            },
+            {
+              "@": "v",
+              "C": "ertrike",
+              "S": "h",
+              "a": "er",
+              "d": "ad",
+              "l": "emele",
+              "o": "",
+              "r": "",
+              "s": "emelrike"
+            }
+          ],
+          "maps": 130,
+          "maps_by_erased_sign_types": {
+            "2": 34,
+            "3": 66,
+            "4": 27,
+            "5": 3
+          },
+          "minimum_erased": 2,
+          "o_seed_values_surviving": {
+            "": 21,
+            "e": 2
+          },
+          "seeds": 126,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 23
+        },
+        "odar:ader": {
+          "examples_not_readings": [
+            {
+              "C": "ertrike",
+              "S": "h",
+              "a": "der",
+              "d": "a",
+              "l": "emele",
+              "o": "",
+              "r": "",
+              "s": "emelrike"
+            },
+            {
+              "C": "ertrike",
+              "S": "h",
+              "a": "er",
+              "d": "ad",
+              "l": "emele",
+              "o": "",
+              "r": "",
+              "s": "emelrike"
+            }
+          ],
+          "maps": 30,
+          "maps_by_erased_sign_types": {
+            "2": 15,
+            "3": 13,
+            "4": 2
+          },
+          "minimum_erased": 2,
+          "o_seed_values_surviving": {
+            "": 5
+          },
+          "seeds": 35,
+          "seeds_nonempty": 1,
+          "seeds_surviving": 5
+        },
+        "odar:vader": {
+          "examples_not_readings": [
+            {
+              "C": "ertrike",
+              "S": "h",
+              "a": "ader",
+              "d": "v",
+              "l": "emele",
+              "o": "",
+              "r": "",
+              "s": "emelrike"
+            },
+            {
+              "C": "ertrike",
+              "S": "h",
+              "a": "der",
+              "d": "va",
+              "l": "emele",
+              "o": "",
+              "r": "",
+              "s": "emelrike"
+            }
+          ],
+          "maps": 36,
+          "maps_by_erased_sign_types": {
+            "2": 20,
+            "3": 14,
+            "4": 2
+          },
+          "minimum_erased": 2,
+          "o_seed_values_surviving": {
+            "": 6
+          },
+          "seeds": 56,
+          "seeds_nonempty": 4,
+          "seeds_surviving": 6
+        }
+      },
+      "version": "T5-bench",
+      "witness": "B-L"
+    }
+  ],
+  "toy": 1890,
+  "witnesses": [
+    {
+      "id": "K26-lit",
+      "source": "Joseph Kehrein 1865, XXVI pp 41–42",
+      "surface": "123",
+      "words": [
+        "hemelẽ",
+        "erdẽ",
+        "hemel"
+      ]
+    },
+    {
+      "id": "K26-exp",
+      "source": "XXVI as above; expand final e + nasal as en",
+      "surface": "123",
+      "words": [
+        "hemelen",
+        "erden",
+        "hemel"
+      ]
+    },
+    {
+      "id": "K38",
+      "source": "Joseph Kehrein 1865, XXXVIII p 61",
+      "surface": "132",
+      "words": [
+        "hemelen",
+        "erden",
+        "hemell"
+      ]
+    },
+    {
+      "id": "B-L",
+      "source": "Bergsma ed., L, pp.47 and 49, chapter 43; preceding Onse",
+      "surface": "132",
+      "words": [
+        "hemele",
+        "ertrike",
+        "hemelrike"
+      ]
+    }
+  ]
+}
