@@ -1,0 +1,139 @@
+{
+  "common": {
+    "first": "q",
+    "glyphs": 497,
+    "greedy_words": 439,
+    "last": "y",
+    "m": 0,
+    "minimum_words_without_priority": 439,
+    "sha256": "a15920110f36462d7725e7b11a0ada4ef9f57f3153ba94c4fdb06ed9d3163e82",
+    "terminators": 0
+  },
+  "first_example": {
+    "IT2a-n.txt": {
+      "forced_am_om_all_parses": true,
+      "markers_1based_last": [
+        17,
+        24
+      ],
+      "paths_tokenizations": 1
+    },
+    "VT0e-n.txt": {
+      "forced_am_om_all_parses": true,
+      "markers_1based_last": [
+        17,
+        24
+      ],
+      "paths_tokenizations": 1
+    },
+    "ZL3b-n.txt": {
+      "forced_am_om_all_parses": true,
+      "markers_1based_last": [
+        17,
+        24
+      ],
+      "paths_tokenizations": 1
+    }
+  },
+  "repeat_diagnostic": {
+    "codes": [
+      "q",
+      "o",
+      "k",
+      "e",
+      "e",
+      "dy"
+    ],
+    "in_line_count": {
+      "13": 1,
+      "14": 1,
+      "15": 2,
+      "16": 1,
+      "17": 1,
+      "18": 0,
+      "19": 3,
+      "20": 1,
+      "21": 1,
+      "22": 0
+    },
+    "length7_most": [
+      [
+        "qokeedy",
+        11
+      ],
+      [
+        "edyqoke",
+        9
+      ]
+    ],
+    "paired": {
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 1,
+      "20": 0,
+      "21": 0,
+      "22": 0
+    },
+    "probe": {
+      "first": "q",
+      "glyphs": 7,
+      "greedy_words": 7,
+      "last": "y",
+      "m": 0,
+      "minimum_words_without_priority": 7,
+      "sha256": "3f90e24cba089d8733083a228a181ba105f8e72ef126b24d6f5643e9129f7657",
+      "terminators": 0
+    },
+    "words": [
+      "quodqumque",
+      "orto",
+      "calicem",
+      "ecce",
+      "ecce",
+      "tetigit",
+      "ait"
+    ]
+  },
+  "x_checks": {
+    "IT2a-n.txt": {
+      "f104r.34": [
+        "cholxy"
+      ],
+      "f105v.27": [
+        "arxor"
+      ],
+      "f55r.8": [
+        "xar",
+        "xaloeees"
+      ]
+    },
+    "VT0e-n.txt": {
+      "f104r.34": [
+        "cholxy"
+      ],
+      "f105v.27": [
+        "arxor"
+      ],
+      "f55r.8": [
+        "xar",
+        "xaloeees"
+      ]
+    },
+    "ZL3b-n.txt": {
+      "f104r.34": [
+        "cholxy"
+      ],
+      "f105v.27": [
+        "arxor"
+      ],
+      "f55r.8": [
+        "xar",
+        "xaloeees"
+      ]
+    }
+  }
+}
