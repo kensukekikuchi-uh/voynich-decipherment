@@ -1,0 +1,752 @@
+{
+ "RF-strict": {
+  "source_rows_P0": 3885,
+  "stratified_comparison": {
+   "all_groups": 881,
+   "same_face_stem_both_positions": 65,
+   "informative": 45,
+   "within_group_n": 5,
+   "expected_n": 26.455483405483402,
+   "inside_n_denominator": 54,
+   "terminal_denominator": 210,
+   "mantel_haenszel_inside_odds": 0.057359225024408184
+  },
+  "held_leaf": {
+   "all": {
+    "n": 2039,
+    "roles_r_n": [
+     [
+      98,
+      19
+     ],
+     [
+      378,
+      1544
+     ]
+    ],
+    "gain": 0.047995505011430094
+   },
+   "arms": [
+    {
+     "held": 0,
+     "dev_leaves": 53,
+     "held_leaves": 43,
+     "offsets_terminal_inside": [
+      0.06383871893307703,
+      -1.430704061102108
+     ],
+     "n": 943,
+     "roles_r_n": [
+      [
+       50,
+       10
+      ],
+      [
+       175,
+       708
+      ]
+     ],
+     "gain": 0.05361355601788812
+    },
+    {
+     "held": 1,
+     "dev_leaves": 43,
+     "held_leaves": 53,
+     "offsets_terminal_inside": [
+      0.23252697478069706,
+      -1.5549598605286634
+     ],
+     "n": 1096,
+     "roles_r_n": [
+      [
+       48,
+       9
+      ],
+      [
+       203,
+       836
+      ]
+     ],
+     "gain": 0.0431617257239393
+    }
+   ],
+   "leaf_groups": 96,
+   "bootstrap_percentiles": [
+    0.0312550401033895,
+    0.06627631065550943
+   ],
+   "posthoc_subset_scores_using_same_fitted_predictions": {
+    "no_illustration_gap_on_source_row": {
+     "n": 1831,
+     "roles_r_n": [
+      [
+       92,
+       16
+      ],
+      [
+       343,
+       1380
+      ]
+     ],
+     "gain": 0.049968745301363054
+    },
+    "not_last_group_of_source_row": {
+     "n": 1841,
+     "roles_r_n": [
+      [
+       63,
+       9
+      ],
+      [
+       368,
+       1401
+      ]
+     ],
+     "gain": 0.03337430726907765
+    },
+    "unseen_exact_word": {
+     "n": 390,
+     "roles_r_n": [
+      [
+       75,
+       19
+      ],
+      [
+       73,
+       223
+      ]
+     ],
+     "gain": 0.18022785416767606
+    },
+    "unseen_masked_word": {
+     "n": 357,
+     "roles_r_n": [
+      [
+       71,
+       14
+      ],
+      [
+       53,
+       219
+      ]
+     ],
+     "gain": 0.20566176198213523
+    },
+    "unseen_stem": {
+     "n": 114,
+     "roles_r_n": [
+      [
+       7,
+       0
+      ],
+      [
+       22,
+       85
+      ]
+     ],
+     "gain": 0.078989397214786
+    }
+   }
+  }
+ },
+ "RF-join": {
+  "source_rows_P0": 3885,
+  "stratified_comparison": {
+   "all_groups": 886,
+   "same_face_stem_both_positions": 74,
+   "informative": 49,
+   "within_group_n": 7,
+   "expected_n": 30.72987567987568,
+   "inside_n_denominator": 63,
+   "terminal_denominator": 223,
+   "mantel_haenszel_inside_odds": 0.05793741864238432
+  },
+  "held_leaf": {
+   "all": {
+    "n": 2083,
+    "roles_r_n": [
+     [
+      108,
+      26
+     ],
+     [
+      385,
+      1564
+     ]
+    ],
+    "gain": 0.04935730034743564
+   },
+   "arms": [
+    {
+     "held": 0,
+     "dev_leaves": 53,
+     "held_leaves": 43,
+     "offsets_terminal_inside": [
+      0.09670862138675591,
+      -1.507618481384022
+     ],
+     "n": 964,
+     "roles_r_n": [
+      [
+       52,
+       14
+      ],
+      [
+       179,
+       719
+      ]
+     ],
+     "gain": 0.052030137741461695
+    },
+    {
+     "held": 1,
+     "dev_leaves": 43,
+     "held_leaves": 53,
+     "offsets_terminal_inside": [
+      0.22945230920995852,
+      -1.4468749045141358
+     ],
+     "n": 1119,
+     "roles_r_n": [
+      [
+       56,
+       12
+      ],
+      [
+       206,
+       845
+      ]
+     ],
+     "gain": 0.04705469512148291
+    }
+   ],
+   "leaf_groups": 96,
+   "bootstrap_percentiles": [
+    0.03215304079766403,
+    0.06931367630155782
+   ],
+   "posthoc_subset_scores_using_same_fitted_predictions": {
+    "no_illustration_gap_on_source_row": {
+     "n": 1873,
+     "roles_r_n": [
+      [
+       102,
+       23
+      ],
+      [
+       350,
+       1398
+      ]
+     ],
+     "gain": 0.05134156224229751
+    },
+    "not_last_group_of_source_row": {
+     "n": 1865,
+     "roles_r_n": [
+      [
+       67,
+       10
+      ],
+      [
+       375,
+       1413
+      ]
+     ],
+     "gain": 0.0342932919532979
+    },
+    "unseen_exact_word": {
+     "n": 416,
+     "roles_r_n": [
+      [
+       85,
+       26
+      ],
+      [
+       76,
+       229
+      ]
+     ],
+     "gain": 0.1809675275671488
+    },
+    "unseen_masked_word": {
+     "n": 378,
+     "roles_r_n": [
+      [
+       79,
+       19
+      ],
+      [
+       55,
+       225
+      ]
+     ],
+     "gain": 0.20421658725004363
+    },
+    "unseen_stem": {
+     "n": 115,
+     "roles_r_n": [
+      [
+       7,
+       0
+      ],
+      [
+       22,
+       86
+      ]
+     ],
+     "gain": 0.07857915340874094
+    }
+   }
+  }
+ },
+ "RF-strict_without_rare_glyph_mapping": {
+  "source_rows_P0": 3885,
+  "stratified_comparison": {
+   "all_groups": 888,
+   "same_face_stem_both_positions": 64,
+   "informative": 45,
+   "within_group_n": 5,
+   "expected_n": 26.455483405483402,
+   "inside_n_denominator": 54,
+   "terminal_denominator": 210,
+   "mantel_haenszel_inside_odds": 0.057359225024408184
+  },
+  "held_leaf": {
+   "all": {
+    "n": 2039,
+    "roles_r_n": [
+     [
+      98,
+      19
+     ],
+     [
+      378,
+      1544
+     ]
+    ],
+    "gain": 0.04799430152227395
+   },
+   "arms": [
+    {
+     "held": 0,
+     "dev_leaves": 53,
+     "held_leaves": 43,
+     "offsets_terminal_inside": [
+      0.06218424809891084,
+      -1.4245767444338466
+     ],
+     "n": 943,
+     "roles_r_n": [
+      [
+       50,
+       10
+      ],
+      [
+       175,
+       708
+      ]
+     ],
+     "gain": 0.05350904977170148
+    },
+    {
+     "held": 1,
+     "dev_leaves": 43,
+     "held_leaves": 53,
+     "offsets_terminal_inside": [
+      0.23128872735879324,
+      -1.5506688089302947
+     ],
+     "n": 1096,
+     "roles_r_n": [
+      [
+       48,
+       9
+      ],
+      [
+       203,
+       836
+      ]
+     ],
+     "gain": 0.04324940407773914
+    }
+   ],
+   "leaf_groups": 96,
+   "bootstrap_percentiles": [
+    0.03132517454642164,
+    0.06632524237756769
+   ],
+   "posthoc_subset_scores_using_same_fitted_predictions": {
+    "no_illustration_gap_on_source_row": {
+     "n": 1831,
+     "roles_r_n": [
+      [
+       92,
+       16
+      ],
+      [
+       343,
+       1380
+      ]
+     ],
+     "gain": 0.049912063715940015
+    },
+    "not_last_group_of_source_row": {
+     "n": 1841,
+     "roles_r_n": [
+      [
+       63,
+       9
+      ],
+      [
+       368,
+       1401
+      ]
+     ],
+     "gain": 0.033321964207506466
+    },
+    "unseen_exact_word": {
+     "n": 395,
+     "roles_r_n": [
+      [
+       77,
+       19
+      ],
+      [
+       74,
+       225
+      ]
+     ],
+     "gain": 0.18417415387958838
+    },
+    "unseen_masked_word": {
+     "n": 361,
+     "roles_r_n": [
+      [
+       72,
+       14
+      ],
+      [
+       54,
+       221
+      ]
+     ],
+     "gain": 0.2067474207241663
+    },
+    "unseen_stem": {
+     "n": 115,
+     "roles_r_n": [
+      [
+       8,
+       0
+      ],
+      [
+       22,
+       85
+      ]
+     ],
+     "gain": 0.08958578690192305
+    }
+   }
+  }
+ },
+ "ZL-strict": {
+  "source_rows_P0": 3885,
+  "stratified_comparison": {
+   "all_groups": 830,
+   "same_face_stem_both_positions": 53,
+   "informative": 34,
+   "within_group_n": 2,
+   "expected_n": 17.901190476190475,
+   "inside_n_denominator": 40,
+   "terminal_denominator": 119,
+   "mantel_haenszel_inside_odds": 0.01765095241597411
+  },
+  "held_leaf": {
+   "all": {
+    "n": 1849,
+    "roles_r_n": [
+     [
+      78,
+      15
+     ],
+     [
+      310,
+      1446
+     ]
+    ],
+    "gain": 0.04481293013139373
+   },
+   "arms": [
+    {
+     "held": 0,
+     "dev_leaves": 53,
+     "held_leaves": 42,
+     "offsets_terminal_inside": [
+      0.07410188616217035,
+      -1.4179366847175447
+     ],
+     "n": 855,
+     "roles_r_n": [
+      [
+       39,
+       6
+      ],
+      [
+       144,
+       666
+      ]
+     ],
+     "gain": 0.049625588296814536
+    },
+    {
+     "held": 1,
+     "dev_leaves": 42,
+     "held_leaves": 53,
+     "offsets_terminal_inside": [
+      0.2262723536677213,
+      -1.5789148423910635
+     ],
+     "n": 994,
+     "roles_r_n": [
+      [
+       39,
+       9
+      ],
+      [
+       166,
+       780
+      ]
+     ],
+     "gain": 0.040673269435785295
+    }
+   ],
+   "leaf_groups": 95,
+   "bootstrap_percentiles": [
+    0.028898262525343006,
+    0.066249139414407
+   ],
+   "posthoc_subset_scores_using_same_fitted_predictions": {
+    "no_illustration_gap_on_source_row": {
+     "n": 1657,
+     "roles_r_n": [
+      [
+       74,
+       13
+      ],
+      [
+       283,
+       1287
+      ]
+     ],
+     "gain": 0.04704290132084367
+    },
+    "not_last_group_of_source_row": {
+     "n": 1665,
+     "roles_r_n": [
+      [
+       51,
+       5
+      ],
+      [
+       301,
+       1308
+      ]
+     ],
+     "gain": 0.03283323160005533
+    },
+    "unseen_exact_word": {
+     "n": 348,
+     "roles_r_n": [
+      [
+       64,
+       15
+      ],
+      [
+       70,
+       199
+      ]
+     ],
+     "gain": 0.17864039034030518
+    },
+    "unseen_masked_word": {
+     "n": 309,
+     "roles_r_n": [
+      [
+       60,
+       11
+      ],
+      [
+       43,
+       195
+      ]
+     ],
+     "gain": 0.20695004745034873
+    },
+    "unseen_stem": {
+     "n": 108,
+     "roles_r_n": [
+      [
+       5,
+       0
+      ],
+      [
+       18,
+       85
+      ]
+     ],
+     "gain": 0.06433541304915881
+    }
+   }
+  }
+ },
+ "IT-strict": {
+  "source_rows_P0": 3884,
+  "stratified_comparison": {
+   "all_groups": 886,
+   "same_face_stem_both_positions": 67,
+   "informative": 47,
+   "within_group_n": 7,
+   "expected_n": 28.960053835053838,
+   "inside_n_denominator": 60,
+   "terminal_denominator": 188,
+   "mantel_haenszel_inside_odds": 0.07138382090173644
+  },
+  "held_leaf": {
+   "all": {
+    "n": 2111,
+    "roles_r_n": [
+     [
+      94,
+      18
+     ],
+     [
+      389,
+      1610
+     ]
+    ],
+    "gain": 0.04676885189730016
+   },
+   "arms": [
+    {
+     "held": 0,
+     "dev_leaves": 53,
+     "held_leaves": 42,
+     "offsets_terminal_inside": [
+      0.09197057929572712,
+      -1.6529658635103375
+     ],
+     "n": 965,
+     "roles_r_n": [
+      [
+       41,
+       9
+      ],
+      [
+       185,
+       730
+      ]
+     ],
+     "gain": 0.043623691254907365
+    },
+    {
+     "held": 1,
+     "dev_leaves": 42,
+     "held_leaves": 53,
+     "offsets_terminal_inside": [
+      0.18930063031402866,
+      -1.4671128990388889
+     ],
+     "n": 1146,
+     "roles_r_n": [
+      [
+       53,
+       9
+      ],
+      [
+       204,
+       880
+      ]
+     ],
+     "gain": 0.049417263782037556
+    }
+   ],
+   "leaf_groups": 95,
+   "bootstrap_percentiles": [
+    0.031591367329144644,
+    0.06573807959833763
+   ],
+   "posthoc_subset_scores_using_same_fitted_predictions": {
+    "no_illustration_gap_on_source_row": {
+     "n": 1886,
+     "roles_r_n": [
+      [
+       86,
+       14
+      ],
+      [
+       343,
+       1443
+      ]
+     ],
+     "gain": 0.049288625417733115
+    },
+    "not_last_group_of_source_row": {
+     "n": 1905,
+     "roles_r_n": [
+      [
+       64,
+       9
+      ],
+      [
+       380,
+       1452
+      ]
+     ],
+     "gain": 0.03519084434005943
+    },
+    "unseen_exact_word": {
+     "n": 389,
+     "roles_r_n": [
+      [
+       70,
+       18
+      ],
+      [
+       78,
+       223
+      ]
+     ],
+     "gain": 0.1768801301378179
+    },
+    "unseen_masked_word": {
+     "n": 347,
+     "roles_r_n": [
+      [
+       66,
+       14
+      ],
+      [
+       50,
+       217
+      ]
+     ],
+     "gain": 0.20908894172633385
+    },
+    "unseen_stem": {
+     "n": 112,
+     "roles_r_n": [
+      [
+       7,
+       0
+      ],
+      [
+       19,
+       86
+      ]
+     ],
+     "gain": 0.08909063663076022
+    }
+   }
+  }
+ }
+}
