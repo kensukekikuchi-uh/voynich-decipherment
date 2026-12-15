@@ -1,0 +1,19 @@
+name	sha256_or_availability	url	role
+Edwards-post	web full primary source; direct endpoint blocked public extractor	https://drroberthedwards.substack.com/p/voynich-glimmers-of-meaning	2026-09-07; text and formulas specified by author
+Edwards-table	0d71683e53572ba5da6cbdc2ea6a53b8e354d393505f709dffb987b9494e6c05	https://substack-post-media.s3.amazonaws.com/public/images/8169ff38-d470-42df-a656-5560293b4ef1_825x183.jpeg	original author output calibration
+Edwards-gloss	c99f13ac57676fb9eeb31e667270926c8431078ed07c4a00823ac46eeec1e751	https://substack-post-media.s3.amazonaws.com/public/images/42b28883-7bbe-40a7-961b-0acf4ebbc12d_825x174.jpeg	proposed gloss, not ground truth
+Edwards-f95v1.5	6c92f385e274a674cf530299454c2cee8268932f9ee90bc6cfb1b9e493b0c344	https://substack-post-media.s3.amazonaws.com/public/images/5285cfd0-6e07-4cb4-8a0e-db19f274f759_646x115.jpeg	second disclosed example, not a transfer test
+GC2a-n	b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f	https://www.voynich.nu/data/GC2a-n.txt	lookup frozen local calendar/GC2a-n.txt
+IT2a-n	7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5	https://www.voynich.nu/data/IT2a-n.txt	lookup frozen local calendar/IT2a-n.txt
+ZL3b-n	bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc	https://www.voynich.nu/data/ZL3b-n.txt	lookup frozen local ZL3b-n.txt
+RF1b-e	e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782	https://www.voynich.nu/data/RF1b-e.txt	lookup frozen local calendar/RF1b-e.txt
+Yale-manifest	317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309	https://collections.library.yale.edu/manifests/2002046	catalogue and IIIF leaf image mapping (manifest bytes may later change)
+Yale-f80v	29c94fba8ec872eb71faab93fc4a02e09cd4ef31d1b9001bd44f011d141cfb0b	https://collections.library.yale.edu/iiif/2/1006219/full/full/0/default.jpg	target
+Yale-f81r	e5e83f606eb9c3089051035f53ea694bcb1dadb5a93ee0064019c903ec6802fe	https://collections.library.yale.edu/iiif/2/1006220/full/full/0/default.jpg	fixed other leaf
+DSAL-steingass-tu	b3edf77cb19f7e059b340c003eab826983df69f66e0ccec28ec4a9e78d4d6835	https://dsal.uchicago.edu/cgi-bin/app/steingass_query.py?qs=%D8%AA%D9%88&searchhws=yes&matchtype=exact	both different readings, p.332
+Ouseley-manifest	3f3460df1504891caebc25f4514fd5dc6eb987dae23ada49787f574b80ec0578	https://iiif.bodleian.ox.ac.uk/iiif/manifest/44c54e4b-d102-4329-97cc-9607bdd9bee1.json	Bodleian manuscript mapping
+Ouseley-2v	850dc642d79c2a4400baff77ae011843b3877305149c6895898dd4d147162290	https://iiif.bodleian.ox.ac.uk/iiif/image/b20d5b5a-c29a-4c8e-9e58-56f34b4a3eca/full/1800,/0/default.jpg	dated positive, lines 1–2 of quatrain 2
+Ouseley-3r	0ac40b1973be5025745aba8d79d1a05a4d83c90ab5b05d2a16e033b53694540b	https://iiif.bodleian.ox.ac.uk/iiif/image/22c3bf21-e070-468c-9d45-b88c56e24b8d/full/1800,/0/default.jpg	same quatrain lines 3–4
+Ouseley-42r	3f0c28a9d5a3872cc0547d4ce6770436a995d96e45946fddd2b77f5cde517b2e	https://iiif.bodleian.ox.ac.uk/iiif/image/adb19bda-d0bc-454f-a2b9-faf07665c8bf/full/1300,/0/default.jpg	colophon 865 AH, Shiraz
+Jami-Ganjoor-zip	134e536e52692f9bd900033eb42d5d850566bc77ea8824766e930fc03b870f7a	https://downloads.sourceforge.net/project/ganjoor/gdb/jami.zip	read-only archive; metadata on https://ganjoor.net/faq?id=11
+Jami-Ganjoor-sqlite	db7835c09f412197e9b4c6870deb29b87db37abd530d1b4322afb836b964e0a3	inner member jami.gdb	3619840 bytes, March 2017 ZIP timestamp; only Haft Awrang original books and descendants
