@@ -1,0 +1,476 @@
+{
+  "figure": {
+    "url": "https://www.bibliotecapleyades.net/imagenes_ciencia2/manuscrito11_01.jpg",
+    "sha256": "017b688088e086cda3bfc1219dda0a45f1c19b3944f1472c312daad718d20f37",
+    "blind": "c1522f29a999c2784d0e1ddef0fb40ebb578abd5927b7a24252b72b0a7767a21"
+  },
+  "loci": {
+    "ZL": {
+      "total": 5385,
+      "eligible": 4422,
+      "source": "ZL3b-n.txt",
+      "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "search": {
+        "upper": {
+          "primary": "kooiincheofchorotaiinodainchordairshty",
+          "strict": [],
+          "admitted": {
+            "kooiincheofchorotaiinodainchordairshty": [],
+            "kooiincheofchorotaiinodainchordaisshty": [],
+            "kooiincheopchorotaiinodainchordairshty": [
+              "f2v.1"
+            ],
+            "kooiincheopchorotaiinodainchordaisshty": [],
+            "kooiincheocfhchorotaiinodainchordairshty": [],
+            "kooiincheocfhchorotaiinodainchordaisshty": []
+          },
+          "distance": 1,
+          "nearest": [
+            {
+              "loc": "f2v.1",
+              "transcribed": "kooiin.cheo,pchor.otaiin,odain.chor<->dair.shty"
+            }
+          ]
+        },
+        "lower": {
+          "primary": "kchykchyshosholqotcholoeeesqotychordaiin",
+          "strict": [],
+          "admitted": {
+            "kchykchyshosholqotcholoeeesqotychordaiin": [],
+            "kchykchyshosholqotcholoeeerqotychordaiin": []
+          },
+          "distance": 1,
+          "nearest": [
+            {
+              "loc": "f2v.2",
+              "transcribed": "kcho,kchy.sho.shol.qotcho.loeees.qoty<->chor.daiin"
+            }
+          ]
+        }
+      }
+    },
+    "IT": {
+      "total": 5215,
+      "eligible": 5100,
+      "source": "IT2a-n.txt",
+      "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+      "search": {
+        "upper": {
+          "primary": "kooiincheofchorotaiinodainchordairshty",
+          "strict": [],
+          "admitted": {
+            "kooiincheofchorotaiinodainchordairshty": [],
+            "kooiincheofchorotaiinodainchordaisshty": [],
+            "kooiincheopchorotaiinodainchordairshty": [
+              "f2v.1"
+            ],
+            "kooiincheopchorotaiinodainchordaisshty": [],
+            "kooiincheocfhchorotaiinodainchordairshty": [],
+            "kooiincheocfhchorotaiinodainchordaisshty": []
+          },
+          "distance": 1,
+          "nearest": [
+            {
+              "loc": "f2v.1",
+              "transcribed": "kooiin.cheo.pchor.otaiin.o.dain.chor<->dair.shty"
+            }
+          ]
+        },
+        "lower": {
+          "primary": "kchykchyshosholqotcholoeeesqotychordaiin",
+          "strict": [],
+          "admitted": {
+            "kchykchyshosholqotcholoeeesqotychordaiin": [],
+            "kchykchyshosholqotcholoeeerqotychordaiin": []
+          },
+          "distance": 1,
+          "nearest": [
+            {
+              "loc": "f2v.2",
+              "transcribed": "kcho.kchy.sho.shol.qotcho.loeees.qoty<->chor.daiin"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "letter_transfer": {
+    "n": 25,
+    "counts": {
+      "single_in": 15,
+      "single_out": 2,
+      "multi_in": 3,
+      "unseen": 5
+    },
+    "tests": [
+      {
+        "unit": 1,
+        "source": "k",
+        "candidates": [
+          "fl"
+        ],
+        "expected": "fl",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 2,
+        "source": "ch",
+        "candidates": [
+          "et"
+        ],
+        "expected": "et",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 3,
+        "source": "y",
+        "candidates": [
+          "con"
+        ],
+        "expected": "cum",
+        "judgment": "single_out"
+      },
+      {
+        "unit": 4,
+        "source": "k",
+        "candidates": [
+          "fl"
+        ],
+        "expected": "fl",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 5,
+        "source": "ch",
+        "candidates": [
+          "et"
+        ],
+        "expected": "et",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 6,
+        "source": "y",
+        "candidates": [
+          "con"
+        ],
+        "expected": "con",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 7,
+        "source": "sh",
+        "candidates": [
+          "eamt"
+        ],
+        "expected": "eamt",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 8,
+        "source": "o",
+        "candidates": [
+          "d",
+          "oz"
+        ],
+        "expected": "d",
+        "judgment": "multi_in"
+      },
+      {
+        "unit": 9,
+        "source": "sh",
+        "candidates": [
+          "eamt"
+        ],
+        "expected": "eius",
+        "judgment": "single_out"
+      },
+      {
+        "unit": 10,
+        "source": "ol",
+        "candidates": [],
+        "expected": "dq",
+        "judgment": "unseen"
+      },
+      {
+        "unit": 11,
+        "source": "qo",
+        "candidates": [],
+        "expected": "ad",
+        "judgment": "unseen"
+      },
+      {
+        "unit": 12,
+        "source": "t",
+        "candidates": [
+          "ar"
+        ],
+        "expected": "ar",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 13,
+        "source": "ch",
+        "candidates": [
+          "et"
+        ],
+        "expected": "et",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 14,
+        "source": "ol",
+        "candidates": [],
+        "expected": "dq",
+        "judgment": "unseen"
+      },
+      {
+        "unit": 15,
+        "source": "o",
+        "candidates": [
+          "d",
+          "oz"
+        ],
+        "expected": "d",
+        "judgment": "multi_in"
+      },
+      {
+        "unit": 16,
+        "source": "eees",
+        "candidates": [],
+        "expected": "iii½",
+        "judgment": "unseen"
+      },
+      {
+        "unit": 17,
+        "source": "qo",
+        "candidates": [],
+        "expected": "ad",
+        "judgment": "unseen"
+      },
+      {
+        "unit": 18,
+        "source": "t",
+        "candidates": [
+          "ar"
+        ],
+        "expected": "ar",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 19,
+        "source": "y",
+        "candidates": [
+          "con"
+        ],
+        "expected": "con",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 20,
+        "source": "ch",
+        "candidates": [
+          "et"
+        ],
+        "expected": "et",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 21,
+        "source": "o",
+        "candidates": [
+          "d",
+          "oz"
+        ],
+        "expected": "d",
+        "judgment": "multi_in"
+      },
+      {
+        "unit": 22,
+        "source": "r",
+        "candidates": [
+          "ris"
+        ],
+        "expected": "ris",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 23,
+        "source": "d",
+        "candidates": [
+          "s"
+        ],
+        "expected": "s",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 24,
+        "source": "a",
+        "candidates": [
+          "a"
+        ],
+        "expected": "a",
+        "judgment": "single_in"
+      },
+      {
+        "unit": 25,
+        "source": "iin",
+        "candidates": [
+          "iij"
+        ],
+        "expected": "iij",
+        "judgment": "single_in"
+      }
+    ]
+  },
+  "con_cum": {
+    "single_in": 16,
+    "multi_in": 3,
+    "single_out": 1,
+    "unseen": 5
+  },
+  "maximal_repeats": [
+    {
+      "first": [
+        "upper",
+        9
+      ],
+      "second": [
+        "upper",
+        20
+      ],
+      "n": 3,
+      "unit": [
+        "ch",
+        "o",
+        "r"
+      ],
+      "abr1": [
+        "et",
+        "d",
+        "ris"
+      ],
+      "abr2": [
+        "et",
+        "d",
+        "ris"
+      ],
+      "same": true
+    },
+    {
+      "first": [
+        "upper",
+        9
+      ],
+      "second": [
+        "lower",
+        20
+      ],
+      "n": 3,
+      "unit": [
+        "ch",
+        "o",
+        "r"
+      ],
+      "abr1": [
+        "et",
+        "d",
+        "ris"
+      ],
+      "abr2": [
+        "et",
+        "d",
+        "ris"
+      ],
+      "same": true
+    },
+    {
+      "first": [
+        "upper",
+        20
+      ],
+      "second": [
+        "lower",
+        20
+      ],
+      "n": 5,
+      "unit": [
+        "ch",
+        "o",
+        "r",
+        "d",
+        "a"
+      ],
+      "abr1": [
+        "et",
+        "d",
+        "ris",
+        "s",
+        "a"
+      ],
+      "abr2": [
+        "et",
+        "d",
+        "ris",
+        "s",
+        "a"
+      ],
+      "same": true
+    },
+    {
+      "first": [
+        "lower",
+        1
+      ],
+      "second": [
+        "lower",
+        4
+      ],
+      "n": 3,
+      "unit": [
+        "k",
+        "ch",
+        "y"
+      ],
+      "abr1": [
+        "fl",
+        "et",
+        "cum"
+      ],
+      "abr2": [
+        "fl",
+        "et",
+        "con"
+      ],
+      "same": false
+    }
+  ],
+  "photo": {
+    "readers": {
+      "A": {
+        "correct": {
+          "o": 5,
+          "y": 4
+        },
+        "selected": {
+          "target1": "o",
+          "target2": "y"
+        }
+      },
+      "B": {
+        "correct": {
+          "o": 5,
+          "y": 4
+        },
+        "selected": {
+          "target1": "?",
+          "target2": "y"
+        }
+      }
+    },
+    "passed_controls": true,
+    "both_resolved_and_agree": false,
+    "eligible": false,
+    "photo_sha256": "7d9a17e25226130238ff699dde04cc4d5db0597177878dd9302bdcc219f0b055"
+  }
+}
