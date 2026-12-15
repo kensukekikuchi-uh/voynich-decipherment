@@ -1,0 +1,955 @@
+{
+ "source": "https://www.academia.edu/39776000/A_Proposal_for_Reading_the_Voynich_Manuscript",
+ "photos": {
+  "f1v": {
+   "url": "https://collections.library.yale.edu/iiif/2/1006077/full/full/0/default.jpg",
+   "size": [
+    2804,
+    3797
+   ],
+   "sha256": "43065eacad8a743816eb2b7d9acd8cf882a9bb498f1cea84602d12fede99f77d"
+  },
+  "f9v": {
+   "url": "https://collections.library.yale.edu/iiif/2/1006093/full/full/0/default.jpg",
+   "size": [
+    2812,
+    3797
+   ],
+   "sha256": "790a7493a31133cf9375fb7471d1d1167df4988bcadeb74ea2528a0ba562e693"
+  }
+ },
+ "author": {
+  "f1v.1": [
+   3,
+   4
+  ],
+  "f1v.2": [
+   3,
+   4
+  ],
+  "f1v.3": [
+   4,
+   4
+  ],
+  "f1v.4": [
+   4,
+   2
+  ],
+  "f1v.5": [
+   4,
+   5
+  ],
+  "f1v.6": [
+   5,
+   5
+  ],
+  "f1v.7": [
+   5,
+   6
+  ],
+  "f1v.8": [
+   6,
+   5
+  ],
+  "f1v.9": [
+   6,
+   5
+  ],
+  "f1v.10": [
+   7
+  ],
+  "f9v.1": [
+   10
+  ],
+  "f9v.2": [
+   8,
+   3
+  ],
+  "f9v.3": [
+   7,
+   2
+  ],
+  "f9v.4": [
+   7
+  ],
+  "f9v.5": [
+   7,
+   3
+  ],
+  "f9v.6": [
+   4,
+   1,
+   1,
+   1,
+   1
+  ],
+  "f9v.7": [
+   5,
+   1,
+   1,
+   1
+  ],
+  "f9v.8": [
+   4,
+   1
+  ],
+  "f9v.9": [
+   5,
+   2
+  ],
+  "f9v.10": [
+   5
+  ],
+  "f9v.11": [
+   4
+  ],
+  "f9v.12": [
+   3
+  ]
+ },
+ "versions": {
+  "ZL-join": {
+   "source": "ZL3b-n.txt",
+   "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "training": {
+    "f1v.5": "chey",
+    "f1v.4": "sochey",
+    "f1v.6": "dolchey",
+    "f1v.2": null,
+    "f1v.3": "dksheey",
+    "f1v.1": null,
+    "f1v.10": null
+   },
+   "primary": {
+    "status": "missing",
+    "missing": [
+     "f1v.2",
+     "f1v.1",
+     "f1v.10"
+    ],
+    "score": "no prediction"
+   },
+   "secondary": {
+    "status": "one prediction",
+    "candidates": [
+     {
+      "I": "ch",
+      "O": "e",
+      "Nu": "y",
+      "N": "y",
+      "pred": "cheey"
+     }
+    ],
+    "pred": [
+     "cheey"
+    ],
+    "failures": [
+     {
+      "I": "c",
+      "O": "h",
+      "Nu": "ey",
+      "first_failure": "f1v.3"
+     },
+     {
+      "I": "c",
+      "O": "he",
+      "Nu": "y",
+      "first_failure": "f1v.3"
+     }
+    ],
+    "score": "ineligible target"
+   },
+   "group_sizes": {
+    "f1v.1": [
+     3,
+     3
+    ],
+    "f1v.2": [
+     4,
+     4
+    ],
+    "f1v.3": [
+     3,
+     4
+    ],
+    "f1v.4": [
+     4,
+     2
+    ],
+    "f1v.5": [
+     4,
+     5
+    ],
+    "f1v.6": [
+     4,
+     5
+    ],
+    "f1v.7": [
+     5,
+     5
+    ],
+    "f1v.8": [
+     4,
+     5
+    ],
+    "f1v.9": [
+     5,
+     5
+    ],
+    "f1v.10": [
+     4,
+     3
+    ],
+    "f9v.1": [
+     10
+    ],
+    "f9v.2": [
+     8,
+     3
+    ],
+    "f9v.3": [
+     7,
+     2
+    ],
+    "f9v.4": [
+     6
+    ],
+    "f9v.5": [
+     6,
+     1,
+     2
+    ],
+    "f9v.6": [
+     4,
+     1,
+     2,
+     1
+    ],
+    "f9v.7": [
+     5,
+     1,
+     1,
+     1
+    ],
+    "f9v.8": [
+     4,
+     1
+    ],
+    "f9v.9": [
+     5,
+     1
+    ],
+    "f9v.10": [
+     5
+    ],
+    "f9v.11": [
+     3
+    ],
+    "f9v.12": [
+     3
+    ]
+   },
+   "controls": {
+    "d.u.ura": {
+     "f1v": {
+      "positions": {
+       "f1v.4:1:3": "dair",
+       "f1v.5:1:3": "dair",
+       "f1v.8:2:5": "daiin"
+      },
+      "valid_types": [
+       "daiin",
+       "dair"
+      ],
+      "other_n": 42,
+      "other_freq": {
+       "daiin": 0,
+       "dair": 0
+      }
+     },
+     "f9v": {
+      "positions": {
+       "f9v.1:1:5": "daiin",
+       "f9v.1:1:10": "daiin",
+       "f9v.3:1:4": "daiin",
+       "f9v.3:2:2": "daiin",
+       "f9v.5:2:3": null,
+       "f9v.6:2:1": null,
+       "f9v.7:1:5": "daiin",
+       "f9v.8:1:2": "daiin",
+       "f9v.9:1:1": "daiin"
+      },
+      "valid_types": [
+       "daiin"
+      ],
+      "other_n": 49,
+      "other_freq": {
+       "daiin": 0,
+       "dair": 0
+      }
+     },
+     "intersection": [
+      "daiin"
+     ]
+    },
+    "i.e.s": {
+     "f1v": {
+      "positions": {
+       "f1v.6:1:2": null,
+       "f1v.8:1:5": null,
+       "f1v.8:2:4": "chol",
+       "f1v.9:1:3": null
+      },
+      "valid_types": [
+       "chol"
+      ],
+      "other_n": 44,
+      "other_freq": {
+       "chol": 1
+      }
+     },
+     "f9v": {
+      "positions": {
+       "f9v.2:1:5": "chol",
+       "f9v.7:1:2": "chol",
+       "f9v.7:1:3": "chol",
+       "f9v.10:1:3": "chol"
+      },
+      "valid_types": [
+       "chol"
+      ],
+      "other_n": 52,
+      "other_freq": {
+       "chol": 0
+      }
+     },
+     "intersection": [
+      "chol"
+     ]
+    }
+   },
+   "unusable": {
+    "group_count_in_span": 10,
+    "nonbasic_unknown_or_empty": 1,
+    "span_count": 3
+   },
+   "eligible_groups": 101
+  },
+  "ZL-split": {
+   "source": "ZL3b-n.txt",
+   "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "training": {
+    "f1v.5": "chey",
+    "f1v.4": "sochey",
+    "f1v.6": "dolchey",
+    "f1v.2": null,
+    "f1v.3": "dksheey",
+    "f1v.1": null,
+    "f1v.10": null
+   },
+   "primary": {
+    "status": "missing",
+    "missing": [
+     "f1v.2",
+     "f1v.1",
+     "f1v.10"
+    ],
+    "score": "no prediction"
+   },
+   "group_sizes": {
+    "f1v.1": [
+     3,
+     6
+    ],
+    "f1v.2": [
+     4,
+     4
+    ],
+    "f1v.3": [
+     4,
+     4
+    ],
+    "f1v.4": [
+     4,
+     2
+    ],
+    "f1v.5": [
+     4,
+     5
+    ],
+    "f1v.6": [
+     6,
+     5
+    ],
+    "f1v.7": [
+     6,
+     6
+    ],
+    "f1v.8": [
+     5,
+     5
+    ],
+    "f1v.9": [
+     6,
+     6
+    ],
+    "f1v.10": [
+     4,
+     3
+    ],
+    "f9v.1": [
+     10
+    ],
+    "f9v.2": [
+     8,
+     3
+    ],
+    "f9v.3": [
+     7,
+     2
+    ],
+    "f9v.4": [
+     8
+    ],
+    "f9v.5": [
+     6,
+     1,
+     2
+    ],
+    "f9v.6": [
+     4,
+     1,
+     2,
+     1
+    ],
+    "f9v.7": [
+     5,
+     1,
+     1,
+     1
+    ],
+    "f9v.8": [
+     4,
+     1
+    ],
+    "f9v.9": [
+     5,
+     1
+    ],
+    "f9v.10": [
+     5
+    ],
+    "f9v.11": [
+     4
+    ],
+    "f9v.12": [
+     3
+    ]
+   },
+   "controls": {
+    "d.u.ura": {
+     "f1v": {
+      "positions": {
+       "f1v.4:1:3": "dair",
+       "f1v.5:1:3": "dair",
+       "f1v.8:2:5": "daiin"
+      },
+      "valid_types": [
+       "daiin",
+       "dair"
+      ],
+      "other_n": 49,
+      "other_freq": {
+       "daiin": 0,
+       "dair": 0
+      }
+     },
+     "f9v": {
+      "positions": {
+       "f9v.1:1:5": "daiin",
+       "f9v.1:1:10": "daiin",
+       "f9v.3:1:4": "daiin",
+       "f9v.3:2:2": "daiin",
+       "f9v.5:2:3": null,
+       "f9v.6:2:1": null,
+       "f9v.7:1:5": "daiin",
+       "f9v.8:1:2": "daiin",
+       "f9v.9:1:1": "daiin"
+      },
+      "valid_types": [
+       "daiin"
+      ],
+      "other_n": 53,
+      "other_freq": {
+       "daiin": 0,
+       "dair": 0
+      }
+     },
+     "intersection": [
+      "daiin"
+     ]
+    },
+    "i.e.s": {
+     "f1v": {
+      "positions": {
+       "f1v.6:1:2": null,
+       "f1v.8:1:5": null,
+       "f1v.8:2:4": "chol",
+       "f1v.9:1:3": "chol"
+      },
+      "valid_types": [
+       "chol"
+      ],
+      "other_n": 50,
+      "other_freq": {
+       "chol": 1
+      }
+     },
+     "f9v": {
+      "positions": {
+       "f9v.2:1:5": "chol",
+       "f9v.7:1:2": "chol",
+       "f9v.7:1:3": "chol",
+       "f9v.10:1:3": "chol"
+      },
+      "valid_types": [
+       "chol"
+      ],
+      "other_n": 56,
+      "other_freq": {
+       "chol": 0
+      }
+     },
+     "intersection": [
+      "chol"
+     ]
+    }
+   },
+   "unusable": {
+    "group_count_in_span": 8,
+    "span_count": 3
+   },
+   "eligible_groups": 112
+  },
+  "IT-join": {
+   "source": "IT2a-n.txt",
+   "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+   "training": {
+    "f1v.5": "chey",
+    "f1v.4": "sochey",
+    "f1v.6": "dolchey",
+    "f1v.2": null,
+    "f1v.3": "dksheey",
+    "f1v.1": "oltchey",
+    "f1v.10": null
+   },
+   "primary": {
+    "status": "missing",
+    "missing": [
+     "f1v.2",
+     "f1v.10"
+    ],
+    "score": "no prediction"
+   },
+   "secondary": {
+    "status": "one prediction",
+    "candidates": [
+     {
+      "I": "ch",
+      "O": "e",
+      "Nu": "y",
+      "N": "y",
+      "pred": "cheey"
+     }
+    ],
+    "pred": [
+     "cheey"
+    ],
+    "failures": [
+     {
+      "I": "c",
+      "O": "h",
+      "Nu": "ey",
+      "first_failure": "f1v.3"
+     },
+     {
+      "I": "c",
+      "O": "he",
+      "Nu": "y",
+      "first_failure": "f1v.3"
+     }
+    ],
+    "score": "ineligible target"
+   },
+   "group_sizes": {
+    "f1v.1": [
+     3,
+     4
+    ],
+    "f1v.2": [
+     4,
+     4
+    ],
+    "f1v.3": [
+     5,
+     4
+    ],
+    "f1v.4": [
+     4,
+     2
+    ],
+    "f1v.5": [
+     4,
+     5
+    ],
+    "f1v.6": [
+     5,
+     5
+    ],
+    "f1v.7": [
+     6,
+     6
+    ],
+    "f1v.8": [
+     6,
+     5
+    ],
+    "f1v.9": [
+     6,
+     5
+    ],
+    "f1v.10": [
+     4,
+     3
+    ],
+    "f9v.1": [
+     10
+    ],
+    "f9v.2": [
+     8,
+     3
+    ],
+    "f9v.3": [
+     7,
+     2
+    ],
+    "f9v.4": [
+     7
+    ],
+    "f9v.5": [
+     6,
+     1,
+     2
+    ],
+    "f9v.6": [
+     4,
+     1,
+     1,
+     2
+    ],
+    "f9v.7": [
+     4,
+     1,
+     1,
+     1
+    ],
+    "f9v.8": [
+     4,
+     1
+    ],
+    "f9v.9": [
+     5,
+     1
+    ],
+    "f9v.10": [
+     5
+    ],
+    "f9v.11": [
+     4
+    ],
+    "f9v.12": [
+     3
+    ]
+   },
+   "controls": {
+    "d.u.ura": {
+     "f1v": {
+      "positions": {
+       "f1v.4:1:3": "dair",
+       "f1v.5:1:3": "dair",
+       "f1v.8:2:5": "daiin"
+      },
+      "valid_types": [
+       "daiin",
+       "dair"
+      ],
+      "other_n": 65,
+      "other_freq": {
+       "daiin": 0,
+       "dair": 0
+      }
+     },
+     "f9v": {
+      "positions": {
+       "f9v.1:1:5": "daiin",
+       "f9v.1:1:10": "daiin",
+       "f9v.3:1:4": "daiin",
+       "f9v.3:2:2": "daiin",
+       "f9v.5:2:3": null,
+       "f9v.6:2:1": null,
+       "f9v.7:1:5": null,
+       "f9v.8:1:2": "daiin",
+       "f9v.9:1:1": "daiin"
+      },
+      "valid_types": [
+       "daiin"
+      ],
+      "other_n": 56,
+      "other_freq": {
+       "daiin": 0,
+       "dair": 0
+      }
+     },
+     "intersection": [
+      "daiin"
+     ]
+    },
+    "i.e.s": {
+     "f1v": {
+      "positions": {
+       "f1v.6:1:2": "chol",
+       "f1v.8:1:5": "chol",
+       "f1v.8:2:4": "chol",
+       "f1v.9:1:3": "chol"
+      },
+      "valid_types": [
+       "chol"
+      ],
+      "other_n": 64,
+      "other_freq": {
+       "chol": 1
+      }
+     },
+     "f9v": {
+      "positions": {
+       "f9v.2:1:5": "chol",
+       "f9v.7:1:2": null,
+       "f9v.7:1:3": null,
+       "f9v.10:1:3": "chol"
+      },
+      "valid_types": [
+       "chol"
+      ],
+      "other_n": 60,
+      "other_freq": {
+       "chol": 0
+      }
+     },
+     "intersection": [
+      "chol"
+     ]
+    }
+   },
+   "unusable": {
+    "group_count_in_span": 5,
+    "span_count": 3
+   },
+   "eligible_groups": 130
+  },
+  "IT-split": {
+   "source": "IT2a-n.txt",
+   "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+   "training": {
+    "f1v.5": "chey",
+    "f1v.4": "sochey",
+    "f1v.6": "dolchey",
+    "f1v.2": null,
+    "f1v.3": "dksheey",
+    "f1v.1": "oltchey",
+    "f1v.10": null
+   },
+   "primary": {
+    "status": "missing",
+    "missing": [
+     "f1v.2",
+     "f1v.10"
+    ],
+    "score": "no prediction"
+   },
+   "group_sizes": {
+    "f1v.1": [
+     3,
+     4
+    ],
+    "f1v.2": [
+     4,
+     4
+    ],
+    "f1v.3": [
+     5,
+     4
+    ],
+    "f1v.4": [
+     4,
+     2
+    ],
+    "f1v.5": [
+     4,
+     5
+    ],
+    "f1v.6": [
+     5,
+     5
+    ],
+    "f1v.7": [
+     6,
+     6
+    ],
+    "f1v.8": [
+     6,
+     5
+    ],
+    "f1v.9": [
+     6,
+     5
+    ],
+    "f1v.10": [
+     4,
+     3
+    ],
+    "f9v.1": [
+     10
+    ],
+    "f9v.2": [
+     8,
+     3
+    ],
+    "f9v.3": [
+     7,
+     2
+    ],
+    "f9v.4": [
+     7
+    ],
+    "f9v.5": [
+     6,
+     1,
+     2
+    ],
+    "f9v.6": [
+     4,
+     1,
+     1,
+     2
+    ],
+    "f9v.7": [
+     4,
+     1,
+     1,
+     1
+    ],
+    "f9v.8": [
+     4,
+     1
+    ],
+    "f9v.9": [
+     5,
+     1
+    ],
+    "f9v.10": [
+     5
+    ],
+    "f9v.11": [
+     4
+    ],
+    "f9v.12": [
+     3
+    ]
+   },
+   "controls": {
+    "d.u.ura": {
+     "f1v": {
+      "positions": {
+       "f1v.4:1:3": "dair",
+       "f1v.5:1:3": "dair",
+       "f1v.8:2:5": "daiin"
+      },
+      "valid_types": [
+       "daiin",
+       "dair"
+      ],
+      "other_n": 65,
+      "other_freq": {
+       "daiin": 0,
+       "dair": 0
+      }
+     },
+     "f9v": {
+      "positions": {
+       "f9v.1:1:5": "daiin",
+       "f9v.1:1:10": "daiin",
+       "f9v.3:1:4": "daiin",
+       "f9v.3:2:2": "daiin",
+       "f9v.5:2:3": null,
+       "f9v.6:2:1": null,
+       "f9v.7:1:5": null,
+       "f9v.8:1:2": "daiin",
+       "f9v.9:1:1": "daiin"
+      },
+      "valid_types": [
+       "daiin"
+      ],
+      "other_n": 56,
+      "other_freq": {
+       "daiin": 0,
+       "dair": 0
+      }
+     },
+     "intersection": [
+      "daiin"
+     ]
+    },
+    "i.e.s": {
+     "f1v": {
+      "positions": {
+       "f1v.6:1:2": "chol",
+       "f1v.8:1:5": "chol",
+       "f1v.8:2:4": "chol",
+       "f1v.9:1:3": "chol"
+      },
+      "valid_types": [
+       "chol"
+      ],
+      "other_n": 64,
+      "other_freq": {
+       "chol": 1
+      }
+     },
+     "f9v": {
+      "positions": {
+       "f9v.2:1:5": "chol",
+       "f9v.7:1:2": null,
+       "f9v.7:1:3": null,
+       "f9v.10:1:3": "chol"
+      },
+      "valid_types": [
+       "chol"
+      ],
+      "other_n": 60,
+      "other_freq": {
+       "chol": 0
+      }
+     },
+     "intersection": [
+      "chol"
+     ]
+    }
+   },
+   "unusable": {
+    "group_count_in_span": 5,
+    "span_count": 3
+   },
+   "eligible_groups": 130
+  }
+ }
+}
