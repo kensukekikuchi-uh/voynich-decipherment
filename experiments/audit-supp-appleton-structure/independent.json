@@ -1,0 +1,2356 @@
+{
+ "D2": {
+  "K_excluded": {
+   "7": true,
+   "9": true,
+   "10": true,
+   "36": true,
+   "37": false
+  },
+  "MI": 5.449173480114039,
+  "distinct": 21531,
+  "minimum_K_not_excluded": 37,
+  "pairs": 25781,
+  "phase_plus_catchall": 0.007473510572876048,
+  "regenerated_shuffles_from_frozen": {
+   "global": {
+    "implied_bound_range": [
+     41,
+     43
+    ],
+    "n": 199,
+    "nAtLeast": 199
+   },
+   "local": {
+    "implied_bound_range": [
+     41,
+     43
+    ],
+    "n": 199,
+    "nAtLeast": 199
+   }
+  },
+  "restricted_loss": 0.025128854273463674,
+  "restricted_n": 223,
+  "restricted_phase": 0.636979836518648,
+  "restricted_raw": 0.6621086907921117,
+  "singleton": 19558
+ },
+ "dimensions": {
+  "f2r": [
+   2691,
+   3770
+  ],
+  "f7v": [
+   2806,
+   3797
+  ]
+ },
+ "examples": [
+  [
+   "f1r",
+   "3",
+   "daiin"
+  ],
+  [
+   "f2r",
+   "5",
+   "daiin"
+  ],
+  [
+   "f7v",
+   "2",
+   "daiin"
+  ],
+  [
+   "f3r",
+   "4",
+   "shol"
+  ],
+  [
+   "f4v",
+   "1",
+   "shol"
+  ],
+  [
+   "f5r",
+   "6",
+   "chedy"
+  ],
+  [
+   "f9v",
+   "3",
+   "chedy"
+  ],
+  [
+   "f6r",
+   "2",
+   "qokeedy"
+  ],
+  [
+   "f8r",
+   "7",
+   "qokeedy"
+  ],
+  [
+   "f10v",
+   "1",
+   "cfhol"
+  ],
+  [
+   "f11r",
+   "5",
+   "cfhol"
+  ],
+  [
+   "f12r",
+   "4",
+   "olchedy"
+  ],
+  [
+   "f14r",
+   "3",
+   "qokain"
+  ],
+  [
+   "f2v",
+   "4",
+   "dain"
+  ],
+  [
+   "f5r",
+   "2",
+   "dain"
+  ],
+  [
+   "f15v",
+   "2",
+   "chol"
+  ],
+  [
+   "f16r",
+   "1",
+   "chol"
+  ]
+ ],
+ "hashes": {
+  "IT": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+  "LSI": "3f3f2af18cde10efe75c582f49b07b651c3397022fcbfa5854fecc424c121afa",
+  "RF": "eb857a1f353b18983fbc25b954e1bbce227a26d99cefabfda9206ff9b57644d2",
+  "VT": "e13ba5e073cae54722bc095db8eb9a1aa9c7105f45a70f66a0aad236077f2426",
+  "ZL": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "native": "826533a0760798acf5a4caa01ac29fe95eb1ed13a9fb26ac82900a8aea11d53f",
+  "native_f7v": "81fed5fa8e1b174ff1176899b76d08003148445bdc6f68f3c7f59f8c6729e841",
+  "paper": "c29b61295d8935519825fe9c266f87971549260782da688349b8f18c8d261196",
+  "yale": "317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309"
+ },
+ "later": {
+  "IT/join/later": {
+   "complete_rows": 3471,
+   "complete_words": 30364,
+   "p0_rows": 3519,
+   "tests": {
+    "lineEnd/base": {
+     "expected": 37.455018590389436,
+     "observed": 5,
+     "occurrences": 295,
+     "p_at_least": 0.9999999999998263,
+     "p_at_most": 1.6464019528200924e-12,
+     "rows": 3471,
+     "variable": 258,
+     "words": 30364
+    },
+    "lineStart/base": {
+     "expected": 106.48855775440813,
+     "observed": 163,
+     "occurrences": 842,
+     "p_at_least": 5.8799185185167755e-09,
+     "p_at_most": 0.999999996677874,
+     "rows": 3471,
+     "variable": 713,
+     "words": 30364
+    },
+    "parEnd/base": {
+     "expected": 8.023175857958467,
+     "observed": 3,
+     "occurrences": 48,
+     "p_at_least": 0.9932075656719954,
+     "p_at_most": 0.025476091676734244,
+     "rows": 633,
+     "variable": 44,
+     "words": 4086
+    },
+    "parStart/base": {
+     "expected": 9.870592316180552,
+     "observed": 4,
+     "occurrences": 91,
+     "p_at_least": 0.9922724824847651,
+     "p_at_most": 0.023784097414840475,
+     "rows": 639,
+     "variable": 83,
+     "words": 6123
+    }
+   }
+  },
+  "IT/split/later": {
+   "complete_rows": 3471,
+   "complete_words": 30364,
+   "p0_rows": 3519,
+   "tests": {
+    "lineEnd/base": {
+     "expected": 37.455018590389436,
+     "observed": 5,
+     "occurrences": 295,
+     "p_at_least": 0.9999999999998263,
+     "p_at_most": 1.6464019528200924e-12,
+     "rows": 3471,
+     "variable": 258,
+     "words": 30364
+    },
+    "lineEnd/compartment": {
+     "expected": 35.101393196175806,
+     "observed": 5,
+     "occurrences": 295,
+     "p_at_least": 0.9999999999997289,
+     "p_at_most": 3.0254649312538707e-12,
+     "rows": 3471,
+     "variable": 217,
+     "words": 30364
+    },
+    "lineEnd/compartment-edge": {
+     "expected": 12.61111111111111,
+     "observed": 5,
+     "occurrences": 295,
+     "p_at_least": 0.9999426697530869,
+     "p_at_most": 0.000508716992455419,
+     "rows": 3471,
+     "variable": 26,
+     "words": 30364
+    },
+    "lineEnd/compartment-size": {
+     "expected": 6.75,
+     "observed": 5,
+     "occurrences": 295,
+     "p_at_least": 1.0,
+     "p_at_most": 0.0625,
+     "rows": 3471,
+     "variable": 3,
+     "words": 30364
+    },
+    "lineEnd/edge": {
+     "expected": 13.433333333333334,
+     "observed": 5,
+     "occurrences": 295,
+     "p_at_least": 0.9999758504801104,
+     "p_at_most": 0.00022670267489711965,
+     "rows": 3471,
+     "variable": 29,
+     "words": 30364
+    },
+    "lineEnd/size": {
+     "expected": 6.75,
+     "observed": 5,
+     "occurrences": 295,
+     "p_at_least": 1.0,
+     "p_at_most": 0.0625,
+     "rows": 3471,
+     "variable": 3,
+     "words": 30364
+    },
+    "lineStart/base": {
+     "expected": 106.48855775440813,
+     "observed": 163,
+     "occurrences": 842,
+     "p_at_least": 5.8799185185167755e-09,
+     "p_at_most": 0.999999996677874,
+     "rows": 3471,
+     "variable": 713,
+     "words": 30364
+    },
+    "lineStart/compartment": {
+     "expected": 104.0410234934148,
+     "observed": 163,
+     "occurrences": 842,
+     "p_at_least": 6.796614922119549e-10,
+     "p_at_most": 0.9999999996326318,
+     "rows": 3471,
+     "variable": 651,
+     "words": 30364
+    },
+    "lineStart/compartment-edge": {
+     "expected": 171.45,
+     "observed": 163,
+     "occurrences": 842,
+     "p_at_least": 0.9702788513832796,
+     "p_at_most": 0.047166975413067774,
+     "rows": 3471,
+     "variable": 95,
+     "words": 30364
+    },
+    "lineStart/compartment-size": {
+     "expected": 168.58333333333334,
+     "observed": 163,
+     "occurrences": 842,
+     "p_at_least": 0.9956664509243435,
+     "p_at_most": 0.01477358076307509,
+     "rows": 3471,
+     "variable": 23,
+     "words": 30364
+    },
+    "lineStart/edge": {
+     "expected": 171.46666666666667,
+     "observed": 163,
+     "occurrences": 842,
+     "p_at_least": 0.9606671304919759,
+     "p_at_most": 0.059264450480715096,
+     "rows": 3471,
+     "variable": 112,
+     "words": 30364
+    },
+    "lineStart/size": {
+     "expected": 169.75,
+     "observed": 163,
+     "occurrences": 842,
+     "p_at_least": 0.9978161331557445,
+     "p_at_most": 0.007358667291240927,
+     "rows": 3471,
+     "variable": 28,
+     "words": 30364
+    },
+    "parEnd/base": {
+     "expected": 8.023175857958467,
+     "observed": 3,
+     "occurrences": 48,
+     "p_at_least": 0.9932075656719954,
+     "p_at_most": 0.025476091676734244,
+     "rows": 633,
+     "variable": 44,
+     "words": 4086
+    },
+    "parEnd/compartment": {
+     "expected": 8.580318715101324,
+     "observed": 3,
+     "occurrences": 48,
+     "p_at_least": 0.9981700040122164,
+     "p_at_most": 0.010026107423995519,
+     "rows": 633,
+     "variable": 41,
+     "words": 4086
+    },
+    "parEnd/compartment-edge": {
+     "expected": 3.3333333333333335,
+     "observed": 3,
+     "occurrences": 48,
+     "p_at_least": 0.8333333333333334,
+     "p_at_most": 0.5833333333333334,
+     "rows": 633,
+     "variable": 3,
+     "words": 4086
+    },
+    "parEnd/compartment-size": {
+     "expected": 3.0,
+     "observed": 3,
+     "occurrences": 48,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 633,
+     "variable": 0,
+     "words": 4086
+    },
+    "parEnd/edge": {
+     "expected": 3.3333333333333335,
+     "observed": 3,
+     "occurrences": 48,
+     "p_at_least": 0.8333333333333334,
+     "p_at_most": 0.5833333333333334,
+     "rows": 633,
+     "variable": 3,
+     "words": 4086
+    },
+    "parEnd/size": {
+     "expected": 3.0,
+     "observed": 3,
+     "occurrences": 48,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 633,
+     "variable": 0,
+     "words": 4086
+    },
+    "parStart/base": {
+     "expected": 9.870592316180552,
+     "observed": 4,
+     "occurrences": 91,
+     "p_at_least": 0.9922724824847651,
+     "p_at_most": 0.023784097414840475,
+     "rows": 639,
+     "variable": 83,
+     "words": 6123
+    },
+    "parStart/compartment": {
+     "expected": 9.802569652569652,
+     "observed": 4,
+     "occurrences": 91,
+     "p_at_least": 0.992416512144595,
+     "p_at_most": 0.02362572383427656,
+     "rows": 639,
+     "variable": 74,
+     "words": 6123
+    },
+    "parStart/compartment-edge": {
+     "expected": 2.3333333333333335,
+     "observed": 4,
+     "occurrences": 91,
+     "p_at_least": 0.08333333333333333,
+     "p_at_most": 1.0,
+     "rows": 639,
+     "variable": 3,
+     "words": 6123
+    },
+    "parStart/compartment-size": {
+     "expected": 3.5,
+     "observed": 4,
+     "occurrences": 91,
+     "p_at_least": 0.5,
+     "p_at_most": 1.0,
+     "rows": 639,
+     "variable": 1,
+     "words": 6123
+    },
+    "parStart/edge": {
+     "expected": 2.3333333333333335,
+     "observed": 4,
+     "occurrences": 91,
+     "p_at_least": 0.08333333333333333,
+     "p_at_most": 1.0,
+     "rows": 639,
+     "variable": 3,
+     "words": 6123
+    },
+    "parStart/size": {
+     "expected": 3.5,
+     "observed": 4,
+     "occurrences": 91,
+     "p_at_least": 0.5,
+     "p_at_most": 1.0,
+     "rows": 639,
+     "variable": 1,
+     "words": 6123
+    }
+   }
+  },
+  "RF/join/later": {
+   "complete_rows": 3484,
+   "complete_words": 30099,
+   "p0_rows": 3520,
+   "tests": {
+    "lineEnd/base": {
+     "expected": 33.72010417686888,
+     "observed": 4,
+     "occurrences": 262,
+     "p_at_least": 0.9999999999993423,
+     "p_at_most": 7.012608435166316e-12,
+     "rows": 3484,
+     "variable": 228,
+     "words": 30099
+    },
+    "lineStart/base": {
+     "expected": 101.90603367221014,
+     "observed": 169,
+     "occurrences": 799,
+     "p_at_least": 3.6288137108110477e-12,
+     "p_at_most": 0.999999999998167,
+     "rows": 3484,
+     "variable": 681,
+     "words": 30099
+    }
+   }
+  },
+  "RF/split/later": {
+   "complete_rows": 3484,
+   "complete_words": 30623,
+   "p0_rows": 3520,
+   "tests": {
+    "lineEnd/base": {
+     "expected": 33.83822647940295,
+     "observed": 4,
+     "occurrences": 267,
+     "p_at_least": 0.9999999999993924,
+     "p_at_most": 6.484676118974351e-12,
+     "rows": 3484,
+     "variable": 233,
+     "words": 30623
+    },
+    "lineEnd/compartment": {
+     "expected": 31.58922548040195,
+     "observed": 4,
+     "occurrences": 267,
+     "p_at_least": 0.9999999999991819,
+     "p_at_most": 1.0934276341992499e-11,
+     "rows": 3484,
+     "variable": 199,
+     "words": 30623
+    },
+    "lineEnd/compartment-edge": {
+     "expected": 11.505555555555556,
+     "observed": 4,
+     "occurrences": 267,
+     "p_at_least": 0.9999815637860091,
+     "p_at_most": 0.0002879561042524008,
+     "rows": 3484,
+     "variable": 25,
+     "words": 30623
+    },
+    "lineEnd/compartment-size": {
+     "expected": 5.5,
+     "observed": 4,
+     "occurrences": 267,
+     "p_at_least": 1.0,
+     "p_at_most": 0.11111111111111113,
+     "rows": 3484,
+     "variable": 3,
+     "words": 30623
+    },
+    "lineEnd/edge": {
+     "expected": 12.838888888888889,
+     "observed": 4,
+     "occurrences": 267,
+     "p_at_least": 0.9999963582787187,
+     "p_at_most": 6.416366068858079e-05,
+     "rows": 3484,
+     "variable": 29,
+     "words": 30623
+    },
+    "lineEnd/size": {
+     "expected": 5.5,
+     "observed": 4,
+     "occurrences": 267,
+     "p_at_least": 1.0,
+     "p_at_most": 0.11111111111111113,
+     "rows": 3484,
+     "variable": 3,
+     "words": 30623
+    },
+    "lineStart/base": {
+     "expected": 101.800840352458,
+     "observed": 169,
+     "occurrences": 812,
+     "p_at_least": 3.681214870302435e-12,
+     "p_at_most": 0.9999999999981368,
+     "rows": 3484,
+     "variable": 692,
+     "words": 30623
+    },
+    "lineStart/compartment": {
+     "expected": 100.06771236933001,
+     "observed": 169,
+     "occurrences": 812,
+     "p_at_least": 4.810490562092037e-13,
+     "p_at_most": 0.9999999999997703,
+     "rows": 3484,
+     "variable": 643,
+     "words": 30623
+    },
+    "lineStart/compartment-edge": {
+     "expected": 173.95,
+     "observed": 169,
+     "occurrences": 812,
+     "p_at_least": 0.8728503793702295,
+     "p_at_most": 0.1761161474240285,
+     "rows": 3484,
+     "variable": 96,
+     "words": 30623
+    },
+    "lineStart/compartment-size": {
+     "expected": 173.58333333333334,
+     "observed": 169,
+     "occurrences": 812,
+     "p_at_least": 0.9922284726743346,
+     "p_at_most": 0.027094240541811348,
+     "rows": 3484,
+     "variable": 19,
+     "words": 30623
+    },
+    "lineStart/edge": {
+     "expected": 173.6,
+     "observed": 169,
+     "occurrences": 812,
+     "p_at_least": 0.840923151591099,
+     "p_at_most": 0.21134399283685826,
+     "rows": 3484,
+     "variable": 112,
+     "words": 30623
+    },
+    "lineStart/size": {
+     "expected": 173.58333333333334,
+     "observed": 169,
+     "occurrences": 812,
+     "p_at_least": 0.9816823182282626,
+     "p_at_most": 0.04743689077871819,
+     "rows": 3484,
+     "variable": 25,
+     "words": 30623
+    },
+    "parEnd/compartment": {
+     "expected": 0.0,
+     "observed": 0,
+     "occurrences": 0,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 0,
+     "variable": 0,
+     "words": 0
+    },
+    "parEnd/compartment-edge": {
+     "expected": 0.0,
+     "observed": 0,
+     "occurrences": 0,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 0,
+     "variable": 0,
+     "words": 0
+    },
+    "parEnd/compartment-size": {
+     "expected": 0.0,
+     "observed": 0,
+     "occurrences": 0,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 0,
+     "variable": 0,
+     "words": 0
+    },
+    "parStart/compartment": {
+     "expected": 0.0,
+     "observed": 0,
+     "occurrences": 0,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 0,
+     "variable": 0,
+     "words": 0
+    },
+    "parStart/compartment-edge": {
+     "expected": 0.0,
+     "observed": 0,
+     "occurrences": 0,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 0,
+     "variable": 0,
+     "words": 0
+    },
+    "parStart/compartment-size": {
+     "expected": 0.0,
+     "observed": 0,
+     "occurrences": 0,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 0,
+     "variable": 0,
+     "words": 0
+    }
+   }
+  },
+  "VT/join/later": {
+   "complete_rows": 3517,
+   "complete_words": 30938,
+   "p0_rows": 3519,
+   "tests": {
+    "lineEnd/base": {
+     "expected": 37.59025668562753,
+     "observed": 5,
+     "occurrences": 298,
+     "p_at_least": 0.9999999999998473,
+     "p_at_most": 1.4525321758727506e-12,
+     "rows": 3517,
+     "variable": 260,
+     "words": 30938
+    },
+    "lineStart/base": {
+     "expected": 108.10160261804124,
+     "observed": 167,
+     "occurrences": 864,
+     "p_at_least": 1.9074397316529046e-09,
+     "p_at_most": 0.9999999989349547,
+     "rows": 3517,
+     "variable": 727,
+     "words": 30938
+    }
+   }
+  },
+  "VT/split/later": {
+   "complete_rows": 3517,
+   "complete_words": 30938,
+   "p0_rows": 3519,
+   "tests": {
+    "lineEnd/base": {
+     "expected": 37.59025668562753,
+     "observed": 5,
+     "occurrences": 298,
+     "p_at_least": 0.9999999999998473,
+     "p_at_most": 1.4525321758727506e-12,
+     "rows": 3517,
+     "variable": 260,
+     "words": 30938
+    },
+    "lineEnd/compartment": {
+     "expected": 37.59025668562753,
+     "observed": 5,
+     "occurrences": 298,
+     "p_at_least": 0.9999999999998473,
+     "p_at_most": 1.4525321758727506e-12,
+     "rows": 3517,
+     "variable": 260,
+     "words": 30938
+    },
+    "lineEnd/compartment-edge": {
+     "expected": 13.433333333333334,
+     "observed": 5,
+     "occurrences": 298,
+     "p_at_least": 0.9999758504801104,
+     "p_at_most": 0.00022670267489711965,
+     "rows": 3517,
+     "variable": 29,
+     "words": 30938
+    },
+    "lineEnd/compartment-size": {
+     "expected": 6.75,
+     "observed": 5,
+     "occurrences": 298,
+     "p_at_least": 1.0,
+     "p_at_most": 0.0625,
+     "rows": 3517,
+     "variable": 3,
+     "words": 30938
+    },
+    "lineEnd/edge": {
+     "expected": 13.433333333333334,
+     "observed": 5,
+     "occurrences": 298,
+     "p_at_least": 0.9999758504801104,
+     "p_at_most": 0.00022670267489711965,
+     "rows": 3517,
+     "variable": 29,
+     "words": 30938
+    },
+    "lineEnd/size": {
+     "expected": 6.75,
+     "observed": 5,
+     "occurrences": 298,
+     "p_at_least": 1.0,
+     "p_at_most": 0.0625,
+     "rows": 3517,
+     "variable": 3,
+     "words": 30938
+    },
+    "lineStart/base": {
+     "expected": 108.10160261804124,
+     "observed": 167,
+     "occurrences": 864,
+     "p_at_least": 1.9074397316529046e-09,
+     "p_at_most": 0.9999999989349547,
+     "rows": 3517,
+     "variable": 727,
+     "words": 30938
+    },
+    "lineStart/compartment": {
+     "expected": 108.10160261804124,
+     "observed": 167,
+     "occurrences": 864,
+     "p_at_least": 1.9074397316529046e-09,
+     "p_at_most": 0.9999999989349547,
+     "rows": 3517,
+     "variable": 727,
+     "words": 30938
+    },
+    "lineStart/compartment-edge": {
+     "expected": 174.33333333333334,
+     "observed": 167,
+     "occurrences": 864,
+     "p_at_least": 0.9331839753051488,
+     "p_at_most": 0.09552395189658688,
+     "rows": 3517,
+     "variable": 117,
+     "words": 30938
+    },
+    "lineStart/compartment-size": {
+     "expected": 172.91666666666666,
+     "observed": 167,
+     "occurrences": 864,
+     "p_at_least": 0.9921189483219379,
+     "p_at_most": 0.02128106793094892,
+     "rows": 3517,
+     "variable": 30,
+     "words": 30938
+    },
+    "lineStart/edge": {
+     "expected": 174.33333333333334,
+     "observed": 167,
+     "occurrences": 864,
+     "p_at_least": 0.9331839753051488,
+     "p_at_most": 0.09552395189658688,
+     "rows": 3517,
+     "variable": 117,
+     "words": 30938
+    },
+    "lineStart/size": {
+     "expected": 172.91666666666666,
+     "observed": 167,
+     "occurrences": 864,
+     "p_at_least": 0.9921189483219379,
+     "p_at_most": 0.02128106793094892,
+     "rows": 3517,
+     "variable": 30,
+     "words": 30938
+    },
+    "parEnd/compartment": {
+     "expected": 0.0,
+     "observed": 0,
+     "occurrences": 0,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 0,
+     "variable": 0,
+     "words": 0
+    },
+    "parEnd/compartment-edge": {
+     "expected": 0.0,
+     "observed": 0,
+     "occurrences": 0,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 0,
+     "variable": 0,
+     "words": 0
+    },
+    "parEnd/compartment-size": {
+     "expected": 0.0,
+     "observed": 0,
+     "occurrences": 0,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 0,
+     "variable": 0,
+     "words": 0
+    },
+    "parStart/compartment": {
+     "expected": 0.0,
+     "observed": 0,
+     "occurrences": 0,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 0,
+     "variable": 0,
+     "words": 0
+    },
+    "parStart/compartment-edge": {
+     "expected": 0.0,
+     "observed": 0,
+     "occurrences": 0,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 0,
+     "variable": 0,
+     "words": 0
+    },
+    "parStart/compartment-size": {
+     "expected": 0.0,
+     "observed": 0,
+     "occurrences": 0,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 0,
+     "variable": 0,
+     "words": 0
+    }
+   }
+  },
+  "ZL/join/later": {
+   "complete_rows": 2670,
+   "complete_words": 21793,
+   "p0_rows": 3520,
+   "tests": {
+    "lineEnd/base": {
+     "expected": 26.03320194298455,
+     "observed": 4,
+     "occurrences": 190,
+     "p_at_least": 0.9999999984963241,
+     "p_at_most": 1.2428083849225016e-08,
+     "rows": 2670,
+     "variable": 167,
+     "words": 21793
+    },
+    "lineStart/base": {
+     "expected": 77.69168741886133,
+     "observed": 124,
+     "occurrences": 565,
+     "p_at_least": 2.127597492431353e-08,
+     "p_at_most": 0.9999999888347907,
+     "rows": 2670,
+     "variable": 489,
+     "words": 21793
+    },
+    "parEnd/base": {
+     "expected": 5.522619047619048,
+     "observed": 2,
+     "occurrences": 31,
+     "p_at_least": 0.9851822740524792,
+     "p_at_most": 0.06063123781757608,
+     "rows": 503,
+     "variable": 29,
+     "words": 2944
+    },
+    "parStart/base": {
+     "expected": 5.257597957597958,
+     "observed": 2,
+     "occurrences": 45,
+     "p_at_least": 0.9758986460410957,
+     "p_at_most": 0.08661001836316232,
+     "rows": 448,
+     "variable": 42,
+     "words": 4047
+    }
+   }
+  },
+  "ZL/split/later": {
+   "complete_rows": 2671,
+   "complete_words": 23450,
+   "p0_rows": 3520,
+   "tests": {
+    "lineEnd/base": {
+     "expected": 29.118007384772092,
+     "observed": 4,
+     "occurrences": 230,
+     "p_at_least": 0.9999999999217477,
+     "p_at_most": 7.138361129802412e-10,
+     "rows": 2671,
+     "variable": 198,
+     "words": 23450
+    },
+    "lineEnd/compartment": {
+     "expected": 26.97143451319922,
+     "observed": 4,
+     "occurrences": 230,
+     "p_at_least": 0.9999999998794219,
+     "p_at_most": 1.356132547673262e-09,
+     "rows": 2671,
+     "variable": 170,
+     "words": 23450
+    },
+    "lineEnd/compartment-edge": {
+     "expected": 11.89126984126984,
+     "observed": 4,
+     "occurrences": 230,
+     "p_at_least": 0.9999926840420673,
+     "p_at_most": 0.00012938794173362087,
+     "rows": 2671,
+     "variable": 24,
+     "words": 23450
+    },
+    "lineEnd/compartment-size": {
+     "expected": 5.583333333333333,
+     "observed": 4,
+     "occurrences": 230,
+     "p_at_least": 1.0,
+     "p_at_most": 0.08333333333333334,
+     "rows": 2671,
+     "variable": 3,
+     "words": 23450
+    },
+    "lineEnd/edge": {
+     "expected": 13.224603174603175,
+     "observed": 4,
+     "occurrences": 230,
+     "p_at_least": 0.9999989161543809,
+     "p_at_most": 2.242012081975505e-05,
+     "rows": 2671,
+     "variable": 27,
+     "words": 23450
+    },
+    "lineEnd/size": {
+     "expected": 5.583333333333333,
+     "observed": 4,
+     "occurrences": 230,
+     "p_at_least": 1.0,
+     "p_at_most": 0.08333333333333334,
+     "rows": 2671,
+     "variable": 3,
+     "words": 23450
+    },
+    "lineStart/base": {
+     "expected": 77.99108645224744,
+     "observed": 126,
+     "occurrences": 608,
+     "p_at_least": 9.390726353850429e-09,
+     "p_at_most": 0.9999999951060613,
+     "rows": 2671,
+     "variable": 520,
+     "words": 23450
+    },
+    "lineStart/compartment": {
+     "expected": 76.7652706014316,
+     "observed": 126,
+     "occurrences": 608,
+     "p_at_least": 2.5511220400187445e-09,
+     "p_at_most": 0.9999999987134081,
+     "rows": 2671,
+     "variable": 490,
+     "words": 23450
+    },
+    "lineStart/compartment-edge": {
+     "expected": 134.5,
+     "observed": 126,
+     "occurrences": 608,
+     "p_at_least": 0.9841288681244901,
+     "p_at_most": 0.028274140068176908,
+     "rows": 2671,
+     "variable": 74,
+     "words": 23450
+    },
+    "lineStart/compartment-size": {
+     "expected": 128.25,
+     "observed": 126,
+     "occurrences": 608,
+     "p_at_least": 0.9194302029079862,
+     "p_at_most": 0.18724568684895837,
+     "rows": 2671,
+     "variable": 16,
+     "words": 23450
+    },
+    "lineStart/edge": {
+     "expected": 135.2,
+     "observed": 126,
+     "occurrences": 608,
+     "p_at_least": 0.9869149792914549,
+     "p_at_most": 0.02318646277115616,
+     "rows": 2671,
+     "variable": 81,
+     "words": 23450
+    },
+    "lineStart/size": {
+     "expected": 128.75,
+     "observed": 126,
+     "occurrences": 608,
+     "p_at_least": 0.9461652967664932,
+     "p_at_most": 0.13390774197048613,
+     "rows": 2671,
+     "variable": 17,
+     "words": 23450
+    },
+    "parEnd/base": {
+     "expected": 5.877734487734488,
+     "observed": 2,
+     "occurrences": 37,
+     "p_at_least": 0.9888982499636259,
+     "p_at_most": 0.04692484912246234,
+     "rows": 504,
+     "variable": 34,
+     "words": 3198
+    },
+    "parEnd/compartment": {
+     "expected": 6.6777344877344875,
+     "observed": 2,
+     "occurrences": 37,
+     "p_at_least": 0.9983900831443693,
+     "p_at_most": 0.013474708331560947,
+     "rows": 504,
+     "variable": 33,
+     "words": 3198
+    },
+    "parEnd/compartment-edge": {
+     "expected": 3.5,
+     "observed": 2,
+     "occurrences": 37,
+     "p_at_least": 1.0,
+     "p_at_most": 0.11111111111111113,
+     "rows": 504,
+     "variable": 3,
+     "words": 3198
+    },
+    "parEnd/compartment-size": {
+     "expected": 2.0,
+     "observed": 2,
+     "occurrences": 37,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 504,
+     "variable": 0,
+     "words": 3198
+    },
+    "parEnd/edge": {
+     "expected": 3.5,
+     "observed": 2,
+     "occurrences": 37,
+     "p_at_least": 1.0,
+     "p_at_most": 0.11111111111111113,
+     "rows": 504,
+     "variable": 3,
+     "words": 3198
+    },
+    "parEnd/size": {
+     "expected": 2.0,
+     "observed": 2,
+     "occurrences": 37,
+     "p_at_least": 1.0,
+     "p_at_most": 1.0,
+     "rows": 504,
+     "variable": 0,
+     "words": 3198
+    },
+    "parStart/base": {
+     "expected": 5.392540792540792,
+     "observed": 2,
+     "occurrences": 49,
+     "p_at_least": 0.9783711506189718,
+     "p_at_most": 0.07895664588850922,
+     "rows": 448,
+     "variable": 46,
+     "words": 4360
+    },
+    "parStart/compartment": {
+     "expected": 5.4726634476634475,
+     "observed": 2,
+     "occurrences": 49,
+     "p_at_least": 0.980938218822572,
+     "p_at_most": 0.07186332318366064,
+     "rows": 448,
+     "variable": 43,
+     "words": 4360
+    },
+    "parStart/compartment-edge": {
+     "expected": 0.8333333333333334,
+     "observed": 2,
+     "occurrences": 49,
+     "p_at_least": 0.16666666666666666,
+     "p_at_most": 1.0,
+     "rows": 448,
+     "variable": 2,
+     "words": 4360
+    },
+    "parStart/compartment-size": {
+     "expected": 1.5,
+     "observed": 2,
+     "occurrences": 49,
+     "p_at_least": 0.5,
+     "p_at_most": 1.0,
+     "rows": 448,
+     "variable": 1,
+     "words": 4360
+    },
+    "parStart/edge": {
+     "expected": 0.8333333333333334,
+     "observed": 2,
+     "occurrences": 49,
+     "p_at_least": 0.16666666666666666,
+     "p_at_most": 1.0,
+     "rows": 448,
+     "variable": 2,
+     "words": 4360
+    },
+    "parStart/size": {
+     "expected": 1.5,
+     "observed": 2,
+     "occurrences": 49,
+     "p_at_least": 0.5,
+     "p_at_most": 1.0,
+     "rows": 448,
+     "variable": 1,
+     "words": 4360
+    }
+   }
+  }
+ },
+ "manifest": [
+  [
+   5,
+   "2r",
+   "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006078"
+  ],
+  [
+   16,
+   "7v",
+   "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006089"
+  ],
+  [
+   24,
+   "11v",
+   "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006097"
+  ],
+  [
+   25,
+   "13r",
+   "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006098"
+  ]
+ ],
+ "source_text_lines": [
+  1626,
+  1389,
+  1391
+ ],
+ "version": {
+  "IT": {
+   "join": {
+    "b3_orders": {
+     "f106r": 309,
+     "f108v": 181,
+     "f76r": 295,
+     "f82v": 191,
+     "f84r": 164
+    },
+    "counts": {
+     "canonical_all": 5,
+     "canonical_comma_order": 0,
+     "canonical_comma_wild": 10,
+     "canonical_order": 0,
+     "f2r4_adjacent": 0,
+     "f2r4_anywhere": 20,
+     "f2r4_order": 7,
+     "f2r4_spaceless": 0
+    },
+    "f2r": {
+     "canonical_all": false,
+     "canonical_attainable": null,
+     "canonical_comma_order": false,
+     "canonical_comma_wild": false,
+     "canonical_order": false,
+     "f2r4_adjacent": false,
+     "f2r4_anywhere": false,
+     "f2r4_max_wild": 0,
+     "f2r4_order": false,
+     "f2r4_prefix": 0,
+     "f2r4_spaceless": false
+    },
+    "f2r_line4": [
+     [
+      "f2r.4",
+      "",
+      [
+       "chaindy",
+       "chtod",
+       "dy",
+       "cphy",
+       "dals",
+       "chokaiin",
+       "d"
+      ]
+     ]
+    ],
+    "f7v_line2": [
+     [
+      "f7v.2",
+      "",
+      [
+       3,
+       6
+      ]
+     ]
+    ],
+    "face_total": 201,
+    "lookup": {
+     "anywhere": [
+      [
+       "f1r",
+       "3",
+       "daiin"
+      ],
+      [
+       "f2r",
+       "5",
+       "daiin"
+      ],
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ],
+      [
+       "f3r",
+       "4",
+       "shol"
+      ],
+      [
+       "f2v",
+       "4",
+       "dain"
+      ],
+      [
+       "f15v",
+       "2",
+       "chol"
+      ]
+     ],
+     "exact_frequency": [],
+     "exact_line": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ],
+     "missing_faces": [
+      [
+       "f12r",
+       "4",
+       "olchedy"
+      ]
+     ],
+     "numbered_prose_ordinal": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ]
+    }
+   },
+   "split": {
+    "b3_orders": {
+     "f106r": 309,
+     "f108v": 181,
+     "f76r": 295,
+     "f82v": 191,
+     "f84r": 164
+    },
+    "counts": {
+     "canonical_all": 5,
+     "canonical_comma_order": 0,
+     "canonical_comma_wild": 10,
+     "canonical_order": 0,
+     "f2r4_adjacent": 0,
+     "f2r4_anywhere": 20,
+     "f2r4_order": 7,
+     "f2r4_spaceless": 0
+    },
+    "f2r": {
+     "canonical_all": false,
+     "canonical_attainable": null,
+     "canonical_comma_order": false,
+     "canonical_comma_wild": false,
+     "canonical_order": false,
+     "f2r4_adjacent": false,
+     "f2r4_anywhere": false,
+     "f2r4_max_wild": 0,
+     "f2r4_order": false,
+     "f2r4_prefix": 0,
+     "f2r4_spaceless": false
+    },
+    "f2r_line4": [
+     [
+      "f2r.4",
+      "",
+      [
+       "chaindy",
+       "chtod",
+       "dy",
+       "cphy",
+       "dals",
+       "chokaiin",
+       "d"
+      ]
+     ]
+    ],
+    "f7v_line2": [
+     [
+      "f7v.2",
+      "",
+      [
+       3,
+       6
+      ]
+     ]
+    ],
+    "face_total": 201,
+    "lookup": {
+     "anywhere": [
+      [
+       "f1r",
+       "3",
+       "daiin"
+      ],
+      [
+       "f2r",
+       "5",
+       "daiin"
+      ],
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ],
+      [
+       "f3r",
+       "4",
+       "shol"
+      ],
+      [
+       "f2v",
+       "4",
+       "dain"
+      ],
+      [
+       "f15v",
+       "2",
+       "chol"
+      ]
+     ],
+     "exact_frequency": [],
+     "exact_line": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ],
+     "missing_faces": [
+      [
+       "f12r",
+       "4",
+       "olchedy"
+      ]
+     ],
+     "numbered_prose_ordinal": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ]
+    }
+   }
+  },
+  "LSI": {
+   "join": {
+    "f2r_line4": [
+     [
+      "f2r.4",
+      "H",
+      [
+       "chaindy",
+       "chtod",
+       "dy",
+       "cphy",
+       "dals",
+       "chokaiin",
+       "d"
+      ]
+     ],
+     [
+      "f2r.4",
+      "C",
+      [
+       "?aiidy",
+       "chtod",
+       "dy",
+       "cphy",
+       "dal",
+       "s",
+       "chokaiin",
+       "d"
+      ]
+     ],
+     [
+      "f2r.4",
+      "F",
+      [
+       "shaiidy",
+       "chtoddy",
+       "cphy",
+       "dals",
+       "chokaiin",
+       "d"
+      ]
+     ]
+    ],
+    "f7v_line2": [
+     [
+      "f7v.2",
+      "H",
+      [
+       3,
+       6
+      ]
+     ],
+     [
+      "f7v.2",
+      "C",
+      [
+       3,
+       6
+      ]
+     ],
+     [
+      "f7v.2",
+      "F",
+      [
+       3,
+       6
+      ]
+     ],
+     [
+      "f7v.2",
+      "U",
+      [
+       3,
+       6
+      ]
+     ]
+    ],
+    "lookup": {
+     "anywhere": [
+      [
+       "f1r",
+       "3",
+       "daiin"
+      ],
+      [
+       "f2r",
+       "5",
+       "daiin"
+      ],
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ],
+      [
+       "f3r",
+       "4",
+       "shol"
+      ],
+      [
+       "f2v",
+       "4",
+       "dain"
+      ],
+      [
+       "f15v",
+       "2",
+       "chol"
+      ]
+     ],
+     "exact_frequency": [],
+     "exact_line": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ],
+     "missing_faces": [
+      [
+       "f12r",
+       "4",
+       "olchedy"
+      ]
+     ],
+     "numbered_prose_ordinal": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ]
+    }
+   },
+   "split": {
+    "f2r_line4": [
+     [
+      "f2r.4",
+      "H",
+      [
+       "chaindy",
+       "chtod",
+       "dy",
+       "cphy",
+       "dals",
+       "chokaiin",
+       "d"
+      ]
+     ],
+     [
+      "f2r.4",
+      "C",
+      [
+       "?aiidy",
+       "chtod",
+       "dy",
+       "cphy",
+       "dal",
+       "s",
+       "chokaiin",
+       "d"
+      ]
+     ],
+     [
+      "f2r.4",
+      "F",
+      [
+       "shaiidy",
+       "chtoddy",
+       "cphy",
+       "dals",
+       "chokaiin",
+       "d"
+      ]
+     ]
+    ],
+    "f7v_line2": [
+     [
+      "f7v.2",
+      "H",
+      [
+       3,
+       6
+      ]
+     ],
+     [
+      "f7v.2",
+      "C",
+      [
+       3,
+       6
+      ]
+     ],
+     [
+      "f7v.2",
+      "F",
+      [
+       3,
+       6
+      ]
+     ],
+     [
+      "f7v.2",
+      "U",
+      [
+       3,
+       6
+      ]
+     ]
+    ],
+    "lookup": {
+     "anywhere": [
+      [
+       "f1r",
+       "3",
+       "daiin"
+      ],
+      [
+       "f2r",
+       "5",
+       "daiin"
+      ],
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ],
+      [
+       "f3r",
+       "4",
+       "shol"
+      ],
+      [
+       "f2v",
+       "4",
+       "dain"
+      ],
+      [
+       "f15v",
+       "2",
+       "chol"
+      ]
+     ],
+     "exact_frequency": [],
+     "exact_line": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ],
+     "missing_faces": [
+      [
+       "f12r",
+       "4",
+       "olchedy"
+      ]
+     ],
+     "numbered_prose_ordinal": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ]
+    }
+   }
+  },
+  "RF": {
+   "join": {
+    "b3_orders": {
+     "f106r": 63,
+     "f76r": 296,
+     "f82v": 87,
+     "f84r": 149
+    },
+    "counts": {
+     "canonical_all": 4,
+     "canonical_comma_order": 0,
+     "canonical_comma_wild": 7,
+     "canonical_order": 0,
+     "f2r4_adjacent": 0,
+     "f2r4_anywhere": 20,
+     "f2r4_order": 6,
+     "f2r4_spaceless": 0
+    },
+    "f2r": {
+     "canonical_all": false,
+     "canonical_attainable": null,
+     "canonical_comma_order": false,
+     "canonical_comma_wild": false,
+     "canonical_order": false,
+     "f2r4_adjacent": false,
+     "f2r4_anywhere": false,
+     "f2r4_max_wild": 0,
+     "f2r4_order": false,
+     "f2r4_prefix": 0,
+     "f2r4_spaceless": false
+    },
+    "f2r_line4": [
+     [
+      "f2r.4",
+      "",
+      [
+       "soaiidy",
+       "chtoddy",
+       "cphy",
+       "dals",
+       "chotaiin",
+       "d"
+      ]
+     ]
+    ],
+    "f7v_line2": [
+     [
+      "f7v.2",
+      "",
+      [
+       3,
+       6
+      ]
+     ]
+    ],
+    "face_total": 203,
+    "lookup": {
+     "anywhere": [
+      [
+       "f1r",
+       "3",
+       "daiin"
+      ],
+      [
+       "f2r",
+       "5",
+       "daiin"
+      ],
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ],
+      [
+       "f3r",
+       "4",
+       "shol"
+      ],
+      [
+       "f15v",
+       "2",
+       "chol"
+      ]
+     ],
+     "exact_frequency": [],
+     "exact_line": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ],
+     "missing_faces": [
+      [
+       "f12r",
+       "4",
+       "olchedy"
+      ]
+     ],
+     "numbered_prose_ordinal": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ]
+    }
+   },
+   "split": {
+    "b3_orders": {
+     "f76r": 296,
+     "f82v": 118,
+     "f84r": 158
+    },
+    "counts": {
+     "canonical_all": 3,
+     "canonical_comma_order": 0,
+     "canonical_comma_wild": 7,
+     "canonical_order": 0,
+     "f2r4_adjacent": 0,
+     "f2r4_anywhere": 20,
+     "f2r4_order": 6,
+     "f2r4_spaceless": 0
+    },
+    "f2r": {
+     "canonical_all": false,
+     "canonical_attainable": null,
+     "canonical_comma_order": false,
+     "canonical_comma_wild": false,
+     "canonical_order": false,
+     "f2r4_adjacent": false,
+     "f2r4_anywhere": false,
+     "f2r4_max_wild": 0,
+     "f2r4_order": false,
+     "f2r4_prefix": 0,
+     "f2r4_spaceless": false
+    },
+    "f2r_line4": [
+     [
+      "f2r.4",
+      "",
+      [
+       "soaiidy",
+       "chtoddy",
+       "cphy",
+       "dals",
+       "chotaiin",
+       "d"
+      ]
+     ]
+    ],
+    "f7v_line2": [
+     [
+      "f7v.2",
+      "",
+      [
+       3,
+       6
+      ]
+     ]
+    ],
+    "face_total": 203,
+    "lookup": {
+     "anywhere": [
+      [
+       "f1r",
+       "3",
+       "daiin"
+      ],
+      [
+       "f2r",
+       "5",
+       "daiin"
+      ],
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ],
+      [
+       "f3r",
+       "4",
+       "shol"
+      ],
+      [
+       "f15v",
+       "2",
+       "chol"
+      ]
+     ],
+     "exact_frequency": [],
+     "exact_line": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ],
+     "missing_faces": [
+      [
+       "f12r",
+       "4",
+       "olchedy"
+      ]
+     ],
+     "numbered_prose_ordinal": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ]
+    }
+   }
+  },
+  "VT": {
+   "join": {
+    "b3_orders": {
+     "f106r": 309,
+     "f108v": 181,
+     "f76r": 295,
+     "f82v": 191,
+     "f84r": 164
+    },
+    "counts": {
+     "canonical_all": 5,
+     "canonical_comma_order": 0,
+     "canonical_comma_wild": 0,
+     "canonical_order": 0,
+     "f2r4_adjacent": 0,
+     "f2r4_anywhere": 20,
+     "f2r4_order": 7,
+     "f2r4_spaceless": 0
+    },
+    "f2r": {
+     "canonical_all": false,
+     "canonical_attainable": null,
+     "canonical_comma_order": false,
+     "canonical_comma_wild": false,
+     "canonical_order": false,
+     "f2r4_adjacent": false,
+     "f2r4_anywhere": false,
+     "f2r4_max_wild": 0,
+     "f2r4_order": false,
+     "f2r4_prefix": 0,
+     "f2r4_spaceless": false
+    },
+    "f2r_line4": [
+     [
+      "f2r.4",
+      "",
+      [
+       "chaindy",
+       "chtod",
+       "dy",
+       "cphy",
+       "dals",
+       "chokaiin",
+       "d"
+      ]
+     ]
+    ],
+    "f7v_line2": [
+     [
+      "f7v.2",
+      "",
+      [
+       3,
+       6
+      ]
+     ]
+    ],
+    "face_total": 201,
+    "lookup": {
+     "anywhere": [
+      [
+       "f1r",
+       "3",
+       "daiin"
+      ],
+      [
+       "f2r",
+       "5",
+       "daiin"
+      ],
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ],
+      [
+       "f3r",
+       "4",
+       "shol"
+      ],
+      [
+       "f2v",
+       "4",
+       "dain"
+      ],
+      [
+       "f15v",
+       "2",
+       "chol"
+      ]
+     ],
+     "exact_frequency": [],
+     "exact_line": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ],
+     "missing_faces": [
+      [
+       "f12r",
+       "4",
+       "olchedy"
+      ]
+     ],
+     "numbered_prose_ordinal": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ]
+    }
+   },
+   "split": {
+    "b3_orders": {
+     "f106r": 309,
+     "f108v": 181,
+     "f76r": 295,
+     "f82v": 191,
+     "f84r": 164
+    },
+    "counts": {
+     "canonical_all": 5,
+     "canonical_comma_order": 0,
+     "canonical_comma_wild": 0,
+     "canonical_order": 0,
+     "f2r4_adjacent": 0,
+     "f2r4_anywhere": 20,
+     "f2r4_order": 7,
+     "f2r4_spaceless": 0
+    },
+    "f2r": {
+     "canonical_all": false,
+     "canonical_attainable": null,
+     "canonical_comma_order": false,
+     "canonical_comma_wild": false,
+     "canonical_order": false,
+     "f2r4_adjacent": false,
+     "f2r4_anywhere": false,
+     "f2r4_max_wild": 0,
+     "f2r4_order": false,
+     "f2r4_prefix": 0,
+     "f2r4_spaceless": false
+    },
+    "f2r_line4": [
+     [
+      "f2r.4",
+      "",
+      [
+       "chaindy",
+       "chtod",
+       "dy",
+       "cphy",
+       "dals",
+       "chokaiin",
+       "d"
+      ]
+     ]
+    ],
+    "f7v_line2": [
+     [
+      "f7v.2",
+      "",
+      [
+       3,
+       6
+      ]
+     ]
+    ],
+    "face_total": 201,
+    "lookup": {
+     "anywhere": [
+      [
+       "f1r",
+       "3",
+       "daiin"
+      ],
+      [
+       "f2r",
+       "5",
+       "daiin"
+      ],
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ],
+      [
+       "f3r",
+       "4",
+       "shol"
+      ],
+      [
+       "f2v",
+       "4",
+       "dain"
+      ],
+      [
+       "f15v",
+       "2",
+       "chol"
+      ]
+     ],
+     "exact_frequency": [],
+     "exact_line": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ],
+     "missing_faces": [
+      [
+       "f12r",
+       "4",
+       "olchedy"
+      ]
+     ],
+     "numbered_prose_ordinal": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ]
+    }
+   }
+  },
+  "ZL": {
+   "join": {
+    "b3_orders": {
+     "f106r": 20,
+     "f108v": 104,
+     "f76r": 346,
+     "f81r": 12,
+     "f82v": 287,
+     "f84r": 149
+    },
+    "counts": {
+     "canonical_all": 6,
+     "canonical_comma_order": 0,
+     "canonical_comma_wild": 98,
+     "canonical_order": 0,
+     "f2r4_adjacent": 0,
+     "f2r4_anywhere": 20,
+     "f2r4_order": 6,
+     "f2r4_spaceless": 0
+    },
+    "f2r": {
+     "canonical_all": false,
+     "canonical_attainable": null,
+     "canonical_comma_order": false,
+     "canonical_comma_wild": false,
+     "canonical_order": false,
+     "f2r4_adjacent": false,
+     "f2r4_anywhere": false,
+     "f2r4_max_wild": 4,
+     "f2r4_order": false,
+     "f2r4_prefix": 0,
+     "f2r4_spaceless": false
+    },
+    "f2r_line4": [
+     [
+      "f2r.4",
+      "",
+      [
+       "{c'o}aiidy",
+       "chtoddy",
+       "cphy",
+       "dals",
+       "chokaiin",
+       "d"
+      ]
+     ]
+    ],
+    "f7v_line2": [
+     [
+      "f7v.2",
+      "",
+      [
+       3,
+       6
+      ]
+     ]
+    ],
+    "face_total": 203,
+    "lookup": {
+     "anywhere": [
+      [
+       "f1r",
+       "3",
+       "daiin"
+      ],
+      [
+       "f2r",
+       "5",
+       "daiin"
+      ],
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ],
+      [
+       "f3r",
+       "4",
+       "shol"
+      ],
+      [
+       "f15v",
+       "2",
+       "chol"
+      ]
+     ],
+     "exact_frequency": [],
+     "exact_line": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ],
+     "missing_faces": [
+      [
+       "f12r",
+       "4",
+       "olchedy"
+      ]
+     ],
+     "numbered_prose_ordinal": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ]
+    }
+   },
+   "split": {
+    "b3_orders": {
+     "f106r": 84,
+     "f76r": 296,
+     "f82v": 147,
+     "f84r": 151
+    },
+    "counts": {
+     "canonical_all": 4,
+     "canonical_comma_order": 0,
+     "canonical_comma_wild": 98,
+     "canonical_order": 0,
+     "f2r4_adjacent": 0,
+     "f2r4_anywhere": 20,
+     "f2r4_order": 6,
+     "f2r4_spaceless": 0
+    },
+    "f2r": {
+     "canonical_all": false,
+     "canonical_attainable": null,
+     "canonical_comma_order": false,
+     "canonical_comma_wild": false,
+     "canonical_order": false,
+     "f2r4_adjacent": false,
+     "f2r4_anywhere": false,
+     "f2r4_max_wild": 4,
+     "f2r4_order": false,
+     "f2r4_prefix": 0,
+     "f2r4_spaceless": false
+    },
+    "f2r_line4": [
+     [
+      "f2r.4",
+      "",
+      [
+       "{c'o}aiidy",
+       "chtod",
+       "dy",
+       "cphy",
+       "dals",
+       "chokaiin",
+       "d"
+      ]
+     ]
+    ],
+    "f7v_line2": [
+     [
+      "f7v.2",
+      "",
+      [
+       3,
+       6
+      ]
+     ]
+    ],
+    "face_total": 203,
+    "lookup": {
+     "anywhere": [
+      [
+       "f1r",
+       "3",
+       "daiin"
+      ],
+      [
+       "f2r",
+       "5",
+       "daiin"
+      ],
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ],
+      [
+       "f3r",
+       "4",
+       "shol"
+      ],
+      [
+       "f15v",
+       "2",
+       "chol"
+      ]
+     ],
+     "exact_frequency": [],
+     "exact_line": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ],
+     "missing_faces": [
+      [
+       "f12r",
+       "4",
+       "olchedy"
+      ]
+     ],
+     "numbered_prose_ordinal": [
+      [
+       "f7v",
+       "2",
+       "daiin"
+      ]
+     ]
+    }
+   }
+  }
+ }
+}
