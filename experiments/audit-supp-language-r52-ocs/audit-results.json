@@ -1,0 +1,4533 @@
+{
+ "earliest_test": {
+  "OCS_context": [
+   [
+    "12",
+    "нъ",
+    "нъ",
+    "CCONJ",
+    "20",
+    "cc"
+   ],
+   [
+    "13",
+    "ѥ҅же",
+    "иже",
+    "PRON",
+    "16",
+    "obj"
+   ],
+   [
+    "14",
+    "ти",
+    "тꙑ",
+    "PRON",
+    "16",
+    "obl:arg"
+   ],
+   [
+    "15",
+    "бѣ",
+    "бꙑти",
+    "AUX",
+    "16",
+    "aux"
+   ],
+   [
+    "16",
+    "далъ",
+    "дати",
+    "VERB",
+    "17",
+    "acl"
+   ],
+   [
+    "17",
+    "даръ",
+    "даръ",
+    "NOUN",
+    "20",
+    "obj"
+   ],
+   [
+    "18",
+    "и҅с",
+    "из",
+    "ADP",
+    "21",
+    "case"
+   ],
+   [
+    "19",
+    "твои҅хъ",
+    "твои",
+    "DET",
+    "21",
+    "det"
+   ],
+   [
+    "20",
+    "и҅ꙁемьѧ",
+    "изимати",
+    "VERB",
+    "10",
+    "conj"
+   ],
+   [
+    "21",
+    "о̑устъ",
+    "оуста",
+    "NOUN",
+    "20",
+    "obl"
+   ]
+  ],
+  "OCS_hits_count_and_locus": [
+   [
+    "251641",
+    16
+   ]
+  ],
+  "general_3up": {
+   "eligible": 868,
+   "examples": [
+    [
+     [
+      "КЪТО",
+      "ПОДОБЕНЪ"
+     ],
+     [
+      "305958",
+      3
+     ],
+     [
+      "307930",
+      4
+     ]
+    ]
+   ],
+   "in_train_after": 133,
+   "in_train_before": 244,
+   "opportunities": 18053
+  },
+  "nearby_and_optional_third": {
+   "dal.dal": {
+    "spells": [
+     "ДАЛЪ",
+     "ДАЛЪ"
+    ],
+    "train_hits": []
+   },
+   "dal.dan": {
+    "spells": [
+     "ДАЛЪ",
+     "ДАНЪ"
+    ],
+    "train_hits": []
+   },
+   "dal.dar": {
+    "spells": [
+     "ДАЛЪ",
+     "ДАРЪ"
+    ],
+    "train_hits": [
+     [
+      "251641",
+      16
+     ]
+    ]
+   },
+   "dal.das": {
+    "spells": [
+     "ДАЛЪ",
+     "ДАСЪ"
+    ],
+    "train_hits": []
+   },
+   "dar.oldar": {
+    "spells": [
+     "ДАРЪ",
+     "ОЛЪДАРЪ"
+    ],
+    "train_hits": []
+   },
+   "otshy.dal": {
+    "spells": [
+     "ОТЪСЪХИ",
+     "ДАЛЪ"
+    ],
+    "train_hits": []
+   }
+  },
+  "using_fixed_anchors": {
+   "eligible": 3,
+   "examples": [
+    [
+     [
+      "ДАЛЪ",
+      "ЕСИ"
+     ],
+     [
+      "307389",
+      1
+     ],
+     [
+      "306852",
+      1
+     ]
+    ]
+   ],
+   "in_train_after": 1,
+   "in_train_before": 1,
+   "opportunities": 9
+  }
+ },
+ "inputs": {
+  "1006119.jpg": "4ce0750cd5118df63ca35fe955dcf3add4160d2ddb5e2770e47bb9930e992fc3",
+  "IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+  "RF1b-e.txt": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782",
+  "VT0e-n.txt": "e13ba5e073cae54722bc095db8eb9a1aa9c7105f45a70f66a0aad236077f2426",
+  "m47fixzl.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "m51ocs0.conllu": "3f1a3b7fa963cc2813a856026d9d092b282eda0fd57348372217182c69ac6418",
+  "m51ocs1.conllu": "4aa66c91fffff8337d739c6a6fca2356e8fc4202daa026b8c2a96e63493e04f0",
+  "m51ocs2.md": "03679758ba5fcdf295b2ae37812fa379269b3d8b561c5d0978b4ec406a5b3021",
+  "m51pa1.py": "d8cbd5386fb36d092a39ee83b2add015416dda6081db2ae05dbca03d11e8b77e",
+  "m52dal.jpg": "20648d0764b6d089be27d0bf0dd4ebf72d28228e2799b88be0ecd0fcdcdf61f4",
+  "m52supr.htm": "82f8a2634d5358870b237bca760eee0dfc28b019d3c4af5593b3a8937104786a",
+  "m52supr213v.html": "57d8603c3d01cef44f6367898933c4c443bce331c070e8a077ff995d3a2b0ef4",
+  "m52supr213v.jpg": "16c547a0e96bae31ace1db9c43677b5a68a74f1576859237b9c77bccaa5508bb"
+ },
+ "letter_rules": {
+  "a": "А",
+  "d": "Д",
+  "hypothetical_third": {
+   "dal": "ДАЛЪ",
+   "dan": "ДАНЪ",
+   "dar": "ДАРЪ",
+   "das": "ДАСЪ"
+  },
+  "l": "Л",
+  "r": "Р"
+ },
+ "results": {
+  "IT": {
+   "bracket_unknown": {
+    "all_positions": 9524,
+    "anchor_forms": {
+     "dal": 51,
+     "dan": 8,
+     "kol": 17,
+     "ydy": 3
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 119,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 119,
+     "two_words_in_vocab": 14
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 6430,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7642,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 51,
+      "dam": 45,
+      "dan": 8,
+      "dar": 98
+     },
+     "eligible": 1094,
+     "hit": 280,
+     "types": 21
+    },
+    "length4up": {
+     "eligible": 7581,
+     "hit": 8,
+     "hit_types": 6
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1745
+     ],
+     [
+      1,
+      247
+     ],
+     [
+      2,
+      7
+     ]
+    ],
+    "p_order": 0.1275,
+    "segments": 1882
+   },
+   "comma_split": {
+    "all_positions": 9524,
+    "anchor_forms": {
+     "dal": 51,
+     "dan": 8,
+     "kol": 17,
+     "ydy": 3
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 119,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 119,
+     "two_words_in_vocab": 14
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 6430,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7642,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 51,
+      "dam": 45,
+      "dan": 8,
+      "dar": 98
+     },
+     "eligible": 1094,
+     "hit": 280,
+     "types": 21
+    },
+    "length4up": {
+     "eligible": 7581,
+     "hit": 8,
+     "hit_types": 6
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1745
+     ],
+     [
+      1,
+      247
+     ],
+     [
+      2,
+      7
+     ]
+    ],
+    "p_order": 0.1275,
+    "segments": 1882
+   },
+   "digits": {
+    "all_positions": 9524,
+    "anchor_forms": {
+     "dal": 51,
+     "dan": 8,
+     "kol": 17,
+     "ydy": 3
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 119,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 119,
+     "two_words_in_vocab": 14
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 6430,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7642,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 51,
+      "dam": 45,
+      "dan": 8,
+      "dar": 98
+     },
+     "eligible": 1094,
+     "hit": 280,
+     "types": 21
+    },
+    "length4up": {
+     "eligible": 7581,
+     "hit": 8,
+     "hit_types": 6
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1745
+     ],
+     [
+      1,
+      247
+     ],
+     [
+      2,
+      7
+     ]
+    ],
+    "p_order": 0.1275,
+    "segments": 1882
+   },
+   "norm": {
+    "all_positions": 9524,
+    "anchor_forms": {
+     "dal": 51,
+     "dan": 8,
+     "kol": 17,
+     "ydy": 3
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 119,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 119,
+     "two_words_in_vocab": 14
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 6430,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7642,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 51,
+      "dam": 45,
+      "dan": 8,
+      "dar": 98
+     },
+     "eligible": 1094,
+     "hit": 280,
+     "types": 21
+    },
+    "length4up": {
+     "eligible": 7581,
+     "hit": 8,
+     "hit_types": 6
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1745
+     ],
+     [
+      1,
+      247
+     ],
+     [
+      2,
+      7
+     ]
+    ],
+    "p_order": 0.1275,
+    "segments": 1882
+   },
+   "strict_and_comma": {
+    "all_positions": 9524,
+    "anchor_forms": {
+     "dal": 51,
+     "dan": 8,
+     "kol": 17,
+     "ydy": 3
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 119,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 119,
+     "two_words_in_vocab": 14
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 6430,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7642,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 51,
+      "dam": 45,
+      "dan": 8,
+      "dar": 98
+     },
+     "eligible": 1094,
+     "hit": 280,
+     "types": 21
+    },
+    "length4up": {
+     "eligible": 7581,
+     "hit": 8,
+     "hit_types": 6
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1745
+     ],
+     [
+      1,
+      247
+     ],
+     [
+      2,
+      7
+     ]
+    ],
+    "p_order": 0.1275,
+    "segments": 1882
+   }
+  },
+  "RF": {
+   "bracket_unknown": {
+    "all_positions": 9297,
+    "anchor_forms": {
+     "dal": 39,
+     "dan": 8,
+     "kol": 17,
+     "ydy": 2
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 90,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 95,
+     "two_words_in_vocab": 9
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 5285,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7416,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 39,
+      "dam": 27,
+      "dan": 8,
+      "dar": 85
+     },
+     "eligible": 967,
+     "hit": 233,
+     "types": 20
+    },
+    "length4up": {
+     "eligible": 6821,
+     "hit": 7,
+     "hit_types": 5
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1686
+     ],
+     [
+      1,
+      313
+     ]
+    ],
+    "p_order": 0.157,
+    "segments": 1881
+   },
+   "comma_split": {
+    "all_positions": 9380,
+    "anchor_forms": {
+     "dal": 39,
+     "dan": 9,
+     "kol": 17,
+     "ydy": 2
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 91,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 96,
+     "two_words_in_vocab": 9
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 5286,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7499,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 39,
+      "dam": 28,
+      "dan": 9,
+      "dar": 87
+     },
+     "eligible": 1000,
+     "hit": 241,
+     "types": 20
+    },
+    "length4up": {
+     "eligible": 6814,
+     "hit": 6,
+     "hit_types": 5
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1712
+     ],
+     [
+      1,
+      287
+     ]
+    ],
+    "p_order": 0.144,
+    "segments": 1881
+   },
+   "digits": {
+    "all_positions": 9297,
+    "anchor_forms": {
+     "dal": 39,
+     "dan": 8,
+     "kol": 17,
+     "ydy": 2
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 90,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 95,
+     "two_words_in_vocab": 9
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 5285,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7416,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 39,
+      "dam": 27,
+      "dan": 8,
+      "dar": 85
+     },
+     "eligible": 967,
+     "hit": 233,
+     "types": 20
+    },
+    "length4up": {
+     "eligible": 6821,
+     "hit": 7,
+     "hit_types": 5
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1686
+     ],
+     [
+      1,
+      313
+     ]
+    ],
+    "p_order": 0.157,
+    "segments": 1881
+   },
+   "norm": {
+    "all_positions": 9297,
+    "anchor_forms": {
+     "dal": 39,
+     "dan": 8,
+     "kol": 17,
+     "ydy": 2
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 90,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 95,
+     "two_words_in_vocab": 9
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 5285,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7416,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 39,
+      "dam": 27,
+      "dan": 8,
+      "dar": 85
+     },
+     "eligible": 967,
+     "hit": 233,
+     "types": 20
+    },
+    "length4up": {
+     "eligible": 6821,
+     "hit": 7,
+     "hit_types": 5
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1686
+     ],
+     [
+      1,
+      313
+     ]
+    ],
+    "p_order": 0.157,
+    "segments": 1881
+   },
+   "strict_and_comma": {
+    "all_positions": 9380,
+    "anchor_forms": {
+     "dal": 39,
+     "dan": 9,
+     "kol": 17,
+     "ydy": 2
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 91,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 96,
+     "two_words_in_vocab": 9
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 5286,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7499,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 39,
+      "dam": 28,
+      "dan": 9,
+      "dar": 87
+     },
+     "eligible": 1000,
+     "hit": 241,
+     "types": 20
+    },
+    "length4up": {
+     "eligible": 6814,
+     "hit": 6,
+     "hit_types": 5
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1712
+     ],
+     [
+      1,
+      287
+     ]
+    ],
+    "p_order": 0.144,
+    "segments": 1881
+   }
+  },
+  "VT": {
+   "bracket_unknown": {
+    "all_positions": 9523,
+    "anchor_forms": {
+     "dal": 51,
+     "dan": 8,
+     "kol": 17,
+     "ydy": 3
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 129,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 129,
+     "two_words_in_vocab": 16
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ],
+     [
+      "qoto",
+      "ГОТО"
+     ],
+     [
+      "l",
+      "ЛЪ"
+     ],
+     [
+      "chees",
+      "СЪХЕЕСЪ"
+     ],
+     [
+      "g",
+      "ЧЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 6847,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 8163,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 51,
+      "dam": 45,
+      "dan": 8,
+      "dar": 98
+     },
+     "eligible": 1097,
+     "hit": 281,
+     "types": 21
+    },
+    "length4up": {
+     "eligible": 7593,
+     "hit": 8,
+     "hit_types": 6
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1743
+     ],
+     [
+      1,
+      246
+     ],
+     [
+      2,
+      10
+     ]
+    ],
+    "p_order": 0.1285,
+    "segments": 1360
+   },
+   "comma_split": {
+    "all_positions": 9523,
+    "anchor_forms": {
+     "dal": 51,
+     "dan": 8,
+     "kol": 17,
+     "ydy": 3
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 129,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 129,
+     "two_words_in_vocab": 16
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ],
+     [
+      "qoto",
+      "ГОТО"
+     ],
+     [
+      "l",
+      "ЛЪ"
+     ],
+     [
+      "chees",
+      "СЪХЕЕСЪ"
+     ],
+     [
+      "g",
+      "ЧЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 6847,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 8163,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 51,
+      "dam": 45,
+      "dan": 8,
+      "dar": 98
+     },
+     "eligible": 1097,
+     "hit": 281,
+     "types": 21
+    },
+    "length4up": {
+     "eligible": 7593,
+     "hit": 8,
+     "hit_types": 6
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1743
+     ],
+     [
+      1,
+      246
+     ],
+     [
+      2,
+      10
+     ]
+    ],
+    "p_order": 0.1285,
+    "segments": 1360
+   },
+   "digits": {
+    "all_positions": 9523,
+    "anchor_forms": {
+     "dal": 51,
+     "dan": 8,
+     "kol": 17,
+     "ydy": 3
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 129,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 129,
+     "two_words_in_vocab": 16
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ],
+     [
+      "qoto",
+      "ГОТО"
+     ],
+     [
+      "l",
+      "ЛЪ"
+     ],
+     [
+      "chees",
+      "СЪХЕЕСЪ"
+     ],
+     [
+      "g",
+      "ЧЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 6847,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 8163,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 51,
+      "dam": 45,
+      "dan": 8,
+      "dar": 98
+     },
+     "eligible": 1097,
+     "hit": 281,
+     "types": 21
+    },
+    "length4up": {
+     "eligible": 7593,
+     "hit": 8,
+     "hit_types": 6
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1743
+     ],
+     [
+      1,
+      246
+     ],
+     [
+      2,
+      10
+     ]
+    ],
+    "p_order": 0.1285,
+    "segments": 1360
+   },
+   "norm": {
+    "all_positions": 9523,
+    "anchor_forms": {
+     "dal": 51,
+     "dan": 8,
+     "kol": 17,
+     "ydy": 3
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 129,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 129,
+     "two_words_in_vocab": 16
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ],
+     [
+      "qoto",
+      "ГОТО"
+     ],
+     [
+      "l",
+      "ЛЪ"
+     ],
+     [
+      "chees",
+      "СЪХЕЕСЪ"
+     ],
+     [
+      "g",
+      "ЧЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 6847,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 8163,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 51,
+      "dam": 45,
+      "dan": 8,
+      "dar": 98
+     },
+     "eligible": 1097,
+     "hit": 281,
+     "types": 21
+    },
+    "length4up": {
+     "eligible": 7593,
+     "hit": 8,
+     "hit_types": 6
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1743
+     ],
+     [
+      1,
+      246
+     ],
+     [
+      2,
+      10
+     ]
+    ],
+    "p_order": 0.1285,
+    "segments": 1360
+   },
+   "strict_and_comma": {
+    "all_positions": 9523,
+    "anchor_forms": {
+     "dal": 51,
+     "dan": 8,
+     "kol": 17,
+     "ydy": 3
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 129,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 129,
+     "two_words_in_vocab": 16
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ],
+     [
+      "qoto",
+      "ГОТО"
+     ],
+     [
+      "l",
+      "ЛЪ"
+     ],
+     [
+      "chees",
+      "СЪХЕЕСЪ"
+     ],
+     [
+      "g",
+      "ЧЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 6847,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 8163,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 51,
+      "dam": 45,
+      "dan": 8,
+      "dar": 98
+     },
+     "eligible": 1097,
+     "hit": 281,
+     "types": 21
+    },
+    "length4up": {
+     "eligible": 7593,
+     "hit": 8,
+     "hit_types": 6
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1743
+     ],
+     [
+      1,
+      246
+     ],
+     [
+      2,
+      10
+     ]
+    ],
+    "p_order": 0.1285,
+    "segments": 1360
+   }
+  },
+  "ZL": {
+   "bracket_unknown": {
+    "all_positions": 9049,
+    "anchor_forms": {
+     "dal": 40,
+     "dan": 8,
+     "kol": 13,
+     "ydy": 2
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 83,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 88,
+     "two_words_in_vocab": 7
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 5882,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7168,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 40,
+      "dam": 36,
+      "dan": 8,
+      "dar": 90
+     },
+     "eligible": 906,
+     "hit": 243,
+     "types": 20
+    },
+    "length4up": {
+     "eligible": 7229,
+     "hit": 6,
+     "hit_types": 5
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1845
+     ],
+     [
+      1,
+      154
+     ]
+    ],
+    "p_order": 0.0775,
+    "segments": 1881
+   },
+   "comma_split": {
+    "all_positions": 9722,
+    "anchor_forms": {
+     "dal": 50,
+     "dan": 10,
+     "kol": 23,
+     "ydy": 2
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 125,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 127,
+     "two_words_in_vocab": 14
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 6242,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7841,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dai": 1,
+      "dal": 50,
+      "dam": 42,
+      "dan": 10,
+      "dar": 99
+     },
+     "eligible": 1140,
+     "hit": 289,
+     "types": 23
+    },
+    "length4up": {
+     "eligible": 7499,
+     "hit": 5,
+     "hit_types": 4
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1661
+     ],
+     [
+      1,
+      322
+     ],
+     [
+      2,
+      16
+     ]
+    ],
+    "p_order": 0.1695,
+    "segments": 1881
+   },
+   "digits": {
+    "all_positions": 9049,
+    "anchor_forms": {
+     "dal": 40,
+     "dan": 9,
+     "kol": 13,
+     "ydy": 2
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 88,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 90,
+     "two_words_in_vocab": 7
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 6215,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7168,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 40,
+      "dam": 38,
+      "dan": 9,
+      "dar": 90
+     },
+     "eligible": 934,
+     "hit": 247,
+     "types": 21
+    },
+    "length4up": {
+     "eligible": 7450,
+     "hit": 6,
+     "hit_types": 5
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1824
+     ],
+     [
+      1,
+      175
+     ]
+    ],
+    "p_order": 0.088,
+    "segments": 1881
+   },
+   "norm": {
+    "all_positions": 9049,
+    "anchor_forms": {
+     "dal": 40,
+     "dan": 9,
+     "kol": 13,
+     "ydy": 2
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 88,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 90,
+     "two_words_in_vocab": 7
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 6215,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7168,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dal": 40,
+      "dam": 38,
+      "dan": 9,
+      "dar": 90
+     },
+     "eligible": 934,
+     "hit": 247,
+     "types": 21
+    },
+    "length4up": {
+     "eligible": 7450,
+     "hit": 6,
+     "hit_types": 5
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1824
+     ],
+     [
+      1,
+      175
+     ]
+    ],
+    "p_order": 0.088,
+    "segments": 1881
+   },
+   "strict_and_comma": {
+    "all_positions": 9722,
+    "anchor_forms": {
+     "dal": 50,
+     "dan": 9,
+     "kol": 23,
+     "ydy": 2
+    },
+    "anchored": {
+     "distinct": 1,
+     "eligible": 115,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 125,
+     "two_words_in_vocab": 14
+    },
+    "f23v9": [
+     [
+      "otshy",
+      "ОТЪСЪХИ"
+     ],
+     [
+      "dal",
+      "ДАЛЪ"
+     ],
+     [
+      "dar",
+      "ДАРЪ"
+     ],
+     [
+      "oldar",
+      "ОЛЪДАРЪ"
+     ],
+     [
+      "ar",
+      "АРЪ"
+     ],
+     [
+      "or",
+      "ОРЪ"
+     ]
+    ],
+    "full": {
+     "distinct": 1,
+     "eligible": 5919,
+     "hits": [
+      [
+       [
+        "f23v.9",
+        1,
+        2,
+        "dal"
+       ],
+       [
+        "f23v.9",
+        1,
+        3,
+        "dar"
+       ],
+       [
+        "ДАЛЪ",
+        "ДАРЪ"
+       ]
+      ]
+     ],
+     "opportunities": 7841,
+     "two_words_in_vocab": 8
+    },
+    "leaves": 107,
+    "length3": {
+     "da": {
+      "dai": 1,
+      "dal": 50,
+      "dam": 40,
+      "dan": 9,
+      "dar": 98
+     },
+     "eligible": 1105,
+     "hit": 284,
+     "types": 22
+    },
+    "length4up": {
+     "eligible": 7292,
+     "hit": 5,
+     "hit_types": 4
+    },
+    "nominal_missing": [
+     "f12r",
+     "f12v"
+    ],
+    "null_hist": [
+     [
+      0,
+      1805
+     ],
+     [
+      1,
+      187
+     ],
+     [
+      2,
+      7
+     ]
+    ],
+    "p_order": 0.0975,
+    "segments": 1881
+   }
+  }
+ },
+ "short_null": {
+  "canonical": {
+   "null_ge": 6,
+   "null_hist": [
+    [
+     0,
+     33
+    ],
+    [
+     1,
+     46
+    ],
+    [
+     2,
+     49
+    ],
+    [
+     3,
+     39
+    ],
+    [
+     4,
+     48
+    ],
+    [
+     5,
+     53
+    ],
+    [
+     6,
+     44
+    ],
+    [
+     7,
+     54
+    ],
+    [
+     8,
+     28
+    ],
+    [
+     9,
+     39
+    ],
+    [
+     10,
+     30
+    ],
+    [
+     11,
+     41
+    ],
+    [
+     12,
+     25
+    ],
+    [
+     13,
+     37
+    ],
+    [
+     14,
+     39
+    ],
+    [
+     15,
+     45
+    ],
+    [
+     16,
+     42
+    ],
+    [
+     17,
+     38
+    ],
+    [
+     18,
+     41
+    ],
+    [
+     19,
+     35
+    ],
+    [
+     20,
+     37
+    ],
+    [
+     21,
+     26
+    ],
+    [
+     22,
+     26
+    ],
+    [
+     23,
+     21
+    ],
+    [
+     24,
+     30
+    ],
+    [
+     25,
+     20
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     27,
+     15
+    ],
+    [
+     28,
+     29
+    ],
+    [
+     29,
+     18
+    ],
+    [
+     30,
+     19
+    ],
+    [
+     31,
+     15
+    ],
+    [
+     32,
+     19
+    ],
+    [
+     33,
+     20
+    ],
+    [
+     34,
+     15
+    ],
+    [
+     35,
+     18
+    ],
+    [
+     36,
+     15
+    ],
+    [
+     37,
+     14
+    ],
+    [
+     38,
+     14
+    ],
+    [
+     39,
+     19
+    ],
+    [
+     40,
+     11
+    ],
+    [
+     41,
+     17
+    ],
+    [
+     42,
+     15
+    ],
+    [
+     43,
+     19
+    ],
+    [
+     44,
+     14
+    ],
+    [
+     45,
+     23
+    ],
+    [
+     46,
+     10
+    ],
+    [
+     47,
+     24
+    ],
+    [
+     48,
+     10
+    ],
+    [
+     49,
+     23
+    ],
+    [
+     50,
+     13
+    ],
+    [
+     51,
+     21
+    ],
+    [
+     52,
+     10
+    ],
+    [
+     53,
+     18
+    ],
+    [
+     54,
+     14
+    ],
+    [
+     55,
+     10
+    ],
+    [
+     56,
+     12
+    ],
+    [
+     57,
+     12
+    ],
+    [
+     58,
+     10
+    ],
+    [
+     59,
+     11
+    ],
+    [
+     60,
+     13
+    ],
+    [
+     61,
+     14
+    ],
+    [
+     62,
+     11
+    ],
+    [
+     63,
+     12
+    ],
+    [
+     64,
+     12
+    ],
+    [
+     65,
+     11
+    ],
+    [
+     66,
+     13
+    ],
+    [
+     67,
+     8
+    ],
+    [
+     68,
+     5
+    ],
+    [
+     69,
+     8
+    ],
+    [
+     70,
+     8
+    ],
+    [
+     71,
+     5
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     7
+    ],
+    [
+     74,
+     4
+    ],
+    [
+     75,
+     5
+    ],
+    [
+     76,
+     9
+    ],
+    [
+     77,
+     9
+    ],
+    [
+     78,
+     3
+    ],
+    [
+     79,
+     4
+    ],
+    [
+     80,
+     5
+    ],
+    [
+     81,
+     7
+    ],
+    [
+     82,
+     6
+    ],
+    [
+     83,
+     5
+    ],
+    [
+     84,
+     5
+    ],
+    [
+     85,
+     3
+    ],
+    [
+     86,
+     6
+    ],
+    [
+     87,
+     4
+    ],
+    [
+     88,
+     2
+    ],
+    [
+     89,
+     5
+    ],
+    [
+     90,
+     7
+    ],
+    [
+     91,
+     4
+    ],
+    [
+     92,
+     5
+    ],
+    [
+     93,
+     7
+    ],
+    [
+     94,
+     4
+    ],
+    [
+     95,
+     3
+    ],
+    [
+     96,
+     4
+    ],
+    [
+     97,
+     5
+    ],
+    [
+     98,
+     2
+    ],
+    [
+     99,
+     6
+    ],
+    [
+     100,
+     3
+    ],
+    [
+     101,
+     2
+    ],
+    [
+     102,
+     5
+    ],
+    [
+     103,
+     2
+    ],
+    [
+     104,
+     1
+    ],
+    [
+     105,
+     3
+    ],
+    [
+     106,
+     3
+    ],
+    [
+     107,
+     4
+    ],
+    [
+     108,
+     4
+    ],
+    [
+     109,
+     7
+    ],
+    [
+     110,
+     2
+    ],
+    [
+     111,
+     2
+    ],
+    [
+     112,
+     6
+    ],
+    [
+     113,
+     7
+    ],
+    [
+     114,
+     4
+    ],
+    [
+     115,
+     4
+    ],
+    [
+     116,
+     5
+    ],
+    [
+     117,
+     2
+    ],
+    [
+     118,
+     2
+    ],
+    [
+     119,
+     3
+    ],
+    [
+     120,
+     2
+    ],
+    [
+     121,
+     3
+    ],
+    [
+     122,
+     3
+    ],
+    [
+     123,
+     3
+    ],
+    [
+     124,
+     2
+    ],
+    [
+     125,
+     1
+    ],
+    [
+     127,
+     5
+    ],
+    [
+     128,
+     2
+    ],
+    [
+     129,
+     3
+    ],
+    [
+     130,
+     3
+    ],
+    [
+     131,
+     3
+    ],
+    [
+     132,
+     8
+    ],
+    [
+     133,
+     3
+    ],
+    [
+     134,
+     3
+    ],
+    [
+     135,
+     1
+    ],
+    [
+     136,
+     2
+    ],
+    [
+     137,
+     4
+    ],
+    [
+     138,
+     2
+    ],
+    [
+     139,
+     4
+    ],
+    [
+     140,
+     3
+    ],
+    [
+     141,
+     3
+    ],
+    [
+     142,
+     2
+    ],
+    [
+     143,
+     1
+    ],
+    [
+     144,
+     4
+    ],
+    [
+     145,
+     4
+    ],
+    [
+     146,
+     1
+    ],
+    [
+     148,
+     2
+    ],
+    [
+     149,
+     2
+    ],
+    [
+     150,
+     4
+    ],
+    [
+     152,
+     2
+    ],
+    [
+     154,
+     4
+    ],
+    [
+     155,
+     3
+    ],
+    [
+     156,
+     2
+    ],
+    [
+     157,
+     5
+    ],
+    [
+     158,
+     3
+    ],
+    [
+     159,
+     3
+    ],
+    [
+     160,
+     1
+    ],
+    [
+     161,
+     2
+    ],
+    [
+     163,
+     1
+    ],
+    [
+     165,
+     1
+    ],
+    [
+     166,
+     3
+    ],
+    [
+     169,
+     1
+    ],
+    [
+     170,
+     1
+    ],
+    [
+     172,
+     1
+    ],
+    [
+     175,
+     3
+    ],
+    [
+     180,
+     1
+    ],
+    [
+     183,
+     1
+    ],
+    [
+     184,
+     2
+    ],
+    [
+     185,
+     2
+    ],
+    [
+     188,
+     1
+    ],
+    [
+     189,
+     1
+    ],
+    [
+     191,
+     2
+    ],
+    [
+     193,
+     2
+    ],
+    [
+     197,
+     1
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     201,
+     2
+    ],
+    [
+     205,
+     2
+    ],
+    [
+     207,
+     1
+    ],
+    [
+     212,
+     1
+    ],
+    [
+     224,
+     1
+    ],
+    [
+     233,
+     2
+    ],
+    [
+     240,
+     1
+    ],
+    [
+     245,
+     1
+    ],
+    [
+     246,
+     1
+    ],
+    [
+     250,
+     2
+    ],
+    [
+     258,
+     1
+    ],
+    [
+     274,
+     1
+    ],
+    [
+     284,
+     1
+    ],
+    [
+     302,
+     1
+    ]
+   ],
+   "null_max": 302,
+   "null_mean": 42.431716,
+   "null_min": 0,
+   "null_trials": 1999,
+   "observed": 247,
+   "p_plus_one": 0.0035
+  },
+  "observed_da_fixed_diagnostic": {
+   "null_ge": 23,
+   "null_hist": [
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     16
+    ],
+    [
+     3,
+     12
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     6,
+     13
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     13
+    ],
+    [
+     10,
+     20
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     12,
+     18
+    ],
+    [
+     13,
+     14
+    ],
+    [
+     14,
+     11
+    ],
+    [
+     15,
+     18
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     17,
+     14
+    ],
+    [
+     18,
+     15
+    ],
+    [
+     19,
+     18
+    ],
+    [
+     20,
+     13
+    ],
+    [
+     21,
+     8
+    ],
+    [
+     22,
+     19
+    ],
+    [
+     23,
+     18
+    ],
+    [
+     24,
+     14
+    ],
+    [
+     25,
+     8
+    ],
+    [
+     26,
+     12
+    ],
+    [
+     27,
+     7
+    ],
+    [
+     28,
+     12
+    ],
+    [
+     29,
+     14
+    ],
+    [
+     30,
+     9
+    ],
+    [
+     31,
+     5
+    ],
+    [
+     32,
+     6
+    ],
+    [
+     33,
+     7
+    ],
+    [
+     34,
+     2
+    ],
+    [
+     35,
+     14
+    ],
+    [
+     36,
+     8
+    ],
+    [
+     37,
+     5
+    ],
+    [
+     38,
+     2
+    ],
+    [
+     39,
+     10
+    ],
+    [
+     40,
+     10
+    ],
+    [
+     41,
+     17
+    ],
+    [
+     42,
+     17
+    ],
+    [
+     43,
+     15
+    ],
+    [
+     44,
+     23
+    ],
+    [
+     45,
+     12
+    ],
+    [
+     46,
+     9
+    ],
+    [
+     47,
+     9
+    ],
+    [
+     48,
+     23
+    ],
+    [
+     49,
+     15
+    ],
+    [
+     50,
+     21
+    ],
+    [
+     51,
+     30
+    ],
+    [
+     52,
+     12
+    ],
+    [
+     53,
+     18
+    ],
+    [
+     54,
+     21
+    ],
+    [
+     55,
+     17
+    ],
+    [
+     56,
+     17
+    ],
+    [
+     57,
+     14
+    ],
+    [
+     58,
+     15
+    ],
+    [
+     59,
+     14
+    ],
+    [
+     60,
+     12
+    ],
+    [
+     61,
+     11
+    ],
+    [
+     62,
+     12
+    ],
+    [
+     63,
+     12
+    ],
+    [
+     64,
+     22
+    ],
+    [
+     65,
+     14
+    ],
+    [
+     66,
+     18
+    ],
+    [
+     67,
+     11
+    ],
+    [
+     68,
+     14
+    ],
+    [
+     69,
+     10
+    ],
+    [
+     70,
+     18
+    ],
+    [
+     71,
+     6
+    ],
+    [
+     72,
+     6
+    ],
+    [
+     73,
+     9
+    ],
+    [
+     74,
+     3
+    ],
+    [
+     75,
+     6
+    ],
+    [
+     76,
+     11
+    ],
+    [
+     77,
+     5
+    ],
+    [
+     78,
+     9
+    ],
+    [
+     79,
+     10
+    ],
+    [
+     80,
+     8
+    ],
+    [
+     81,
+     11
+    ],
+    [
+     82,
+     4
+    ],
+    [
+     83,
+     11
+    ],
+    [
+     84,
+     9
+    ],
+    [
+     85,
+     6
+    ],
+    [
+     86,
+     4
+    ],
+    [
+     87,
+     5
+    ],
+    [
+     88,
+     3
+    ],
+    [
+     89,
+     10
+    ],
+    [
+     90,
+     14
+    ],
+    [
+     91,
+     5
+    ],
+    [
+     92,
+     13
+    ],
+    [
+     93,
+     9
+    ],
+    [
+     94,
+     14
+    ],
+    [
+     95,
+     10
+    ],
+    [
+     96,
+     8
+    ],
+    [
+     97,
+     12
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     99,
+     6
+    ],
+    [
+     100,
+     8
+    ],
+    [
+     101,
+     14
+    ],
+    [
+     102,
+     13
+    ],
+    [
+     103,
+     17
+    ],
+    [
+     104,
+     19
+    ],
+    [
+     105,
+     11
+    ],
+    [
+     106,
+     12
+    ],
+    [
+     107,
+     14
+    ],
+    [
+     108,
+     12
+    ],
+    [
+     109,
+     8
+    ],
+    [
+     110,
+     8
+    ],
+    [
+     111,
+     12
+    ],
+    [
+     112,
+     5
+    ],
+    [
+     113,
+     18
+    ],
+    [
+     114,
+     11
+    ],
+    [
+     115,
+     13
+    ],
+    [
+     116,
+     8
+    ],
+    [
+     117,
+     8
+    ],
+    [
+     118,
+     10
+    ],
+    [
+     119,
+     9
+    ],
+    [
+     120,
+     14
+    ],
+    [
+     121,
+     7
+    ],
+    [
+     122,
+     9
+    ],
+    [
+     123,
+     6
+    ],
+    [
+     124,
+     4
+    ],
+    [
+     125,
+     7
+    ],
+    [
+     126,
+     10
+    ],
+    [
+     127,
+     7
+    ],
+    [
+     128,
+     7
+    ],
+    [
+     129,
+     7
+    ],
+    [
+     130,
+     7
+    ],
+    [
+     131,
+     5
+    ],
+    [
+     132,
+     9
+    ],
+    [
+     133,
+     11
+    ],
+    [
+     134,
+     11
+    ],
+    [
+     135,
+     7
+    ],
+    [
+     136,
+     7
+    ],
+    [
+     137,
+     13
+    ],
+    [
+     138,
+     13
+    ],
+    [
+     139,
+     9
+    ],
+    [
+     140,
+     6
+    ],
+    [
+     141,
+     8
+    ],
+    [
+     142,
+     11
+    ],
+    [
+     143,
+     11
+    ],
+    [
+     144,
+     14
+    ],
+    [
+     145,
+     15
+    ],
+    [
+     146,
+     11
+    ],
+    [
+     147,
+     10
+    ],
+    [
+     148,
+     9
+    ],
+    [
+     149,
+     5
+    ],
+    [
+     150,
+     9
+    ],
+    [
+     151,
+     4
+    ],
+    [
+     152,
+     12
+    ],
+    [
+     153,
+     5
+    ],
+    [
+     154,
+     11
+    ],
+    [
+     155,
+     14
+    ],
+    [
+     156,
+     3
+    ],
+    [
+     157,
+     3
+    ],
+    [
+     158,
+     5
+    ],
+    [
+     159,
+     7
+    ],
+    [
+     160,
+     3
+    ],
+    [
+     161,
+     8
+    ],
+    [
+     162,
+     8
+    ],
+    [
+     163,
+     7
+    ],
+    [
+     164,
+     7
+    ],
+    [
+     165,
+     5
+    ],
+    [
+     166,
+     8
+    ],
+    [
+     167,
+     3
+    ],
+    [
+     168,
+     4
+    ],
+    [
+     169,
+     5
+    ],
+    [
+     170,
+     5
+    ],
+    [
+     171,
+     7
+    ],
+    [
+     172,
+     4
+    ],
+    [
+     173,
+     4
+    ],
+    [
+     174,
+     4
+    ],
+    [
+     175,
+     8
+    ],
+    [
+     176,
+     6
+    ],
+    [
+     177,
+     4
+    ],
+    [
+     178,
+     7
+    ],
+    [
+     179,
+     3
+    ],
+    [
+     180,
+     2
+    ],
+    [
+     181,
+     4
+    ],
+    [
+     182,
+     2
+    ],
+    [
+     183,
+     4
+    ],
+    [
+     184,
+     10
+    ],
+    [
+     185,
+     1
+    ],
+    [
+     186,
+     3
+    ],
+    [
+     187,
+     7
+    ],
+    [
+     188,
+     3
+    ],
+    [
+     189,
+     4
+    ],
+    [
+     190,
+     2
+    ],
+    [
+     192,
+     5
+    ],
+    [
+     193,
+     2
+    ],
+    [
+     194,
+     3
+    ],
+    [
+     195,
+     2
+    ],
+    [
+     196,
+     3
+    ],
+    [
+     197,
+     3
+    ],
+    [
+     198,
+     2
+    ],
+    [
+     199,
+     3
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     201,
+     2
+    ],
+    [
+     203,
+     4
+    ],
+    [
+     204,
+     1
+    ],
+    [
+     205,
+     4
+    ],
+    [
+     206,
+     2
+    ],
+    [
+     207,
+     1
+    ],
+    [
+     208,
+     4
+    ],
+    [
+     209,
+     1
+    ],
+    [
+     210,
+     1
+    ],
+    [
+     211,
+     2
+    ],
+    [
+     212,
+     1
+    ],
+    [
+     214,
+     1
+    ],
+    [
+     215,
+     2
+    ],
+    [
+     216,
+     1
+    ],
+    [
+     217,
+     2
+    ],
+    [
+     218,
+     2
+    ],
+    [
+     219,
+     2
+    ],
+    [
+     220,
+     1
+    ],
+    [
+     221,
+     1
+    ],
+    [
+     222,
+     1
+    ],
+    [
+     223,
+     1
+    ],
+    [
+     224,
+     2
+    ],
+    [
+     225,
+     5
+    ],
+    [
+     226,
+     1
+    ],
+    [
+     227,
+     1
+    ],
+    [
+     229,
+     2
+    ],
+    [
+     232,
+     2
+    ],
+    [
+     233,
+     2
+    ],
+    [
+     234,
+     1
+    ],
+    [
+     240,
+     3
+    ],
+    [
+     241,
+     1
+    ],
+    [
+     245,
+     2
+    ],
+    [
+     251,
+     1
+    ],
+    [
+     256,
+     2
+    ],
+    [
+     260,
+     1
+    ],
+    [
+     270,
+     1
+    ],
+    [
+     275,
+     3
+    ],
+    [
+     276,
+     1
+    ],
+    [
+     282,
+     1
+    ],
+    [
+     287,
+     1
+    ],
+    [
+     291,
+     2
+    ],
+    [
+     294,
+     1
+    ],
+    [
+     297,
+     1
+    ],
+    [
+     299,
+     1
+    ],
+    [
+     301,
+     1
+    ],
+    [
+     317,
+     1
+    ],
+    [
+     342,
+     1
+    ],
+    [
+     357,
+     1
+    ],
+    [
+     375,
+     1
+    ],
+    [
+     389,
+     1
+    ],
+    [
+     412,
+     1
+    ]
+   ],
+   "null_max": 412,
+   "null_mean": 89.50025,
+   "null_min": 1,
+   "null_trials": 1999,
+   "observed": 247,
+   "p_plus_one": 0.012
+  }
+ },
+ "source_manifest_sha256": "cbbea9b2f8b9fd93eba0b58c29fd6fa72b9e3268029df101ccd283271a34463e"
+}
