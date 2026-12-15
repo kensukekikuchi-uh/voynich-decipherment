@@ -1,0 +1,800 @@
+{
+  "diagnostic": {
+    "computed": "0.87370",
+    "one_minus_js": "0.963",
+    "reported": "0.978"
+  },
+  "examples": [
+    {
+      "aligned": [
+        {
+          "index": 1,
+          "missing": [],
+          "status": "blocked",
+          "witness": null
+        },
+        {
+          "index": 2,
+          "missing": [
+            "l"
+          ],
+          "status": "unknown_needed",
+          "witness": null
+        },
+        {
+          "index": 3,
+          "missing": [
+            "r"
+          ],
+          "status": "unknown_needed",
+          "witness": null
+        },
+        {
+          "index": 4,
+          "missing": [],
+          "status": "blocked",
+          "witness": null
+        },
+        {
+          "index": 5,
+          "missing": [
+            "l"
+          ],
+          "status": "unknown_needed",
+          "witness": null
+        },
+        {
+          "index": 6,
+          "missing": [
+            "r"
+          ],
+          "status": "unknown_needed",
+          "witness": null
+        },
+        {
+          "index": 7,
+          "missing": [
+            "e",
+            "r"
+          ],
+          "status": "blocked",
+          "witness": null
+        },
+        {
+          "index": 8,
+          "missing": [],
+          "status": "path",
+          "witness": [
+            "is"
+          ]
+        },
+        {
+          "index": 9,
+          "missing": [
+            "r"
+          ],
+          "status": "unknown_needed",
+          "witness": null
+        },
+        {
+          "index": 10,
+          "missing": [
+            "l"
+          ],
+          "status": "blocked",
+          "witness": null
+        }
+      ],
+      "breakdown": {
+        "blocked": 4,
+        "path": 1,
+        "unknown_needed": 5
+      },
+      "sec": 1,
+      "unaligned": {
+        "missing": [
+          "e",
+          "l",
+          "r"
+        ],
+        "status": "blocked",
+        "witness": null
+      }
+    },
+    {
+      "aligned": [
+        {
+          "index": 1,
+          "missing": [],
+          "status": "blocked",
+          "witness": null
+        },
+        {
+          "index": 2,
+          "missing": [
+            "l"
+          ],
+          "status": "unknown_needed",
+          "witness": null
+        },
+        {
+          "index": 3,
+          "missing": [
+            "i",
+            "r"
+          ],
+          "status": "unknown_needed",
+          "witness": null
+        },
+        {
+          "index": 4,
+          "missing": [
+            "l"
+          ],
+          "status": "unknown_needed",
+          "witness": null
+        },
+        {
+          "index": 5,
+          "missing": [
+            "r"
+          ],
+          "status": "unknown_needed",
+          "witness": null
+        },
+        {
+          "index": 6,
+          "missing": [
+            "e"
+          ],
+          "status": "blocked",
+          "witness": null
+        },
+        {
+          "index": 7,
+          "missing": [],
+          "status": "blocked",
+          "witness": null
+        },
+        {
+          "index": 8,
+          "missing": [],
+          "status": "blocked",
+          "witness": null
+        },
+        {
+          "index": 9,
+          "missing": [],
+          "status": "blocked",
+          "witness": null
+        }
+      ],
+      "breakdown": {
+        "blocked": 5,
+        "unknown_needed": 4
+      },
+      "sec": 2,
+      "unaligned": {
+        "missing": [
+          "e",
+          "i",
+          "l",
+          "r"
+        ],
+        "status": "blocked",
+        "witness": null
+      }
+    },
+    {
+      "aligned": [
+        {
+          "index": 1,
+          "missing": [
+            "e"
+          ],
+          "status": "blocked",
+          "witness": null
+        },
+        {
+          "index": 2,
+          "missing": [
+            "l"
+          ],
+          "status": "unknown_needed",
+          "witness": null
+        },
+        {
+          "index": 3,
+          "missing": [
+            "i"
+          ],
+          "status": "unknown_needed",
+          "witness": null
+        }
+      ],
+      "breakdown": {
+        "blocked": 1,
+        "unknown_needed": 2
+      },
+      "sec": 3,
+      "unaligned": {
+        "missing": [
+          "e",
+          "i",
+          "l"
+        ],
+        "status": "blocked",
+        "witness": null
+      }
+    }
+  ],
+  "extra": {
+    "13_daiin_et": {
+      "missing": [],
+      "status": "blocked",
+      "witness": null
+    },
+    "5.1_7_stores": {
+      "missing": [
+        "e",
+        "r"
+      ],
+      "status": "unknown_needed",
+      "witness": null
+    },
+    "5.3_1_conicitis": {
+      "missing": [
+        "e"
+      ],
+      "status": "blocked",
+      "witness": null
+    },
+    "5.3_3_cten": {
+      "missing": [
+        "i"
+      ],
+      "status": "unknown_needed",
+      "witness": null
+    }
+  },
+  "solar": {
+    "IT2a-n.txt": {
+      "moon": {
+        "available": [
+          "f68r2.6"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "stars": {
+        "available": [
+          "f68r2.7",
+          "f68r2.8",
+          "f68r2.9",
+          "f68r2.10",
+          "f68r2.11",
+          "f68r2.12",
+          "f68r2.13",
+          "f68r2.14",
+          "f68r2.15",
+          "f68r2.16",
+          "f68r2.17",
+          "f68r2.18",
+          "f68r2.19",
+          "f68r2.20",
+          "f68r2.21",
+          "f68r2.22",
+          "f68r2.23",
+          "f68r2.24",
+          "f68r2.25",
+          "f68r2.26",
+          "f68r2.27",
+          "f68r2.28",
+          "f68r2.29",
+          "f68r2.30"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": [
+          [
+            "f68r2.27",
+            "shol"
+          ]
+        ]
+      },
+      "sun1": {
+        "available": [
+          "f68r1.5",
+          "f68r1.6",
+          "f68r1.7"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "sun2": {
+        "available": [
+          "f68r2.31"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      }
+    },
+    "LSI_ivtff_0d.txt:F": {
+      "moon": {
+        "available": [],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "stars": {
+        "available": [],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "sun1": {
+        "available": [],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "sun2": {
+        "available": [],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      }
+    },
+    "LSI_ivtff_0d.txt:H": {
+      "moon": {
+        "available": [
+          "f68r2.6"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "stars": {
+        "available": [
+          "f68r2.7",
+          "f68r2.8",
+          "f68r2.9",
+          "f68r2.10",
+          "f68r2.11",
+          "f68r2.12",
+          "f68r2.13",
+          "f68r2.14",
+          "f68r2.15",
+          "f68r2.16",
+          "f68r2.17",
+          "f68r2.18",
+          "f68r2.19",
+          "f68r2.20",
+          "f68r2.21",
+          "f68r2.22",
+          "f68r2.23",
+          "f68r2.24",
+          "f68r2.25",
+          "f68r2.26",
+          "f68r2.27",
+          "f68r2.28",
+          "f68r2.29",
+          "f68r2.30"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": [
+          [
+            "f68r2.27",
+            "shol"
+          ]
+        ]
+      },
+      "sun1": {
+        "available": [
+          "f68r1.5",
+          "f68r1.6",
+          "f68r1.7"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "sun2": {
+        "available": [
+          "f68r2.31"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      }
+    },
+    "LSI_ivtff_0d.txt:U": {
+      "moon": {
+        "available": [
+          "f68r2.6"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "stars": {
+        "available": [
+          "f68r2.7",
+          "f68r2.8",
+          "f68r2.9",
+          "f68r2.10",
+          "f68r2.11",
+          "f68r2.12",
+          "f68r2.13",
+          "f68r2.14",
+          "f68r2.15",
+          "f68r2.16",
+          "f68r2.17",
+          "f68r2.18",
+          "f68r2.19",
+          "f68r2.20",
+          "f68r2.21",
+          "f68r2.22",
+          "f68r2.23",
+          "f68r2.24",
+          "f68r2.25",
+          "f68r2.26",
+          "f68r2.27",
+          "f68r2.28",
+          "f68r2.29",
+          "f68r2.30"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": [
+          [
+            "f68r2.27",
+            "shol"
+          ]
+        ]
+      },
+      "sun1": {
+        "available": [
+          "f68r1.5",
+          "f68r1.6",
+          "f68r1.7"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "sun2": {
+        "available": [
+          "f68r2.31"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      }
+    },
+    "RF1b-e.txt": {
+      "moon": {
+        "available": [
+          "f68r2.6"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "stars": {
+        "available": [
+          "f68r2.7",
+          "f68r2.8",
+          "f68r2.9",
+          "f68r2.10",
+          "f68r2.11",
+          "f68r2.12",
+          "f68r2.13",
+          "f68r2.14",
+          "f68r2.15",
+          "f68r2.16",
+          "f68r2.17",
+          "f68r2.18",
+          "f68r2.19",
+          "f68r2.20",
+          "f68r2.21",
+          "f68r2.22",
+          "f68r2.23",
+          "f68r2.24",
+          "f68r2.25",
+          "f68r2.26",
+          "f68r2.27",
+          "f68r2.28",
+          "f68r2.29",
+          "f68r2.30"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": [
+          [
+            "f68r2.27",
+            "shol"
+          ]
+        ]
+      },
+      "sun1": {
+        "available": [
+          "f68r1.5",
+          "f68r1.6",
+          "f68r1.7"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "sun2": {
+        "available": [
+          "f68r2.31"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      }
+    },
+    "RF1b-er.txt": {
+      "moon": {
+        "available": [
+          "f68r2.6"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "stars": {
+        "available": [
+          "f68r2.7",
+          "f68r2.8",
+          "f68r2.9",
+          "f68r2.10",
+          "f68r2.11",
+          "f68r2.12",
+          "f68r2.13",
+          "f68r2.14",
+          "f68r2.15",
+          "f68r2.16",
+          "f68r2.17",
+          "f68r2.18",
+          "f68r2.19",
+          "f68r2.20",
+          "f68r2.21",
+          "f68r2.22",
+          "f68r2.23",
+          "f68r2.24",
+          "f68r2.25",
+          "f68r2.26",
+          "f68r2.27",
+          "f68r2.28",
+          "f68r2.29",
+          "f68r2.30"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": [
+          [
+            "f68r2.27",
+            "shol"
+          ]
+        ]
+      },
+      "sun1": {
+        "available": [
+          "f68r1.5",
+          "f68r1.6",
+          "f68r1.7"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "sun2": {
+        "available": [
+          "f68r2.31"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      }
+    },
+    "VT0e-n.txt": {
+      "moon": {
+        "available": [
+          "f68r2.6"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "stars": {
+        "available": [
+          "f68r2.7",
+          "f68r2.8",
+          "f68r2.9",
+          "f68r2.10",
+          "f68r2.11",
+          "f68r2.12",
+          "f68r2.13",
+          "f68r2.14",
+          "f68r2.15",
+          "f68r2.16",
+          "f68r2.17",
+          "f68r2.18",
+          "f68r2.19",
+          "f68r2.20",
+          "f68r2.21",
+          "f68r2.22",
+          "f68r2.23",
+          "f68r2.24",
+          "f68r2.25",
+          "f68r2.26",
+          "f68r2.27",
+          "f68r2.28",
+          "f68r2.29",
+          "f68r2.30"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": [
+          [
+            "f68r2.27",
+            "shol"
+          ]
+        ]
+      },
+      "sun1": {
+        "available": [
+          "f68r1.5",
+          "f68r1.6",
+          "f68r1.7"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "sun2": {
+        "available": [
+          "f68r2.31"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      }
+    },
+    "ZL3a-n.txt": {
+      "moon": {
+        "available": [
+          "f68r2.6"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "stars": {
+        "available": [
+          "f68r2.7",
+          "f68r2.8",
+          "f68r2.9",
+          "f68r2.10",
+          "f68r2.11",
+          "f68r2.12",
+          "f68r2.13",
+          "f68r2.14",
+          "f68r2.15",
+          "f68r2.16",
+          "f68r2.17",
+          "f68r2.18",
+          "f68r2.19",
+          "f68r2.20",
+          "f68r2.21",
+          "f68r2.22",
+          "f68r2.23",
+          "f68r2.24",
+          "f68r2.25",
+          "f68r2.26",
+          "f68r2.27",
+          "f68r2.28",
+          "f68r2.29",
+          "f68r2.30"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": [
+          [
+            "f68r2.27",
+            "shol"
+          ]
+        ]
+      },
+      "sun1": {
+        "available": [
+          "f68r1.5",
+          "f68r1.6",
+          "f68r1.7"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "sun2": {
+        "available": [
+          "f68r2.31"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      }
+    },
+    "ZL3b-n.txt": {
+      "moon": {
+        "available": [
+          "f68r2.6"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "stars": {
+        "available": [
+          "f68r2.7",
+          "f68r2.8",
+          "f68r2.9",
+          "f68r2.10",
+          "f68r2.11",
+          "f68r2.12",
+          "f68r2.13",
+          "f68r2.14",
+          "f68r2.15",
+          "f68r2.16",
+          "f68r2.17",
+          "f68r2.18",
+          "f68r2.19",
+          "f68r2.20",
+          "f68r2.21",
+          "f68r2.22",
+          "f68r2.23",
+          "f68r2.24",
+          "f68r2.25",
+          "f68r2.26",
+          "f68r2.27",
+          "f68r2.28",
+          "f68r2.29",
+          "f68r2.30"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": [
+          [
+            "f68r2.27",
+            "shol"
+          ]
+        ]
+      },
+      "sun1": {
+        "available": [
+          "f68r1.5",
+          "f68r1.6",
+          "f68r1.7"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      },
+      "sun2": {
+        "available": [
+          "f68r2.31"
+        ],
+        "comma": [],
+        "dot": [],
+        "substring": []
+      }
+    }
+  }
+}
