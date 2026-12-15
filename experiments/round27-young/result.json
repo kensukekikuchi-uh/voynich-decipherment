@@ -1,0 +1,6680 @@
+{
+  "version": "c7c3b66fe6c4e5ea8c172df4c607befeae823740",
+  "lexicon_size": 20,
+  "mapped": {
+    "botanical": {
+      "nonempty": 18,
+      "extra": []
+    },
+    "astral": {
+      "nonempty": 18,
+      "extra": []
+    },
+    "baths": {
+      "nonempty": 18,
+      "extra": []
+    },
+    "poultice": {
+      "nonempty": 18,
+      "extra": []
+    },
+    "closing": {
+      "nonempty": 18,
+      "extra": []
+    }
+  },
+  "nfolio": 199,
+  "nprint": 199,
+  "counts": {
+    "source": 198,
+    "eva": 199,
+    "context": 199,
+    "latin": 199,
+    "nclauses": 199,
+    "lex": 199,
+    "print": 199
+  },
+  "streams": {
+    "H": 3621,
+    "C": 1956,
+    "F": 3421,
+    "D": 25,
+    "U": 955,
+    "G": 393,
+    "V": 921,
+    "Z": 3,
+    "R": 5,
+    "K": 30,
+    "X": 6,
+    "Q": 2,
+    "L": 99,
+    "J": 9,
+    "I": 1,
+    "T": 529
+  },
+  "composition": {
+    "pages": 198,
+    "lines": 11976,
+    "loci": 3845,
+    "multi": 3643,
+    "distinct_text": 3064,
+    "multi_page": 198,
+    "changed": 198
+  },
+  "multiplicity": {
+    "3": 1398,
+    "5": 114,
+    "4": 1364,
+    "2": 762,
+    "1": 202,
+    "6": 5
+  },
+  "metrics": {
+    "given": {
+      "npages": 199,
+      "empty": 0,
+      "mean": 0.91172211,
+      "gt": 0,
+      "eq": 199,
+      "ntotal": 98769,
+      "commands": 8839
+    },
+    "reverse": {
+      "npages": 199,
+      "empty": 0,
+      "mean": 0.91215427,
+      "gt": 98,
+      "eq": 7,
+      "ntotal": 99651,
+      "commands": 8827
+    },
+    "shift": {
+      "npages": 199,
+      "empty": 0,
+      "mean": 0.99844221,
+      "gt": 199,
+      "eq": 0,
+      "ntotal": 299347,
+      "commands": 215
+    },
+    "single": {
+      "npages": 198,
+      "empty": 0,
+      "mean": 0.90154697,
+      "gt": 23,
+      "eq": 0,
+      "ntotal": 66189,
+      "commands": 6452
+    }
+  },
+  "mean_reported_csv": 0.91172211,
+  "old": {
+    "rows": 183,
+    "mean_coherence": 99.63568
+  },
+  "unmatched_print": [],
+  "by_folio": {
+    "1v": {
+      "verify": {
+        "source": false,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 164,
+          "commands": 11,
+          "LexAl": 0.9329
+        },
+        "reverse": {
+          "n": 170,
+          "commands": 11,
+          "LexAl": 0.9353
+        },
+        "shift": {
+          "n": 436,
+          "commands": 1,
+          "LexAl": 0.9977
+        }
+      }
+    },
+    "2r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 355,
+          "commands": 25,
+          "LexAl": 0.9296
+        },
+        "reverse": {
+          "n": 351,
+          "commands": 25,
+          "LexAl": 0.9288
+        },
+        "shift": {
+          "n": 753,
+          "commands": 1,
+          "LexAl": 0.9987
+        },
+        "single": {
+          "n": 205,
+          "commands": 19,
+          "LexAl": 0.9073
+        }
+      }
+    },
+    "2v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 218,
+          "commands": 15,
+          "LexAl": 0.9312
+        },
+        "reverse": {
+          "n": 208,
+          "commands": 15,
+          "LexAl": 0.9279
+        },
+        "shift": {
+          "n": 845,
+          "commands": 1,
+          "LexAl": 0.9988
+        },
+        "single": {
+          "n": 128,
+          "commands": 12,
+          "LexAl": 0.9062
+        }
+      }
+    },
+    "3r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 273,
+          "commands": 29,
+          "LexAl": 0.8938
+        },
+        "reverse": {
+          "n": 328,
+          "commands": 29,
+          "LexAl": 0.9116
+        },
+        "shift": {
+          "n": 701,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 153,
+          "commands": 19,
+          "LexAl": 0.8758
+        }
+      }
+    },
+    "3v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 208,
+          "commands": 11,
+          "LexAl": 0.9471
+        },
+        "reverse": {
+          "n": 207,
+          "commands": 11,
+          "LexAl": 0.9469
+        },
+        "shift": {
+          "n": 499,
+          "commands": 1,
+          "LexAl": 0.998
+        },
+        "single": {
+          "n": 96,
+          "commands": 8,
+          "LexAl": 0.9167
+        }
+      }
+    },
+    "4r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 224,
+          "commands": 23,
+          "LexAl": 0.8973
+        },
+        "reverse": {
+          "n": 245,
+          "commands": 24,
+          "LexAl": 0.902
+        },
+        "shift": {
+          "n": 484,
+          "commands": 1,
+          "LexAl": 0.9979
+        },
+        "single": {
+          "n": 147,
+          "commands": 16,
+          "LexAl": 0.8912
+        }
+      }
+    },
+    "4v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 211,
+          "commands": 20,
+          "LexAl": 0.9052
+        },
+        "reverse": {
+          "n": 233,
+          "commands": 20,
+          "LexAl": 0.9142
+        },
+        "shift": {
+          "n": 350,
+          "commands": 3,
+          "LexAl": 0.9914
+        },
+        "single": {
+          "n": 118,
+          "commands": 14,
+          "LexAl": 0.8814
+        }
+      }
+    },
+    "5r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 166,
+          "commands": 13,
+          "LexAl": 0.9217
+        },
+        "reverse": {
+          "n": 167,
+          "commands": 13,
+          "LexAl": 0.9222
+        },
+        "shift": {
+          "n": 396,
+          "commands": 1,
+          "LexAl": 0.9975
+        },
+        "single": {
+          "n": 104,
+          "commands": 9,
+          "LexAl": 0.9135
+        }
+      }
+    },
+    "5v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 187,
+          "commands": 16,
+          "LexAl": 0.9144
+        },
+        "reverse": {
+          "n": 166,
+          "commands": 15,
+          "LexAl": 0.9096
+        },
+        "shift": {
+          "n": 554,
+          "commands": 1,
+          "LexAl": 0.9982
+        },
+        "single": {
+          "n": 117,
+          "commands": 10,
+          "LexAl": 0.9145
+        }
+      }
+    },
+    "6r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 252,
+          "commands": 12,
+          "LexAl": 0.9524
+        },
+        "reverse": {
+          "n": 233,
+          "commands": 12,
+          "LexAl": 0.9485
+        },
+        "shift": {
+          "n": 593,
+          "commands": 1,
+          "LexAl": 0.9983
+        },
+        "single": {
+          "n": 114,
+          "commands": 8,
+          "LexAl": 0.9298
+        }
+      }
+    },
+    "6v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 222,
+          "commands": 19,
+          "LexAl": 0.9144
+        },
+        "reverse": {
+          "n": 262,
+          "commands": 19,
+          "LexAl": 0.9275
+        },
+        "shift": {
+          "n": 759,
+          "commands": 1,
+          "LexAl": 0.9987
+        },
+        "single": {
+          "n": 130,
+          "commands": 13,
+          "LexAl": 0.9
+        }
+      }
+    },
+    "7r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 229,
+          "commands": 17,
+          "LexAl": 0.9258
+        },
+        "reverse": {
+          "n": 203,
+          "commands": 17,
+          "LexAl": 0.9163
+        },
+        "shift": {
+          "n": 621,
+          "commands": 1,
+          "LexAl": 0.9984
+        },
+        "single": {
+          "n": 119,
+          "commands": 12,
+          "LexAl": 0.8992
+        }
+      }
+    },
+    "7v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 240,
+          "commands": 21,
+          "LexAl": 0.9125
+        },
+        "reverse": {
+          "n": 243,
+          "commands": 21,
+          "LexAl": 0.9136
+        },
+        "shift": {
+          "n": 819,
+          "commands": 1,
+          "LexAl": 0.9988
+        },
+        "single": {
+          "n": 165,
+          "commands": 15,
+          "LexAl": 0.9091
+        }
+      }
+    },
+    "8r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 331,
+          "commands": 28,
+          "LexAl": 0.9154
+        },
+        "reverse": {
+          "n": 380,
+          "commands": 27,
+          "LexAl": 0.9289
+        },
+        "shift": {
+          "n": 1092,
+          "commands": 1,
+          "LexAl": 0.9991
+        },
+        "single": {
+          "n": 198,
+          "commands": 19,
+          "LexAl": 0.904
+        }
+      }
+    },
+    "8v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 358,
+          "commands": 22,
+          "LexAl": 0.9385
+        },
+        "reverse": {
+          "n": 330,
+          "commands": 22,
+          "LexAl": 0.9333
+        },
+        "shift": {
+          "n": 1249,
+          "commands": 1,
+          "LexAl": 0.9992
+        },
+        "single": {
+          "n": 168,
+          "commands": 13,
+          "LexAl": 0.9226
+        }
+      }
+    },
+    "9r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 275,
+          "commands": 21,
+          "LexAl": 0.9236
+        },
+        "reverse": {
+          "n": 286,
+          "commands": 22,
+          "LexAl": 0.9231
+        },
+        "shift": {
+          "n": 705,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 208,
+          "commands": 19,
+          "LexAl": 0.9087
+        }
+      }
+    },
+    "9v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 324,
+          "commands": 28,
+          "LexAl": 0.9136
+        },
+        "reverse": {
+          "n": 303,
+          "commands": 29,
+          "LexAl": 0.9043
+        },
+        "shift": {
+          "n": 800,
+          "commands": 1,
+          "LexAl": 0.9988
+        },
+        "single": {
+          "n": 217,
+          "commands": 22,
+          "LexAl": 0.8986
+        }
+      }
+    },
+    "10r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 286,
+          "commands": 30,
+          "LexAl": 0.8951
+        },
+        "reverse": {
+          "n": 262,
+          "commands": 29,
+          "LexAl": 0.8893
+        },
+        "shift": {
+          "n": 702,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 227,
+          "commands": 25,
+          "LexAl": 0.8899
+        }
+      }
+    },
+    "10v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 162,
+          "commands": 21,
+          "LexAl": 0.8704
+        },
+        "reverse": {
+          "n": 163,
+          "commands": 21,
+          "LexAl": 0.8712
+        },
+        "shift": {
+          "n": 606,
+          "commands": 1,
+          "LexAl": 0.9983
+        },
+        "single": {
+          "n": 146,
+          "commands": 19,
+          "LexAl": 0.8699
+        }
+      }
+    },
+    "11r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 180,
+          "commands": 18,
+          "LexAl": 0.9
+        },
+        "reverse": {
+          "n": 178,
+          "commands": 18,
+          "LexAl": 0.8989
+        },
+        "shift": {
+          "n": 453,
+          "commands": 1,
+          "LexAl": 0.9978
+        },
+        "single": {
+          "n": 125,
+          "commands": 14,
+          "LexAl": 0.888
+        }
+      }
+    },
+    "11v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 255,
+          "commands": 22,
+          "LexAl": 0.9137
+        },
+        "reverse": {
+          "n": 225,
+          "commands": 20,
+          "LexAl": 0.9111
+        },
+        "shift": {
+          "n": 521,
+          "commands": 1,
+          "LexAl": 0.9981
+        },
+        "single": {
+          "n": 130,
+          "commands": 15,
+          "LexAl": 0.8846
+        }
+      }
+    },
+    "13r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 227,
+          "commands": 23,
+          "LexAl": 0.8987
+        },
+        "reverse": {
+          "n": 254,
+          "commands": 25,
+          "LexAl": 0.9016
+        },
+        "shift": {
+          "n": 616,
+          "commands": 1,
+          "LexAl": 0.9984
+        },
+        "single": {
+          "n": 186,
+          "commands": 19,
+          "LexAl": 0.8978
+        }
+      }
+    },
+    "13v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 172,
+          "commands": 20,
+          "LexAl": 0.8837
+        },
+        "reverse": {
+          "n": 172,
+          "commands": 20,
+          "LexAl": 0.8837
+        },
+        "shift": {
+          "n": 295,
+          "commands": 1,
+          "LexAl": 0.9966
+        },
+        "single": {
+          "n": 117,
+          "commands": 15,
+          "LexAl": 0.8718
+        }
+      }
+    },
+    "14r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 204,
+          "commands": 19,
+          "LexAl": 0.9069
+        },
+        "reverse": {
+          "n": 222,
+          "commands": 19,
+          "LexAl": 0.9144
+        },
+        "shift": {
+          "n": 527,
+          "commands": 1,
+          "LexAl": 0.9981
+        },
+        "single": {
+          "n": 129,
+          "commands": 13,
+          "LexAl": 0.8992
+        }
+      }
+    },
+    "14v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 203,
+          "commands": 22,
+          "LexAl": 0.8916
+        },
+        "reverse": {
+          "n": 209,
+          "commands": 22,
+          "LexAl": 0.8947
+        },
+        "shift": {
+          "n": 742,
+          "commands": 1,
+          "LexAl": 0.9987
+        },
+        "single": {
+          "n": 142,
+          "commands": 16,
+          "LexAl": 0.8873
+        }
+      }
+    },
+    "15r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 318,
+          "commands": 20,
+          "LexAl": 0.9371
+        },
+        "reverse": {
+          "n": 222,
+          "commands": 18,
+          "LexAl": 0.9189
+        },
+        "shift": {
+          "n": 827,
+          "commands": 1,
+          "LexAl": 0.9988
+        },
+        "single": {
+          "n": 140,
+          "commands": 13,
+          "LexAl": 0.9071
+        }
+      }
+    },
+    "15v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 136,
+          "commands": 17,
+          "LexAl": 0.875
+        },
+        "reverse": {
+          "n": 154,
+          "commands": 19,
+          "LexAl": 0.8766
+        },
+        "shift": {
+          "n": 536,
+          "commands": 1,
+          "LexAl": 0.9981
+        },
+        "single": {
+          "n": 114,
+          "commands": 15,
+          "LexAl": 0.8684
+        }
+      }
+    },
+    "16r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 231,
+          "commands": 21,
+          "LexAl": 0.9091
+        },
+        "reverse": {
+          "n": 229,
+          "commands": 21,
+          "LexAl": 0.9083
+        },
+        "shift": {
+          "n": 471,
+          "commands": 1,
+          "LexAl": 0.9979
+        },
+        "single": {
+          "n": 157,
+          "commands": 18,
+          "LexAl": 0.8854
+        }
+      }
+    },
+    "16v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 219,
+          "commands": 18,
+          "LexAl": 0.9178
+        },
+        "reverse": {
+          "n": 234,
+          "commands": 18,
+          "LexAl": 0.9231
+        },
+        "shift": {
+          "n": 614,
+          "commands": 1,
+          "LexAl": 0.9984
+        },
+        "single": {
+          "n": 150,
+          "commands": 15,
+          "LexAl": 0.9
+        }
+      }
+    },
+    "17r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 238,
+          "commands": 15,
+          "LexAl": 0.937
+        },
+        "reverse": {
+          "n": 174,
+          "commands": 15,
+          "LexAl": 0.9138
+        },
+        "shift": {
+          "n": 684,
+          "commands": 1,
+          "LexAl": 0.9985
+        },
+        "single": {
+          "n": 109,
+          "commands": 10,
+          "LexAl": 0.9083
+        }
+      }
+    },
+    "17v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 506,
+          "commands": 33,
+          "LexAl": 0.9348
+        },
+        "reverse": {
+          "n": 502,
+          "commands": 33,
+          "LexAl": 0.9343
+        },
+        "shift": {
+          "n": 1047,
+          "commands": 1,
+          "LexAl": 0.999
+        },
+        "single": {
+          "n": 242,
+          "commands": 21,
+          "LexAl": 0.9132
+        }
+      }
+    },
+    "18r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 256,
+          "commands": 23,
+          "LexAl": 0.9102
+        },
+        "reverse": {
+          "n": 255,
+          "commands": 23,
+          "LexAl": 0.9098
+        },
+        "shift": {
+          "n": 692,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 171,
+          "commands": 18,
+          "LexAl": 0.8947
+        }
+      }
+    },
+    "18v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 143,
+          "commands": 18,
+          "LexAl": 0.8741
+        },
+        "reverse": {
+          "n": 169,
+          "commands": 18,
+          "LexAl": 0.8935
+        },
+        "shift": {
+          "n": 411,
+          "commands": 1,
+          "LexAl": 0.9976
+        },
+        "single": {
+          "n": 94,
+          "commands": 14,
+          "LexAl": 0.8511
+        }
+      }
+    },
+    "19r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 200,
+          "commands": 24,
+          "LexAl": 0.88
+        },
+        "reverse": {
+          "n": 200,
+          "commands": 24,
+          "LexAl": 0.88
+        },
+        "shift": {
+          "n": 485,
+          "commands": 1,
+          "LexAl": 0.9979
+        },
+        "single": {
+          "n": 153,
+          "commands": 20,
+          "LexAl": 0.8693
+        }
+      }
+    },
+    "19v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 312,
+          "commands": 23,
+          "LexAl": 0.9263
+        },
+        "reverse": {
+          "n": 319,
+          "commands": 23,
+          "LexAl": 0.9279
+        },
+        "shift": {
+          "n": 769,
+          "commands": 1,
+          "LexAl": 0.9987
+        },
+        "single": {
+          "n": 161,
+          "commands": 15,
+          "LexAl": 0.9068
+        }
+      }
+    },
+    "20r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 265,
+          "commands": 11,
+          "LexAl": 0.9585
+        },
+        "reverse": {
+          "n": 188,
+          "commands": 12,
+          "LexAl": 0.9362
+        },
+        "shift": {
+          "n": 731,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 127,
+          "commands": 8,
+          "LexAl": 0.937
+        }
+      }
+    },
+    "20v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 305,
+          "commands": 25,
+          "LexAl": 0.918
+        },
+        "reverse": {
+          "n": 277,
+          "commands": 25,
+          "LexAl": 0.9097
+        },
+        "shift": {
+          "n": 939,
+          "commands": 1,
+          "LexAl": 0.9989
+        },
+        "single": {
+          "n": 175,
+          "commands": 18,
+          "LexAl": 0.8971
+        }
+      }
+    },
+    "21r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 292,
+          "commands": 23,
+          "LexAl": 0.9212
+        },
+        "reverse": {
+          "n": 349,
+          "commands": 22,
+          "LexAl": 0.937
+        },
+        "shift": {
+          "n": 845,
+          "commands": 1,
+          "LexAl": 0.9988
+        },
+        "single": {
+          "n": 172,
+          "commands": 17,
+          "LexAl": 0.9012
+        }
+      }
+    },
+    "21v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 211,
+          "commands": 16,
+          "LexAl": 0.9242
+        },
+        "reverse": {
+          "n": 220,
+          "commands": 16,
+          "LexAl": 0.9273
+        },
+        "shift": {
+          "n": 696,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 126,
+          "commands": 12,
+          "LexAl": 0.9048
+        }
+      }
+    },
+    "22r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 340,
+          "commands": 32,
+          "LexAl": 0.9059
+        },
+        "reverse": {
+          "n": 414,
+          "commands": 35,
+          "LexAl": 0.9155
+        },
+        "shift": {
+          "n": 881,
+          "commands": 1,
+          "LexAl": 0.9989
+        },
+        "single": {
+          "n": 252,
+          "commands": 24,
+          "LexAl": 0.9048
+        }
+      }
+    },
+    "22v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 328,
+          "commands": 28,
+          "LexAl": 0.9146
+        },
+        "reverse": {
+          "n": 326,
+          "commands": 28,
+          "LexAl": 0.9141
+        },
+        "shift": {
+          "n": 694,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 184,
+          "commands": 19,
+          "LexAl": 0.8967
+        }
+      }
+    },
+    "23r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 348,
+          "commands": 43,
+          "LexAl": 0.8764
+        },
+        "reverse": {
+          "n": 350,
+          "commands": 43,
+          "LexAl": 0.8771
+        },
+        "shift": {
+          "n": 731,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 278,
+          "commands": 35,
+          "LexAl": 0.8741
+        }
+      }
+    },
+    "23v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 355,
+          "commands": 31,
+          "LexAl": 0.9127
+        },
+        "reverse": {
+          "n": 355,
+          "commands": 29,
+          "LexAl": 0.9183
+        },
+        "shift": {
+          "n": 808,
+          "commands": 1,
+          "LexAl": 0.9988
+        },
+        "single": {
+          "n": 191,
+          "commands": 21,
+          "LexAl": 0.8901
+        }
+      }
+    },
+    "24r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 235,
+          "commands": 21,
+          "LexAl": 0.9106
+        },
+        "reverse": {
+          "n": 235,
+          "commands": 21,
+          "LexAl": 0.9106
+        },
+        "shift": {
+          "n": 364,
+          "commands": 1,
+          "LexAl": 0.9973
+        },
+        "single": {
+          "n": 129,
+          "commands": 13,
+          "LexAl": 0.8992
+        }
+      }
+    },
+    "24v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 245,
+          "commands": 14,
+          "LexAl": 0.9429
+        },
+        "reverse": {
+          "n": 243,
+          "commands": 14,
+          "LexAl": 0.9424
+        },
+        "shift": {
+          "n": 445,
+          "commands": 1,
+          "LexAl": 0.9978
+        },
+        "single": {
+          "n": 103,
+          "commands": 8,
+          "LexAl": 0.9223
+        }
+      }
+    },
+    "25r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 109,
+          "commands": 8,
+          "LexAl": 0.9266
+        },
+        "reverse": {
+          "n": 143,
+          "commands": 8,
+          "LexAl": 0.9441
+        },
+        "shift": {
+          "n": 331,
+          "commands": 1,
+          "LexAl": 0.997
+        },
+        "single": {
+          "n": 86,
+          "commands": 6,
+          "LexAl": 0.9302
+        }
+      }
+    },
+    "25v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 199,
+          "commands": 24,
+          "LexAl": 0.8794
+        },
+        "reverse": {
+          "n": 202,
+          "commands": 24,
+          "LexAl": 0.8812
+        },
+        "shift": {
+          "n": 459,
+          "commands": 1,
+          "LexAl": 0.9978
+        },
+        "single": {
+          "n": 145,
+          "commands": 18,
+          "LexAl": 0.8759
+        }
+      }
+    },
+    "26r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 324,
+          "commands": 30,
+          "LexAl": 0.9074
+        },
+        "reverse": {
+          "n": 361,
+          "commands": 30,
+          "LexAl": 0.9169
+        },
+        "shift": {
+          "n": 827,
+          "commands": 1,
+          "LexAl": 0.9988
+        },
+        "single": {
+          "n": 242,
+          "commands": 24,
+          "LexAl": 0.9008
+        }
+      }
+    },
+    "26v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 392,
+          "commands": 28,
+          "LexAl": 0.9286
+        },
+        "reverse": {
+          "n": 332,
+          "commands": 28,
+          "LexAl": 0.9157
+        },
+        "shift": {
+          "n": 1157,
+          "commands": 1,
+          "LexAl": 0.9991
+        },
+        "single": {
+          "n": 261,
+          "commands": 21,
+          "LexAl": 0.9195
+        }
+      }
+    },
+    "27r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 218,
+          "commands": 19,
+          "LexAl": 0.9128
+        },
+        "reverse": {
+          "n": 213,
+          "commands": 19,
+          "LexAl": 0.9108
+        },
+        "shift": {
+          "n": 703,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 157,
+          "commands": 15,
+          "LexAl": 0.9045
+        }
+      }
+    },
+    "27v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 81,
+          "commands": 9,
+          "LexAl": 0.8889
+        },
+        "reverse": {
+          "n": 76,
+          "commands": 9,
+          "LexAl": 0.8816
+        },
+        "shift": {
+          "n": 235,
+          "commands": 1,
+          "LexAl": 0.9957
+        },
+        "single": {
+          "n": 72,
+          "commands": 9,
+          "LexAl": 0.875
+        }
+      }
+    },
+    "28r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 258,
+          "commands": 21,
+          "LexAl": 0.9186
+        },
+        "reverse": {
+          "n": 260,
+          "commands": 21,
+          "LexAl": 0.9192
+        },
+        "shift": {
+          "n": 594,
+          "commands": 3,
+          "LexAl": 0.9949
+        },
+        "single": {
+          "n": 173,
+          "commands": 17,
+          "LexAl": 0.9017
+        }
+      }
+    },
+    "28v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 262,
+          "commands": 27,
+          "LexAl": 0.8969
+        },
+        "reverse": {
+          "n": 263,
+          "commands": 27,
+          "LexAl": 0.8973
+        },
+        "shift": {
+          "n": 724,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 176,
+          "commands": 20,
+          "LexAl": 0.8864
+        }
+      }
+    },
+    "29r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 167,
+          "commands": 20,
+          "LexAl": 0.8802
+        },
+        "reverse": {
+          "n": 170,
+          "commands": 20,
+          "LexAl": 0.8824
+        },
+        "shift": {
+          "n": 576,
+          "commands": 1,
+          "LexAl": 0.9983
+        },
+        "single": {
+          "n": 123,
+          "commands": 16,
+          "LexAl": 0.8699
+        }
+      }
+    },
+    "29v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 248,
+          "commands": 18,
+          "LexAl": 0.9274
+        },
+        "reverse": {
+          "n": 248,
+          "commands": 18,
+          "LexAl": 0.9274
+        },
+        "shift": {
+          "n": 403,
+          "commands": 3,
+          "LexAl": 0.9926
+        },
+        "single": {
+          "n": 126,
+          "commands": 13,
+          "LexAl": 0.8968
+        }
+      }
+    },
+    "30r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 309,
+          "commands": 19,
+          "LexAl": 0.9385
+        },
+        "reverse": {
+          "n": 309,
+          "commands": 19,
+          "LexAl": 0.9385
+        },
+        "shift": {
+          "n": 780,
+          "commands": 1,
+          "LexAl": 0.9987
+        },
+        "single": {
+          "n": 150,
+          "commands": 12,
+          "LexAl": 0.92
+        }
+      }
+    },
+    "30v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 191,
+          "commands": 16,
+          "LexAl": 0.9162
+        },
+        "reverse": {
+          "n": 194,
+          "commands": 16,
+          "LexAl": 0.9175
+        },
+        "shift": {
+          "n": 526,
+          "commands": 1,
+          "LexAl": 0.9981
+        },
+        "single": {
+          "n": 124,
+          "commands": 12,
+          "LexAl": 0.9032
+        }
+      }
+    },
+    "31r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 399,
+          "commands": 40,
+          "LexAl": 0.8997
+        },
+        "reverse": {
+          "n": 396,
+          "commands": 40,
+          "LexAl": 0.899
+        },
+        "shift": {
+          "n": 728,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 243,
+          "commands": 27,
+          "LexAl": 0.8889
+        }
+      }
+    },
+    "31v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 298,
+          "commands": 18,
+          "LexAl": 0.9396
+        },
+        "reverse": {
+          "n": 297,
+          "commands": 18,
+          "LexAl": 0.9394
+        },
+        "shift": {
+          "n": 905,
+          "commands": 1,
+          "LexAl": 0.9989
+        },
+        "single": {
+          "n": 183,
+          "commands": 14,
+          "LexAl": 0.9235
+        }
+      }
+    },
+    "32r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 270,
+          "commands": 23,
+          "LexAl": 0.9148
+        },
+        "reverse": {
+          "n": 270,
+          "commands": 23,
+          "LexAl": 0.9148
+        },
+        "shift": {
+          "n": 487,
+          "commands": 1,
+          "LexAl": 0.9979
+        },
+        "single": {
+          "n": 176,
+          "commands": 18,
+          "LexAl": 0.8977
+        }
+      }
+    },
+    "32v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 272,
+          "commands": 24,
+          "LexAl": 0.9118
+        },
+        "reverse": {
+          "n": 270,
+          "commands": 24,
+          "LexAl": 0.9111
+        },
+        "shift": {
+          "n": 882,
+          "commands": 1,
+          "LexAl": 0.9989
+        },
+        "single": {
+          "n": 167,
+          "commands": 17,
+          "LexAl": 0.8982
+        }
+      }
+    },
+    "33r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 293,
+          "commands": 29,
+          "LexAl": 0.901
+        },
+        "reverse": {
+          "n": 292,
+          "commands": 29,
+          "LexAl": 0.9007
+        },
+        "shift": {
+          "n": 572,
+          "commands": 1,
+          "LexAl": 0.9983
+        },
+        "single": {
+          "n": 233,
+          "commands": 24,
+          "LexAl": 0.897
+        }
+      }
+    },
+    "33v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 362,
+          "commands": 41,
+          "LexAl": 0.8867
+        },
+        "reverse": {
+          "n": 377,
+          "commands": 42,
+          "LexAl": 0.8886
+        },
+        "shift": {
+          "n": 951,
+          "commands": 1,
+          "LexAl": 0.9989
+        },
+        "single": {
+          "n": 235,
+          "commands": 28,
+          "LexAl": 0.8809
+        }
+      }
+    },
+    "34r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 335,
+          "commands": 37,
+          "LexAl": 0.8896
+        },
+        "reverse": {
+          "n": 325,
+          "commands": 37,
+          "LexAl": 0.8862
+        },
+        "shift": {
+          "n": 834,
+          "commands": 1,
+          "LexAl": 0.9988
+        },
+        "single": {
+          "n": 277,
+          "commands": 32,
+          "LexAl": 0.8845
+        }
+      }
+    },
+    "34v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 443,
+          "commands": 42,
+          "LexAl": 0.9052
+        },
+        "reverse": {
+          "n": 450,
+          "commands": 42,
+          "LexAl": 0.9067
+        },
+        "shift": {
+          "n": 1343,
+          "commands": 1,
+          "LexAl": 0.9993
+        },
+        "single": {
+          "n": 294,
+          "commands": 31,
+          "LexAl": 0.8946
+        }
+      }
+    },
+    "35r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 292,
+          "commands": 31,
+          "LexAl": 0.8938
+        },
+        "reverse": {
+          "n": 381,
+          "commands": 33,
+          "LexAl": 0.9134
+        },
+        "shift": {
+          "n": 726,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 228,
+          "commands": 24,
+          "LexAl": 0.8947
+        }
+      }
+    },
+    "35v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 288,
+          "commands": 23,
+          "LexAl": 0.9201
+        },
+        "reverse": {
+          "n": 286,
+          "commands": 23,
+          "LexAl": 0.9196
+        },
+        "shift": {
+          "n": 573,
+          "commands": 1,
+          "LexAl": 0.9983
+        },
+        "single": {
+          "n": 165,
+          "commands": 15,
+          "LexAl": 0.9091
+        }
+      }
+    },
+    "36r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 227,
+          "commands": 15,
+          "LexAl": 0.9339
+        },
+        "reverse": {
+          "n": 213,
+          "commands": 15,
+          "LexAl": 0.9296
+        },
+        "shift": {
+          "n": 429,
+          "commands": 1,
+          "LexAl": 0.9977
+        },
+        "single": {
+          "n": 122,
+          "commands": 11,
+          "LexAl": 0.9098
+        }
+      }
+    },
+    "36v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 215,
+          "commands": 17,
+          "LexAl": 0.9209
+        },
+        "reverse": {
+          "n": 212,
+          "commands": 17,
+          "LexAl": 0.9198
+        },
+        "shift": {
+          "n": 418,
+          "commands": 1,
+          "LexAl": 0.9976
+        },
+        "single": {
+          "n": 125,
+          "commands": 12,
+          "LexAl": 0.904
+        }
+      }
+    },
+    "37r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 233,
+          "commands": 28,
+          "LexAl": 0.8798
+        },
+        "reverse": {
+          "n": 239,
+          "commands": 28,
+          "LexAl": 0.8828
+        },
+        "shift": {
+          "n": 779,
+          "commands": 1,
+          "LexAl": 0.9987
+        },
+        "single": {
+          "n": 201,
+          "commands": 23,
+          "LexAl": 0.8856
+        }
+      }
+    },
+    "37v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 298,
+          "commands": 30,
+          "LexAl": 0.8993
+        },
+        "reverse": {
+          "n": 307,
+          "commands": 31,
+          "LexAl": 0.899
+        },
+        "shift": {
+          "n": 573,
+          "commands": 1,
+          "LexAl": 0.9983
+        },
+        "single": {
+          "n": 179,
+          "commands": 20,
+          "LexAl": 0.8883
+        }
+      }
+    },
+    "38r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 96,
+          "commands": 9,
+          "LexAl": 0.9062
+        },
+        "reverse": {
+          "n": 57,
+          "commands": 8,
+          "LexAl": 0.8596
+        },
+        "shift": {
+          "n": 256,
+          "commands": 1,
+          "LexAl": 0.9961
+        },
+        "single": {
+          "n": 69,
+          "commands": 8,
+          "LexAl": 0.8841
+        }
+      }
+    },
+    "38v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 232,
+          "commands": 26,
+          "LexAl": 0.8879
+        },
+        "reverse": {
+          "n": 251,
+          "commands": 27,
+          "LexAl": 0.8924
+        },
+        "shift": {
+          "n": 471,
+          "commands": 1,
+          "LexAl": 0.9979
+        },
+        "single": {
+          "n": 130,
+          "commands": 16,
+          "LexAl": 0.8769
+        }
+      }
+    },
+    "39r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 611,
+          "commands": 57,
+          "LexAl": 0.9067
+        },
+        "reverse": {
+          "n": 577,
+          "commands": 56,
+          "LexAl": 0.9029
+        },
+        "shift": {
+          "n": 1797,
+          "commands": 1,
+          "LexAl": 0.9994
+        },
+        "single": {
+          "n": 442,
+          "commands": 43,
+          "LexAl": 0.9027
+        }
+      }
+    },
+    "39v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 519,
+          "commands": 52,
+          "LexAl": 0.8998
+        },
+        "reverse": {
+          "n": 507,
+          "commands": 52,
+          "LexAl": 0.8974
+        },
+        "shift": {
+          "n": 1350,
+          "commands": 1,
+          "LexAl": 0.9993
+        },
+        "single": {
+          "n": 334,
+          "commands": 36,
+          "LexAl": 0.8922
+        }
+      }
+    },
+    "40r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 318,
+          "commands": 35,
+          "LexAl": 0.8899
+        },
+        "reverse": {
+          "n": 320,
+          "commands": 35,
+          "LexAl": 0.8906
+        },
+        "shift": {
+          "n": 696,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 209,
+          "commands": 24,
+          "LexAl": 0.8852
+        }
+      }
+    },
+    "40v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 485,
+          "commands": 47,
+          "LexAl": 0.9031
+        },
+        "reverse": {
+          "n": 466,
+          "commands": 47,
+          "LexAl": 0.8991
+        },
+        "shift": {
+          "n": 804,
+          "commands": 1,
+          "LexAl": 0.9988
+        },
+        "single": {
+          "n": 282,
+          "commands": 33,
+          "LexAl": 0.883
+        }
+      }
+    },
+    "41r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 345,
+          "commands": 37,
+          "LexAl": 0.8928
+        },
+        "reverse": {
+          "n": 476,
+          "commands": 36,
+          "LexAl": 0.9244
+        },
+        "shift": {
+          "n": 1227,
+          "commands": 1,
+          "LexAl": 0.9992
+        },
+        "single": {
+          "n": 212,
+          "commands": 23,
+          "LexAl": 0.8915
+        }
+      }
+    },
+    "41v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 330,
+          "commands": 22,
+          "LexAl": 0.9333
+        },
+        "reverse": {
+          "n": 333,
+          "commands": 22,
+          "LexAl": 0.9339
+        },
+        "shift": {
+          "n": 884,
+          "commands": 1,
+          "LexAl": 0.9989
+        },
+        "single": {
+          "n": 204,
+          "commands": 18,
+          "LexAl": 0.9118
+        }
+      }
+    },
+    "42r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 506,
+          "commands": 25,
+          "LexAl": 0.9506
+        },
+        "reverse": {
+          "n": 487,
+          "commands": 25,
+          "LexAl": 0.9487
+        },
+        "shift": {
+          "n": 1459,
+          "commands": 3,
+          "LexAl": 0.9979
+        },
+        "single": {
+          "n": 250,
+          "commands": 17,
+          "LexAl": 0.932
+        }
+      }
+    },
+    "42v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 340,
+          "commands": 20,
+          "LexAl": 0.9412
+        },
+        "reverse": {
+          "n": 345,
+          "commands": 20,
+          "LexAl": 0.942
+        },
+        "shift": {
+          "n": 897,
+          "commands": 3,
+          "LexAl": 0.9967
+        },
+        "single": {
+          "n": 217,
+          "commands": 17,
+          "LexAl": 0.9217
+        }
+      }
+    },
+    "43r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 493,
+          "commands": 44,
+          "LexAl": 0.9108
+        },
+        "reverse": {
+          "n": 527,
+          "commands": 45,
+          "LexAl": 0.9146
+        },
+        "shift": {
+          "n": 1747,
+          "commands": 1,
+          "LexAl": 0.9994
+        },
+        "single": {
+          "n": 279,
+          "commands": 28,
+          "LexAl": 0.8996
+        }
+      }
+    },
+    "43v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 574,
+          "commands": 38,
+          "LexAl": 0.9338
+        },
+        "reverse": {
+          "n": 625,
+          "commands": 41,
+          "LexAl": 0.9344
+        },
+        "shift": {
+          "n": 1992,
+          "commands": 1,
+          "LexAl": 0.9995
+        },
+        "single": {
+          "n": 349,
+          "commands": 29,
+          "LexAl": 0.9169
+        }
+      }
+    },
+    "44r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 209,
+          "commands": 18,
+          "LexAl": 0.9139
+        },
+        "reverse": {
+          "n": 258,
+          "commands": 19,
+          "LexAl": 0.9264
+        },
+        "shift": {
+          "n": 577,
+          "commands": 1,
+          "LexAl": 0.9983
+        },
+        "single": {
+          "n": 123,
+          "commands": 13,
+          "LexAl": 0.8943
+        }
+      }
+    },
+    "44v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 294,
+          "commands": 21,
+          "LexAl": 0.9286
+        },
+        "reverse": {
+          "n": 411,
+          "commands": 22,
+          "LexAl": 0.9465
+        },
+        "shift": {
+          "n": 542,
+          "commands": 2,
+          "LexAl": 0.9963
+        },
+        "single": {
+          "n": 216,
+          "commands": 16,
+          "LexAl": 0.9259
+        }
+      }
+    },
+    "45r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 348,
+          "commands": 23,
+          "LexAl": 0.9339
+        },
+        "reverse": {
+          "n": 329,
+          "commands": 22,
+          "LexAl": 0.9331
+        },
+        "shift": {
+          "n": 608,
+          "commands": 1,
+          "LexAl": 0.9984
+        },
+        "single": {
+          "n": 168,
+          "commands": 15,
+          "LexAl": 0.9107
+        }
+      }
+    },
+    "45v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 281,
+          "commands": 24,
+          "LexAl": 0.9146
+        },
+        "reverse": {
+          "n": 282,
+          "commands": 24,
+          "LexAl": 0.9149
+        },
+        "shift": {
+          "n": 566,
+          "commands": 1,
+          "LexAl": 0.9982
+        },
+        "single": {
+          "n": 162,
+          "commands": 17,
+          "LexAl": 0.8951
+        }
+      }
+    },
+    "46r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 583,
+          "commands": 58,
+          "LexAl": 0.9005
+        },
+        "reverse": {
+          "n": 622,
+          "commands": 60,
+          "LexAl": 0.9035
+        },
+        "shift": {
+          "n": 1623,
+          "commands": 1,
+          "LexAl": 0.9994
+        },
+        "single": {
+          "n": 440,
+          "commands": 43,
+          "LexAl": 0.9023
+        }
+      }
+    },
+    "46v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 333,
+          "commands": 33,
+          "LexAl": 0.9009
+        },
+        "reverse": {
+          "n": 360,
+          "commands": 34,
+          "LexAl": 0.9056
+        },
+        "shift": {
+          "n": 1408,
+          "commands": 1,
+          "LexAl": 0.9993
+        },
+        "single": {
+          "n": 233,
+          "commands": 24,
+          "LexAl": 0.897
+        }
+      }
+    },
+    "47r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 237,
+          "commands": 29,
+          "LexAl": 0.8776
+        },
+        "reverse": {
+          "n": 271,
+          "commands": 29,
+          "LexAl": 0.893
+        },
+        "shift": {
+          "n": 682,
+          "commands": 1,
+          "LexAl": 0.9985
+        },
+        "single": {
+          "n": 140,
+          "commands": 19,
+          "LexAl": 0.8643
+        }
+      }
+    },
+    "47v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 239,
+          "commands": 18,
+          "LexAl": 0.9247
+        },
+        "reverse": {
+          "n": 234,
+          "commands": 18,
+          "LexAl": 0.9231
+        },
+        "shift": {
+          "n": 681,
+          "commands": 1,
+          "LexAl": 0.9985
+        },
+        "single": {
+          "n": 151,
+          "commands": 13,
+          "LexAl": 0.9139
+        }
+      }
+    },
+    "48r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 396,
+          "commands": 25,
+          "LexAl": 0.9369
+        },
+        "reverse": {
+          "n": 241,
+          "commands": 23,
+          "LexAl": 0.9046
+        },
+        "shift": {
+          "n": 891,
+          "commands": 1,
+          "LexAl": 0.9989
+        },
+        "single": {
+          "n": 222,
+          "commands": 18,
+          "LexAl": 0.9189
+        }
+      }
+    },
+    "48v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 376,
+          "commands": 26,
+          "LexAl": 0.9309
+        },
+        "reverse": {
+          "n": 419,
+          "commands": 25,
+          "LexAl": 0.9403
+        },
+        "shift": {
+          "n": 1216,
+          "commands": 1,
+          "LexAl": 0.9992
+        },
+        "single": {
+          "n": 255,
+          "commands": 21,
+          "LexAl": 0.9176
+        }
+      }
+    },
+    "49r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 307,
+          "commands": 26,
+          "LexAl": 0.9153
+        },
+        "reverse": {
+          "n": 303,
+          "commands": 26,
+          "LexAl": 0.9142
+        },
+        "shift": {
+          "n": 785,
+          "commands": 1,
+          "LexAl": 0.9987
+        },
+        "single": {
+          "n": 181,
+          "commands": 18,
+          "LexAl": 0.9006
+        }
+      }
+    },
+    "49v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 491,
+          "commands": 38,
+          "LexAl": 0.9226
+        },
+        "reverse": {
+          "n": 522,
+          "commands": 38,
+          "LexAl": 0.9272
+        },
+        "shift": {
+          "n": 1930,
+          "commands": 1,
+          "LexAl": 0.9995
+        },
+        "single": {
+          "n": 236,
+          "commands": 24,
+          "LexAl": 0.8983
+        }
+      }
+    },
+    "50r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 327,
+          "commands": 26,
+          "LexAl": 0.9205
+        },
+        "reverse": {
+          "n": 445,
+          "commands": 26,
+          "LexAl": 0.9416
+        },
+        "shift": {
+          "n": 1217,
+          "commands": 1,
+          "LexAl": 0.9992
+        },
+        "single": {
+          "n": 181,
+          "commands": 19,
+          "LexAl": 0.895
+        }
+      }
+    },
+    "50v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 308,
+          "commands": 31,
+          "LexAl": 0.8994
+        },
+        "reverse": {
+          "n": 365,
+          "commands": 31,
+          "LexAl": 0.9151
+        },
+        "shift": {
+          "n": 1055,
+          "commands": 1,
+          "LexAl": 0.9991
+        },
+        "single": {
+          "n": 290,
+          "commands": 27,
+          "LexAl": 0.9069
+        }
+      }
+    },
+    "51r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 265,
+          "commands": 16,
+          "LexAl": 0.9396
+        },
+        "reverse": {
+          "n": 228,
+          "commands": 15,
+          "LexAl": 0.9342
+        },
+        "shift": {
+          "n": 699,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 154,
+          "commands": 12,
+          "LexAl": 0.9221
+        }
+      }
+    },
+    "51v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 314,
+          "commands": 28,
+          "LexAl": 0.9108
+        },
+        "reverse": {
+          "n": 304,
+          "commands": 29,
+          "LexAl": 0.9046
+        },
+        "shift": {
+          "n": 766,
+          "commands": 1,
+          "LexAl": 0.9987
+        },
+        "single": {
+          "n": 211,
+          "commands": 21,
+          "LexAl": 0.9005
+        }
+      }
+    },
+    "52r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 224,
+          "commands": 15,
+          "LexAl": 0.933
+        },
+        "reverse": {
+          "n": 239,
+          "commands": 16,
+          "LexAl": 0.9331
+        },
+        "shift": {
+          "n": 561,
+          "commands": 1,
+          "LexAl": 0.9982
+        },
+        "single": {
+          "n": 149,
+          "commands": 12,
+          "LexAl": 0.9195
+        }
+      }
+    },
+    "52v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 186,
+          "commands": 20,
+          "LexAl": 0.8925
+        },
+        "reverse": {
+          "n": 188,
+          "commands": 20,
+          "LexAl": 0.8936
+        },
+        "shift": {
+          "n": 375,
+          "commands": 1,
+          "LexAl": 0.9973
+        },
+        "single": {
+          "n": 128,
+          "commands": 16,
+          "LexAl": 0.875
+        }
+      }
+    },
+    "53r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 168,
+          "commands": 10,
+          "LexAl": 0.9405
+        },
+        "reverse": {
+          "n": 166,
+          "commands": 10,
+          "LexAl": 0.9398
+        },
+        "shift": {
+          "n": 123,
+          "commands": 2,
+          "LexAl": 0.9837
+        },
+        "single": {
+          "n": 96,
+          "commands": 9,
+          "LexAl": 0.9062
+        }
+      }
+    },
+    "53v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 288,
+          "commands": 18,
+          "LexAl": 0.9375
+        },
+        "reverse": {
+          "n": 274,
+          "commands": 17,
+          "LexAl": 0.938
+        },
+        "shift": {
+          "n": 585,
+          "commands": 1,
+          "LexAl": 0.9983
+        },
+        "single": {
+          "n": 157,
+          "commands": 12,
+          "LexAl": 0.9236
+        }
+      }
+    },
+    "54r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 250,
+          "commands": 19,
+          "LexAl": 0.924
+        },
+        "reverse": {
+          "n": 205,
+          "commands": 19,
+          "LexAl": 0.9073
+        },
+        "shift": {
+          "n": 601,
+          "commands": 1,
+          "LexAl": 0.9983
+        },
+        "single": {
+          "n": 137,
+          "commands": 13,
+          "LexAl": 0.9051
+        }
+      }
+    },
+    "54v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 326,
+          "commands": 32,
+          "LexAl": 0.9018
+        },
+        "reverse": {
+          "n": 327,
+          "commands": 32,
+          "LexAl": 0.9021
+        },
+        "shift": {
+          "n": 584,
+          "commands": 1,
+          "LexAl": 0.9983
+        },
+        "single": {
+          "n": 207,
+          "commands": 24,
+          "LexAl": 0.8841
+        }
+      }
+    },
+    "55r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 399,
+          "commands": 43,
+          "LexAl": 0.8922
+        },
+        "reverse": {
+          "n": 395,
+          "commands": 43,
+          "LexAl": 0.8911
+        },
+        "shift": {
+          "n": 829,
+          "commands": 1,
+          "LexAl": 0.9988
+        },
+        "single": {
+          "n": 291,
+          "commands": 31,
+          "LexAl": 0.8935
+        }
+      }
+    },
+    "55v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 396,
+          "commands": 43,
+          "LexAl": 0.8914
+        },
+        "reverse": {
+          "n": 401,
+          "commands": 43,
+          "LexAl": 0.8928
+        },
+        "shift": {
+          "n": 692,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 283,
+          "commands": 32,
+          "LexAl": 0.8869
+        }
+      }
+    },
+    "56r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 265,
+          "commands": 27,
+          "LexAl": 0.8981
+        },
+        "reverse": {
+          "n": 347,
+          "commands": 27,
+          "LexAl": 0.9222
+        },
+        "shift": {
+          "n": 1058,
+          "commands": 1,
+          "LexAl": 0.9991
+        },
+        "single": {
+          "n": 147,
+          "commands": 17,
+          "LexAl": 0.8844
+        }
+      }
+    },
+    "56v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 333,
+          "commands": 26,
+          "LexAl": 0.9219
+        },
+        "reverse": {
+          "n": 331,
+          "commands": 26,
+          "LexAl": 0.9215
+        },
+        "shift": {
+          "n": 711,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 202,
+          "commands": 19,
+          "LexAl": 0.9059
+        }
+      }
+    },
+    "57r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 339,
+          "commands": 25,
+          "LexAl": 0.9263
+        },
+        "reverse": {
+          "n": 290,
+          "commands": 24,
+          "LexAl": 0.9172
+        },
+        "shift": {
+          "n": 782,
+          "commands": 1,
+          "LexAl": 0.9987
+        },
+        "single": {
+          "n": 214,
+          "commands": 16,
+          "LexAl": 0.9252
+        }
+      }
+    },
+    "57v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 206,
+          "commands": 17,
+          "LexAl": 0.9175
+        },
+        "reverse": {
+          "n": 187,
+          "commands": 16,
+          "LexAl": 0.9144
+        },
+        "shift": {
+          "n": 520,
+          "commands": 1,
+          "LexAl": 0.9981
+        },
+        "single": {
+          "n": 123,
+          "commands": 12,
+          "LexAl": 0.9024
+        }
+      }
+    },
+    "58r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 687,
+          "commands": 59,
+          "LexAl": 0.9141
+        },
+        "reverse": {
+          "n": 792,
+          "commands": 62,
+          "LexAl": 0.9217
+        },
+        "shift": {
+          "n": 1582,
+          "commands": 1,
+          "LexAl": 0.9994
+        },
+        "single": {
+          "n": 481,
+          "commands": 48,
+          "LexAl": 0.9002
+        }
+      }
+    },
+    "58v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 945,
+          "commands": 100,
+          "LexAl": 0.8942
+        },
+        "reverse": {
+          "n": 908,
+          "commands": 99,
+          "LexAl": 0.891
+        },
+        "shift": {
+          "n": 1532,
+          "commands": 1,
+          "LexAl": 0.9993
+        },
+        "single": {
+          "n": 685,
+          "commands": 76,
+          "LexAl": 0.8891
+        }
+      }
+    },
+    "65v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 157,
+          "commands": 16,
+          "LexAl": 0.8981
+        },
+        "reverse": {
+          "n": 147,
+          "commands": 15,
+          "LexAl": 0.898
+        },
+        "shift": {
+          "n": 365,
+          "commands": 1,
+          "LexAl": 0.9973
+        },
+        "single": {
+          "n": 127,
+          "commands": 13,
+          "LexAl": 0.8976
+        }
+      }
+    },
+    "66r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1030,
+          "commands": 88,
+          "LexAl": 0.9146
+        },
+        "reverse": {
+          "n": 1021,
+          "commands": 85,
+          "LexAl": 0.9167
+        },
+        "shift": {
+          "n": 2409,
+          "commands": 1,
+          "LexAl": 0.9996
+        },
+        "single": {
+          "n": 609,
+          "commands": 56,
+          "LexAl": 0.908
+        }
+      }
+    },
+    "66v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 192,
+          "commands": 16,
+          "LexAl": 0.9167
+        },
+        "reverse": {
+          "n": 184,
+          "commands": 17,
+          "LexAl": 0.9076
+        },
+        "shift": {
+          "n": 352,
+          "commands": 1,
+          "LexAl": 0.9972
+        },
+        "single": {
+          "n": 162,
+          "commands": 14,
+          "LexAl": 0.9136
+        }
+      }
+    },
+    "67r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 673,
+          "commands": 72,
+          "LexAl": 0.893
+        },
+        "reverse": {
+          "n": 789,
+          "commands": 74,
+          "LexAl": 0.9062
+        },
+        "shift": {
+          "n": 1817,
+          "commands": 1,
+          "LexAl": 0.9994
+        },
+        "single": {
+          "n": 402,
+          "commands": 44,
+          "LexAl": 0.8905
+        }
+      }
+    },
+    "67v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 251,
+          "commands": 23,
+          "LexAl": 0.9084
+        },
+        "reverse": {
+          "n": 251,
+          "commands": 23,
+          "LexAl": 0.9084
+        },
+        "shift": {
+          "n": 303,
+          "commands": 1,
+          "LexAl": 0.9967
+        },
+        "single": {
+          "n": 132,
+          "commands": 14,
+          "LexAl": 0.8939
+        }
+      }
+    },
+    "68r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 416,
+          "commands": 34,
+          "LexAl": 0.9183
+        },
+        "reverse": {
+          "n": 440,
+          "commands": 36,
+          "LexAl": 0.9182
+        },
+        "shift": {
+          "n": 1459,
+          "commands": 1,
+          "LexAl": 0.9993
+        },
+        "single": {
+          "n": 302,
+          "commands": 25,
+          "LexAl": 0.9172
+        }
+      }
+    },
+    "68v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 673,
+          "commands": 49,
+          "LexAl": 0.9272
+        },
+        "reverse": {
+          "n": 603,
+          "commands": 48,
+          "LexAl": 0.9204
+        },
+        "shift": {
+          "n": 2671,
+          "commands": 1,
+          "LexAl": 0.9996
+        },
+        "single": {
+          "n": 513,
+          "commands": 35,
+          "LexAl": 0.9318
+        }
+      }
+    },
+    "69r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 307,
+          "commands": 35,
+          "LexAl": 0.886
+        },
+        "reverse": {
+          "n": 315,
+          "commands": 36,
+          "LexAl": 0.8857
+        },
+        "shift": {
+          "n": 200,
+          "commands": 3,
+          "LexAl": 0.985
+        },
+        "single": {
+          "n": 184,
+          "commands": 22,
+          "LexAl": 0.8804
+        }
+      }
+    },
+    "69v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 167,
+          "commands": 15,
+          "LexAl": 0.9102
+        },
+        "reverse": {
+          "n": 153,
+          "commands": 15,
+          "LexAl": 0.902
+        },
+        "shift": {
+          "n": 789,
+          "commands": 1,
+          "LexAl": 0.9987
+        },
+        "single": {
+          "n": 159,
+          "commands": 13,
+          "LexAl": 0.9182
+        }
+      }
+    },
+    "70r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 532,
+          "commands": 49,
+          "LexAl": 0.9079
+        },
+        "reverse": {
+          "n": 569,
+          "commands": 48,
+          "LexAl": 0.9156
+        },
+        "shift": {
+          "n": 2374,
+          "commands": 1,
+          "LexAl": 0.9996
+        },
+        "single": {
+          "n": 353,
+          "commands": 32,
+          "LexAl": 0.9093
+        }
+      }
+    },
+    "70v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 450,
+          "commands": 39,
+          "LexAl": 0.9133
+        },
+        "reverse": {
+          "n": 419,
+          "commands": 37,
+          "LexAl": 0.9117
+        },
+        "shift": {
+          "n": 1306,
+          "commands": 1,
+          "LexAl": 0.9992
+        },
+        "single": {
+          "n": 323,
+          "commands": 29,
+          "LexAl": 0.9102
+        }
+      }
+    },
+    "71r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 156,
+          "commands": 11,
+          "LexAl": 0.9295
+        },
+        "reverse": {
+          "n": 134,
+          "commands": 10,
+          "LexAl": 0.9254
+        },
+        "shift": {
+          "n": 384,
+          "commands": 1,
+          "LexAl": 0.9974
+        },
+        "single": {
+          "n": 152,
+          "commands": 9,
+          "LexAl": 0.9408
+        }
+      }
+    },
+    "71v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 206,
+          "commands": 18,
+          "LexAl": 0.9126
+        },
+        "reverse": {
+          "n": 203,
+          "commands": 18,
+          "LexAl": 0.9113
+        },
+        "shift": {
+          "n": 457,
+          "commands": 1,
+          "LexAl": 0.9978
+        },
+        "single": {
+          "n": 144,
+          "commands": 12,
+          "LexAl": 0.9167
+        }
+      }
+    },
+    "72r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 580,
+          "commands": 51,
+          "LexAl": 0.9121
+        },
+        "reverse": {
+          "n": 543,
+          "commands": 52,
+          "LexAl": 0.9042
+        },
+        "shift": {
+          "n": 1623,
+          "commands": 1,
+          "LexAl": 0.9994
+        },
+        "single": {
+          "n": 392,
+          "commands": 35,
+          "LexAl": 0.9107
+        }
+      }
+    },
+    "72v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 466,
+          "commands": 33,
+          "LexAl": 0.9292
+        },
+        "reverse": {
+          "n": 390,
+          "commands": 33,
+          "LexAl": 0.9154
+        },
+        "shift": {
+          "n": 1437,
+          "commands": 1,
+          "LexAl": 0.9993
+        },
+        "single": {
+          "n": 349,
+          "commands": 24,
+          "LexAl": 0.9312
+        }
+      }
+    },
+    "73r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 215,
+          "commands": 14,
+          "LexAl": 0.9349
+        },
+        "reverse": {
+          "n": 226,
+          "commands": 14,
+          "LexAl": 0.9381
+        },
+        "shift": {
+          "n": 406,
+          "commands": 1,
+          "LexAl": 0.9975
+        },
+        "single": {
+          "n": 131,
+          "commands": 11,
+          "LexAl": 0.916
+        }
+      }
+    },
+    "73v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 184,
+          "commands": 16,
+          "LexAl": 0.913
+        },
+        "reverse": {
+          "n": 191,
+          "commands": 16,
+          "LexAl": 0.9162
+        },
+        "shift": {
+          "n": 357,
+          "commands": 1,
+          "LexAl": 0.9972
+        },
+        "single": {
+          "n": 153,
+          "commands": 14,
+          "LexAl": 0.9085
+        }
+      }
+    },
+    "75r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1220,
+          "commands": 141,
+          "LexAl": 0.8844
+        },
+        "reverse": {
+          "n": 1167,
+          "commands": 139,
+          "LexAl": 0.8809
+        },
+        "shift": {
+          "n": 4116,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 778,
+          "commands": 89,
+          "LexAl": 0.8856
+        }
+      }
+    },
+    "75v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 988,
+          "commands": 99,
+          "LexAl": 0.8998
+        },
+        "reverse": {
+          "n": 978,
+          "commands": 101,
+          "LexAl": 0.8967
+        },
+        "shift": {
+          "n": 4111,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 671,
+          "commands": 69,
+          "LexAl": 0.8972
+        }
+      }
+    },
+    "76r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1631,
+          "commands": 164,
+          "LexAl": 0.8994
+        },
+        "reverse": {
+          "n": 1470,
+          "commands": 157,
+          "LexAl": 0.8932
+        },
+        "shift": {
+          "n": 6164,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 1022,
+          "commands": 104,
+          "LexAl": 0.8982
+        }
+      }
+    },
+    "76v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1139,
+          "commands": 88,
+          "LexAl": 0.9227
+        },
+        "reverse": {
+          "n": 1130,
+          "commands": 87,
+          "LexAl": 0.923
+        },
+        "shift": {
+          "n": 5017,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 796,
+          "commands": 65,
+          "LexAl": 0.9183
+        }
+      }
+    },
+    "77r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 798,
+          "commands": 82,
+          "LexAl": 0.8972
+        },
+        "reverse": {
+          "n": 829,
+          "commands": 82,
+          "LexAl": 0.9011
+        },
+        "shift": {
+          "n": 3659,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 578,
+          "commands": 67,
+          "LexAl": 0.8841
+        }
+      }
+    },
+    "77v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 828,
+          "commands": 92,
+          "LexAl": 0.8889
+        },
+        "reverse": {
+          "n": 853,
+          "commands": 89,
+          "LexAl": 0.8957
+        },
+        "shift": {
+          "n": 3804,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 573,
+          "commands": 67,
+          "LexAl": 0.8831
+        }
+      }
+    },
+    "78r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 894,
+          "commands": 94,
+          "LexAl": 0.8949
+        },
+        "reverse": {
+          "n": 912,
+          "commands": 94,
+          "LexAl": 0.8969
+        },
+        "shift": {
+          "n": 2702,
+          "commands": 1,
+          "LexAl": 0.9996
+        },
+        "single": {
+          "n": 590,
+          "commands": 68,
+          "LexAl": 0.8847
+        }
+      }
+    },
+    "78v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1075,
+          "commands": 89,
+          "LexAl": 0.9172
+        },
+        "reverse": {
+          "n": 948,
+          "commands": 91,
+          "LexAl": 0.904
+        },
+        "shift": {
+          "n": 3000,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 642,
+          "commands": 62,
+          "LexAl": 0.9034
+        }
+      }
+    },
+    "79r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1106,
+          "commands": 95,
+          "LexAl": 0.9141
+        },
+        "reverse": {
+          "n": 1030,
+          "commands": 93,
+          "LexAl": 0.9097
+        },
+        "shift": {
+          "n": 3640,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 717,
+          "commands": 67,
+          "LexAl": 0.9066
+        }
+      }
+    },
+    "79v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1205,
+          "commands": 108,
+          "LexAl": 0.9104
+        },
+        "reverse": {
+          "n": 1131,
+          "commands": 107,
+          "LexAl": 0.9054
+        },
+        "shift": {
+          "n": 3481,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 767,
+          "commands": 81,
+          "LexAl": 0.8944
+        }
+      }
+    },
+    "80r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 910,
+          "commands": 90,
+          "LexAl": 0.9011
+        },
+        "reverse": {
+          "n": 916,
+          "commands": 89,
+          "LexAl": 0.9028
+        },
+        "shift": {
+          "n": 4455,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 618,
+          "commands": 67,
+          "LexAl": 0.8916
+        }
+      }
+    },
+    "80v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1010,
+          "commands": 101,
+          "LexAl": 0.9
+        },
+        "reverse": {
+          "n": 1030,
+          "commands": 98,
+          "LexAl": 0.9049
+        },
+        "shift": {
+          "n": 3557,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 693,
+          "commands": 74,
+          "LexAl": 0.8932
+        }
+      }
+    },
+    "81r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 724,
+          "commands": 76,
+          "LexAl": 0.895
+        },
+        "reverse": {
+          "n": 751,
+          "commands": 76,
+          "LexAl": 0.8988
+        },
+        "shift": {
+          "n": 2148,
+          "commands": 1,
+          "LexAl": 0.9995
+        },
+        "single": {
+          "n": 503,
+          "commands": 52,
+          "LexAl": 0.8966
+        }
+      }
+    },
+    "81v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 844,
+          "commands": 78,
+          "LexAl": 0.9076
+        },
+        "reverse": {
+          "n": 817,
+          "commands": 78,
+          "LexAl": 0.9045
+        },
+        "shift": {
+          "n": 2525,
+          "commands": 1,
+          "LexAl": 0.9996
+        },
+        "single": {
+          "n": 571,
+          "commands": 54,
+          "LexAl": 0.9054
+        }
+      }
+    },
+    "82r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 864,
+          "commands": 98,
+          "LexAl": 0.8866
+        },
+        "reverse": {
+          "n": 843,
+          "commands": 95,
+          "LexAl": 0.8873
+        },
+        "shift": {
+          "n": 3393,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 629,
+          "commands": 72,
+          "LexAl": 0.8855
+        }
+      }
+    },
+    "82v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1011,
+          "commands": 108,
+          "LexAl": 0.8932
+        },
+        "reverse": {
+          "n": 1013,
+          "commands": 109,
+          "LexAl": 0.8924
+        },
+        "shift": {
+          "n": 3332,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 722,
+          "commands": 79,
+          "LexAl": 0.8906
+        }
+      }
+    },
+    "83r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1084,
+          "commands": 107,
+          "LexAl": 0.9013
+        },
+        "reverse": {
+          "n": 1259,
+          "commands": 108,
+          "LexAl": 0.9142
+        },
+        "shift": {
+          "n": 4271,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 798,
+          "commands": 75,
+          "LexAl": 0.906
+        }
+      }
+    },
+    "83v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 818,
+          "commands": 84,
+          "LexAl": 0.8973
+        },
+        "reverse": {
+          "n": 804,
+          "commands": 83,
+          "LexAl": 0.8968
+        },
+        "shift": {
+          "n": 2881,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 600,
+          "commands": 61,
+          "LexAl": 0.8983
+        }
+      }
+    },
+    "84r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 926,
+          "commands": 90,
+          "LexAl": 0.9028
+        },
+        "reverse": {
+          "n": 900,
+          "commands": 87,
+          "LexAl": 0.9033
+        },
+        "shift": {
+          "n": 3891,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 618,
+          "commands": 67,
+          "LexAl": 0.8916
+        }
+      }
+    },
+    "84v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1008,
+          "commands": 106,
+          "LexAl": 0.8948
+        },
+        "reverse": {
+          "n": 998,
+          "commands": 107,
+          "LexAl": 0.8928
+        },
+        "shift": {
+          "n": 3630,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 679,
+          "commands": 74,
+          "LexAl": 0.891
+        }
+      }
+    },
+    "85r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1103,
+          "commands": 92,
+          "LexAl": 0.9166
+        },
+        "reverse": {
+          "n": 1173,
+          "commands": 92,
+          "LexAl": 0.9216
+        },
+        "shift": {
+          "n": 3327,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 937,
+          "commands": 76,
+          "LexAl": 0.9189
+        }
+      }
+    },
+    "86v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 2226,
+          "commands": 189,
+          "LexAl": 0.9151
+        },
+        "reverse": {
+          "n": 2371,
+          "commands": 191,
+          "LexAl": 0.9194
+        },
+        "shift": {
+          "n": 7148,
+          "commands": 1,
+          "LexAl": 0.9999
+        },
+        "single": {
+          "n": 1626,
+          "commands": 140,
+          "LexAl": 0.9139
+        }
+      }
+    },
+    "87r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 124,
+          "commands": 6,
+          "LexAl": 0.9516
+        },
+        "reverse": {
+          "n": 95,
+          "commands": 6,
+          "LexAl": 0.9368
+        },
+        "shift": {
+          "n": 462,
+          "commands": 1,
+          "LexAl": 0.9978
+        },
+        "single": {
+          "n": 49,
+          "commands": 3,
+          "LexAl": 0.9388
+        }
+      }
+    },
+    "87v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 196,
+          "commands": 11,
+          "LexAl": 0.9439
+        },
+        "reverse": {
+          "n": 193,
+          "commands": 11,
+          "LexAl": 0.943
+        },
+        "shift": {
+          "n": 293,
+          "commands": 1,
+          "LexAl": 0.9966
+        },
+        "single": {
+          "n": 115,
+          "commands": 8,
+          "LexAl": 0.9304
+        }
+      }
+    },
+    "88r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 388,
+          "commands": 36,
+          "LexAl": 0.9072
+        },
+        "reverse": {
+          "n": 366,
+          "commands": 35,
+          "LexAl": 0.9044
+        },
+        "shift": {
+          "n": 735,
+          "commands": 1,
+          "LexAl": 0.9986
+        },
+        "single": {
+          "n": 232,
+          "commands": 24,
+          "LexAl": 0.8966
+        }
+      }
+    },
+    "88v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 436,
+          "commands": 38,
+          "LexAl": 0.9128
+        },
+        "reverse": {
+          "n": 400,
+          "commands": 35,
+          "LexAl": 0.9125
+        },
+        "shift": {
+          "n": 970,
+          "commands": 1,
+          "LexAl": 0.999
+        },
+        "single": {
+          "n": 265,
+          "commands": 27,
+          "LexAl": 0.8981
+        }
+      }
+    },
+    "89r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1168,
+          "commands": 109,
+          "LexAl": 0.9067
+        },
+        "reverse": {
+          "n": 1107,
+          "commands": 103,
+          "LexAl": 0.907
+        },
+        "shift": {
+          "n": 3621,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 660,
+          "commands": 65,
+          "LexAl": 0.9015
+        }
+      }
+    },
+    "89v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 988,
+          "commands": 90,
+          "LexAl": 0.9089
+        },
+        "reverse": {
+          "n": 1001,
+          "commands": 88,
+          "LexAl": 0.9121
+        },
+        "shift": {
+          "n": 2706,
+          "commands": 1,
+          "LexAl": 0.9996
+        },
+        "single": {
+          "n": 588,
+          "commands": 53,
+          "LexAl": 0.9099
+        }
+      }
+    },
+    "90r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 346,
+          "commands": 30,
+          "LexAl": 0.9133
+        },
+        "reverse": {
+          "n": 313,
+          "commands": 30,
+          "LexAl": 0.9042
+        },
+        "shift": {
+          "n": 679,
+          "commands": 1,
+          "LexAl": 0.9985
+        },
+        "single": {
+          "n": 205,
+          "commands": 23,
+          "LexAl": 0.8878
+        }
+      }
+    },
+    "90v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 368,
+          "commands": 26,
+          "LexAl": 0.9293
+        },
+        "reverse": {
+          "n": 365,
+          "commands": 26,
+          "LexAl": 0.9288
+        },
+        "shift": {
+          "n": 785,
+          "commands": 1,
+          "LexAl": 0.9987
+        },
+        "single": {
+          "n": 228,
+          "commands": 19,
+          "LexAl": 0.9167
+        }
+      }
+    },
+    "93r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 339,
+          "commands": 32,
+          "LexAl": 0.9056
+        },
+        "reverse": {
+          "n": 412,
+          "commands": 33,
+          "LexAl": 0.9199
+        },
+        "shift": {
+          "n": 1117,
+          "commands": 1,
+          "LexAl": 0.9991
+        },
+        "single": {
+          "n": 202,
+          "commands": 23,
+          "LexAl": 0.8861
+        }
+      }
+    },
+    "93v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 204,
+          "commands": 11,
+          "LexAl": 0.9461
+        },
+        "reverse": {
+          "n": 203,
+          "commands": 11,
+          "LexAl": 0.9458
+        },
+        "shift": {
+          "n": 225,
+          "commands": 2,
+          "LexAl": 0.9911
+        },
+        "single": {
+          "n": 143,
+          "commands": 10,
+          "LexAl": 0.9301
+        }
+      }
+    },
+    "94r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 331,
+          "commands": 35,
+          "LexAl": 0.8943
+        },
+        "reverse": {
+          "n": 337,
+          "commands": 35,
+          "LexAl": 0.8961
+        },
+        "shift": {
+          "n": 424,
+          "commands": 1,
+          "LexAl": 0.9976
+        },
+        "single": {
+          "n": 231,
+          "commands": 29,
+          "LexAl": 0.8745
+        }
+      }
+    },
+    "94v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 360,
+          "commands": 37,
+          "LexAl": 0.8972
+        },
+        "reverse": {
+          "n": 346,
+          "commands": 36,
+          "LexAl": 0.896
+        },
+        "shift": {
+          "n": 426,
+          "commands": 1,
+          "LexAl": 0.9977
+        },
+        "single": {
+          "n": 290,
+          "commands": 30,
+          "LexAl": 0.8966
+        }
+      }
+    },
+    "95r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 514,
+          "commands": 49,
+          "LexAl": 0.9047
+        },
+        "reverse": {
+          "n": 586,
+          "commands": 49,
+          "LexAl": 0.9164
+        },
+        "shift": {
+          "n": 1228,
+          "commands": 1,
+          "LexAl": 0.9992
+        },
+        "single": {
+          "n": 390,
+          "commands": 39,
+          "LexAl": 0.9
+        }
+      }
+    },
+    "95v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 476,
+          "commands": 49,
+          "LexAl": 0.8971
+        },
+        "reverse": {
+          "n": 514,
+          "commands": 49,
+          "LexAl": 0.9047
+        },
+        "shift": {
+          "n": 1160,
+          "commands": 1,
+          "LexAl": 0.9991
+        },
+        "single": {
+          "n": 464,
+          "commands": 45,
+          "LexAl": 0.903
+        }
+      }
+    },
+    "96r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 208,
+          "commands": 20,
+          "LexAl": 0.9038
+        },
+        "reverse": {
+          "n": 174,
+          "commands": 20,
+          "LexAl": 0.8851
+        },
+        "shift": {
+          "n": 501,
+          "commands": 1,
+          "LexAl": 0.998
+        },
+        "single": {
+          "n": 140,
+          "commands": 16,
+          "LexAl": 0.8857
+        }
+      }
+    },
+    "96v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 114,
+          "commands": 10,
+          "LexAl": 0.9123
+        },
+        "reverse": {
+          "n": 116,
+          "commands": 10,
+          "LexAl": 0.9138
+        },
+        "shift": {
+          "n": 177,
+          "commands": 1,
+          "LexAl": 0.9944
+        },
+        "single": {
+          "n": 87,
+          "commands": 8,
+          "LexAl": 0.908
+        }
+      }
+    },
+    "99r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 494,
+          "commands": 43,
+          "LexAl": 0.913
+        },
+        "reverse": {
+          "n": 495,
+          "commands": 43,
+          "LexAl": 0.9131
+        },
+        "shift": {
+          "n": 909,
+          "commands": 1,
+          "LexAl": 0.9989
+        },
+        "single": {
+          "n": 372,
+          "commands": 35,
+          "LexAl": 0.9059
+        }
+      }
+    },
+    "99v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 482,
+          "commands": 44,
+          "LexAl": 0.9087
+        },
+        "reverse": {
+          "n": 526,
+          "commands": 45,
+          "LexAl": 0.9144
+        },
+        "shift": {
+          "n": 823,
+          "commands": 1,
+          "LexAl": 0.9988
+        },
+        "single": {
+          "n": 356,
+          "commands": 34,
+          "LexAl": 0.9045
+        }
+      }
+    },
+    "100r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 329,
+          "commands": 28,
+          "LexAl": 0.9149
+        },
+        "reverse": {
+          "n": 368,
+          "commands": 30,
+          "LexAl": 0.9185
+        },
+        "shift": {
+          "n": 1016,
+          "commands": 1,
+          "LexAl": 0.999
+        },
+        "single": {
+          "n": 235,
+          "commands": 21,
+          "LexAl": 0.9106
+        }
+      }
+    },
+    "100v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 199,
+          "commands": 21,
+          "LexAl": 0.8945
+        },
+        "reverse": {
+          "n": 195,
+          "commands": 21,
+          "LexAl": 0.8923
+        },
+        "shift": {
+          "n": 393,
+          "commands": 1,
+          "LexAl": 0.9975
+        },
+        "single": {
+          "n": 182,
+          "commands": 19,
+          "LexAl": 0.8956
+        }
+      }
+    },
+    "101r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 410,
+          "commands": 39,
+          "LexAl": 0.9049
+        },
+        "reverse": {
+          "n": 392,
+          "commands": 39,
+          "LexAl": 0.9005
+        },
+        "shift": {
+          "n": 328,
+          "commands": 2,
+          "LexAl": 0.9939
+        },
+        "single": {
+          "n": 340,
+          "commands": 33,
+          "LexAl": 0.9029
+        }
+      }
+    },
+    "101v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 688,
+          "commands": 56,
+          "LexAl": 0.9186
+        },
+        "reverse": {
+          "n": 678,
+          "commands": 56,
+          "LexAl": 0.9174
+        },
+        "shift": {
+          "n": 1586,
+          "commands": 1,
+          "LexAl": 0.9994
+        },
+        "single": {
+          "n": 405,
+          "commands": 37,
+          "LexAl": 0.9086
+        }
+      }
+    },
+    "102r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 472,
+          "commands": 41,
+          "LexAl": 0.9131
+        },
+        "reverse": {
+          "n": 516,
+          "commands": 40,
+          "LexAl": 0.9225
+        },
+        "shift": {
+          "n": 1360,
+          "commands": 1,
+          "LexAl": 0.9993
+        },
+        "single": {
+          "n": 326,
+          "commands": 30,
+          "LexAl": 0.908
+        }
+      }
+    },
+    "102v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 511,
+          "commands": 48,
+          "LexAl": 0.9061
+        },
+        "reverse": {
+          "n": 645,
+          "commands": 52,
+          "LexAl": 0.9194
+        },
+        "shift": {
+          "n": 1777,
+          "commands": 1,
+          "LexAl": 0.9994
+        },
+        "single": {
+          "n": 326,
+          "commands": 35,
+          "LexAl": 0.8926
+        }
+      }
+    },
+    "103r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1230,
+          "commands": 114,
+          "LexAl": 0.9073
+        },
+        "reverse": {
+          "n": 1212,
+          "commands": 112,
+          "LexAl": 0.9076
+        },
+        "shift": {
+          "n": 3278,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 879,
+          "commands": 83,
+          "LexAl": 0.9056
+        }
+      }
+    },
+    "103v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 969,
+          "commands": 85,
+          "LexAl": 0.9123
+        },
+        "reverse": {
+          "n": 959,
+          "commands": 86,
+          "LexAl": 0.9103
+        },
+        "shift": {
+          "n": 2507,
+          "commands": 1,
+          "LexAl": 0.9996
+        },
+        "single": {
+          "n": 708,
+          "commands": 63,
+          "LexAl": 0.911
+        }
+      }
+    },
+    "104r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1066,
+          "commands": 87,
+          "LexAl": 0.9184
+        },
+        "reverse": {
+          "n": 1067,
+          "commands": 87,
+          "LexAl": 0.9185
+        },
+        "shift": {
+          "n": 2741,
+          "commands": 1,
+          "LexAl": 0.9996
+        },
+        "single": {
+          "n": 759,
+          "commands": 69,
+          "LexAl": 0.9091
+        }
+      }
+    },
+    "104v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1079,
+          "commands": 92,
+          "LexAl": 0.9147
+        },
+        "reverse": {
+          "n": 959,
+          "commands": 88,
+          "LexAl": 0.9082
+        },
+        "shift": {
+          "n": 2890,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 784,
+          "commands": 74,
+          "LexAl": 0.9056
+        }
+      }
+    },
+    "105r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 819,
+          "commands": 62,
+          "LexAl": 0.9243
+        },
+        "reverse": {
+          "n": 966,
+          "commands": 64,
+          "LexAl": 0.9337
+        },
+        "shift": {
+          "n": 1874,
+          "commands": 1,
+          "LexAl": 0.9995
+        },
+        "single": {
+          "n": 516,
+          "commands": 45,
+          "LexAl": 0.9128
+        }
+      }
+    },
+    "105v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 767,
+          "commands": 53,
+          "LexAl": 0.9309
+        },
+        "reverse": {
+          "n": 604,
+          "commands": 52,
+          "LexAl": 0.9139
+        },
+        "shift": {
+          "n": 3270,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 461,
+          "commands": 38,
+          "LexAl": 0.9176
+        }
+      }
+    },
+    "106r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1155,
+          "commands": 92,
+          "LexAl": 0.9203
+        },
+        "reverse": {
+          "n": 944,
+          "commands": 86,
+          "LexAl": 0.9089
+        },
+        "shift": {
+          "n": 4072,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 770,
+          "commands": 73,
+          "LexAl": 0.9052
+        }
+      }
+    },
+    "106v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1091,
+          "commands": 94,
+          "LexAl": 0.9138
+        },
+        "reverse": {
+          "n": 1132,
+          "commands": 97,
+          "LexAl": 0.9143
+        },
+        "shift": {
+          "n": 5511,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 800,
+          "commands": 72,
+          "LexAl": 0.91
+        }
+      }
+    },
+    "107r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1150,
+          "commands": 101,
+          "LexAl": 0.9122
+        },
+        "reverse": {
+          "n": 1149,
+          "commands": 101,
+          "LexAl": 0.9121
+        },
+        "shift": {
+          "n": 3756,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 795,
+          "commands": 72,
+          "LexAl": 0.9094
+        }
+      }
+    },
+    "107v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1173,
+          "commands": 110,
+          "LexAl": 0.9062
+        },
+        "reverse": {
+          "n": 1286,
+          "commands": 112,
+          "LexAl": 0.9129
+        },
+        "shift": {
+          "n": 3516,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 834,
+          "commands": 86,
+          "LexAl": 0.8969
+        }
+      }
+    },
+    "108r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1341,
+          "commands": 112,
+          "LexAl": 0.9165
+        },
+        "reverse": {
+          "n": 1286,
+          "commands": 113,
+          "LexAl": 0.9121
+        },
+        "shift": {
+          "n": 4362,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 873,
+          "commands": 79,
+          "LexAl": 0.9095
+        }
+      }
+    },
+    "108v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1338,
+          "commands": 127,
+          "LexAl": 0.9051
+        },
+        "reverse": {
+          "n": 1334,
+          "commands": 125,
+          "LexAl": 0.9063
+        },
+        "shift": {
+          "n": 4812,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 1026,
+          "commands": 102,
+          "LexAl": 0.9006
+        }
+      }
+    },
+    "111r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1387,
+          "commands": 126,
+          "LexAl": 0.9092
+        },
+        "reverse": {
+          "n": 1471,
+          "commands": 127,
+          "LexAl": 0.9137
+        },
+        "shift": {
+          "n": 5564,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 983,
+          "commands": 88,
+          "LexAl": 0.9105
+        }
+      }
+    },
+    "111v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1247,
+          "commands": 121,
+          "LexAl": 0.903
+        },
+        "reverse": {
+          "n": 1305,
+          "commands": 123,
+          "LexAl": 0.9057
+        },
+        "shift": {
+          "n": 5564,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 951,
+          "commands": 97,
+          "LexAl": 0.898
+        }
+      }
+    },
+    "112r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1314,
+          "commands": 104,
+          "LexAl": 0.9209
+        },
+        "reverse": {
+          "n": 1245,
+          "commands": 105,
+          "LexAl": 0.9157
+        },
+        "shift": {
+          "n": 3696,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 727,
+          "commands": 68,
+          "LexAl": 0.9065
+        }
+      }
+    },
+    "112v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1128,
+          "commands": 106,
+          "LexAl": 0.906
+        },
+        "reverse": {
+          "n": 1382,
+          "commands": 109,
+          "LexAl": 0.9211
+        },
+        "shift": {
+          "n": 4618,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 681,
+          "commands": 70,
+          "LexAl": 0.8972
+        }
+      }
+    },
+    "113r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1096,
+          "commands": 104,
+          "LexAl": 0.9051
+        },
+        "reverse": {
+          "n": 1178,
+          "commands": 105,
+          "LexAl": 0.9109
+        },
+        "shift": {
+          "n": 5989,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 820,
+          "commands": 78,
+          "LexAl": 0.9049
+        }
+      }
+    },
+    "113v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 889,
+          "commands": 86,
+          "LexAl": 0.9033
+        },
+        "reverse": {
+          "n": 1025,
+          "commands": 92,
+          "LexAl": 0.9102
+        },
+        "shift": {
+          "n": 3748,
+          "commands": 1,
+          "LexAl": 0.9997
+        },
+        "single": {
+          "n": 723,
+          "commands": 71,
+          "LexAl": 0.9018
+        }
+      }
+    },
+    "114r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1034,
+          "commands": 79,
+          "LexAl": 0.9236
+        },
+        "reverse": {
+          "n": 993,
+          "commands": 80,
+          "LexAl": 0.9194
+        },
+        "shift": {
+          "n": 4079,
+          "commands": 1,
+          "LexAl": 0.9998
+        },
+        "single": {
+          "n": 654,
+          "commands": 54,
+          "LexAl": 0.9174
+        }
+      }
+    },
+    "114v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 714,
+          "commands": 56,
+          "LexAl": 0.9216
+        },
+        "reverse": {
+          "n": 1039,
+          "commands": 60,
+          "LexAl": 0.9423
+        },
+        "shift": {
+          "n": 2534,
+          "commands": 1,
+          "LexAl": 0.9996
+        },
+        "single": {
+          "n": 557,
+          "commands": 42,
+          "LexAl": 0.9246
+        }
+      }
+    },
+    "115r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1005,
+          "commands": 92,
+          "LexAl": 0.9085
+        },
+        "reverse": {
+          "n": 872,
+          "commands": 87,
+          "LexAl": 0.9002
+        },
+        "shift": {
+          "n": 2832,
+          "commands": 1,
+          "LexAl": 0.9996
+        },
+        "single": {
+          "n": 792,
+          "commands": 74,
+          "LexAl": 0.9066
+        }
+      }
+    },
+    "115v": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 845,
+          "commands": 67,
+          "LexAl": 0.9207
+        },
+        "reverse": {
+          "n": 726,
+          "commands": 66,
+          "LexAl": 0.9091
+        },
+        "shift": {
+          "n": 2315,
+          "commands": 1,
+          "LexAl": 0.9996
+        },
+        "single": {
+          "n": 582,
+          "commands": 52,
+          "LexAl": 0.9107
+        }
+      }
+    },
+    "116r": {
+      "verify": {
+        "source": true,
+        "eva": true,
+        "context": true,
+        "latin": true,
+        "nclauses": true,
+        "lex": true,
+        "print": true
+      },
+      "results": {
+        "given": {
+          "n": 1159,
+          "commands": 105,
+          "LexAl": 0.9094
+        },
+        "reverse": {
+          "n": 1157,
+          "commands": 104,
+          "LexAl": 0.9101
+        },
+        "shift": {
+          "n": 2493,
+          "commands": 1,
+          "LexAl": 0.9996
+        },
+        "single": {
+          "n": 848,
+          "commands": 78,
+          "LexAl": 0.908
+        }
+      }
+    }
+  }
+}

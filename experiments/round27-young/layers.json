@@ -1,0 +1,4207 @@
+{
+  "original_matches": 199,
+  "extra_source_folio": "1r",
+  "cut_input_matches": 198,
+  "cut_missing_at": "1v.1;H",
+  "counts": {
+    "tags": 3850,
+    "rows": 11992,
+    "multiple": 3648,
+    "versions_differ": 3067,
+    "pages_with_alternates": 199,
+    "changed_pages": 199
+  },
+  "hist": {
+    "3": 1402,
+    "4": 1365,
+    "5": 114,
+    "2": 762,
+    "1": 202,
+    "6": 5
+  },
+  "readers": {
+    "H": 3626,
+    "C": 1961,
+    "F": 3426,
+    "D": 26,
+    "U": 955,
+    "G": 393,
+    "V": 921,
+    "Z": 3,
+    "R": 5,
+    "K": 30,
+    "X": 6,
+    "Q": 2,
+    "L": 99,
+    "J": 9,
+    "I": 1,
+    "T": 529
+  },
+  "latin_totals": {
+    "before": 98769,
+    "after": 66291
+  },
+  "mean_single": 0.90159849,
+  "first_aliases": [
+    [
+      "HCFV",
+      649
+    ],
+    [
+      "HCF",
+      642
+    ],
+    [
+      "HF",
+      585
+    ],
+    [
+      "HCFU",
+      352
+    ],
+    [
+      "HTF",
+      329
+    ],
+    [
+      "HTFG",
+      137
+    ],
+    [
+      "HFU",
+      130
+    ],
+    [
+      "F",
+      114
+    ],
+    [
+      "HU",
+      110
+    ],
+    [
+      "HFG",
+      99
+    ]
+  ],
+  "guide_legacy_comment": {
+    "source_lines": [
+      38896
+    ],
+    "guide_lines": [
+      8,
+      15,
+      22
+    ],
+    "csv_rows": 0
+  },
+  "per": {
+    "1v": {
+      "summary": {
+        "tags": 5,
+        "rows": 16,
+        "multiple": 5,
+        "versions_differ": 3,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 4,
+        "4": 1
+      },
+      "n0": 164,
+      "single": {
+        "n": 102,
+        "commands": 9,
+        "LexAl": 0.9118
+      },
+      "case": {
+        "pdf_page": 10,
+        "included_opening": [
+          {
+            "locus": "f1v.1,@P0",
+            "row": 2384,
+            "transcriber": "H",
+            "normalized_length": 39
+          },
+          {
+            "locus": "f1v.1,@P0",
+            "row": 2385,
+            "transcriber": "C",
+            "normalized_length": 39
+          },
+          {
+            "locus": "f1v.1,@P0",
+            "row": 2386,
+            "transcriber": "F",
+            "normalized_length": 39
+          },
+          {
+            "locus": "f1v.5,+P0",
+            "row": 2400,
+            "transcriber": "H",
+            "normalized_length": 51
+          }
+        ],
+        "first_lat_diff_word": 16,
+        "full_at_diff": "clavis",
+        "single_at_diff": "pax",
+        "pdf_eva_equality": true,
+        "pdf_latin_prefix_matched": 164,
+        "alternative_opener": {
+          "n": 32,
+          "commands": 1,
+          "LexAl": 0.9688
+        },
+        "single_opener": {
+          "n": 16,
+          "commands": 1,
+          "LexAl": 0.9375
+        }
+      }
+    },
+    "2r": {
+      "summary": {
+        "tags": 13,
+        "rows": 39,
+        "multiple": 13,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 13
+      },
+      "n0": 355,
+      "single": {
+        "n": 205,
+        "commands": 19,
+        "LexAl": 0.9073
+      }
+    },
+    "2v": {
+      "summary": {
+        "tags": 8,
+        "rows": 35,
+        "multiple": 8,
+        "versions_differ": 6,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "5": 3,
+        "4": 5
+      },
+      "n0": 218,
+      "single": {
+        "n": 128,
+        "commands": 12,
+        "LexAl": 0.9062
+      }
+    },
+    "3r": {
+      "summary": {
+        "tags": 13,
+        "rows": 39,
+        "multiple": 13,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 13
+      },
+      "n0": 273,
+      "single": {
+        "n": 153,
+        "commands": 19,
+        "LexAl": 0.8758
+      },
+      "case": {
+        "pdf_page": 12,
+        "included_opening": [
+          {
+            "locus": "f3r.1,@P0",
+            "row": 2715,
+            "transcriber": "H",
+            "normalized_length": 29
+          },
+          {
+            "locus": "f3r.1,@P0",
+            "row": 2716,
+            "transcriber": "C",
+            "normalized_length": 29
+          },
+          {
+            "locus": "f3r.1,@P0",
+            "row": 2717,
+            "transcriber": "F",
+            "normalized_length": 29
+          },
+          {
+            "locus": "f3r.3,+P0",
+            "row": 2723,
+            "transcriber": "H",
+            "normalized_length": 29
+          }
+        ],
+        "first_lat_diff_word": 24,
+        "full_at_diff": "tempus",
+        "single_at_diff": "radialis",
+        "pdf_eva_equality": true,
+        "pdf_latin_prefix_matched": 273,
+        "alternative_opener": {
+          "n": 39,
+          "commands": 4,
+          "LexAl": 0.8974
+        },
+        "single_opener": {
+          "n": 24,
+          "commands": 3,
+          "LexAl": 0.875
+        }
+      }
+    },
+    "3v": {
+      "summary": {
+        "tags": 6,
+        "rows": 25,
+        "multiple": 6,
+        "versions_differ": 5,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "5": 2,
+        "3": 1,
+        "4": 3
+      },
+      "n0": 208,
+      "single": {
+        "n": 96,
+        "commands": 8,
+        "LexAl": 0.9167
+      }
+    },
+    "4r": {
+      "summary": {
+        "tags": 11,
+        "rows": 37,
+        "multiple": 11,
+        "versions_differ": 6,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 7,
+        "4": 4
+      },
+      "n0": 224,
+      "single": {
+        "n": 147,
+        "commands": 16,
+        "LexAl": 0.8912
+      }
+    },
+    "4v": {
+      "summary": {
+        "tags": 9,
+        "rows": 36,
+        "multiple": 9,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 9
+      },
+      "n0": 211,
+      "single": {
+        "n": 118,
+        "commands": 14,
+        "LexAl": 0.8814
+      }
+    },
+    "5r": {
+      "summary": {
+        "tags": 5,
+        "rows": 15,
+        "multiple": 5,
+        "versions_differ": 4,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 5
+      },
+      "n0": 166,
+      "single": {
+        "n": 104,
+        "commands": 9,
+        "LexAl": 0.9135
+      }
+    },
+    "5v": {
+      "summary": {
+        "tags": 6,
+        "rows": 24,
+        "multiple": 6,
+        "versions_differ": 5,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 6
+      },
+      "n0": 187,
+      "single": {
+        "n": 117,
+        "commands": 10,
+        "LexAl": 0.9145
+      }
+    },
+    "6r": {
+      "summary": {
+        "tags": 12,
+        "rows": 35,
+        "multiple": 12,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 11,
+        "2": 1
+      },
+      "n0": 252,
+      "single": {
+        "n": 114,
+        "commands": 8,
+        "LexAl": 0.9298
+      }
+    },
+    "6v": {
+      "summary": {
+        "tags": 11,
+        "rows": 43,
+        "multiple": 10,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "5": 3,
+        "4": 6,
+        "3": 1,
+        "1": 1
+      },
+      "n0": 222,
+      "single": {
+        "n": 130,
+        "commands": 13,
+        "LexAl": 0.9
+      }
+    },
+    "7r": {
+      "summary": {
+        "tags": 10,
+        "rows": 27,
+        "multiple": 9,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 8,
+        "2": 1,
+        "1": 1
+      },
+      "n0": 229,
+      "single": {
+        "n": 119,
+        "commands": 12,
+        "LexAl": 0.8992
+      }
+    },
+    "7v": {
+      "summary": {
+        "tags": 8,
+        "rows": 32,
+        "multiple": 8,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 8
+      },
+      "n0": 240,
+      "single": {
+        "n": 165,
+        "commands": 15,
+        "LexAl": 0.9091
+      }
+    },
+    "8r": {
+      "summary": {
+        "tags": 16,
+        "rows": 46,
+        "multiple": 16,
+        "versions_differ": 14,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 14,
+        "2": 2
+      },
+      "n0": 331,
+      "single": {
+        "n": 198,
+        "commands": 19,
+        "LexAl": 0.904
+      }
+    },
+    "8v": {
+      "summary": {
+        "tags": 15,
+        "rows": 60,
+        "multiple": 15,
+        "versions_differ": 14,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 15
+      },
+      "n0": 358,
+      "single": {
+        "n": 168,
+        "commands": 13,
+        "LexAl": 0.9226
+      }
+    },
+    "9r": {
+      "summary": {
+        "tags": 10,
+        "rows": 30,
+        "multiple": 10,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 10
+      },
+      "n0": 275,
+      "single": {
+        "n": 208,
+        "commands": 19,
+        "LexAl": 0.9087
+      }
+    },
+    "9v": {
+      "summary": {
+        "tags": 12,
+        "rows": 45,
+        "multiple": 11,
+        "versions_differ": 6,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 11,
+        "1": 1
+      },
+      "n0": 324,
+      "single": {
+        "n": 217,
+        "commands": 22,
+        "LexAl": 0.8986
+      }
+    },
+    "10r": {
+      "summary": {
+        "tags": 11,
+        "rows": 33,
+        "multiple": 11,
+        "versions_differ": 6,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 11
+      },
+      "n0": 286,
+      "single": {
+        "n": 227,
+        "commands": 25,
+        "LexAl": 0.8899
+      }
+    },
+    "10v": {
+      "summary": {
+        "tags": 7,
+        "rows": 28,
+        "multiple": 7,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 7
+      },
+      "n0": 162,
+      "single": {
+        "n": 146,
+        "commands": 19,
+        "LexAl": 0.8699
+      }
+    },
+    "11r": {
+      "summary": {
+        "tags": 7,
+        "rows": 21,
+        "multiple": 7,
+        "versions_differ": 5,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 7
+      },
+      "n0": 180,
+      "single": {
+        "n": 125,
+        "commands": 14,
+        "LexAl": 0.888
+      }
+    },
+    "11v": {
+      "summary": {
+        "tags": 6,
+        "rows": 24,
+        "multiple": 6,
+        "versions_differ": 5,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 6
+      },
+      "n0": 255,
+      "single": {
+        "n": 130,
+        "commands": 15,
+        "LexAl": 0.8846
+      }
+    },
+    "13r": {
+      "summary": {
+        "tags": 8,
+        "rows": 24,
+        "multiple": 8,
+        "versions_differ": 6,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 8
+      },
+      "n0": 227,
+      "single": {
+        "n": 186,
+        "commands": 19,
+        "LexAl": 0.8978
+      }
+    },
+    "13v": {
+      "summary": {
+        "tags": 6,
+        "rows": 17,
+        "multiple": 6,
+        "versions_differ": 5,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 5,
+        "2": 1
+      },
+      "n0": 172,
+      "single": {
+        "n": 117,
+        "commands": 15,
+        "LexAl": 0.8718
+      }
+    },
+    "14r": {
+      "summary": {
+        "tags": 10,
+        "rows": 30,
+        "multiple": 10,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 10
+      },
+      "n0": 204,
+      "single": {
+        "n": 129,
+        "commands": 13,
+        "LexAl": 0.8992
+      }
+    },
+    "14v": {
+      "summary": {
+        "tags": 8,
+        "rows": 32,
+        "multiple": 8,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 8
+      },
+      "n0": 203,
+      "single": {
+        "n": 142,
+        "commands": 16,
+        "LexAl": 0.8873
+      }
+    },
+    "15r": {
+      "summary": {
+        "tags": 13,
+        "rows": 51,
+        "multiple": 13,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 12,
+        "3": 1
+      },
+      "n0": 318,
+      "single": {
+        "n": 140,
+        "commands": 13,
+        "LexAl": 0.9071
+      }
+    },
+    "15v": {
+      "summary": {
+        "tags": 9,
+        "rows": 36,
+        "multiple": 9,
+        "versions_differ": 4,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 9
+      },
+      "n0": 136,
+      "single": {
+        "n": 114,
+        "commands": 15,
+        "LexAl": 0.8684
+      }
+    },
+    "16r": {
+      "summary": {
+        "tags": 9,
+        "rows": 27,
+        "multiple": 9,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 9
+      },
+      "n0": 231,
+      "single": {
+        "n": 157,
+        "commands": 18,
+        "LexAl": 0.8854
+      }
+    },
+    "16v": {
+      "summary": {
+        "tags": 12,
+        "rows": 36,
+        "multiple": 12,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 12
+      },
+      "n0": 219,
+      "single": {
+        "n": 150,
+        "commands": 15,
+        "LexAl": 0.9
+      }
+    },
+    "17r": {
+      "summary": {
+        "tags": 7,
+        "rows": 28,
+        "multiple": 7,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 7
+      },
+      "n0": 238,
+      "single": {
+        "n": 109,
+        "commands": 10,
+        "LexAl": 0.9083
+      }
+    },
+    "17v": {
+      "summary": {
+        "tags": 21,
+        "rows": 60,
+        "multiple": 20,
+        "versions_differ": 17,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 19,
+        "2": 1,
+        "1": 1
+      },
+      "n0": 506,
+      "single": {
+        "n": 242,
+        "commands": 21,
+        "LexAl": 0.9132
+      }
+    },
+    "18r": {
+      "summary": {
+        "tags": 13,
+        "rows": 39,
+        "multiple": 13,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 13
+      },
+      "n0": 256,
+      "single": {
+        "n": 171,
+        "commands": 18,
+        "LexAl": 0.8947
+      }
+    },
+    "18v": {
+      "summary": {
+        "tags": 6,
+        "rows": 22,
+        "multiple": 6,
+        "versions_differ": 5,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 1,
+        "4": 5
+      },
+      "n0": 143,
+      "single": {
+        "n": 94,
+        "commands": 14,
+        "LexAl": 0.8511
+      }
+    },
+    "19r": {
+      "summary": {
+        "tags": 10,
+        "rows": 30,
+        "multiple": 10,
+        "versions_differ": 5,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 10
+      },
+      "n0": 200,
+      "single": {
+        "n": 153,
+        "commands": 20,
+        "LexAl": 0.8693
+      }
+    },
+    "19v": {
+      "summary": {
+        "tags": 13,
+        "rows": 52,
+        "multiple": 13,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 13
+      },
+      "n0": 312,
+      "single": {
+        "n": 161,
+        "commands": 15,
+        "LexAl": 0.9068
+      }
+    },
+    "20r": {
+      "summary": {
+        "tags": 11,
+        "rows": 31,
+        "multiple": 10,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 10,
+        "1": 1
+      },
+      "n0": 265,
+      "single": {
+        "n": 127,
+        "commands": 8,
+        "LexAl": 0.937
+      }
+    },
+    "20v": {
+      "summary": {
+        "tags": 10,
+        "rows": 40,
+        "multiple": 10,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 10
+      },
+      "n0": 305,
+      "single": {
+        "n": 175,
+        "commands": 18,
+        "LexAl": 0.8971
+      }
+    },
+    "21r": {
+      "summary": {
+        "tags": 11,
+        "rows": 33,
+        "multiple": 11,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 11
+      },
+      "n0": 292,
+      "single": {
+        "n": 172,
+        "commands": 17,
+        "LexAl": 0.9012
+      }
+    },
+    "21v": {
+      "summary": {
+        "tags": 8,
+        "rows": 32,
+        "multiple": 8,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 8
+      },
+      "n0": 211,
+      "single": {
+        "n": 126,
+        "commands": 12,
+        "LexAl": 0.9048
+      }
+    },
+    "22r": {
+      "summary": {
+        "tags": 12,
+        "rows": 36,
+        "multiple": 12,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 12
+      },
+      "n0": 340,
+      "single": {
+        "n": 252,
+        "commands": 24,
+        "LexAl": 0.9048
+      }
+    },
+    "22v": {
+      "summary": {
+        "tags": 14,
+        "rows": 55,
+        "multiple": 14,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 13,
+        "3": 1
+      },
+      "n0": 328,
+      "single": {
+        "n": 184,
+        "commands": 19,
+        "LexAl": 0.8967
+      }
+    },
+    "23r": {
+      "summary": {
+        "tags": 10,
+        "rows": 30,
+        "multiple": 10,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 10
+      },
+      "n0": 348,
+      "single": {
+        "n": 278,
+        "commands": 35,
+        "LexAl": 0.8741
+      }
+    },
+    "23v": {
+      "summary": {
+        "tags": 10,
+        "rows": 40,
+        "multiple": 10,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 10
+      },
+      "n0": 355,
+      "single": {
+        "n": 191,
+        "commands": 21,
+        "LexAl": 0.8901
+      }
+    },
+    "24r": {
+      "summary": {
+        "tags": 9,
+        "rows": 25,
+        "multiple": 8,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 8,
+        "1": 1
+      },
+      "n0": 235,
+      "single": {
+        "n": 129,
+        "commands": 13,
+        "LexAl": 0.8992
+      }
+    },
+    "24v": {
+      "summary": {
+        "tags": 10,
+        "rows": 34,
+        "multiple": 8,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "1": 2,
+        "4": 8
+      },
+      "n0": 245,
+      "single": {
+        "n": 103,
+        "commands": 8,
+        "LexAl": 0.9223
+      }
+    },
+    "25r": {
+      "summary": {
+        "tags": 5,
+        "rows": 15,
+        "multiple": 5,
+        "versions_differ": 2,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 5
+      },
+      "n0": 109,
+      "single": {
+        "n": 86,
+        "commands": 6,
+        "LexAl": 0.9302
+      }
+    },
+    "25v": {
+      "summary": {
+        "tags": 6,
+        "rows": 18,
+        "multiple": 6,
+        "versions_differ": 4,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 6
+      },
+      "n0": 199,
+      "single": {
+        "n": 145,
+        "commands": 18,
+        "LexAl": 0.8759
+      }
+    },
+    "26r": {
+      "summary": {
+        "tags": 10,
+        "rows": 30,
+        "multiple": 10,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 10
+      },
+      "n0": 324,
+      "single": {
+        "n": 242,
+        "commands": 24,
+        "LexAl": 0.9008
+      }
+    },
+    "26v": {
+      "summary": {
+        "tags": 9,
+        "rows": 36,
+        "multiple": 9,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 9
+      },
+      "n0": 392,
+      "single": {
+        "n": 261,
+        "commands": 21,
+        "LexAl": 0.9195
+      }
+    },
+    "27r": {
+      "summary": {
+        "tags": 9,
+        "rows": 35,
+        "multiple": 9,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 8,
+        "3": 1
+      },
+      "n0": 218,
+      "single": {
+        "n": 157,
+        "commands": 15,
+        "LexAl": 0.9045
+      }
+    },
+    "27v": {
+      "summary": {
+        "tags": 3,
+        "rows": 8,
+        "multiple": 2,
+        "versions_differ": 2,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "1": 1,
+        "4": 1,
+        "3": 1
+      },
+      "n0": 81,
+      "single": {
+        "n": 72,
+        "commands": 9,
+        "LexAl": 0.875
+      }
+    },
+    "28r": {
+      "summary": {
+        "tags": 8,
+        "rows": 24,
+        "multiple": 8,
+        "versions_differ": 4,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 8
+      },
+      "n0": 258,
+      "single": {
+        "n": 173,
+        "commands": 17,
+        "LexAl": 0.9017
+      }
+    },
+    "28v": {
+      "summary": {
+        "tags": 9,
+        "rows": 35,
+        "multiple": 9,
+        "versions_differ": 6,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 8,
+        "3": 1
+      },
+      "n0": 262,
+      "single": {
+        "n": 176,
+        "commands": 20,
+        "LexAl": 0.8864
+      }
+    },
+    "29r": {
+      "summary": {
+        "tags": 6,
+        "rows": 24,
+        "multiple": 6,
+        "versions_differ": 5,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 6
+      },
+      "n0": 167,
+      "single": {
+        "n": 123,
+        "commands": 16,
+        "LexAl": 0.8699
+      }
+    },
+    "29v": {
+      "summary": {
+        "tags": 10,
+        "rows": 40,
+        "multiple": 10,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 10
+      },
+      "n0": 248,
+      "single": {
+        "n": 126,
+        "commands": 13,
+        "LexAl": 0.8968
+      }
+    },
+    "30r": {
+      "summary": {
+        "tags": 10,
+        "rows": 30,
+        "multiple": 10,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 10
+      },
+      "n0": 309,
+      "single": {
+        "n": 150,
+        "commands": 12,
+        "LexAl": 0.92
+      }
+    },
+    "30v": {
+      "summary": {
+        "tags": 8,
+        "rows": 24,
+        "multiple": 8,
+        "versions_differ": 5,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 8
+      },
+      "n0": 191,
+      "single": {
+        "n": 124,
+        "commands": 12,
+        "LexAl": 0.9032
+      }
+    },
+    "31r": {
+      "summary": {
+        "tags": 11,
+        "rows": 33,
+        "multiple": 11,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 11
+      },
+      "n0": 399,
+      "single": {
+        "n": 243,
+        "commands": 27,
+        "LexAl": 0.8889
+      }
+    },
+    "31v": {
+      "summary": {
+        "tags": 10,
+        "rows": 29,
+        "multiple": 10,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 9,
+        "2": 1
+      },
+      "n0": 298,
+      "single": {
+        "n": 183,
+        "commands": 14,
+        "LexAl": 0.9235
+      }
+    },
+    "32r": {
+      "summary": {
+        "tags": 14,
+        "rows": 40,
+        "multiple": 14,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 2,
+        "3": 12
+      },
+      "n0": 270,
+      "single": {
+        "n": 176,
+        "commands": 18,
+        "LexAl": 0.8977
+      }
+    },
+    "32v": {
+      "summary": {
+        "tags": 10,
+        "rows": 39,
+        "multiple": 10,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 9,
+        "3": 1
+      },
+      "n0": 272,
+      "single": {
+        "n": 167,
+        "commands": 17,
+        "LexAl": 0.8982
+      }
+    },
+    "33r": {
+      "summary": {
+        "tags": 7,
+        "rows": 21,
+        "multiple": 7,
+        "versions_differ": 6,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 7
+      },
+      "n0": 293,
+      "single": {
+        "n": 233,
+        "commands": 24,
+        "LexAl": 0.897
+      }
+    },
+    "33v": {
+      "summary": {
+        "tags": 10,
+        "rows": 40,
+        "multiple": 10,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 10
+      },
+      "n0": 362,
+      "single": {
+        "n": 235,
+        "commands": 28,
+        "LexAl": 0.8809
+      }
+    },
+    "34r": {
+      "summary": {
+        "tags": 11,
+        "rows": 31,
+        "multiple": 10,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 10,
+        "1": 1
+      },
+      "n0": 335,
+      "single": {
+        "n": 277,
+        "commands": 32,
+        "LexAl": 0.8845
+      }
+    },
+    "34v": {
+      "summary": {
+        "tags": 11,
+        "rows": 41,
+        "multiple": 11,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 8,
+        "3": 3
+      },
+      "n0": 443,
+      "single": {
+        "n": 294,
+        "commands": 31,
+        "LexAl": 0.8946
+      }
+    },
+    "35r": {
+      "summary": {
+        "tags": 15,
+        "rows": 45,
+        "multiple": 15,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 15
+      },
+      "n0": 292,
+      "single": {
+        "n": 228,
+        "commands": 24,
+        "LexAl": 0.8947
+      }
+    },
+    "35v": {
+      "summary": {
+        "tags": 16,
+        "rows": 46,
+        "multiple": 15,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 15,
+        "1": 1
+      },
+      "n0": 288,
+      "single": {
+        "n": 165,
+        "commands": 15,
+        "LexAl": 0.9091
+      }
+    },
+    "36r": {
+      "summary": {
+        "tags": 9,
+        "rows": 27,
+        "multiple": 9,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 9
+      },
+      "n0": 227,
+      "single": {
+        "n": 122,
+        "commands": 11,
+        "LexAl": 0.9098
+      }
+    },
+    "36v": {
+      "summary": {
+        "tags": 9,
+        "rows": 27,
+        "multiple": 9,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 9
+      },
+      "n0": 215,
+      "single": {
+        "n": 125,
+        "commands": 12,
+        "LexAl": 0.904
+      }
+    },
+    "37r": {
+      "summary": {
+        "tags": 10,
+        "rows": 40,
+        "multiple": 10,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 10
+      },
+      "n0": 233,
+      "single": {
+        "n": 201,
+        "commands": 23,
+        "LexAl": 0.8856
+      }
+    },
+    "37v": {
+      "summary": {
+        "tags": 18,
+        "rows": 51,
+        "multiple": 17,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 16,
+        "1": 1,
+        "2": 1
+      },
+      "n0": 298,
+      "single": {
+        "n": 179,
+        "commands": 20,
+        "LexAl": 0.8883
+      }
+    },
+    "38r": {
+      "summary": {
+        "tags": 4,
+        "rows": 12,
+        "multiple": 4,
+        "versions_differ": 2,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 4
+      },
+      "n0": 96,
+      "single": {
+        "n": 69,
+        "commands": 8,
+        "LexAl": 0.8841
+      }
+    },
+    "38v": {
+      "summary": {
+        "tags": 8,
+        "rows": 24,
+        "multiple": 8,
+        "versions_differ": 6,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 8
+      },
+      "n0": 232,
+      "single": {
+        "n": 130,
+        "commands": 16,
+        "LexAl": 0.8769
+      }
+    },
+    "39r": {
+      "summary": {
+        "tags": 16,
+        "rows": 64,
+        "multiple": 16,
+        "versions_differ": 14,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 16
+      },
+      "n0": 611,
+      "single": {
+        "n": 442,
+        "commands": 43,
+        "LexAl": 0.9027
+      }
+    },
+    "39v": {
+      "summary": {
+        "tags": 14,
+        "rows": 56,
+        "multiple": 14,
+        "versions_differ": 13,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 14
+      },
+      "n0": 519,
+      "single": {
+        "n": 334,
+        "commands": 36,
+        "LexAl": 0.8922
+      }
+    },
+    "40r": {
+      "summary": {
+        "tags": 11,
+        "rows": 33,
+        "multiple": 11,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 11
+      },
+      "n0": 318,
+      "single": {
+        "n": 209,
+        "commands": 24,
+        "LexAl": 0.8852
+      }
+    },
+    "40v": {
+      "summary": {
+        "tags": 18,
+        "rows": 54,
+        "multiple": 18,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 18
+      },
+      "n0": 485,
+      "single": {
+        "n": 282,
+        "commands": 33,
+        "LexAl": 0.883
+      }
+    },
+    "41r": {
+      "summary": {
+        "tags": 10,
+        "rows": 36,
+        "multiple": 9,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "1": 1,
+        "4": 8,
+        "3": 1
+      },
+      "n0": 345,
+      "single": {
+        "n": 212,
+        "commands": 23,
+        "LexAl": 0.8915
+      }
+    },
+    "41v": {
+      "summary": {
+        "tags": 7,
+        "rows": 29,
+        "multiple": 7,
+        "versions_differ": 6,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 4,
+        "5": 2,
+        "3": 1
+      },
+      "n0": 330,
+      "single": {
+        "n": 204,
+        "commands": 18,
+        "LexAl": 0.9118
+      }
+    },
+    "42r": {
+      "summary": {
+        "tags": 21,
+        "rows": 73,
+        "multiple": 21,
+        "versions_differ": 18,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 11,
+        "3": 9,
+        "2": 1
+      },
+      "n0": 506,
+      "single": {
+        "n": 250,
+        "commands": 17,
+        "LexAl": 0.932
+      }
+    },
+    "42v": {
+      "summary": {
+        "tags": 13,
+        "rows": 43,
+        "multiple": 13,
+        "versions_differ": 11,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 9,
+        "4": 4
+      },
+      "n0": 340,
+      "single": {
+        "n": 217,
+        "commands": 17,
+        "LexAl": 0.9217
+      }
+    },
+    "43r": {
+      "summary": {
+        "tags": 13,
+        "rows": 58,
+        "multiple": 13,
+        "versions_differ": 12,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 7,
+        "5": 6
+      },
+      "n0": 493,
+      "single": {
+        "n": 279,
+        "commands": 28,
+        "LexAl": 0.8996
+      }
+    },
+    "43v": {
+      "summary": {
+        "tags": 15,
+        "rows": 70,
+        "multiple": 15,
+        "versions_differ": 15,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "5": 10,
+        "4": 5
+      },
+      "n0": 574,
+      "single": {
+        "n": 349,
+        "commands": 29,
+        "LexAl": 0.9169
+      }
+    },
+    "44r": {
+      "summary": {
+        "tags": 7,
+        "rows": 26,
+        "multiple": 7,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 5,
+        "3": 2
+      },
+      "n0": 209,
+      "single": {
+        "n": 123,
+        "commands": 13,
+        "LexAl": 0.8943
+      }
+    },
+    "44v": {
+      "summary": {
+        "tags": 12,
+        "rows": 40,
+        "multiple": 12,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 5,
+        "3": 6,
+        "2": 1
+      },
+      "n0": 294,
+      "single": {
+        "n": 216,
+        "commands": 16,
+        "LexAl": 0.9259
+      }
+    },
+    "45r": {
+      "summary": {
+        "tags": 9,
+        "rows": 31,
+        "multiple": 9,
+        "versions_differ": 6,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 4,
+        "3": 5
+      },
+      "n0": 348,
+      "single": {
+        "n": 168,
+        "commands": 15,
+        "LexAl": 0.9107
+      }
+    },
+    "45v": {
+      "summary": {
+        "tags": 9,
+        "rows": 28,
+        "multiple": 8,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 3,
+        "3": 5,
+        "1": 1
+      },
+      "n0": 281,
+      "single": {
+        "n": 162,
+        "commands": 17,
+        "LexAl": 0.8951
+      }
+    },
+    "46r": {
+      "summary": {
+        "tags": 13,
+        "rows": 49,
+        "multiple": 13,
+        "versions_differ": 13,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 10,
+        "3": 3
+      },
+      "n0": 583,
+      "single": {
+        "n": 440,
+        "commands": 43,
+        "LexAl": 0.9023
+      }
+    },
+    "46v": {
+      "summary": {
+        "tags": 11,
+        "rows": 52,
+        "multiple": 11,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "5": 8,
+        "4": 3
+      },
+      "n0": 333,
+      "single": {
+        "n": 233,
+        "commands": 24,
+        "LexAl": 0.897
+      }
+    },
+    "47r": {
+      "summary": {
+        "tags": 9,
+        "rows": 32,
+        "multiple": 9,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 5,
+        "3": 4
+      },
+      "n0": 237,
+      "single": {
+        "n": 140,
+        "commands": 19,
+        "LexAl": 0.8643
+      }
+    },
+    "47v": {
+      "summary": {
+        "tags": 13,
+        "rows": 38,
+        "multiple": 11,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 8,
+        "1": 2,
+        "4": 3
+      },
+      "n0": 239,
+      "single": {
+        "n": 151,
+        "commands": 13,
+        "LexAl": 0.9139
+      }
+    },
+    "48r": {
+      "summary": {
+        "tags": 8,
+        "rows": 29,
+        "multiple": 8,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 3,
+        "4": 5
+      },
+      "n0": 396,
+      "single": {
+        "n": 222,
+        "commands": 18,
+        "LexAl": 0.9189
+      }
+    },
+    "48v": {
+      "summary": {
+        "tags": 11,
+        "rows": 41,
+        "multiple": 11,
+        "versions_differ": 11,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 6,
+        "3": 4,
+        "5": 1
+      },
+      "n0": 376,
+      "single": {
+        "n": 255,
+        "commands": 21,
+        "LexAl": 0.9176
+      }
+    },
+    "49r": {
+      "summary": {
+        "tags": 13,
+        "rows": 39,
+        "multiple": 12,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 2,
+        "3": 10,
+        "1": 1
+      },
+      "n0": 307,
+      "single": {
+        "n": 181,
+        "commands": 18,
+        "LexAl": 0.9006
+      }
+    },
+    "49v": {
+      "summary": {
+        "tags": 20,
+        "rows": 90,
+        "multiple": 20,
+        "versions_differ": 18,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "5": 11,
+        "4": 8,
+        "3": 1
+      },
+      "n0": 491,
+      "single": {
+        "n": 236,
+        "commands": 24,
+        "LexAl": 0.8983
+      }
+    },
+    "50r": {
+      "summary": {
+        "tags": 10,
+        "rows": 46,
+        "multiple": 10,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 4,
+        "5": 6
+      },
+      "n0": 327,
+      "single": {
+        "n": 181,
+        "commands": 19,
+        "LexAl": 0.895
+      }
+    },
+    "50v": {
+      "summary": {
+        "tags": 10,
+        "rows": 37,
+        "multiple": 10,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 3,
+        "4": 7
+      },
+      "n0": 308,
+      "single": {
+        "n": 290,
+        "commands": 27,
+        "LexAl": 0.9069
+      }
+    },
+    "51r": {
+      "summary": {
+        "tags": 11,
+        "rows": 35,
+        "multiple": 11,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 7,
+        "4": 3,
+        "2": 1
+      },
+      "n0": 265,
+      "single": {
+        "n": 154,
+        "commands": 12,
+        "LexAl": 0.9221
+      }
+    },
+    "51v": {
+      "summary": {
+        "tags": 11,
+        "rows": 38,
+        "multiple": 11,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 6,
+        "4": 5
+      },
+      "n0": 314,
+      "single": {
+        "n": 211,
+        "commands": 21,
+        "LexAl": 0.9005
+      }
+    },
+    "52r": {
+      "summary": {
+        "tags": 7,
+        "rows": 25,
+        "multiple": 6,
+        "versions_differ": 6,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 6,
+        "1": 1
+      },
+      "n0": 224,
+      "single": {
+        "n": 149,
+        "commands": 12,
+        "LexAl": 0.9195
+      }
+    },
+    "52v": {
+      "summary": {
+        "tags": 8,
+        "rows": 25,
+        "multiple": 8,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 7,
+        "4": 1
+      },
+      "n0": 186,
+      "single": {
+        "n": 128,
+        "commands": 16,
+        "LexAl": 0.875
+      }
+    },
+    "53r": {
+      "summary": {
+        "tags": 6,
+        "rows": 15,
+        "multiple": 4,
+        "versions_differ": 3,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "1": 2,
+        "2": 1,
+        "3": 1,
+        "4": 2
+      },
+      "n0": 168,
+      "single": {
+        "n": 96,
+        "commands": 9,
+        "LexAl": 0.9062
+      }
+    },
+    "53v": {
+      "summary": {
+        "tags": 10,
+        "rows": 30,
+        "multiple": 10,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 10
+      },
+      "n0": 288,
+      "single": {
+        "n": 157,
+        "commands": 12,
+        "LexAl": 0.9236
+      }
+    },
+    "54r": {
+      "summary": {
+        "tags": 10,
+        "rows": 25,
+        "multiple": 8,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 7,
+        "1": 2,
+        "2": 1
+      },
+      "n0": 250,
+      "single": {
+        "n": 137,
+        "commands": 13,
+        "LexAl": 0.9051
+      }
+    },
+    "54v": {
+      "summary": {
+        "tags": 13,
+        "rows": 39,
+        "multiple": 13,
+        "versions_differ": 8,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 13
+      },
+      "n0": 326,
+      "single": {
+        "n": 207,
+        "commands": 24,
+        "LexAl": 0.8841
+      }
+    },
+    "55r": {
+      "summary": {
+        "tags": 12,
+        "rows": 36,
+        "multiple": 12,
+        "versions_differ": 11,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 12
+      },
+      "n0": 399,
+      "single": {
+        "n": 291,
+        "commands": 31,
+        "LexAl": 0.8935
+      }
+    },
+    "55v": {
+      "summary": {
+        "tags": 12,
+        "rows": 36,
+        "multiple": 12,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 12
+      },
+      "n0": 396,
+      "single": {
+        "n": 283,
+        "commands": 32,
+        "LexAl": 0.8869
+      }
+    },
+    "56r": {
+      "summary": {
+        "tags": 15,
+        "rows": 59,
+        "multiple": 14,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "1": 1,
+        "4": 12,
+        "5": 2
+      },
+      "n0": 265,
+      "single": {
+        "n": 147,
+        "commands": 17,
+        "LexAl": 0.8844
+      }
+    },
+    "56v": {
+      "summary": {
+        "tags": 14,
+        "rows": 40,
+        "multiple": 13,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 13,
+        "1": 1
+      },
+      "n0": 333,
+      "single": {
+        "n": 202,
+        "commands": 19,
+        "LexAl": 0.9059
+      }
+    },
+    "57r": {
+      "summary": {
+        "tags": 10,
+        "rows": 27,
+        "multiple": 9,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 8,
+        "1": 1,
+        "2": 1
+      },
+      "n0": 339,
+      "single": {
+        "n": 214,
+        "commands": 16,
+        "LexAl": 0.9252
+      }
+    },
+    "57v": {
+      "summary": {
+        "tags": 3,
+        "rows": 9,
+        "multiple": 3,
+        "versions_differ": 3,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 3
+      },
+      "n0": 206,
+      "single": {
+        "n": 123,
+        "commands": 12,
+        "LexAl": 0.9024
+      }
+    },
+    "58r": {
+      "summary": {
+        "tags": 35,
+        "rows": 69,
+        "multiple": 34,
+        "versions_differ": 23,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 34,
+        "1": 1
+      },
+      "n0": 687,
+      "single": {
+        "n": 481,
+        "commands": 48,
+        "LexAl": 0.9002
+      }
+    },
+    "58v": {
+      "summary": {
+        "tags": 35,
+        "rows": 69,
+        "multiple": 33,
+        "versions_differ": 29,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 32,
+        "1": 2,
+        "3": 1
+      },
+      "n0": 945,
+      "single": {
+        "n": 685,
+        "commands": 76,
+        "LexAl": 0.8891
+      }
+    },
+    "65v": {
+      "summary": {
+        "tags": 5,
+        "rows": 14,
+        "multiple": 5,
+        "versions_differ": 4,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 2,
+        "4": 1,
+        "3": 2
+      },
+      "n0": 157,
+      "single": {
+        "n": 127,
+        "commands": 13,
+        "LexAl": 0.8976
+      }
+    },
+    "66r": {
+      "summary": {
+        "tags": 30,
+        "rows": 89,
+        "multiple": 29,
+        "versions_differ": 28,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 2,
+        "3": 26,
+        "2": 1,
+        "1": 1
+      },
+      "n0": 1030,
+      "single": {
+        "n": 609,
+        "commands": 56,
+        "LexAl": 0.908
+      }
+    },
+    "66v": {
+      "summary": {
+        "tags": 7,
+        "rows": 14,
+        "multiple": 7,
+        "versions_differ": 6,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 7
+      },
+      "n0": 192,
+      "single": {
+        "n": 162,
+        "commands": 14,
+        "LexAl": 0.9136
+      }
+    },
+    "67r": {
+      "summary": {
+        "tags": 39,
+        "rows": 112,
+        "multiple": 34,
+        "versions_differ": 23,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 6,
+        "2": 7,
+        "3": 18,
+        "1": 5,
+        "5": 3
+      },
+      "n0": 673,
+      "single": {
+        "n": 402,
+        "commands": 44,
+        "LexAl": 0.8905
+      }
+    },
+    "67v": {
+      "summary": {
+        "tags": 14,
+        "rows": 38,
+        "multiple": 13,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 3,
+        "2": 5,
+        "3": 5,
+        "1": 1
+      },
+      "n0": 251,
+      "single": {
+        "n": 132,
+        "commands": 14,
+        "LexAl": 0.8939
+      }
+    },
+    "68r": {
+      "summary": {
+        "tags": 25,
+        "rows": 71,
+        "multiple": 21,
+        "versions_differ": 14,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 6,
+        "3": 13,
+        "1": 4,
+        "2": 2
+      },
+      "n0": 416,
+      "single": {
+        "n": 302,
+        "commands": 25,
+        "LexAl": 0.9172
+      }
+    },
+    "68v": {
+      "summary": {
+        "tags": 18,
+        "rows": 56,
+        "multiple": 15,
+        "versions_differ": 14,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 6,
+        "3": 8,
+        "1": 3,
+        "5": 1
+      },
+      "n0": 673,
+      "single": {
+        "n": 513,
+        "commands": 35,
+        "LexAl": 0.9318
+      }
+    },
+    "69r": {
+      "summary": {
+        "tags": 18,
+        "rows": 52,
+        "multiple": 18,
+        "versions_differ": 14,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 16,
+        "2": 2
+      },
+      "n0": 307,
+      "single": {
+        "n": 184,
+        "commands": 22,
+        "LexAl": 0.8804
+      }
+    },
+    "69v": {
+      "summary": {
+        "tags": 5,
+        "rows": 15,
+        "multiple": 5,
+        "versions_differ": 5,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 5
+      },
+      "n0": 167,
+      "single": {
+        "n": 159,
+        "commands": 13,
+        "LexAl": 0.9182
+      }
+    },
+    "70r": {
+      "summary": {
+        "tags": 18,
+        "rows": 58,
+        "multiple": 17,
+        "versions_differ": 17,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 9,
+        "2": 1,
+        "1": 1,
+        "4": 7
+      },
+      "n0": 532,
+      "single": {
+        "n": 353,
+        "commands": 32,
+        "LexAl": 0.9093
+      }
+    },
+    "70v": {
+      "summary": {
+        "tags": 18,
+        "rows": 62,
+        "multiple": 15,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 4,
+        "1": 3,
+        "4": 3,
+        "6": 4,
+        "2": 3,
+        "5": 1
+      },
+      "n0": 450,
+      "single": {
+        "n": 323,
+        "commands": 29,
+        "LexAl": 0.9102
+      }
+    },
+    "71r": {
+      "summary": {
+        "tags": 2,
+        "rows": 4,
+        "multiple": 2,
+        "versions_differ": 2,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 2
+      },
+      "n0": 156,
+      "single": {
+        "n": 152,
+        "commands": 9,
+        "LexAl": 0.9408
+      }
+    },
+    "71v": {
+      "summary": {
+        "tags": 10,
+        "rows": 29,
+        "multiple": 9,
+        "versions_differ": 5,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 4,
+        "4": 5,
+        "1": 1
+      },
+      "n0": 206,
+      "single": {
+        "n": 144,
+        "commands": 12,
+        "LexAl": 0.9167
+      }
+    },
+    "72r": {
+      "summary": {
+        "tags": 31,
+        "rows": 73,
+        "multiple": 29,
+        "versions_differ": 23,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 16,
+        "3": 13,
+        "1": 2
+      },
+      "n0": 580,
+      "single": {
+        "n": 392,
+        "commands": 35,
+        "LexAl": 0.9107
+      }
+    },
+    "72v": {
+      "summary": {
+        "tags": 20,
+        "rows": 44,
+        "multiple": 18,
+        "versions_differ": 14,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 12,
+        "3": 6,
+        "1": 2
+      },
+      "n0": 466,
+      "single": {
+        "n": 349,
+        "commands": 24,
+        "LexAl": 0.9312
+      }
+    },
+    "73r": {
+      "summary": {
+        "tags": 7,
+        "rows": 13,
+        "multiple": 5,
+        "versions_differ": 4,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 4,
+        "1": 2,
+        "3": 1
+      },
+      "n0": 215,
+      "single": {
+        "n": 131,
+        "commands": 11,
+        "LexAl": 0.916
+      }
+    },
+    "73v": {
+      "summary": {
+        "tags": 6,
+        "rows": 12,
+        "multiple": 5,
+        "versions_differ": 2,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 4,
+        "3": 1,
+        "1": 1
+      },
+      "n0": 184,
+      "single": {
+        "n": 153,
+        "commands": 14,
+        "LexAl": 0.9085
+      }
+    },
+    "75r": {
+      "summary": {
+        "tags": 46,
+        "rows": 163,
+        "multiple": 40,
+        "versions_differ": 39,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 37,
+        "3": 3,
+        "1": 6
+      },
+      "n0": 1220,
+      "single": {
+        "n": 778,
+        "commands": 89,
+        "LexAl": 0.8856
+      }
+    },
+    "75v": {
+      "summary": {
+        "tags": 33,
+        "rows": 162,
+        "multiple": 33,
+        "versions_differ": 31,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "5": 31,
+        "4": 1,
+        "3": 1
+      },
+      "n0": 988,
+      "single": {
+        "n": 671,
+        "commands": 69,
+        "LexAl": 0.8972
+      }
+    },
+    "76r": {
+      "summary": {
+        "tags": 46,
+        "rows": 183,
+        "multiple": 46,
+        "versions_differ": 46,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 1,
+        "4": 45
+      },
+      "n0": 1631,
+      "single": {
+        "n": 1022,
+        "commands": 104,
+        "LexAl": 0.8982
+      }
+    },
+    "76v": {
+      "summary": {
+        "tags": 40,
+        "rows": 160,
+        "multiple": 40,
+        "versions_differ": 31,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 40
+      },
+      "n0": 1139,
+      "single": {
+        "n": 796,
+        "commands": 65,
+        "LexAl": 0.9183
+      }
+    },
+    "77r": {
+      "summary": {
+        "tags": 39,
+        "rows": 155,
+        "multiple": 39,
+        "versions_differ": 26,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 38,
+        "3": 1
+      },
+      "n0": 798,
+      "single": {
+        "n": 578,
+        "commands": 67,
+        "LexAl": 0.8841
+      }
+    },
+    "77v": {
+      "summary": {
+        "tags": 39,
+        "rows": 155,
+        "multiple": 39,
+        "versions_differ": 31,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 38,
+        "3": 1
+      },
+      "n0": 828,
+      "single": {
+        "n": 573,
+        "commands": 67,
+        "LexAl": 0.8831
+      }
+    },
+    "78r": {
+      "summary": {
+        "tags": 37,
+        "rows": 143,
+        "multiple": 36,
+        "versions_differ": 29,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 34,
+        "1": 1,
+        "3": 2
+      },
+      "n0": 894,
+      "single": {
+        "n": 590,
+        "commands": 68,
+        "LexAl": 0.8847
+      }
+    },
+    "78v": {
+      "summary": {
+        "tags": 31,
+        "rows": 121,
+        "multiple": 30,
+        "versions_differ": 28,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 30,
+        "1": 1
+      },
+      "n0": 1075,
+      "single": {
+        "n": 642,
+        "commands": 62,
+        "LexAl": 0.9034
+      }
+    },
+    "79r": {
+      "summary": {
+        "tags": 39,
+        "rows": 145,
+        "multiple": 37,
+        "versions_differ": 35,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 33,
+        "3": 3,
+        "1": 2,
+        "2": 1
+      },
+      "n0": 1106,
+      "single": {
+        "n": 717,
+        "commands": 67,
+        "LexAl": 0.9066
+      }
+    },
+    "79v": {
+      "summary": {
+        "tags": 40,
+        "rows": 145,
+        "multiple": 35,
+        "versions_differ": 34,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 35,
+        "1": 5
+      },
+      "n0": 1205,
+      "single": {
+        "n": 767,
+        "commands": 81,
+        "LexAl": 0.8944
+      }
+    },
+    "80r": {
+      "summary": {
+        "tags": 46,
+        "rows": 163,
+        "multiple": 41,
+        "versions_differ": 39,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 2,
+        "3": 2,
+        "1": 5,
+        "4": 37
+      },
+      "n0": 910,
+      "single": {
+        "n": 618,
+        "commands": 67,
+        "LexAl": 0.8916
+      }
+    },
+    "80v": {
+      "summary": {
+        "tags": 41,
+        "rows": 152,
+        "multiple": 37,
+        "versions_differ": 35,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 37,
+        "1": 4
+      },
+      "n0": 1010,
+      "single": {
+        "n": 693,
+        "commands": 74,
+        "LexAl": 0.8932
+      }
+    },
+    "81r": {
+      "summary": {
+        "tags": 30,
+        "rows": 113,
+        "multiple": 28,
+        "versions_differ": 23,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 27,
+        "1": 2,
+        "3": 1
+      },
+      "n0": 724,
+      "single": {
+        "n": 503,
+        "commands": 52,
+        "LexAl": 0.8966
+      }
+    },
+    "81v": {
+      "summary": {
+        "tags": 24,
+        "rows": 96,
+        "multiple": 24,
+        "versions_differ": 23,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 24
+      },
+      "n0": 844,
+      "single": {
+        "n": 571,
+        "commands": 54,
+        "LexAl": 0.9054
+      }
+    },
+    "82r": {
+      "summary": {
+        "tags": 34,
+        "rows": 129,
+        "multiple": 33,
+        "versions_differ": 28,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 31,
+        "1": 1,
+        "2": 2
+      },
+      "n0": 864,
+      "single": {
+        "n": 629,
+        "commands": 72,
+        "LexAl": 0.8855
+      }
+    },
+    "82v": {
+      "summary": {
+        "tags": 35,
+        "rows": 132,
+        "multiple": 33,
+        "versions_differ": 31,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 2,
+        "4": 31,
+        "1": 2
+      },
+      "n0": 1011,
+      "single": {
+        "n": 722,
+        "commands": 79,
+        "LexAl": 0.8906
+      }
+    },
+    "83r": {
+      "summary": {
+        "tags": 48,
+        "rows": 183,
+        "multiple": 46,
+        "versions_differ": 42,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 43,
+        "3": 3,
+        "1": 2
+      },
+      "n0": 1084,
+      "single": {
+        "n": 798,
+        "commands": 75,
+        "LexAl": 0.906
+      }
+    },
+    "83v": {
+      "summary": {
+        "tags": 31,
+        "rows": 113,
+        "multiple": 29,
+        "versions_differ": 25,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 24,
+        "3": 5,
+        "1": 2
+      },
+      "n0": 818,
+      "single": {
+        "n": 600,
+        "commands": 61,
+        "LexAl": 0.8983
+      }
+    },
+    "84r": {
+      "summary": {
+        "tags": 34,
+        "rows": 132,
+        "multiple": 33,
+        "versions_differ": 31,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 1,
+        "4": 32,
+        "1": 1
+      },
+      "n0": 926,
+      "single": {
+        "n": 618,
+        "commands": 67,
+        "LexAl": 0.8916
+      }
+    },
+    "84v": {
+      "summary": {
+        "tags": 41,
+        "rows": 156,
+        "multiple": 40,
+        "versions_differ": 32,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "1": 1,
+        "4": 36,
+        "2": 1,
+        "3": 3
+      },
+      "n0": 1008,
+      "single": {
+        "n": 679,
+        "commands": 74,
+        "LexAl": 0.891
+      }
+    },
+    "85r": {
+      "summary": {
+        "tags": 78,
+        "rows": 136,
+        "multiple": 58,
+        "versions_differ": 42,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 58,
+        "1": 20
+      },
+      "n0": 1103,
+      "single": {
+        "n": 937,
+        "commands": 76,
+        "LexAl": 0.9189
+      }
+    },
+    "86v": {
+      "summary": {
+        "tags": 121,
+        "rows": 277,
+        "multiple": 121,
+        "versions_differ": 99,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 99,
+        "3": 9,
+        "4": 13
+      },
+      "n0": 2226,
+      "single": {
+        "n": 1626,
+        "commands": 140,
+        "LexAl": 0.9139
+      }
+    },
+    "87r": {
+      "summary": {
+        "tags": 10,
+        "rows": 19,
+        "multiple": 9,
+        "versions_differ": 5,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 9,
+        "1": 1
+      },
+      "n0": 124,
+      "single": {
+        "n": 49,
+        "commands": 3,
+        "LexAl": 0.9388
+      }
+    },
+    "87v": {
+      "summary": {
+        "tags": 8,
+        "rows": 18,
+        "multiple": 5,
+        "versions_differ": 3,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 5,
+        "1": 3
+      },
+      "n0": 196,
+      "single": {
+        "n": 115,
+        "commands": 8,
+        "LexAl": 0.9304
+      }
+    },
+    "88r": {
+      "summary": {
+        "tags": 11,
+        "rows": 30,
+        "multiple": 10,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 9,
+        "1": 1,
+        "2": 1
+      },
+      "n0": 388,
+      "single": {
+        "n": 232,
+        "commands": 24,
+        "LexAl": 0.8966
+      }
+    },
+    "88v": {
+      "summary": {
+        "tags": 16,
+        "rows": 44,
+        "multiple": 13,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 11,
+        "4": 2,
+        "1": 3
+      },
+      "n0": 436,
+      "single": {
+        "n": 265,
+        "commands": 27,
+        "LexAl": 0.8981
+      }
+    },
+    "89r": {
+      "summary": {
+        "tags": 33,
+        "rows": 120,
+        "multiple": 29,
+        "versions_differ": 26,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 26,
+        "3": 2,
+        "1": 4,
+        "6": 1
+      },
+      "n0": 1168,
+      "single": {
+        "n": 660,
+        "commands": 65,
+        "LexAl": 0.9015
+      }
+    },
+    "89v": {
+      "summary": {
+        "tags": 32,
+        "rows": 100,
+        "multiple": 29,
+        "versions_differ": 27,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 12,
+        "1": 3,
+        "2": 2,
+        "3": 15
+      },
+      "n0": 988,
+      "single": {
+        "n": 588,
+        "commands": 53,
+        "LexAl": 0.9099
+      }
+    },
+    "90r": {
+      "summary": {
+        "tags": 10,
+        "rows": 27,
+        "multiple": 9,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "1": 1,
+        "2": 1,
+        "3": 8
+      },
+      "n0": 346,
+      "single": {
+        "n": 205,
+        "commands": 23,
+        "LexAl": 0.8878
+      }
+    },
+    "90v": {
+      "summary": {
+        "tags": 12,
+        "rows": 31,
+        "multiple": 10,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 9,
+        "2": 1,
+        "1": 2
+      },
+      "n0": 368,
+      "single": {
+        "n": 228,
+        "commands": 19,
+        "LexAl": 0.9167
+      }
+    },
+    "93r": {
+      "summary": {
+        "tags": 19,
+        "rows": 77,
+        "multiple": 16,
+        "versions_differ": 14,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "1": 3,
+        "5": 12,
+        "2": 1,
+        "4": 3
+      },
+      "n0": 339,
+      "single": {
+        "n": 202,
+        "commands": 23,
+        "LexAl": 0.8861
+      }
+    },
+    "93v": {
+      "summary": {
+        "tags": 9,
+        "rows": 17,
+        "multiple": 8,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 8,
+        "1": 1
+      },
+      "n0": 204,
+      "single": {
+        "n": 143,
+        "commands": 10,
+        "LexAl": 0.9301
+      }
+    },
+    "94r": {
+      "summary": {
+        "tags": 8,
+        "rows": 16,
+        "multiple": 8,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 8
+      },
+      "n0": 331,
+      "single": {
+        "n": 231,
+        "commands": 29,
+        "LexAl": 0.8745
+      }
+    },
+    "94v": {
+      "summary": {
+        "tags": 10,
+        "rows": 19,
+        "multiple": 9,
+        "versions_differ": 7,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 9,
+        "1": 1
+      },
+      "n0": 360,
+      "single": {
+        "n": 290,
+        "commands": 30,
+        "LexAl": 0.8966
+      }
+    },
+    "95r": {
+      "summary": {
+        "tags": 20,
+        "rows": 49,
+        "multiple": 20,
+        "versions_differ": 16,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 11,
+        "3": 9
+      },
+      "n0": 514,
+      "single": {
+        "n": 390,
+        "commands": 39,
+        "LexAl": 0.9
+      }
+    },
+    "95v": {
+      "summary": {
+        "tags": 20,
+        "rows": 46,
+        "multiple": 20,
+        "versions_differ": 17,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 6,
+        "2": 14
+      },
+      "n0": 476,
+      "single": {
+        "n": 464,
+        "commands": 45,
+        "LexAl": 0.903
+      }
+    },
+    "96r": {
+      "summary": {
+        "tags": 7,
+        "rows": 20,
+        "multiple": 7,
+        "versions_differ": 4,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 1,
+        "3": 6
+      },
+      "n0": 208,
+      "single": {
+        "n": 140,
+        "commands": 16,
+        "LexAl": 0.8857
+      }
+    },
+    "96v": {
+      "summary": {
+        "tags": 6,
+        "rows": 10,
+        "multiple": 4,
+        "versions_differ": 4,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "1": 2,
+        "2": 4
+      },
+      "n0": 114,
+      "single": {
+        "n": 87,
+        "commands": 8,
+        "LexAl": 0.908
+      }
+    },
+    "99r": {
+      "summary": {
+        "tags": 19,
+        "rows": 42,
+        "multiple": 17,
+        "versions_differ": 11,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 11,
+        "3": 6,
+        "1": 2
+      },
+      "n0": 494,
+      "single": {
+        "n": 372,
+        "commands": 35,
+        "LexAl": 0.9059
+      }
+    },
+    "99v": {
+      "summary": {
+        "tags": 16,
+        "rows": 36,
+        "multiple": 14,
+        "versions_differ": 13,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "1": 2,
+        "2": 8,
+        "3": 6
+      },
+      "n0": 482,
+      "single": {
+        "n": 356,
+        "commands": 34,
+        "LexAl": 0.9045
+      }
+    },
+    "100r": {
+      "summary": {
+        "tags": 10,
+        "rows": 36,
+        "multiple": 10,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "5": 2,
+        "4": 2,
+        "3": 6
+      },
+      "n0": 329,
+      "single": {
+        "n": 235,
+        "commands": 21,
+        "LexAl": 0.9106
+      }
+    },
+    "100v": {
+      "summary": {
+        "tags": 9,
+        "rows": 19,
+        "multiple": 8,
+        "versions_differ": 4,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 2,
+        "2": 6,
+        "1": 1
+      },
+      "n0": 199,
+      "single": {
+        "n": 182,
+        "commands": 19,
+        "LexAl": 0.8956
+      }
+    },
+    "101r": {
+      "summary": {
+        "tags": 9,
+        "rows": 21,
+        "multiple": 9,
+        "versions_differ": 9,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 6,
+        "3": 3
+      },
+      "n0": 410,
+      "single": {
+        "n": 340,
+        "commands": 33,
+        "LexAl": 0.9029
+      }
+    },
+    "101v": {
+      "summary": {
+        "tags": 10,
+        "rows": 30,
+        "multiple": 10,
+        "versions_differ": 10,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 10
+      },
+      "n0": 688,
+      "single": {
+        "n": 405,
+        "commands": 37,
+        "LexAl": 0.9086
+      }
+    },
+    "102r": {
+      "summary": {
+        "tags": 21,
+        "rows": 58,
+        "multiple": 19,
+        "versions_differ": 15,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 18,
+        "1": 2,
+        "2": 1
+      },
+      "n0": 472,
+      "single": {
+        "n": 326,
+        "commands": 30,
+        "LexAl": 0.908
+      }
+    },
+    "102v": {
+      "summary": {
+        "tags": 29,
+        "rows": 70,
+        "multiple": 22,
+        "versions_differ": 17,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 3,
+        "1": 7,
+        "3": 19
+      },
+      "n0": 511,
+      "single": {
+        "n": 326,
+        "commands": 35,
+        "LexAl": 0.8926
+      }
+    },
+    "103r": {
+      "summary": {
+        "tags": 51,
+        "rows": 110,
+        "multiple": 48,
+        "versions_differ": 38,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 6,
+        "5": 1,
+        "4": 1,
+        "2": 40,
+        "1": 3
+      },
+      "n0": 1230,
+      "single": {
+        "n": 879,
+        "commands": 83,
+        "LexAl": 0.9056
+      }
+    },
+    "103v": {
+      "summary": {
+        "tags": 45,
+        "rows": 92,
+        "multiple": 38,
+        "versions_differ": 33,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 9,
+        "2": 29,
+        "1": 7
+      },
+      "n0": 969,
+      "single": {
+        "n": 708,
+        "commands": 63,
+        "LexAl": 0.911
+      }
+    },
+    "104r": {
+      "summary": {
+        "tags": 41,
+        "rows": 89,
+        "multiple": 41,
+        "versions_differ": 33,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 34,
+        "3": 7
+      },
+      "n0": 1066,
+      "single": {
+        "n": 759,
+        "commands": 69,
+        "LexAl": 0.9091
+      }
+    },
+    "104v": {
+      "summary": {
+        "tags": 43,
+        "rows": 85,
+        "multiple": 42,
+        "versions_differ": 33,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 42,
+        "1": 1
+      },
+      "n0": 1079,
+      "single": {
+        "n": 784,
+        "commands": 74,
+        "LexAl": 0.9056
+      }
+    },
+    "105r": {
+      "summary": {
+        "tags": 33,
+        "rows": 66,
+        "multiple": 31,
+        "versions_differ": 24,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 2,
+        "2": 29,
+        "1": 2
+      },
+      "n0": 819,
+      "single": {
+        "n": 516,
+        "commands": 45,
+        "LexAl": 0.9128
+      }
+    },
+    "105v": {
+      "summary": {
+        "tags": 38,
+        "rows": 113,
+        "multiple": 38,
+        "versions_differ": 33,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 37,
+        "2": 1
+      },
+      "n0": 767,
+      "single": {
+        "n": 461,
+        "commands": 38,
+        "LexAl": 0.9176
+      }
+    },
+    "106r": {
+      "summary": {
+        "tags": 46,
+        "rows": 135,
+        "multiple": 44,
+        "versions_differ": 36,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 41,
+        "2": 1,
+        "4": 2,
+        "1": 2
+      },
+      "n0": 1155,
+      "single": {
+        "n": 770,
+        "commands": 73,
+        "LexAl": 0.9052
+      }
+    },
+    "106v": {
+      "summary": {
+        "tags": 47,
+        "rows": 193,
+        "multiple": 47,
+        "versions_differ": 45,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 40,
+        "5": 6,
+        "3": 1
+      },
+      "n0": 1091,
+      "single": {
+        "n": 800,
+        "commands": 72,
+        "LexAl": 0.91
+      }
+    },
+    "107r": {
+      "summary": {
+        "tags": 50,
+        "rows": 149,
+        "multiple": 49,
+        "versions_differ": 45,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 46,
+        "4": 2,
+        "1": 1,
+        "2": 1
+      },
+      "n0": 1150,
+      "single": {
+        "n": 795,
+        "commands": 72,
+        "LexAl": 0.9094
+      }
+    },
+    "107v": {
+      "summary": {
+        "tags": 47,
+        "rows": 139,
+        "multiple": 46,
+        "versions_differ": 41,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 46,
+        "1": 1
+      },
+      "n0": 1173,
+      "single": {
+        "n": 834,
+        "commands": 86,
+        "LexAl": 0.8969
+      }
+    },
+    "108r": {
+      "summary": {
+        "tags": 48,
+        "rows": 142,
+        "multiple": 47,
+        "versions_differ": 42,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 47,
+        "1": 1
+      },
+      "n0": 1341,
+      "single": {
+        "n": 873,
+        "commands": 79,
+        "LexAl": 0.9095
+      }
+    },
+    "108v": {
+      "summary": {
+        "tags": 51,
+        "rows": 149,
+        "multiple": 49,
+        "versions_differ": 42,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 47,
+        "2": 1,
+        "1": 2,
+        "4": 1
+      },
+      "n0": 1338,
+      "single": {
+        "n": 1026,
+        "commands": 102,
+        "LexAl": 0.9006
+      }
+    },
+    "111r": {
+      "summary": {
+        "tags": 54,
+        "rows": 157,
+        "multiple": 52,
+        "versions_differ": 47,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 51,
+        "2": 1,
+        "1": 2
+      },
+      "n0": 1387,
+      "single": {
+        "n": 983,
+        "commands": 88,
+        "LexAl": 0.9105
+      }
+    },
+    "111v": {
+      "summary": {
+        "tags": 51,
+        "rows": 176,
+        "multiple": 42,
+        "versions_differ": 42,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 41,
+        "1": 9,
+        "3": 1
+      },
+      "n0": 1247,
+      "single": {
+        "n": 951,
+        "commands": 97,
+        "LexAl": 0.898
+      }
+    },
+    "112r": {
+      "summary": {
+        "tags": 44,
+        "rows": 156,
+        "multiple": 41,
+        "versions_differ": 39,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 9,
+        "4": 31,
+        "1": 3,
+        "2": 1
+      },
+      "n0": 1314,
+      "single": {
+        "n": 727,
+        "commands": 68,
+        "LexAl": 0.9065
+      }
+    },
+    "112v": {
+      "summary": {
+        "tags": 46,
+        "rows": 176,
+        "multiple": 44,
+        "versions_differ": 43,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 36,
+        "3": 5,
+        "1": 2,
+        "5": 3
+      },
+      "n0": 1128,
+      "single": {
+        "n": 681,
+        "commands": 70,
+        "LexAl": 0.8972
+      }
+    },
+    "113r": {
+      "summary": {
+        "tags": 50,
+        "rows": 173,
+        "multiple": 48,
+        "versions_differ": 44,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "4": 30,
+        "3": 15,
+        "1": 2,
+        "2": 3
+      },
+      "n0": 1096,
+      "single": {
+        "n": 820,
+        "commands": 78,
+        "LexAl": 0.9049
+      }
+    },
+    "113v": {
+      "summary": {
+        "tags": 47,
+        "rows": 138,
+        "multiple": 47,
+        "versions_differ": 45,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 44,
+        "2": 3
+      },
+      "n0": 889,
+      "single": {
+        "n": 723,
+        "commands": 71,
+        "LexAl": 0.9018
+      }
+    },
+    "114r": {
+      "summary": {
+        "tags": 42,
+        "rows": 124,
+        "multiple": 42,
+        "versions_differ": 40,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "3": 40,
+        "2": 2
+      },
+      "n0": 1034,
+      "single": {
+        "n": 654,
+        "commands": 54,
+        "LexAl": 0.9174
+      }
+    },
+    "114v": {
+      "summary": {
+        "tags": 41,
+        "rows": 85,
+        "multiple": 40,
+        "versions_differ": 31,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 36,
+        "1": 1,
+        "3": 4
+      },
+      "n0": 714,
+      "single": {
+        "n": 557,
+        "commands": 42,
+        "LexAl": 0.9246
+      }
+    },
+    "115r": {
+      "summary": {
+        "tags": 42,
+        "rows": 84,
+        "multiple": 41,
+        "versions_differ": 35,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 40,
+        "3": 1,
+        "1": 1
+      },
+      "n0": 1005,
+      "single": {
+        "n": 792,
+        "commands": 74,
+        "LexAl": 0.9066
+      }
+    },
+    "115v": {
+      "summary": {
+        "tags": 42,
+        "rows": 78,
+        "multiple": 36,
+        "versions_differ": 24,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 36,
+        "1": 6
+      },
+      "n0": 845,
+      "single": {
+        "n": 582,
+        "commands": 52,
+        "LexAl": 0.9107
+      }
+    },
+    "116r": {
+      "summary": {
+        "tags": 49,
+        "rows": 92,
+        "multiple": 41,
+        "versions_differ": 40,
+        "pages_with_alternates": 1,
+        "changed_pages": 1
+      },
+      "multiplicity": {
+        "2": 39,
+        "1": 8,
+        "3": 2
+      },
+      "n0": 1159,
+      "single": {
+        "n": 848,
+        "commands": 78,
+        "LexAl": 0.908
+      }
+    }
+  }
+}

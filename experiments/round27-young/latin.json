@@ -1,0 +1,1320 @@
+{
+  "HildegardI": {
+    "groups": 229,
+    "train_groups": 171,
+    "first_test": "I.172.1:1",
+    "segments": 1342,
+    "tokens": 26111,
+    "calibration": {
+      "1": {
+        "windows": 6134,
+        "hits": 5372,
+        "types": 1661,
+        "matched_types": 1057,
+        "reverse_ref": 5372
+      },
+      "2": {
+        "windows": 5853,
+        "hits": 2677,
+        "types": 4374,
+        "matched_types": 1350,
+        "reverse_ref": 676
+      },
+      "3": {
+        "windows": 5579,
+        "hits": 994,
+        "types": 5208,
+        "matched_types": 720,
+        "reverse_ref": 28
+      },
+      "5": {
+        "windows": 5045,
+        "hits": 181,
+        "types": 5007,
+        "matched_types": 170,
+        "reverse_ref": 0
+      }
+    },
+    "stats": {
+      "1": {
+        "given": {
+          "windows": 89930,
+          "hits": 65256,
+          "types": 20,
+          "matched_types": 12,
+          "reverse_ref": 65256,
+          "unattested": [
+            "clauis",
+            "coquere",
+            "humus",
+            "lux",
+            "pax",
+            "physis",
+            "radialis",
+            "uitalis"
+          ]
+        },
+        "reverse": {
+          "windows": 90824,
+          "hits": 66118,
+          "types": 20,
+          "matched_types": 12,
+          "reverse_ref": 66118,
+          "unattested": [
+            "clauis",
+            "coquere",
+            "humus",
+            "lux",
+            "pax",
+            "physis",
+            "radialis",
+            "uitalis"
+          ]
+        },
+        "shift": {
+          "windows": 299132,
+          "hits": 212544,
+          "types": 18,
+          "matched_types": 11,
+          "reverse_ref": 212544,
+          "unattested": [
+            "clauis",
+            "coquere",
+            "humus",
+            "lux",
+            "pax",
+            "radialis",
+            "uitalis"
+          ]
+        },
+        "single": {
+          "windows": 59830,
+          "hits": 42977,
+          "types": 20,
+          "matched_types": 12,
+          "reverse_ref": 42977,
+          "unattested": [
+            "clauis",
+            "coquere",
+            "humus",
+            "lux",
+            "pax",
+            "physis",
+            "radialis",
+            "uitalis"
+          ]
+        }
+      },
+      "2": {
+        "given": {
+          "windows": 81091,
+          "hits": 7043,
+          "types": 351,
+          "matched_types": 18,
+          "reverse_ref": 5788
+        },
+        "reverse": {
+          "windows": 81997,
+          "hits": 7159,
+          "types": 346,
+          "matched_types": 17,
+          "reverse_ref": 5940
+        },
+        "shift": {
+          "windows": 298917,
+          "hits": 14017,
+          "types": 248,
+          "matched_types": 14,
+          "reverse_ref": 49902
+        },
+        "single": {
+          "windows": 53369,
+          "hits": 4782,
+          "types": 337,
+          "matched_types": 17,
+          "reverse_ref": 3923
+        }
+      },
+      "3": {
+        "given": {
+          "windows": 72329,
+          "hits": 65,
+          "types": 3386,
+          "matched_types": 3,
+          "reverse_ref": 132
+        },
+        "reverse": {
+          "windows": 73247,
+          "hits": 71,
+          "types": 3355,
+          "matched_types": 4,
+          "reverse_ref": 144
+        },
+        "shift": {
+          "windows": 298702,
+          "hits": 4,
+          "types": 1519,
+          "matched_types": 2,
+          "reverse_ref": 4
+        },
+        "single": {
+          "windows": 46962,
+          "hits": 46,
+          "types": 3089,
+          "matched_types": 3,
+          "reverse_ref": 102
+        }
+      },
+      "5": {
+        "given": {
+          "windows": 56343,
+          "hits": 0,
+          "types": 26902,
+          "matched_types": 0,
+          "reverse_ref": 0
+        },
+        "reverse": {
+          "windows": 57289,
+          "hits": 0,
+          "types": 27538,
+          "matched_types": 0,
+          "reverse_ref": 0
+        },
+        "shift": {
+          "windows": 298292,
+          "hits": 0,
+          "types": 15080,
+          "matched_types": 0,
+          "reverse_ref": 0
+        },
+        "single": {
+          "windows": 35439,
+          "hits": 0,
+          "types": 20479,
+          "matched_types": 0,
+          "reverse_ref": 0
+        }
+      }
+    },
+    "audit": {
+      "2": [
+        {
+          "gram": "tempus et",
+          "at": "1v:1",
+          "offset": 12,
+          "reference": [
+            "I.119.1:4",
+            16
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 1991,
+            "reverse": 2048,
+            "shift": 332,
+            "single": 1281
+          }
+        },
+        {
+          "gram": "et femina",
+          "at": "1v:1",
+          "offset": 22,
+          "reference": [
+            "I.101.2:2",
+            5
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 100,
+            "reverse": 85,
+            "shift": 825,
+            "single": 54
+          }
+        },
+        {
+          "gram": "tempus in",
+          "at": "1v:1",
+          "offset": 43,
+          "reference": [
+            "I.146.2:2",
+            13
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 433,
+            "reverse": 508,
+            "shift": 12551,
+            "single": 230
+          }
+        },
+        {
+          "gram": "aqua in",
+          "at": "1v:6",
+          "offset": 2,
+          "reference": [
+            "I.3.2:6",
+            21
+          ],
+          "ref_occ": 5,
+          "output_occ": {
+            "given": 2179,
+            "reverse": 2167,
+            "shift": 0,
+            "single": 1643
+          }
+        },
+        {
+          "gram": "et caput",
+          "at": "1v:7",
+          "offset": 10,
+          "reference": [
+            "I.106.1:2",
+            24
+          ],
+          "ref_occ": 6,
+          "output_occ": {
+            "given": 174,
+            "reverse": 153,
+            "shift": 84,
+            "single": 128
+          }
+        },
+        {
+          "gram": "et oleum",
+          "at": "2r:21",
+          "offset": 7,
+          "reference": [
+            "I.13.4:2",
+            11
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 537,
+            "reverse": 700,
+            "shift": 18,
+            "single": 382
+          }
+        },
+        {
+          "gram": "in caput",
+          "at": "2v:1",
+          "offset": 3,
+          "reference": [
+            "I.47.6:1",
+            23
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 282,
+            "reverse": 206,
+            "shift": 21,
+            "single": 192
+          }
+        },
+        {
+          "gram": "sanguis et",
+          "at": "2v:13",
+          "offset": 12,
+          "reference": [
+            "I.223.4:3",
+            2
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 409,
+            "reverse": 328,
+            "shift": 7,
+            "single": 291
+          }
+        },
+        {
+          "gram": "et aqua",
+          "at": "2v:13",
+          "offset": 15,
+          "reference": [
+            "I.14.3:1",
+            22
+          ],
+          "ref_occ": 13,
+          "output_occ": {
+            "given": 243,
+            "reverse": 284,
+            "shift": 57,
+            "single": 156
+          }
+        },
+        {
+          "gram": "caput et",
+          "at": "3v:3",
+          "offset": 6,
+          "reference": [
+            "I.127.2:2",
+            48
+          ],
+          "ref_occ": 3,
+          "output_occ": {
+            "given": 206,
+            "reverse": 244,
+            "shift": 5,
+            "single": 141
+          }
+        },
+        {
+          "gram": "sanguis in",
+          "at": "4v:5",
+          "offset": 5,
+          "reference": [
+            "I.79.2:2",
+            5
+          ],
+          "ref_occ": 2,
+          "output_occ": {
+            "given": 145,
+            "reverse": 88,
+            "shift": 0,
+            "single": 100
+          }
+        },
+        {
+          "gram": "et in",
+          "at": "6v:5",
+          "offset": 14,
+          "reference": [
+            "I.0.4:2",
+            11
+          ],
+          "ref_occ": 105,
+          "output_occ": {
+            "given": 158,
+            "reverse": 171,
+            "shift": 2,
+            "single": 79
+          }
+        },
+        {
+          "gram": "oleum et",
+          "at": "8r:10",
+          "offset": 4,
+          "reference": [
+            "I.103.1:4",
+            4
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 116,
+            "reverse": 106,
+            "shift": 48,
+            "single": 73
+          }
+        },
+        {
+          "gram": "aqua et",
+          "at": "8r:25",
+          "offset": 5,
+          "reference": [
+            "I.13.4:13",
+            17
+          ],
+          "ref_occ": 3,
+          "output_occ": {
+            "given": 28,
+            "reverse": 31,
+            "shift": 21,
+            "single": 14
+          }
+        },
+        {
+          "gram": "femina in",
+          "at": "27r:1",
+          "offset": 19,
+          "reference": [
+            "I.156.1:2",
+            5
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 37,
+            "reverse": 36,
+            "shift": 5,
+            "single": 16
+          }
+        },
+        {
+          "gram": "herba in",
+          "at": "42r:19",
+          "offset": 33,
+          "reference": [
+            "I.170.1:1",
+            1
+          ],
+          "ref_occ": 4,
+          "output_occ": {
+            "given": 3,
+            "reverse": 0,
+            "shift": 0,
+            "single": 1
+          }
+        },
+        {
+          "gram": "et herba",
+          "at": "69v:13",
+          "offset": 26,
+          "reference": [
+            "I.94.1:2",
+            1
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 1,
+            "reverse": 1,
+            "shift": 0,
+            "single": 1
+          }
+        },
+        {
+          "gram": "in aqua",
+          "at": "105r:29",
+          "offset": 7,
+          "reference": [
+            "I.1.2:4",
+            3
+          ],
+          "ref_occ": 62,
+          "output_occ": {
+            "given": 1,
+            "reverse": 3,
+            "shift": 41,
+            "single": 0
+          }
+        }
+      ],
+      "3": [
+        {
+          "gram": "et aqua in",
+          "at": "2v:13",
+          "offset": 15,
+          "reference": [
+            "I.223.4:3",
+            3
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 48,
+            "reverse": 53,
+            "shift": 0,
+            "single": 32
+          }
+        },
+        {
+          "gram": "et caput et",
+          "at": "3v:3",
+          "offset": 5,
+          "reference": [
+            "I.127.2:2",
+            47
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 11,
+            "reverse": 6,
+            "shift": 1,
+            "single": 10
+          }
+        },
+        {
+          "gram": "sanguis et aqua",
+          "at": "15r:7",
+          "offset": 5,
+          "reference": [
+            "I.223.4:3",
+            2
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 6,
+            "reverse": 11,
+            "shift": 0,
+            "single": 4
+          }
+        }
+      ],
+      "5": []
+    }
+  },
+  "CanonIII": {
+    "groups": 2366,
+    "train_groups": 1774,
+    "first_test": "III.3549:1@343va20-343va41",
+    "segments": 44683,
+    "tokens": 409231,
+    "calibration": {
+      "1": {
+        "windows": 83311,
+        "hits": 79591,
+        "types": 11014,
+        "matched_types": 8357,
+        "reverse_ref": 79591
+      },
+      "2": {
+        "windows": 73283,
+        "hits": 43095,
+        "types": 42955,
+        "matched_types": 16752,
+        "reverse_ref": 22043
+      },
+      "3": {
+        "windows": 65001,
+        "hits": 14293,
+        "types": 56601,
+        "matched_types": 8589,
+        "reverse_ref": 1409
+      },
+      "5": {
+        "windows": 50107,
+        "hits": 1173,
+        "types": 49487,
+        "matched_types": 991,
+        "reverse_ref": 14
+      }
+    },
+    "stats": {
+      "1": {
+        "given": {
+          "windows": 89930,
+          "hits": 70867,
+          "types": 20,
+          "matched_types": 13,
+          "reverse_ref": 70867,
+          "unattested": [
+            "clauis",
+            "coquere",
+            "humus",
+            "lux",
+            "pax",
+            "physis",
+            "radialis"
+          ]
+        },
+        "reverse": {
+          "windows": 90824,
+          "hits": 71705,
+          "types": 20,
+          "matched_types": 13,
+          "reverse_ref": 71705,
+          "unattested": [
+            "clauis",
+            "coquere",
+            "humus",
+            "lux",
+            "pax",
+            "physis",
+            "radialis"
+          ]
+        },
+        "shift": {
+          "windows": 299132,
+          "hits": 212759,
+          "types": 18,
+          "matched_types": 12,
+          "reverse_ref": 212759,
+          "unattested": [
+            "clauis",
+            "coquere",
+            "humus",
+            "lux",
+            "pax",
+            "radialis"
+          ]
+        },
+        "single": {
+          "windows": 59830,
+          "hits": 46975,
+          "types": 20,
+          "matched_types": 13,
+          "reverse_ref": 46975,
+          "unattested": [
+            "clauis",
+            "coquere",
+            "humus",
+            "lux",
+            "pax",
+            "physis",
+            "radialis"
+          ]
+        }
+      },
+      "2": {
+        "given": {
+          "windows": 81091,
+          "hits": 14195,
+          "types": 351,
+          "matched_types": 33,
+          "reverse_ref": 11914
+        },
+        "reverse": {
+          "windows": 81997,
+          "hits": 14642,
+          "types": 346,
+          "matched_types": 34,
+          "reverse_ref": 12373
+        },
+        "shift": {
+          "windows": 298917,
+          "hits": 60507,
+          "types": 248,
+          "matched_types": 28,
+          "reverse_ref": 36325
+        },
+        "single": {
+          "windows": 53369,
+          "hits": 9319,
+          "types": 337,
+          "matched_types": 32,
+          "reverse_ref": 7821
+        }
+      },
+      "3": {
+        "given": {
+          "windows": 72329,
+          "hits": 619,
+          "types": 3386,
+          "matched_types": 13,
+          "reverse_ref": 600
+        },
+        "reverse": {
+          "windows": 73247,
+          "hits": 604,
+          "types": 3355,
+          "matched_types": 13,
+          "reverse_ref": 613
+        },
+        "shift": {
+          "windows": 298702,
+          "hits": 8054,
+          "types": 1519,
+          "matched_types": 10,
+          "reverse_ref": 163
+        },
+        "single": {
+          "windows": 46962,
+          "hits": 363,
+          "types": 3089,
+          "matched_types": 10,
+          "reverse_ref": 381
+        }
+      },
+      "5": {
+        "given": {
+          "windows": 56343,
+          "hits": 0,
+          "types": 26902,
+          "matched_types": 0,
+          "reverse_ref": 0
+        },
+        "reverse": {
+          "windows": 57289,
+          "hits": 0,
+          "types": 27538,
+          "matched_types": 0,
+          "reverse_ref": 0
+        },
+        "shift": {
+          "windows": 298292,
+          "hits": 0,
+          "types": 15080,
+          "matched_types": 0,
+          "reverse_ref": 0
+        },
+        "single": {
+          "windows": 35439,
+          "hits": 0,
+          "types": 20479,
+          "matched_types": 0,
+          "reverse_ref": 0
+        }
+      }
+    },
+    "audit": {
+      "2": [
+        {
+          "gram": "dare in",
+          "at": "1v:1",
+          "offset": 7,
+          "reference": [
+            "III.1959:5@254vb49-255vb19",
+            4
+          ],
+          "ref_occ": 12,
+          "output_occ": {
+            "given": 892,
+            "reverse": 975,
+            "shift": 32158,
+            "single": 451
+          }
+        },
+        {
+          "gram": "tempus et",
+          "at": "1v:1",
+          "offset": 12,
+          "reference": [
+            "III.677:1@208vb8-208vb18",
+            18
+          ],
+          "ref_occ": 3,
+          "output_occ": {
+            "given": 1991,
+            "reverse": 2048,
+            "shift": 332,
+            "single": 1281
+          }
+        },
+        {
+          "gram": "in luna",
+          "at": "1v:1",
+          "offset": 18,
+          "reference": [
+            "III.337:83@184rb11-184vb34",
+            4
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 433,
+            "reverse": 540,
+            "shift": 1247,
+            "single": 267
+          }
+        },
+        {
+          "gram": "et femina",
+          "at": "1v:1",
+          "offset": 22,
+          "reference": [
+            "III.4061:154@360vb32-362va45",
+            1
+          ],
+          "ref_occ": 3,
+          "output_occ": {
+            "given": 100,
+            "reverse": 85,
+            "shift": 825,
+            "single": 54
+          }
+        },
+        {
+          "gram": "et tempus",
+          "at": "1v:1",
+          "offset": 40,
+          "reference": [
+            "III.43:32@168vb52-169ra38",
+            8
+          ],
+          "ref_occ": 8,
+          "output_occ": {
+            "given": 650,
+            "reverse": 629,
+            "shift": 3719,
+            "single": 389
+          }
+        },
+        {
+          "gram": "tempus in",
+          "at": "1v:1",
+          "offset": 43,
+          "reference": [
+            "III.1937:19@253vb4-253vb28",
+            2
+          ],
+          "ref_occ": 4,
+          "output_occ": {
+            "given": 433,
+            "reverse": 508,
+            "shift": 12551,
+            "single": 230
+          }
+        },
+        {
+          "gram": "aqua in",
+          "at": "1v:6",
+          "offset": 2,
+          "reference": [
+            "III.119:219@171ra16-173ra58",
+            6
+          ],
+          "ref_occ": 54,
+          "output_occ": {
+            "given": 2179,
+            "reverse": 2167,
+            "shift": 0,
+            "single": 1643
+          }
+        },
+        {
+          "gram": "et caput",
+          "at": "1v:7",
+          "offset": 10,
+          "reference": [
+            "III.35:29@168ra27-168rb47",
+            11
+          ],
+          "ref_occ": 18,
+          "output_occ": {
+            "given": 174,
+            "reverse": 153,
+            "shift": 84,
+            "single": 128
+          }
+        },
+        {
+          "gram": "et dare",
+          "at": "2r:6",
+          "offset": 20,
+          "reference": [
+            "III.1967:31@255vb49-256va6",
+            1
+          ],
+          "ref_occ": 4,
+          "output_occ": {
+            "given": 3971,
+            "reverse": 3849,
+            "shift": 5570,
+            "single": 2676
+          }
+        },
+        {
+          "gram": "in in",
+          "at": "2r:6",
+          "offset": 29,
+          "reference": [
+            "III.31:12@167vb17-168ra23",
+            8
+          ],
+          "ref_occ": 5,
+          "output_occ": {
+            "given": 84,
+            "reverse": 120,
+            "shift": 1,
+            "single": 51
+          }
+        },
+        {
+          "gram": "et oleum",
+          "at": "2r:21",
+          "offset": 7,
+          "reference": [
+            "III.119:119@171ra16-173ra58",
+            16
+          ],
+          "ref_occ": 249,
+          "output_occ": {
+            "given": 537,
+            "reverse": 700,
+            "shift": 18,
+            "single": 382
+          }
+        },
+        {
+          "gram": "et et",
+          "at": "2r:24",
+          "offset": 62,
+          "reference": [
+            "III.2705:132@293vb52-294va36",
+            20
+          ],
+          "ref_occ": 3,
+          "output_occ": {
+            "given": 287,
+            "reverse": 378,
+            "shift": 2549,
+            "single": 169
+          }
+        },
+        {
+          "gram": "oleum in",
+          "at": "2v:1",
+          "offset": 2,
+          "reference": [
+            "III.177:10@176vb3-176vb39",
+            2
+          ],
+          "ref_occ": 11,
+          "output_occ": {
+            "given": 69,
+            "reverse": 84,
+            "shift": 0,
+            "single": 48
+          }
+        },
+        {
+          "gram": "in caput",
+          "at": "2v:1",
+          "offset": 3,
+          "reference": [
+            "III.3675:8@348rb52-348vb31",
+            4
+          ],
+          "ref_occ": 2,
+          "output_occ": {
+            "given": 282,
+            "reverse": 206,
+            "shift": 21,
+            "single": 192
+          }
+        },
+        {
+          "gram": "et quando",
+          "at": "2v:1",
+          "offset": 69,
+          "reference": [
+            "III.125:101@173rb4-173vb2",
+            1
+          ],
+          "ref_occ": 371,
+          "output_occ": {
+            "given": 226,
+            "reverse": 194,
+            "shift": 611,
+            "single": 126
+          }
+        },
+        {
+          "gram": "et sanguis",
+          "at": "2v:13",
+          "offset": 11,
+          "reference": [
+            "III.119:6@171ra16-173ra58",
+            6
+          ],
+          "ref_occ": 26,
+          "output_occ": {
+            "given": 287,
+            "reverse": 342,
+            "shift": 12,
+            "single": 197
+          }
+        },
+        {
+          "gram": "sanguis et",
+          "at": "2v:13",
+          "offset": 12,
+          "reference": [
+            "III.11:56@165ra46-166rb31",
+            4
+          ],
+          "ref_occ": 17,
+          "output_occ": {
+            "given": 409,
+            "reverse": 328,
+            "shift": 7,
+            "single": 291
+          }
+        },
+        {
+          "gram": "et aqua",
+          "at": "2v:13",
+          "offset": 15,
+          "reference": [
+            "III.119:233@171ra16-173ra58",
+            25
+          ],
+          "ref_occ": 294,
+          "output_occ": {
+            "given": 243,
+            "reverse": 284,
+            "shift": 57,
+            "single": 156
+          }
+        },
+        {
+          "gram": "caput et",
+          "at": "3v:3",
+          "offset": 6,
+          "reference": [
+            "III.133:10@173vb53-174ra12",
+            5
+          ],
+          "ref_occ": 41,
+          "output_occ": {
+            "given": 206,
+            "reverse": 244,
+            "shift": 5,
+            "single": 141
+          }
+        },
+        {
+          "gram": "sanguis in",
+          "at": "4v:5",
+          "offset": 5,
+          "reference": [
+            "III.401:4@187va34-187vb6",
+            3
+          ],
+          "ref_occ": 5,
+          "output_occ": {
+            "given": 145,
+            "reverse": 88,
+            "shift": 0,
+            "single": 100
+          }
+        },
+        {
+          "gram": "quando aqua",
+          "at": "5r:7",
+          "offset": 14,
+          "reference": [
+            "III.59:9@169vb8-169vb29",
+            11
+          ],
+          "ref_occ": 2,
+          "output_occ": {
+            "given": 14,
+            "reverse": 12,
+            "shift": 7,
+            "single": 8
+          }
+        },
+        {
+          "gram": "caput aqua",
+          "at": "6r:12",
+          "offset": 8,
+          "reference": [
+            "III.1231:2@227ra1-227ra24",
+            10
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 12,
+            "reverse": 18,
+            "shift": 2,
+            "single": 7
+          }
+        },
+        {
+          "gram": "uitalis et",
+          "at": "6v:5",
+          "offset": 5,
+          "reference": [
+            "III.4061:31@360vb32-362va45",
+            10
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 152,
+            "reverse": 221,
+            "shift": 4,
+            "single": 100
+          }
+        },
+        {
+          "gram": "et in",
+          "at": "6v:5",
+          "offset": 14,
+          "reference": [
+            "III.11:51@165ra46-166rb31",
+            6
+          ],
+          "ref_occ": 632,
+          "output_occ": {
+            "given": 158,
+            "reverse": 171,
+            "shift": 2,
+            "single": 79
+          }
+        },
+        {
+          "gram": "aqua quando",
+          "at": "8r:5",
+          "offset": 17,
+          "reference": [
+            "III.987:74@216vb44-217rb36",
+            3
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 25,
+            "reverse": 33,
+            "shift": 9,
+            "single": 10
+          }
+        },
+        {
+          "gram": "oleum et",
+          "at": "8r:10",
+          "offset": 4,
+          "reference": [
+            "III.497:26@196vb35-197rb1",
+            2
+          ],
+          "ref_occ": 11,
+          "output_occ": {
+            "given": 116,
+            "reverse": 106,
+            "shift": 48,
+            "single": 73
+          }
+        },
+        {
+          "gram": "aqua et",
+          "at": "8r:25",
+          "offset": 5,
+          "reference": [
+            "III.161:43@175rb44-175vb22",
+            25
+          ],
+          "ref_occ": 80,
+          "output_occ": {
+            "given": 28,
+            "reverse": 31,
+            "shift": 21,
+            "single": 14
+          }
+        },
+        {
+          "gram": "caput oleum",
+          "at": "8v:6",
+          "offset": 5,
+          "reference": [
+            "III.4483:1@377ra39-377rb21",
+            5
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 18,
+            "reverse": 13,
+            "shift": 20,
+            "single": 12
+          }
+        },
+        {
+          "gram": "uitalis in",
+          "at": "9r:12",
+          "offset": 9,
+          "reference": [
+            "III.307:24@182vb38-183ra27",
+            3
+          ],
+          "ref_occ": 2,
+          "output_occ": {
+            "given": 29,
+            "reverse": 52,
+            "shift": 29,
+            "single": 20
+          }
+        },
+        {
+          "gram": "caput in",
+          "at": "15v:1",
+          "offset": 7,
+          "reference": [
+            "III.51:9@169ra54-169rb32",
+            6
+          ],
+          "ref_occ": 5,
+          "output_occ": {
+            "given": 4,
+            "reverse": 15,
+            "shift": 0,
+            "single": 3
+          }
+        },
+        {
+          "gram": "quando in",
+          "at": "17v:24",
+          "offset": 24,
+          "reference": [
+            "III.169:17@176rb31-176va25",
+            7
+          ],
+          "ref_occ": 17,
+          "output_occ": {
+            "given": 39,
+            "reverse": 42,
+            "shift": 557,
+            "single": 20
+          }
+        },
+        {
+          "gram": "et herba",
+          "at": "69v:13",
+          "offset": 26,
+          "reference": [
+            "III.2071:3@265ra23-265ra44",
+            5
+          ],
+          "ref_occ": 2,
+          "output_occ": {
+            "given": 1,
+            "reverse": 1,
+            "shift": 0,
+            "single": 1
+          }
+        },
+        {
+          "gram": "in aqua",
+          "at": "105r:29",
+          "offset": 7,
+          "reference": [
+            "III.161:18@175rb44-175vb22",
+            5
+          ],
+          "ref_occ": 201,
+          "output_occ": {
+            "given": 1,
+            "reverse": 3,
+            "shift": 41,
+            "single": 0
+          }
+        }
+      ],
+      "3": [
+        {
+          "gram": "et dare in",
+          "at": "2r:6",
+          "offset": 20,
+          "reference": [
+            "III.1967:31@255vb49-256va6",
+            1
+          ],
+          "ref_occ": 2,
+          "output_occ": {
+            "given": 234,
+            "reverse": 221,
+            "shift": 5368,
+            "single": 125
+          }
+        },
+        {
+          "gram": "et aqua in",
+          "at": "2v:13",
+          "offset": 15,
+          "reference": [
+            "III.287:78@181va38-182rb39",
+            1
+          ],
+          "ref_occ": 6,
+          "output_occ": {
+            "given": 48,
+            "reverse": 53,
+            "shift": 0,
+            "single": 32
+          }
+        },
+        {
+          "gram": "et tempus et",
+          "at": "3r:24",
+          "offset": 4,
+          "reference": [
+            "III.1587:20@236va23-236vb14",
+            7
+          ],
+          "ref_occ": 1,
+          "output_occ": {
+            "given": 238,
+            "reverse": 233,
+            "shift": 51,
+            "single": 153
+          }
+        }
+      ],
+      "5": []
+    }
+  }
+}
