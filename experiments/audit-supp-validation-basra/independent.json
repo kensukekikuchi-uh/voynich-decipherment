@@ -1,0 +1,698 @@
+{
+  "db_version": {
+    "member": "translation/voynich_v20_corpus.db",
+    "member_sha256": "947e429d384fa17022fc3ac370d559a7b17650890972bad0b37959ea865251cd",
+    "query_doc_search": {
+      "V2 ZIP": {
+        "hits": [],
+        "members_including_one_nested_level": 141
+      },
+      "V4 ZIP": {
+        "hits": [],
+        "members_including_one_nested_level": 303
+      },
+      "suppV6 ZIP": {
+        "hits": [],
+        "members_including_one_nested_level": 12
+      }
+    },
+    "same_bytes": false,
+    "v7_commit": "d32bc5e",
+    "v7_declared_sha256": "9de4c7032311ea627e0d89f5c04f7b4ced83c2369f4c0e630580e536081522a3",
+    "v7_explained_db_revision": "V28 on V20-format corpus (paper_v7 L30; f88v visual section L440, L448)"
+  },
+  "diagram_groups": {
+    "claimed_colliding_addresses": [
+      [
+        "L2",
+        2,
+        2
+      ]
+    ],
+    "crosswalk": [
+      {
+        "database_group": "L1",
+        "db_id": 23125,
+        "group_match": true,
+        "number0": 0,
+        "source_line": 295,
+        "table_group": "L1"
+      },
+      {
+        "database_group": "L2",
+        "db_id": 23186,
+        "group_match": true,
+        "number0": 0,
+        "source_line": 296,
+        "table_group": "L2"
+      },
+      {
+        "database_group": "L3",
+        "db_id": 23283,
+        "group_match": true,
+        "number0": 0,
+        "source_line": 297,
+        "table_group": "L3"
+      },
+      {
+        "database_group": "L1",
+        "db_id": 23126,
+        "group_match": true,
+        "number0": 1,
+        "source_line": 298,
+        "table_group": "L1"
+      },
+      {
+        "database_group": "L3",
+        "db_id": 23284,
+        "group_match": false,
+        "number0": 1,
+        "source_line": 299,
+        "table_group": "L2"
+      },
+      {
+        "database_group": "L1",
+        "db_id": 23127,
+        "group_match": false,
+        "number0": 2,
+        "source_line": 300,
+        "table_group": "L2"
+      },
+      {
+        "database_group": "L2",
+        "db_id": 23189,
+        "group_match": true,
+        "number0": 2,
+        "source_line": 301,
+        "table_group": "L2"
+      },
+      {
+        "database_group": "L3",
+        "db_id": 23285,
+        "group_match": true,
+        "number0": 2,
+        "source_line": 302,
+        "table_group": "L3"
+      },
+      {
+        "database_group": "L1",
+        "db_id": 23128,
+        "group_match": true,
+        "number0": 3,
+        "source_line": 303,
+        "table_group": "L1"
+      },
+      {
+        "database_group": "L2",
+        "db_id": 23190,
+        "group_match": true,
+        "number0": 3,
+        "source_line": 304,
+        "table_group": "L2"
+      },
+      {
+        "database_group": "L1",
+        "db_id": 23129,
+        "group_match": true,
+        "number0": 4,
+        "source_line": 305,
+        "table_group": "L1"
+      },
+      {
+        "database_group": "L3",
+        "db_id": 23286,
+        "group_match": false,
+        "number0": 4,
+        "source_line": 306,
+        "table_group": "L2"
+      },
+      {
+        "database_group": "L1",
+        "db_id": 23130,
+        "group_match": false,
+        "number0": 5,
+        "source_line": 307,
+        "table_group": "L3"
+      }
+    ],
+    "exact_address_valid": 9,
+    "global_permutations": {
+      "L1,L2,L3": 9,
+      "L1,L3,L2": 6,
+      "L2,L1,L3": 3,
+      "L2,L3,L1": 3,
+      "L3,L1,L2": 1,
+      "L3,L2,L1": 4
+    },
+    "label_definition_mismatch_n": 0,
+    "relaxed_unique_including_distinct_ids": 13
+  },
+  "exact_ch_aga_eva": {
+    "chykchy": 3,
+    "chyky": 4
+  },
+  "exact_ch_ulula_loci": [
+    [
+      445,
+      "f3r",
+      "chololy",
+      "HERBAL",
+      "C"
+    ],
+    [
+      3069,
+      "f21r",
+      "cholol",
+      "HERBAL",
+      "C"
+    ],
+    [
+      7587,
+      "f47r",
+      "cholol",
+      "HERBAL",
+      "C"
+    ]
+  ],
+  "exact_ready": {
+    "by_eva": {
+      "cheok": 2,
+      "cheokam": 2,
+      "cheokchy": 1,
+      "cheoky": 9,
+      "cheooky": 1,
+      "chok": 5,
+      "chokam": 4,
+      "chokcho": 2,
+      "chokchy": 14,
+      "choko": 2,
+      "choky": 39
+    },
+    "by_section": {
+      "ASTRO": 6,
+      "BALNEO": 2,
+      "COSMO": 9,
+      "HERBAL": 39,
+      "PHARMA": 15,
+      "RECIPE": 10
+    },
+    "folios": 60,
+    "n": 81,
+    "specified_folios": {
+      "f29r": 1,
+      "f49v": 5,
+      "f88v": 2
+    }
+  },
+  "matrix": {
+    "cheok": {
+      "ASTRO": 0,
+      "BALNEO": 0,
+      "COSMO": 0,
+      "HERBAL": 0,
+      "PHARMA": 1,
+      "RECIPE": 1,
+      "f29r": 0,
+      "f49v": 0,
+      "f88v": 0,
+      "whole": 2
+    },
+    "cheokam": {
+      "ASTRO": 0,
+      "BALNEO": 0,
+      "COSMO": 0,
+      "HERBAL": 0,
+      "PHARMA": 1,
+      "RECIPE": 1,
+      "f29r": 0,
+      "f49v": 0,
+      "f88v": 1,
+      "whole": 2
+    },
+    "cheokchy": {
+      "ASTRO": 0,
+      "BALNEO": 0,
+      "COSMO": 0,
+      "HERBAL": 0,
+      "PHARMA": 0,
+      "RECIPE": 1,
+      "f29r": 0,
+      "f49v": 0,
+      "f88v": 0,
+      "whole": 1
+    },
+    "cheoky": {
+      "ASTRO": 1,
+      "BALNEO": 2,
+      "COSMO": 1,
+      "HERBAL": 1,
+      "PHARMA": 3,
+      "RECIPE": 1,
+      "f29r": 0,
+      "f49v": 0,
+      "f88v": 0,
+      "whole": 9
+    },
+    "cheooky": {
+      "ASTRO": 1,
+      "BALNEO": 0,
+      "COSMO": 0,
+      "HERBAL": 0,
+      "PHARMA": 0,
+      "RECIPE": 0,
+      "f29r": 0,
+      "f49v": 0,
+      "f88v": 0,
+      "whole": 1
+    },
+    "chok": {
+      "ASTRO": 0,
+      "BALNEO": 0,
+      "COSMO": 2,
+      "HERBAL": 3,
+      "PHARMA": 0,
+      "RECIPE": 0,
+      "f29r": 0,
+      "f49v": 0,
+      "f88v": 0,
+      "whole": 5
+    },
+    "chokam": {
+      "ASTRO": 0,
+      "BALNEO": 0,
+      "COSMO": 0,
+      "HERBAL": 2,
+      "PHARMA": 1,
+      "RECIPE": 1,
+      "f29r": 0,
+      "f49v": 1,
+      "f88v": 0,
+      "whole": 4
+    },
+    "chokcho": {
+      "ASTRO": 0,
+      "BALNEO": 0,
+      "COSMO": 0,
+      "HERBAL": 2,
+      "PHARMA": 0,
+      "RECIPE": 0,
+      "f29r": 0,
+      "f49v": 0,
+      "f88v": 0,
+      "whole": 2
+    },
+    "chokchy": {
+      "ASTRO": 0,
+      "BALNEO": 0,
+      "COSMO": 1,
+      "HERBAL": 11,
+      "PHARMA": 0,
+      "RECIPE": 2,
+      "f29r": 0,
+      "f49v": 2,
+      "f88v": 0,
+      "whole": 14
+    },
+    "choko": {
+      "ASTRO": 0,
+      "BALNEO": 0,
+      "COSMO": 0,
+      "HERBAL": 1,
+      "PHARMA": 1,
+      "RECIPE": 0,
+      "f29r": 0,
+      "f49v": 0,
+      "f88v": 0,
+      "whole": 2
+    },
+    "choky": {
+      "ASTRO": 4,
+      "BALNEO": 0,
+      "COSMO": 5,
+      "HERBAL": 19,
+      "PHARMA": 8,
+      "RECIPE": 3,
+      "f29r": 1,
+      "f49v": 2,
+      "f88v": 1,
+      "whole": 39
+    }
+  },
+  "minimum_test": {
+    "main": {
+      "fixed_selectors_qualify_with_n57": 0,
+      "fixed_selectors_qualify_without_n": 128,
+      "flip_sites_details": [
+        {
+          "direction": "addition",
+          "eva": "chokchy",
+          "folio": "f49v",
+          "n": 10,
+          "section": "HERBAL",
+          "token_id": 8055
+        },
+        {
+          "direction": "addition",
+          "eva": "chokchy",
+          "folio": "f49v",
+          "n": 10,
+          "section": "HERBAL",
+          "token_id": 8095
+        },
+        {
+          "direction": "addition",
+          "eva": "cheoky",
+          "folio": "f80r",
+          "n": 8,
+          "section": "BALNEO",
+          "token_id": 17734
+        },
+        {
+          "direction": "addition",
+          "eva": "cheoky",
+          "folio": "f82r",
+          "n": 8,
+          "section": "BALNEO",
+          "token_id": 18786
+        }
+      ],
+      "gloss_preserving_size_valid_swaps_by_k": {
+        "0": 0,
+        "1": 104
+      },
+      "min_examples": [
+        [
+          "cheoky",
+          "chokchy",
+          "choky"
+        ]
+      ],
+      "min_n": 62,
+      "n57_exists_but_never_validated_semantically": true,
+      "no_BALNEO_with_n57": 10,
+      "no_topics_with_n57": 10,
+      "occurrence_based_n57_dp": 54037052585662786600,
+      "one_token_flip_distinct_n57": 36,
+      "size_histogram": {
+        "62": 1,
+        "63": 2,
+        "64": 5,
+        "65": 8,
+        "66": 10,
+        "67": 13,
+        "68": 12,
+        "69": 13,
+        "70": 13,
+        "71": 12,
+        "72": 13,
+        "73": 10,
+        "74": 8,
+        "75": 5,
+        "76": 2,
+        "77": 1
+      }
+    },
+    "plus_f88v_sensitivity": {
+      "fixed_selectors_qualify_with_n57": 0,
+      "fixed_selectors_qualify_without_n": 64,
+      "flip_sites_details": [
+        {
+          "direction": "addition",
+          "eva": "chokchy",
+          "folio": "f49v",
+          "n": 4,
+          "section": "HERBAL",
+          "token_id": 8055
+        },
+        {
+          "direction": "addition",
+          "eva": "chokchy",
+          "folio": "f49v",
+          "n": 4,
+          "section": "HERBAL",
+          "token_id": 8095
+        },
+        {
+          "direction": "addition",
+          "eva": "cheoky",
+          "folio": "f80r",
+          "n": 2,
+          "section": "BALNEO",
+          "token_id": 17734
+        },
+        {
+          "direction": "addition",
+          "eva": "cheoky",
+          "folio": "f82r",
+          "n": 2,
+          "section": "BALNEO",
+          "token_id": 18786
+        }
+      ],
+      "gloss_preserving_size_valid_swaps_by_k": {
+        "0": 0,
+        "1": 0,
+        "2": 2550
+      },
+      "min_examples": [
+        [
+          "cheokam",
+          "cheoky",
+          "chokchy",
+          "choky"
+        ]
+      ],
+      "min_n": 64,
+      "n57_exists_but_never_validated_semantically": true,
+      "no_BALNEO_with_n57": 4,
+      "no_topics_with_n57": 4,
+      "occurrence_based_n57_dp": 25673522353315614375,
+      "one_token_flip_distinct_n57": 12,
+      "size_histogram": {
+        "64": 1,
+        "65": 2,
+        "66": 4,
+        "67": 6,
+        "68": 6,
+        "69": 7,
+        "70": 6,
+        "71": 6,
+        "72": 7,
+        "73": 6,
+        "74": 6,
+        "75": 4,
+        "76": 2,
+        "77": 1
+      }
+    }
+  },
+  "n_exact_written": {
+    "by_eva": {
+      "chokchy": 14,
+      "choky": 39
+    },
+    "by_section": {
+      "ASTRO": 4,
+      "COSMO": 6,
+      "HERBAL": 30,
+      "PHARMA": 8,
+      "RECIPE": 5
+    },
+    "folios": 42,
+    "n": 53,
+    "specified_folios": {
+      "f29r": 1,
+      "f49v": 4,
+      "f88v": 1
+    }
+  },
+  "n_exact_written_fixed": {
+    "by_eva": {
+      "chokchy": 14,
+      "choky": 38
+    },
+    "by_section": {
+      "ASTRO": 4,
+      "COSMO": 6,
+      "HERBAL": 30,
+      "PHARMA": 7,
+      "RECIPE": 5
+    },
+    "folios": 41,
+    "n": 52,
+    "specified_folios": {
+      "f29r": 1,
+      "f49v": 4,
+      "f88v": 1
+    }
+  },
+  "n_fixed": {
+    "by_eva": {
+      "chok": 5,
+      "chokchy": 14,
+      "choky": 38
+    },
+    "by_section": {
+      "ASTRO": 4,
+      "COSMO": 8,
+      "HERBAL": 33,
+      "PHARMA": 7,
+      "RECIPE": 5
+    },
+    "folios": 45,
+    "n": 57,
+    "specified_folios": {
+      "f29r": 1,
+      "f49v": 4,
+      "f88v": 1
+    }
+  },
+  "n_old_rows": 36633,
+  "n_selectors": 2048,
+  "old_fixed_empty": 673,
+  "pins": {
+    "m30kb2.zip": "47c4a964399b915a6195dce0b5a0d4dbb6b6fe941b4ec4af7b4fe893f358e47f",
+    "m30kb4.zip": "4482bf2e013321e934e5d2acef173dcfdd06fc7838f60bf5b1968bae07441c24",
+    "m30manifest7.md": "41a8126653c51883f751d883824ff59eaf7110616c71793bc7a192cdb39e499b",
+    "m30paper7.md": "c4c4c25c3772709320be77a70cfa537e060661e795805d9fda672620c4ce5223",
+    "m30supp6.zip": "0f7e1bbb74d5c468676c9fde3ac109278a43007b6827f20a251b1f7d3821230c",
+    "round33-sinhala/key.py": "675689cbf16a0557cedfa064457a28f56132da660b2034a0afafac38486ba9d1"
+  },
+  "raw_gloss_within_U": {
+    "by_eva": {
+      "cheok": 2,
+      "cheokam": 2,
+      "cheokchy": 1,
+      "cheoky": 9,
+      "cheooky": 1,
+      "chok": 5,
+      "chokam": 4,
+      "chokcho": 2,
+      "chokchy": 14,
+      "choko": 2,
+      "choky": 39
+    },
+    "by_section": {
+      "ASTRO": 6,
+      "BALNEO": 2,
+      "COSMO": 9,
+      "HERBAL": 39,
+      "PHARMA": 15,
+      "RECIPE": 10
+    },
+    "folios": 60,
+    "n": 81,
+    "specified_folios": {
+      "f29r": 1,
+      "f49v": 5,
+      "f88v": 2
+    }
+  },
+  "species_gloss_anywhere": 57,
+  "t_species_related_recipe_fixed": {
+    "ch-ulura": 4,
+    "la": 2,
+    "lala": 1,
+    "larena": 1,
+    "lasa": 1,
+    "lea": 3,
+    "luda": 1,
+    "luina": 2,
+    "lula": 2,
+    "lurada": 1,
+    "mulara": 1,
+    "puluina": 1,
+    "q-lula": 1,
+    "q-lura": 1
+  },
+  "tier_per_label": {
+    "ch-aga": {
+      "C": 7
+    },
+    "ch-uga": {
+      "C": 81
+    },
+    "ch-ulula": {
+      "C": 3
+    }
+  },
+  "v17_crosscheck": {
+    "standalone": {
+      "all_row_exact_difference_count": 3356,
+      "all_rows_compared": 36633,
+      "target_labels_difference_ids": [
+        554,
+        9374,
+        11871,
+        17652,
+        29439
+      ],
+      "target_membership_set_difference_ids": [
+        554,
+        9374,
+        11871,
+        17652,
+        29439
+      ]
+    },
+    "v2_vocab": {
+      "all_row_exact_difference_count": 5,
+      "all_rows_compared": 36633,
+      "target_labels_difference_ids": [],
+      "target_membership_set_difference_ids": []
+    }
+  },
+  "v2_diagnostic": {
+    "cols": [
+      "cat",
+      "confidence_v16",
+      "decoded_h12",
+      "decoded_v14",
+      "decoded_v15",
+      "decoded_v16",
+      "decoded_v17",
+      "ends_da",
+      "ends_eda",
+      "ends_ena",
+      "ends_la",
+      "ends_na",
+      "ends_ra",
+      "eva",
+      "folio",
+      "has_geminate",
+      "in_hindi",
+      "in_pali",
+      "in_pali_h",
+      "in_plant_db",
+      "in_sanskrit",
+      "in_sinhala",
+      "in_tamil",
+      "is_first_word",
+      "is_hapax",
+      "is_label",
+      "len",
+      "line_n_words",
+      "line_no",
+      "meaning",
+      "meaning_fixed",
+      "paragraph",
+      "pharma_cat",
+      "position",
+      "prefix_marker",
+      "section",
+      "source_eva_category",
+      "sub_tokens",
+      "tier_v15",
+      "tier_v16",
+      "token_id",
+      "vowel_final"
+    ],
+    "exact_target": {
+      "ch-aga": 7,
+      "ch-uga": 81,
+      "ch-ulula": 3
+    },
+    "n": 36633,
+    "sha256": "f8865ea672cfdd690c8a9ff0a9318abc42c9f80f7e42dc5669deac97ab3af16d"
+  }
+}
