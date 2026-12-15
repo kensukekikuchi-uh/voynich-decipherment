@@ -1,0 +1,4 @@
+Readers received only anonymous.png, no external lookup, EVAs as rendered, uncertainty and non-EVA allowed. These were two analyses by similar AI agents, not independent human authority.
+
+A (parallel): No recognition of these particular slices. Previously viewed distinct EVA print for Tucker–Talbert. 01 upper overlap; 03 first a/minims uncertain; 08 od?dy possible; 14 ocfhey/ocphey with small mark on bench; 15 otosal?; 16 Arabic حمل; 18 oteoly?
+B (structure): No recognition of these particular slices. 03 n curling atypical; 08 second d lower loop unclear; 01/02/10/13 tops uncertain t/k, t primary. 14 left c, high f-like with two upper loops, bench and cap possible ocf(h)shy / ocfhhy. 15 r and preceding o low resolution. 16 Arabic حمل; topic may be inferred from it but no use of a claimed name.
