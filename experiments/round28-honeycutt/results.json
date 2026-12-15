@@ -1,0 +1,2079 @@
+{
+  "ZL2b": {
+    "bp": {
+      "B": [
+        "f75r",
+        "f75v",
+        "f76v",
+        "f77r",
+        "f77v",
+        "f78r",
+        "f78v",
+        "f79r",
+        "f79v",
+        "f80r",
+        "f80v",
+        "f81r",
+        "f81v",
+        "f82r",
+        "f82v",
+        "f83r",
+        "f83v",
+        "f84r",
+        "f84v"
+      ],
+      "P": [
+        "f88r",
+        "f88v",
+        "f89r1",
+        "f89r2",
+        "f89v2",
+        "f89v1",
+        "f99r",
+        "f99v",
+        "f100r",
+        "f100v",
+        "f101r",
+        "f101v",
+        "f102r1",
+        "f102r2",
+        "f102v2",
+        "f102v1"
+      ]
+    },
+    "f73_metadata": true,
+    "f84_metadata": true,
+    "f84r.33_tag": "+P0",
+    "f84r_labels": [
+      "f84r.1",
+      "f84r.2",
+      "f84r.3",
+      "f84r.4",
+      "f84r.5",
+      "f84r.6",
+      "f84r.7",
+      "f84r.8",
+      "f84r.9",
+      "f84r.10",
+      "f84r.11",
+      "f84r.12",
+      "f84r.47"
+    ],
+    "first_ascii": {
+      "d": 8,
+      "k": 2,
+      "o": 5,
+      "q": 2,
+      "s": 8,
+      "t": 7,
+      "y": 9
+    },
+    "first_sh": {
+      "d": 8,
+      "k": 2,
+      "o": 5,
+      "q": 2,
+      "s": 4,
+      "sh": 4,
+      "t": 7,
+      "y": 9
+    },
+    "id_at_goals": {
+      "f73r.1": [
+        "@Lz",
+        [
+          "11:15"
+        ]
+      ],
+      "f73r.6": [
+        "@Lz",
+        [
+          "11:00"
+        ]
+      ],
+      "f75v.50": [
+        "@Lt",
+        []
+      ],
+      "f84r.47": [
+        "@Lt",
+        [
+          "33"
+        ]
+      ],
+      "f88r.6": [
+        "@Lf",
+        []
+      ],
+      "f99v.27": [
+        "@Lf",
+        [
+          "110"
+        ]
+      ]
+    },
+    "join": {
+      "58_both_label_types": [
+        "okaiin",
+        "otal",
+        "otaly"
+      ],
+      "all_58_slots": 344,
+      "clean_58": 333,
+      "clean_58_types_both_bothlabels": [
+        272,
+        64,
+        3
+      ],
+      "pairs_same_page": {
+        "otal+okaiin": {
+          "False": [
+            "f75v",
+            "f78r",
+            "f79r",
+            "f80r",
+            "f80v",
+            "f82v",
+            "f84v",
+            "f89v2",
+            "f99v"
+          ],
+          "True": []
+        },
+        "otaly+okaiin": {
+          "False": [
+            "f80r",
+            "f82v",
+            "f84r",
+            "f88r",
+            "f99v"
+          ],
+          "True": []
+        },
+        "otaly+otal": {
+          "False": [
+            "f80r",
+            "f82v",
+            "f99v"
+          ],
+          "True": [
+            "f99v"
+          ]
+        }
+      },
+      "predictions": {
+        "okaiin": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "B": 31,
+            "C": 4,
+            "H": 58,
+            "P": 5,
+            "S": 97,
+            "T": 11,
+            "Z": 5
+          },
+          "at_expected_lines": [
+            38
+          ],
+          "bp_labels": [
+            "f83v.35",
+            "f88v.14"
+          ],
+          "exact_lines_on_58": [
+            38
+          ],
+          "goal_check": {},
+          "labels_per_section": {
+            "B": 1,
+            "P": 1,
+            "Z": 1
+          },
+          "matched": [
+            105.5,
+            422,
+            [
+              27,
+              26,
+              1
+            ]
+          ],
+          "n_outside_58": 211,
+          "page_count": 93
+        },
+        "otal": {
+          "all_on_claimed_pages": [
+            "f75v.50",
+            "f99v.27"
+          ],
+          "all_per_section": {
+            "B": 18,
+            "C": 4,
+            "H": 22,
+            "P": 4,
+            "S": 47,
+            "T": 13,
+            "Z": 7
+          },
+          "at_expected_lines": [
+            6,
+            18,
+            23
+          ],
+          "bp_labels": [
+            "f75v.50",
+            "f99v.27"
+          ],
+          "exact_lines_on_58": [
+            6,
+            18,
+            23
+          ],
+          "goal_check": {
+            "f75v.50": 1,
+            "f99v.27": 1
+          },
+          "labels_per_section": {
+            "B": 1,
+            "P": 1,
+            "Z": 5
+          },
+          "matched": [
+            57.5,
+            230,
+            [
+              31,
+              27,
+              1
+            ]
+          ],
+          "n_outside_58": 115,
+          "page_count": 65
+        },
+        "otaly": {
+          "all_on_claimed_pages": [
+            "f73r.1",
+            "f73r.6",
+            "f84r.47",
+            "f88r.6"
+          ],
+          "all_per_section": {
+            "A": 1,
+            "B": 4,
+            "H": 1,
+            "P": 2,
+            "S": 3,
+            "Z": 6
+          },
+          "at_expected_lines": [
+            1,
+            3
+          ],
+          "bp_labels": [
+            "f84r.47",
+            "f88r.6",
+            "f99v.6"
+          ],
+          "exact_lines_on_58": [
+            1,
+            3
+          ],
+          "goal_check": {
+            "f73r.1": 1,
+            "f73r.6": 1,
+            "f84r.47": 1,
+            "f88r.6": 1
+          },
+          "labels_per_section": {
+            "B": 1,
+            "P": 2,
+            "Z": 5
+          },
+          "matched": [
+            8.5,
+            34,
+            [
+              38,
+              12,
+              0
+            ]
+          ],
+          "n_outside_58": 17,
+          "page_count": 16
+        },
+        "s": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "A": 13,
+            "B": 8,
+            "C": 10,
+            "H": 119,
+            "P": 21,
+            "S": 12,
+            "T": 8,
+            "Z": 4
+          },
+          "at_expected_lines": [
+            3,
+            17
+          ],
+          "bp_labels": [
+            "f75v.2",
+            "f75v.11"
+          ],
+          "exact_lines_on_58": [
+            3,
+            17
+          ],
+          "goal_check": {},
+          "labels_per_section": {
+            "A": 3,
+            "B": 2,
+            "C": 1,
+            "H": 1,
+            "T": 5
+          },
+          "matched": [
+            97.5,
+            390,
+            [
+              28,
+              27,
+              2
+            ]
+          ],
+          "n_outside_58": 195,
+          "page_count": 109
+        },
+        "ytar": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "B": 1,
+            "C": 2,
+            "H": 5,
+            "S": 6,
+            "T": 6
+          },
+          "at_expected_lines": [
+            2,
+            13,
+            22
+          ],
+          "bp_labels": [],
+          "exact_lines_on_58": [
+            2,
+            13,
+            22
+          ],
+          "goal_check": {},
+          "labels_per_section": {},
+          "matched": [
+            10.0,
+            40,
+            [
+              40,
+              15,
+              1
+            ]
+          ],
+          "n_outside_58": 20,
+          "page_count": 17
+        }
+      }
+    },
+    "loci": 5389,
+    "pages": 227,
+    "recto_lookthrough_in_edition": true,
+    "s_start": [
+      7,
+      9,
+      12,
+      14,
+      23,
+      33,
+      36,
+      38
+    ],
+    "sh_start": [
+      9,
+      12,
+      14,
+      23
+    ],
+    "split": {
+      "58_both_label_types": [
+        "dar",
+        "okaiin",
+        "okar",
+        "otal",
+        "otaly",
+        "y"
+      ],
+      "all_58_slots": 378,
+      "clean_58": 367,
+      "clean_58_types_both_bothlabels": [
+        277,
+        73,
+        6
+      ],
+      "pairs_same_page": {
+        "otal+okaiin": {
+          "False": [
+            "f75v",
+            "f78r",
+            "f79r",
+            "f80r",
+            "f80v",
+            "f82v",
+            "f83v",
+            "f84v",
+            "f89v2",
+            "f99v"
+          ],
+          "True": []
+        },
+        "otaly+okaiin": {
+          "False": [
+            "f80r",
+            "f82v",
+            "f84r",
+            "f88r",
+            "f99v"
+          ],
+          "True": []
+        },
+        "otaly+otal": {
+          "False": [
+            "f80r",
+            "f82v",
+            "f99v"
+          ],
+          "True": [
+            "f99v"
+          ]
+        }
+      },
+      "predictions": {
+        "okaiin": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "B": 31,
+            "C": 4,
+            "H": 59,
+            "P": 6,
+            "S": 97,
+            "T": 11,
+            "Z": 5
+          },
+          "at_expected_lines": [
+            38
+          ],
+          "bp_labels": [
+            "f83v.35",
+            "f88v.14",
+            "f89r1.14"
+          ],
+          "exact_lines_on_58": [
+            38
+          ],
+          "goal_check": {},
+          "labels_per_section": {
+            "B": 1,
+            "P": 2,
+            "Z": 1
+          },
+          "matched": [
+            106.5,
+            426,
+            [
+              28,
+              27,
+              4
+            ]
+          ],
+          "n_outside_58": 213,
+          "page_count": 95
+        },
+        "otal": {
+          "all_on_claimed_pages": [
+            "f75v.50",
+            "f99v.27"
+          ],
+          "all_per_section": {
+            "B": 22,
+            "C": 4,
+            "H": 24,
+            "P": 4,
+            "S": 56,
+            "T": 14,
+            "Z": 8
+          },
+          "at_expected_lines": [
+            6,
+            10,
+            18,
+            23
+          ],
+          "bp_labels": [
+            "f75v.50",
+            "f99v.27"
+          ],
+          "exact_lines_on_58": [
+            6,
+            10,
+            18,
+            23
+          ],
+          "goal_check": {
+            "f75v.50": 1,
+            "f99v.27": 1
+          },
+          "labels_per_section": {
+            "B": 1,
+            "P": 1,
+            "Z": 5
+          },
+          "matched": [
+            66.0,
+            264,
+            [
+              31,
+              28,
+              2
+            ]
+          ],
+          "n_outside_58": 132,
+          "page_count": 69
+        },
+        "otaly": {
+          "all_on_claimed_pages": [
+            "f73r.1",
+            "f73r.6",
+            "f84r.47",
+            "f88r.6"
+          ],
+          "all_per_section": {
+            "A": 1,
+            "B": 4,
+            "H": 1,
+            "P": 2,
+            "S": 3,
+            "Z": 8
+          },
+          "at_expected_lines": [
+            1,
+            3
+          ],
+          "bp_labels": [
+            "f84r.47",
+            "f88r.6",
+            "f99v.6"
+          ],
+          "exact_lines_on_58": [
+            1,
+            3
+          ],
+          "goal_check": {
+            "f73r.1": 1,
+            "f73r.6": 1,
+            "f84r.47": 1,
+            "f88r.6": 1
+          },
+          "labels_per_section": {
+            "B": 1,
+            "P": 2,
+            "Z": 6
+          },
+          "matched": [
+            9.5,
+            38,
+            [
+              49,
+              17,
+              0
+            ]
+          ],
+          "n_outside_58": 19,
+          "page_count": 17
+        },
+        "s": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "A": 14,
+            "B": 26,
+            "C": 14,
+            "H": 184,
+            "P": 44,
+            "S": 28,
+            "T": 14,
+            "Z": 8
+          },
+          "at_expected_lines": [
+            3,
+            17,
+            28,
+            38,
+            41
+          ],
+          "bp_labels": [
+            "f75v.2",
+            "f75v.11"
+          ],
+          "exact_lines_on_58": [
+            3,
+            17,
+            28,
+            38,
+            41
+          ],
+          "goal_check": {},
+          "labels_per_section": {
+            "A": 3,
+            "B": 2,
+            "C": 1,
+            "H": 1,
+            "T": 5
+          },
+          "matched": [
+            166.0,
+            664,
+            [
+              19,
+              18,
+              3
+            ]
+          ],
+          "n_outside_58": 332,
+          "page_count": 154
+        },
+        "ytar": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "B": 1,
+            "C": 2,
+            "H": 4,
+            "S": 7,
+            "T": 6
+          },
+          "at_expected_lines": [
+            2,
+            13,
+            22
+          ],
+          "bp_labels": [],
+          "exact_lines_on_58": [
+            2,
+            13,
+            22
+          ],
+          "goal_check": {},
+          "labels_per_section": {},
+          "matched": [
+            10.0,
+            40,
+            [
+              49,
+              18,
+              1
+            ]
+          ],
+          "n_outside_58": 20,
+          "page_count": 16
+        }
+      }
+    },
+    "strict": {
+      "58_both_label_types": [
+        "okaiin",
+        "otal",
+        "otaly"
+      ],
+      "all_58_slots": 344,
+      "clean_58": 306,
+      "clean_58_types_both_bothlabels": [
+        247,
+        61,
+        3
+      ],
+      "pairs_same_page": {
+        "otal+okaiin": {
+          "False": [
+            "f75v",
+            "f78r",
+            "f79r",
+            "f80r",
+            "f80v",
+            "f82v",
+            "f84v",
+            "f89v2",
+            "f99v"
+          ],
+          "True": []
+        },
+        "otaly+okaiin": {
+          "False": [
+            "f80r",
+            "f82v",
+            "f84r",
+            "f88r",
+            "f99v"
+          ],
+          "True": []
+        },
+        "otaly+otal": {
+          "False": [
+            "f80r",
+            "f82v",
+            "f99v"
+          ],
+          "True": [
+            "f99v"
+          ]
+        }
+      },
+      "predictions": {
+        "okaiin": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "B": 31,
+            "C": 4,
+            "H": 57,
+            "P": 5,
+            "S": 95,
+            "T": 11,
+            "Z": 5
+          },
+          "at_expected_lines": [
+            38
+          ],
+          "bp_labels": [
+            "f83v.35",
+            "f88v.14"
+          ],
+          "exact_lines_on_58": [
+            38
+          ],
+          "goal_check": {},
+          "labels_per_section": {
+            "B": 1,
+            "P": 1,
+            "Z": 1
+          },
+          "matched": [
+            104.0,
+            416,
+            [
+              27,
+              26,
+              1
+            ]
+          ],
+          "n_outside_58": 208,
+          "page_count": 93
+        },
+        "otal": {
+          "all_on_claimed_pages": [
+            "f75v.50",
+            "f99v.27"
+          ],
+          "all_per_section": {
+            "B": 18,
+            "C": 4,
+            "H": 22,
+            "P": 4,
+            "S": 47,
+            "T": 13,
+            "Z": 7
+          },
+          "at_expected_lines": [
+            6,
+            18,
+            23
+          ],
+          "bp_labels": [
+            "f75v.50",
+            "f99v.27"
+          ],
+          "exact_lines_on_58": [
+            6,
+            18,
+            23
+          ],
+          "goal_check": {
+            "f75v.50": 1,
+            "f99v.27": 1
+          },
+          "labels_per_section": {
+            "B": 1,
+            "P": 1,
+            "Z": 5
+          },
+          "matched": [
+            57.5,
+            230,
+            [
+              31,
+              27,
+              1
+            ]
+          ],
+          "n_outside_58": 115,
+          "page_count": 65
+        },
+        "otaly": {
+          "all_on_claimed_pages": [
+            "f73r.1",
+            "f73r.6",
+            "f84r.47",
+            "f88r.6"
+          ],
+          "all_per_section": {
+            "A": 1,
+            "B": 4,
+            "H": 1,
+            "P": 2,
+            "S": 3,
+            "Z": 6
+          },
+          "at_expected_lines": [
+            1,
+            3
+          ],
+          "bp_labels": [
+            "f84r.47",
+            "f88r.6",
+            "f99v.6"
+          ],
+          "exact_lines_on_58": [
+            1,
+            3
+          ],
+          "goal_check": {
+            "f73r.1": 1,
+            "f73r.6": 1,
+            "f84r.47": 1,
+            "f88r.6": 1
+          },
+          "labels_per_section": {
+            "B": 1,
+            "P": 2,
+            "Z": 5
+          },
+          "matched": [
+            8.5,
+            34,
+            [
+              36,
+              11,
+              0
+            ]
+          ],
+          "n_outside_58": 17,
+          "page_count": 16
+        },
+        "s": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "A": 13,
+            "B": 8,
+            "C": 10,
+            "H": 119,
+            "P": 21,
+            "S": 12,
+            "T": 8,
+            "Z": 4
+          },
+          "at_expected_lines": [
+            3,
+            17
+          ],
+          "bp_labels": [
+            "f75v.2",
+            "f75v.11"
+          ],
+          "exact_lines_on_58": [
+            3,
+            17
+          ],
+          "goal_check": {},
+          "labels_per_section": {
+            "A": 3,
+            "B": 2,
+            "C": 1,
+            "H": 1,
+            "T": 5
+          },
+          "matched": [
+            97.5,
+            390,
+            [
+              28,
+              27,
+              2
+            ]
+          ],
+          "n_outside_58": 195,
+          "page_count": 109
+        },
+        "ytar": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "B": 1,
+            "C": 2,
+            "H": 4,
+            "S": 6,
+            "T": 6
+          },
+          "at_expected_lines": [
+            2,
+            13,
+            22
+          ],
+          "bp_labels": [],
+          "exact_lines_on_58": [
+            2,
+            13,
+            22
+          ],
+          "goal_check": {},
+          "labels_per_section": {},
+          "matched": [
+            9.5,
+            38,
+            [
+              37,
+              14,
+              1
+            ]
+          ],
+          "n_outside_58": 19,
+          "page_count": 16
+        }
+      }
+    }
+  },
+  "ZL3b-n": {
+    "bp": {
+      "B": [
+        "f75r",
+        "f75v",
+        "f76v",
+        "f77r",
+        "f77v",
+        "f78r",
+        "f78v",
+        "f79r",
+        "f79v",
+        "f80r",
+        "f80v",
+        "f81r",
+        "f81v",
+        "f82r",
+        "f82v",
+        "f83r",
+        "f83v",
+        "f84r",
+        "f84v"
+      ],
+      "P": [
+        "f88r",
+        "f88v",
+        "f89r1",
+        "f89r2",
+        "f89v2",
+        "f89v1",
+        "f99r",
+        "f99v",
+        "f100r",
+        "f100v",
+        "f101r",
+        "f101v",
+        "f102r1",
+        "f102r2",
+        "f102v2",
+        "f102v1"
+      ]
+    },
+    "f73_metadata": true,
+    "f84_metadata": true,
+    "f84r.33_tag": "+P0",
+    "f84r_labels": [
+      "f84r.1",
+      "f84r.2",
+      "f84r.3",
+      "f84r.4",
+      "f84r.5",
+      "f84r.6",
+      "f84r.7",
+      "f84r.8",
+      "f84r.9",
+      "f84r.10",
+      "f84r.11",
+      "f84r.12",
+      "f84r.47"
+    ],
+    "first_ascii": {
+      "d": 8,
+      "k": 2,
+      "o": 5,
+      "q": 2,
+      "s": 8,
+      "t": 7,
+      "y": 9
+    },
+    "first_sh": {
+      "d": 8,
+      "k": 2,
+      "o": 5,
+      "q": 2,
+      "s": 4,
+      "sh": 4,
+      "t": 7,
+      "y": 9
+    },
+    "id_at_goals": {
+      "f73r.1": [
+        "@Lz",
+        [
+          "11:15"
+        ]
+      ],
+      "f73r.6": [
+        "@Lz",
+        [
+          "11:00"
+        ]
+      ],
+      "f75v.50": [
+        "@Lt",
+        []
+      ],
+      "f84r.47": [
+        "@Lt",
+        [
+          "33"
+        ]
+      ],
+      "f88r.6": [
+        "@Lf",
+        []
+      ],
+      "f99v.27": [
+        "@Lf",
+        [
+          "110"
+        ]
+      ]
+    },
+    "join": {
+      "58_both_label_types": [
+        "okaiin",
+        "otal",
+        "otaly"
+      ],
+      "all_58_slots": 344,
+      "clean_58": 333,
+      "clean_58_types_both_bothlabels": [
+        272,
+        64,
+        3
+      ],
+      "pairs_same_page": {
+        "otal+okaiin": {
+          "False": [
+            "f75v",
+            "f78r",
+            "f79r",
+            "f80r",
+            "f80v",
+            "f82v",
+            "f84v",
+            "f89v2",
+            "f99v"
+          ],
+          "True": []
+        },
+        "otaly+okaiin": {
+          "False": [
+            "f80r",
+            "f82v",
+            "f84r",
+            "f88r",
+            "f99v"
+          ],
+          "True": []
+        },
+        "otaly+otal": {
+          "False": [
+            "f80r",
+            "f82v",
+            "f99v"
+          ],
+          "True": [
+            "f99v"
+          ]
+        }
+      },
+      "predictions": {
+        "okaiin": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "B": 31,
+            "C": 3,
+            "H": 58,
+            "P": 5,
+            "S": 97,
+            "T": 11,
+            "Z": 5
+          },
+          "at_expected_lines": [
+            38
+          ],
+          "bp_labels": [
+            "f83v.35",
+            "f88v.14"
+          ],
+          "exact_lines_on_58": [
+            38
+          ],
+          "goal_check": {},
+          "labels_per_section": {
+            "B": 1,
+            "P": 1,
+            "Z": 1
+          },
+          "matched": [
+            105.0,
+            420,
+            [
+              27,
+              26,
+              1
+            ]
+          ],
+          "n_outside_58": 210,
+          "page_count": 93
+        },
+        "otal": {
+          "all_on_claimed_pages": [
+            "f75v.50",
+            "f99v.27"
+          ],
+          "all_per_section": {
+            "B": 18,
+            "C": 4,
+            "H": 22,
+            "P": 4,
+            "S": 47,
+            "T": 13,
+            "Z": 7
+          },
+          "at_expected_lines": [
+            6,
+            18,
+            23
+          ],
+          "bp_labels": [
+            "f75v.50",
+            "f99v.27"
+          ],
+          "exact_lines_on_58": [
+            6,
+            18,
+            23
+          ],
+          "goal_check": {
+            "f75v.50": 1,
+            "f99v.27": 1
+          },
+          "labels_per_section": {
+            "B": 1,
+            "P": 1,
+            "Z": 5
+          },
+          "matched": [
+            57.5,
+            230,
+            [
+              31,
+              27,
+              1
+            ]
+          ],
+          "n_outside_58": 115,
+          "page_count": 65
+        },
+        "otaly": {
+          "all_on_claimed_pages": [
+            "f73r.1",
+            "f73r.6",
+            "f84r.47",
+            "f88r.6"
+          ],
+          "all_per_section": {
+            "A": 1,
+            "B": 4,
+            "H": 1,
+            "P": 2,
+            "S": 3,
+            "Z": 6
+          },
+          "at_expected_lines": [
+            1,
+            3
+          ],
+          "bp_labels": [
+            "f84r.47",
+            "f88r.6",
+            "f99v.6"
+          ],
+          "exact_lines_on_58": [
+            1,
+            3
+          ],
+          "goal_check": {
+            "f73r.1": 1,
+            "f73r.6": 1,
+            "f84r.47": 1,
+            "f88r.6": 1
+          },
+          "labels_per_section": {
+            "B": 1,
+            "P": 2,
+            "Z": 5
+          },
+          "matched": [
+            8.5,
+            34,
+            [
+              38,
+              12,
+              0
+            ]
+          ],
+          "n_outside_58": 17,
+          "page_count": 16
+        },
+        "s": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "A": 13,
+            "B": 8,
+            "C": 11,
+            "H": 119,
+            "P": 22,
+            "S": 12,
+            "T": 8,
+            "Z": 4
+          },
+          "at_expected_lines": [
+            3,
+            17
+          ],
+          "bp_labels": [
+            "f75v.2",
+            "f75v.11"
+          ],
+          "exact_lines_on_58": [
+            3,
+            17
+          ],
+          "goal_check": {},
+          "labels_per_section": {
+            "A": 3,
+            "B": 2,
+            "C": 1,
+            "H": 1,
+            "T": 5
+          },
+          "matched": [
+            98.5,
+            394,
+            [
+              28,
+              27,
+              2
+            ]
+          ],
+          "n_outside_58": 197,
+          "page_count": 110
+        },
+        "ytar": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "B": 1,
+            "C": 2,
+            "H": 5,
+            "S": 6,
+            "T": 6
+          },
+          "at_expected_lines": [
+            2,
+            13,
+            22
+          ],
+          "bp_labels": [],
+          "exact_lines_on_58": [
+            2,
+            13,
+            22
+          ],
+          "goal_check": {},
+          "labels_per_section": {},
+          "matched": [
+            10.0,
+            40,
+            [
+              40,
+              15,
+              1
+            ]
+          ],
+          "n_outside_58": 20,
+          "page_count": 17
+        }
+      }
+    },
+    "loci": 5385,
+    "pages": 227,
+    "recto_lookthrough_in_edition": false,
+    "s_start": [
+      7,
+      9,
+      12,
+      14,
+      23,
+      33,
+      36,
+      38
+    ],
+    "sh_start": [
+      9,
+      12,
+      14,
+      23
+    ],
+    "split": {
+      "58_both_label_types": [
+        "dar",
+        "okaiin",
+        "okar",
+        "otal",
+        "otaly",
+        "y"
+      ],
+      "all_58_slots": 378,
+      "clean_58": 367,
+      "clean_58_types_both_bothlabels": [
+        277,
+        73,
+        6
+      ],
+      "pairs_same_page": {
+        "otal+okaiin": {
+          "False": [
+            "f75v",
+            "f78r",
+            "f79r",
+            "f80r",
+            "f80v",
+            "f82v",
+            "f83v",
+            "f84v",
+            "f89v2",
+            "f99v"
+          ],
+          "True": []
+        },
+        "otaly+okaiin": {
+          "False": [
+            "f80r",
+            "f82v",
+            "f84r",
+            "f88r",
+            "f99v"
+          ],
+          "True": []
+        },
+        "otaly+otal": {
+          "False": [
+            "f80r",
+            "f82v",
+            "f99v"
+          ],
+          "True": [
+            "f99v"
+          ]
+        }
+      },
+      "predictions": {
+        "okaiin": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "B": 31,
+            "C": 4,
+            "H": 59,
+            "P": 6,
+            "S": 97,
+            "T": 11,
+            "Z": 5
+          },
+          "at_expected_lines": [
+            38
+          ],
+          "bp_labels": [
+            "f83v.35",
+            "f88v.14",
+            "f89r1.14"
+          ],
+          "exact_lines_on_58": [
+            38
+          ],
+          "goal_check": {},
+          "labels_per_section": {
+            "B": 1,
+            "P": 2,
+            "Z": 1
+          },
+          "matched": [
+            106.5,
+            426,
+            [
+              28,
+              27,
+              4
+            ]
+          ],
+          "n_outside_58": 213,
+          "page_count": 95
+        },
+        "otal": {
+          "all_on_claimed_pages": [
+            "f75v.50",
+            "f99v.27"
+          ],
+          "all_per_section": {
+            "B": 22,
+            "C": 4,
+            "H": 24,
+            "P": 4,
+            "S": 56,
+            "T": 14,
+            "Z": 8
+          },
+          "at_expected_lines": [
+            6,
+            10,
+            18,
+            23
+          ],
+          "bp_labels": [
+            "f75v.50",
+            "f99v.27"
+          ],
+          "exact_lines_on_58": [
+            6,
+            10,
+            18,
+            23
+          ],
+          "goal_check": {
+            "f75v.50": 1,
+            "f99v.27": 1
+          },
+          "labels_per_section": {
+            "B": 1,
+            "P": 1,
+            "Z": 5
+          },
+          "matched": [
+            66.0,
+            264,
+            [
+              31,
+              28,
+              2
+            ]
+          ],
+          "n_outside_58": 132,
+          "page_count": 69
+        },
+        "otaly": {
+          "all_on_claimed_pages": [
+            "f73r.1",
+            "f73r.6",
+            "f84r.47",
+            "f88r.6"
+          ],
+          "all_per_section": {
+            "A": 1,
+            "B": 4,
+            "H": 1,
+            "P": 2,
+            "S": 3,
+            "Z": 8
+          },
+          "at_expected_lines": [
+            1,
+            3
+          ],
+          "bp_labels": [
+            "f84r.47",
+            "f88r.6",
+            "f99v.6"
+          ],
+          "exact_lines_on_58": [
+            1,
+            3
+          ],
+          "goal_check": {
+            "f73r.1": 1,
+            "f73r.6": 1,
+            "f84r.47": 1,
+            "f88r.6": 1
+          },
+          "labels_per_section": {
+            "B": 1,
+            "P": 2,
+            "Z": 6
+          },
+          "matched": [
+            9.5,
+            38,
+            [
+              49,
+              17,
+              0
+            ]
+          ],
+          "n_outside_58": 19,
+          "page_count": 17
+        },
+        "s": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "A": 14,
+            "B": 26,
+            "C": 15,
+            "H": 184,
+            "P": 45,
+            "S": 28,
+            "T": 14,
+            "Z": 10
+          },
+          "at_expected_lines": [
+            3,
+            17,
+            28,
+            38,
+            41
+          ],
+          "bp_labels": [
+            "f75v.2",
+            "f75v.11"
+          ],
+          "exact_lines_on_58": [
+            3,
+            17,
+            28,
+            38,
+            41
+          ],
+          "goal_check": {},
+          "labels_per_section": {
+            "A": 3,
+            "B": 2,
+            "C": 1,
+            "H": 1,
+            "T": 5
+          },
+          "matched": [
+            168.0,
+            672,
+            [
+              18,
+              17,
+              3
+            ]
+          ],
+          "n_outside_58": 336,
+          "page_count": 156
+        },
+        "ytar": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "B": 1,
+            "C": 2,
+            "H": 4,
+            "S": 7,
+            "T": 6
+          },
+          "at_expected_lines": [
+            2,
+            13,
+            22
+          ],
+          "bp_labels": [],
+          "exact_lines_on_58": [
+            2,
+            13,
+            22
+          ],
+          "goal_check": {},
+          "labels_per_section": {},
+          "matched": [
+            10.0,
+            40,
+            [
+              49,
+              18,
+              1
+            ]
+          ],
+          "n_outside_58": 20,
+          "page_count": 16
+        }
+      }
+    },
+    "strict": {
+      "58_both_label_types": [
+        "okaiin",
+        "otal",
+        "otaly"
+      ],
+      "all_58_slots": 344,
+      "clean_58": 306,
+      "clean_58_types_both_bothlabels": [
+        247,
+        61,
+        3
+      ],
+      "pairs_same_page": {
+        "otal+okaiin": {
+          "False": [
+            "f75v",
+            "f78r",
+            "f79r",
+            "f80r",
+            "f80v",
+            "f82v",
+            "f84v",
+            "f89v2",
+            "f99v"
+          ],
+          "True": []
+        },
+        "otaly+okaiin": {
+          "False": [
+            "f80r",
+            "f82v",
+            "f84r",
+            "f88r",
+            "f99v"
+          ],
+          "True": []
+        },
+        "otaly+otal": {
+          "False": [
+            "f80r",
+            "f82v",
+            "f99v"
+          ],
+          "True": [
+            "f99v"
+          ]
+        }
+      },
+      "predictions": {
+        "okaiin": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "B": 31,
+            "C": 3,
+            "H": 57,
+            "P": 5,
+            "S": 95,
+            "T": 11,
+            "Z": 5
+          },
+          "at_expected_lines": [
+            38
+          ],
+          "bp_labels": [
+            "f83v.35",
+            "f88v.14"
+          ],
+          "exact_lines_on_58": [
+            38
+          ],
+          "goal_check": {},
+          "labels_per_section": {
+            "B": 1,
+            "P": 1,
+            "Z": 1
+          },
+          "matched": [
+            103.5,
+            414,
+            [
+              27,
+              26,
+              1
+            ]
+          ],
+          "n_outside_58": 207,
+          "page_count": 93
+        },
+        "otal": {
+          "all_on_claimed_pages": [
+            "f75v.50",
+            "f99v.27"
+          ],
+          "all_per_section": {
+            "B": 18,
+            "C": 4,
+            "H": 22,
+            "P": 4,
+            "S": 47,
+            "T": 13,
+            "Z": 7
+          },
+          "at_expected_lines": [
+            6,
+            18,
+            23
+          ],
+          "bp_labels": [
+            "f75v.50",
+            "f99v.27"
+          ],
+          "exact_lines_on_58": [
+            6,
+            18,
+            23
+          ],
+          "goal_check": {
+            "f75v.50": 1,
+            "f99v.27": 1
+          },
+          "labels_per_section": {
+            "B": 1,
+            "P": 1,
+            "Z": 5
+          },
+          "matched": [
+            57.5,
+            230,
+            [
+              31,
+              27,
+              1
+            ]
+          ],
+          "n_outside_58": 115,
+          "page_count": 65
+        },
+        "otaly": {
+          "all_on_claimed_pages": [
+            "f73r.1",
+            "f73r.6",
+            "f84r.47",
+            "f88r.6"
+          ],
+          "all_per_section": {
+            "A": 1,
+            "B": 4,
+            "H": 1,
+            "P": 2,
+            "S": 3,
+            "Z": 6
+          },
+          "at_expected_lines": [
+            1,
+            3
+          ],
+          "bp_labels": [
+            "f84r.47",
+            "f88r.6",
+            "f99v.6"
+          ],
+          "exact_lines_on_58": [
+            1,
+            3
+          ],
+          "goal_check": {
+            "f73r.1": 1,
+            "f73r.6": 1,
+            "f84r.47": 1,
+            "f88r.6": 1
+          },
+          "labels_per_section": {
+            "B": 1,
+            "P": 2,
+            "Z": 5
+          },
+          "matched": [
+            8.5,
+            34,
+            [
+              36,
+              11,
+              0
+            ]
+          ],
+          "n_outside_58": 17,
+          "page_count": 16
+        },
+        "s": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "A": 13,
+            "B": 8,
+            "C": 11,
+            "H": 119,
+            "P": 22,
+            "S": 12,
+            "T": 8,
+            "Z": 4
+          },
+          "at_expected_lines": [
+            3,
+            17
+          ],
+          "bp_labels": [
+            "f75v.2",
+            "f75v.11"
+          ],
+          "exact_lines_on_58": [
+            3,
+            17
+          ],
+          "goal_check": {},
+          "labels_per_section": {
+            "A": 3,
+            "B": 2,
+            "C": 1,
+            "H": 1,
+            "T": 5
+          },
+          "matched": [
+            98.5,
+            394,
+            [
+              27,
+              26,
+              2
+            ]
+          ],
+          "n_outside_58": 197,
+          "page_count": 110
+        },
+        "ytar": {
+          "all_on_claimed_pages": [],
+          "all_per_section": {
+            "B": 1,
+            "C": 2,
+            "H": 4,
+            "S": 6,
+            "T": 6
+          },
+          "at_expected_lines": [
+            2,
+            13,
+            22
+          ],
+          "bp_labels": [],
+          "exact_lines_on_58": [
+            2,
+            13,
+            22
+          ],
+          "goal_check": {},
+          "labels_per_section": {},
+          "matched": [
+            9.5,
+            38,
+            [
+              36,
+              13,
+              1
+            ]
+          ],
+          "n_outside_58": 19,
+          "page_count": 16
+        }
+      }
+    }
+  },
+  "public_viewer": {
+    "chips": 371,
+    "exact": [
+      [
+        "1",
+        "otaly"
+      ],
+      [
+        "3",
+        "otaly"
+      ],
+      [
+        "6",
+        "otal"
+      ],
+      [
+        "10",
+        "otal"
+      ],
+      [
+        "18",
+        "otal"
+      ],
+      [
+        "23",
+        "otal"
+      ],
+      [
+        "38",
+        "okaiin"
+      ]
+    ],
+    "opener": {
+      "d": "8",
+      "k": "2",
+      "o": "5",
+      "q": "2",
+      "s": "8",
+      "t": "7",
+      "y": "9"
+    },
+    "post_first_alt_departures": [
+      [
+        4,
+        [
+          "sholala@210;"
+        ],
+        [
+          "sholala@"
+        ]
+      ]
+    ],
+    "raw_line_differences": [],
+    "s_chips": [
+      3,
+      17,
+      28,
+      38,
+      41
+    ]
+  },
+  "visual": {
+    "joined": [
+      [
+        2,
+        3,
+        "ho",
+        "JJ"
+      ],
+      [
+        7,
+        6,
+        "al",
+        "JJ"
+      ],
+      [
+        9,
+        41,
+        "al",
+        "JJ"
+      ],
+      [
+        11,
+        17,
+        "al",
+        "JJ"
+      ],
+      [
+        12,
+        23,
+        "al",
+        "JJ"
+      ]
+    ],
+    "lower": [
+      326.1,
+      322.7,
+      331.9,
+      332.2
+    ],
+    "period": [
+      [
+        3,
+        17,
+        "y.s",
+        "WW"
+      ],
+      [
+        4,
+        6,
+        "l.d",
+        "WW"
+      ],
+      [
+        6,
+        17,
+        "s.o",
+        "W?"
+      ],
+      [
+        13,
+        23,
+        "l.c",
+        "WW"
+      ],
+      [
+        15,
+        3,
+        "y.s",
+        "WW"
+      ]
+    ],
+    "uncertain": [
+      [
+        1,
+        10,
+        "l,c",
+        "??"
+      ],
+      [
+        5,
+        41,
+        "s,a",
+        "??"
+      ],
+      [
+        8,
+        41,
+        "l,s",
+        "JJ"
+      ],
+      [
+        10,
+        28,
+        "s,a",
+        "?J"
+      ],
+      [
+        14,
+        38,
+        "s,y",
+        "W?"
+      ]
+    ],
+    "upper": [
+      341.5,
+      339.5,
+      346.6,
+      344.6
+    ]
+  }
+}
