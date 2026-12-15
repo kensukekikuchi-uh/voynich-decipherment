@@ -1,0 +1,62 @@
+{
+ "protocol": "Primary shape and post hoc sound diagnostics as PLAN.md and BLIND.md. Qualitative first-pass scores from same-family model readers, separate contexts. Notes are concise paraphrases. No human readers or independent translation validation.",
+ "raw_photo": {
+  "source": "Yale MS408, 1006104, PIL xyxy 345,1392,1320,1524. Lower line only; no editions supplied.",
+  "responses": [
+   {
+    "id": "I",
+    "eva": "qokchor.da.dy.shey",
+    "clear_spaces": 3,
+    "uncertainty": "k over t; final r over s in first group; pale stray below da; sh distinguished from descending upper line.",
+    "prior": "Lines 1 and 10 known, not 13."
+   },
+   {
+    "id": "II",
+    "eva": "qokchor.da.dy.shey",
+    "clear_spaces": 3,
+    "uncertainty": "First final r? Second final a? (possibly e+stroke); open y; shey or chey due to overlaid stroke.",
+    "prior": "Automated transcription counts and anonymous plant pictures may include face. No concrete memory of this place."
+   }
+  ]
+ },
+ "blind_sound": {
+  "source": "A through L and last field from packet.json only. Prompt stated that one was a deliberately simple synthetic sample and at most one other was claimed as English. Letter order retained; u/v but no external reference. None reported knowing the specific claim.",
+  "central_reading_of_K": "in the dale / the men / [presru] / the site",
+  "all_responses": [
+   {
+    "id": "III",
+    "control": "K",
+    "control_gloss": "preserve: u/v plus omitted vowels",
+    "historical_selection": null,
+    "remarks": "Fragments F ing, D hell, H am and C repetition; no connected clause.",
+    "semantic_hints": []
+   },
+   {
+    "id": "IV",
+    "control": "K",
+    "control_gloss": "verb slot only",
+    "historical_selection": null,
+    "remarks": "C a hart twice; F at / a / hilh (perhaps hill). No connected clause.",
+    "semantic_hints": [
+     "hill?"
+    ]
+   },
+   {
+    "id": "V",
+    "control": "K",
+    "control_gloss": "verb slot only",
+    "historical_selection": null,
+    "remarks": "Relative possibility F ing.hini.hir.nsreha.presru.ata.hilh (older hir), H run; no connected clause.",
+    "semantic_hints": []
+   }
+  ],
+  "predeclared_words": [
+   "iron",
+   "Syria",
+   "hill"
+  ],
+  "control_selected": 3,
+  "nonsynthetic_selected": 0,
+  "correct_nonsynthetic_with_two_or_more_words": 0
+ }
+}
