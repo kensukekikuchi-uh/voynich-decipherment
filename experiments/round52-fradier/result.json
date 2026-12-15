@@ -1,0 +1,3858 @@
+{
+  "registered_fixed_faces": {
+    "herbal": [
+      "f21r",
+      "f21v",
+      "f49r",
+      "f49v"
+    ],
+    "bathing": [
+      "f77r",
+      "f77v",
+      "f84r",
+      "f84v"
+    ],
+    "stars": [
+      "f106r",
+      "f106v",
+      "f113r",
+      "f113v"
+    ]
+  },
+  "sets": {
+    "ZL3b": {
+      "strict": {
+        "named_examples_presence": {
+          "f18r": {
+            "exact_witnesses": 5,
+            "tested": 6,
+            "positions": [
+              [
+                "pdrairdy",
+                1,
+                [
+                  [
+                    "f18r",
+                    1,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "darod",
+                0,
+                []
+              ],
+              [
+                "chol",
+                2,
+                [
+                  [
+                    "f18r",
+                    2,
+                    1
+                  ],
+                  [
+                    "f18r",
+                    9,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "daiin",
+                2,
+                [
+                  [
+                    "f18r",
+                    2,
+                    5
+                  ],
+                  [
+                    "f18r",
+                    12,
+                    3
+                  ]
+                ]
+              ],
+              [
+                "qokchol",
+                3,
+                [
+                  [
+                    "f18r",
+                    2,
+                    2
+                  ],
+                  [
+                    "f18r",
+                    3,
+                    5
+                  ],
+                  [
+                    "f18r",
+                    10,
+                    3
+                  ]
+                ]
+              ],
+              [
+                "ytol",
+                1,
+                [
+                  [
+                    "f18r",
+                    6,
+                    4
+                  ]
+                ]
+              ]
+            ]
+          },
+          "f67v": {
+            "exact_witnesses": 4,
+            "tested": 6,
+            "positions": [
+              [
+                "kchet",
+                0,
+                []
+              ],
+              [
+                "shor",
+                0,
+                []
+              ],
+              [
+                "okor",
+                1,
+                [
+                  [
+                    "f67v2",
+                    4,
+                    4
+                  ]
+                ]
+              ],
+              [
+                "okeey",
+                1,
+                [
+                  [
+                    "f67v2",
+                    5,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "salal",
+                1,
+                [
+                  [
+                    "f67v2",
+                    5,
+                    3
+                  ]
+                ]
+              ],
+              [
+                "daiin",
+                2,
+                [
+                  [
+                    "f67v2",
+                    4,
+                    1
+                  ],
+                  [
+                    "f67v1",
+                    21,
+                    3
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        "specific_example_baseline": {
+          "otararain": {
+            "n": 1,
+            "physical_numbered_leaves": 1,
+            "example_visual_positions": [
+              [
+                "f67v2",
+                2,
+                "La",
+                1,
+                1
+              ]
+            ]
+          },
+          "darod": {
+            "n": 0,
+            "physical_numbered_leaves": 0,
+            "example_visual_positions": []
+          }
+        },
+        "candidate_larger_orthographies_not_matches": [
+          [
+            "f18r",
+            1,
+            "P0",
+            "darod",
+            [
+              "darod{cf}"
+            ]
+          ]
+        ],
+        "table_example_attestations": {
+          "total_rows": 55,
+          "counts": {
+            "f18r": {
+              "tested": 36,
+              "present": 14
+            },
+            "f67v": {
+              "tested": 24,
+              "present": 9
+            }
+          },
+          "extra_excluded_indices": [
+            [
+              2,
+              "not_ascii",
+              [
+                "f67v"
+              ]
+            ],
+            [
+              19,
+              "not_ascii",
+              [
+                "f18r",
+                "f67v"
+              ]
+            ]
+          ],
+          "whole_manuscript_row_outcome": {
+            "strict_multi_face": 27,
+            "strict_single_face": 15,
+            "strict_absent_all": 11,
+            "not_lower_ascii_when_case_folded": 2,
+            "case_only_normalized": 3
+          }
+        },
+        "illustrative_sequence_checks": {
+          "f18r": {
+            "sample_length": 11,
+            "full_exact_within_unbroken_locus": [],
+            "longest_exact_span_length": 2,
+            "span_positions": [
+              [
+                "f18r",
+                1,
+                1,
+                3,
+                3,
+                2
+              ]
+            ],
+            "ordered_subsequence_lengths": {
+              "f18r": 6
+            }
+          },
+          "f67v": {
+            "sample_length": 7,
+            "full_exact_within_unbroken_locus": [],
+            "longest_exact_span_length": 0,
+            "span_positions": [],
+            "ordered_subsequence_lengths": {
+              "f67v1": 0,
+              "f67v2": 0
+            }
+          }
+        },
+        "held_positions_full": {
+          "physical_P0_lines": 401,
+          "explicit_paragraph_end_marks": 85,
+          "singleton_or_empty_lines_excluded": 0,
+          "unreadable_last_cell_of_multirow": 62,
+          "metrics": {
+            "first": {
+              "denominator": 351,
+              "daiin": 14,
+              "aiin": 0,
+              "chol": 2,
+              "qo_initial_prefix": 56
+            },
+            "interior": {
+              "denominator": 2294,
+              "daiin": 32,
+              "aiin": 25,
+              "chol": 18,
+              "qo_initial_prefix": 480
+            },
+            "last": {
+              "denominator": 339,
+              "daiin": 11,
+              "aiin": 1,
+              "chol": 0,
+              "qo_initial_prefix": 49
+            },
+            "p_end_last": {
+              "denominator": 74,
+              "daiin": 2,
+              "aiin": 1,
+              "chol": 0,
+              "qo_initial_prefix": 5
+            },
+            "other_last": {
+              "denominator": 265,
+              "daiin": 9,
+              "aiin": 0,
+              "chol": 0,
+              "qo_initial_prefix": 44
+            }
+          }
+        },
+        "held_positions_by_section": {
+          "herbal": {
+            "physical_P0_lines": 67,
+            "explicit_paragraph_end_marks": 10,
+            "singleton_or_empty_lines_excluded": 0,
+            "unreadable_last_cell_of_multirow": 11,
+            "metrics": {
+              "first": {
+                "denominator": 54,
+                "daiin": 0,
+                "aiin": 0,
+                "chol": 1,
+                "qo_initial_prefix": 9
+              },
+              "interior": {
+                "denominator": 231,
+                "daiin": 15,
+                "aiin": 0,
+                "chol": 10,
+                "qo_initial_prefix": 20
+              },
+              "last": {
+                "denominator": 56,
+                "daiin": 7,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 5
+              },
+              "p_end_last": {
+                "denominator": 10,
+                "daiin": 2,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 0
+              },
+              "other_last": {
+                "denominator": 46,
+                "daiin": 5,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 5
+              }
+            }
+          },
+          "bathing": {
+            "physical_P0_lines": 140,
+            "explicit_paragraph_end_marks": 14,
+            "singleton_or_empty_lines_excluded": 0,
+            "unreadable_last_cell_of_multirow": 19,
+            "metrics": {
+              "first": {
+                "denominator": 128,
+                "daiin": 6,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 44
+              },
+              "interior": {
+                "denominator": 811,
+                "daiin": 13,
+                "aiin": 3,
+                "chol": 2,
+                "qo_initial_prefix": 235
+              },
+              "last": {
+                "denominator": 121,
+                "daiin": 4,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 24
+              },
+              "p_end_last": {
+                "denominator": 12,
+                "daiin": 0,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 3
+              },
+              "other_last": {
+                "denominator": 109,
+                "daiin": 4,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 21
+              }
+            }
+          },
+          "stars": {
+            "physical_P0_lines": 194,
+            "explicit_paragraph_end_marks": 61,
+            "singleton_or_empty_lines_excluded": 0,
+            "unreadable_last_cell_of_multirow": 32,
+            "metrics": {
+              "first": {
+                "denominator": 169,
+                "daiin": 8,
+                "aiin": 0,
+                "chol": 1,
+                "qo_initial_prefix": 3
+              },
+              "interior": {
+                "denominator": 1252,
+                "daiin": 4,
+                "aiin": 22,
+                "chol": 6,
+                "qo_initial_prefix": 225
+              },
+              "last": {
+                "denominator": 162,
+                "daiin": 0,
+                "aiin": 1,
+                "chol": 0,
+                "qo_initial_prefix": 20
+              },
+              "p_end_last": {
+                "denominator": 52,
+                "daiin": 0,
+                "aiin": 1,
+                "chol": 0,
+                "qo_initial_prefix": 2
+              },
+              "other_last": {
+                "denominator": 110,
+                "daiin": 0,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 18
+              }
+            }
+          }
+        },
+        "held_positions_by_face": {
+          "herbal": {
+            "f21r": {
+              "physical_P0_lines": 12,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 10,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "interior": {
+                  "denominator": 60,
+                  "daiin": 3,
+                  "aiin": 0,
+                  "chol": 4,
+                  "qo_initial_prefix": 10
+                },
+                "last": {
+                  "denominator": 12,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 9,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                }
+              }
+            },
+            "f21v": {
+              "physical_P0_lines": 8,
+              "explicit_paragraph_end_marks": 1,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 8,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "interior": {
+                  "denominator": 37,
+                  "daiin": 4,
+                  "aiin": 0,
+                  "chol": 2,
+                  "qo_initial_prefix": 5
+                },
+                "last": {
+                  "denominator": 8,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "p_end_last": {
+                  "denominator": 1,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 7,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                }
+              }
+            },
+            "f49r": {
+              "physical_P0_lines": 21,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 4,
+              "metrics": {
+                "first": {
+                  "denominator": 13,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                },
+                "interior": {
+                  "denominator": 60,
+                  "daiin": 3,
+                  "aiin": 0,
+                  "chol": 1,
+                  "qo_initial_prefix": 4
+                },
+                "last": {
+                  "denominator": 17,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 4
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 14,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 4
+                }
+              }
+            },
+            "f49v": {
+              "physical_P0_lines": 26,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 7,
+              "metrics": {
+                "first": {
+                  "denominator": 23,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 1,
+                  "qo_initial_prefix": 5
+                },
+                "interior": {
+                  "denominator": 74,
+                  "daiin": 5,
+                  "aiin": 0,
+                  "chol": 3,
+                  "qo_initial_prefix": 1
+                },
+                "last": {
+                  "denominator": 19,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 16,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                }
+              }
+            }
+          },
+          "bathing": {
+            "f77r": {
+              "physical_P0_lines": 40,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 5,
+              "metrics": {
+                "first": {
+                  "denominator": 36,
+                  "daiin": 4,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 14
+                },
+                "interior": {
+                  "denominator": 201,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 1,
+                  "qo_initial_prefix": 77
+                },
+                "last": {
+                  "denominator": 35,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 10
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 32,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 9
+                }
+              }
+            },
+            "f77v": {
+              "physical_P0_lines": 37,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 4,
+              "metrics": {
+                "first": {
+                  "denominator": 33,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 9
+                },
+                "interior": {
+                  "denominator": 219,
+                  "daiin": 5,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 77
+                },
+                "last": {
+                  "denominator": 33,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 30,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                }
+              }
+            },
+            "f84r": {
+              "physical_P0_lines": 24,
+              "explicit_paragraph_end_marks": 5,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 8,
+              "metrics": {
+                "first": {
+                  "denominator": 23,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 8
+                },
+                "interior": {
+                  "denominator": 182,
+                  "daiin": 3,
+                  "aiin": 1,
+                  "chol": 1,
+                  "qo_initial_prefix": 41
+                },
+                "last": {
+                  "denominator": 16,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 13,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                }
+              }
+            },
+            "f84v": {
+              "physical_P0_lines": 39,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 2,
+              "metrics": {
+                "first": {
+                  "denominator": 36,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 13
+                },
+                "interior": {
+                  "denominator": 209,
+                  "daiin": 5,
+                  "aiin": 2,
+                  "chol": 0,
+                  "qo_initial_prefix": 40
+                },
+                "last": {
+                  "denominator": 37,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 7
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 2
+                },
+                "other_last": {
+                  "denominator": 34,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 5
+                }
+              }
+            }
+          },
+          "stars": {
+            "f106r": {
+              "physical_P0_lines": 47,
+              "explicit_paragraph_end_marks": 15,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 6,
+              "metrics": {
+                "first": {
+                  "denominator": 44,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "interior": {
+                  "denominator": 276,
+                  "daiin": 2,
+                  "aiin": 6,
+                  "chol": 1,
+                  "qo_initial_prefix": 57
+                },
+                "last": {
+                  "denominator": 41,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 7
+                },
+                "p_end_last": {
+                  "denominator": 13,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 28,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                }
+              }
+            },
+            "f106v": {
+              "physical_P0_lines": 47,
+              "explicit_paragraph_end_marks": 15,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 7,
+              "metrics": {
+                "first": {
+                  "denominator": 40,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "interior": {
+                  "denominator": 292,
+                  "daiin": 0,
+                  "aiin": 5,
+                  "chol": 3,
+                  "qo_initial_prefix": 61
+                },
+                "last": {
+                  "denominator": 40,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 4
+                },
+                "p_end_last": {
+                  "denominator": 14,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 26,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                }
+              }
+            },
+            "f113r": {
+              "physical_P0_lines": 51,
+              "explicit_paragraph_end_marks": 16,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 6,
+              "metrics": {
+                "first": {
+                  "denominator": 44,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 1,
+                  "qo_initial_prefix": 0
+                },
+                "interior": {
+                  "denominator": 361,
+                  "daiin": 2,
+                  "aiin": 7,
+                  "chol": 2,
+                  "qo_initial_prefix": 57
+                },
+                "last": {
+                  "denominator": 45,
+                  "daiin": 0,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                },
+                "p_end_last": {
+                  "denominator": 14,
+                  "daiin": 0,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 31,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                }
+              }
+            },
+            "f113v": {
+              "physical_P0_lines": 49,
+              "explicit_paragraph_end_marks": 15,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 13,
+              "metrics": {
+                "first": {
+                  "denominator": 41,
+                  "daiin": 4,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 2
+                },
+                "interior": {
+                  "denominator": 323,
+                  "daiin": 0,
+                  "aiin": 4,
+                  "chol": 0,
+                  "qo_initial_prefix": 50
+                },
+                "last": {
+                  "denominator": 36,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                },
+                "p_end_last": {
+                  "denominator": 11,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 25,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                }
+              }
+            }
+          }
+        }
+      },
+      "comma_as_space": {
+        "named_examples_presence": {
+          "f18r": {
+            "exact_witnesses": 5,
+            "tested": 6,
+            "positions": [
+              [
+                "pdrairdy",
+                1,
+                [
+                  [
+                    "f18r",
+                    1,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "darod",
+                0,
+                []
+              ],
+              [
+                "chol",
+                2,
+                [
+                  [
+                    "f18r",
+                    2,
+                    1
+                  ],
+                  [
+                    "f18r",
+                    9,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "daiin",
+                2,
+                [
+                  [
+                    "f18r",
+                    2,
+                    5
+                  ],
+                  [
+                    "f18r",
+                    12,
+                    3
+                  ]
+                ]
+              ],
+              [
+                "qokchol",
+                3,
+                [
+                  [
+                    "f18r",
+                    2,
+                    2
+                  ],
+                  [
+                    "f18r",
+                    3,
+                    6
+                  ],
+                  [
+                    "f18r",
+                    10,
+                    3
+                  ]
+                ]
+              ],
+              [
+                "ytol",
+                1,
+                [
+                  [
+                    "f18r",
+                    6,
+                    4
+                  ]
+                ]
+              ]
+            ]
+          },
+          "f67v": {
+            "exact_witnesses": 4,
+            "tested": 6,
+            "positions": [
+              [
+                "kchet",
+                0,
+                []
+              ],
+              [
+                "shor",
+                0,
+                []
+              ],
+              [
+                "okor",
+                1,
+                [
+                  [
+                    "f67v2",
+                    4,
+                    4
+                  ]
+                ]
+              ],
+              [
+                "okeey",
+                1,
+                [
+                  [
+                    "f67v2",
+                    5,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "salal",
+                1,
+                [
+                  [
+                    "f67v2",
+                    5,
+                    3
+                  ]
+                ]
+              ],
+              [
+                "daiin",
+                2,
+                [
+                  [
+                    "f67v2",
+                    4,
+                    1
+                  ],
+                  [
+                    "f67v1",
+                    21,
+                    3
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        "specific_example_baseline": {
+          "otararain": {
+            "n": 1,
+            "physical_numbered_leaves": 1,
+            "example_visual_positions": [
+              [
+                "f67v2",
+                2,
+                "La",
+                1,
+                1
+              ]
+            ]
+          },
+          "darod": {
+            "n": 0,
+            "physical_numbered_leaves": 0,
+            "example_visual_positions": []
+          }
+        },
+        "candidate_larger_orthographies_not_matches": [
+          [
+            "f18r",
+            1,
+            "P0",
+            "darod",
+            [
+              "darod{cf}"
+            ]
+          ]
+        ],
+        "table_example_attestations": {
+          "total_rows": 55,
+          "counts": {
+            "f18r": {
+              "tested": 36,
+              "present": 15
+            },
+            "f67v": {
+              "tested": 24,
+              "present": 9
+            }
+          },
+          "extra_excluded_indices": [
+            [
+              2,
+              "not_ascii",
+              [
+                "f67v"
+              ]
+            ],
+            [
+              19,
+              "not_ascii",
+              [
+                "f18r",
+                "f67v"
+              ]
+            ]
+          ],
+          "whole_manuscript_row_outcome": {
+            "strict_multi_face": 27,
+            "strict_single_face": 15,
+            "strict_absent_all": 11,
+            "not_lower_ascii_when_case_folded": 2,
+            "case_only_normalized": 3
+          }
+        },
+        "illustrative_sequence_checks": {
+          "f18r": {
+            "sample_length": 11,
+            "full_exact_within_unbroken_locus": [],
+            "longest_exact_span_length": 2,
+            "span_positions": [
+              [
+                "f18r",
+                1,
+                1,
+                3,
+                3,
+                2
+              ]
+            ],
+            "ordered_subsequence_lengths": {
+              "f18r": 7
+            }
+          },
+          "f67v": {
+            "sample_length": 7,
+            "full_exact_within_unbroken_locus": [],
+            "longest_exact_span_length": 0,
+            "span_positions": [],
+            "ordered_subsequence_lengths": {
+              "f67v1": 0,
+              "f67v2": 0
+            }
+          }
+        },
+        "held_positions_full": {
+          "physical_P0_lines": 401,
+          "explicit_paragraph_end_marks": 85,
+          "singleton_or_empty_lines_excluded": 0,
+          "unreadable_last_cell_of_multirow": 15,
+          "metrics": {
+            "first": {
+              "denominator": 383,
+              "daiin": 15,
+              "aiin": 0,
+              "chol": 2,
+              "qo_initial_prefix": 59
+            },
+            "interior": {
+              "denominator": 2729,
+              "daiin": 39,
+              "aiin": 50,
+              "chol": 23,
+              "qo_initial_prefix": 508
+            },
+            "last": {
+              "denominator": 386,
+              "daiin": 12,
+              "aiin": 4,
+              "chol": 0,
+              "qo_initial_prefix": 49
+            },
+            "p_end_last": {
+              "denominator": 83,
+              "daiin": 3,
+              "aiin": 3,
+              "chol": 0,
+              "qo_initial_prefix": 5
+            },
+            "other_last": {
+              "denominator": 303,
+              "daiin": 9,
+              "aiin": 1,
+              "chol": 0,
+              "qo_initial_prefix": 44
+            }
+          }
+        },
+        "held_positions_by_section": {
+          "herbal": {
+            "physical_P0_lines": 67,
+            "explicit_paragraph_end_marks": 10,
+            "singleton_or_empty_lines_excluded": 0,
+            "unreadable_last_cell_of_multirow": 4,
+            "metrics": {
+              "first": {
+                "denominator": 60,
+                "daiin": 0,
+                "aiin": 0,
+                "chol": 1,
+                "qo_initial_prefix": 11
+              },
+              "interior": {
+                "denominator": 279,
+                "daiin": 18,
+                "aiin": 0,
+                "chol": 13,
+                "qo_initial_prefix": 21
+              },
+              "last": {
+                "denominator": 63,
+                "daiin": 7,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 5
+              },
+              "p_end_last": {
+                "denominator": 10,
+                "daiin": 2,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 0
+              },
+              "other_last": {
+                "denominator": 53,
+                "daiin": 5,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 5
+              }
+            }
+          },
+          "bathing": {
+            "physical_P0_lines": 140,
+            "explicit_paragraph_end_marks": 14,
+            "singleton_or_empty_lines_excluded": 0,
+            "unreadable_last_cell_of_multirow": 4,
+            "metrics": {
+              "first": {
+                "denominator": 134,
+                "daiin": 7,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 45
+              },
+              "interior": {
+                "denominator": 958,
+                "daiin": 17,
+                "aiin": 4,
+                "chol": 2,
+                "qo_initial_prefix": 251
+              },
+              "last": {
+                "denominator": 136,
+                "daiin": 4,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 24
+              },
+              "p_end_last": {
+                "denominator": 14,
+                "daiin": 0,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 3
+              },
+              "other_last": {
+                "denominator": 122,
+                "daiin": 4,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 21
+              }
+            }
+          },
+          "stars": {
+            "physical_P0_lines": 194,
+            "explicit_paragraph_end_marks": 61,
+            "singleton_or_empty_lines_excluded": 0,
+            "unreadable_last_cell_of_multirow": 7,
+            "metrics": {
+              "first": {
+                "denominator": 189,
+                "daiin": 8,
+                "aiin": 0,
+                "chol": 1,
+                "qo_initial_prefix": 3
+              },
+              "interior": {
+                "denominator": 1492,
+                "daiin": 4,
+                "aiin": 46,
+                "chol": 8,
+                "qo_initial_prefix": 236
+              },
+              "last": {
+                "denominator": 187,
+                "daiin": 1,
+                "aiin": 4,
+                "chol": 0,
+                "qo_initial_prefix": 20
+              },
+              "p_end_last": {
+                "denominator": 59,
+                "daiin": 1,
+                "aiin": 3,
+                "chol": 0,
+                "qo_initial_prefix": 2
+              },
+              "other_last": {
+                "denominator": 128,
+                "daiin": 0,
+                "aiin": 1,
+                "chol": 0,
+                "qo_initial_prefix": 18
+              }
+            }
+          }
+        },
+        "held_positions_by_face": {
+          "herbal": {
+            "f21r": {
+              "physical_P0_lines": 12,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 12,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "interior": {
+                  "denominator": 79,
+                  "daiin": 3,
+                  "aiin": 0,
+                  "chol": 5,
+                  "qo_initial_prefix": 10
+                },
+                "last": {
+                  "denominator": 12,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 9,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                }
+              }
+            },
+            "f21v": {
+              "physical_P0_lines": 8,
+              "explicit_paragraph_end_marks": 1,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 8,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "interior": {
+                  "denominator": 42,
+                  "daiin": 4,
+                  "aiin": 0,
+                  "chol": 2,
+                  "qo_initial_prefix": 5
+                },
+                "last": {
+                  "denominator": 8,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "p_end_last": {
+                  "denominator": 1,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 7,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                }
+              }
+            },
+            "f49r": {
+              "physical_P0_lines": 21,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 1,
+              "metrics": {
+                "first": {
+                  "denominator": 16,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                },
+                "interior": {
+                  "denominator": 68,
+                  "daiin": 3,
+                  "aiin": 0,
+                  "chol": 2,
+                  "qo_initial_prefix": 5
+                },
+                "last": {
+                  "denominator": 20,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 4
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 17,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 4
+                }
+              }
+            },
+            "f49v": {
+              "physical_P0_lines": 26,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 3,
+              "metrics": {
+                "first": {
+                  "denominator": 24,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 1,
+                  "qo_initial_prefix": 6
+                },
+                "interior": {
+                  "denominator": 90,
+                  "daiin": 8,
+                  "aiin": 0,
+                  "chol": 4,
+                  "qo_initial_prefix": 1
+                },
+                "last": {
+                  "denominator": 23,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 20,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                }
+              }
+            }
+          },
+          "bathing": {
+            "f77r": {
+              "physical_P0_lines": 40,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 2,
+              "metrics": {
+                "first": {
+                  "denominator": 40,
+                  "daiin": 5,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 14
+                },
+                "interior": {
+                  "denominator": 236,
+                  "daiin": 0,
+                  "aiin": 1,
+                  "chol": 1,
+                  "qo_initial_prefix": 84
+                },
+                "last": {
+                  "denominator": 38,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 10
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 35,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 9
+                }
+              }
+            },
+            "f77v": {
+              "physical_P0_lines": 37,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 2,
+              "metrics": {
+                "first": {
+                  "denominator": 34,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 10
+                },
+                "interior": {
+                  "denominator": 244,
+                  "daiin": 5,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 79
+                },
+                "last": {
+                  "denominator": 35,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 32,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                }
+              }
+            },
+            "f84r": {
+              "physical_P0_lines": 24,
+              "explicit_paragraph_end_marks": 5,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 23,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 8
+                },
+                "interior": {
+                  "denominator": 236,
+                  "daiin": 4,
+                  "aiin": 1,
+                  "chol": 1,
+                  "qo_initial_prefix": 46
+                },
+                "last": {
+                  "denominator": 24,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "p_end_last": {
+                  "denominator": 5,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 19,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                }
+              }
+            },
+            "f84v": {
+              "physical_P0_lines": 39,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 37,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 13
+                },
+                "interior": {
+                  "denominator": 242,
+                  "daiin": 8,
+                  "aiin": 2,
+                  "chol": 0,
+                  "qo_initial_prefix": 42
+                },
+                "last": {
+                  "denominator": 39,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 7
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 2
+                },
+                "other_last": {
+                  "denominator": 36,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 5
+                }
+              }
+            }
+          },
+          "stars": {
+            "f106r": {
+              "physical_P0_lines": 47,
+              "explicit_paragraph_end_marks": 15,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 2,
+              "metrics": {
+                "first": {
+                  "denominator": 46,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "interior": {
+                  "denominator": 333,
+                  "daiin": 2,
+                  "aiin": 13,
+                  "chol": 1,
+                  "qo_initial_prefix": 60
+                },
+                "last": {
+                  "denominator": 45,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 7
+                },
+                "p_end_last": {
+                  "denominator": 15,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 30,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                }
+              }
+            },
+            "f106v": {
+              "physical_P0_lines": 47,
+              "explicit_paragraph_end_marks": 15,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 1,
+              "metrics": {
+                "first": {
+                  "denominator": 46,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "interior": {
+                  "denominator": 345,
+                  "daiin": 0,
+                  "aiin": 10,
+                  "chol": 3,
+                  "qo_initial_prefix": 62
+                },
+                "last": {
+                  "denominator": 46,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 4
+                },
+                "p_end_last": {
+                  "denominator": 15,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 31,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                }
+              }
+            },
+            "f113r": {
+              "physical_P0_lines": 51,
+              "explicit_paragraph_end_marks": 16,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 2,
+              "metrics": {
+                "first": {
+                  "denominator": 50,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 1,
+                  "qo_initial_prefix": 0
+                },
+                "interior": {
+                  "denominator": 419,
+                  "daiin": 2,
+                  "aiin": 12,
+                  "chol": 4,
+                  "qo_initial_prefix": 60
+                },
+                "last": {
+                  "denominator": 49,
+                  "daiin": 0,
+                  "aiin": 2,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                },
+                "p_end_last": {
+                  "denominator": 15,
+                  "daiin": 0,
+                  "aiin": 2,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 34,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                }
+              }
+            },
+            "f113v": {
+              "physical_P0_lines": 49,
+              "explicit_paragraph_end_marks": 15,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 2,
+              "metrics": {
+                "first": {
+                  "denominator": 47,
+                  "daiin": 4,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 2
+                },
+                "interior": {
+                  "denominator": 395,
+                  "daiin": 0,
+                  "aiin": 11,
+                  "chol": 0,
+                  "qo_initial_prefix": 54
+                },
+                "last": {
+                  "denominator": 47,
+                  "daiin": 1,
+                  "aiin": 2,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                },
+                "p_end_last": {
+                  "denominator": 14,
+                  "daiin": 1,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 33,
+                  "daiin": 0,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "IT2a": {
+      "strict": {
+        "named_examples_presence": {
+          "f18r": {
+            "exact_witnesses": 5,
+            "tested": 6,
+            "positions": [
+              [
+                "pdrairdy",
+                1,
+                [
+                  [
+                    "f18r",
+                    1,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "darod",
+                0,
+                []
+              ],
+              [
+                "chol",
+                2,
+                [
+                  [
+                    "f18r",
+                    2,
+                    1
+                  ],
+                  [
+                    "f18r",
+                    9,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "daiin",
+                2,
+                [
+                  [
+                    "f18r",
+                    2,
+                    5
+                  ],
+                  [
+                    "f18r",
+                    12,
+                    3
+                  ]
+                ]
+              ],
+              [
+                "qokchol",
+                3,
+                [
+                  [
+                    "f18r",
+                    2,
+                    2
+                  ],
+                  [
+                    "f18r",
+                    3,
+                    5
+                  ],
+                  [
+                    "f18r",
+                    10,
+                    3
+                  ]
+                ]
+              ],
+              [
+                "ytol",
+                1,
+                [
+                  [
+                    "f18r",
+                    6,
+                    4
+                  ]
+                ]
+              ]
+            ]
+          },
+          "f67v": {
+            "exact_witnesses": 3,
+            "tested": 6,
+            "positions": [
+              [
+                "kchet",
+                0,
+                []
+              ],
+              [
+                "shor",
+                0,
+                []
+              ],
+              [
+                "okor",
+                2,
+                [
+                  [
+                    "f67v2",
+                    4,
+                    4
+                  ],
+                  [
+                    "f67v1",
+                    25,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "okeey",
+                2,
+                [
+                  [
+                    "f67v2",
+                    5,
+                    1
+                  ],
+                  [
+                    "f67v1",
+                    26,
+                    3
+                  ]
+                ]
+              ],
+              [
+                "salal",
+                0,
+                []
+              ],
+              [
+                "daiin",
+                2,
+                [
+                  [
+                    "f67v2",
+                    4,
+                    1
+                  ],
+                  [
+                    "f67v1",
+                    21,
+                    3
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        "specific_example_baseline": {
+          "otararain": {
+            "n": 1,
+            "physical_numbered_leaves": 1,
+            "example_visual_positions": [
+              [
+                "f67v2",
+                2,
+                "La",
+                1,
+                1
+              ]
+            ]
+          },
+          "darod": {
+            "n": 0,
+            "physical_numbered_leaves": 0,
+            "example_visual_positions": []
+          }
+        },
+        "candidate_larger_orthographies_not_matches": [
+          [
+            "f18r",
+            1,
+            "P0",
+            "darod",
+            [
+              "darodsf"
+            ]
+          ],
+          [
+            "f67v2",
+            5,
+            "Pb",
+            "salal",
+            [
+              "osalal"
+            ]
+          ]
+        ],
+        "table_example_attestations": {
+          "total_rows": 55,
+          "counts": {
+            "f18r": {
+              "tested": 36,
+              "present": 13
+            },
+            "f67v": {
+              "tested": 24,
+              "present": 4
+            }
+          },
+          "extra_excluded_indices": [
+            [
+              2,
+              "not_ascii",
+              [
+                "f67v"
+              ]
+            ],
+            [
+              19,
+              "not_ascii",
+              [
+                "f18r",
+                "f67v"
+              ]
+            ]
+          ],
+          "whole_manuscript_row_outcome": {
+            "strict_multi_face": 28,
+            "strict_single_face": 7,
+            "strict_absent_all": 18,
+            "not_lower_ascii_when_case_folded": 2,
+            "case_only_normalized": 3
+          }
+        },
+        "illustrative_sequence_checks": {
+          "f18r": {
+            "sample_length": 11,
+            "full_exact_within_unbroken_locus": [],
+            "longest_exact_span_length": 2,
+            "span_positions": [
+              [
+                "f18r",
+                1,
+                1,
+                3,
+                3,
+                2
+              ]
+            ],
+            "ordered_subsequence_lengths": {
+              "f18r": 6
+            }
+          },
+          "f67v": {
+            "sample_length": 7,
+            "full_exact_within_unbroken_locus": [],
+            "longest_exact_span_length": 0,
+            "span_positions": [],
+            "ordered_subsequence_lengths": {
+              "f67v1": 0,
+              "f67v2": 0
+            }
+          }
+        },
+        "held_positions_full": {
+          "physical_P0_lines": 400,
+          "explicit_paragraph_end_marks": 83,
+          "singleton_or_empty_lines_excluded": 0,
+          "unreadable_last_cell_of_multirow": 0,
+          "metrics": {
+            "first": {
+              "denominator": 399,
+              "daiin": 15,
+              "aiin": 0,
+              "chol": 2,
+              "qo_initial_prefix": 64
+            },
+            "interior": {
+              "denominator": 2715,
+              "daiin": 41,
+              "aiin": 48,
+              "chol": 23,
+              "qo_initial_prefix": 505
+            },
+            "last": {
+              "denominator": 400,
+              "daiin": 13,
+              "aiin": 2,
+              "chol": 0,
+              "qo_initial_prefix": 51
+            },
+            "p_end_last": {
+              "denominator": 83,
+              "daiin": 2,
+              "aiin": 1,
+              "chol": 0,
+              "qo_initial_prefix": 4
+            },
+            "other_last": {
+              "denominator": 317,
+              "daiin": 11,
+              "aiin": 1,
+              "chol": 0,
+              "qo_initial_prefix": 47
+            }
+          }
+        },
+        "held_positions_by_section": {
+          "herbal": {
+            "physical_P0_lines": 67,
+            "explicit_paragraph_end_marks": 10,
+            "singleton_or_empty_lines_excluded": 0,
+            "unreadable_last_cell_of_multirow": 0,
+            "metrics": {
+              "first": {
+                "denominator": 67,
+                "daiin": 0,
+                "aiin": 0,
+                "chol": 1,
+                "qo_initial_prefix": 15
+              },
+              "interior": {
+                "denominator": 273,
+                "daiin": 16,
+                "aiin": 1,
+                "chol": 13,
+                "qo_initial_prefix": 21
+              },
+              "last": {
+                "denominator": 67,
+                "daiin": 9,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 7
+              },
+              "p_end_last": {
+                "denominator": 10,
+                "daiin": 2,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 0
+              },
+              "other_last": {
+                "denominator": 57,
+                "daiin": 7,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 7
+              }
+            }
+          },
+          "bathing": {
+            "physical_P0_lines": 140,
+            "explicit_paragraph_end_marks": 12,
+            "singleton_or_empty_lines_excluded": 0,
+            "unreadable_last_cell_of_multirow": 0,
+            "metrics": {
+              "first": {
+                "denominator": 140,
+                "daiin": 7,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 46
+              },
+              "interior": {
+                "denominator": 958,
+                "daiin": 18,
+                "aiin": 2,
+                "chol": 2,
+                "qo_initial_prefix": 249
+              },
+              "last": {
+                "denominator": 140,
+                "daiin": 4,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 25
+              },
+              "p_end_last": {
+                "denominator": 12,
+                "daiin": 0,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 2
+              },
+              "other_last": {
+                "denominator": 128,
+                "daiin": 4,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 23
+              }
+            }
+          },
+          "stars": {
+            "physical_P0_lines": 193,
+            "explicit_paragraph_end_marks": 61,
+            "singleton_or_empty_lines_excluded": 0,
+            "unreadable_last_cell_of_multirow": 0,
+            "metrics": {
+              "first": {
+                "denominator": 192,
+                "daiin": 8,
+                "aiin": 0,
+                "chol": 1,
+                "qo_initial_prefix": 3
+              },
+              "interior": {
+                "denominator": 1484,
+                "daiin": 7,
+                "aiin": 45,
+                "chol": 8,
+                "qo_initial_prefix": 235
+              },
+              "last": {
+                "denominator": 193,
+                "daiin": 0,
+                "aiin": 2,
+                "chol": 0,
+                "qo_initial_prefix": 19
+              },
+              "p_end_last": {
+                "denominator": 61,
+                "daiin": 0,
+                "aiin": 1,
+                "chol": 0,
+                "qo_initial_prefix": 2
+              },
+              "other_last": {
+                "denominator": 132,
+                "daiin": 0,
+                "aiin": 1,
+                "chol": 0,
+                "qo_initial_prefix": 17
+              }
+            }
+          }
+        },
+        "held_positions_by_face": {
+          "herbal": {
+            "f21r": {
+              "physical_P0_lines": 12,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 12,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "interior": {
+                  "denominator": 71,
+                  "daiin": 3,
+                  "aiin": 0,
+                  "chol": 4,
+                  "qo_initial_prefix": 10
+                },
+                "last": {
+                  "denominator": 12,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 9,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                }
+              }
+            },
+            "f21v": {
+              "physical_P0_lines": 8,
+              "explicit_paragraph_end_marks": 1,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 8,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "interior": {
+                  "denominator": 40,
+                  "daiin": 4,
+                  "aiin": 0,
+                  "chol": 2,
+                  "qo_initial_prefix": 5
+                },
+                "last": {
+                  "denominator": 8,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "p_end_last": {
+                  "denominator": 1,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 7,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                }
+              }
+            },
+            "f49r": {
+              "physical_P0_lines": 21,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 21,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 5
+                },
+                "interior": {
+                  "denominator": 72,
+                  "daiin": 3,
+                  "aiin": 0,
+                  "chol": 3,
+                  "qo_initial_prefix": 5
+                },
+                "last": {
+                  "denominator": 21,
+                  "daiin": 4,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 5
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 18,
+                  "daiin": 4,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 5
+                }
+              }
+            },
+            "f49v": {
+              "physical_P0_lines": 26,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 26,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 1,
+                  "qo_initial_prefix": 8
+                },
+                "interior": {
+                  "denominator": 90,
+                  "daiin": 6,
+                  "aiin": 1,
+                  "chol": 4,
+                  "qo_initial_prefix": 1
+                },
+                "last": {
+                  "denominator": 26,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 2
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 23,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 2
+                }
+              }
+            }
+          },
+          "bathing": {
+            "f77r": {
+              "physical_P0_lines": 40,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 40,
+                  "daiin": 5,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 14
+                },
+                "interior": {
+                  "denominator": 235,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 1,
+                  "qo_initial_prefix": 84
+                },
+                "last": {
+                  "denominator": 40,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 11
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 37,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 10
+                }
+              }
+            },
+            "f77v": {
+              "physical_P0_lines": 37,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 37,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 11
+                },
+                "interior": {
+                  "denominator": 251,
+                  "daiin": 5,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 79
+                },
+                "last": {
+                  "denominator": 37,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 34,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                }
+              }
+            },
+            "f84r": {
+              "physical_P0_lines": 24,
+              "explicit_paragraph_end_marks": 4,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 24,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 8
+                },
+                "interior": {
+                  "denominator": 232,
+                  "daiin": 5,
+                  "aiin": 1,
+                  "chol": 1,
+                  "qo_initial_prefix": 44
+                },
+                "last": {
+                  "denominator": 24,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "p_end_last": {
+                  "denominator": 4,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 20,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                }
+              }
+            },
+            "f84v": {
+              "physical_P0_lines": 39,
+              "explicit_paragraph_end_marks": 2,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 39,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 13
+                },
+                "interior": {
+                  "denominator": 240,
+                  "daiin": 8,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 42
+                },
+                "last": {
+                  "denominator": 39,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 7
+                },
+                "p_end_last": {
+                  "denominator": 2,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 37,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                }
+              }
+            }
+          },
+          "stars": {
+            "f106r": {
+              "physical_P0_lines": 46,
+              "explicit_paragraph_end_marks": 15,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 46,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "interior": {
+                  "denominator": 329,
+                  "daiin": 3,
+                  "aiin": 14,
+                  "chol": 2,
+                  "qo_initial_prefix": 61
+                },
+                "last": {
+                  "denominator": 46,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                },
+                "p_end_last": {
+                  "denominator": 15,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 31,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 5
+                }
+              }
+            },
+            "f106v": {
+              "physical_P0_lines": 47,
+              "explicit_paragraph_end_marks": 15,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 47,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "interior": {
+                  "denominator": 355,
+                  "daiin": 1,
+                  "aiin": 9,
+                  "chol": 3,
+                  "qo_initial_prefix": 61
+                },
+                "last": {
+                  "denominator": 47,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 4
+                },
+                "p_end_last": {
+                  "denominator": 15,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 32,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                }
+              }
+            },
+            "f113r": {
+              "physical_P0_lines": 51,
+              "explicit_paragraph_end_marks": 16,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 51,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 1,
+                  "qo_initial_prefix": 0
+                },
+                "interior": {
+                  "denominator": 416,
+                  "daiin": 3,
+                  "aiin": 12,
+                  "chol": 3,
+                  "qo_initial_prefix": 60
+                },
+                "last": {
+                  "denominator": 51,
+                  "daiin": 0,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                },
+                "p_end_last": {
+                  "denominator": 16,
+                  "daiin": 0,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 35,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                }
+              }
+            },
+            "f113v": {
+              "physical_P0_lines": 49,
+              "explicit_paragraph_end_marks": 15,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 48,
+                  "daiin": 4,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 2
+                },
+                "interior": {
+                  "denominator": 384,
+                  "daiin": 0,
+                  "aiin": 10,
+                  "chol": 0,
+                  "qo_initial_prefix": 53
+                },
+                "last": {
+                  "denominator": 49,
+                  "daiin": 0,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                },
+                "p_end_last": {
+                  "denominator": 15,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 34,
+                  "daiin": 0,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                }
+              }
+            }
+          }
+        }
+      },
+      "comma_as_space": {
+        "named_examples_presence": {
+          "f18r": {
+            "exact_witnesses": 5,
+            "tested": 6,
+            "positions": [
+              [
+                "pdrairdy",
+                1,
+                [
+                  [
+                    "f18r",
+                    1,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "darod",
+                0,
+                []
+              ],
+              [
+                "chol",
+                2,
+                [
+                  [
+                    "f18r",
+                    2,
+                    1
+                  ],
+                  [
+                    "f18r",
+                    9,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "daiin",
+                2,
+                [
+                  [
+                    "f18r",
+                    2,
+                    5
+                  ],
+                  [
+                    "f18r",
+                    12,
+                    3
+                  ]
+                ]
+              ],
+              [
+                "qokchol",
+                3,
+                [
+                  [
+                    "f18r",
+                    2,
+                    2
+                  ],
+                  [
+                    "f18r",
+                    3,
+                    5
+                  ],
+                  [
+                    "f18r",
+                    10,
+                    3
+                  ]
+                ]
+              ],
+              [
+                "ytol",
+                1,
+                [
+                  [
+                    "f18r",
+                    6,
+                    4
+                  ]
+                ]
+              ]
+            ]
+          },
+          "f67v": {
+            "exact_witnesses": 3,
+            "tested": 6,
+            "positions": [
+              [
+                "kchet",
+                0,
+                []
+              ],
+              [
+                "shor",
+                0,
+                []
+              ],
+              [
+                "okor",
+                2,
+                [
+                  [
+                    "f67v2",
+                    4,
+                    4
+                  ],
+                  [
+                    "f67v1",
+                    25,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "okeey",
+                2,
+                [
+                  [
+                    "f67v2",
+                    5,
+                    1
+                  ],
+                  [
+                    "f67v1",
+                    26,
+                    3
+                  ]
+                ]
+              ],
+              [
+                "salal",
+                0,
+                []
+              ],
+              [
+                "daiin",
+                2,
+                [
+                  [
+                    "f67v2",
+                    4,
+                    1
+                  ],
+                  [
+                    "f67v1",
+                    21,
+                    3
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        "specific_example_baseline": {
+          "otararain": {
+            "n": 1,
+            "physical_numbered_leaves": 1,
+            "example_visual_positions": [
+              [
+                "f67v2",
+                2,
+                "La",
+                1,
+                1
+              ]
+            ]
+          },
+          "darod": {
+            "n": 0,
+            "physical_numbered_leaves": 0,
+            "example_visual_positions": []
+          }
+        },
+        "candidate_larger_orthographies_not_matches": [
+          [
+            "f18r",
+            1,
+            "P0",
+            "darod",
+            [
+              "darodsf"
+            ]
+          ],
+          [
+            "f67v2",
+            5,
+            "Pb",
+            "salal",
+            [
+              "osalal"
+            ]
+          ]
+        ],
+        "table_example_attestations": {
+          "total_rows": 55,
+          "counts": {
+            "f18r": {
+              "tested": 36,
+              "present": 13
+            },
+            "f67v": {
+              "tested": 24,
+              "present": 4
+            }
+          },
+          "extra_excluded_indices": [
+            [
+              2,
+              "not_ascii",
+              [
+                "f67v"
+              ]
+            ],
+            [
+              19,
+              "not_ascii",
+              [
+                "f18r",
+                "f67v"
+              ]
+            ]
+          ],
+          "whole_manuscript_row_outcome": {
+            "strict_multi_face": 28,
+            "strict_single_face": 7,
+            "strict_absent_all": 18,
+            "not_lower_ascii_when_case_folded": 2,
+            "case_only_normalized": 3
+          }
+        },
+        "illustrative_sequence_checks": {
+          "f18r": {
+            "sample_length": 11,
+            "full_exact_within_unbroken_locus": [],
+            "longest_exact_span_length": 2,
+            "span_positions": [
+              [
+                "f18r",
+                1,
+                1,
+                3,
+                3,
+                2
+              ]
+            ],
+            "ordered_subsequence_lengths": {
+              "f18r": 6
+            }
+          },
+          "f67v": {
+            "sample_length": 7,
+            "full_exact_within_unbroken_locus": [],
+            "longest_exact_span_length": 0,
+            "span_positions": [],
+            "ordered_subsequence_lengths": {
+              "f67v1": 0,
+              "f67v2": 0
+            }
+          }
+        },
+        "held_positions_full": {
+          "physical_P0_lines": 400,
+          "explicit_paragraph_end_marks": 83,
+          "singleton_or_empty_lines_excluded": 0,
+          "unreadable_last_cell_of_multirow": 0,
+          "metrics": {
+            "first": {
+              "denominator": 399,
+              "daiin": 15,
+              "aiin": 0,
+              "chol": 2,
+              "qo_initial_prefix": 64
+            },
+            "interior": {
+              "denominator": 2715,
+              "daiin": 41,
+              "aiin": 48,
+              "chol": 23,
+              "qo_initial_prefix": 505
+            },
+            "last": {
+              "denominator": 400,
+              "daiin": 13,
+              "aiin": 2,
+              "chol": 0,
+              "qo_initial_prefix": 51
+            },
+            "p_end_last": {
+              "denominator": 83,
+              "daiin": 2,
+              "aiin": 1,
+              "chol": 0,
+              "qo_initial_prefix": 4
+            },
+            "other_last": {
+              "denominator": 317,
+              "daiin": 11,
+              "aiin": 1,
+              "chol": 0,
+              "qo_initial_prefix": 47
+            }
+          }
+        },
+        "held_positions_by_section": {
+          "herbal": {
+            "physical_P0_lines": 67,
+            "explicit_paragraph_end_marks": 10,
+            "singleton_or_empty_lines_excluded": 0,
+            "unreadable_last_cell_of_multirow": 0,
+            "metrics": {
+              "first": {
+                "denominator": 67,
+                "daiin": 0,
+                "aiin": 0,
+                "chol": 1,
+                "qo_initial_prefix": 15
+              },
+              "interior": {
+                "denominator": 273,
+                "daiin": 16,
+                "aiin": 1,
+                "chol": 13,
+                "qo_initial_prefix": 21
+              },
+              "last": {
+                "denominator": 67,
+                "daiin": 9,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 7
+              },
+              "p_end_last": {
+                "denominator": 10,
+                "daiin": 2,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 0
+              },
+              "other_last": {
+                "denominator": 57,
+                "daiin": 7,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 7
+              }
+            }
+          },
+          "bathing": {
+            "physical_P0_lines": 140,
+            "explicit_paragraph_end_marks": 12,
+            "singleton_or_empty_lines_excluded": 0,
+            "unreadable_last_cell_of_multirow": 0,
+            "metrics": {
+              "first": {
+                "denominator": 140,
+                "daiin": 7,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 46
+              },
+              "interior": {
+                "denominator": 958,
+                "daiin": 18,
+                "aiin": 2,
+                "chol": 2,
+                "qo_initial_prefix": 249
+              },
+              "last": {
+                "denominator": 140,
+                "daiin": 4,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 25
+              },
+              "p_end_last": {
+                "denominator": 12,
+                "daiin": 0,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 2
+              },
+              "other_last": {
+                "denominator": 128,
+                "daiin": 4,
+                "aiin": 0,
+                "chol": 0,
+                "qo_initial_prefix": 23
+              }
+            }
+          },
+          "stars": {
+            "physical_P0_lines": 193,
+            "explicit_paragraph_end_marks": 61,
+            "singleton_or_empty_lines_excluded": 0,
+            "unreadable_last_cell_of_multirow": 0,
+            "metrics": {
+              "first": {
+                "denominator": 192,
+                "daiin": 8,
+                "aiin": 0,
+                "chol": 1,
+                "qo_initial_prefix": 3
+              },
+              "interior": {
+                "denominator": 1484,
+                "daiin": 7,
+                "aiin": 45,
+                "chol": 8,
+                "qo_initial_prefix": 235
+              },
+              "last": {
+                "denominator": 193,
+                "daiin": 0,
+                "aiin": 2,
+                "chol": 0,
+                "qo_initial_prefix": 19
+              },
+              "p_end_last": {
+                "denominator": 61,
+                "daiin": 0,
+                "aiin": 1,
+                "chol": 0,
+                "qo_initial_prefix": 2
+              },
+              "other_last": {
+                "denominator": 132,
+                "daiin": 0,
+                "aiin": 1,
+                "chol": 0,
+                "qo_initial_prefix": 17
+              }
+            }
+          }
+        },
+        "held_positions_by_face": {
+          "herbal": {
+            "f21r": {
+              "physical_P0_lines": 12,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 12,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "interior": {
+                  "denominator": 71,
+                  "daiin": 3,
+                  "aiin": 0,
+                  "chol": 4,
+                  "qo_initial_prefix": 10
+                },
+                "last": {
+                  "denominator": 12,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 9,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                }
+              }
+            },
+            "f21v": {
+              "physical_P0_lines": 8,
+              "explicit_paragraph_end_marks": 1,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 8,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "interior": {
+                  "denominator": 40,
+                  "daiin": 4,
+                  "aiin": 0,
+                  "chol": 2,
+                  "qo_initial_prefix": 5
+                },
+                "last": {
+                  "denominator": 8,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "p_end_last": {
+                  "denominator": 1,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 7,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                }
+              }
+            },
+            "f49r": {
+              "physical_P0_lines": 21,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 21,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 5
+                },
+                "interior": {
+                  "denominator": 72,
+                  "daiin": 3,
+                  "aiin": 0,
+                  "chol": 3,
+                  "qo_initial_prefix": 5
+                },
+                "last": {
+                  "denominator": 21,
+                  "daiin": 4,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 5
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 18,
+                  "daiin": 4,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 5
+                }
+              }
+            },
+            "f49v": {
+              "physical_P0_lines": 26,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 26,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 1,
+                  "qo_initial_prefix": 8
+                },
+                "interior": {
+                  "denominator": 90,
+                  "daiin": 6,
+                  "aiin": 1,
+                  "chol": 4,
+                  "qo_initial_prefix": 1
+                },
+                "last": {
+                  "denominator": 26,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 2
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 23,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 2
+                }
+              }
+            }
+          },
+          "bathing": {
+            "f77r": {
+              "physical_P0_lines": 40,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 40,
+                  "daiin": 5,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 14
+                },
+                "interior": {
+                  "denominator": 235,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 1,
+                  "qo_initial_prefix": 84
+                },
+                "last": {
+                  "denominator": 40,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 11
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 37,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 10
+                }
+              }
+            },
+            "f77v": {
+              "physical_P0_lines": 37,
+              "explicit_paragraph_end_marks": 3,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 37,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 11
+                },
+                "interior": {
+                  "denominator": 251,
+                  "daiin": 5,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 79
+                },
+                "last": {
+                  "denominator": 37,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                },
+                "p_end_last": {
+                  "denominator": 3,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 34,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                }
+              }
+            },
+            "f84r": {
+              "physical_P0_lines": 24,
+              "explicit_paragraph_end_marks": 4,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 24,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 8
+                },
+                "interior": {
+                  "denominator": 232,
+                  "daiin": 5,
+                  "aiin": 1,
+                  "chol": 1,
+                  "qo_initial_prefix": 44
+                },
+                "last": {
+                  "denominator": 24,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "p_end_last": {
+                  "denominator": 4,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 20,
+                  "daiin": 1,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                }
+              }
+            },
+            "f84v": {
+              "physical_P0_lines": 39,
+              "explicit_paragraph_end_marks": 2,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 39,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 13
+                },
+                "interior": {
+                  "denominator": 240,
+                  "daiin": 8,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 42
+                },
+                "last": {
+                  "denominator": 39,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 7
+                },
+                "p_end_last": {
+                  "denominator": 2,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 37,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                }
+              }
+            }
+          },
+          "stars": {
+            "f106r": {
+              "physical_P0_lines": 46,
+              "explicit_paragraph_end_marks": 15,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 46,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "interior": {
+                  "denominator": 329,
+                  "daiin": 3,
+                  "aiin": 14,
+                  "chol": 2,
+                  "qo_initial_prefix": 61
+                },
+                "last": {
+                  "denominator": 46,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                },
+                "p_end_last": {
+                  "denominator": 15,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 31,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 5
+                }
+              }
+            },
+            "f106v": {
+              "physical_P0_lines": 47,
+              "explicit_paragraph_end_marks": 15,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 47,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "interior": {
+                  "denominator": 355,
+                  "daiin": 1,
+                  "aiin": 9,
+                  "chol": 3,
+                  "qo_initial_prefix": 61
+                },
+                "last": {
+                  "denominator": 47,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 4
+                },
+                "p_end_last": {
+                  "denominator": 15,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 1
+                },
+                "other_last": {
+                  "denominator": 32,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                }
+              }
+            },
+            "f113r": {
+              "physical_P0_lines": 51,
+              "explicit_paragraph_end_marks": 16,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 51,
+                  "daiin": 2,
+                  "aiin": 0,
+                  "chol": 1,
+                  "qo_initial_prefix": 0
+                },
+                "interior": {
+                  "denominator": 416,
+                  "daiin": 3,
+                  "aiin": 12,
+                  "chol": 3,
+                  "qo_initial_prefix": 60
+                },
+                "last": {
+                  "denominator": 51,
+                  "daiin": 0,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                },
+                "p_end_last": {
+                  "denominator": 16,
+                  "daiin": 0,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 35,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 6
+                }
+              }
+            },
+            "f113v": {
+              "physical_P0_lines": 49,
+              "explicit_paragraph_end_marks": 15,
+              "singleton_or_empty_lines_excluded": 0,
+              "unreadable_last_cell_of_multirow": 0,
+              "metrics": {
+                "first": {
+                  "denominator": 48,
+                  "daiin": 4,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 2
+                },
+                "interior": {
+                  "denominator": 384,
+                  "daiin": 0,
+                  "aiin": 10,
+                  "chol": 0,
+                  "qo_initial_prefix": 53
+                },
+                "last": {
+                  "denominator": 49,
+                  "daiin": 0,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                },
+                "p_end_last": {
+                  "denominator": 15,
+                  "daiin": 0,
+                  "aiin": 0,
+                  "chol": 0,
+                  "qo_initial_prefix": 0
+                },
+                "other_last": {
+                  "denominator": 34,
+                  "daiin": 0,
+                  "aiin": 1,
+                  "chol": 0,
+                  "qo_initial_prefix": 3
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
