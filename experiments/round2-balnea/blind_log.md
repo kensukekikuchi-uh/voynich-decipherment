@@ -1,0 +1,5 @@
+First sheet V01–V06 had visible handwritten small folio numbers on V01, V03, V04 and V06. An extra mask is used for later sheets; no double-blind claim. M is compared chiefly to its independent topic list.
+M01–M06 also showed small folio numbers on the first sheet; same extra mask added afterward.
+V11/V20 folio numbers fell outside extra mask. V13 s denotes fish-shaped lower body; V17 a denotes repeated arched openings. V09 j small raised chalice-like object; V20 o an object held vertically. Ambiguous signs are exploratory.
+M20 folio number fell outside extra mask. M07 a vessel large enough to be a boat also used for bathing, o long instrument at lower left. M15 j filled near rock. M21 h small animal on roof; M11 l reclining wrapped person in doorway uncertain.
+A was coded from masked six-up sheets. A26 s refers to snake-like creatures at water's edge. A34 n vertical fall from a tall outlet. Barrel vaults are a but d only where a dome was visible. Images distinct in style; not blinded to manuscript identity.

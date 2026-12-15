@@ -1,0 +1,1946 @@
+{
+  "replicates": 39999,
+  "counts": {
+    "V": {
+      "n": 20,
+      "G": 12,
+      "Z": 14,
+      "detail": {
+        "a": 1,
+        "h": 1,
+        "i": 13,
+        "j": 1,
+        "k": 12,
+        "l": 4,
+        "n": 14,
+        "o": 1,
+        "r": 10,
+        "s": 1,
+        "x": 1
+      }
+    },
+    "M": {
+      "n": 30,
+      "G": 28,
+      "Z": 10,
+      "detail": {
+        "a": 25,
+        "b": 2,
+        "c": 9,
+        "d": 16,
+        "e": 5,
+        "f": 3,
+        "g": 5,
+        "h": 2,
+        "j": 6,
+        "l": 4,
+        "n": 2,
+        "o": 6,
+        "p": 8,
+        "r": 2,
+        "s": 1,
+        "t": 13,
+        "v": 7,
+        "x": 1
+      }
+    },
+    "A": {
+      "n": 35,
+      "G": 34,
+      "Z": 13,
+      "detail": {
+        "a": 24,
+        "b": 2,
+        "c": 13,
+        "d": 12,
+        "e": 7,
+        "f": 1,
+        "g": 2,
+        "h": 2,
+        "j": 3,
+        "l": 7,
+        "n": 2,
+        "o": 12,
+        "p": 5,
+        "r": 2,
+        "s": 1,
+        "t": 8,
+        "v": 31,
+        "x": 1
+      }
+    }
+  },
+  "controls": {
+    "topic": {
+      "scores": [
+        0.446151
+      ],
+      "best_offset": 0,
+      "maximum": 0.446151,
+      "coarse_scores": [
+        0.866667
+      ],
+      "coarse_maximum": 0.866667,
+      "qualifying_pairs": 14,
+      "null": {
+        "free": {
+          "blocks": {
+            "": 30
+          },
+          "details": {
+            "monte_carlo_mean": 0.240535,
+            "q95": 0.289274,
+            "at_least": 0,
+            "p": 2.5e-05
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.713148,
+            "q95": 0.8,
+            "at_least": 37,
+            "p": 0.00095
+          }
+        },
+        "same_GZ": {
+          "blocks": {
+            "Z": 1,
+            "GZ": 12,
+            "G": 17
+          },
+          "details": {
+            "monte_carlo_mean": 0.262169,
+            "q95": 0.313837,
+            "at_least": 0,
+            "p": 2.5e-05
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.866667,
+            "q95": 0.866667,
+            "at_least": 39999,
+            "p": 1.0
+          }
+        }
+      },
+      "unrestricted_hungarian_maximum": 0.575747,
+      "even_with_no_order_qualifying_pairs": 135,
+      "eligible": true,
+      "best_pairs": [
+        {
+          "first": "M2r.jpg",
+          "second": "A01.jpg",
+          "intersect": "adjv",
+          "union": "acdefhjlostv",
+          "J": 0.33333
+        },
+        {
+          "first": "M3r.jpg",
+          "second": "A02.jpg",
+          "intersect": "ov",
+          "union": "acgov",
+          "J": 0.4
+        },
+        {
+          "first": "M4r.jpg",
+          "second": "A03.jpg",
+          "intersect": "cjv",
+          "union": "acdjov",
+          "J": 0.5
+        },
+        {
+          "first": "M5r.jpg",
+          "second": "A04.jpg",
+          "intersect": "a",
+          "union": "aehloptv",
+          "J": 0.125
+        },
+        {
+          "first": "M6r.jpg",
+          "second": "A05.jpg",
+          "intersect": "el",
+          "union": "aelv",
+          "J": 0.5
+        },
+        {
+          "first": "M7r.jpg",
+          "second": "A06.jpg",
+          "intersect": "aelo",
+          "union": "adeglotv",
+          "J": 0.5
+        },
+        {
+          "first": "M8r.jpg",
+          "second": "A07.jpg",
+          "intersect": "adtv",
+          "union": "adptv",
+          "J": 0.8
+        },
+        {
+          "first": "M9r.jpg",
+          "second": "A08.jpg",
+          "intersect": "a",
+          "union": "adhjlorv",
+          "J": 0.125
+        },
+        {
+          "first": "M10r.jpg",
+          "second": "A09.jpg",
+          "intersect": "adet",
+          "union": "adept",
+          "J": 0.8
+        },
+        {
+          "first": "M11r.jpg",
+          "second": "A10.jpg",
+          "intersect": "c",
+          "union": "acejlnpv",
+          "J": 0.125
+        },
+        {
+          "first": "M12r.jpg",
+          "second": "A11.jpg",
+          "intersect": "ejno",
+          "union": "bcejlnov",
+          "J": 0.5
+        },
+        {
+          "first": "M13r.jpg",
+          "second": "A12.jpg",
+          "intersect": "ad",
+          "union": "abdotv",
+          "J": 0.33333
+        },
+        {
+          "first": "M14r.jpg",
+          "second": "A13.jpg",
+          "intersect": "clv",
+          "union": "celv",
+          "J": 0.75
+        },
+        {
+          "first": "M15r.jpg",
+          "second": "A15.jpg",
+          "intersect": "a",
+          "union": "adgjost",
+          "J": 0.14286
+        },
+        {
+          "first": "M16r.jpg",
+          "second": "A14.jpg",
+          "intersect": "a",
+          "union": "adgtv",
+          "J": 0.2
+        },
+        {
+          "first": "M17r.jpg",
+          "second": "A16.jpg",
+          "intersect": "a",
+          "union": "afhotv",
+          "J": 0.16667
+        },
+        {
+          "first": "M18r.jpg",
+          "second": "A18.jpg",
+          "intersect": "at",
+          "union": "afot",
+          "J": 0.5
+        },
+        {
+          "first": "M19r.jpg",
+          "second": "A19.jpg",
+          "intersect": "ad",
+          "union": "adptv",
+          "J": 0.4
+        },
+        {
+          "first": "M20r.jpg",
+          "second": "A26prev.jpg",
+          "intersect": "c",
+          "union": "cpv",
+          "J": 0.33333
+        },
+        {
+          "first": "M21r.jpg",
+          "second": "A20prev.jpg",
+          "intersect": "abopr",
+          "union": "abdgnoprtv",
+          "J": 0.5
+        },
+        {
+          "first": "M22r.jpg",
+          "second": "A24prev.jpg",
+          "intersect": "ad",
+          "union": "adgtv",
+          "J": 0.4
+        },
+        {
+          "first": "M23r.jpg",
+          "second": "A17prev.jpg",
+          "intersect": "c",
+          "union": "cfpv",
+          "J": 0.25
+        },
+        {
+          "first": "M24r.jpg",
+          "second": "A21prev.jpg",
+          "intersect": "c",
+          "union": "acpv",
+          "J": 0.25
+        },
+        {
+          "first": "M25r.jpg",
+          "second": "A22.jpg",
+          "intersect": "acdv",
+          "union": "acdv",
+          "J": 1.0
+        },
+        {
+          "first": "M26r.jpg",
+          "second": "A27prev.jpg",
+          "intersect": "ad",
+          "union": "adprv",
+          "J": 0.4
+        },
+        {
+          "first": "M27r.jpg",
+          "second": "A23prev.jpg",
+          "intersect": "atx",
+          "union": "adtx",
+          "J": 0.75
+        },
+        {
+          "first": "M28r.jpg",
+          "second": "A31prev.jpg",
+          "intersect": "adt",
+          "union": "adgptv",
+          "J": 0.5
+        },
+        {
+          "first": "M29r.jpg",
+          "second": "A30prev.jpg",
+          "intersect": "ad",
+          "union": "adtv",
+          "J": 0.5
+        },
+        {
+          "first": "M30r.jpg",
+          "second": "A25prev.jpg",
+          "intersect": "acov",
+          "union": "acdov",
+          "J": 0.8
+        },
+        {
+          "first": "M31r.jpg",
+          "second": "A28prev.jpg",
+          "intersect": "c",
+          "union": "cv",
+          "J": 0.5
+        }
+      ]
+    },
+    "secure": {
+      "scores": [
+        0.449447
+      ],
+      "best_offset": 0,
+      "maximum": 0.449447,
+      "coarse_scores": [
+        0.857143
+      ],
+      "coarse_maximum": 0.857143,
+      "qualifying_pairs": 14,
+      "null": {
+        "free": {
+          "blocks": {
+            "": 28
+          },
+          "details": {
+            "monte_carlo_mean": 0.234767,
+            "q95": 0.284751,
+            "at_least": 0,
+            "p": 2.5e-05
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.704151,
+            "q95": 0.785714,
+            "at_least": 73,
+            "p": 0.00185
+          }
+        },
+        "same_GZ": {
+          "blocks": {
+            "Z": 1,
+            "GZ": 12,
+            "G": 15
+          },
+          "details": {
+            "monte_carlo_mean": 0.256975,
+            "q95": 0.31165,
+            "at_least": 0,
+            "p": 2.5e-05
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.857143,
+            "q95": 0.857143,
+            "at_least": 39999,
+            "p": 1.0
+          }
+        }
+      },
+      "unrestricted_hungarian_maximum": 0.570451,
+      "even_with_no_order_qualifying_pairs": 110,
+      "eligible": true,
+      "best_pairs": [
+        {
+          "first": "M2r.jpg",
+          "second": "A01.jpg",
+          "intersect": "adjv",
+          "union": "acdefhjlostv",
+          "J": 0.33333
+        },
+        {
+          "first": "M3r.jpg",
+          "second": "A02.jpg",
+          "intersect": "ov",
+          "union": "acgov",
+          "J": 0.4
+        },
+        {
+          "first": "M4r.jpg",
+          "second": "A03.jpg",
+          "intersect": "cjv",
+          "union": "acdjov",
+          "J": 0.5
+        },
+        {
+          "first": "M5r.jpg",
+          "second": "A04.jpg",
+          "intersect": "a",
+          "union": "aehloptv",
+          "J": 0.125
+        },
+        {
+          "first": "M6r.jpg",
+          "second": "A05.jpg",
+          "intersect": "el",
+          "union": "aelv",
+          "J": 0.5
+        },
+        {
+          "first": "M7r.jpg",
+          "second": "A06.jpg",
+          "intersect": "aelo",
+          "union": "adeglotv",
+          "J": 0.5
+        },
+        {
+          "first": "M8r.jpg",
+          "second": "A07.jpg",
+          "intersect": "adtv",
+          "union": "adptv",
+          "J": 0.8
+        },
+        {
+          "first": "M9r.jpg",
+          "second": "A08.jpg",
+          "intersect": "a",
+          "union": "adhjlorv",
+          "J": 0.125
+        },
+        {
+          "first": "M10r.jpg",
+          "second": "A09.jpg",
+          "intersect": "adet",
+          "union": "adept",
+          "J": 0.8
+        },
+        {
+          "first": "M11r.jpg",
+          "second": "A10.jpg",
+          "intersect": "c",
+          "union": "acejlnpv",
+          "J": 0.125
+        },
+        {
+          "first": "M12r.jpg",
+          "second": "A11.jpg",
+          "intersect": "ejno",
+          "union": "bcejlnov",
+          "J": 0.5
+        },
+        {
+          "first": "M13r.jpg",
+          "second": "A12.jpg",
+          "intersect": "ad",
+          "union": "abdotv",
+          "J": 0.33333
+        },
+        {
+          "first": "M14r.jpg",
+          "second": "A13.jpg",
+          "intersect": "clv",
+          "union": "celv",
+          "J": 0.75
+        },
+        {
+          "first": "M15r.jpg",
+          "second": "A15.jpg",
+          "intersect": "a",
+          "union": "adgjost",
+          "J": 0.14286
+        },
+        {
+          "first": "M16r.jpg",
+          "second": "A14.jpg",
+          "intersect": "a",
+          "union": "adgtv",
+          "J": 0.2
+        },
+        {
+          "first": "M17r.jpg",
+          "second": "A16.jpg",
+          "intersect": "a",
+          "union": "afhotv",
+          "J": 0.16667
+        },
+        {
+          "first": "M18r.jpg",
+          "second": "A18.jpg",
+          "intersect": "at",
+          "union": "afot",
+          "J": 0.5
+        },
+        {
+          "first": "M20r.jpg",
+          "second": "A26prev.jpg",
+          "intersect": "c",
+          "union": "cpv",
+          "J": 0.33333
+        },
+        {
+          "first": "M21r.jpg",
+          "second": "A20prev.jpg",
+          "intersect": "abopr",
+          "union": "abdgnoprtv",
+          "J": 0.5
+        },
+        {
+          "first": "M22r.jpg",
+          "second": "A24prev.jpg",
+          "intersect": "ad",
+          "union": "adgtv",
+          "J": 0.4
+        },
+        {
+          "first": "M23r.jpg",
+          "second": "A17prev.jpg",
+          "intersect": "c",
+          "union": "cfpv",
+          "J": 0.25
+        },
+        {
+          "first": "M24r.jpg",
+          "second": "A21prev.jpg",
+          "intersect": "c",
+          "union": "acpv",
+          "J": 0.25
+        },
+        {
+          "first": "M25r.jpg",
+          "second": "A22.jpg",
+          "intersect": "acdv",
+          "union": "acdv",
+          "J": 1.0
+        },
+        {
+          "first": "M27r.jpg",
+          "second": "A23prev.jpg",
+          "intersect": "atx",
+          "union": "adtx",
+          "J": 0.75
+        },
+        {
+          "first": "M28r.jpg",
+          "second": "A31prev.jpg",
+          "intersect": "adt",
+          "union": "adgptv",
+          "J": 0.5
+        },
+        {
+          "first": "M29r.jpg",
+          "second": "A30prev.jpg",
+          "intersect": "ad",
+          "union": "adtv",
+          "J": 0.5
+        },
+        {
+          "first": "M30r.jpg",
+          "second": "A25prev.jpg",
+          "intersect": "acov",
+          "union": "acdov",
+          "J": 0.8
+        },
+        {
+          "first": "M31r.jpg",
+          "second": "A28prev.jpg",
+          "intersect": "c",
+          "union": "cv",
+          "J": 0.5
+        }
+      ]
+    },
+    "topic_order": {
+      "scores": [
+        0.340675,
+        0.213545,
+        0.244898,
+        0.247002,
+        0.273348,
+        0.264398
+      ],
+      "best_offset": 0,
+      "maximum": 0.340675,
+      "coarse_scores": [
+        0.85,
+        0.733333,
+        0.716667,
+        0.8,
+        0.783333,
+        0.8
+      ],
+      "coarse_maximum": 0.85,
+      "qualifying_pairs": 11,
+      "null": {
+        "free": {
+          "blocks": {
+            "": 35
+          },
+          "details": {
+            "monte_carlo_mean": 0.274726,
+            "q95": 0.307884,
+            "at_least": 71,
+            "p": 0.0018
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.781717,
+            "q95": 0.833333,
+            "at_least": 1054,
+            "p": 0.026375
+          }
+        },
+        "same_GZ": {
+          "blocks": {
+            "Z": 1,
+            "GZ": 12,
+            "G": 22
+          },
+          "details": {
+            "monte_carlo_mean": 0.285953,
+            "q95": 0.32068,
+            "at_least": 340,
+            "p": 0.008525
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.85,
+            "q95": 0.85,
+            "at_least": 39999,
+            "p": 1.0
+          }
+        }
+      },
+      "unrestricted_hungarian_maximum": 0.590509,
+      "even_with_no_order_qualifying_pairs": 146,
+      "eligible": true,
+      "best_pairs": [
+        {
+          "first": "M2r.jpg",
+          "second": "A01.jpg",
+          "intersect": "adjv",
+          "union": "acdefhjlostv",
+          "J": 0.33333
+        },
+        {
+          "first": "M3r.jpg",
+          "second": "A02.jpg",
+          "intersect": "ov",
+          "union": "acgov",
+          "J": 0.4
+        },
+        {
+          "first": "M4r.jpg",
+          "second": "A03.jpg",
+          "intersect": "cjv",
+          "union": "acdjov",
+          "J": 0.5
+        },
+        {
+          "first": "M5r.jpg",
+          "second": "A04.jpg",
+          "intersect": "a",
+          "union": "aehloptv",
+          "J": 0.125
+        },
+        {
+          "first": "M6r.jpg",
+          "second": "A05.jpg",
+          "intersect": "el",
+          "union": "aelv",
+          "J": 0.5
+        },
+        {
+          "first": "M7r.jpg",
+          "second": "A06.jpg",
+          "intersect": "aelo",
+          "union": "adeglotv",
+          "J": 0.5
+        },
+        {
+          "first": "M8r.jpg",
+          "second": "A07.jpg",
+          "intersect": "adtv",
+          "union": "adptv",
+          "J": 0.8
+        },
+        {
+          "first": "M9r.jpg",
+          "second": "A08.jpg",
+          "intersect": "a",
+          "union": "adhjlorv",
+          "J": 0.125
+        },
+        {
+          "first": "M10r.jpg",
+          "second": "A09.jpg",
+          "intersect": "adet",
+          "union": "adept",
+          "J": 0.8
+        },
+        {
+          "first": "M11r.jpg",
+          "second": "A10.jpg",
+          "intersect": "c",
+          "union": "acejlnpv",
+          "J": 0.125
+        },
+        {
+          "first": "M12r.jpg",
+          "second": "A11.jpg",
+          "intersect": "ejno",
+          "union": "bcejlnov",
+          "J": 0.5
+        },
+        {
+          "first": "M13r.jpg",
+          "second": "A12.jpg",
+          "intersect": "ad",
+          "union": "abdotv",
+          "J": 0.33333
+        },
+        {
+          "first": "M14r.jpg",
+          "second": "A13.jpg",
+          "intersect": "clv",
+          "union": "celv",
+          "J": 0.75
+        },
+        {
+          "first": "M15r.jpg",
+          "second": "A14.jpg",
+          "intersect": "agt",
+          "union": "adgjtv",
+          "J": 0.5
+        },
+        {
+          "first": "M16r.jpg",
+          "second": "A15.jpg",
+          "intersect": "a",
+          "union": "ados",
+          "J": 0.25
+        },
+        {
+          "first": "M17r.jpg",
+          "second": "A16.jpg",
+          "intersect": "a",
+          "union": "afhotv",
+          "J": 0.16667
+        },
+        {
+          "first": "M18r.jpg",
+          "second": "A17prev.jpg",
+          "intersect": "f",
+          "union": "acfotv",
+          "J": 0.16667
+        },
+        {
+          "first": "M19r.jpg",
+          "second": "A18.jpg",
+          "intersect": "at",
+          "union": "adt",
+          "J": 0.66667
+        },
+        {
+          "first": "M20r.jpg",
+          "second": "A19.jpg",
+          "intersect": "",
+          "union": "acdpv",
+          "J": 0.0
+        },
+        {
+          "first": "M21r.jpg",
+          "second": "A20prev.jpg",
+          "intersect": "abopr",
+          "union": "abdgnoprtv",
+          "J": 0.5
+        },
+        {
+          "first": "M22r.jpg",
+          "second": "A21prev.jpg",
+          "intersect": "",
+          "union": "acdgtv",
+          "J": 0.0
+        },
+        {
+          "first": "M23r.jpg",
+          "second": "A22.jpg",
+          "intersect": "c",
+          "union": "acdpv",
+          "J": 0.2
+        },
+        {
+          "first": "M24r.jpg",
+          "second": "A23prev.jpg",
+          "intersect": "a",
+          "union": "acptx",
+          "J": 0.2
+        },
+        {
+          "first": "M25r.jpg",
+          "second": "A24prev.jpg",
+          "intersect": "adv",
+          "union": "acdv",
+          "J": 0.75
+        },
+        {
+          "first": "M26r.jpg",
+          "second": "A25prev.jpg",
+          "intersect": "a",
+          "union": "acdov",
+          "J": 0.2
+        },
+        {
+          "first": "M27r.jpg",
+          "second": "A26prev.jpg",
+          "intersect": "",
+          "union": "acdptvx",
+          "J": 0.0
+        },
+        {
+          "first": "M28r.jpg",
+          "second": "A27prev.jpg",
+          "intersect": "adp",
+          "union": "adgprtv",
+          "J": 0.42857
+        },
+        {
+          "first": "M29r.jpg",
+          "second": "A28prev.jpg",
+          "intersect": "",
+          "union": "acdtv",
+          "J": 0.0
+        },
+        {
+          "first": "M30r.jpg",
+          "second": "A29prev.jpg",
+          "intersect": "av",
+          "union": "acdov",
+          "J": 0.4
+        },
+        {
+          "first": "M31r.jpg",
+          "second": "A30prev.jpg",
+          "intersect": "",
+          "union": "acdv",
+          "J": 0.0
+        }
+      ]
+    },
+    "first19": {
+      "scores": [
+        0.39693,
+        0.217753,
+        0.212997,
+        0.209009,
+        0.247475,
+        0.250302,
+        0.223143,
+        0.231224,
+        0.222076,
+        0.265021,
+        0.225492,
+        0.161871,
+        0.240313,
+        0.245802,
+        0.234398,
+        0.255096,
+        0.200877
+      ],
+      "best_offset": 0,
+      "maximum": 0.39693,
+      "coarse_scores": [
+        0.789474,
+        0.657895,
+        0.631579,
+        0.763158,
+        0.684211,
+        0.763158,
+        0.684211,
+        0.736842,
+        0.657895,
+        0.736842,
+        0.815789,
+        0.789474,
+        0.657895,
+        0.657895,
+        0.763158,
+        0.763158,
+        0.684211
+      ],
+      "coarse_maximum": 0.815789,
+      "qualifying_pairs": 9,
+      "null": {
+        "free": {
+          "blocks": {
+            "": 35
+          },
+          "details": {
+            "monte_carlo_mean": 0.300193,
+            "q95": 0.336738,
+            "at_least": 4,
+            "p": 0.000125
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.801623,
+            "q95": 0.842105,
+            "at_least": 18032,
+            "p": 0.450825
+          }
+        },
+        "same_GZ": {
+          "blocks": {
+            "Z": 1,
+            "GZ": 12,
+            "G": 22
+          },
+          "details": {
+            "monte_carlo_mean": 0.302219,
+            "q95": 0.339662,
+            "at_least": 13,
+            "p": 0.00035
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.815789,
+            "q95": 0.815789,
+            "at_least": 39999,
+            "p": 1.0
+          }
+        }
+      },
+      "unrestricted_hungarian_maximum": 0.603309,
+      "even_with_no_order_qualifying_pairs": 80,
+      "eligible": true,
+      "best_pairs": [
+        {
+          "first": "M2r.jpg",
+          "second": "A01.jpg",
+          "intersect": "adjv",
+          "union": "acdefhjlostv",
+          "J": 0.33333
+        },
+        {
+          "first": "M3r.jpg",
+          "second": "A02.jpg",
+          "intersect": "ov",
+          "union": "acgov",
+          "J": 0.4
+        },
+        {
+          "first": "M4r.jpg",
+          "second": "A03.jpg",
+          "intersect": "cjv",
+          "union": "acdjov",
+          "J": 0.5
+        },
+        {
+          "first": "M5r.jpg",
+          "second": "A04.jpg",
+          "intersect": "a",
+          "union": "aehloptv",
+          "J": 0.125
+        },
+        {
+          "first": "M6r.jpg",
+          "second": "A05.jpg",
+          "intersect": "el",
+          "union": "aelv",
+          "J": 0.5
+        },
+        {
+          "first": "M7r.jpg",
+          "second": "A06.jpg",
+          "intersect": "aelo",
+          "union": "adeglotv",
+          "J": 0.5
+        },
+        {
+          "first": "M8r.jpg",
+          "second": "A07.jpg",
+          "intersect": "adtv",
+          "union": "adptv",
+          "J": 0.8
+        },
+        {
+          "first": "M9r.jpg",
+          "second": "A08.jpg",
+          "intersect": "a",
+          "union": "adhjlorv",
+          "J": 0.125
+        },
+        {
+          "first": "M10r.jpg",
+          "second": "A09.jpg",
+          "intersect": "adet",
+          "union": "adept",
+          "J": 0.8
+        },
+        {
+          "first": "M11r.jpg",
+          "second": "A10.jpg",
+          "intersect": "c",
+          "union": "acejlnpv",
+          "J": 0.125
+        },
+        {
+          "first": "M12r.jpg",
+          "second": "A11.jpg",
+          "intersect": "ejno",
+          "union": "bcejlnov",
+          "J": 0.5
+        },
+        {
+          "first": "M13r.jpg",
+          "second": "A12.jpg",
+          "intersect": "ad",
+          "union": "abdotv",
+          "J": 0.33333
+        },
+        {
+          "first": "M14r.jpg",
+          "second": "A13.jpg",
+          "intersect": "clv",
+          "union": "celv",
+          "J": 0.75
+        },
+        {
+          "first": "M15r.jpg",
+          "second": "A14.jpg",
+          "intersect": "agt",
+          "union": "adgjtv",
+          "J": 0.5
+        },
+        {
+          "first": "M16r.jpg",
+          "second": "A15.jpg",
+          "intersect": "a",
+          "union": "ados",
+          "J": 0.25
+        },
+        {
+          "first": "M17r.jpg",
+          "second": "A16.jpg",
+          "intersect": "a",
+          "union": "afhotv",
+          "J": 0.16667
+        },
+        {
+          "first": "M18r.jpg",
+          "second": "A17prev.jpg",
+          "intersect": "f",
+          "union": "acfotv",
+          "J": 0.16667
+        },
+        {
+          "first": "M19r.jpg",
+          "second": "A18.jpg",
+          "intersect": "at",
+          "union": "adt",
+          "J": 0.66667
+        },
+        {
+          "first": "M20r.jpg",
+          "second": "A19.jpg",
+          "intersect": "",
+          "union": "acdpv",
+          "J": 0.0
+        }
+      ]
+    }
+  },
+  "target": {
+    "M": {
+      "scores": [
+        0.037991,
+        0.036948,
+        0.045282,
+        0.017105,
+        0.022953,
+        0.047932,
+        0.028195,
+        0.067231,
+        0.047932,
+        0.020677,
+        0.022727,
+        0.021303
+      ],
+      "best_offset": 7,
+      "maximum": 0.067231,
+      "coarse_scores": [
+        0.5,
+        0.578947,
+        0.473684,
+        0.5,
+        0.5,
+        0.631579,
+        0.5,
+        0.5,
+        0.526316,
+        0.605263,
+        0.421053,
+        0.5
+      ],
+      "coarse_maximum": 0.631579,
+      "qualifying_pairs": 0,
+      "null": {
+        "free": {
+          "blocks": {
+            "": 30
+          },
+          "details": {
+            "monte_carlo_mean": 0.05554,
+            "q95": 0.070722,
+            "at_least": 3697,
+            "p": 0.09245
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.610752,
+            "q95": 0.657895,
+            "at_least": 14771,
+            "p": 0.3693
+          }
+        },
+        "same_GZ": {
+          "blocks": {
+            "Z": 1,
+            "G": 19,
+            "": 1,
+            "GZ": 9
+          },
+          "details": {
+            "monte_carlo_mean": 0.05749,
+            "q95": 0.072478,
+            "at_least": 4748,
+            "p": 0.118725
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.631579,
+            "q95": 0.631579,
+            "at_least": 39999,
+            "p": 1.0
+          }
+        }
+      },
+      "unrestricted_hungarian_maximum": 0.123935,
+      "even_with_no_order_qualifying_pairs": 1,
+      "eligible": false,
+      "best_pairs": [
+        {
+          "first": "V75r.jpg",
+          "second": "M9r.jpg",
+          "intersect": "lr",
+          "union": "ajklr",
+          "J": 0.4
+        },
+        {
+          "first": "V75v.jpg",
+          "second": "M10r.jpg",
+          "intersect": "",
+          "union": "adeinprt",
+          "J": 0.0
+        },
+        {
+          "first": "V76v.jpg",
+          "second": "M11r.jpg",
+          "intersect": "n",
+          "union": "acijknp",
+          "J": 0.14286
+        },
+        {
+          "first": "V77r.jpg",
+          "second": "M12r.jpg",
+          "intersect": "n",
+          "union": "beijkno",
+          "J": 0.14286
+        },
+        {
+          "first": "V77v.jpg",
+          "second": "M13r.jpg",
+          "intersect": "",
+          "union": "adikn",
+          "J": 0.0
+        },
+        {
+          "first": "V78r.jpg",
+          "second": "M14r.jpg",
+          "intersect": "l",
+          "union": "cilnrv",
+          "J": 0.16667
+        },
+        {
+          "first": "V78v.jpg",
+          "second": "M15r.jpg",
+          "intersect": "a",
+          "union": "adgjt",
+          "J": 0.2
+        },
+        {
+          "first": "V79r.jpg",
+          "second": "M16r.jpg",
+          "intersect": "",
+          "union": "adiknr",
+          "J": 0.0
+        },
+        {
+          "first": "V79v.jpg",
+          "second": "M17r.jpg",
+          "intersect": "h",
+          "union": "afhiklnrst",
+          "J": 0.1
+        },
+        {
+          "first": "V80r.jpg",
+          "second": "M18r.jpg",
+          "intersect": "o",
+          "union": "afiknort",
+          "J": 0.125
+        },
+        {
+          "first": "V80v.jpg",
+          "second": "M19r.jpg",
+          "intersect": "",
+          "union": "adiknt",
+          "J": 0.0
+        },
+        {
+          "first": "V81r.jpg",
+          "second": "M20r.jpg",
+          "intersect": "",
+          "union": "cr",
+          "J": 0.0
+        },
+        {
+          "first": "V81v.jpg",
+          "second": "M21r.jpg",
+          "intersect": "",
+          "union": "abdgoprt",
+          "J": 0.0
+        },
+        {
+          "first": "V82r.jpg",
+          "second": "M22r.jpg",
+          "intersect": "",
+          "union": "adgiknrtx",
+          "J": 0.0
+        },
+        {
+          "first": "V82v.jpg",
+          "second": "M23r.jpg",
+          "intersect": "",
+          "union": "ciknp",
+          "J": 0.0
+        },
+        {
+          "first": "V83r.jpg",
+          "second": "M24r.jpg",
+          "intersect": "",
+          "union": "acijknp",
+          "J": 0.0
+        },
+        {
+          "first": "V83v.jpg",
+          "second": "M25r.jpg",
+          "intersect": "",
+          "union": "acdiknv",
+          "J": 0.0
+        },
+        {
+          "first": "V84r.jpg",
+          "second": "M26r.jpg",
+          "intersect": "",
+          "union": "adnr",
+          "J": 0.0
+        },
+        {
+          "first": "V84v.jpg",
+          "second": "M27r.jpg",
+          "intersect": "",
+          "union": "adlrtx",
+          "J": 0.0
+        }
+      ]
+    },
+    "M20": {
+      "scores": [
+        0.036948,
+        0.045282,
+        0.017105,
+        0.012427,
+        0.05094,
+        0.026942,
+        0.05495,
+        0.061466,
+        0.020677,
+        0.030246,
+        0.021303
+      ],
+      "best_offset": 7,
+      "maximum": 0.061466,
+      "coarse_scores": [
+        0.605263,
+        0.473684,
+        0.447368,
+        0.473684,
+        0.657895,
+        0.526316,
+        0.473684,
+        0.5,
+        0.605263,
+        0.447368,
+        0.5
+      ],
+      "coarse_maximum": 0.657895,
+      "qualifying_pairs": 0,
+      "null": {
+        "free": {
+          "blocks": {
+            "": 30
+          },
+          "details": {
+            "monte_carlo_mean": 0.054883,
+            "q95": 0.070238,
+            "at_least": 8288,
+            "p": 0.207225
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.60867,
+            "q95": 0.657895,
+            "at_least": 4771,
+            "p": 0.1193
+          }
+        },
+        "same_GZ": {
+          "blocks": {
+            "Z": 1,
+            "G": 19,
+            "": 1,
+            "GZ": 9
+          },
+          "details": {
+            "monte_carlo_mean": 0.056137,
+            "q95": 0.070802,
+            "at_least": 9398,
+            "p": 0.234975
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.657895,
+            "q95": 0.657895,
+            "at_least": 39999,
+            "p": 1.0
+          }
+        }
+      },
+      "unrestricted_hungarian_maximum": 0.123935,
+      "even_with_no_order_qualifying_pairs": 1,
+      "eligible": false,
+      "best_pairs": [
+        {
+          "first": "V75r.jpg",
+          "second": "M9r.jpg",
+          "intersect": "lr",
+          "union": "ajklr",
+          "J": 0.4
+        },
+        {
+          "first": "V75v.jpg",
+          "second": "M10r.jpg",
+          "intersect": "",
+          "union": "adeinprt",
+          "J": 0.0
+        },
+        {
+          "first": "V76v.jpg",
+          "second": "M12r.jpg",
+          "intersect": "n",
+          "union": "beijkno",
+          "J": 0.14286
+        },
+        {
+          "first": "V77r.jpg",
+          "second": "M13r.jpg",
+          "intersect": "",
+          "union": "adikn",
+          "J": 0.0
+        },
+        {
+          "first": "V77v.jpg",
+          "second": "M14r.jpg",
+          "intersect": "",
+          "union": "ciklnv",
+          "J": 0.0
+        },
+        {
+          "first": "V78r.jpg",
+          "second": "M15r.jpg",
+          "intersect": "",
+          "union": "adgijlnrt",
+          "J": 0.0
+        },
+        {
+          "first": "V78v.jpg",
+          "second": "M16r.jpg",
+          "intersect": "a",
+          "union": "ad",
+          "J": 0.5
+        },
+        {
+          "first": "V79r.jpg",
+          "second": "M17r.jpg",
+          "intersect": "",
+          "union": "afhiknrt",
+          "J": 0.0
+        },
+        {
+          "first": "V79v.jpg",
+          "second": "M18r.jpg",
+          "intersect": "",
+          "union": "afhiklnorst",
+          "J": 0.0
+        },
+        {
+          "first": "V80r.jpg",
+          "second": "M19r.jpg",
+          "intersect": "",
+          "union": "adiknort",
+          "J": 0.0
+        },
+        {
+          "first": "V80v.jpg",
+          "second": "M20r.jpg",
+          "intersect": "",
+          "union": "cikn",
+          "J": 0.0
+        },
+        {
+          "first": "V81r.jpg",
+          "second": "M21r.jpg",
+          "intersect": "r",
+          "union": "abdgoprt",
+          "J": 0.125
+        },
+        {
+          "first": "V81v.jpg",
+          "second": "M22r.jpg",
+          "intersect": "",
+          "union": "adgt",
+          "J": 0.0
+        },
+        {
+          "first": "V82r.jpg",
+          "second": "M23r.jpg",
+          "intersect": "",
+          "union": "ciknprx",
+          "J": 0.0
+        },
+        {
+          "first": "V82v.jpg",
+          "second": "M24r.jpg",
+          "intersect": "",
+          "union": "aciknp",
+          "J": 0.0
+        },
+        {
+          "first": "V83r.jpg",
+          "second": "M25r.jpg",
+          "intersect": "",
+          "union": "acdijknv",
+          "J": 0.0
+        },
+        {
+          "first": "V83v.jpg",
+          "second": "M26r.jpg",
+          "intersect": "",
+          "union": "adikn",
+          "J": 0.0
+        },
+        {
+          "first": "V84r.jpg",
+          "second": "M27r.jpg",
+          "intersect": "",
+          "union": "adnrtx",
+          "J": 0.0
+        },
+        {
+          "first": "V84v.jpg",
+          "second": "M28r.jpg",
+          "intersect": "",
+          "union": "adglprt",
+          "J": 0.0
+        }
+      ]
+    },
+    "A": {
+      "scores": [
+        0.030117,
+        0.032895,
+        0.042231,
+        0.01769,
+        0.028571,
+        0.039683,
+        0.029741,
+        0.026525,
+        0.039683,
+        0.054302,
+        0.023392,
+        0.035088,
+        0.033626,
+        0.013367,
+        0.011696,
+        0.036111,
+        0.023392
+      ],
+      "best_offset": 9,
+      "maximum": 0.054302,
+      "coarse_scores": [
+        0.605263,
+        0.578947,
+        0.552632,
+        0.473684,
+        0.605263,
+        0.578947,
+        0.552632,
+        0.447368,
+        0.526316,
+        0.5,
+        0.526316,
+        0.447368,
+        0.526316,
+        0.421053,
+        0.473684,
+        0.526316,
+        0.5
+      ],
+      "coarse_maximum": 0.605263,
+      "qualifying_pairs": 0,
+      "null": {
+        "free": {
+          "blocks": {
+            "": 35
+          },
+          "details": {
+            "monte_carlo_mean": 0.052551,
+            "q95": 0.065267,
+            "at_least": 15327,
+            "p": 0.3832
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.627614,
+            "q95": 0.684211,
+            "at_least": 36495,
+            "p": 0.9124
+          }
+        },
+        "same_GZ": {
+          "blocks": {
+            "Z": 1,
+            "GZ": 12,
+            "G": 22
+          },
+          "details": {
+            "monte_carlo_mean": 0.052384,
+            "q95": 0.066211,
+            "at_least": 14942,
+            "p": 0.373575
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.605263,
+            "q95": 0.605263,
+            "at_least": 39999,
+            "p": 1.0
+          }
+        }
+      },
+      "unrestricted_hungarian_maximum": 0.119302,
+      "even_with_no_order_qualifying_pairs": 0,
+      "eligible": false,
+      "best_pairs": [
+        {
+          "first": "V75r.jpg",
+          "second": "A10.jpg",
+          "intersect": "l",
+          "union": "ceklrv",
+          "J": 0.16667
+        },
+        {
+          "first": "V75v.jpg",
+          "second": "A11.jpg",
+          "intersect": "n",
+          "union": "ceijlnorv",
+          "J": 0.11111
+        },
+        {
+          "first": "V76v.jpg",
+          "second": "A12.jpg",
+          "intersect": "",
+          "union": "abdiknotv",
+          "J": 0.0
+        },
+        {
+          "first": "V77r.jpg",
+          "second": "A13.jpg",
+          "intersect": "",
+          "union": "ceiklnv",
+          "J": 0.0
+        },
+        {
+          "first": "V77v.jpg",
+          "second": "A14.jpg",
+          "intersect": "",
+          "union": "agikntv",
+          "J": 0.0
+        },
+        {
+          "first": "V78r.jpg",
+          "second": "A15.jpg",
+          "intersect": "",
+          "union": "ailnors",
+          "J": 0.0
+        },
+        {
+          "first": "V78v.jpg",
+          "second": "A16.jpg",
+          "intersect": "a",
+          "union": "aov",
+          "J": 0.33333
+        },
+        {
+          "first": "V79r.jpg",
+          "second": "A17prev.jpg",
+          "intersect": "",
+          "union": "cfiknrv",
+          "J": 0.0
+        },
+        {
+          "first": "V79v.jpg",
+          "second": "A18.jpg",
+          "intersect": "",
+          "union": "ahiklnrst",
+          "J": 0.0
+        },
+        {
+          "first": "V80r.jpg",
+          "second": "A19.jpg",
+          "intersect": "",
+          "union": "adiknoprv",
+          "J": 0.0
+        },
+        {
+          "first": "V80v.jpg",
+          "second": "A20prev.jpg",
+          "intersect": "n",
+          "union": "abiknoprv",
+          "J": 0.11111
+        },
+        {
+          "first": "V81r.jpg",
+          "second": "A21prev.jpg",
+          "intersect": "",
+          "union": "crv",
+          "J": 0.0
+        },
+        {
+          "first": "V81v.jpg",
+          "second": "A22.jpg",
+          "intersect": "",
+          "union": "acdv",
+          "J": 0.0
+        },
+        {
+          "first": "V82r.jpg",
+          "second": "A23prev.jpg",
+          "intersect": "x",
+          "union": "aiknrtx",
+          "J": 0.14286
+        },
+        {
+          "first": "V82v.jpg",
+          "second": "A24prev.jpg",
+          "intersect": "",
+          "union": "adiknv",
+          "J": 0.0
+        },
+        {
+          "first": "V83r.jpg",
+          "second": "A25prev.jpg",
+          "intersect": "",
+          "union": "acijknov",
+          "J": 0.0
+        },
+        {
+          "first": "V83v.jpg",
+          "second": "A26prev.jpg",
+          "intersect": "",
+          "union": "ciknpv",
+          "J": 0.0
+        },
+        {
+          "first": "V84r.jpg",
+          "second": "A27prev.jpg",
+          "intersect": "r",
+          "union": "adnprv",
+          "J": 0.16667
+        },
+        {
+          "first": "V84v.jpg",
+          "second": "A28prev.jpg",
+          "intersect": "",
+          "union": "clrv",
+          "J": 0.0
+        }
+      ]
+    },
+    "A20": {
+      "scores": [
+        0.038743,
+        0.042231,
+        0.011111,
+        0.024624,
+        0.044361,
+        0.035589,
+        0.026525,
+        0.039683,
+        0.039683,
+        0.032164,
+        0.040936,
+        0.024854,
+        0.022139,
+        0.011696,
+        0.036111,
+        0.023392
+      ],
+      "best_offset": 4,
+      "maximum": 0.044361,
+      "coarse_scores": [
+        0.552632,
+        0.552632,
+        0.473684,
+        0.605263,
+        0.605263,
+        0.552632,
+        0.421053,
+        0.526316,
+        0.5,
+        0.552632,
+        0.473684,
+        0.526316,
+        0.421053,
+        0.447368,
+        0.526316,
+        0.526316
+      ],
+      "coarse_maximum": 0.605263,
+      "qualifying_pairs": 0,
+      "null": {
+        "free": {
+          "blocks": {
+            "": 35
+          },
+          "details": {
+            "monte_carlo_mean": 0.052237,
+            "q95": 0.065041,
+            "at_least": 34790,
+            "p": 0.869775
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.626124,
+            "q95": 0.684211,
+            "at_least": 35886,
+            "p": 0.897175
+          }
+        },
+        "same_GZ": {
+          "blocks": {
+            "Z": 1,
+            "GZ": 12,
+            "G": 22
+          },
+          "details": {
+            "monte_carlo_mean": 0.049176,
+            "q95": 0.061404,
+            "at_least": 29992,
+            "p": 0.749825
+          },
+          "coarse": {
+            "monte_carlo_mean": 0.605263,
+            "q95": 0.605263,
+            "at_least": 39999,
+            "p": 1.0
+          }
+        }
+      },
+      "unrestricted_hungarian_maximum": 0.119302,
+      "even_with_no_order_qualifying_pairs": 0,
+      "eligible": false,
+      "best_pairs": [
+        {
+          "first": "V75r.jpg",
+          "second": "A05.jpg",
+          "intersect": "l",
+          "union": "eklrv",
+          "J": 0.2
+        },
+        {
+          "first": "V75v.jpg",
+          "second": "A06.jpg",
+          "intersect": "",
+          "union": "adeilnortv",
+          "J": 0.0
+        },
+        {
+          "first": "V76v.jpg",
+          "second": "A08.jpg",
+          "intersect": "",
+          "union": "adhiknov",
+          "J": 0.0
+        },
+        {
+          "first": "V77r.jpg",
+          "second": "A09.jpg",
+          "intersect": "",
+          "union": "adeiknt",
+          "J": 0.0
+        },
+        {
+          "first": "V77v.jpg",
+          "second": "A10.jpg",
+          "intersect": "",
+          "union": "ceiklnv",
+          "J": 0.0
+        },
+        {
+          "first": "V78r.jpg",
+          "second": "A11.jpg",
+          "intersect": "ln",
+          "union": "ceijlnorv",
+          "J": 0.22222
+        },
+        {
+          "first": "V78v.jpg",
+          "second": "A12.jpg",
+          "intersect": "a",
+          "union": "abdotv",
+          "J": 0.16667
+        },
+        {
+          "first": "V79r.jpg",
+          "second": "A13.jpg",
+          "intersect": "",
+          "union": "ceiklnrv",
+          "J": 0.0
+        },
+        {
+          "first": "V79v.jpg",
+          "second": "A14.jpg",
+          "intersect": "",
+          "union": "aghiklnrstv",
+          "J": 0.0
+        },
+        {
+          "first": "V80r.jpg",
+          "second": "A15.jpg",
+          "intersect": "o",
+          "union": "aiknors",
+          "J": 0.14286
+        },
+        {
+          "first": "V80v.jpg",
+          "second": "A16.jpg",
+          "intersect": "",
+          "union": "aiknov",
+          "J": 0.0
+        },
+        {
+          "first": "V81r.jpg",
+          "second": "A17prev.jpg",
+          "intersect": "",
+          "union": "cfrv",
+          "J": 0.0
+        },
+        {
+          "first": "V81v.jpg",
+          "second": "A18.jpg",
+          "intersect": "",
+          "union": "at",
+          "J": 0.0
+        },
+        {
+          "first": "V82r.jpg",
+          "second": "A19.jpg",
+          "intersect": "",
+          "union": "adiknprvx",
+          "J": 0.0
+        },
+        {
+          "first": "V82v.jpg",
+          "second": "A20prev.jpg",
+          "intersect": "n",
+          "union": "abiknoprv",
+          "J": 0.11111
+        },
+        {
+          "first": "V83r.jpg",
+          "second": "A21prev.jpg",
+          "intersect": "",
+          "union": "cijknv",
+          "J": 0.0
+        },
+        {
+          "first": "V83v.jpg",
+          "second": "A22.jpg",
+          "intersect": "",
+          "union": "acdiknv",
+          "J": 0.0
+        },
+        {
+          "first": "V84r.jpg",
+          "second": "A23prev.jpg",
+          "intersect": "",
+          "union": "anrtx",
+          "J": 0.0
+        },
+        {
+          "first": "V84v.jpg",
+          "second": "A24prev.jpg",
+          "intersect": "",
+          "union": "adlrv",
+          "J": 0.0
+        }
+      ]
+    }
+  }
+}
