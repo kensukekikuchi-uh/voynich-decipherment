@@ -1,0 +1,129 @@
+SHA256	version	hash
+TRANSCRIPT	ZL	bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+TRANSCRIPT	IT	7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+TRANSCRIPT	RF	eb857a1f353b18983fbc25b954e1bbce227a26d99cefabfda9206ff9b57644d2
+TABLE	version	group	comma	rows	all_groups	eligible_simple	qo_exact	qo_prefix_bounded	qo_inside_after_onset	she_exact	she_prefix_bounded	she_inside_after_onset	dy_exact	dy_at_end_bound	ch_exact
+COUNT	ZL	f80v	join	4	29	28	0	14	0	0	1	1	0	11	0
+COVERAGE	ZL	f80v	join	core	0	0	0	er:0	eric:0	zo:0	zu:0	sen:0
+COVERAGE	ZL	f80v	join	broad	1	0	1	er:0	eric:0	zo:0	zu:0	sen:0
+COUNT	ZL	f80r	join	4	42	41	0	18	0	0	0	2	1	7	0
+COVERAGE	ZL	f80r	join	core	1	0	1	er:0	eric:0	zo:0	zu:0	sen:1
+COVERAGE	ZL	f80r	join	broad	2	0	2	er:0	eric:0	zo:0	zu:0	sen:1
+COUNT	ZL	f81r	join	4	26	26	0	4	0	0	1	0	0	8	0
+COVERAGE	ZL	f81r	join	core	0	0	0	er:0	eric:0	zo:0	zu:0	sen:0
+COVERAGE	ZL	f81r	join	broad	3	0	3	er:0	eric:0	zo:0	zu:0	sen:0
+COUNT	ZL	f82r	join	4	30	30	0	12	0	0	2	1	1	6	0
+COVERAGE	ZL	f82r	join	core	1	0	1	er:0	eric:0	zo:0	zu:0	sen:1
+COVERAGE	ZL	f82r	join	broad	5	0	5	er:0	eric:0	zo:0	zu:0	sen:1
+COUNT	ZL	held4-all	join	12	98	97	0	34	0	0	3	3	2	21	0
+COVERAGE	ZL	held4-all	join	core	2	0	2	er:0	eric:0	zo:0	zu:0	sen:2
+COVERAGE	ZL	held4-all	join	broad	10	0	10	er:0	eric:0	zo:0	zu:0	sen:2
+COUNT	ZL	f80v-all	join	44	348	341	0	92	2	0	22	22	3	72	0
+COVERAGE	ZL	f80v-all	join	core	5	1	4	er:0	eric:0	zo:0	zu:0	sen:3
+COVERAGE	ZL	f80v-all	join	broad	41	1	40	er:0	eric:0	zo:0	zu:0	sen:3
+COUNT	ZL	f80v	split	4	29	28	0	14	0	0	1	1	0	11	0
+COVERAGE	ZL	f80v	split	core	0	0	0	er:0	eric:0	zo:0	zu:0	sen:0
+COVERAGE	ZL	f80v	split	broad	1	0	1	er:0	eric:0	zo:0	zu:0	sen:0
+COUNT	ZL	f80r	split	4	46	45	1	17	0	0	0	2	1	7	0
+COVERAGE	ZL	f80r	split	core	3	2	1	er:0	eric:0	zo:1	zu:0	sen:1
+COVERAGE	ZL	f80r	split	broad	4	1	3	er:0	eric:0	zo:1	zu:1	sen:1
+COUNT	ZL	f81r	split	4	30	30	0	4	0	0	1	0	0	9	0
+COVERAGE	ZL	f81r	split	core	0	0	0	er:0	eric:0	zo:0	zu:0	sen:0
+COVERAGE	ZL	f81r	split	broad	5	0	5	er:0	eric:0	zo:0	zu:0	sen:0
+COUNT	ZL	f82r	split	4	30	30	0	12	0	0	2	1	1	6	0
+COVERAGE	ZL	f82r	split	core	1	0	1	er:0	eric:0	zo:0	zu:0	sen:1
+COVERAGE	ZL	f82r	split	broad	5	0	5	er:0	eric:0	zo:0	zu:0	sen:1
+COUNT	ZL	held4-all	split	12	106	105	1	33	0	0	3	3	2	22	0
+COVERAGE	ZL	held4-all	split	core	4	2	2	er:0	eric:0	zo:1	zu:0	sen:2
+COVERAGE	ZL	held4-all	split	broad	14	1	13	er:0	eric:0	zo:1	zu:1	sen:2
+COUNT	ZL	f80v-all	split	44	376	369	0	93	1	0	26	18	5	71	0
+COVERAGE	ZL	f80v-all	split	core	8	2	6	er:0	eric:0	zo:0	zu:0	sen:5
+COVERAGE	ZL	f80v-all	split	broad	48	2	46	er:0	eric:0	zo:0	zu:0	sen:5
+COUNT	IT	f80v	join	4	30	30	0	14	0	0	2	1	0	11	0
+COVERAGE	IT	f80v	join	core	0	0	0	er:0	eric:0	zo:0	zu:0	sen:0
+COVERAGE	IT	f80v	join	broad	1	0	1	er:0	eric:0	zo:0	zu:0	sen:0
+COUNT	IT	f80r	join	4	43	43	0	19	0	0	0	2	1	7	0
+COVERAGE	IT	f80r	join	core	2	1	1	er:0	eric:0	zo:0	zu:0	sen:1
+COVERAGE	IT	f80r	join	broad	3	1	2	er:0	eric:0	zo:0	zu:0	sen:1
+COUNT	IT	f81r	join	4	29	29	0	4	0	0	1	0	0	9	0
+COVERAGE	IT	f81r	join	core	0	0	0	er:0	eric:0	zo:0	zu:0	sen:0
+COVERAGE	IT	f81r	join	broad	5	0	5	er:0	eric:0	zo:0	zu:0	sen:0
+COUNT	IT	f82r	join	4	30	30	0	12	0	0	2	0	1	6	0
+COVERAGE	IT	f82r	join	core	1	0	1	er:0	eric:0	zo:0	zu:0	sen:1
+COVERAGE	IT	f82r	join	broad	4	0	4	er:0	eric:0	zo:0	zu:0	sen:1
+COUNT	IT	held4-all	join	12	102	102	0	35	0	0	3	2	2	22	0
+COVERAGE	IT	held4-all	join	core	3	1	2	er:0	eric:0	zo:0	zu:0	sen:2
+COVERAGE	IT	held4-all	join	broad	12	1	11	er:0	eric:0	zo:0	zu:0	sen:2
+COUNT	IT	f80v-all	join	44	378	378	0	94	0	0	27	18	4	72	0
+COVERAGE	IT	f80v-all	join	core	7	2	5	er:0	eric:0	zo:0	zu:0	sen:4
+COVERAGE	IT	f80v-all	join	broad	49	2	47	er:0	eric:0	zo:0	zu:0	sen:4
+COUNT	IT	f80v	split	4	30	30	0	14	0	0	2	1	0	11	0
+COVERAGE	IT	f80v	split	core	0	0	0	er:0	eric:0	zo:0	zu:0	sen:0
+COVERAGE	IT	f80v	split	broad	1	0	1	er:0	eric:0	zo:0	zu:0	sen:0
+COUNT	IT	f80r	split	4	43	43	0	19	0	0	0	2	1	7	0
+COVERAGE	IT	f80r	split	core	2	1	1	er:0	eric:0	zo:0	zu:0	sen:1
+COVERAGE	IT	f80r	split	broad	3	1	2	er:0	eric:0	zo:0	zu:0	sen:1
+COUNT	IT	f81r	split	4	29	29	0	4	0	0	1	0	0	9	0
+COVERAGE	IT	f81r	split	core	0	0	0	er:0	eric:0	zo:0	zu:0	sen:0
+COVERAGE	IT	f81r	split	broad	5	0	5	er:0	eric:0	zo:0	zu:0	sen:0
+COUNT	IT	f82r	split	4	30	30	0	12	0	0	2	0	1	6	0
+COVERAGE	IT	f82r	split	core	1	0	1	er:0	eric:0	zo:0	zu:0	sen:1
+COVERAGE	IT	f82r	split	broad	4	0	4	er:0	eric:0	zo:0	zu:0	sen:1
+COUNT	IT	held4-all	split	12	102	102	0	35	0	0	3	2	2	22	0
+COVERAGE	IT	held4-all	split	core	3	1	2	er:0	eric:0	zo:0	zu:0	sen:2
+COVERAGE	IT	held4-all	split	broad	12	1	11	er:0	eric:0	zo:0	zu:0	sen:2
+COUNT	IT	f80v-all	split	44	378	378	0	94	0	0	27	18	4	72	0
+COVERAGE	IT	f80v-all	split	core	7	2	5	er:0	eric:0	zo:0	zu:0	sen:4
+COVERAGE	IT	f80v-all	split	broad	49	2	47	er:0	eric:0	zo:0	zu:0	sen:4
+COUNT	RF	f80v	join	4	29	29	0	14	0	0	2	1	0	11	0
+COVERAGE	RF	f80v	join	core	0	0	0	er:0	eric:0	zo:0	zu:0	sen:0
+COVERAGE	RF	f80v	join	broad	1	0	1	er:0	eric:0	zo:0	zu:0	sen:0
+COUNT	RF	f80r	join	4	44	44	0	19	0	0	0	2	1	7	0
+COVERAGE	RF	f80r	join	core	2	1	1	er:0	eric:0	zo:0	zu:0	sen:1
+COVERAGE	RF	f80r	join	broad	3	1	2	er:0	eric:0	zo:0	zu:0	sen:1
+COUNT	RF	f81r	join	4	30	30	0	4	0	0	1	0	0	9	0
+COVERAGE	RF	f81r	join	core	0	0	0	er:0	eric:0	zo:0	zu:0	sen:0
+COVERAGE	RF	f81r	join	broad	5	0	5	er:0	eric:0	zo:0	zu:0	sen:0
+COUNT	RF	f82r	join	4	30	30	0	12	0	0	2	1	1	6	0
+COVERAGE	RF	f82r	join	core	1	0	1	er:0	eric:0	zo:0	zu:0	sen:1
+COVERAGE	RF	f82r	join	broad	5	0	5	er:0	eric:0	zo:0	zu:0	sen:1
+COUNT	RF	held4-all	join	12	104	104	0	35	0	0	3	3	2	22	0
+COVERAGE	RF	held4-all	join	core	3	1	2	er:0	eric:0	zo:0	zu:0	sen:2
+COVERAGE	RF	held4-all	join	broad	13	1	12	er:0	eric:0	zo:0	zu:0	sen:2
+COUNT	RF	f80v-all	join	44	372	372	0	93	1	0	27	18	3	73	0
+COVERAGE	RF	f80v-all	join	core	6	2	4	er:0	eric:0	zo:0	zu:0	sen:3
+COVERAGE	RF	f80v-all	join	broad	46	2	44	er:0	eric:0	zo:0	zu:0	sen:3
+COUNT	RF	f80v	split	4	30	30	0	14	0	0	2	1	0	11	0
+COVERAGE	RF	f80v	split	core	0	0	0	er:0	eric:0	zo:0	zu:0	sen:0
+COVERAGE	RF	f80v	split	broad	1	0	1	er:0	eric:0	zo:0	zu:0	sen:0
+COUNT	RF	f80r	split	4	44	44	0	19	0	0	0	2	1	7	0
+COVERAGE	RF	f80r	split	core	2	1	1	er:0	eric:0	zo:0	zu:0	sen:1
+COVERAGE	RF	f80r	split	broad	3	1	2	er:0	eric:0	zo:0	zu:0	sen:1
+COUNT	RF	f81r	split	4	30	30	0	4	0	0	1	0	0	9	0
+COVERAGE	RF	f81r	split	core	0	0	0	er:0	eric:0	zo:0	zu:0	sen:0
+COVERAGE	RF	f81r	split	broad	5	0	5	er:0	eric:0	zo:0	zu:0	sen:0
+COUNT	RF	f82r	split	4	30	30	0	12	0	0	2	1	1	6	0
+COVERAGE	RF	f82r	split	core	1	0	1	er:0	eric:0	zo:0	zu:0	sen:1
+COVERAGE	RF	f82r	split	broad	5	0	5	er:0	eric:0	zo:0	zu:0	sen:1
+COUNT	RF	held4-all	split	12	104	104	0	35	0	0	3	3	2	22	0
+COVERAGE	RF	held4-all	split	core	3	1	2	er:0	eric:0	zo:0	zu:0	sen:2
+COVERAGE	RF	held4-all	split	broad	13	1	12	er:0	eric:0	zo:0	zu:0	sen:2
+COUNT	RF	f80v-all	split	44	386	386	0	93	1	0	28	17	4	72	0
+COVERAGE	RF	f80v-all	split	core	8	3	5	er:0	eric:0	zo:0	zu:0	sen:4
+COVERAGE	RF	f80v-all	split	broad	52	3	49	er:0	eric:0	zo:0	zu:0	sen:4
+ID_WORDS	f80v.1	1:pchedy,2:dolfchedy,3:qokeedy,4:qotedy,5:qotolfchedy,6:roly
+ID_WORDS	f80v.2	1:tshedy,2:qotedy,3:olkain,4:otal,5:chckhy,6:qoky,7:daiin,8:doly
+ID_WORDS	f80v.3	1:schedy,2:qolchedy,3:qokaiin,4:chcthy,5:otaiin,6:sheeky,7:qol
+ID_WORDS	f80v.4	1:qokedy,2:qokar,3:qokain,4:chedy,5:qol,6:qol,7:she{ctyh}y,8:qoly
+ID_WORDS	f80r.11	1:pdol,2:fshedy,3:{q@207;}polkain,4:octhor,5:okchdy,6:qokeedy,7:qopcheol,8:olkoiin,9:y,10:darshey
+ID_WORDS	f80r.12	1:dykshy,2:ol,3:otchedy,4:qokain,5:qotain,6:chckhey,7:qokain,8:okal,9:qotain,10:okedy,11:qo,12:l,13:r
+ID_WORDS	f80r.13	1:tchedy,2:qotair,3:cheol,4:qokal,5:qokal,6:cheety,7:qokaiin,8:qokar,9:qokain,10:chedy,11:qokam
+ID_WORDS	f80r.14	1:solkain,2:shl,3:lky,4:chcthy,5:qokain,6:qotchy,7:qotal,8:dy,9:chckhy,10:lchey,11:qotar,12:otal
+ID_WORDS	f81r.1	1:polchoy,2:qokedy,3:shol,4:opchedy,5:olpchedy,6:ofshdy,7:oly
+ID_WORDS	f81r.2	1:dchey,2:lshl,3:alched,4:qokol,5:chol,6:otar,7:chedy,8:oky
+ID_WORDS	f81r.3	1:qotey,2:l,3:chees,4:olkal,5:ol,6:chedy,7:okar,8:shedy
+ID_WORDS	f81r.4	1:dchedy,2:qokain,3:ol,4:ol,5:chcthy,6:ykeedy,7:al
+ID_WORDS	f82r.1	1:qosheedy,2:qokeol,3:daiin,4:shckhy,5:okeeor,6:cheey,7:daiin,8:shey
+ID_WORDS	f82r.2	1:dchedy,2:qolchedy,3:qokain,4:dy,5:qokeedy,6:qokal,7:lcheckhy,8:lched
+ID_WORDS	f82r.3	1:qokeey,2:lcheckhedy,3:qokaly,4:solkaiin,5:chckhy,6:qokaiin
+ID_WORDS	f82r.4	1:qokaiin,2:octheol,3:chkeey,4:ldy,5:oteey,6:qokal,7:sheckhy,8:qoky
