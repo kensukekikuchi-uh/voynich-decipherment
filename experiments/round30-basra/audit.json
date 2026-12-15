@@ -1,0 +1,1761 @@
+{
+  "v2_script_sha256": {
+    "scripts/h12_decoder.py": "96fc6bff28378a813121420bca009aff10fe71bb3a08d51549e9a0f10494c447",
+    "scripts/v14_decoder.py": "f4c29df0d0462e7575ed033e810b551c5a61419045d55c68c3a9f6eab4ef5b0a",
+    "scripts/v15_decoder.py": "1c47b0ac3f4f69c7e59d7c9f538bcb4a99674f80e1efbef1c9851e527bf32468",
+    "scripts/v16_decoder.py": "4cc87669a8446cef236aef15071385c012de0cdcf91b79b102988fb91d8e9e37",
+    "scripts/v17_decoder.py": "fffd4782c5f354d4213237430de766dd78525b1084407b7ea040a753997736eb"
+  },
+  "archive_v4_named_decoder_files": [],
+  "target_db_sha256": "9de4c7032311ea627e0d89f5c04f7b4ced83c2369f4c0e630580e536081522a3",
+  "V2": {
+    "DB_SHA256": "f8865ea672cfdd690c8a9ff0a9318abc42c9f80f7e42dc5669deac97ab3af16d",
+    "n": 36633,
+    "types": {
+      "eva": 8407,
+      "decoded_v17": 4230
+    },
+    "empty": {
+      "decoded_v17": 24,
+      "meaning_fixed": 923
+    },
+    "pesaca": 1
+  },
+  "V7_archive_v4": {
+    "DB_SHA256": "947e429d384fa17022fc3ac370d559a7b17650890972bad0b37959ea865251cd",
+    "n": 36633,
+    "types": {
+      "eva": 8407,
+      "decoded_v17": 4230
+    },
+    "empty": {
+      "decoded_v17": 24,
+      "meaning_fixed": 673
+    },
+    "pesaca": 1
+  },
+  "exact_source_rows_and_field_across_releases": 36633,
+  "V20differs": 5973,
+  "ambiguity": {
+    "decoded_v17": {
+      "nonempty_forms": 4230,
+      "forms_with_multiple_eva": 1303,
+      "tokens_with_multiple_eva": 32822,
+      "eva_with_multiple_outputs": 0,
+      "forms_with_distinct_nonblank_glosses": 1022,
+      "relevant": {
+        "pesaca": {
+          "tokens": 1,
+          "eva_types": 1,
+          "distinct_nonblank_glosses": 1
+        },
+        "ch-aga": {
+          "tokens": 7,
+          "eva_types": 2,
+          "distinct_nonblank_glosses": 1
+        },
+        "naga": {
+          "tokens": 0,
+          "eva_types": 0,
+          "distinct_nonblank_glosses": 0
+        },
+        "laga": {
+          "tokens": 69,
+          "eva_types": 13,
+          "distinct_nonblank_glosses": 9
+        },
+        "sena": {
+          "tokens": 217,
+          "eva_types": 12,
+          "distinct_nonblank_glosses": 7
+        },
+        "geda": {
+          "tokens": 50,
+          "eva_types": 13,
+          "distinct_nonblank_glosses": 1
+        },
+        "tea": {
+          "tokens": 340,
+          "eva_types": 28,
+          "distinct_nonblank_glosses": 10
+        },
+        "pedala": {
+          "tokens": 6,
+          "eva_types": 2,
+          "distinct_nonblank_glosses": 2
+        }
+      }
+    },
+    "decoded_v20": {
+      "nonempty_forms": 4283,
+      "forms_with_multiple_eva": 1257,
+      "tokens_with_multiple_eva": 32550,
+      "eva_with_multiple_outputs": 224,
+      "forms_with_distinct_nonblank_glosses": 979,
+      "relevant": {
+        "pesaca": {
+          "tokens": 1,
+          "eva_types": 1,
+          "distinct_nonblank_glosses": 1
+        },
+        "ch-aga": {
+          "tokens": 87,
+          "eva_types": 13,
+          "distinct_nonblank_glosses": 7
+        },
+        "naga": {
+          "tokens": 67,
+          "eva_types": 14,
+          "distinct_nonblank_glosses": 7
+        },
+        "laga": {
+          "tokens": 0,
+          "eva_types": 0,
+          "distinct_nonblank_glosses": 0
+        },
+        "sena": {
+          "tokens": 217,
+          "eva_types": 13,
+          "distinct_nonblank_glosses": 9
+        },
+        "geda": {
+          "tokens": 51,
+          "eva_types": 14,
+          "distinct_nonblank_glosses": 1
+        },
+        "tea": {
+          "tokens": 340,
+          "eva_types": 29,
+          "distinct_nonblank_glosses": 10
+        },
+        "pedala": {
+          "tokens": 6,
+          "eva_types": 2,
+          "distinct_nonblank_glosses": 2
+        }
+      }
+    }
+  },
+  "reproduction_checks": {
+    "default_no_lexicon": {
+      "lexicon_sizes": [
+        0,
+        0
+      ],
+      "six_example_matches": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n": 36633,
+      "literal_matches_including_empty": 33277,
+      "nonempty_matches": 33253,
+      "n_differing_inputs": 764,
+      "most_frequent_mismatch": [
+        [
+          "chedy",
+          495
+        ],
+        [
+          "chey",
+          334
+        ],
+        [
+          "cheey",
+          171
+        ],
+        [
+          "qokol",
+          101
+        ],
+        [
+          "okol",
+          77
+        ]
+      ],
+      "mismatch_table": null
+    },
+    "v2_translation_cli": {
+      "lexicon_sizes": [
+        1470278,
+        1501
+      ],
+      "six_example_matches": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n": 36633,
+      "literal_matches_including_empty": 36628,
+      "nonempty_matches": 36604,
+      "n_differing_inputs": 3,
+      "most_frequent_mismatch": [
+        [
+          "qodaiiin",
+          2
+        ],
+        [
+          "chedaiiin",
+          2
+        ],
+        [
+          "cheodaiiin",
+          1
+        ]
+      ],
+      "mismatch_table": [
+        [
+          27012,
+          "qodaiiin",
+          "q-geina",
+          "q-gena"
+        ],
+        [
+          27940,
+          "qodaiiin",
+          "q-geina",
+          "q-gena"
+        ],
+        [
+          34832,
+          "chedaiiin",
+          "ch-geina",
+          "ch-gena"
+        ],
+        [
+          34975,
+          "chedaiiin",
+          "ch-geina",
+          "ch-gena"
+        ],
+        [
+          35228,
+          "cheodaiiin",
+          "ch-udeina",
+          "ch-udena"
+        ]
+      ]
+    }
+  },
+  "archive_matches": {
+    "eva": {
+      "samples": {
+        "f112v.45": {
+          "source_n": 11,
+          "printed_n": 10,
+          "accepted_initial_exact_n": 1,
+          "full_line": false,
+          "contiguous_start_indices1": [],
+          "alignment_count_gaps_allowed": 0,
+          "unique_indices1": null
+        },
+        "f113r.1": {
+          "source_n": 11,
+          "printed_n": 5,
+          "accepted_initial_exact_n": 4,
+          "full_line": false,
+          "contiguous_start_indices1": [],
+          "alignment_count_gaps_allowed": 1,
+          "unique_indices1": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        "f75r.44": {
+          "source_n": 11,
+          "printed_n": 9,
+          "accepted_initial_exact_n": 7,
+          "full_line": false,
+          "contiguous_start_indices1": [],
+          "alignment_count_gaps_allowed": 0,
+          "unique_indices1": null
+        }
+      },
+      "opener_pass": 23,
+      "opener_differences": [],
+      "unknown_openers": []
+    },
+    "decoded_v17": {
+      "samples": {
+        "f112v.45": {
+          "source_n": 11,
+          "printed_n": 10,
+          "accepted_initial_exact_n": 1,
+          "full_line": false,
+          "contiguous_start_indices1": [],
+          "alignment_count_gaps_allowed": 0,
+          "unique_indices1": null
+        },
+        "f113r.1": {
+          "source_n": 11,
+          "printed_n": 5,
+          "accepted_initial_exact_n": 4,
+          "full_line": false,
+          "contiguous_start_indices1": [],
+          "alignment_count_gaps_allowed": 1,
+          "unique_indices1": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        "f75r.44": {
+          "source_n": 11,
+          "printed_n": 9,
+          "accepted_initial_exact_n": 7,
+          "full_line": false,
+          "contiguous_start_indices1": [],
+          "alignment_count_gaps_allowed": 0,
+          "unique_indices1": null
+        }
+      },
+      "opener_pass": 23,
+      "opener_differences": [],
+      "unknown_openers": [],
+      "f113r_naga_indices": {
+        "f113r.1": [],
+        "f113r.2": []
+      }
+    },
+    "decoded_v20": {
+      "samples": {
+        "f112v.45": {
+          "source_n": 11,
+          "printed_n": 10,
+          "accepted_initial_exact_n": 2,
+          "full_line": false,
+          "contiguous_start_indices1": [],
+          "alignment_count_gaps_allowed": 1,
+          "unique_indices1": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "f113r.1": {
+          "source_n": 11,
+          "printed_n": 5,
+          "accepted_initial_exact_n": 4,
+          "full_line": false,
+          "contiguous_start_indices1": [],
+          "alignment_count_gaps_allowed": 1,
+          "unique_indices1": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        "f75r.44": {
+          "source_n": 11,
+          "printed_n": 9,
+          "accepted_initial_exact_n": 9,
+          "full_line": false,
+          "contiguous_start_indices1": [
+            1
+          ],
+          "alignment_count_gaps_allowed": 1,
+          "unique_indices1": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      },
+      "opener_pass": 23,
+      "opener_differences": [],
+      "unknown_openers": [],
+      "f113r_naga_indices": {
+        "f113r.1": [
+          8
+        ],
+        "f113r.2": []
+      }
+    }
+  },
+  "H_source": {
+    "identical_three_lines": {
+      "f112v.45": true,
+      "f113r.1": true,
+      "f75r.44": true
+    },
+    "skipped_numbering_f112v": [
+      "f112v.44a"
+    ],
+    "opener_pass": 23,
+    "opener_differences": [],
+    "unknown_openers": []
+  },
+  "external": {
+    "ZL3b-n_strict": {
+      "opener_pass": 17,
+      "opener_differences": [
+        "f103v",
+        "f105r",
+        "f108r",
+        "f112v",
+        "f113r",
+        "f115r"
+      ],
+      "unknown_openers": [
+        "f103v",
+        "f105r",
+        "f112v",
+        "f113r",
+        "f115r"
+      ],
+      "first_prose_ordinal": {
+        "opener_pass": 17,
+        "opener_differences": [
+          "f103v",
+          "f105r",
+          "f108r",
+          "f112v",
+          "f113r",
+          "f115r"
+        ],
+        "unknown_openers": [
+          "f103v",
+          "f105r",
+          "f112v",
+          "f113r",
+          "f115r"
+        ]
+      },
+      "samples": {
+        "f112v.45": {
+          "direct": {
+            "source_n": 10,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f112v.45",
+          "ordinal": {
+            "source_n": 10,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f112v.46",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 1,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "f113r.1": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f113r.1",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f113r.1",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "f75r.44": {
+          "direct": {
+            "source_n": 12,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f75r.44",
+          "ordinal": {
+            "source_n": 12,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f75r.44",
+          "H_locus_coverage": {
+            "source_n": 12,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "f113r_first_output": "?",
+      "pesaca_count_prose": 0
+    },
+    "ZL3b-n_split": {
+      "opener_pass": 19,
+      "opener_differences": [
+        "f105r",
+        "f108r",
+        "f113r",
+        "f115r"
+      ],
+      "unknown_openers": [
+        "f105r",
+        "f113r",
+        "f115r"
+      ],
+      "first_prose_ordinal": {
+        "opener_pass": 19,
+        "opener_differences": [
+          "f105r",
+          "f108r",
+          "f113r",
+          "f115r"
+        ],
+        "unknown_openers": [
+          "f105r",
+          "f113r",
+          "f115r"
+        ]
+      },
+      "samples": {
+        "f112v.45": {
+          "direct": {
+            "source_n": 10,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f112v.45",
+          "ordinal": {
+            "source_n": 10,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f112v.46",
+          "H_locus_coverage": {
+            "source_n": 12,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 1,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "f113r.1": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f113r.1",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f113r.1",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "f75r.44": {
+          "direct": {
+            "source_n": 12,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f75r.44",
+          "ordinal": {
+            "source_n": 12,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f75r.44",
+          "H_locus_coverage": {
+            "source_n": 12,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "f113r_first_output": "?",
+      "pesaca_count_prose": 0
+    },
+    "IT2a-n_strict": {
+      "opener_pass": 23,
+      "opener_differences": [],
+      "unknown_openers": [],
+      "first_prose_ordinal": {
+        "opener_pass": 23,
+        "opener_differences": [],
+        "unknown_openers": []
+      },
+      "samples": {
+        "f112v.45": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f112v.45",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f112v.46",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 1,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "f113r.1": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 4,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 1,
+            "unique_indices1": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "ordinal_locus": "f113r.1",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 4,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 1,
+            "unique_indices1": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "H_locus": "f113r.1",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 4,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 1,
+            "unique_indices1": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "f75r.44": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f75r.44",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f75r.44",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "f113r_first_output": "pesaca",
+      "pesaca_count_prose": 1
+    },
+    "IT2a-n_split": {
+      "opener_pass": 23,
+      "opener_differences": [],
+      "unknown_openers": [],
+      "first_prose_ordinal": {
+        "opener_pass": 23,
+        "opener_differences": [],
+        "unknown_openers": []
+      },
+      "samples": {
+        "f112v.45": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f112v.45",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f112v.46",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 1,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "f113r.1": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 4,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 1,
+            "unique_indices1": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "ordinal_locus": "f113r.1",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 4,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 1,
+            "unique_indices1": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "H_locus": "f113r.1",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 4,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 1,
+            "unique_indices1": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "f75r.44": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f75r.44",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f75r.44",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "f113r_first_output": "pesaca",
+      "pesaca_count_prose": 1
+    },
+    "VT0e-n_strict": {
+      "opener_pass": 23,
+      "opener_differences": [],
+      "unknown_openers": [],
+      "first_prose_ordinal": {
+        "opener_pass": 23,
+        "opener_differences": [],
+        "unknown_openers": []
+      },
+      "samples": {
+        "f112v.45": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f112v.45",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f112v.46",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 1,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "f113r.1": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 4,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 1,
+            "unique_indices1": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "ordinal_locus": "f113r.1",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 4,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 1,
+            "unique_indices1": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "H_locus": "f113r.1",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 4,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 1,
+            "unique_indices1": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "f75r.44": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f75r.44",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f75r.44",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "f113r_first_output": "pesaca",
+      "pesaca_count_prose": 1
+    },
+    "VT0e-n_split": {
+      "opener_pass": 23,
+      "opener_differences": [],
+      "unknown_openers": [],
+      "first_prose_ordinal": {
+        "opener_pass": 23,
+        "opener_differences": [],
+        "unknown_openers": []
+      },
+      "samples": {
+        "f112v.45": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f112v.45",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f112v.46",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 1,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "f113r.1": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 4,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 1,
+            "unique_indices1": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "ordinal_locus": "f113r.1",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 4,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 1,
+            "unique_indices1": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "H_locus": "f113r.1",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 4,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 1,
+            "unique_indices1": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "f75r.44": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f75r.44",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f75r.44",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 7,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "f113r_first_output": "pesaca",
+      "pesaca_count_prose": 1
+    },
+    "RF1b-e_strict": {
+      "opener_pass": 16,
+      "opener_differences": [
+        "f103v",
+        "f104v",
+        "f105r",
+        "f107v",
+        "f108r",
+        "f113r",
+        "f115r"
+      ],
+      "unknown_openers": [
+        "f104v",
+        "f107v",
+        "f108r",
+        "f115r"
+      ],
+      "first_prose_ordinal": {
+        "opener_pass": 16,
+        "opener_differences": [
+          "f103v",
+          "f104v",
+          "f105r",
+          "f107v",
+          "f108r",
+          "f113r",
+          "f115r"
+        ],
+        "unknown_openers": [
+          "f104v",
+          "f107v",
+          "f108r",
+          "f115r"
+        ]
+      },
+      "samples": {
+        "f112v.45": {
+          "direct": {
+            "source_n": 10,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f112v.45",
+          "ordinal": {
+            "source_n": 10,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f112v.46",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 1,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "f113r.1": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f113r.1",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f113r.1",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            false,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "f75r.44": {
+          "direct": {
+            "source_n": 12,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 2,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f75r.44",
+          "ordinal": {
+            "source_n": 12,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 2,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f75r.44",
+          "H_locus_coverage": {
+            "source_n": 12,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 2,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "f113r_first_output": "pesaga",
+      "pesaca_count_prose": 0
+    },
+    "RF1b-e_split": {
+      "opener_pass": 16,
+      "opener_differences": [
+        "f103v",
+        "f104v",
+        "f105r",
+        "f107v",
+        "f108r",
+        "f113r",
+        "f115r"
+      ],
+      "unknown_openers": [
+        "f104v",
+        "f107v",
+        "f108r",
+        "f115r"
+      ],
+      "first_prose_ordinal": {
+        "opener_pass": 16,
+        "opener_differences": [
+          "f103v",
+          "f104v",
+          "f105r",
+          "f107v",
+          "f108r",
+          "f113r",
+          "f115r"
+        ],
+        "unknown_openers": [
+          "f104v",
+          "f107v",
+          "f108r",
+          "f115r"
+        ]
+      },
+      "samples": {
+        "f112v.45": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f112v.45",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f112v.46",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 10,
+            "accepted_initial_exact_n": 1,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "f113r.1": {
+          "direct": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f113r.1",
+          "ordinal": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f113r.1",
+          "H_locus_coverage": {
+            "source_n": 11,
+            "printed_n": 5,
+            "accepted_initial_exact_n": 0,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            false,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "f75r.44": {
+          "direct": {
+            "source_n": 12,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 2,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "ordinal_locus": "f75r.44",
+          "ordinal": {
+            "source_n": 12,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 2,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus": "f75r.44",
+          "H_locus_coverage": {
+            "source_n": 12,
+            "printed_n": 9,
+            "accepted_initial_exact_n": 2,
+            "full_line": false,
+            "contiguous_start_indices1": [],
+            "alignment_count_gaps_allowed": 0,
+            "unique_indices1": null
+          },
+          "H_locus_eva_positional_agreement": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "f113r_first_output": "pesaga",
+      "pesaca_count_prose": 0
+    }
+  },
+  "f113r_spelling_test": {
+    "pchesfchy": "pesaca",
+    "pcheskchy": "pesaga"
+  }
+}
