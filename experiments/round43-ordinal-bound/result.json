@@ -1,0 +1,357 @@
+{
+  "published_z_statistics_or_detection_rate_reproduced": false,
+  "original_named_holdout": "blocked: f72v1 is Libra, not Leo; not scored",
+  "historical_and_constructed_controls": {
+    "number_as_written_normalized": {
+      "distinct_token_capacity": 30,
+      "whole_label_pairs_with_reuse": 30
+    },
+    "known_ordinal_reversed_order": {
+      "distinct_token_capacity": 30,
+      "whole_label_pairs_with_reuse": 30
+    },
+    "sign_badge_separately_written_synthetic": {
+      "distinct_token_capacity": 30,
+      "whole_label_pairs_with_reuse": 0
+    },
+    "sign_badge_fused_synthetic": {
+      "distinct_token_capacity": 0,
+      "whole_label_pairs_with_reuse": 0
+    },
+    "sign_badge_fused_known_key_readback": {
+      "distinct_token_capacity": 30,
+      "whole_label_pairs_with_reuse": 30
+    },
+    "sign_specific_alphabets_synthetic": {
+      "distinct_token_capacity": 0,
+      "whole_label_pairs_with_reuse": 0
+    },
+    "sign_specific_alphabets_known_key_readback": {
+      "distinct_token_capacity": 30,
+      "whole_label_pairs_with_reuse": 30
+    },
+    "same_mark_for_thirty_positions": {
+      "distinct_token_capacity": 1,
+      "whole_label_pairs_with_reuse": 30
+    }
+  },
+  "native": {
+    "ZL3b-n.txt": {
+      "split": {
+        "Aries/Taurus": {
+          "association_scope": "primary atlas/opportunity",
+          "a_label_records": {
+            "f70v1": 15,
+            "f71r": 15
+          },
+          "b_label_records": {
+            "f71v": 15,
+            "f72r1": 15
+          },
+          "whole_label_pairs_with_multiplicity": 1,
+          "whole_label_distinct_forms": 1,
+          "whole_label_distinct_upper_bound_including_unknown": 3,
+          "whole_label_overlap_forms": [
+            "otalaiin"
+          ],
+          "distinct_token_capacity": 2,
+          "cut_certificate_capacity": 2,
+          "common_token_types": 2,
+          "one_maximal_witness_not_an_order_guess": [
+            [
+              "f70v1.2",
+              "am",
+              "f71v.10"
+            ],
+            [
+              "f70v1.14",
+              "otalaiin",
+              "f71v.15"
+            ]
+          ],
+          "unknown_a": {},
+          "unknown_b": {
+            "f71v.16": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72r1.2": "uncertain/non-basic glyph, mixed case, or malformed separator"
+          },
+          "standalone_token_upper_bound_including_unknown": 4
+        },
+        "Cancer/Leo": {
+          "association_scope": "secondary corrected folio; catalogue count and conservative geometry flags",
+          "a_label_records": {
+            "f72r3": 30
+          },
+          "b_label_records": {
+            "f72v3": 30
+          },
+          "whole_label_pairs_with_multiplicity": 0,
+          "whole_label_distinct_forms": 0,
+          "whole_label_distinct_upper_bound_including_unknown": 13,
+          "whole_label_overlap_forms": [],
+          "distinct_token_capacity": 1,
+          "cut_certificate_capacity": 1,
+          "common_token_types": 2,
+          "one_maximal_witness_not_an_order_guess": [
+            [
+              "f72r3.9",
+              "daiin",
+              "f72v3.13"
+            ]
+          ],
+          "unknown_a": {
+            "f72r3.6": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72r3.7": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72r3.13": "uncertain physical association",
+            "f72r3.17": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72r3.20": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72r3.25": "uncertain physical association",
+            "f72r3.32": "uncertain physical association"
+          },
+          "unknown_b": {
+            "f72v3.8": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72v3.9": "uncertain physical association",
+            "f72v3.10": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72v3.17": "uncertain physical association",
+            "f72v3.19": "uncertain physical association",
+            "f72v3.32": "uncertain physical association"
+          },
+          "standalone_token_upper_bound_including_unknown": 14
+        }
+      },
+      "join": {
+        "Aries/Taurus": {
+          "association_scope": "primary atlas/opportunity",
+          "a_label_records": {
+            "f70v1": 15,
+            "f71r": 15
+          },
+          "b_label_records": {
+            "f71v": 15,
+            "f72r1": 15
+          },
+          "whole_label_pairs_with_multiplicity": 1,
+          "whole_label_distinct_forms": 1,
+          "whole_label_distinct_upper_bound_including_unknown": 3,
+          "whole_label_overlap_forms": [
+            "otalaiin"
+          ],
+          "distinct_token_capacity": 3,
+          "cut_certificate_capacity": 3,
+          "common_token_types": 3,
+          "one_maximal_witness_not_an_order_guess": [
+            [
+              "f70v1.2",
+              "am",
+              "f71v.10"
+            ],
+            [
+              "f70v1.15",
+              "araly",
+              "f71v.9"
+            ],
+            [
+              "f70v1.14",
+              "otalaiin",
+              "f71v.15"
+            ]
+          ],
+          "unknown_a": {},
+          "unknown_b": {
+            "f71v.16": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72r1.2": "uncertain/non-basic glyph, mixed case, or malformed separator"
+          },
+          "standalone_token_upper_bound_including_unknown": 5
+        },
+        "Cancer/Leo": {
+          "association_scope": "secondary corrected folio; catalogue count and conservative geometry flags",
+          "a_label_records": {
+            "f72r3": 30
+          },
+          "b_label_records": {
+            "f72v3": 30
+          },
+          "whole_label_pairs_with_multiplicity": 0,
+          "whole_label_distinct_forms": 0,
+          "whole_label_distinct_upper_bound_including_unknown": 13,
+          "whole_label_overlap_forms": [],
+          "distinct_token_capacity": 0,
+          "cut_certificate_capacity": 0,
+          "common_token_types": 0,
+          "one_maximal_witness_not_an_order_guess": [],
+          "unknown_a": {
+            "f72r3.6": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72r3.7": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72r3.13": "uncertain physical association",
+            "f72r3.17": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72r3.20": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72r3.25": "uncertain physical association",
+            "f72r3.32": "uncertain physical association"
+          },
+          "unknown_b": {
+            "f72v3.8": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72v3.9": "uncertain physical association",
+            "f72v3.10": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72v3.17": "uncertain physical association",
+            "f72v3.19": "uncertain physical association",
+            "f72v3.32": "uncertain physical association"
+          },
+          "standalone_token_upper_bound_including_unknown": 13
+        }
+      }
+    },
+    "IT2a-n.txt": {
+      "split": {
+        "Aries/Taurus": {
+          "association_scope": "primary atlas/opportunity",
+          "a_label_records": {
+            "f70v1": 15,
+            "f71r": 15
+          },
+          "b_label_records": {
+            "f71v": 15,
+            "f72r1": 15
+          },
+          "whole_label_pairs_with_multiplicity": 0,
+          "whole_label_distinct_forms": 0,
+          "whole_label_distinct_upper_bound_including_unknown": 0,
+          "whole_label_overlap_forms": [],
+          "distinct_token_capacity": 2,
+          "cut_certificate_capacity": 2,
+          "common_token_types": 2,
+          "one_maximal_witness_not_an_order_guess": [
+            [
+              "f70v1.2",
+              "am",
+              "f71v.10"
+            ],
+            [
+              "f70v1.16",
+              "ar",
+              "f71v.11"
+            ]
+          ],
+          "unknown_a": {},
+          "unknown_b": {},
+          "standalone_token_upper_bound_including_unknown": 2
+        },
+        "Cancer/Leo": {
+          "association_scope": "secondary corrected folio; catalogue count and conservative geometry flags",
+          "a_label_records": {
+            "f72r3": 30
+          },
+          "b_label_records": {
+            "f72v3": 30
+          },
+          "whole_label_pairs_with_multiplicity": 0,
+          "whole_label_distinct_forms": 0,
+          "whole_label_distinct_upper_bound_including_unknown": 8,
+          "whole_label_overlap_forms": [],
+          "distinct_token_capacity": 2,
+          "cut_certificate_capacity": 2,
+          "common_token_types": 3,
+          "one_maximal_witness_not_an_order_guess": [
+            [
+              "f72r3.17",
+              "aiin",
+              "f72v3.28"
+            ],
+            [
+              "f72r3.9",
+              "daiin",
+              "f72v3.13"
+            ]
+          ],
+          "unknown_a": {
+            "f72r3.13": "uncertain physical association",
+            "f72r3.25": "uncertain physical association",
+            "f72r3.32": "uncertain physical association"
+          },
+          "unknown_b": {
+            "f72v3.8": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72v3.9": "uncertain physical association",
+            "f72v3.17": "uncertain physical association",
+            "f72v3.19": "uncertain physical association and unclear text",
+            "f72v3.32": "uncertain physical association"
+          },
+          "standalone_token_upper_bound_including_unknown": 10
+        }
+      },
+      "join": {
+        "Aries/Taurus": {
+          "association_scope": "primary atlas/opportunity",
+          "a_label_records": {
+            "f70v1": 15,
+            "f71r": 15
+          },
+          "b_label_records": {
+            "f71v": 15,
+            "f72r1": 15
+          },
+          "whole_label_pairs_with_multiplicity": 0,
+          "whole_label_distinct_forms": 0,
+          "whole_label_distinct_upper_bound_including_unknown": 0,
+          "whole_label_overlap_forms": [],
+          "distinct_token_capacity": 2,
+          "cut_certificate_capacity": 2,
+          "common_token_types": 2,
+          "one_maximal_witness_not_an_order_guess": [
+            [
+              "f70v1.2",
+              "am",
+              "f71v.10"
+            ],
+            [
+              "f70v1.16",
+              "ar",
+              "f71v.11"
+            ]
+          ],
+          "unknown_a": {},
+          "unknown_b": {},
+          "standalone_token_upper_bound_including_unknown": 2
+        },
+        "Cancer/Leo": {
+          "association_scope": "secondary corrected folio; catalogue count and conservative geometry flags",
+          "a_label_records": {
+            "f72r3": 30
+          },
+          "b_label_records": {
+            "f72v3": 30
+          },
+          "whole_label_pairs_with_multiplicity": 0,
+          "whole_label_distinct_forms": 0,
+          "whole_label_distinct_upper_bound_including_unknown": 8,
+          "whole_label_overlap_forms": [],
+          "distinct_token_capacity": 2,
+          "cut_certificate_capacity": 2,
+          "common_token_types": 3,
+          "one_maximal_witness_not_an_order_guess": [
+            [
+              "f72r3.17",
+              "aiin",
+              "f72v3.28"
+            ],
+            [
+              "f72r3.9",
+              "daiin",
+              "f72v3.13"
+            ]
+          ],
+          "unknown_a": {
+            "f72r3.13": "uncertain physical association",
+            "f72r3.25": "uncertain physical association",
+            "f72r3.32": "uncertain physical association"
+          },
+          "unknown_b": {
+            "f72v3.8": "uncertain/non-basic glyph, mixed case, or malformed separator",
+            "f72v3.9": "uncertain physical association",
+            "f72v3.17": "uncertain physical association",
+            "f72v3.19": "uncertain physical association and unclear text",
+            "f72v3.32": "uncertain physical association"
+          },
+          "standalone_token_upper_bound_including_unknown": 10
+        }
+      }
+    }
+  }
+}
