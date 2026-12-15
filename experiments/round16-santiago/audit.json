@@ -1,0 +1,6597 @@
+{
+  "alignment": {
+    "all_panels": 227,
+    "f10v_eligible_clean": 0,
+    "f10v_first_line": {
+      "dual": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "id": "f10v.1",
+      "l1": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "normalized": [
+        "Goin",
+        "doin",
+        "sheo",
+        "Gchey",
+        "qoGy",
+        "doin",
+        "cGhor",
+        "oGydy",
+        "soin"
+      ],
+      "raw": "<%>paiin,daiin.sheo.pcheey.qoty.daiin.cthor.otydy.sain",
+      "repeated": [
+        [
+          2,
+          "daiin",
+          "sera"
+        ],
+        [
+          6,
+          "daiin",
+          "sera"
+        ]
+      ]
+    },
+    "labels_reconstructed": 4052,
+    "no_mismatches": true,
+    "running_with_explicit_normalization": 34153,
+    "total_printed_EVA_and_Italian_items": 38205
+  },
+  "bootstrap_necessary": {
+    "ivtff_all": {
+      "anywhere_tokens": 157,
+      "dual_absent": 42,
+      "max_zl": 0.61,
+      "min_zl": 0.12,
+      "target_tokens": 125,
+      "target_types": 40,
+      "tier": {
+        "Astro": 3,
+        "Herbal": 4,
+        "Pharma": 35
+      },
+      "types": 42,
+      "values": {
+        "Geod": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.3,
+            0.52
+          ],
+          "where": [
+            [
+              "f27r.9",
+              2,
+              "keeod",
+              "H"
+            ],
+            [
+              "f86v4.7",
+              7,
+              "keeod",
+              "C"
+            ],
+            [
+              "f88v.9",
+              2,
+              "keeod",
+              "P"
+            ]
+          ]
+        },
+        "Geshey": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.44,
+            0.3
+          ],
+          "where": [
+            [
+              "f99r.42",
+              3,
+              "keshey",
+              "P"
+            ]
+          ]
+        },
+        "Gooiry": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.32,
+            0.23
+          ],
+          "where": [
+            [
+              "f88v.21",
+              1,
+              "toairy",
+              "P"
+            ]
+          ]
+        },
+        "Gsheor": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.27,
+            0.63
+          ],
+          "where": [
+            [
+              "f50r.1",
+              1,
+              "psheor",
+              "H"
+            ],
+            [
+              "f68r2.1",
+              1,
+              "tsheeor",
+              "A"
+            ],
+            [
+              "f99r.41",
+              1,
+              "tsheeor",
+              "P"
+            ]
+          ]
+        },
+        "cGheody": {
+          "Tier": "Tier-58-Pharma-P",
+          "support": [
+            0.23,
+            0.31
+          ],
+          "where": [
+            [
+              "f51r.2",
+              2,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f51r.8",
+              4,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f51v.6",
+              2,
+              "ctheody",
+              "H"
+            ],
+            [
+              "f53v.5",
+              5,
+              "ctheody",
+              "H"
+            ],
+            [
+              "f55r.8",
+              7,
+              "cpheody",
+              "H"
+            ],
+            [
+              "f87r.10",
+              4,
+              "ctheody",
+              "H"
+            ],
+            [
+              "f88v.21",
+              3,
+              "cpheody",
+              "P"
+            ],
+            [
+              "f89r1.8",
+              8,
+              "ctheody",
+              "P"
+            ],
+            [
+              "f93r.27",
+              4,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f93v.7",
+              2,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f96r.3",
+              4,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f96v.5",
+              3,
+              "ckheeody",
+              "H"
+            ],
+            [
+              "f101v.25",
+              18,
+              "ctheody",
+              "P"
+            ]
+          ]
+        },
+        "cGhom": {
+          "Tier": "Tier-55-Herbal-H",
+          "support": [
+            0.61,
+            0.12
+          ],
+          "where": [
+            [
+              "f3r.6",
+              3,
+              "cthom",
+              "H"
+            ],
+            [
+              "f3v.7",
+              4,
+              "cfham",
+              "H"
+            ],
+            [
+              "f4r.7",
+              4,
+              "cthom",
+              "H"
+            ],
+            [
+              "f6r.6",
+              4,
+              "ckham",
+              "H"
+            ],
+            [
+              "f6r.12",
+              3,
+              "cthom",
+              "H"
+            ],
+            [
+              "f6v.9",
+              4,
+              "cthom",
+              "H"
+            ],
+            [
+              "f8v.14",
+              8,
+              "ckham",
+              "H"
+            ],
+            [
+              "f24r.9",
+              2,
+              "ckham",
+              "H"
+            ],
+            [
+              "f45r.3",
+              9,
+              "cthom",
+              "H"
+            ],
+            [
+              "f47r.8",
+              8,
+              "ctham",
+              "H"
+            ],
+            [
+              "f53v.3",
+              2,
+              "cphom",
+              "H"
+            ]
+          ]
+        },
+        "cGhoor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.12,
+            0.21
+          ],
+          "where": [
+            [
+              "f10r.2",
+              2,
+              "cthoor",
+              "H"
+            ],
+            [
+              "f100v.14",
+              4,
+              "ckhoor",
+              "P"
+            ],
+            [
+              "f101r.7",
+              1,
+              "cphoar",
+              "P"
+            ]
+          ]
+        },
+        "cGhory": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.33,
+            0.67
+          ],
+          "where": [
+            [
+              "f4v.8",
+              6,
+              "cthory",
+              "H"
+            ],
+            [
+              "f35r.3",
+              5,
+              "cthory",
+              "H"
+            ],
+            [
+              "f99r.16",
+              10,
+              "ckhory",
+              "P"
+            ]
+          ]
+        },
+        "chGeor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.44,
+            0.34
+          ],
+          "where": [
+            [
+              "f25v.4",
+              8,
+              "chkear",
+              "H"
+            ],
+            [
+              "f29v.11",
+              2,
+              "chteor",
+              "H"
+            ],
+            [
+              "f52v.3",
+              5,
+              "chteeor",
+              "H"
+            ],
+            [
+              "f88v.7",
+              6,
+              "chkeor",
+              "P"
+            ]
+          ]
+        },
+        "chGody": {
+          "Tier": "Tier-64-Astro-ACZ",
+          "support": [
+            0.23,
+            0.6
+          ],
+          "where": [
+            [
+              "f4r.1",
+              2,
+              "chpady",
+              "H"
+            ],
+            [
+              "f4v.14",
+              4,
+              "chtody",
+              "H"
+            ],
+            [
+              "fRos.143",
+              3,
+              "chfady",
+              "C"
+            ]
+          ]
+        },
+        "cheoGol": {
+          "Tier": "Tier-58-Pharma-P",
+          "support": [
+            0.15,
+            0.88
+          ],
+          "where": [
+            [
+              "f5v.5",
+              3,
+              "cheotol",
+              "H"
+            ],
+            [
+              "f30v.8",
+              2,
+              "cheotol",
+              "H"
+            ],
+            [
+              "f88v.6",
+              6,
+              "cheokal",
+              "P"
+            ],
+            [
+              "f101v.21",
+              4,
+              "cheokal",
+              "P"
+            ]
+          ]
+        },
+        "cheorol": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.37,
+            0.21
+          ],
+          "where": [
+            [
+              "f68r2.8",
+              1,
+              "cheorol",
+              "A"
+            ],
+            [
+              "f88v.10",
+              2,
+              "cheorol",
+              "P"
+            ]
+          ]
+        },
+        "choeGey": {
+          "Tier": "Tier-64-Astro-ACZ",
+          "support": [
+            0.29,
+            0.36
+          ],
+          "where": [
+            [
+              "f66r.55",
+              2,
+              "choekeey",
+              "T"
+            ],
+            [
+              "f68v3.14",
+              4,
+              "choekey",
+              "C"
+            ],
+            [
+              "f69r.3",
+              4,
+              "choetey",
+              "C"
+            ]
+          ]
+        },
+        "chorcholsol": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.45,
+            0.24
+          ],
+          "where": [
+            [
+              "f88r.22",
+              6,
+              "chorcholsal",
+              "P"
+            ]
+          ]
+        },
+        "chosols": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.27,
+            0.15
+          ],
+          "where": [
+            [
+              "f88r.20",
+              10,
+              "chosals",
+              "P"
+            ]
+          ]
+        },
+        "dcheor": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.3,
+            0.28
+          ],
+          "where": [
+            [
+              "f17r.10",
+              3,
+              "dcheor",
+              "H"
+            ],
+            [
+              "f67v2.11",
+              1,
+              "dcheeor",
+              "C"
+            ],
+            [
+              "f96r.12",
+              1,
+              "dcheor",
+              "H"
+            ],
+            [
+              "f99r.17",
+              1,
+              "dcheor",
+              "P"
+            ],
+            [
+              "f100r.15",
+              1,
+              "dcheor",
+              "P"
+            ]
+          ]
+        },
+        "doirin": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.52,
+            0.28
+          ],
+          "where": [
+            [
+              "f16v.6",
+              7,
+              "dairin",
+              "H"
+            ],
+            [
+              "f101r.4",
+              18,
+              "dairin",
+              "P"
+            ],
+            [
+              "f101r.4",
+              21,
+              "dairin",
+              "P"
+            ]
+          ]
+        },
+        "dold": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.37,
+            0.33
+          ],
+          "where": [
+            [
+              "f39r.2",
+              10,
+              "dold",
+              "H"
+            ],
+            [
+              "f99r.29",
+              10,
+              "dald",
+              "P"
+            ]
+          ]
+        },
+        "don": {
+          "Tier": "Tier-69-Herbal-H",
+          "support": [
+            0.16,
+            0.18
+          ],
+          "where": [
+            [
+              "f1r.2",
+              11,
+              "dan",
+              "T"
+            ],
+            [
+              "f2r.5",
+              4,
+              "dan",
+              "H"
+            ],
+            [
+              "f2r.7",
+              4,
+              "dan",
+              "H"
+            ],
+            [
+              "f11v.1",
+              6,
+              "dan",
+              "H"
+            ],
+            [
+              "f16v.5",
+              6,
+              "dan",
+              "H"
+            ],
+            [
+              "f20v.6",
+              3,
+              "dan",
+              "H"
+            ],
+            [
+              "f25r.3",
+              9,
+              "dan",
+              "H"
+            ],
+            [
+              "f27r.11",
+              6,
+              "dan",
+              "H"
+            ],
+            [
+              "f32r.19",
+              3,
+              "dan",
+              "H"
+            ],
+            [
+              "f35v.20",
+              5,
+              "dan",
+              "H"
+            ],
+            [
+              "f49v.14",
+              3,
+              "dan",
+              "H"
+            ],
+            [
+              "f71v.10",
+              3,
+              "dan",
+              "Z"
+            ],
+            [
+              "f86v4.4",
+              28,
+              "dan",
+              "C"
+            ],
+            [
+              "f89r1.14",
+              2,
+              "dan",
+              "P"
+            ],
+            [
+              "f95r1.2",
+              12,
+              "dan",
+              "H"
+            ]
+          ]
+        },
+        "doroly": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.35,
+            0.18
+          ],
+          "where": [
+            [
+              "f73r.5",
+              4,
+              "daraly",
+              "Z"
+            ],
+            [
+              "f88v.10",
+              4,
+              "daraly",
+              "P"
+            ]
+          ]
+        },
+        "dorsheoy": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.36,
+            0.24
+          ],
+          "where": [
+            [
+              "f88r.7",
+              1,
+              "dorsheoy",
+              "P"
+            ]
+          ]
+        },
+        "doy": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.23,
+            0.24
+          ],
+          "where": [
+            [
+              "f8r.11",
+              4,
+              "doy",
+              "H"
+            ],
+            [
+              "f68r3.10",
+              2,
+              "day",
+              "A"
+            ],
+            [
+              "f70r2.15",
+              29,
+              "doy",
+              "C"
+            ],
+            [
+              "fRos.23",
+              1,
+              "doy",
+              "C"
+            ],
+            [
+              "f88v.24",
+              7,
+              "doy",
+              "P"
+            ],
+            [
+              "f90v2.1",
+              1,
+              "day",
+              "H"
+            ]
+          ]
+        },
+        "eosoin": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.31,
+            0.27
+          ],
+          "where": [
+            [
+              "f99v.21",
+              5,
+              "eosaiin",
+              "P"
+            ]
+          ]
+        },
+        "oGeod": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.21,
+            0.26
+          ],
+          "where": [
+            [
+              "f43v.15",
+              1,
+              "oteod",
+              "H"
+            ],
+            [
+              "f57v.4",
+              7,
+              "okeeod",
+              "C"
+            ],
+            [
+              "f69v.1",
+              24,
+              "okeod",
+              "C"
+            ],
+            [
+              "f69v.14",
+              1,
+              "okeod",
+              "C"
+            ],
+            [
+              "f69v.18",
+              1,
+              "okeod",
+              "C"
+            ],
+            [
+              "f69v.27",
+              1,
+              "okeod",
+              "C"
+            ],
+            [
+              "f72v1.13",
+              1,
+              "oteod",
+              "Z"
+            ],
+            [
+              "f73v.30",
+              1,
+              "okeod",
+              "Z"
+            ],
+            [
+              "f101r.5",
+              22,
+              "oteeod",
+              "P"
+            ],
+            [
+              "f101v.22",
+              8,
+              "okeod",
+              "P"
+            ],
+            [
+              "f102r2.6",
+              7,
+              "oteod",
+              "P"
+            ]
+          ]
+        },
+        "oGeoeGol": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.39,
+            0.14
+          ],
+          "where": [
+            [
+              "f72v3.20",
+              8,
+              "okeoekol",
+              "Z"
+            ],
+            [
+              "f99r.28",
+              9,
+              "oteoefol",
+              "P"
+            ]
+          ]
+        },
+        "oGesy": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.35,
+            0.14
+          ],
+          "where": [
+            [
+              "f30r.1",
+              1,
+              "okeeesy",
+              "H"
+            ],
+            [
+              "f67r1.7",
+              17,
+              "oteesy",
+              "A"
+            ],
+            [
+              "f70r2.19",
+              1,
+              "oteesy",
+              "C"
+            ],
+            [
+              "f99r.50",
+              4,
+              "okesy",
+              "P"
+            ]
+          ]
+        },
+        "oGsho": {
+          "Tier": "Tier-69-Herbal-H",
+          "support": [
+            0.12,
+            0.28
+          ],
+          "where": [
+            [
+              "f1r.12",
+              1,
+              "oksho",
+              "T"
+            ],
+            [
+              "f7v.6",
+              6,
+              "oksho",
+              "H"
+            ],
+            [
+              "f27v.4",
+              7,
+              "oksho",
+              "H"
+            ],
+            [
+              "f28r.5",
+              1,
+              "oksho",
+              "H"
+            ],
+            [
+              "f53v.11",
+              1,
+              "otsho",
+              "H"
+            ],
+            [
+              "f68v3.1",
+              12,
+              "otsho",
+              "C"
+            ],
+            [
+              "f93v.9",
+              3,
+              "oksho",
+              "H"
+            ],
+            [
+              "f99r.28",
+              6,
+              "opsho",
+              "P"
+            ]
+          ]
+        },
+        "olsy": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.46,
+            0.33
+          ],
+          "where": [
+            [
+              "f5r.1",
+              6,
+              "olsy",
+              "H"
+            ],
+            [
+              "f88r.28",
+              10,
+              "alsy",
+              "P"
+            ],
+            [
+              "f99v.7",
+              1,
+              "olsy",
+              "P"
+            ]
+          ]
+        },
+        "qoGchoin": {
+          "Tier": "Tier-69-Herbal-H",
+          "support": [
+            0.17,
+            0.13
+          ],
+          "where": [
+            [
+              "f4r.11",
+              1,
+              "qotchoiin",
+              "H"
+            ],
+            [
+              "f17v.17",
+              5,
+              "qopchaiin",
+              "H"
+            ],
+            [
+              "f25r.4",
+              8,
+              "qotchain",
+              "H"
+            ],
+            [
+              "f28r.3",
+              1,
+              "qotchaiin",
+              "H"
+            ],
+            [
+              "f35r.13",
+              3,
+              "qokchaiin",
+              "H"
+            ],
+            [
+              "f35v.9",
+              1,
+              "qokchaiin",
+              "H"
+            ],
+            [
+              "f44v.2",
+              3,
+              "qokchain",
+              "H"
+            ]
+          ]
+        },
+        "qoGechom": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.23,
+            0.3
+          ],
+          "where": [
+            [
+              "f99v.23",
+              9,
+              "qokeechom",
+              "P"
+            ]
+          ]
+        },
+        "qoGeolo": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.3,
+            0.28
+          ],
+          "where": [
+            [
+              "f99v.23",
+              5,
+              "qokeolo",
+              "P"
+            ]
+          ]
+        },
+        "qoGeom": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.31,
+            0.25
+          ],
+          "where": [
+            [
+              "f3r.16",
+              6,
+              "qokeom",
+              "H"
+            ],
+            [
+              "f88v.7",
+              9,
+              "qokeom",
+              "P"
+            ],
+            [
+              "f93v.7",
+              7,
+              "qokeeam",
+              "H"
+            ]
+          ]
+        },
+        "qoGold": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.44,
+            0.23
+          ],
+          "where": [
+            [
+              "f99r.30",
+              9,
+              "qokold",
+              "P"
+            ]
+          ]
+        },
+        "qoeGeor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.35,
+            0.37
+          ],
+          "where": [
+            [
+              "f88r.31",
+              5,
+              "qoekeor",
+              "P"
+            ]
+          ]
+        },
+        "shGechy": {
+          "Tier": "Tier-64-Astro-ACZ",
+          "support": [
+            0.36,
+            0.29
+          ],
+          "where": [
+            [
+              "f69r.2",
+              4,
+              "shkechy",
+              "C"
+            ]
+          ]
+        },
+        "sheom": {
+          "Tier": "Tier-58-Pharma-P",
+          "support": [
+            0.13,
+            0.27
+          ],
+          "where": [
+            [
+              "f3v.14",
+              2,
+              "sheam",
+              "H"
+            ],
+            [
+              "f88r.8",
+              2,
+              "sheom",
+              "P"
+            ],
+            [
+              "f90r1.5",
+              8,
+              "sheom",
+              "H"
+            ],
+            [
+              "f90v2.3",
+              2,
+              "sheom",
+              "H"
+            ],
+            [
+              "f101r.5",
+              26,
+              "sheam",
+              "P"
+            ]
+          ]
+        },
+        "sheseGy": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.35,
+            0.22
+          ],
+          "where": [
+            [
+              "f99r.50",
+              7,
+              "sheseky",
+              "P"
+            ]
+          ]
+        },
+        "sholGchor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.36,
+            0.24
+          ],
+          "where": [
+            [
+              "f88r.7",
+              6,
+              "sholfchor",
+              "P"
+            ]
+          ]
+        },
+        "shsh": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.33,
+            0.19
+          ],
+          "where": [
+            [
+              "f99r.51",
+              8,
+              "shsh",
+              "P"
+            ]
+          ]
+        },
+        "soGeol": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.48,
+            0.15
+          ],
+          "where": [
+            [
+              "f88v.18",
+              7,
+              "soteol",
+              "P"
+            ]
+          ]
+        },
+        "yGchol": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.26,
+            0.64
+          ],
+          "where": [
+            [
+              "f2r.1",
+              2,
+              "ypchol",
+              "H"
+            ],
+            [
+              "f18r.1",
+              4,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f18r.4",
+              4,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f19v.13",
+              2,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f22r.4",
+              6,
+              "ypchol",
+              "H"
+            ],
+            [
+              "f28r.9",
+              1,
+              "ytchol",
+              "H"
+            ],
+            [
+              "f50v.8",
+              5,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f51r.10",
+              1,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f54v.2",
+              8,
+              "ypchal",
+              "H"
+            ],
+            [
+              "f86v3.21",
+              6,
+              "ytchol",
+              "C"
+            ],
+            [
+              "f89v1.16",
+              2,
+              "ykchol",
+              "P"
+            ],
+            [
+              "f99r.41",
+              6,
+              "ypchol",
+              "P"
+            ],
+            [
+              "f100v.11",
+              1,
+              "ytchol",
+              "P"
+            ]
+          ]
+        },
+        "yoGeody": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.44,
+            0.28
+          ],
+          "where": [
+            [
+              "f88r.11",
+              1,
+              "yokeody",
+              "P"
+            ]
+          ]
+        }
+      }
+    },
+    "ivtff_running": {
+      "anywhere_tokens": 157,
+      "dual_absent": 42,
+      "max_zl": 0.61,
+      "min_zl": 0.12,
+      "target_tokens": 125,
+      "target_types": 40,
+      "tier": {
+        "Astro": 3,
+        "Herbal": 4,
+        "Pharma": 35
+      },
+      "types": 42,
+      "values": {
+        "Geod": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.3,
+            0.52
+          ],
+          "where": [
+            [
+              "f27r.9",
+              2,
+              "keeod",
+              "H"
+            ],
+            [
+              "f86v4.7",
+              7,
+              "keeod",
+              "C"
+            ],
+            [
+              "f88v.9",
+              2,
+              "keeod",
+              "P"
+            ]
+          ]
+        },
+        "Geshey": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.44,
+            0.3
+          ],
+          "where": [
+            [
+              "f99r.42",
+              3,
+              "keshey",
+              "P"
+            ]
+          ]
+        },
+        "Gooiry": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.32,
+            0.23
+          ],
+          "where": [
+            [
+              "f88v.21",
+              1,
+              "toairy",
+              "P"
+            ]
+          ]
+        },
+        "Gsheor": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.27,
+            0.63
+          ],
+          "where": [
+            [
+              "f50r.1",
+              1,
+              "psheor",
+              "H"
+            ],
+            [
+              "f68r2.1",
+              1,
+              "tsheeor",
+              "A"
+            ],
+            [
+              "f99r.41",
+              1,
+              "tsheeor",
+              "P"
+            ]
+          ]
+        },
+        "cGheody": {
+          "Tier": "Tier-58-Pharma-P",
+          "support": [
+            0.23,
+            0.31
+          ],
+          "where": [
+            [
+              "f51r.2",
+              2,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f51r.8",
+              4,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f51v.6",
+              2,
+              "ctheody",
+              "H"
+            ],
+            [
+              "f53v.5",
+              5,
+              "ctheody",
+              "H"
+            ],
+            [
+              "f55r.8",
+              7,
+              "cpheody",
+              "H"
+            ],
+            [
+              "f87r.10",
+              4,
+              "ctheody",
+              "H"
+            ],
+            [
+              "f88v.21",
+              3,
+              "cpheody",
+              "P"
+            ],
+            [
+              "f89r1.8",
+              8,
+              "ctheody",
+              "P"
+            ],
+            [
+              "f93r.27",
+              4,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f93v.7",
+              2,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f96r.3",
+              4,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f96v.5",
+              3,
+              "ckheeody",
+              "H"
+            ],
+            [
+              "f101v.25",
+              18,
+              "ctheody",
+              "P"
+            ]
+          ]
+        },
+        "cGhom": {
+          "Tier": "Tier-55-Herbal-H",
+          "support": [
+            0.61,
+            0.12
+          ],
+          "where": [
+            [
+              "f3r.6",
+              3,
+              "cthom",
+              "H"
+            ],
+            [
+              "f3v.7",
+              4,
+              "cfham",
+              "H"
+            ],
+            [
+              "f4r.7",
+              4,
+              "cthom",
+              "H"
+            ],
+            [
+              "f6r.6",
+              4,
+              "ckham",
+              "H"
+            ],
+            [
+              "f6r.12",
+              3,
+              "cthom",
+              "H"
+            ],
+            [
+              "f6v.9",
+              4,
+              "cthom",
+              "H"
+            ],
+            [
+              "f8v.14",
+              8,
+              "ckham",
+              "H"
+            ],
+            [
+              "f24r.9",
+              2,
+              "ckham",
+              "H"
+            ],
+            [
+              "f45r.3",
+              9,
+              "cthom",
+              "H"
+            ],
+            [
+              "f47r.8",
+              8,
+              "ctham",
+              "H"
+            ],
+            [
+              "f53v.3",
+              2,
+              "cphom",
+              "H"
+            ]
+          ]
+        },
+        "cGhoor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.12,
+            0.21
+          ],
+          "where": [
+            [
+              "f10r.2",
+              2,
+              "cthoor",
+              "H"
+            ],
+            [
+              "f100v.14",
+              4,
+              "ckhoor",
+              "P"
+            ],
+            [
+              "f101r.7",
+              1,
+              "cphoar",
+              "P"
+            ]
+          ]
+        },
+        "cGhory": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.33,
+            0.67
+          ],
+          "where": [
+            [
+              "f4v.8",
+              6,
+              "cthory",
+              "H"
+            ],
+            [
+              "f35r.3",
+              5,
+              "cthory",
+              "H"
+            ],
+            [
+              "f99r.16",
+              10,
+              "ckhory",
+              "P"
+            ]
+          ]
+        },
+        "chGeor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.44,
+            0.34
+          ],
+          "where": [
+            [
+              "f25v.4",
+              8,
+              "chkear",
+              "H"
+            ],
+            [
+              "f29v.11",
+              2,
+              "chteor",
+              "H"
+            ],
+            [
+              "f52v.3",
+              5,
+              "chteeor",
+              "H"
+            ],
+            [
+              "f88v.7",
+              6,
+              "chkeor",
+              "P"
+            ]
+          ]
+        },
+        "chGody": {
+          "Tier": "Tier-64-Astro-ACZ",
+          "support": [
+            0.23,
+            0.6
+          ],
+          "where": [
+            [
+              "f4r.1",
+              2,
+              "chpady",
+              "H"
+            ],
+            [
+              "f4v.14",
+              4,
+              "chtody",
+              "H"
+            ],
+            [
+              "fRos.143",
+              3,
+              "chfady",
+              "C"
+            ]
+          ]
+        },
+        "cheoGol": {
+          "Tier": "Tier-58-Pharma-P",
+          "support": [
+            0.15,
+            0.88
+          ],
+          "where": [
+            [
+              "f5v.5",
+              3,
+              "cheotol",
+              "H"
+            ],
+            [
+              "f30v.8",
+              2,
+              "cheotol",
+              "H"
+            ],
+            [
+              "f88v.6",
+              6,
+              "cheokal",
+              "P"
+            ],
+            [
+              "f101v.21",
+              4,
+              "cheokal",
+              "P"
+            ]
+          ]
+        },
+        "cheorol": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.37,
+            0.21
+          ],
+          "where": [
+            [
+              "f68r2.8",
+              1,
+              "cheorol",
+              "A"
+            ],
+            [
+              "f88v.10",
+              2,
+              "cheorol",
+              "P"
+            ]
+          ]
+        },
+        "choeGey": {
+          "Tier": "Tier-64-Astro-ACZ",
+          "support": [
+            0.29,
+            0.36
+          ],
+          "where": [
+            [
+              "f66r.55",
+              2,
+              "choekeey",
+              "T"
+            ],
+            [
+              "f68v3.14",
+              4,
+              "choekey",
+              "C"
+            ],
+            [
+              "f69r.3",
+              4,
+              "choetey",
+              "C"
+            ]
+          ]
+        },
+        "chorcholsol": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.45,
+            0.24
+          ],
+          "where": [
+            [
+              "f88r.22",
+              6,
+              "chorcholsal",
+              "P"
+            ]
+          ]
+        },
+        "chosols": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.27,
+            0.15
+          ],
+          "where": [
+            [
+              "f88r.20",
+              10,
+              "chosals",
+              "P"
+            ]
+          ]
+        },
+        "dcheor": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.3,
+            0.28
+          ],
+          "where": [
+            [
+              "f17r.10",
+              3,
+              "dcheor",
+              "H"
+            ],
+            [
+              "f67v2.11",
+              1,
+              "dcheeor",
+              "C"
+            ],
+            [
+              "f96r.12",
+              1,
+              "dcheor",
+              "H"
+            ],
+            [
+              "f99r.17",
+              1,
+              "dcheor",
+              "P"
+            ],
+            [
+              "f100r.15",
+              1,
+              "dcheor",
+              "P"
+            ]
+          ]
+        },
+        "doirin": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.52,
+            0.28
+          ],
+          "where": [
+            [
+              "f16v.6",
+              7,
+              "dairin",
+              "H"
+            ],
+            [
+              "f101r.4",
+              18,
+              "dairin",
+              "P"
+            ],
+            [
+              "f101r.4",
+              21,
+              "dairin",
+              "P"
+            ]
+          ]
+        },
+        "dold": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.37,
+            0.33
+          ],
+          "where": [
+            [
+              "f39r.2",
+              10,
+              "dold",
+              "H"
+            ],
+            [
+              "f99r.29",
+              10,
+              "dald",
+              "P"
+            ]
+          ]
+        },
+        "don": {
+          "Tier": "Tier-69-Herbal-H",
+          "support": [
+            0.16,
+            0.18
+          ],
+          "where": [
+            [
+              "f1r.2",
+              11,
+              "dan",
+              "T"
+            ],
+            [
+              "f2r.5",
+              4,
+              "dan",
+              "H"
+            ],
+            [
+              "f2r.7",
+              4,
+              "dan",
+              "H"
+            ],
+            [
+              "f11v.1",
+              6,
+              "dan",
+              "H"
+            ],
+            [
+              "f16v.5",
+              6,
+              "dan",
+              "H"
+            ],
+            [
+              "f20v.6",
+              3,
+              "dan",
+              "H"
+            ],
+            [
+              "f25r.3",
+              9,
+              "dan",
+              "H"
+            ],
+            [
+              "f27r.11",
+              6,
+              "dan",
+              "H"
+            ],
+            [
+              "f32r.19",
+              3,
+              "dan",
+              "H"
+            ],
+            [
+              "f35v.20",
+              5,
+              "dan",
+              "H"
+            ],
+            [
+              "f49v.14",
+              3,
+              "dan",
+              "H"
+            ],
+            [
+              "f71v.10",
+              3,
+              "dan",
+              "Z"
+            ],
+            [
+              "f86v4.4",
+              28,
+              "dan",
+              "C"
+            ],
+            [
+              "f89r1.14",
+              2,
+              "dan",
+              "P"
+            ],
+            [
+              "f95r1.2",
+              12,
+              "dan",
+              "H"
+            ]
+          ]
+        },
+        "doroly": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.35,
+            0.18
+          ],
+          "where": [
+            [
+              "f73r.5",
+              4,
+              "daraly",
+              "Z"
+            ],
+            [
+              "f88v.10",
+              4,
+              "daraly",
+              "P"
+            ]
+          ]
+        },
+        "dorsheoy": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.36,
+            0.24
+          ],
+          "where": [
+            [
+              "f88r.7",
+              1,
+              "dorsheoy",
+              "P"
+            ]
+          ]
+        },
+        "doy": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.23,
+            0.24
+          ],
+          "where": [
+            [
+              "f8r.11",
+              4,
+              "doy",
+              "H"
+            ],
+            [
+              "f68r3.10",
+              2,
+              "day",
+              "A"
+            ],
+            [
+              "f70r2.15",
+              29,
+              "doy",
+              "C"
+            ],
+            [
+              "fRos.23",
+              1,
+              "doy",
+              "C"
+            ],
+            [
+              "f88v.24",
+              7,
+              "doy",
+              "P"
+            ],
+            [
+              "f90v2.1",
+              1,
+              "day",
+              "H"
+            ]
+          ]
+        },
+        "eosoin": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.31,
+            0.27
+          ],
+          "where": [
+            [
+              "f99v.21",
+              5,
+              "eosaiin",
+              "P"
+            ]
+          ]
+        },
+        "oGeod": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.21,
+            0.26
+          ],
+          "where": [
+            [
+              "f43v.15",
+              1,
+              "oteod",
+              "H"
+            ],
+            [
+              "f57v.4",
+              7,
+              "okeeod",
+              "C"
+            ],
+            [
+              "f69v.1",
+              24,
+              "okeod",
+              "C"
+            ],
+            [
+              "f69v.14",
+              1,
+              "okeod",
+              "C"
+            ],
+            [
+              "f69v.18",
+              1,
+              "okeod",
+              "C"
+            ],
+            [
+              "f69v.27",
+              1,
+              "okeod",
+              "C"
+            ],
+            [
+              "f72v1.13",
+              1,
+              "oteod",
+              "Z"
+            ],
+            [
+              "f73v.30",
+              1,
+              "okeod",
+              "Z"
+            ],
+            [
+              "f101r.5",
+              22,
+              "oteeod",
+              "P"
+            ],
+            [
+              "f101v.22",
+              8,
+              "okeod",
+              "P"
+            ],
+            [
+              "f102r2.6",
+              7,
+              "oteod",
+              "P"
+            ]
+          ]
+        },
+        "oGeoeGol": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.39,
+            0.14
+          ],
+          "where": [
+            [
+              "f72v3.20",
+              8,
+              "okeoekol",
+              "Z"
+            ],
+            [
+              "f99r.28",
+              9,
+              "oteoefol",
+              "P"
+            ]
+          ]
+        },
+        "oGesy": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.35,
+            0.14
+          ],
+          "where": [
+            [
+              "f30r.1",
+              1,
+              "okeeesy",
+              "H"
+            ],
+            [
+              "f67r1.7",
+              17,
+              "oteesy",
+              "A"
+            ],
+            [
+              "f70r2.19",
+              1,
+              "oteesy",
+              "C"
+            ],
+            [
+              "f99r.50",
+              4,
+              "okesy",
+              "P"
+            ]
+          ]
+        },
+        "oGsho": {
+          "Tier": "Tier-69-Herbal-H",
+          "support": [
+            0.12,
+            0.28
+          ],
+          "where": [
+            [
+              "f1r.12",
+              1,
+              "oksho",
+              "T"
+            ],
+            [
+              "f7v.6",
+              6,
+              "oksho",
+              "H"
+            ],
+            [
+              "f27v.4",
+              7,
+              "oksho",
+              "H"
+            ],
+            [
+              "f28r.5",
+              1,
+              "oksho",
+              "H"
+            ],
+            [
+              "f53v.11",
+              1,
+              "otsho",
+              "H"
+            ],
+            [
+              "f68v3.1",
+              12,
+              "otsho",
+              "C"
+            ],
+            [
+              "f93v.9",
+              3,
+              "oksho",
+              "H"
+            ],
+            [
+              "f99r.28",
+              6,
+              "opsho",
+              "P"
+            ]
+          ]
+        },
+        "olsy": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.46,
+            0.33
+          ],
+          "where": [
+            [
+              "f5r.1",
+              6,
+              "olsy",
+              "H"
+            ],
+            [
+              "f88r.28",
+              10,
+              "alsy",
+              "P"
+            ],
+            [
+              "f99v.7",
+              1,
+              "olsy",
+              "P"
+            ]
+          ]
+        },
+        "qoGchoin": {
+          "Tier": "Tier-69-Herbal-H",
+          "support": [
+            0.17,
+            0.13
+          ],
+          "where": [
+            [
+              "f4r.11",
+              1,
+              "qotchoiin",
+              "H"
+            ],
+            [
+              "f17v.17",
+              5,
+              "qopchaiin",
+              "H"
+            ],
+            [
+              "f25r.4",
+              8,
+              "qotchain",
+              "H"
+            ],
+            [
+              "f28r.3",
+              1,
+              "qotchaiin",
+              "H"
+            ],
+            [
+              "f35r.13",
+              3,
+              "qokchaiin",
+              "H"
+            ],
+            [
+              "f35v.9",
+              1,
+              "qokchaiin",
+              "H"
+            ],
+            [
+              "f44v.2",
+              3,
+              "qokchain",
+              "H"
+            ]
+          ]
+        },
+        "qoGechom": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.23,
+            0.3
+          ],
+          "where": [
+            [
+              "f99v.23",
+              9,
+              "qokeechom",
+              "P"
+            ]
+          ]
+        },
+        "qoGeolo": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.3,
+            0.28
+          ],
+          "where": [
+            [
+              "f99v.23",
+              5,
+              "qokeolo",
+              "P"
+            ]
+          ]
+        },
+        "qoGeom": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.31,
+            0.25
+          ],
+          "where": [
+            [
+              "f3r.16",
+              6,
+              "qokeom",
+              "H"
+            ],
+            [
+              "f88v.7",
+              9,
+              "qokeom",
+              "P"
+            ],
+            [
+              "f93v.7",
+              7,
+              "qokeeam",
+              "H"
+            ]
+          ]
+        },
+        "qoGold": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.44,
+            0.23
+          ],
+          "where": [
+            [
+              "f99r.30",
+              9,
+              "qokold",
+              "P"
+            ]
+          ]
+        },
+        "qoeGeor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.35,
+            0.37
+          ],
+          "where": [
+            [
+              "f88r.31",
+              5,
+              "qoekeor",
+              "P"
+            ]
+          ]
+        },
+        "shGechy": {
+          "Tier": "Tier-64-Astro-ACZ",
+          "support": [
+            0.36,
+            0.29
+          ],
+          "where": [
+            [
+              "f69r.2",
+              4,
+              "shkechy",
+              "C"
+            ]
+          ]
+        },
+        "sheom": {
+          "Tier": "Tier-58-Pharma-P",
+          "support": [
+            0.13,
+            0.27
+          ],
+          "where": [
+            [
+              "f3v.14",
+              2,
+              "sheam",
+              "H"
+            ],
+            [
+              "f88r.8",
+              2,
+              "sheom",
+              "P"
+            ],
+            [
+              "f90r1.5",
+              8,
+              "sheom",
+              "H"
+            ],
+            [
+              "f90v2.3",
+              2,
+              "sheom",
+              "H"
+            ],
+            [
+              "f101r.5",
+              26,
+              "sheam",
+              "P"
+            ]
+          ]
+        },
+        "sheseGy": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.35,
+            0.22
+          ],
+          "where": [
+            [
+              "f99r.50",
+              7,
+              "sheseky",
+              "P"
+            ]
+          ]
+        },
+        "sholGchor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.36,
+            0.24
+          ],
+          "where": [
+            [
+              "f88r.7",
+              6,
+              "sholfchor",
+              "P"
+            ]
+          ]
+        },
+        "shsh": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.33,
+            0.19
+          ],
+          "where": [
+            [
+              "f99r.51",
+              8,
+              "shsh",
+              "P"
+            ]
+          ]
+        },
+        "soGeol": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.48,
+            0.15
+          ],
+          "where": [
+            [
+              "f88v.18",
+              7,
+              "soteol",
+              "P"
+            ]
+          ]
+        },
+        "yGchol": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.26,
+            0.64
+          ],
+          "where": [
+            [
+              "f2r.1",
+              2,
+              "ypchol",
+              "H"
+            ],
+            [
+              "f18r.1",
+              4,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f18r.4",
+              4,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f19v.13",
+              2,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f22r.4",
+              6,
+              "ypchol",
+              "H"
+            ],
+            [
+              "f28r.9",
+              1,
+              "ytchol",
+              "H"
+            ],
+            [
+              "f50v.8",
+              5,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f51r.10",
+              1,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f54v.2",
+              8,
+              "ypchal",
+              "H"
+            ],
+            [
+              "f86v3.21",
+              6,
+              "ytchol",
+              "C"
+            ],
+            [
+              "f89v1.16",
+              2,
+              "ykchol",
+              "P"
+            ],
+            [
+              "f99r.41",
+              6,
+              "ypchol",
+              "P"
+            ],
+            [
+              "f100v.11",
+              1,
+              "ytchol",
+              "P"
+            ]
+          ]
+        },
+        "yoGeody": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.44,
+            0.28
+          ],
+          "where": [
+            [
+              "f88r.11",
+              1,
+              "yokeody",
+              "P"
+            ]
+          ]
+        }
+      }
+    },
+    "parallel_all": {
+      "anywhere_tokens": 157,
+      "dual_absent": 42,
+      "max_zl": 0.61,
+      "min_zl": 0.12,
+      "target_tokens": 129,
+      "target_types": 40,
+      "tier": {
+        "Astro": 3,
+        "Herbal": 4,
+        "Pharma": 35
+      },
+      "types": 42,
+      "values": {
+        "Geod": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.3,
+            0.52
+          ],
+          "where": [
+            [
+              "f27r.9",
+              2,
+              "keeod",
+              "H"
+            ],
+            [
+              "f86v4.7",
+              7,
+              "keeod",
+              "C"
+            ],
+            [
+              "f88v.9",
+              2,
+              "keeod",
+              "P"
+            ]
+          ]
+        },
+        "Geshey": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.44,
+            0.3
+          ],
+          "where": [
+            [
+              "f99r.42",
+              3,
+              "keshey",
+              "P"
+            ]
+          ]
+        },
+        "Gooiry": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.32,
+            0.23
+          ],
+          "where": [
+            [
+              "f88v.21",
+              1,
+              "toairy",
+              "P"
+            ]
+          ]
+        },
+        "Gsheor": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.27,
+            0.63
+          ],
+          "where": [
+            [
+              "f50r.1",
+              1,
+              "psheor",
+              "H"
+            ],
+            [
+              "f68r2.1",
+              1,
+              "tsheeor",
+              "A"
+            ],
+            [
+              "f99r.41",
+              1,
+              "tsheeor",
+              "P"
+            ]
+          ]
+        },
+        "cGheody": {
+          "Tier": "Tier-58-Pharma-P",
+          "support": [
+            0.23,
+            0.31
+          ],
+          "where": [
+            [
+              "f51r.2",
+              2,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f51r.8",
+              4,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f51v.6",
+              2,
+              "ctheody",
+              "H"
+            ],
+            [
+              "f53v.5",
+              5,
+              "ctheody",
+              "H"
+            ],
+            [
+              "f55r.8",
+              7,
+              "cpheody",
+              "H"
+            ],
+            [
+              "f87r.10",
+              4,
+              "ctheody",
+              "H"
+            ],
+            [
+              "f88v.21",
+              3,
+              "cpheody",
+              "P"
+            ],
+            [
+              "f89r1.8",
+              8,
+              "ctheody",
+              "P"
+            ],
+            [
+              "f93r.27",
+              4,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f93v.7",
+              2,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f96r.3",
+              4,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f96v.5",
+              3,
+              "ckheeody",
+              "H"
+            ],
+            [
+              "f101v.25",
+              18,
+              "ctheody",
+              "P"
+            ]
+          ]
+        },
+        "cGhom": {
+          "Tier": "Tier-55-Herbal-H",
+          "support": [
+            0.61,
+            0.12
+          ],
+          "where": [
+            [
+              "f3r.6",
+              3,
+              "cthom",
+              "H"
+            ],
+            [
+              "f3v.7",
+              4,
+              "cfham",
+              "H"
+            ],
+            [
+              "f4r.7",
+              4,
+              "cthom",
+              "H"
+            ],
+            [
+              "f6r.6",
+              4,
+              "ckham",
+              "H"
+            ],
+            [
+              "f6r.12",
+              3,
+              "cthom",
+              "H"
+            ],
+            [
+              "f6v.9",
+              4,
+              "cthom",
+              "H"
+            ],
+            [
+              "f8v.14",
+              8,
+              "ckham",
+              "H"
+            ],
+            [
+              "f24r.9",
+              2,
+              "ckham",
+              "H"
+            ],
+            [
+              "f45r.3",
+              9,
+              "cthom",
+              "H"
+            ],
+            [
+              "f47r.8",
+              8,
+              "ctham",
+              "H"
+            ],
+            [
+              "f53v.3",
+              2,
+              "cphom",
+              "H"
+            ]
+          ]
+        },
+        "cGhoor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.12,
+            0.21
+          ],
+          "where": [
+            [
+              "f10r.2",
+              2,
+              "cthoor",
+              "H"
+            ],
+            [
+              "f100v.14",
+              4,
+              "ckhoor",
+              "P"
+            ],
+            [
+              "f101r.7",
+              1,
+              "cphoar",
+              "P"
+            ]
+          ]
+        },
+        "cGhory": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.33,
+            0.67
+          ],
+          "where": [
+            [
+              "f4v.8",
+              6,
+              "cthory",
+              "H"
+            ],
+            [
+              "f35r.3",
+              5,
+              "cthory",
+              "H"
+            ],
+            [
+              "f99r.16",
+              10,
+              "ckhory",
+              "P"
+            ]
+          ]
+        },
+        "chGeor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.44,
+            0.34
+          ],
+          "where": [
+            [
+              "f25v.4",
+              8,
+              "chkear",
+              "H"
+            ],
+            [
+              "f29v.11",
+              2,
+              "chteor",
+              "H"
+            ],
+            [
+              "f52v.3",
+              5,
+              "chteeor",
+              "H"
+            ],
+            [
+              "f88v.7",
+              6,
+              "chkeor",
+              "P"
+            ]
+          ]
+        },
+        "chGody": {
+          "Tier": "Tier-64-Astro-ACZ",
+          "support": [
+            0.23,
+            0.6
+          ],
+          "where": [
+            [
+              "f4r.1",
+              2,
+              "chpady",
+              "H"
+            ],
+            [
+              "f4v.14",
+              4,
+              "chtody",
+              "H"
+            ],
+            [
+              "fRos.143",
+              3,
+              "chfady",
+              "C"
+            ]
+          ]
+        },
+        "cheoGol": {
+          "Tier": "Tier-58-Pharma-P",
+          "support": [
+            0.15,
+            0.88
+          ],
+          "where": [
+            [
+              "f5v.5",
+              3,
+              "cheotol",
+              "H"
+            ],
+            [
+              "f30v.8",
+              2,
+              "cheotol",
+              "H"
+            ],
+            [
+              "f88v.6",
+              6,
+              "cheokal",
+              "P"
+            ],
+            [
+              "f101v.21",
+              4,
+              "cheokal",
+              "P"
+            ]
+          ]
+        },
+        "cheorol": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.37,
+            0.21
+          ],
+          "where": [
+            [
+              "f68r2.8",
+              1,
+              "cheorol",
+              "A"
+            ],
+            [
+              "f88v.10",
+              2,
+              "cheorol",
+              "P"
+            ]
+          ]
+        },
+        "choeGey": {
+          "Tier": "Tier-64-Astro-ACZ",
+          "support": [
+            0.29,
+            0.36
+          ],
+          "where": [
+            [
+              "f66r.55",
+              2,
+              "choekeey",
+              "T"
+            ],
+            [
+              "f68v3.14",
+              4,
+              "choekey",
+              "C"
+            ],
+            [
+              "f69r.3",
+              4,
+              "choetey",
+              "C"
+            ]
+          ]
+        },
+        "chorcholsol": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.45,
+            0.24
+          ],
+          "where": [
+            [
+              "f88r.22",
+              6,
+              "chorcholsal",
+              "P"
+            ]
+          ]
+        },
+        "chosols": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.27,
+            0.15
+          ],
+          "where": [
+            [
+              "f88r.20",
+              10,
+              "chosals",
+              "P"
+            ]
+          ]
+        },
+        "dcheor": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.3,
+            0.28
+          ],
+          "where": [
+            [
+              "f17r.10",
+              3,
+              "dcheor",
+              "H"
+            ],
+            [
+              "f67v2.11",
+              1,
+              "dcheeor",
+              "C"
+            ],
+            [
+              "f96r.12",
+              1,
+              "dcheor",
+              "H"
+            ],
+            [
+              "f99r.17",
+              1,
+              "dcheor",
+              "P"
+            ],
+            [
+              "f100r.15",
+              1,
+              "dcheor",
+              "P"
+            ]
+          ]
+        },
+        "doirin": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.52,
+            0.28
+          ],
+          "where": [
+            [
+              "f16v.6",
+              7,
+              "dairin",
+              "H"
+            ],
+            [
+              "f101r.4",
+              18,
+              "dairin",
+              "P"
+            ],
+            [
+              "f101r.4",
+              21,
+              "dairin",
+              "P"
+            ]
+          ]
+        },
+        "dold": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.37,
+            0.33
+          ],
+          "where": [
+            [
+              "f39r.2",
+              10,
+              "dold",
+              "H"
+            ],
+            [
+              "f99r.29",
+              10,
+              "dald",
+              "P"
+            ]
+          ]
+        },
+        "don": {
+          "Tier": "Tier-69-Herbal-H",
+          "support": [
+            0.16,
+            0.18
+          ],
+          "where": [
+            [
+              "f1r.2",
+              11,
+              "dan",
+              "T"
+            ],
+            [
+              "f2r.5",
+              4,
+              "dan",
+              "H"
+            ],
+            [
+              "f2r.7",
+              4,
+              "dan",
+              "H"
+            ],
+            [
+              "f11v.1",
+              6,
+              "dan",
+              "H"
+            ],
+            [
+              "f16v.5",
+              6,
+              "dan",
+              "H"
+            ],
+            [
+              "f20v.6",
+              3,
+              "dan",
+              "H"
+            ],
+            [
+              "f25r.3",
+              9,
+              "dan",
+              "H"
+            ],
+            [
+              "f27r.11",
+              6,
+              "dan",
+              "H"
+            ],
+            [
+              "f32r.19",
+              3,
+              "dan",
+              "H"
+            ],
+            [
+              "f35v.20",
+              5,
+              "dan",
+              "H"
+            ],
+            [
+              "f49v.14",
+              3,
+              "dan",
+              "H"
+            ],
+            [
+              "f71v.10",
+              3,
+              "dan",
+              "Z"
+            ],
+            [
+              "f86v4.4",
+              28,
+              "dan",
+              "C"
+            ],
+            [
+              "f89r1.14",
+              2,
+              "dan",
+              "P"
+            ],
+            [
+              "f95r1.2",
+              12,
+              "dan",
+              "H"
+            ]
+          ]
+        },
+        "doroly": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.35,
+            0.18
+          ],
+          "where": [
+            [
+              "f73r.5",
+              4,
+              "daraly",
+              "Z"
+            ],
+            [
+              "f88v.10",
+              4,
+              "daraly",
+              "P"
+            ]
+          ]
+        },
+        "dorsheoy": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.36,
+            0.24
+          ],
+          "where": [
+            [
+              "f88r.7",
+              1,
+              "dorsheoy",
+              "P"
+            ]
+          ]
+        },
+        "doy": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.23,
+            0.24
+          ],
+          "where": [
+            [
+              "f8r.11",
+              4,
+              "doy",
+              "H"
+            ],
+            [
+              "f68r3.10",
+              2,
+              "day",
+              "A"
+            ],
+            [
+              "f70r2.15",
+              29,
+              "doy",
+              "C"
+            ],
+            [
+              "fRos.23",
+              1,
+              "doy",
+              "C"
+            ],
+            [
+              "f88v.24",
+              7,
+              "doy",
+              "P"
+            ],
+            [
+              "f90v2.1",
+              1,
+              "day",
+              "H"
+            ]
+          ]
+        },
+        "eosoin": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.31,
+            0.27
+          ],
+          "where": [
+            [
+              "f99v.21",
+              5,
+              "eosaiin",
+              "P"
+            ]
+          ]
+        },
+        "oGeod": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.21,
+            0.26
+          ],
+          "where": [
+            [
+              "f43v.15",
+              1,
+              "oteod",
+              "H"
+            ],
+            [
+              "f57v.4",
+              7,
+              "okeeod",
+              "C"
+            ],
+            [
+              "f69v.1",
+              24,
+              "okeod",
+              "C"
+            ],
+            [
+              "f69v.14",
+              1,
+              "okeod",
+              "C"
+            ],
+            [
+              "f69v.18",
+              1,
+              "okeod",
+              "C"
+            ],
+            [
+              "f69v.27",
+              1,
+              "okeod",
+              "C"
+            ],
+            [
+              "f72v1.13",
+              1,
+              "oteod",
+              "Z"
+            ],
+            [
+              "f73v.30",
+              1,
+              "okeod",
+              "Z"
+            ],
+            [
+              "f101r.5",
+              22,
+              "oteeod",
+              "P"
+            ],
+            [
+              "f101v.22",
+              8,
+              "okeod",
+              "P"
+            ],
+            [
+              "f102r2.6",
+              7,
+              "oteod",
+              "P"
+            ]
+          ]
+        },
+        "oGeoeGol": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.39,
+            0.14
+          ],
+          "where": [
+            [
+              "f72v3.20",
+              8,
+              "okeoekol",
+              "Z"
+            ],
+            [
+              "f99r.28",
+              9,
+              "oteoefol",
+              "P"
+            ]
+          ]
+        },
+        "oGesy": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.35,
+            0.14
+          ],
+          "where": [
+            [
+              "f30r.1",
+              1,
+              "okeeesy",
+              "H"
+            ],
+            [
+              "f67r1.7",
+              17,
+              "oteesy",
+              "A"
+            ],
+            [
+              "f70r2.19",
+              1,
+              "oteesy",
+              "C"
+            ],
+            [
+              "f99r.50",
+              4,
+              "okesy",
+              "P"
+            ]
+          ]
+        },
+        "oGsho": {
+          "Tier": "Tier-69-Herbal-H",
+          "support": [
+            0.12,
+            0.28
+          ],
+          "where": [
+            [
+              "f1r.12",
+              1,
+              "oksho",
+              "T"
+            ],
+            [
+              "f7v.6",
+              6,
+              "oksho",
+              "H"
+            ],
+            [
+              "f27v.4",
+              7,
+              "oksho",
+              "H"
+            ],
+            [
+              "f28r.5",
+              1,
+              "oksho",
+              "H"
+            ],
+            [
+              "f53v.11",
+              1,
+              "otsho",
+              "H"
+            ],
+            [
+              "f68v3.1",
+              12,
+              "otsho",
+              "C"
+            ],
+            [
+              "f93v.9",
+              3,
+              "oksho",
+              "H"
+            ],
+            [
+              "f99r.28",
+              6,
+              "opsho",
+              "P"
+            ]
+          ]
+        },
+        "olsy": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.46,
+            0.33
+          ],
+          "where": [
+            [
+              "f5r.1",
+              6,
+              "olsy",
+              "H"
+            ],
+            [
+              "f88r.28",
+              10,
+              "alsy",
+              "P"
+            ],
+            [
+              "f99v.7",
+              1,
+              "olsy",
+              "P"
+            ]
+          ]
+        },
+        "qoGchoin": {
+          "Tier": "Tier-69-Herbal-H",
+          "support": [
+            0.17,
+            0.13
+          ],
+          "where": [
+            [
+              "f4r.11",
+              1,
+              "qotchoiin",
+              "H"
+            ],
+            [
+              "f17v.17",
+              5,
+              "qopchaiin",
+              "H"
+            ],
+            [
+              "f25r.4",
+              8,
+              "qotchain",
+              "H"
+            ],
+            [
+              "f28r.3",
+              1,
+              "qotchaiin",
+              "H"
+            ],
+            [
+              "f35r.13",
+              3,
+              "qokchaiin",
+              "H"
+            ],
+            [
+              "f35v.9",
+              1,
+              "qokchaiin",
+              "H"
+            ],
+            [
+              "f44v.2",
+              3,
+              "qokchain",
+              "H"
+            ]
+          ]
+        },
+        "qoGechom": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.23,
+            0.3
+          ],
+          "where": [
+            [
+              "f99v.23",
+              9,
+              "qokeechom",
+              "P"
+            ]
+          ]
+        },
+        "qoGeolo": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.3,
+            0.28
+          ],
+          "where": [
+            [
+              "f99v.23",
+              5,
+              "qokeolo",
+              "P"
+            ]
+          ]
+        },
+        "qoGeom": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.31,
+            0.25
+          ],
+          "where": [
+            [
+              "f3r.16",
+              6,
+              "qokeom",
+              "H"
+            ],
+            [
+              "f88v.7",
+              9,
+              "qokeom",
+              "P"
+            ],
+            [
+              "f93v.7",
+              7,
+              "qokeeam",
+              "H"
+            ]
+          ]
+        },
+        "qoGold": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.44,
+            0.23
+          ],
+          "where": [
+            [
+              "f99r.30",
+              9,
+              "qokold",
+              "P"
+            ]
+          ]
+        },
+        "qoeGeor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.35,
+            0.37
+          ],
+          "where": [
+            [
+              "f88r.31",
+              5,
+              "qoekeor",
+              "P"
+            ]
+          ]
+        },
+        "shGechy": {
+          "Tier": "Tier-64-Astro-ACZ",
+          "support": [
+            0.36,
+            0.29
+          ],
+          "where": [
+            [
+              "f69r.2",
+              4,
+              "shkechy",
+              "C"
+            ]
+          ]
+        },
+        "sheom": {
+          "Tier": "Tier-58-Pharma-P",
+          "support": [
+            0.13,
+            0.27
+          ],
+          "where": [
+            [
+              "f3v.14",
+              2,
+              "sheam",
+              "H"
+            ],
+            [
+              "f88r.8",
+              2,
+              "sheom",
+              "P"
+            ],
+            [
+              "f90r1.5",
+              8,
+              "sheom",
+              "H"
+            ],
+            [
+              "f90v2.3",
+              2,
+              "sheom",
+              "H"
+            ],
+            [
+              "f101r.5",
+              26,
+              "sheam",
+              "P"
+            ]
+          ]
+        },
+        "sheseGy": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.35,
+            0.22
+          ],
+          "where": [
+            [
+              "f99r.50",
+              7,
+              "sheseky",
+              "P"
+            ]
+          ]
+        },
+        "sholGchor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.36,
+            0.24
+          ],
+          "where": [
+            [
+              "f88r.7",
+              6,
+              "sholfchor",
+              "P"
+            ]
+          ]
+        },
+        "shsh": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.33,
+            0.19
+          ],
+          "where": [
+            [
+              "f99r.51",
+              8,
+              "shsh",
+              "P"
+            ]
+          ]
+        },
+        "soGeol": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.48,
+            0.15
+          ],
+          "where": [
+            [
+              "f88v.18",
+              7,
+              "soteol",
+              "P"
+            ]
+          ]
+        },
+        "yGchol": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.26,
+            0.64
+          ],
+          "where": [
+            [
+              "f2r.1",
+              2,
+              "ypchol",
+              "H"
+            ],
+            [
+              "f18r.1",
+              4,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f18r.4",
+              4,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f19v.13",
+              2,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f22r.4",
+              6,
+              "ypchol",
+              "H"
+            ],
+            [
+              "f28r.9",
+              1,
+              "ytchol",
+              "H"
+            ],
+            [
+              "f50v.8",
+              5,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f51r.10",
+              1,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f54v.2",
+              8,
+              "ypchal",
+              "H"
+            ],
+            [
+              "f86v3.21",
+              6,
+              "ytchol",
+              "C"
+            ],
+            [
+              "f89v1.16",
+              2,
+              "ykchol",
+              "P"
+            ],
+            [
+              "f99r.41",
+              6,
+              "ypchol",
+              "P"
+            ],
+            [
+              "f100v.11",
+              1,
+              "ytchol",
+              "P"
+            ]
+          ]
+        },
+        "yoGeody": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.44,
+            0.28
+          ],
+          "where": [
+            [
+              "f88r.11",
+              1,
+              "yokeody",
+              "P"
+            ]
+          ]
+        }
+      }
+    },
+    "parallel_running": {
+      "anywhere_tokens": 157,
+      "dual_absent": 42,
+      "max_zl": 0.61,
+      "min_zl": 0.12,
+      "target_tokens": 129,
+      "target_types": 40,
+      "tier": {
+        "Astro": 3,
+        "Herbal": 4,
+        "Pharma": 35
+      },
+      "types": 42,
+      "values": {
+        "Geod": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.3,
+            0.52
+          ],
+          "where": [
+            [
+              "f27r.9",
+              2,
+              "keeod",
+              "H"
+            ],
+            [
+              "f86v4.7",
+              7,
+              "keeod",
+              "C"
+            ],
+            [
+              "f88v.9",
+              2,
+              "keeod",
+              "P"
+            ]
+          ]
+        },
+        "Geshey": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.44,
+            0.3
+          ],
+          "where": [
+            [
+              "f99r.42",
+              3,
+              "keshey",
+              "P"
+            ]
+          ]
+        },
+        "Gooiry": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.32,
+            0.23
+          ],
+          "where": [
+            [
+              "f88v.21",
+              1,
+              "toairy",
+              "P"
+            ]
+          ]
+        },
+        "Gsheor": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.27,
+            0.63
+          ],
+          "where": [
+            [
+              "f50r.1",
+              1,
+              "psheor",
+              "H"
+            ],
+            [
+              "f68r2.1",
+              1,
+              "tsheeor",
+              "A"
+            ],
+            [
+              "f99r.41",
+              1,
+              "tsheeor",
+              "P"
+            ]
+          ]
+        },
+        "cGheody": {
+          "Tier": "Tier-58-Pharma-P",
+          "support": [
+            0.23,
+            0.31
+          ],
+          "where": [
+            [
+              "f51r.2",
+              2,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f51r.8",
+              4,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f51v.6",
+              2,
+              "ctheody",
+              "H"
+            ],
+            [
+              "f53v.5",
+              5,
+              "ctheody",
+              "H"
+            ],
+            [
+              "f55r.8",
+              7,
+              "cpheody",
+              "H"
+            ],
+            [
+              "f87r.10",
+              4,
+              "ctheody",
+              "H"
+            ],
+            [
+              "f88v.21",
+              3,
+              "cpheody",
+              "P"
+            ],
+            [
+              "f89r1.8",
+              8,
+              "ctheody",
+              "P"
+            ],
+            [
+              "f93r.27",
+              4,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f93v.7",
+              2,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f96r.3",
+              4,
+              "ckheody",
+              "H"
+            ],
+            [
+              "f96v.5",
+              3,
+              "ckheeody",
+              "H"
+            ],
+            [
+              "f101v.25",
+              18,
+              "ctheody",
+              "P"
+            ]
+          ]
+        },
+        "cGhom": {
+          "Tier": "Tier-55-Herbal-H",
+          "support": [
+            0.61,
+            0.12
+          ],
+          "where": [
+            [
+              "f3r.6",
+              3,
+              "cthom",
+              "H"
+            ],
+            [
+              "f3v.7",
+              4,
+              "cfham",
+              "H"
+            ],
+            [
+              "f4r.7",
+              4,
+              "cthom",
+              "H"
+            ],
+            [
+              "f6r.6",
+              4,
+              "ckham",
+              "H"
+            ],
+            [
+              "f6r.12",
+              3,
+              "cthom",
+              "H"
+            ],
+            [
+              "f6v.9",
+              4,
+              "cthom",
+              "H"
+            ],
+            [
+              "f8v.14",
+              8,
+              "ckham",
+              "H"
+            ],
+            [
+              "f24r.9",
+              2,
+              "ckham",
+              "H"
+            ],
+            [
+              "f45r.3",
+              9,
+              "cthom",
+              "H"
+            ],
+            [
+              "f47r.8",
+              8,
+              "ctham",
+              "H"
+            ],
+            [
+              "f53v.3",
+              2,
+              "cphom",
+              "H"
+            ]
+          ]
+        },
+        "cGhoor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.12,
+            0.21
+          ],
+          "where": [
+            [
+              "f10r.2",
+              2,
+              "cthoor",
+              "H"
+            ],
+            [
+              "f100v.14",
+              4,
+              "ckhoor",
+              "P"
+            ],
+            [
+              "f101r.7",
+              1,
+              "cphoar",
+              "P"
+            ]
+          ]
+        },
+        "cGhory": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.33,
+            0.67
+          ],
+          "where": [
+            [
+              "f4v.8",
+              6,
+              "cthory",
+              "H"
+            ],
+            [
+              "f35r.3",
+              5,
+              "cthory",
+              "H"
+            ],
+            [
+              "f99r.16",
+              10,
+              "ckhory",
+              "P"
+            ]
+          ]
+        },
+        "chGeor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.44,
+            0.34
+          ],
+          "where": [
+            [
+              "f25v.4",
+              8,
+              "chkear",
+              "H"
+            ],
+            [
+              "f29v.11",
+              2,
+              "chteor",
+              "H"
+            ],
+            [
+              "f52v.3",
+              5,
+              "chteeor",
+              "H"
+            ],
+            [
+              "f88v.7",
+              6,
+              "chkeor",
+              "P"
+            ]
+          ]
+        },
+        "chGody": {
+          "Tier": "Tier-64-Astro-ACZ",
+          "support": [
+            0.23,
+            0.6
+          ],
+          "where": [
+            [
+              "f4r.1",
+              2,
+              "chpady",
+              "H"
+            ],
+            [
+              "f4v.14",
+              4,
+              "chtody",
+              "H"
+            ],
+            [
+              "fRos.143",
+              3,
+              "chfady",
+              "C"
+            ]
+          ]
+        },
+        "cheoGol": {
+          "Tier": "Tier-58-Pharma-P",
+          "support": [
+            0.15,
+            0.88
+          ],
+          "where": [
+            [
+              "f5v.5",
+              3,
+              "cheotol",
+              "H"
+            ],
+            [
+              "f30v.8",
+              2,
+              "cheotol",
+              "H"
+            ],
+            [
+              "f88v.6",
+              6,
+              "cheokal",
+              "P"
+            ],
+            [
+              "f101v.21",
+              4,
+              "cheokal",
+              "P"
+            ]
+          ]
+        },
+        "cheorol": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.37,
+            0.21
+          ],
+          "where": [
+            [
+              "f68r2.8",
+              1,
+              "cheorol",
+              "A"
+            ],
+            [
+              "f88v.10",
+              2,
+              "cheorol",
+              "P"
+            ]
+          ]
+        },
+        "choeGey": {
+          "Tier": "Tier-64-Astro-ACZ",
+          "support": [
+            0.29,
+            0.36
+          ],
+          "where": [
+            [
+              "f66r.55",
+              2,
+              "choekeey",
+              "T"
+            ],
+            [
+              "f68v3.14",
+              4,
+              "choekey",
+              "C"
+            ],
+            [
+              "f69r.3",
+              4,
+              "choetey",
+              "C"
+            ]
+          ]
+        },
+        "chorcholsol": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.45,
+            0.24
+          ],
+          "where": [
+            [
+              "f88r.22",
+              6,
+              "chorcholsal",
+              "P"
+            ]
+          ]
+        },
+        "chosols": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.27,
+            0.15
+          ],
+          "where": [
+            [
+              "f88r.20",
+              10,
+              "chosals",
+              "P"
+            ]
+          ]
+        },
+        "dcheor": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.3,
+            0.28
+          ],
+          "where": [
+            [
+              "f17r.10",
+              3,
+              "dcheor",
+              "H"
+            ],
+            [
+              "f67v2.11",
+              1,
+              "dcheeor",
+              "C"
+            ],
+            [
+              "f96r.12",
+              1,
+              "dcheor",
+              "H"
+            ],
+            [
+              "f99r.17",
+              1,
+              "dcheor",
+              "P"
+            ],
+            [
+              "f100r.15",
+              1,
+              "dcheor",
+              "P"
+            ]
+          ]
+        },
+        "doirin": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.52,
+            0.28
+          ],
+          "where": [
+            [
+              "f16v.6",
+              7,
+              "dairin",
+              "H"
+            ],
+            [
+              "f101r.4",
+              18,
+              "dairin",
+              "P"
+            ],
+            [
+              "f101r.4",
+              21,
+              "dairin",
+              "P"
+            ]
+          ]
+        },
+        "dold": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.37,
+            0.33
+          ],
+          "where": [
+            [
+              "f39r.2",
+              10,
+              "dold",
+              "H"
+            ],
+            [
+              "f99r.29",
+              10,
+              "dald",
+              "P"
+            ]
+          ]
+        },
+        "don": {
+          "Tier": "Tier-69-Herbal-H",
+          "support": [
+            0.16,
+            0.18
+          ],
+          "where": [
+            [
+              "f1r.2",
+              11,
+              "dan",
+              "T"
+            ],
+            [
+              "f2r.5",
+              4,
+              "dan",
+              "H"
+            ],
+            [
+              "f2r.7",
+              4,
+              "dan",
+              "H"
+            ],
+            [
+              "f11v.1",
+              6,
+              "dan",
+              "H"
+            ],
+            [
+              "f16v.5",
+              6,
+              "dan",
+              "H"
+            ],
+            [
+              "f20v.6",
+              3,
+              "dan",
+              "H"
+            ],
+            [
+              "f25r.3",
+              9,
+              "dan",
+              "H"
+            ],
+            [
+              "f27r.11",
+              6,
+              "dan",
+              "H"
+            ],
+            [
+              "f32r.19",
+              3,
+              "dan",
+              "H"
+            ],
+            [
+              "f35v.20",
+              5,
+              "dan",
+              "H"
+            ],
+            [
+              "f49v.14",
+              3,
+              "dan",
+              "H"
+            ],
+            [
+              "f71v.10",
+              3,
+              "dan",
+              "Z"
+            ],
+            [
+              "f86v4.4",
+              28,
+              "dan",
+              "C"
+            ],
+            [
+              "f89r1.14",
+              2,
+              "dan",
+              "P"
+            ],
+            [
+              "f95r1.2",
+              12,
+              "dan",
+              "H"
+            ]
+          ]
+        },
+        "doroly": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.35,
+            0.18
+          ],
+          "where": [
+            [
+              "f73r.5",
+              4,
+              "daraly",
+              "Z"
+            ],
+            [
+              "f88v.10",
+              4,
+              "daraly",
+              "P"
+            ]
+          ]
+        },
+        "dorsheoy": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.36,
+            0.24
+          ],
+          "where": [
+            [
+              "f88r.7",
+              1,
+              "dorsheoy",
+              "P"
+            ]
+          ]
+        },
+        "doy": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.23,
+            0.24
+          ],
+          "where": [
+            [
+              "f8r.11",
+              4,
+              "doy",
+              "H"
+            ],
+            [
+              "f68r3.10",
+              2,
+              "day",
+              "A"
+            ],
+            [
+              "f70r2.15",
+              29,
+              "doy",
+              "C"
+            ],
+            [
+              "fRos.23",
+              1,
+              "doy",
+              "C"
+            ],
+            [
+              "f88v.24",
+              7,
+              "doy",
+              "P"
+            ],
+            [
+              "f90v2.1",
+              1,
+              "day",
+              "H"
+            ]
+          ]
+        },
+        "eosoin": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.31,
+            0.27
+          ],
+          "where": [
+            [
+              "f99v.21",
+              5,
+              "eosaiin",
+              "P"
+            ]
+          ]
+        },
+        "oGeod": {
+          "Tier": "Tier-59-Pharma-P",
+          "support": [
+            0.21,
+            0.26
+          ],
+          "where": [
+            [
+              "f43v.15",
+              1,
+              "oteod",
+              "H"
+            ],
+            [
+              "f57v.4",
+              7,
+              "okeeod",
+              "C"
+            ],
+            [
+              "f69v.1",
+              24,
+              "okeod",
+              "C"
+            ],
+            [
+              "f69v.14",
+              1,
+              "okeod",
+              "C"
+            ],
+            [
+              "f69v.18",
+              1,
+              "okeod",
+              "C"
+            ],
+            [
+              "f69v.27",
+              1,
+              "okeod",
+              "C"
+            ],
+            [
+              "f72v1.13",
+              1,
+              "oteod",
+              "Z"
+            ],
+            [
+              "f73v.30",
+              1,
+              "okeod",
+              "Z"
+            ],
+            [
+              "f101r.5",
+              22,
+              "oteeod",
+              "P"
+            ],
+            [
+              "f101v.22",
+              8,
+              "okeod",
+              "P"
+            ],
+            [
+              "f102r2.6",
+              7,
+              "oteod",
+              "P"
+            ]
+          ]
+        },
+        "oGeoeGol": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.39,
+            0.14
+          ],
+          "where": [
+            [
+              "f72v3.20",
+              8,
+              "okeoekol",
+              "Z"
+            ],
+            [
+              "f99r.28",
+              9,
+              "oteoefol",
+              "P"
+            ]
+          ]
+        },
+        "oGesy": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.35,
+            0.14
+          ],
+          "where": [
+            [
+              "f30r.1",
+              1,
+              "okeeesy",
+              "H"
+            ],
+            [
+              "f67r1.7",
+              17,
+              "oteesy",
+              "A"
+            ],
+            [
+              "f70r2.19",
+              1,
+              "oteesy",
+              "C"
+            ],
+            [
+              "f99r.50",
+              4,
+              "okesy",
+              "P"
+            ]
+          ]
+        },
+        "oGsho": {
+          "Tier": "Tier-69-Herbal-H",
+          "support": [
+            0.12,
+            0.28
+          ],
+          "where": [
+            [
+              "f1r.12",
+              1,
+              "oksho",
+              "T"
+            ],
+            [
+              "f7v.6",
+              6,
+              "oksho",
+              "H"
+            ],
+            [
+              "f27v.4",
+              7,
+              "oksho",
+              "H"
+            ],
+            [
+              "f28r.5",
+              1,
+              "oksho",
+              "H"
+            ],
+            [
+              "f53v.11",
+              1,
+              "otsho",
+              "H"
+            ],
+            [
+              "f68v3.1",
+              12,
+              "otsho",
+              "C"
+            ],
+            [
+              "f93v.9",
+              3,
+              "oksho",
+              "H"
+            ],
+            [
+              "f99r.28",
+              6,
+              "opsho",
+              "P"
+            ]
+          ]
+        },
+        "olsy": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.46,
+            0.33
+          ],
+          "where": [
+            [
+              "f5r.1",
+              6,
+              "olsy",
+              "H"
+            ],
+            [
+              "f88r.28",
+              10,
+              "alsy",
+              "P"
+            ],
+            [
+              "f99v.7",
+              1,
+              "olsy",
+              "P"
+            ]
+          ]
+        },
+        "qoGchoin": {
+          "Tier": "Tier-69-Herbal-H",
+          "support": [
+            0.17,
+            0.13
+          ],
+          "where": [
+            [
+              "f4r.11",
+              1,
+              "qotchoiin",
+              "H"
+            ],
+            [
+              "f17v.17",
+              5,
+              "qopchaiin",
+              "H"
+            ],
+            [
+              "f25r.4",
+              8,
+              "qotchain",
+              "H"
+            ],
+            [
+              "f28r.3",
+              1,
+              "qotchaiin",
+              "H"
+            ],
+            [
+              "f35r.13",
+              3,
+              "qokchaiin",
+              "H"
+            ],
+            [
+              "f35v.9",
+              1,
+              "qokchaiin",
+              "H"
+            ],
+            [
+              "f44v.2",
+              3,
+              "qokchain",
+              "H"
+            ]
+          ]
+        },
+        "qoGechom": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.23,
+            0.3
+          ],
+          "where": [
+            [
+              "f99v.23",
+              9,
+              "qokeechom",
+              "P"
+            ]
+          ]
+        },
+        "qoGeolo": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.3,
+            0.28
+          ],
+          "where": [
+            [
+              "f99v.23",
+              5,
+              "qokeolo",
+              "P"
+            ]
+          ]
+        },
+        "qoGeom": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.31,
+            0.25
+          ],
+          "where": [
+            [
+              "f3r.16",
+              6,
+              "qokeom",
+              "H"
+            ],
+            [
+              "f88v.7",
+              9,
+              "qokeom",
+              "P"
+            ],
+            [
+              "f93v.7",
+              7,
+              "qokeeam",
+              "H"
+            ]
+          ]
+        },
+        "qoGold": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.44,
+            0.23
+          ],
+          "where": [
+            [
+              "f99r.30",
+              9,
+              "qokold",
+              "P"
+            ]
+          ]
+        },
+        "qoeGeor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.35,
+            0.37
+          ],
+          "where": [
+            [
+              "f88r.31",
+              5,
+              "qoekeor",
+              "P"
+            ]
+          ]
+        },
+        "shGechy": {
+          "Tier": "Tier-64-Astro-ACZ",
+          "support": [
+            0.36,
+            0.29
+          ],
+          "where": [
+            [
+              "f69r.2",
+              4,
+              "shkechy",
+              "C"
+            ]
+          ]
+        },
+        "sheom": {
+          "Tier": "Tier-58-Pharma-P",
+          "support": [
+            0.13,
+            0.27
+          ],
+          "where": [
+            [
+              "f3v.14",
+              2,
+              "sheam",
+              "H"
+            ],
+            [
+              "f88r.8",
+              2,
+              "sheom",
+              "P"
+            ],
+            [
+              "f90r1.5",
+              8,
+              "sheom",
+              "H"
+            ],
+            [
+              "f90v2.3",
+              2,
+              "sheom",
+              "H"
+            ],
+            [
+              "f101r.5",
+              26,
+              "sheam",
+              "P"
+            ]
+          ]
+        },
+        "sheseGy": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.35,
+            0.22
+          ],
+          "where": [
+            [
+              "f99r.50",
+              7,
+              "sheseky",
+              "P"
+            ]
+          ]
+        },
+        "sholGchor": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.36,
+            0.24
+          ],
+          "where": [
+            [
+              "f88r.7",
+              6,
+              "sholfchor",
+              "P"
+            ]
+          ]
+        },
+        "shsh": {
+          "Tier": "Tier-63-Pharma-P",
+          "support": [
+            0.33,
+            0.19
+          ],
+          "where": [
+            [
+              "f99r.51",
+              8,
+              "shsh",
+              "P"
+            ]
+          ]
+        },
+        "soGeol": {
+          "Tier": "Tier-61-Pharma-P",
+          "support": [
+            0.48,
+            0.15
+          ],
+          "where": [
+            [
+              "f88v.18",
+              7,
+              "soteol",
+              "P"
+            ]
+          ]
+        },
+        "yGchol": {
+          "Tier": "Tier-62-Pharma-P",
+          "support": [
+            0.26,
+            0.64
+          ],
+          "where": [
+            [
+              "f2r.1",
+              2,
+              "ypchol",
+              "H"
+            ],
+            [
+              "f18r.1",
+              4,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f18r.4",
+              4,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f19v.13",
+              2,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f22r.4",
+              6,
+              "ypchol",
+              "H"
+            ],
+            [
+              "f28r.9",
+              1,
+              "ytchol",
+              "H"
+            ],
+            [
+              "f50v.8",
+              5,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f51r.10",
+              1,
+              "ykchol",
+              "H"
+            ],
+            [
+              "f54v.2",
+              8,
+              "ypchal",
+              "H"
+            ],
+            [
+              "f86v3.21",
+              6,
+              "ytchol",
+              "C"
+            ],
+            [
+              "f89v1.16",
+              2,
+              "ykchol",
+              "P"
+            ],
+            [
+              "f99r.41",
+              6,
+              "ypchol",
+              "P"
+            ],
+            [
+              "f100v.11",
+              1,
+              "ytchol",
+              "P"
+            ]
+          ]
+        },
+        "yoGeody": {
+          "Tier": "Tier-60-Pharma-P",
+          "support": [
+            0.44,
+            0.28
+          ],
+          "where": [
+            [
+              "f88r.11",
+              1,
+              "yokeody",
+              "P"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "covers": {
+    "HP_extra": {
+      "L1": 1646,
+      "L1_joint": 1425,
+      "L2": 285,
+      "L3": 171,
+      "all": 2102,
+      "rows": 252,
+      "tokens": 2102,
+      "types": 698
+    },
+    "below": {
+      "Goin": {
+        "frequency": 196,
+        "in_run": 194,
+        "support": [
+          0.16,
+          0.1
+        ]
+      },
+      "chGoin": {
+        "frequency": 40,
+        "in_run": 38,
+        "support": [
+          0.11,
+          0.12
+        ]
+      },
+      "chdy": {
+        "frequency": 139,
+        "in_run": 132,
+        "support": [
+          0.2,
+          0.1
+        ]
+      },
+      "checGhy": {
+        "frequency": 79,
+        "in_run": 79,
+        "support": [
+          0.12,
+          0.1
+        ]
+      },
+      "chedor": {
+        "frequency": 42,
+        "in_run": 40,
+        "support": [
+          0.13,
+          0.1
+        ]
+      },
+      "cheor": {
+        "frequency": 159,
+        "in_run": 142,
+        "support": [
+          0.1,
+          0.14
+        ]
+      },
+      "ches": {
+        "frequency": 79,
+        "in_run": 65,
+        "support": [
+          0.12,
+          0.1
+        ]
+      },
+      "chody": {
+        "frequency": 90,
+        "in_run": 85,
+        "support": [
+          0.11,
+          0.1
+        ]
+      },
+      "chor": {
+        "frequency": 283,
+        "in_run": 273,
+        "support": [
+          0.11,
+          0.14
+        ]
+      },
+      "dy": {
+        "frequency": 235,
+        "in_run": 205,
+        "support": [
+          0.26,
+          0.1
+        ]
+      },
+      "lGchedy": {
+        "frequency": 26,
+        "in_run": 25,
+        "support": [
+          0.11,
+          0.14
+        ]
+      },
+      "lGoin": {
+        "frequency": 88,
+        "in_run": 88,
+        "support": [
+          0.13,
+          0.1
+        ]
+      },
+      "lGor": {
+        "frequency": 37,
+        "in_run": 37,
+        "support": [
+          0.13,
+          0.11
+        ]
+      },
+      "lchey": {
+        "frequency": 63,
+        "in_run": 63,
+        "support": [
+          0.1,
+          0.14
+        ]
+      },
+      "ldy": {
+        "frequency": 23,
+        "in_run": 22,
+        "support": [
+          0.13,
+          0.1
+        ]
+      },
+      "lshedy": {
+        "frequency": 47,
+        "in_run": 47,
+        "support": [
+          0.1,
+          0.15
+        ]
+      },
+      "lshey": {
+        "frequency": 23,
+        "in_run": 23,
+        "support": [
+          0.1,
+          0.11
+        ]
+      },
+      "oGchedy": {
+        "frequency": 118,
+        "in_run": 113,
+        "support": [
+          0.27,
+          0.11
+        ]
+      },
+      "oGchy": {
+        "frequency": 86,
+        "in_run": 75,
+        "support": [
+          0.12,
+          0.1
+        ]
+      },
+      "oGedor": {
+        "frequency": 29,
+        "in_run": 21,
+        "support": [
+          0.11,
+          0.2
+        ]
+      },
+      "oGeor": {
+        "frequency": 67,
+        "in_run": 46,
+        "support": [
+          0.12,
+          0.1
+        ]
+      },
+      "odor": {
+        "frequency": 34,
+        "in_run": 28,
+        "support": [
+          0.11,
+          0.12
+        ]
+      },
+      "olGy": {
+        "frequency": 26,
+        "in_run": 23,
+        "support": [
+          0.12,
+          0.1
+        ]
+      },
+      "olol": {
+        "frequency": 39,
+        "in_run": 32,
+        "support": [
+          0.1,
+          0.18
+        ]
+      },
+      "olshedy": {
+        "frequency": 23,
+        "in_run": 23,
+        "support": [
+          0.11,
+          0.1
+        ]
+      },
+      "oroin": {
+        "frequency": 66,
+        "in_run": 62,
+        "support": [
+          0.1,
+          0.1
+        ]
+      },
+      "orol": {
+        "frequency": 51,
+        "in_run": 41,
+        "support": [
+          0.1,
+          0.14
+        ]
+      },
+      "oror": {
+        "frequency": 32,
+        "in_run": 23,
+        "support": [
+          0.13,
+          0.11
+        ]
+      },
+      "qo": {
+        "frequency": 54,
+        "in_run": 54,
+        "support": [
+          0.14,
+          0.1
+        ]
+      },
+      "qoGed": {
+        "frequency": 33,
+        "in_run": 32,
+        "support": [
+          0.12,
+          0.11
+        ]
+      },
+      "qoGeo": {
+        "frequency": 40,
+        "in_run": 39,
+        "support": [
+          0.1,
+          0.12
+        ]
+      },
+      "qoGeol": {
+        "frequency": 82,
+        "in_run": 79,
+        "support": [
+          0.11,
+          0.14
+        ]
+      },
+      "qoGeor": {
+        "frequency": 45,
+        "in_run": 44,
+        "support": [
+          0.1,
+          0.11
+        ]
+      },
+      "qodoin": {
+        "frequency": 53,
+        "in_run": 53,
+        "support": [
+          0.11,
+          0.15
+        ]
+      },
+      "qoedy": {
+        "frequency": 27,
+        "in_run": 27,
+        "support": [
+          0.2,
+          0.11
+        ]
+      },
+      "roin": {
+        "frequency": 92,
+        "in_run": 91,
+        "support": [
+          0.12,
+          0.1
+        ]
+      },
+      "rol": {
+        "frequency": 38,
+        "in_run": 37,
+        "support": [
+          0.16,
+          0.1
+        ]
+      },
+      "shecGhy": {
+        "frequency": 57,
+        "in_run": 56,
+        "support": [
+          0.12,
+          0.1
+        ]
+      },
+      "sheo": {
+        "frequency": 60,
+        "in_run": 54,
+        "support": [
+          0.1,
+          0.11
+        ]
+      },
+      "sol": {
+        "frequency": 107,
+        "in_run": 95,
+        "support": [
+          0.1,
+          0.1
+        ]
+      },
+      "y": {
+        "frequency": 324,
+        "in_run": 275,
+        "support": [
+          0.1,
+          0.19
+        ]
+      },
+      "yGey": {
+        "frequency": 112,
+        "in_run": 95,
+        "support": [
+          0.13,
+          0.1
+        ]
+      },
+      "yGoin": {
+        "frequency": 117,
+        "in_run": 112,
+        "support": [
+          0.1,
+          0.1
+        ]
+      }
+    },
+    "by_panel": {
+      "f102r1": [
+        "P",
+        "H",
+        {
+          "L1": 59,
+          "L1_joint": 48,
+          "L2": 27,
+          "L3": 12,
+          "all": 98,
+          "rows": 13,
+          "tokens": 98,
+          "types": 81
+        }
+      ],
+      "f102r2": [
+        "P",
+        "H",
+        {
+          "L1": 108,
+          "L1_joint": 96,
+          "L2": 18,
+          "L3": 11,
+          "all": 137,
+          "rows": 15,
+          "tokens": 137,
+          "types": 91
+        }
+      ],
+      "f102v1": [
+        "P",
+        "H",
+        {
+          "L1": 94,
+          "L1_joint": 80,
+          "L2": 12,
+          "L3": 11,
+          "all": 117,
+          "rows": 14,
+          "tokens": 117,
+          "types": 85
+        }
+      ],
+      "f102v2": [
+        "P",
+        "H",
+        {
+          "L1": 136,
+          "L1_joint": 115,
+          "L2": 17,
+          "L3": 15,
+          "all": 168,
+          "rows": 17,
+          "tokens": 168,
+          "types": 103
+        }
+      ],
+      "f67r1": [
+        "A",
+        "H",
+        {
+          "L1": 32,
+          "L1_joint": 32,
+          "L2": 3,
+          "L3": 6,
+          "all": 41,
+          "rows": 4,
+          "tokens": 41,
+          "types": 32
+        }
+      ],
+      "f67r2": [
+        "A",
+        "H",
+        {
+          "L1": 75,
+          "L1_joint": 71,
+          "L2": 16,
+          "L3": 17,
+          "all": 108,
+          "rows": 25,
+          "tokens": 108,
+          "types": 80
+        }
+      ],
+      "f67v1": [
+        "A",
+        "H",
+        {
+          "L1": 0,
+          "L1_joint": 0,
+          "L2": 0,
+          "L3": 0,
+          "all": 0,
+          "rows": 0,
+          "tokens": 0,
+          "types": 0
+        }
+      ],
+      "f67v2": [
+        "C",
+        "H",
+        {
+          "L1": 20,
+          "L1_joint": 20,
+          "L2": 8,
+          "L3": 6,
+          "all": 34,
+          "rows": 8,
+          "tokens": 34,
+          "types": 31
+        }
+      ],
+      "f68r1": [
+        "A",
+        "H",
+        {
+          "L1": 16,
+          "L1_joint": 15,
+          "L2": 5,
+          "L3": 4,
+          "all": 25,
+          "rows": 3,
+          "tokens": 25,
+          "types": 25
+        }
+      ],
+      "f68r2": [
+        "A",
+        "H",
+        {
+          "L1": 17,
+          "L1_joint": 13,
+          "L2": 14,
+          "L3": 5,
+          "all": 36,
+          "rows": 5,
+          "tokens": 36,
+          "types": 34
+        }
+      ],
+      "f68r3": [
+        "A",
+        "H",
+        {
+          "L1": 0,
+          "L1_joint": 0,
+          "L2": 0,
+          "L3": 0,
+          "all": 0,
+          "rows": 0,
+          "tokens": 0,
+          "types": 0
+        }
+      ],
+      "f68v1": [
+        "A",
+        "H",
+        {
+          "L1": 0,
+          "L1_joint": 0,
+          "L2": 0,
+          "L3": 0,
+          "all": 0,
+          "rows": 0,
+          "tokens": 0,
+          "types": 0
+        }
+      ],
+      "f68v2": [
+        "A",
+        "H",
+        {
+          "L1": 29,
+          "L1_joint": 27,
+          "L2": 10,
+          "L3": 4,
+          "all": 43,
+          "rows": 5,
+          "tokens": 43,
+          "types": 39
+        }
+      ],
+      "f68v3": [
+        "C",
+        "H",
+        {
+          "L1": 38,
+          "L1_joint": 34,
+          "L2": 11,
+          "L3": 5,
+          "all": 54,
+          "rows": 7,
+          "tokens": 54,
+          "types": 47
+        }
+      ],
+      "f70r1": [
+        "C",
+        "H",
+        {
+          "L1": 0,
+          "L1_joint": 0,
+          "L2": 0,
+          "L3": 0,
+          "all": 0,
+          "rows": 0,
+          "tokens": 0,
+          "types": 0
+        }
+      ],
+      "f70r2": [
+        "C",
+        "H",
+        {
+          "L1": 80,
+          "L1_joint": 72,
+          "L2": 14,
+          "L3": 7,
+          "all": 101,
+          "rows": 14,
+          "tokens": 101,
+          "types": 70
+        }
+      ],
+      "f70v1": [
+        "Z",
+        "H",
+        {
+          "L1": 0,
+          "L1_joint": 0,
+          "L2": 0,
+          "L3": 0,
+          "all": 0,
+          "rows": 0,
+          "tokens": 0,
+          "types": 0
+        }
+      ],
+      "f70v2": [
+        "Z",
+        "H",
+        {
+          "L1": 0,
+          "L1_joint": 0,
+          "L2": 0,
+          "L3": 0,
+          "all": 0,
+          "rows": 0,
+          "tokens": 0,
+          "types": 0
+        }
+      ],
+      "f72r1": [
+        "Z",
+        "H",
+        {
+          "L1": 0,
+          "L1_joint": 0,
+          "L2": 0,
+          "L3": 0,
+          "all": 0,
+          "rows": 0,
+          "tokens": 0,
+          "types": 0
+        }
+      ],
+      "f72r2": [
+        "Z",
+        "H",
+        {
+          "L1": 0,
+          "L1_joint": 0,
+          "L2": 0,
+          "L3": 0,
+          "all": 0,
+          "rows": 0,
+          "tokens": 0,
+          "types": 0
+        }
+      ],
+      "f72r3": [
+        "Z",
+        "H",
+        {
+          "L1": 0,
+          "L1_joint": 0,
+          "L2": 0,
+          "L3": 0,
+          "all": 0,
+          "rows": 0,
+          "tokens": 0,
+          "types": 0
+        }
+      ],
+      "f72v1": [
+        "Z",
+        "H",
+        {
+          "L1": 0,
+          "L1_joint": 0,
+          "L2": 0,
+          "L3": 0,
+          "all": 0,
+          "rows": 0,
+          "tokens": 0,
+          "types": 0
+        }
+      ],
+      "f72v2": [
+        "Z",
+        "H",
+        {
+          "L1": 0,
+          "L1_joint": 0,
+          "L2": 0,
+          "L3": 0,
+          "all": 0,
+          "rows": 0,
+          "tokens": 0,
+          "types": 0
+        }
+      ],
+      "f72v3": [
+        "Z",
+        "H",
+        {
+          "L1": 0,
+          "L1_joint": 0,
+          "L2": 0,
+          "L3": 0,
+          "all": 0,
+          "rows": 0,
+          "tokens": 0,
+          "types": 0
+        }
+      ],
+      "f85r1": [
+        "T",
+        "H",
+        {
+          "L1": 272,
+          "L1_joint": 234,
+          "L2": 49,
+          "L3": 26,
+          "all": 347,
+          "rows": 35,
+          "tokens": 347,
+          "types": 186
+        }
+      ],
+      "f85r2": [
+        "C",
+        "H",
+        {
+          "L1": 84,
+          "L1_joint": 76,
+          "L2": 11,
+          "L3": 12,
+          "all": 107,
+          "rows": 21,
+          "tokens": 107,
+          "types": 78
+        }
+      ],
+      "f86v3": [
+        "C",
+        "H",
+        {
+          "L1": 224,
+          "L1_joint": 178,
+          "L2": 38,
+          "L3": 16,
+          "all": 278,
+          "rows": 36,
+          "tokens": 278,
+          "types": 157
+        }
+      ],
+      "f86v4": [
+        "C",
+        "H",
+        {
+          "L1": 42,
+          "L1_joint": 40,
+          "L2": 3,
+          "L3": 3,
+          "all": 48,
+          "rows": 5,
+          "tokens": 48,
+          "types": 34
+        }
+      ],
+      "f86v5": [
+        "T",
+        "H",
+        {
+          "L1": 322,
+          "L1_joint": 276,
+          "L2": 39,
+          "L3": 29,
+          "all": 390,
+          "rows": 39,
+          "tokens": 390,
+          "types": 182
+        }
+      ],
+      "f86v6": [
+        "T",
+        "H",
+        {
+          "L1": 395,
+          "L1_joint": 337,
+          "L2": 64,
+          "L3": 31,
+          "all": 490,
+          "rows": 45,
+          "tokens": 490,
+          "types": 228
+        }
+      ],
+      "f89r1": [
+        "P",
+        "H",
+        {
+          "L1": 93,
+          "L1_joint": 85,
+          "L2": 20,
+          "L3": 11,
+          "all": 124,
+          "rows": 14,
+          "tokens": 124,
+          "types": 90
+        }
+      ],
+      "f89r2": [
+        "P",
+        "H",
+        {
+          "L1": 171,
+          "L1_joint": 155,
+          "L2": 27,
+          "L3": 14,
+          "all": 212,
+          "rows": 14,
+          "tokens": 212,
+          "types": 118
+        }
+      ],
+      "f89v1": [
+        "P",
+        "H",
+        {
+          "L1": 108,
+          "L1_joint": 95,
+          "L2": 24,
+          "L3": 11,
+          "all": 143,
+          "rows": 15,
+          "tokens": 143,
+          "types": 102
+        }
+      ],
+      "f89v2": [
+        "P",
+        "H",
+        {
+          "L1": 121,
+          "L1_joint": 108,
+          "L2": 24,
+          "L3": 20,
+          "all": 165,
+          "rows": 12,
+          "tokens": 165,
+          "types": 109
+        }
+      ]
+    },
+    "other": {
+      "L1": 2544,
+      "L1_joint": 2271,
+      "L2": 797,
+      "L3": 711,
+      "all": 4052,
+      "rows": 1332,
+      "tokens": 4052,
+      "types": 1484
+    },
+    "overall": {
+      "L1": 29582,
+      "L1_joint": 26121,
+      "L2": 5350,
+      "L3": 3273,
+      "all": 38205,
+      "rows": 5376,
+      "tokens": 38205,
+      "types": 5539
+    },
+    "paragraphs": {
+      "L1": 27038,
+      "L1_joint": 23850,
+      "L2": 4553,
+      "L3": 2562,
+      "all": 34153,
+      "rows": 4044,
+      "tokens": 34153,
+      "types": 4790
+    },
+    "per_illustrated_panel": {
+      "f10v": {
+        "L1": 52,
+        "L1_joint": 45,
+        "L2": 4,
+        "L3": 1,
+        "all": 57,
+        "rows": 7,
+        "tokens": 57,
+        "types": 36
+      },
+      "f81r": {
+        "L1": 192,
+        "L1_joint": 173,
+        "L2": 12,
+        "L3": 6,
+        "all": 210,
+        "rows": 31,
+        "tokens": 210,
+        "types": 99
+      },
+      "f84v": {
+        "L1": 317,
+        "L1_joint": 285,
+        "L2": 19,
+        "L3": 5,
+        "all": 341,
+        "rows": 51,
+        "tokens": 341,
+        "types": 127
+      }
+    },
+    "rho": {
+      "ivtff": {
+        "keys_present": 472,
+        "mean": 0.00017164635892451052,
+        "ndraw": 538,
+        "nrows": 1789,
+        "ntokens": 13107,
+        "plus_one_p": 0.000999000999000999,
+        "rho": 0.25695582184554666,
+        "sd": 0.04918073863527743,
+        "types": 2797,
+        "z": 5.221234519670184
+      },
+      "parallel": {
+        "keys_present": 486,
+        "mean": 0.0010723874275213453,
+        "ndraw": 538,
+        "nrows": 2041,
+        "ntokens": 15209,
+        "plus_one_p": 0.000999000999000999,
+        "rho": 0.27041523830590986,
+        "sd": 0.04751460586224711,
+        "types": 3047,
+        "z": 5.66863263036689
+      }
+    },
+    "sections_ivtff": {
+      "A": 8,
+      "B": 19,
+      "C": 11,
+      "H": 129,
+      "P": 16,
+      "S": 25,
+      "T": 7,
+      "Z": 12
+    },
+    "sections_published": {
+      "B": 19,
+      "C": 4,
+      "H": 163,
+      "P": 8,
+      "S": 25,
+      "T": 4,
+      "Z": 4
+    },
+    "support_quadrants": {
+      "(False, False)": 8,
+      "(False, True)": 14,
+      "(True, False)": 21,
+      "(True, True)": 495
+    },
+    "tier_named": {
+      "Astro": 8,
+      "Herbal": 12,
+      "Pharma": 80,
+      "other": 438
+    }
+  },
+  "indistinguishable": {
+    "buckets": [
+      [
+        {
+          "count": 6,
+          "key": "Gedol",
+          "sites": [
+            [
+              "f77v.16",
+              "tedal"
+            ],
+            [
+              "f107v.45",
+              "keeedal"
+            ],
+            [
+              "f108r.8",
+              "kedal"
+            ],
+            [
+              "f108r.41",
+              "keedal"
+            ],
+            [
+              "f112v.28",
+              "keedal"
+            ],
+            [
+              "f112v.37",
+              "teedal"
+            ]
+          ],
+          "support": [
+            0.14,
+            0.16
+          ],
+          "text": "mani",
+          "view_counts": [
+            0,
+            0,
+            0,
+            6,
+            0
+          ]
+        },
+        {
+          "count": 6,
+          "key": "lched",
+          "sites": [
+            [
+              "f82r.2",
+              "lched"
+            ],
+            [
+              "f82r.31",
+              "lched"
+            ],
+            [
+              "f83v.13",
+              "lched"
+            ],
+            [
+              "f111r.18",
+              "lched"
+            ],
+            [
+              "f115v.4",
+              "lched"
+            ],
+            [
+              "f116r.28",
+              "lched"
+            ]
+          ],
+          "support": [
+            0.26,
+            0.23
+          ],
+          "text": "occhio",
+          "view_counts": [
+            0,
+            0,
+            0,
+            6,
+            0
+          ]
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "key": "chosols",
+          "sites": [
+            [
+              "f88r.20",
+              "chosals"
+            ]
+          ],
+          "support": [
+            0.27,
+            0.15
+          ],
+          "text": "rose",
+          "view_counts": [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "count": 1,
+          "key": "qoGold",
+          "sites": [
+            [
+              "f99r.30",
+              "qokold"
+            ]
+          ],
+          "support": [
+            0.44,
+            0.23
+          ],
+          "text": "sughi",
+          "view_counts": [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "count": 1,
+          "key": "qoeGeor",
+          "sites": [
+            [
+              "f88r.31",
+              "qoekeor"
+            ]
+          ],
+          "support": [
+            0.35,
+            0.37
+          ],
+          "text": "nardo",
+          "view_counts": [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      ],
+      [
+        {
+          "count": 1,
+          "key": "dorsheoy",
+          "sites": [
+            [
+              "f88r.7",
+              "dorsheoy"
+            ]
+          ],
+          "support": [
+            0.36,
+            0.24
+          ],
+          "text": "vecchio",
+          "view_counts": [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "count": 1,
+          "key": "yoGeody",
+          "sites": [
+            [
+              "f88r.11",
+              "yokeody"
+            ]
+          ],
+          "support": [
+            0.44,
+            0.28
+          ],
+          "text": "rosata",
+          "view_counts": [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      ]
+    ],
+    "n_proved": 24,
+    "ordered_signatures": [
+      [
+        "HP_ivtff",
+        "5a3d9f1363c8b94e73b74f99d772fac82068e616b7633f0956ae6eb3774030f5",
+        "70fb3c723c1b2916cd07c0d8da21fbc46d61dd5cbea0b2ed1cf758a97c604c3d",
+        "cb8a7725f3aeba962392113ae4e127ea4211912c456c02a996f3feb43c45c0d7"
+      ],
+      [
+        "HP_clean",
+        "5ead6868d1c992847a68e04f37fe7e84042288f39c714274d0309563c03ddaa3",
+        "b5960d365b019dea488878557b62737bff933c5cf5f1ef7662781e80ebe2ebd8",
+        "d9e35139d3a7217438921c0bc6df555cc0adbe35687d674f28e1439e95302bb7"
+      ],
+      [
+        "HP_dual",
+        "cb6592cc1bcc7d00967db45b2e4ff5f62e2181b398f6223e9c949cee9170bc48",
+        "cb1e6de82adb4c82ecc249897b5b8a6a1f7a25dd2204d40216c76298a4c9fe95",
+        "a2e2ce8b86e4041bfb35164bb9fb0c5a43159b44ba8ae71035c8398a3295729b"
+      ],
+      [
+        "BS_ivtff",
+        "d8c4c360e4fd84c5619b0aefb5f0eefd1f3a14a41f7446c919dac1f373febaf6",
+        "eaa17255b742edf7cbdf53f54a0837ae54896ac0888bca19984241eb30056716",
+        "84e3bcb265ce4efafae71afa595064000c748d31f895ba5d12fabc31523b8474"
+      ],
+      [
+        "HP_parallel",
+        "e95f4901edf6c55f4736ff7a5e550b807a47e9f54ebc5632869bfc29ea3a588a",
+        "0bba7b3d9dd98f9f233850790980417c9efccd3fc6787e0ca758f350b7d7c5fd",
+        "237cfb46afdceba3c7af14e5f91bf8d40b4c39b83e2e8dfad27c79b84011bb26"
+      ]
+    ]
+  }
+}

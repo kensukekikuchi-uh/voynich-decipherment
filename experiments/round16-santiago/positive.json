@@ -1,0 +1,161 @@
+{
+  "Bergamo_IA": {
+    "attested_distinct": 13,
+    "clears_gate": true,
+    "draws": 9999,
+    "observed": 39,
+    "pairs": 43,
+    "primary_pair_margins": {
+      "ge": 0,
+      "le": 9999,
+      "mean": 15.796479647964796,
+      "p_greater": 0.0001,
+      "q01_q50_q99": [
+        9.0,
+        16.0,
+        22.0
+      ],
+      "sd": 2.785293412604903,
+      "sha_i64": "bc48d878d3ba7b3d5ace6b2050560d133faea1604d5edff2511fc48f23693956"
+    },
+    "roles": {
+      "IA": {
+        "both_marginals_known": 41,
+        "distinct": 16,
+        "distinct_hit_loci": 37,
+        "hit_commitment": "8acf0006912ddfb92b8abdda056f821dc13c9ea48d002bf712555dcb2de47869",
+        "matched_distinct": 13,
+        "n": 43,
+        "observed": 39,
+        "source_occurrences": 256,
+        "source_types": 48,
+        "variable_right_partners": 41
+      }
+    },
+    "secondary_role_occurrence": {
+      "ge": 0,
+      "le": 9999,
+      "mean": 7.064106410641064,
+      "p_greater": 0.0001,
+      "q01_q50_q99": [
+        2.0,
+        7.0,
+        13.0
+      ],
+      "sd": 2.355662474474489,
+      "sha_i64": "a21fa377d1540a8a78f5aeb0a464fdfc0c503c7718ac273dc741588103fe762e"
+    },
+    "seed": 24752244,
+    "sensitivity_fixed_key_freq": {
+      "ge": 0,
+      "le": 9999,
+      "mean": 19.056105610561055,
+      "p_greater": 0.0001,
+      "q01_q50_q99": [
+        5.0,
+        22.0,
+        34.0
+      ],
+      "sd": 9.240849084604076,
+      "sha_i64": "9e823bac0790cc4c61944479c095d72ff2c92b47cfbc735e1393ab67ac7ae767"
+    },
+    "type_movable": 39,
+    "variable_right_partners": 41
+  },
+  "Bergamo_VI_IM_MI_VN": {
+    "attested_distinct": 23,
+    "clears_gate": false,
+    "draws": 9999,
+    "observed": 47,
+    "pairs": 61,
+    "primary_pair_margins": {
+      "ge": 6238,
+      "le": 7939,
+      "mean": 46.78227822782278,
+      "p_greater": 0.6239,
+      "q01_q50_q99": [
+        45.0,
+        47.0,
+        49.0
+      ],
+      "sd": 0.9038714889650388,
+      "sha_i64": "cd4ed96bf76b4bb3d6d25195a4d0af7dccc73be289882c7334e3aaceb9b8efcd"
+    },
+    "roles": {
+      "IM": {
+        "both_marginals_known": 9,
+        "distinct": 12,
+        "distinct_hit_loci": 8,
+        "hit_commitment": "53d97665ecdadcd204bf40de82ee852fd5b3cf6e742f2c169f846f88f0c4c1bd",
+        "matched_distinct": 7,
+        "n": 13,
+        "observed": 8,
+        "source_occurrences": 268,
+        "source_types": 87,
+        "variable_right_partners": 4
+      },
+      "MI": {
+        "n": 0,
+        "source_occurrences": 0,
+        "source_types": 0
+      },
+      "VI": {
+        "both_marginals_known": 39,
+        "distinct": 19,
+        "distinct_hit_loci": 38,
+        "hit_commitment": "1efb1865a012b7fa9497e973a13119f3485c910b67e8cca9486c4779f4978ea1",
+        "matched_distinct": 15,
+        "n": 47,
+        "observed": 38,
+        "source_occurrences": 206,
+        "source_types": 44,
+        "variable_right_partners": 46
+      },
+      "VN": {
+        "both_marginals_known": 1,
+        "distinct": 1,
+        "distinct_hit_loci": 1,
+        "hit_commitment": "f955b13ab4f8d18b2df4f4fc272ffa2bf7179f1129e5961776b8c659fb057920",
+        "matched_distinct": 1,
+        "n": 1,
+        "observed": 1,
+        "source_occurrences": 6,
+        "source_types": 4,
+        "variable_right_partners": 0
+      }
+    },
+    "secondary_role_occurrence": {
+      "ge": 0,
+      "le": 9999,
+      "mean": 25.47974797479748,
+      "p_greater": 0.0001,
+      "q01_q50_q99": [
+        17.0,
+        25.0,
+        34.0
+      ],
+      "sd": 3.555281831216702,
+      "sha_i64": "faf9f70df2c72f5368d90ac4379fa2d4ed2293975f5e73b5429a72f0e5e2f299"
+    },
+    "seed": 24752243,
+    "sensitivity_fixed_key_freq": {
+      "ge": 385,
+      "le": 9851,
+      "mean": 41.32103210321032,
+      "p_greater": 0.0386,
+      "q01_q50_q99": [
+        35.0,
+        41.0,
+        48.0
+      ],
+      "sd": 2.9625371487131154,
+      "sha_i64": "557256ab2bf54e80fd7a81c8f8675977a3e62181d8f3fccb4e0e0f410f608672"
+    },
+    "type_movable": 40,
+    "variable_right_partners": 50
+  },
+  "logical_source": {
+    "B": "88af8f83b1b2c69fba2ace2e9391691ae6bddb4a375d0fa5218dbb9fd5987eb5",
+    "F": "56db74233f6ee73f07bad34a6b314363d18d493e5e2a3351aac1f481e53aa4da"
+  }
+}

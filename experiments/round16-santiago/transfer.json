@@ -1,0 +1,822 @@
+{
+  "BS_ivtff": {
+    "IA": {
+      "attested_distinct": 15,
+      "clears_gate": false,
+      "draws": 9999,
+      "observed": 35,
+      "pairs": 178,
+      "primary_pair_margins": {
+        "ge": 511,
+        "le": 9710,
+        "mean": 28.313931393139313,
+        "p_greater": 0.0512,
+        "q01_q50_q99": [
+          20.0,
+          28.0,
+          37.0
+        ],
+        "sd": 3.7357398880201313,
+        "sha_i64": "8f45371f9051d2b48d0698443b5c06bd8e0109ebe6292f37ce79781ddec0823e"
+      },
+      "roles": {
+        "IA": {
+          "both_marginals_known": 88,
+          "distinct": 107,
+          "distinct_hit_loci": 35,
+          "hit_commitment": "246a51836f4359d75ca2de548db5d910471f1e927dde13934e6ed38bda76cb02",
+          "matched_distinct": 15,
+          "n": 178,
+          "observed": 35,
+          "source_occurrences": 256,
+          "source_types": 48,
+          "variable_right_partners": 91
+        }
+      },
+      "secondary_role_occurrence": {
+        "ge": 1553,
+        "le": 8852,
+        "mean": 29.58805880588059,
+        "p_greater": 0.1554,
+        "q01_q50_q99": [
+          19.0,
+          29.0,
+          41.02000000000044
+        ],
+        "sd": 4.883564921527766,
+        "sha_i64": "d5618c9ccd36077c1235743f2f96fd67f9f3792cc5997e7d7561711556ba53b6"
+      },
+      "seed": 24752252,
+      "sensitivity_fixed_key_freq": {
+        "ge": 7377,
+        "le": 6203,
+        "mean": 35.20582058205821,
+        "p_greater": 0.7378,
+        "q01_q50_q99": [
+          33.0,
+          35.0,
+          38.0
+        ],
+        "sd": 1.0880994992483215,
+        "sha_i64": "0759a282411f148ccfabba9a70a06e32c1564d9f38d93e98ffc217f40ba78744"
+      },
+      "type_movable": 39,
+      "variable_right_partners": 91
+    },
+    "VI_IM_MI_VN": {
+      "attested_distinct": 24,
+      "clears_gate": false,
+      "draws": 9999,
+      "observed": 119,
+      "pairs": 1000,
+      "primary_pair_margins": {
+        "ge": 9081,
+        "le": 1315,
+        "mean": 124.98459845984598,
+        "p_greater": 0.9082,
+        "q01_q50_q99": [
+          114.0,
+          125.0,
+          136.02000000000044
+        ],
+        "sd": 4.922497934471188,
+        "sha_i64": "2153e2dc615276f52d40ebaa17b6f36cc561996780a1fc4044649e3cc95a97e0"
+      },
+      "roles": {
+        "IM": {
+          "both_marginals_known": 146,
+          "distinct": 33,
+          "distinct_hit_loci": 49,
+          "hit_commitment": "5d0eea62f44319ec5b84db8cafd3819f1f801deffbcf721d7e5db7ed4aa9749d",
+          "matched_distinct": 8,
+          "n": 243,
+          "observed": 51,
+          "source_occurrences": 268,
+          "source_types": 87,
+          "variable_right_partners": 134
+        },
+        "MI": {
+          "both_marginals_known": 0,
+          "distinct": 35,
+          "distinct_hit_loci": 0,
+          "hit_commitment": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "matched_distinct": 0,
+          "n": 174,
+          "observed": 0,
+          "source_occurrences": 0,
+          "source_types": 0,
+          "variable_right_partners": 0
+        },
+        "VI": {
+          "both_marginals_known": 231,
+          "distinct": 150,
+          "distinct_hit_loci": 55,
+          "hit_commitment": "980315474c4786460c841f81bb6194208d96528b4cdeefbce803dafba7994154",
+          "matched_distinct": 13,
+          "n": 434,
+          "observed": 57,
+          "source_occurrences": 206,
+          "source_types": 44,
+          "variable_right_partners": 112
+        },
+        "VN": {
+          "both_marginals_known": 11,
+          "distinct": 65,
+          "distinct_hit_loci": 11,
+          "hit_commitment": "bec8dc46325dc1d5f88bdf1e4be578b3fea247b91f8896b8cb618314117996bf",
+          "matched_distinct": 3,
+          "n": 149,
+          "observed": 11,
+          "source_occurrences": 6,
+          "source_types": 4,
+          "variable_right_partners": 31
+        }
+      },
+      "secondary_role_occurrence": {
+        "ge": 9999,
+        "le": 0,
+        "mean": 163.78437843784377,
+        "p_greater": 1.0,
+        "q01_q50_q99": [
+          140.0,
+          164.0,
+          188.0
+        ],
+        "sd": 10.341209119431069,
+        "sha_i64": "82db53012756633503dcc688cdf5da10d5903d5ecd9d418a8ffa1444acf05e46"
+      },
+      "seed": 24752251,
+      "sensitivity_fixed_key_freq": {
+        "ge": 6820,
+        "le": 4531,
+        "mean": 119.99299929992999,
+        "p_greater": 0.6821,
+        "q01_q50_q99": [
+          113.0,
+          120.0,
+          127.0
+        ],
+        "sd": 2.9848688311705494,
+        "sha_i64": "9c201091f73f1d0a80b3a9625f50899f1fa63e5aa061cb94000e93c4805309c0"
+      },
+      "type_movable": 120,
+      "variable_right_partners": 277
+    }
+  },
+  "HP_clean": {
+    "IA": {
+      "attested_distinct": 7,
+      "clears_gate": false,
+      "draws": 9999,
+      "observed": 9,
+      "pairs": 71,
+      "primary_pair_margins": {
+        "ge": 7675,
+        "le": 4006,
+        "mean": 10.042304230423042,
+        "p_greater": 0.7676,
+        "q01_q50_q99": [
+          5.0,
+          10.0,
+          15.0
+        ],
+        "sd": 2.061149039877894,
+        "sha_i64": "6030a86703e40f5c975d7ef4cb88f386db67cdd249a9e697556f87b4ea27a1a4"
+      },
+      "roles": {
+        "IA": {
+          "both_marginals_known": 24,
+          "distinct": 56,
+          "distinct_hit_loci": 9,
+          "hit_commitment": "490edab8eb5608b0d5acba79859dc935e165e60c8e1951af5404301fd2e622a2",
+          "matched_distinct": 7,
+          "n": 71,
+          "observed": 9,
+          "source_occurrences": 256,
+          "source_types": 48,
+          "variable_right_partners": 22
+        }
+      },
+      "secondary_role_occurrence": {
+        "ge": 5411,
+        "le": 6069,
+        "mean": 8.882288228822881,
+        "p_greater": 0.5412,
+        "q01_q50_q99": [
+          3.0,
+          9.0,
+          16.0
+        ],
+        "sd": 2.7145132496915036,
+        "sha_i64": "13dd3516b5bf00b050ba542a14aa551817db2c6088928465b23d92d9743b1b8a"
+      },
+      "seed": 24752248,
+      "sensitivity_fixed_key_freq": {
+        "ge": 5642,
+        "le": 7881,
+        "mean": 8.665566556655666,
+        "p_greater": 0.5643,
+        "q01_q50_q99": [
+          6.0,
+          9.0,
+          11.0
+        ],
+        "sd": 1.090726558303296,
+        "sha_i64": "c4834ed56adf5f3951d320282f373a4a72fd95ef2e653a4538d906b37891644a"
+      },
+      "type_movable": 27,
+      "variable_right_partners": 22
+    },
+    "VI_IM_MI_VN": {
+      "attested_distinct": 6,
+      "clears_gate": false,
+      "draws": 9999,
+      "observed": 8,
+      "pairs": 179,
+      "primary_pair_margins": {
+        "ge": 9931,
+        "le": 257,
+        "mean": 12.688368836883688,
+        "p_greater": 0.9932,
+        "q01_q50_q99": [
+          8.0,
+          13.0,
+          17.0
+        ],
+        "sd": 2.113277625823294,
+        "sha_i64": "d30da7527b73ad7f62250843c16cb089124beb96420f6af7197087230e89dd57"
+      },
+      "roles": {
+        "IM": {
+          "both_marginals_known": 8,
+          "distinct": 12,
+          "distinct_hit_loci": 2,
+          "hit_commitment": "d1fc35cc772b5e9665a6359f29386f9c3c8d88dd0593d4aece6f889de34f0aad",
+          "matched_distinct": 2,
+          "n": 18,
+          "observed": 2,
+          "source_occurrences": 268,
+          "source_types": 87,
+          "variable_right_partners": 0
+        },
+        "MI": {
+          "both_marginals_known": 0,
+          "distinct": 11,
+          "distinct_hit_loci": 0,
+          "hit_commitment": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "matched_distinct": 0,
+          "n": 16,
+          "observed": 0,
+          "source_occurrences": 0,
+          "source_types": 0,
+          "variable_right_partners": 0
+        },
+        "VI": {
+          "both_marginals_known": 22,
+          "distinct": 80,
+          "distinct_hit_loci": 5,
+          "hit_commitment": "8ce11a5902d151fe6f0c5f6e9a998a4765886906e479a70903d49ce8ccf7b281",
+          "matched_distinct": 3,
+          "n": 98,
+          "observed": 5,
+          "source_occurrences": 206,
+          "source_types": 44,
+          "variable_right_partners": 17
+        },
+        "VN": {
+          "both_marginals_known": 1,
+          "distinct": 31,
+          "distinct_hit_loci": 1,
+          "hit_commitment": "a9fc7c389675cf3e0682ab1e16a761f37b259215c185f06c030499c8b8ba5a43",
+          "matched_distinct": 1,
+          "n": 47,
+          "observed": 1,
+          "source_occurrences": 6,
+          "source_types": 4,
+          "variable_right_partners": 6
+        }
+      },
+      "secondary_role_occurrence": {
+        "ge": 9977,
+        "le": 61,
+        "mean": 17.19031903190319,
+        "p_greater": 0.9978,
+        "q01_q50_q99": [
+          9.0,
+          17.0,
+          26.0
+        ],
+        "sd": 3.699952871774742,
+        "sha_i64": "efd8848f0a70aaedf9ea190b7c2ea8532f5e27b83a781c078869110af1d118a6"
+      },
+      "seed": 24752247,
+      "sensitivity_fixed_key_freq": {
+        "ge": 8967,
+        "le": 4441,
+        "mean": 8.603460346034604,
+        "p_greater": 0.8968,
+        "q01_q50_q99": [
+          7.0,
+          9.0,
+          10.0
+        ],
+        "sd": 0.8644921988537017,
+        "sha_i64": "d80db9cc1da0be17fd447b024f6fa06f7218fa2f432b011b42517d679ff7445c"
+      },
+      "type_movable": 50,
+      "variable_right_partners": 23
+    }
+  },
+  "HP_dual": {
+    "IA": {
+      "attested_distinct": 7,
+      "clears_gate": false,
+      "draws": 9999,
+      "observed": 13,
+      "pairs": 75,
+      "primary_pair_margins": {
+        "ge": 9223,
+        "le": 1682,
+        "mean": 15.594359435943595,
+        "p_greater": 0.9224,
+        "q01_q50_q99": [
+          11.0,
+          16.0,
+          21.0
+        ],
+        "sd": 2.1876358843040933,
+        "sha_i64": "065dbb0751fbe097b0b353bbefe17c95fb68c5603547cffe2f045e57580d538b"
+      },
+      "roles": {
+        "IA": {
+          "both_marginals_known": 29,
+          "distinct": 51,
+          "distinct_hit_loci": 13,
+          "hit_commitment": "764ea834525bec3624668f5a80d80f1d00363389381087bd4adcbba1839bfb82",
+          "matched_distinct": 7,
+          "n": 75,
+          "observed": 13,
+          "source_occurrences": 256,
+          "source_types": 48,
+          "variable_right_partners": 31
+        }
+      },
+      "secondary_role_occurrence": {
+        "ge": 2315,
+        "le": 8545,
+        "mean": 10.390639063906391,
+        "p_greater": 0.2316,
+        "q01_q50_q99": [
+          4.0,
+          10.0,
+          18.0
+        ],
+        "sd": 2.956330558424621,
+        "sha_i64": "587e85e37a71776368005a826f53171b65f538506c490345d61bebe53d92f9cf"
+      },
+      "seed": 24752250,
+      "sensitivity_fixed_key_freq": {
+        "ge": 9062,
+        "le": 3246,
+        "mean": 14.158215821582159,
+        "p_greater": 0.9063,
+        "q01_q50_q99": [
+          12.0,
+          14.0,
+          17.0
+        ],
+        "sd": 1.2340674816559387,
+        "sha_i64": "bee598d7a1d30d02e5bd057544325732ac78d7f0c7b7505ed8923b465a8255f8"
+      },
+      "type_movable": 18,
+      "variable_right_partners": 31
+    },
+    "VI_IM_MI_VN": {
+      "attested_distinct": 9,
+      "clears_gate": false,
+      "draws": 9999,
+      "observed": 10,
+      "pairs": 196,
+      "primary_pair_margins": {
+        "ge": 9997,
+        "le": 12,
+        "mean": 18.539453945394538,
+        "p_greater": 0.9998,
+        "q01_q50_q99": [
+          13.0,
+          19.0,
+          24.0
+        ],
+        "sd": 2.5444971975722495,
+        "sha_i64": "a60d5cf8d96fd22a11f3798cd1fb19e371086d62ac3d244862fd1ac8e4c4fff0"
+      },
+      "roles": {
+        "IM": {
+          "both_marginals_known": 8,
+          "distinct": 11,
+          "distinct_hit_loci": 3,
+          "hit_commitment": "100171a857a553bf7b549d1de5f66bd5f864fea166f8943d0a999320bb38fd65",
+          "matched_distinct": 2,
+          "n": 20,
+          "observed": 3,
+          "source_occurrences": 268,
+          "source_types": 87,
+          "variable_right_partners": 0
+        },
+        "MI": {
+          "both_marginals_known": 0,
+          "distinct": 12,
+          "distinct_hit_loci": 0,
+          "hit_commitment": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "matched_distinct": 0,
+          "n": 19,
+          "observed": 0,
+          "source_occurrences": 0,
+          "source_types": 0,
+          "variable_right_partners": 0
+        },
+        "VI": {
+          "both_marginals_known": 25,
+          "distinct": 74,
+          "distinct_hit_loci": 6,
+          "hit_commitment": "681cb465c1035e4bb03897d01d124b41daea6276e86e82ec4e68d6a1c3373f9c",
+          "matched_distinct": 6,
+          "n": 97,
+          "observed": 6,
+          "source_occurrences": 206,
+          "source_types": 44,
+          "variable_right_partners": 29
+        },
+        "VN": {
+          "both_marginals_known": 1,
+          "distinct": 32,
+          "distinct_hit_loci": 1,
+          "hit_commitment": "a9fc7c389675cf3e0682ab1e16a761f37b259215c185f06c030499c8b8ba5a43",
+          "matched_distinct": 1,
+          "n": 60,
+          "observed": 1,
+          "source_occurrences": 6,
+          "source_types": 4,
+          "variable_right_partners": 6
+        }
+      },
+      "secondary_role_occurrence": {
+        "ge": 9996,
+        "le": 8,
+        "mean": 23.69016901690169,
+        "p_greater": 0.9997,
+        "q01_q50_q99": [
+          14.0,
+          24.0,
+          34.0
+        ],
+        "sd": 4.277340753999934,
+        "sha_i64": "dacad45115ac4c2a3c10637b4b7fb66371604ea432f411db802cd4dd4df04967"
+      },
+      "seed": 24752249,
+      "sensitivity_fixed_key_freq": {
+        "ge": 5237,
+        "le": 6094,
+        "mean": 9.735373537353736,
+        "p_greater": 0.5238,
+        "q01_q50_q99": [
+          6.0,
+          10.0,
+          13.0
+        ],
+        "sd": 1.7782283451763323,
+        "sha_i64": "c80d34fd0de31b729bbba8e7707e4ac9b7c3d7399ad406023187b2da3bde4a2d"
+      },
+      "type_movable": 47,
+      "variable_right_partners": 35
+    }
+  },
+  "HP_ivtff": {
+    "IA": {
+      "attested_distinct": 8,
+      "clears_gate": false,
+      "draws": 9999,
+      "observed": 14,
+      "pairs": 93,
+      "primary_pair_margins": {
+        "ge": 8331,
+        "le": 2895,
+        "mean": 15.881988198819881,
+        "p_greater": 0.8332,
+        "q01_q50_q99": [
+          10.0,
+          16.0,
+          22.0
+        ],
+        "sd": 2.4824767625394606,
+        "sha_i64": "24c00875f5c40787dfc9f177884ef18e8d095f3b6a5be9827bf00b71537cb426"
+      },
+      "roles": {
+        "IA": {
+          "both_marginals_known": 35,
+          "distinct": 66,
+          "distinct_hit_loci": 14,
+          "hit_commitment": "980b6a265dc540364b27ecac2d1fa6b7dd28f3de03b5581bf6d4f61806a8b644",
+          "matched_distinct": 8,
+          "n": 93,
+          "observed": 14,
+          "source_occurrences": 256,
+          "source_types": 48,
+          "variable_right_partners": 37
+        }
+      },
+      "secondary_role_occurrence": {
+        "ge": 2889,
+        "le": 8082,
+        "mean": 11.796779677967796,
+        "p_greater": 0.289,
+        "q01_q50_q99": [
+          5.0,
+          12.0,
+          20.0
+        ],
+        "sd": 3.1556776547532746,
+        "sha_i64": "b9f0d781d79b076f631292124bbc4a1a38c26f58bf024accd272a714be7ba367"
+      },
+      "seed": 24752246,
+      "sensitivity_fixed_key_freq": {
+        "ge": 8481,
+        "le": 3829,
+        "mean": 14.942794279427943,
+        "p_greater": 0.8482,
+        "q01_q50_q99": [
+          12.0,
+          15.0,
+          18.0
+        ],
+        "sd": 1.3649593928750035,
+        "sha_i64": "8f47a544ea1e826f6ea2fe358abf81f6c93ddba016fc52c0598a0af5bea879aa"
+      },
+      "type_movable": 27,
+      "variable_right_partners": 37
+    },
+    "VI_IM_MI_VN": {
+      "attested_distinct": 10,
+      "clears_gate": false,
+      "draws": 9999,
+      "observed": 13,
+      "pairs": 247,
+      "primary_pair_margins": {
+        "ge": 9991,
+        "le": 30,
+        "mean": 20.842384238423843,
+        "p_greater": 0.9992,
+        "q01_q50_q99": [
+          15.0,
+          21.0,
+          27.0
+        ],
+        "sd": 2.704531605490331,
+        "sha_i64": "5f0b1c0c3191d26c92c74878e8674347d56d191eaf9a6aedfe1e81c563a22934"
+      },
+      "roles": {
+        "IM": {
+          "both_marginals_known": 9,
+          "distinct": 12,
+          "distinct_hit_loci": 3,
+          "hit_commitment": "100171a857a553bf7b549d1de5f66bd5f864fea166f8943d0a999320bb38fd65",
+          "matched_distinct": 2,
+          "n": 21,
+          "observed": 3,
+          "source_occurrences": 268,
+          "source_types": 87,
+          "variable_right_partners": 0
+        },
+        "MI": {
+          "both_marginals_known": 0,
+          "distinct": 14,
+          "distinct_hit_loci": 0,
+          "hit_commitment": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "matched_distinct": 0,
+          "n": 21,
+          "observed": 0,
+          "source_occurrences": 0,
+          "source_types": 0,
+          "variable_right_partners": 0
+        },
+        "VI": {
+          "both_marginals_known": 29,
+          "distinct": 102,
+          "distinct_hit_loci": 9,
+          "hit_commitment": "d5d43d7cbb790402c0b8bc5c9ea5a351467532f47a4800767c54af71f81ec45a",
+          "matched_distinct": 7,
+          "n": 133,
+          "observed": 9,
+          "source_occurrences": 206,
+          "source_types": 44,
+          "variable_right_partners": 32
+        },
+        "VN": {
+          "both_marginals_known": 1,
+          "distinct": 42,
+          "distinct_hit_loci": 1,
+          "hit_commitment": "a9fc7c389675cf3e0682ab1e16a761f37b259215c185f06c030499c8b8ba5a43",
+          "matched_distinct": 1,
+          "n": 72,
+          "observed": 1,
+          "source_occurrences": 6,
+          "source_types": 4,
+          "variable_right_partners": 7
+        }
+      },
+      "secondary_role_occurrence": {
+        "ge": 9971,
+        "le": 67,
+        "mean": 23.72137213721372,
+        "p_greater": 0.9972,
+        "q01_q50_q99": [
+          14.0,
+          24.0,
+          34.0
+        ],
+        "sd": 4.41446746841912,
+        "sha_i64": "8e1c535c79578f4c94220bfee339e930744760730fd98d922d54bd30ca0cbdd4"
+      },
+      "seed": 24752245,
+      "sensitivity_fixed_key_freq": {
+        "ge": 6175,
+        "le": 5414,
+        "mean": 13.24062406240624,
+        "p_greater": 0.6176,
+        "q01_q50_q99": [
+          10.0,
+          13.0,
+          17.0
+        ],
+        "sd": 1.842510606514538,
+        "sha_i64": "e8f14d26c1b09abce7d11fb3d07eac4e18a942c4869fd17af9abc7ac4eb4d451"
+      },
+      "type_movable": 82,
+      "variable_right_partners": 39
+    }
+  },
+  "HP_parallel": {
+    "IA": {
+      "attested_distinct": 8,
+      "clears_gate": false,
+      "draws": 9999,
+      "observed": 15,
+      "pairs": 107,
+      "primary_pair_margins": {
+        "ge": 8882,
+        "le": 2019,
+        "mean": 17.77107710771077,
+        "p_greater": 0.8883,
+        "q01_q50_q99": [
+          11.0,
+          18.0,
+          24.0
+        ],
+        "sd": 2.738037478720568,
+        "sha_i64": "1683c12097534247f0efb5e4294069e2f83b9c9a9a21fa24ae90728ae4467f8d"
+      },
+      "roles": {
+        "IA": {
+          "both_marginals_known": 43,
+          "distinct": 77,
+          "distinct_hit_loci": 15,
+          "hit_commitment": "8d321cf12d9c2336859f42c999f724d856d4a90baa75b0e0805f8093fe2205d4",
+          "matched_distinct": 8,
+          "n": 107,
+          "observed": 15,
+          "source_occurrences": 256,
+          "source_types": 48,
+          "variable_right_partners": 45
+        }
+      },
+      "secondary_role_occurrence": {
+        "ge": 4847,
+        "le": 6274,
+        "mean": 14.464446444644464,
+        "p_greater": 0.4848,
+        "q01_q50_q99": [
+          7.0,
+          14.0,
+          23.0
+        ],
+        "sd": 3.4998479916567207,
+        "sha_i64": "0f57f891032c8fd1fc6d1f84bfbce909762d4850ffe34f4bf4d1896c34abbb8a"
+      },
+      "seed": 24752254,
+      "sensitivity_fixed_key_freq": {
+        "ge": 9343,
+        "le": 2057,
+        "mean": 16.881088108810882,
+        "p_greater": 0.9344,
+        "q01_q50_q99": [
+          14.0,
+          17.0,
+          21.0
+        ],
+        "sd": 1.6272756923015501,
+        "sha_i64": "4b9ce11ed3e75b7851d31b2cc845e44d98aadf2085e572f5d7dd1dd2c217eebb"
+      },
+      "type_movable": 38,
+      "variable_right_partners": 45
+    },
+    "VI_IM_MI_VN": {
+      "attested_distinct": 14,
+      "clears_gate": false,
+      "draws": 9999,
+      "observed": 23,
+      "pairs": 310,
+      "primary_pair_margins": {
+        "ge": 9865,
+        "le": 297,
+        "mean": 29.284628462846285,
+        "p_greater": 0.9866,
+        "q01_q50_q99": [
+          22.0,
+          29.0,
+          36.0
+        ],
+        "sd": 3.055016866120247,
+        "sha_i64": "be4ec42356b291c5942f9cfc0fe630461643a4672a7fcbcbb44e217e9e47c87e"
+      },
+      "roles": {
+        "IM": {
+          "both_marginals_known": 17,
+          "distinct": 17,
+          "distinct_hit_loci": 7,
+          "hit_commitment": "6564c8694ade3cb46000e588403485d7914185b2eb1d400b9f61ec85efefc4a4",
+          "matched_distinct": 4,
+          "n": 34,
+          "observed": 7,
+          "source_occurrences": 268,
+          "source_types": 87,
+          "variable_right_partners": 8
+        },
+        "MI": {
+          "both_marginals_known": 0,
+          "distinct": 19,
+          "distinct_hit_loci": 0,
+          "hit_commitment": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "matched_distinct": 0,
+          "n": 27,
+          "observed": 0,
+          "source_occurrences": 0,
+          "source_types": 0,
+          "variable_right_partners": 0
+        },
+        "VI": {
+          "both_marginals_known": 41,
+          "distinct": 119,
+          "distinct_hit_loci": 13,
+          "hit_commitment": "516caf961a2db9fdd504d2ec741ea47994af19cb394fac3e9526f458071730f8",
+          "matched_distinct": 9,
+          "n": 163,
+          "observed": 13,
+          "source_occurrences": 206,
+          "source_types": 44,
+          "variable_right_partners": 41
+        },
+        "VN": {
+          "both_marginals_known": 3,
+          "distinct": 47,
+          "distinct_hit_loci": 3,
+          "hit_commitment": "bcddd9fd86cc4eee8467751635f5d0d2b5fa328e7d258b1d0e2ff16819fb0e32",
+          "matched_distinct": 1,
+          "n": 86,
+          "observed": 3,
+          "source_occurrences": 6,
+          "source_types": 4,
+          "variable_right_partners": 10
+        }
+      },
+      "secondary_role_occurrence": {
+        "ge": 9719,
+        "le": 468,
+        "mean": 31.71917191719172,
+        "p_greater": 0.972,
+        "q01_q50_q99": [
+          21.0,
+          32.0,
+          44.0
+        ],
+        "sd": 4.98818921829507,
+        "sha_i64": "bf4191d81fcfd06431c713b2edde972787f32b08cec09834b40ca6bce83007af"
+      },
+      "seed": 24752253,
+      "sensitivity_fixed_key_freq": {
+        "ge": 1049,
+        "le": 9759,
+        "mean": 20.55945594559456,
+        "p_greater": 0.105,
+        "q01_q50_q99": [
+          17.0,
+          21.0,
+          24.0
+        ],
+        "sd": 1.5280293948146237,
+        "sha_i64": "76bed5e3feb05de4e2431f76ccc970d299c80e46f35483424db21b6fa9b5de6f"
+      },
+      "type_movable": 82,
+      "variable_right_partners": 59
+    }
+  }
+}
