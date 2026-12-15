@@ -1,0 +1,549 @@
+{
+  "metrics": {
+    "ZL3b-n.pdf": {
+      "PDF_counts": {
+        "IHΣ": 245,
+        "IΣ": 904,
+        "THEOU": 927,
+        "THEOS": 1053,
+        "YIOS": 212,
+        "YIOU": 0,
+        "KYRIE": 0
+      },
+      "XML_count": 5385,
+      "XML_render_case_sensitive": {
+        "IHΣ": 245,
+        "IΣ": 904,
+        "THEOU": 927,
+        "THEOS": 1053,
+        "YIOS": 212,
+        "YIOU": 0,
+        "KYRIE": 0
+      },
+      "no_choice_KYRIE": 0,
+      "ONLY_change_132_to_quotedblbase_KYRIE": 10,
+      "ONLY_change_quotedblbase_to_132_KYRIE": 0,
+      "choice_nodes": 817,
+      "KYRIE_sources": []
+    },
+    "ZL3b-n_updated.pdf": {
+      "PDF_counts": {
+        "IHΣ": 245,
+        "IΣ": 904,
+        "THEOU": 927,
+        "THEOS": 1053,
+        "YIOS": 212,
+        "YIOU": 1,
+        "KYRIE": 10
+      },
+      "XML_count": 5385,
+      "XML_render_case_sensitive": {
+        "IHΣ": 245,
+        "IΣ": 904,
+        "THEOU": 927,
+        "THEOS": 1053,
+        "YIOS": 212,
+        "YIOU": 1,
+        "KYRIE": 10
+      },
+      "no_choice_KYRIE": 10,
+      "ONLY_change_132_to_quotedblbase_KYRIE": 10,
+      "ONLY_change_quotedblbase_to_132_KYRIE": 0,
+      "choice_nodes": 817,
+      "KYRIE_sources": [
+        "f8r.14",
+        "f30v.1",
+        "f35r.1",
+        "f80r.34",
+        "f86v6.13",
+        "f95v1.1",
+        "f99v.37",
+        "f100r.12",
+        "f100v.14",
+        "f102r2.16"
+      ]
+    },
+    "Herbal.pdf": {
+      "PDF_counts": {
+        "IHΣ": 84,
+        "IΣ": 308,
+        "THEOU": 532,
+        "THEOS": 517,
+        "YIOS": 98,
+        "YIOU": 1,
+        "KYRIE": 4
+      },
+      "XML_count": 1640,
+      "XML_render_case_sensitive": {
+        "IHΣ": 84,
+        "IΣ": 308,
+        "THEOU": 532,
+        "THEOS": 517,
+        "YIOS": 98,
+        "YIOU": 1,
+        "KYRIE": 4
+      },
+      "no_choice_KYRIE": 4,
+      "ONLY_change_132_to_quotedblbase_KYRIE": 4,
+      "ONLY_change_quotedblbase_to_132_KYRIE": 0,
+      "choice_nodes": 321,
+      "KYRIE_sources": [
+        "f8r.14",
+        "f30v.1",
+        "f35r.1",
+        "f95v1.1"
+      ]
+    }
+  },
+  "marginal": {
+    "letters": "foryeŒkspoÀyeŒ¤poÀyeŒdyeky",
+    "marks": 26,
+    "base_length": 61,
+    "literal_exact": false,
+    "edited_length": 57,
+    "edited_exact": true,
+    "variant_positions": [
+      5,
+      9,
+      13,
+      16,
+      20,
+      22,
+      24
+    ],
+    "changed_positions": [
+      5,
+      9,
+      13,
+      16,
+      20,
+      22
+    ],
+    "trials": 128,
+    "distinct": 128,
+    "exact_local": 1,
+    "trials_uniform": 8,
+    "exact_uniform": 0,
+    "diagnostics": {
+      "KYRIEELEISON": {
+        "base": 0,
+        "example": 0,
+        "variants_matching": 0
+      },
+      "KYRIIOISELEISON": {
+        "base": 0,
+        "example": 1,
+        "variants_matching": 32
+      },
+      "ELEISON": {
+        "base": 0,
+        "example": 1,
+        "variants_matching": 64
+      },
+      "KYRIEELEHSON": {
+        "base": 0,
+        "example": 0,
+        "variants_matching": 0
+      },
+      "KYRIIOIS": {
+        "base": 0,
+        "example": 2,
+        "variants_matching": 96
+      }
+    }
+  },
+  "regions": {
+    "f8r.14": {
+      "at_raw_start": true,
+      "ligature": "c„h",
+      "lig_output": "XRISTIOKYRIEse",
+      "transcripts": {
+        "ZL": {
+          "IDs": [
+            "132",
+            "196"
+          ]
+        },
+        "RF": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "IT": {
+          "IDs": []
+        },
+        "VT": {
+          "IDs": []
+        }
+      }
+    },
+    "f30v.1": {
+      "at_raw_start": true,
+      "ligature": "c„h",
+      "lig_output": "XRISTIOKYRIEse",
+      "transcripts": {
+        "ZL": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "RF": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "IT": {
+          "IDs": []
+        },
+        "VT": {
+          "IDs": []
+        }
+      }
+    },
+    "f35r.1": {
+      "at_raw_start": true,
+      "ligature": "c„h",
+      "lig_output": "XRISTIOKYRIEse",
+      "transcripts": {
+        "ZL": {
+          "IDs": [
+            "132",
+            "196"
+          ]
+        },
+        "RF": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "IT": {
+          "IDs": []
+        },
+        "VT": {
+          "IDs": []
+        }
+      }
+    },
+    "f80r.34": {
+      "at_raw_start": true,
+      "ligature": "c„h",
+      "lig_output": "XRISTIOKYRIEse",
+      "transcripts": {
+        "ZL": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "RF": {
+          "IDs": []
+        },
+        "IT": {
+          "IDs": []
+        },
+        "VT": {
+          "IDs": []
+        }
+      }
+    },
+    "f86v6.13": {
+      "at_raw_start": true,
+      "ligature": "c„h",
+      "lig_output": "XRISTIOKYRIEse",
+      "transcripts": {
+        "ZL": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "RF": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "IT": {
+          "IDs": []
+        },
+        "VT": {
+          "IDs": []
+        }
+      }
+    },
+    "f95v1.1": {
+      "at_raw_start": true,
+      "ligature": "c„h",
+      "lig_output": "XRISTIOKYRIEse",
+      "transcripts": {
+        "ZL": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "RF": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "IT": {
+          "IDs": []
+        },
+        "VT": {
+          "IDs": []
+        }
+      }
+    },
+    "f99v.37": {
+      "at_raw_start": true,
+      "ligature": "c„",
+      "lig_output": "XRISTIOKYRIE",
+      "transcripts": {
+        "ZL": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "RF": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "IT": {
+          "IDs": []
+        },
+        "VT": {
+          "IDs": []
+        }
+      }
+    },
+    "f100r.12": {
+      "at_raw_start": false,
+      "ligature": "c„h",
+      "lig_output": "XRISTIOKYRIEse",
+      "transcripts": {
+        "ZL": {
+          "IDs": [
+            "132",
+            "168"
+          ]
+        },
+        "RF": {
+          "IDs": [
+            "132",
+            "168"
+          ]
+        },
+        "IT": {
+          "IDs": []
+        },
+        "VT": {
+          "IDs": []
+        }
+      }
+    },
+    "f100v.14": {
+      "at_raw_start": true,
+      "ligature": "c„h",
+      "lig_output": "XRISTIOKYRIEse",
+      "transcripts": {
+        "ZL": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "RF": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "IT": {
+          "IDs": []
+        },
+        "VT": {
+          "IDs": []
+        }
+      }
+    },
+    "f102r2.16": {
+      "at_raw_start": true,
+      "ligature": "c„h",
+      "lig_output": "XRISTIOKYRIEse",
+      "transcripts": {
+        "ZL": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "RF": {
+          "IDs": [
+            "132",
+            "133"
+          ]
+        },
+        "IT": {
+          "IDs": []
+        },
+        "VT": {
+          "IDs": []
+        }
+      }
+    }
+  },
+  "all_132": {
+    "ZL": [
+      "f100r.12",
+      "f100v.14",
+      "f102r2.16",
+      "f30v.1",
+      "f35r.1",
+      "f80r.34",
+      "f86v6.13",
+      "f8r.14",
+      "f95v1.1",
+      "f99v.37"
+    ],
+    "RF": [
+      "f100r.12",
+      "f100v.14",
+      "f102r2.16",
+      "f30v.1",
+      "f35r.1",
+      "f86v6.13",
+      "f8r.14",
+      "f8v.1",
+      "f95v1.1",
+      "f99v.37"
+    ],
+    "IT": [],
+    "VT": []
+  },
+  "off_list_RF": [
+    "f8v.1"
+  ],
+  "sample_key_labels": {
+    "132": "KYRIE",
+    "133": "HAGIO-PNEUMATI",
+    "168": "ae",
+    "196": "KYRIOS",
+    "216": "KYRIO"
+  },
+  "RF_only_location_8v1": {
+    "ZL": [
+      "216",
+      "196"
+    ],
+    "RF": [
+      "132",
+      "133"
+    ],
+    "IT": [],
+    "VT": []
+  },
+  "rule_L": {
+    "Œ": "EL",
+    "ö": "EIL",
+    "©": "ELI",
+    "´": "IL"
+  },
+  "transfer": {
+    "eligible_line_elements": 5359,
+    "input_paths": 6361,
+    "max_paths": 64,
+    "hits": {
+      "KYRIEELEISON": {
+        "fixed": [],
+        "free": []
+      },
+      "KYRIIOISELEISON": {
+        "fixed": [],
+        "free": []
+      },
+      "ELEISON": {
+        "fixed": [],
+        "free": []
+      },
+      "KYRIEELEHSON": {
+        "fixed": [],
+        "free": []
+      }
+    },
+    "possible_prefix": {
+      "EL": [
+        [
+          429,
+          "f18v.2"
+        ],
+        [
+          1456,
+          "f57v.3"
+        ],
+        [
+          1577,
+          "f66r.24"
+        ]
+      ]
+    },
+    "casefolded_single_KYRIE": [
+      [
+        203,
+        "f8r.14"
+      ],
+      [
+        703,
+        "f30v.1"
+      ],
+      [
+        815,
+        "f35r.1"
+      ],
+      [
+        2896,
+        "f80r.34"
+      ],
+      [
+        3540,
+        "f86v6.13"
+      ],
+      [
+        3977,
+        "f95v1.1"
+      ],
+      [
+        4104,
+        "f99v.37"
+      ],
+      [
+        4123,
+        "f100r.12"
+      ],
+      [
+        4152,
+        "f100v.14"
+      ],
+      [
+        4231,
+        "f102r2.16"
+      ]
+    ]
+  },
+  "external": {
+    "Bezae_folia": [
+      "56v",
+      "57r"
+    ],
+    "TEI_abbrev": true,
+    "Walters_incipit": true
+  }
+}
