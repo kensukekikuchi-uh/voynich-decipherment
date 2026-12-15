@@ -1,0 +1,106 @@
+{
+  "positive": {
+    "all": {
+      "test_bpc": 3.625902558680506,
+      "mean_shuffled": 5.462197816334841,
+      "gain_bits": 1.8362952576543354,
+      "changed_decoded_fraction": 0.9509128167450259,
+      "p_lower": 0.002,
+      "n_tokens": 10463,
+      "n_trigrams": 13078,
+      "reps": 499
+    },
+    "first": {
+      "test_bpc": 3.625902558680506,
+      "mean_shuffled": 5.400135232718665,
+      "gain_bits": 1.7742326740381595,
+      "changed_decoded_fraction": 0.8265223939228931,
+      "p_lower": 0.002,
+      "n_tokens": 10463,
+      "n_trigrams": 13078,
+      "reps": 499
+    },
+    "last": {
+      "test_bpc": 3.625902558680506,
+      "mean_shuffled": 5.435955735883176,
+      "gain_bits": 1.8100531772026698,
+      "changed_decoded_fraction": 0.8573137865140584,
+      "p_lower": 0.002,
+      "n_tokens": 10463,
+      "n_trigrams": 13078,
+      "reps": 499
+    },
+    "both": {
+      "test_bpc": 3.625902558680506,
+      "mean_shuffled": 5.036585365243614,
+      "gain_bits": 1.4106828065631078,
+      "changed_decoded_fraction": 0.5268462950942504,
+      "p_lower": 0.002,
+      "n_tokens": 10463,
+      "n_trigrams": 13078,
+      "reps": 499
+    },
+    "first2_last2": {
+      "test_bpc": 3.625902558680506,
+      "mean_shuffled": 4.211899697673673,
+      "gain_bits": 0.5859971389931675,
+      "changed_decoded_fraction": 0.18355836206485415,
+      "p_lower": 0.002,
+      "n_tokens": 10463,
+      "n_trigrams": 13078,
+      "reps": 499
+    }
+  },
+  "manuscript": {
+    "all": {
+      "test_bpc": 5.512734775009244,
+      "mean_shuffled": 5.919852492760596,
+      "gain_bits": 0.4071177177513521,
+      "changed_decoded_fraction": 0.9419141674833034,
+      "p_lower": 0.002,
+      "n_tokens": 9229,
+      "n_trigrams": 8176,
+      "reps": 499
+    },
+    "first": {
+      "test_bpc": 5.512734775009244,
+      "mean_shuffled": 5.754788272152064,
+      "gain_bits": 0.24205349714281965,
+      "changed_decoded_fraction": 0.7753856396290251,
+      "p_lower": 0.002,
+      "n_tokens": 9229,
+      "n_trigrams": 8176,
+      "reps": 499
+    },
+    "last": {
+      "test_bpc": 5.512734775009244,
+      "mean_shuffled": 5.825447251753364,
+      "gain_bits": 0.31271247674412006,
+      "changed_decoded_fraction": 0.8048125723763053,
+      "p_lower": 0.002,
+      "n_tokens": 9229,
+      "n_trigrams": 8176,
+      "reps": 499
+    },
+    "both": {
+      "test_bpc": 5.512734775009244,
+      "mean_shuffled": 5.526096407557172,
+      "gain_bits": 0.013361632547927549,
+      "changed_decoded_fraction": 0.46360702768631856,
+      "p_lower": 0.322,
+      "n_tokens": 9229,
+      "n_trigrams": 8176,
+      "reps": 499
+    },
+    "first2_last2": {
+      "test_bpc": 5.512734775009244,
+      "mean_shuffled": 5.490135082160156,
+      "gain_bits": -0.022599692849087916,
+      "changed_decoded_fraction": 0.2071102873207679,
+      "p_lower": 0.874,
+      "n_tokens": 9229,
+      "n_trigrams": 8176,
+      "reps": 499
+    }
+  }
+}

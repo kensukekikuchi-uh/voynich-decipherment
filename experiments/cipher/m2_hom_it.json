@@ -1,0 +1,220 @@
+{
+  "M2": {
+    "language": "it",
+    "structure": "learned",
+    "shuffled": false,
+    "runs": 8,
+    "steps": 75000,
+    "reg": 1.04,
+    "seed": 40035,
+    "train_bpc": 5.405444538260468,
+    "test_valid_forms": 17608,
+    "test_decodable_forms": 16975,
+    "test_coverage": 0.96405043162199,
+    "fit": -857262.60543237,
+    "test_trigrams": 17779,
+    "test_bpc": 5.648028613392746,
+    "shuffle_bpc_mean": 6.131915801663135,
+    "order_gain_bits": 0.4838871882703888,
+    "shuffle_p_lower_tail": 0.01,
+    "conditional_order": {
+      "test_bpc": 5.648028613392812,
+      "mean_shuffled": 5.703742755866249,
+      "gain_bits": 0.055714142473436645,
+      "changed_decoded_fraction": 0.3402363807254239,
+      "p_lower": 0.01,
+      "n_tokens": 16975,
+      "n_trigrams": 17779,
+      "reps": 199
+    },
+    "within_page_equal_width": {
+      "test_bpc": 5.648028613392812,
+      "mean_shuffled": 6.240015772337291,
+      "gain_bits": 0.5919871589444785,
+      "changed_decoded_fraction": 0.9233555109864492,
+      "p_lower": 0.005,
+      "n_tokens": 16975,
+      "n_trigrams": 17779,
+      "reps": 199
+    },
+    "external": {
+      "test_4gram_count": 15966,
+      "conditional_repeats": 199,
+      "by_model": {
+        "it": {
+          "bits3": 5.670597603575434,
+          "bits4": 6.251761294410128,
+          "gain3": 0.03698667221702312,
+          "gain4": 0.037225443558833504,
+          "p3": 0.06,
+          "p4": 0.05
+        }
+      }
+    }
+  },
+  "positive": {
+    "language": "it",
+    "structure": "learned",
+    "shuffled": false,
+    "runs": 8,
+    "steps": 75000,
+    "reg": 1.04,
+    "seed": 40035,
+    "train_bpc": 3.7780974545173382,
+    "test_valid_forms": 7698,
+    "test_decodable_forms": 7680,
+    "test_coverage": 0.9976617303195635,
+    "fit": -800139.62936383,
+    "test_trigrams": 9790,
+    "test_bpc": 3.785045489843747,
+    "shuffle_bpc_mean": 6.097209924135568,
+    "order_gain_bits": 2.3121644342918213,
+    "shuffle_p_lower_tail": 0.01,
+    "test_plain_letters": 11768,
+    "exact_unit_accuracy": 0.9511561444531047,
+    "correct_letters_same_length": 0.9466349422161795,
+    "conditional_order": {
+      "test_bpc": 3.78504548984375,
+      "mean_shuffled": 5.721410826777367,
+      "gain_bits": 1.936365336933617,
+      "changed_decoded_fraction": 0.48813795540201005,
+      "p_lower": 0.005,
+      "n_tokens": 7680,
+      "n_trigrams": 9790,
+      "reps": 199
+    },
+    "within_page_equal_width": {
+      "test_bpc": 3.78504548984375,
+      "mean_shuffled": 6.279686594424034,
+      "gain_bits": 2.494641104580284,
+      "changed_decoded_fraction": 0.9502636882328308,
+      "p_lower": 0.005,
+      "n_tokens": 7680,
+      "n_trigrams": 9790,
+      "reps": 199
+    },
+    "external": {
+      "test_4gram_count": 8960,
+      "conditional_repeats": 199,
+      "by_model": {
+        "it": {
+          "bits3": 3.8515726102755,
+          "bits4": 4.033848079862783,
+          "gain3": 1.7059177480528382,
+          "gain4": 2.073937534972689,
+          "p3": 0.005,
+          "p4": 0.005
+        }
+      }
+    }
+  },
+  "shuffled_M2": {
+    "language": "it",
+    "structure": "learned",
+    "shuffled": false,
+    "runs": 8,
+    "steps": 75000,
+    "reg": 1.04,
+    "seed": 40035,
+    "train_bpc": 5.63476000949831,
+    "test_valid_forms": 17608,
+    "test_decodable_forms": 16975,
+    "test_coverage": 0.96405043162199,
+    "fit": -867788.89568592,
+    "test_trigrams": 17712,
+    "test_bpc": 5.95208069932145,
+    "shuffle_bpc_mean": 5.950166305046939,
+    "order_gain_bits": -0.001914394274511011,
+    "shuffle_p_lower_tail": 0.55,
+    "conditional_order": {
+      "test_bpc": 5.952080699321456,
+      "mean_shuffled": 5.942385177149547,
+      "gain_bits": -0.009695522171909055,
+      "changed_decoded_fraction": 0.3643782979699677,
+      "p_lower": 0.685,
+      "n_tokens": 16975,
+      "n_trigrams": 17712,
+      "reps": 199
+    },
+    "within_page_equal_width": {
+      "test_bpc": 5.952080699321456,
+      "mean_shuffled": 5.972295603601001,
+      "gain_bits": 0.020214904279544754,
+      "changed_decoded_fraction": 0.9217338533610616,
+      "p_lower": 0.215,
+      "n_tokens": 16975,
+      "n_trigrams": 17712,
+      "reps": 199
+    },
+    "external": {
+      "test_4gram_count": 15896,
+      "conditional_repeats": 199,
+      "by_model": {
+        "it": {
+          "bits3": 5.975630396810503,
+          "bits4": 6.536413081990994,
+          "gain3": -0.0055282371046114775,
+          "gain4": 0.004835066556285739,
+          "p3": 0.58,
+          "p4": 0.37
+        }
+      }
+    }
+  },
+  "shuffled_positive": {
+    "language": "it",
+    "structure": "learned",
+    "shuffled": false,
+    "runs": 8,
+    "steps": 75000,
+    "reg": 1.04,
+    "seed": 40035,
+    "train_bpc": 5.6083545116256515,
+    "test_valid_forms": 7698,
+    "test_decodable_forms": 7680,
+    "test_coverage": 0.9976617303195635,
+    "fit": -883222.8091014,
+    "test_trigrams": 9791,
+    "test_bpc": 6.002859137298638,
+    "shuffle_bpc_mean": 6.0039808884776695,
+    "order_gain_bits": 0.0011217511790313495,
+    "shuffle_p_lower_tail": 0.53,
+    "test_plain_letters": 11768,
+    "exact_unit_accuracy": 0.15575474149129645,
+    "correct_letters_same_length": 0.33242692046227057,
+    "conditional_order": {
+      "test_bpc": 6.002859137298635,
+      "mean_shuffled": 6.060105254013066,
+      "gain_bits": 0.05724611671443114,
+      "changed_decoded_fraction": 0.48908474664991625,
+      "p_lower": 0.025,
+      "n_tokens": 7680,
+      "n_trigrams": 9791,
+      "reps": 199
+    },
+    "within_page_equal_width": {
+      "test_bpc": 6.002859137298635,
+      "mean_shuffled": 6.081585245814354,
+      "gain_bits": 0.0787261085157196,
+      "changed_decoded_fraction": 0.9470856888609716,
+      "p_lower": 0.01,
+      "n_tokens": 7680,
+      "n_trigrams": 9791,
+      "reps": 199
+    },
+    "external": {
+      "test_4gram_count": 8962,
+      "conditional_repeats": 199,
+      "by_model": {
+        "it": {
+          "bits3": 6.016469974418297,
+          "bits4": 6.58630171459919,
+          "gain3": -0.00885750188372647,
+          "gain4": -0.009925037066942366,
+          "p3": 0.61,
+          "p4": 0.635
+        }
+      }
+    }
+  }
+}

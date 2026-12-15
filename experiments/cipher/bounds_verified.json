@@ -1,0 +1,173 @@
+{
+  "unlimited_fixed": {
+    "ZL3b-n.txt": {
+      "observations": 32557,
+      "unreachable_all_collisions_and_joins": 1767
+    },
+    "IT2a-n.txt": {
+      "observations": 37759,
+      "unreachable_all_collisions_and_joins": 2483
+    },
+    "RF1b-e.txt": {
+      "observations": 32590,
+      "unreachable_all_collisions_and_joins": 2145
+    }
+  },
+  "restricted": {
+    "same_locus_multiset_min_3_transcriptions": {
+      "tokens": 25672,
+      "types": 5252,
+      "min_uncovered": 1736
+    },
+    "ZL_L": {
+      "by_group": {
+        "A": {
+          "tokens": 9597,
+          "min_uncovered": 714
+        },
+        "B": {
+          "tokens": 20270,
+          "min_uncovered": 1379
+        }
+      },
+      "min_uncovered": 2093,
+      "all_slots": 36278,
+      "min_joins_only": 0.05454640223085142,
+      "min_split_join_or_spelling": 0.02970353235031151
+    },
+    "ZL_H": {
+      "by_group": {
+        "1": {
+          "tokens": 9136,
+          "min_uncovered": 645
+        },
+        "2": {
+          "tokens": 9485,
+          "min_uncovered": 366
+        },
+        "3": {
+          "tokens": 9862,
+          "min_uncovered": 673
+        },
+        "4": {
+          "tokens": 2904,
+          "min_uncovered": 235
+        },
+        "5": {
+          "tokens": 772,
+          "min_uncovered": 0
+        }
+      },
+      "min_uncovered": 1919,
+      "all_slots": 36278,
+      "min_joins_only": 0.050239547608450924,
+      "min_split_join_or_spelling": 0.02716706541897306
+    },
+    "IT_L": {
+      "by_group": {
+        "A": {
+          "tokens": 11348,
+          "min_uncovered": 965
+        },
+        "B": {
+          "tokens": 23175,
+          "min_uncovered": 1683
+        }
+      },
+      "min_uncovered": 2648,
+      "all_slots": 37919,
+      "min_joins_only": 0.06527473069243474,
+      "min_split_join_or_spelling": 0.0361798059844241
+    },
+    "IT_H": {
+      "by_group": {
+        "1": {
+          "tokens": 10791,
+          "min_uncovered": 866
+        },
+        "2": {
+          "tokens": 11031,
+          "min_uncovered": 558
+        },
+        "3": {
+          "tokens": 11554,
+          "min_uncovered": 871
+        },
+        "4": {
+          "tokens": 3014,
+          "min_uncovered": 308
+        },
+        "5": {
+          "tokens": 925,
+          "min_uncovered": 0
+        }
+      },
+      "min_uncovered": 2603,
+      "all_slots": 37919,
+      "min_joins_only": 0.06423671092246187,
+      "min_split_join_or_spelling": 0.035543114630982454
+    }
+  },
+  "integer_bounds": {
+    "ZL_strict_138_138_138": {
+      "clean_occurrences": 32557,
+      "types": 7044,
+      "min_uncovered": 2979,
+      "uncovered_fraction": 0.09150105967994594,
+      "extra_from_same_witness": {
+        "156x156x156": 2585,
+        "210x210x210": 1401
+      },
+      "slots_incl_unknowns": 36278,
+      "min_deleted_fraction_only_if_slots_and_joins_exact": 0.07588455562065365,
+      "min_split_join_or_spelling": 0.042815873061500205
+    },
+    "ZL_strict_138_108_30": {
+      "clean_occurrences": 32557,
+      "types": 7044,
+      "min_uncovered": 6032,
+      "uncovered_fraction": 0.18527505605553338,
+      "extra_from_same_witness": {},
+      "slots_incl_unknowns": 36278,
+      "min_deleted_fraction_only_if_slots_and_joins_exact": 0.14256676908532262,
+      "min_split_join_or_spelling": 0.0906740424508448
+    },
+    "ZL_strict_138_30_108": {
+      "clean_occurrences": 32557,
+      "types": 7044,
+      "min_uncovered": 6369,
+      "uncovered_fraction": 0.19562613262892772,
+      "extra_from_same_witness": {},
+      "slots_incl_unknowns": 36278,
+      "min_deleted_fraction_only_if_slots_and_joins_exact": 0.14934227495486202,
+      "min_split_join_or_spelling": 0.09622735582516204
+    },
+    "IT_strict_extra": {
+      "clean_occurrences": 37759,
+      "types": 8026,
+      "min_uncovered": 3765,
+      "uncovered_fraction": 0.09971132710082364,
+      "extra_from_same_witness": {},
+      "slots_incl_unknowns": 37919,
+      "min_deleted_fraction_only_if_slots_and_joins_exact": 0.09032242587083773,
+      "min_split_join_or_spelling": 0.05223870242670626
+    },
+    "RFeR_whole": {
+      "clean_occurrences": 37760,
+      "types": 8510,
+      "min_uncovered": 4126,
+      "uncovered_fraction": 0.10926906779661016,
+      "extra_from_same_witness": {},
+      "slots_incl_unknowns": 37848,
+      "min_deleted_fraction_only_if_slots_and_joins_exact": 0.09829894696717015,
+      "min_split_join_or_spelling": 0.05764985329048484
+    },
+    "RFeR_blocks": {
+      "clean_occurrences": 50183,
+      "types": 4003,
+      "min_uncovered": 828,
+      "uncovered_fraction": 0.016499611422194766,
+      "extra_from_same_witness": {}
+    }
+  }
+}
