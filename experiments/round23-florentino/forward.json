@@ -1,0 +1,290 @@
+{
+ "prefixes": [
+  "qo",
+  "ch",
+  "sh",
+  "o",
+  "ai"
+ ],
+ "mirror": {
+  "d": "ב",
+  "y": "ץ",
+  "q": "פ",
+  "e": "ע",
+  "l": "ל",
+  "r": "ר",
+  "o": "ו"
+ },
+ "pairs": {
+  "א": "ל",
+  "ב": "מ",
+  "ג": "נ",
+  "ד": "ס",
+  "ה": "ע",
+  "ו": "פ",
+  "ז": "צ",
+  "ח": "ק",
+  "ט": "ר",
+  "י": "ש",
+  "כ": "ת"
+ },
+ "known_images": {
+  "d": "מ",
+  "y": "ז",
+  "q": "ו",
+  "e": "ה",
+  "l": "א",
+  "r": "ט",
+  "o": "פ"
+ },
+ "core_n": 7,
+ "core_complete": 4,
+ "core_pass_any": 0,
+ "predicted_n": 1,
+ "predicted_pass_any": 0,
+ "results": {
+  "daiin": {
+   "target": "אדני",
+   "normal": "אדני",
+   "stripped": "daiin",
+   "mirror": "ב????",
+   "albam": "מ????",
+   "both_orders": [
+    "????מ",
+    "מ????"
+   ],
+   "complete": false,
+   "forced_deficit": {
+    "מ": 1
+   },
+   "allowed_both_orders": [
+    0,
+    0
+   ],
+   "sensitivity": {
+    "daiin": [
+     0,
+     0
+    ]
+   },
+   "any_allowed": false
+  },
+  "chedy": {
+   "target": "חכם",
+   "normal": "חכמ",
+   "stripped": "edy",
+   "mirror": "עבץ",
+   "albam": "המז",
+   "both_orders": [
+    "המז",
+    "זמה"
+   ],
+   "complete": true,
+   "forced_deficit": {
+    "ה": 1,
+    "ז": 1
+   },
+   "allowed_both_orders": [
+    0,
+    0
+   ],
+   "sensitivity": {
+    "chedy": [
+     0,
+     0
+    ],
+    "edy": [
+     0,
+     0
+    ]
+   },
+   "any_allowed": false
+  },
+  "qokedy": {
+   "target": "דשא",
+   "normal": "דשא",
+   "stripped": "kedy",
+   "mirror": "?עבץ",
+   "albam": "?המז",
+   "both_orders": [
+    "?המז",
+    "זמה?"
+   ],
+   "complete": false,
+   "forced_deficit": {
+    "ה": 1,
+    "מ": 1,
+    "ז": 1
+   },
+   "allowed_both_orders": [
+    0,
+    0
+   ],
+   "sensitivity": {
+    "qokedy": [
+     0,
+     0
+    ],
+    "kedy": [
+     0,
+     0
+    ]
+   },
+   "any_allowed": false
+  },
+  "shedy": {
+   "target": "שד",
+   "normal": "שד",
+   "stripped": "edy",
+   "mirror": "עבץ",
+   "albam": "המז",
+   "both_orders": [
+    "המז",
+    "זמה"
+   ],
+   "complete": true,
+   "forced_deficit": {
+    "ה": 1,
+    "מ": 1,
+    "ז": 1
+   },
+   "allowed_both_orders": [
+    0,
+    0
+   ],
+   "sensitivity": {
+    "shedy": [
+     0,
+     0
+    ],
+    "edy": [
+     0,
+     0
+    ]
+   },
+   "any_allowed": false
+  },
+  "olor": {
+   "target": "אור",
+   "normal": "אור",
+   "stripped": "lor",
+   "mirror": "לור",
+   "albam": "אפט",
+   "both_orders": [
+    "אפט",
+    "טפא"
+   ],
+   "complete": true,
+   "forced_deficit": {
+    "פ": 1,
+    "ט": 1
+   },
+   "allowed_both_orders": [
+    0,
+    0
+   ],
+   "sensitivity": {
+    "olor": [
+     0,
+     0
+    ],
+    "lor": [
+     0,
+     0
+    ]
+   },
+   "any_allowed": false
+  },
+  "shey": {
+   "target": "שינה",
+   "normal": "שינה",
+   "stripped": "ey",
+   "mirror": "עץ",
+   "albam": "הז",
+   "both_orders": [
+    "הז",
+    "זה"
+   ],
+   "complete": true,
+   "forced_deficit": {
+    "ז": 1
+   },
+   "allowed_both_orders": [
+    0,
+    0
+   ],
+   "sensitivity": {
+    "shey": [
+     0,
+     0
+    ],
+    "ey": [
+     0,
+     0
+    ]
+   },
+   "any_allowed": false
+  },
+  "okar": {
+   "target": "עקר",
+   "normal": "עקר",
+   "stripped": "kar",
+   "mirror": "??ר",
+   "albam": "??ט",
+   "both_orders": [
+    "??ט",
+    "ט??"
+   ],
+   "complete": false,
+   "forced_deficit": {
+    "ט": 1
+   },
+   "allowed_both_orders": [
+    0,
+    0
+   ],
+   "sensitivity": {
+    "okar": [
+     0,
+     0
+    ],
+    "kar": [
+     0,
+     0
+    ]
+   },
+   "any_allowed": false
+  },
+  "qotedy": {
+   "target": "תה",
+   "normal": "תה",
+   "stripped": "tedy",
+   "mirror": "?עבץ",
+   "albam": "?המז",
+   "both_orders": [
+    "?המז",
+    "זמה?"
+   ],
+   "complete": false,
+   "forced_deficit": {
+    "מ": 1,
+    "ז": 1
+   },
+   "allowed_both_orders": [
+    0,
+    0
+   ],
+   "sensitivity": {
+    "qotedy": [
+     0,
+     0
+    ],
+    "tedy": [
+     0,
+     0
+    ]
+   },
+   "any_allowed": false
+  }
+ }
+}
