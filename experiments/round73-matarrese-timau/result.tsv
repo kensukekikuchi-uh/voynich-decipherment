@@ -1,0 +1,126 @@
+SHA	GC	b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f
+SHA	IT	7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+SHA	RF	eb857a1f353b18983fbc25b954e1bbce227a26d99cefabfda9206ff9b57644d2
+SHA	ZL	bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+SHA	Matarrese	5ae99828526565c4c3257e873070b9da26b9cddab820b9d762984d8a4e5130a8
+SHA	Pellis	2595b46d06cfe9eb92505ee307a76730e9ee381aa78096a78a3aea6ed0234ad2
+BLOCK	folio_line	type	stage	author_chunks	GC_comma_split_groups	GC_comma_join_groups	strict_atoms_identical	group_identical_split	group_identical_join	case_dot_diagnostic_identical	strict_atoms_edit	case_dot_diagnostic_edit
+EXTRACT	f1r.1	P0	cal	14	11	10	False	False	False	False	7	6
+EXTRACT	f1r.2	P0	cal	13	11	10	False	False	False	False	7	5
+EXTRACT	f1r.3	P0	cal	17	11	9	True	False	False	True	0	0
+EXTRACT	f1r.4	P0	cal	16	10	9	False	False	False	False	6	3
+EXTRACT	f1r.5	P0	later	3	5	5	False	False	False	False	13	13
+EXTRACT	f1r.6	Pt	later	2	1	1	False	False	False	False	4	4
+EXTRACT	f1r.7	P0	later	6	9	9	False	False	False	False	23	23
+EXTRACT	f1r.8	P0	later	20	10	9	False	False	False	False	3	2
+EXTRACT	f1r.9	P0	later	7	4	4	False	False	False	False	1	1
+EXTRACT	f1r.10	Pt	later	4	3	3	False	False	False	False	1	1
+EXTRACT	f1r.11	P0	later	13	9	9	False	False	False	False	5	5
+EXTRACT	f1r.12	P0	later	7	10	8	False	False	False	False	14	14
+EXTRACT	f1r.13	P0	later	14	9	9	False	False	False	False	14	14
+EXTRACT	f1r.14	P0	later	13	10	10	False	False	False	False	4	3
+EXTRACT	f1r.15	P0	later	16	10	9	False	False	False	False	3	3
+EXTRACT	f1r.16	P0	later	15	9	9	False	False	False	False	4	4
+EXTRACT	f1r.17	P0	later	18	7	7	False	False	False	False	5	5
+EXTRACT	f1r.18	P0	later	17	9	9	False	False	False	False	6	6
+EXTRACT	f1r.19	P0	later	16	8	7	NA	NA	NA	NA	NA	NA
+EXTRACT	f1r.20	P0	later	8	5	5	True	False	False	True	0	0
+EXTRACT	f1r.21	Pt	later	2	2	2	False	False	False	False	2	1
+EXTRACT	f1r.22	P0	later	21	10	10	False	False	False	False	7	5
+EXTRACT	f1r.23	P0	later	15	10	10	False	False	False	False	5	5
+EXTRACT	f1r.24	P0	later	17	9	9	NA	NA	NA	NA	NA	NA
+EXTRACT	f1r.25	P0	later	16	10	9	False	False	False	False	7	5
+EXTRACT	f1r.26	P0	later	16	10	9	False	False	False	False	2	2
+EXTRACT	f1r.27	P0	later	6	5	4	NA	NA	NA	NA	NA	NA
+EXTRACT	f1r.28	Pt	later	3	1	1	False	False	False	False	1	1
+TOTAL_EXTRACT	cal	physical:4	scored:4	exact:1	same_split:0	same_join:0	case_dot:1	d:20	casod:14
+TOTAL_EXTRACT	later	physical:24	scored:21	exact:1	same_split:0	same_join:0	case_dot:1	d:124	casod:117
+TOTAL_EXTRACT	all	physical:28	scored:25	exact:2	same_split:0	same_join:0	case_dot:2	d:144	casod:131
+SENSITIVITY	block 4 extra isolated 8	7
+ANCHOR	block	transcription	groups_with_test_shapes; approximate indices with comma split
+LOCUS	1	GC	1:fa19s
+LOCUS	1	ZL	1:fachys
+LOCUS	1	IT	1:fachys
+LOCUS	1	RF	1:fachys
+LOCUS	5	GC	1:saz9
+LOCUS	5	ZL	1:sair
+LOCUS	5	IT	1:dair
+LOCUS	5	RF	1:sairy
+LOCUS	8	GC	7:19
+LOCUS	8	ZL	7:chy
+LOCUS	19	GC	5:@164;19
+LOCUS	22	GC	8:19
+LOCUS	22	ZL	8:cha
+LOCUS	22	IT	8:chy
+LOCUS	22	RF	8:chy
+LOCUS	25	GC	9:hA719
+LOCUS	26	GC	3:ho@208;19
+MARKERS	face_or_group	subset	commas	code	rows	groups	whole	prefix	interior	suffix	whole_loci_lineno:group
+COUNT	f1r	cal	split	9	4	43	3	1	2	8	1:2,1:9,2:4
+COUNT	f1r	later-P0	split	9	20	168	0	5	5	50	-
+COUNT	f1r	titles	split	9	4	7	0	1	0	1	-
+COUNT	f2v	all-P0	split	9	8	59	0	0	0	15	-
+COUNT	f3v	all-P0	split	9	14	87	1	6	2	13	14:3
+COUNT	f4v	all-P0	split	9	14	84	0	1	1	33	-
+COUNT	f5v	all-P0	split	9	6	47	0	4	1	1	-
+COUNT	f6v	all-P0	split	9	21	115	2	11	2	32	10:2,17:1
+COUNT	five-leaf-total	all-P0	split	9	63	392	3	22	6	94	-
+COUNT	f2v	first4	split	9	4	29	0	0	0	7	-
+COUNT	f3v	first4	split	9	4	31	0	1	2	4	-
+COUNT	f4v	first4	split	9	4	27	0	0	0	10	-
+COUNT	f5v	first4	split	9	4	35	0	4	1	1	-
+COUNT	f6v	first4	split	9	4	35	0	4	2	15	-
+COUNT	five-leaf-total	first4	split	9	20	157	0	9	5	37	-
+COUNT	f1r	cal	split	19	4	43	0	0	1	0	-
+COUNT	f1r	later-P0	split	19	20	168	2	0	0	4	8:7,22:8
+COUNT	f1r	titles	split	19	4	7	0	0	0	0	-
+COUNT	f2v	all-P0	split	19	8	59	1	0	0	2	6:6
+COUNT	f3v	all-P0	split	19	14	87	1	0	0	2	4:4
+COUNT	f4v	all-P0	split	19	14	84	2	0	0	5	2:3,14:2
+COUNT	f5v	all-P0	split	19	6	47	0	0	1	0	-
+COUNT	f6v	all-P0	split	19	21	115	2	0	0	4	15:4,19:3
+COUNT	five-leaf-total	all-P0	split	19	63	392	6	0	1	13	-
+COUNT	f2v	first4	split	19	4	29	0	0	0	2	-
+COUNT	f3v	first4	split	19	4	31	1	0	0	0	4:4
+COUNT	f4v	first4	split	19	4	27	1	0	0	2	2:3
+COUNT	f5v	first4	split	19	4	35	0	0	1	0	-
+COUNT	f6v	first4	split	19	4	35	0	0	0	3	-
+COUNT	five-leaf-total	first4	split	19	20	157	2	0	1	7	-
+COUNT	f1r	cal	join	9	4	38	1	2	2	9	1:8
+COUNT	f1r	later-P0	join	9	20	160	0	5	5	50	-
+COUNT	f1r	titles	join	9	4	7	0	1	0	1	-
+COUNT	f2v	all-P0	join	9	8	56	0	0	0	15	-
+COUNT	f3v	all-P0	join	9	14	83	1	6	2	13	14:3
+COUNT	f4v	all-P0	join	9	14	79	0	1	2	32	-
+COUNT	f5v	all-P0	join	9	6	44	0	4	1	1	-
+COUNT	f6v	all-P0	join	9	21	107	0	13	2	32	-
+COUNT	five-leaf-total	all-P0	join	9	63	369	1	24	7	93	-
+COUNT	f2v	first4	join	9	4	26	0	0	0	7	-
+COUNT	f3v	first4	join	9	4	30	0	1	2	4	-
+COUNT	f4v	first4	join	9	4	27	0	0	0	10	-
+COUNT	f5v	first4	join	9	4	33	0	4	1	1	-
+COUNT	f6v	first4	join	9	4	32	0	4	2	15	-
+COUNT	five-leaf-total	first4	join	9	20	148	0	9	5	37	-
+COUNT	f1r	cal	join	19	4	38	0	0	1	0	-
+COUNT	f1r	later-P0	join	19	20	160	1	0	0	5	22:8
+COUNT	f1r	titles	join	19	4	7	0	0	0	0	-
+COUNT	f2v	all-P0	join	19	8	56	1	0	0	2	6:6
+COUNT	f3v	all-P0	join	19	14	83	1	0	0	2	4:3
+COUNT	f4v	all-P0	join	19	14	79	1	1	0	5	2:3
+COUNT	f5v	all-P0	join	19	6	44	0	0	1	0	-
+COUNT	f6v	all-P0	join	19	21	107	2	0	0	4	15:4,19:3
+COUNT	five-leaf-total	all-P0	join	19	63	369	5	1	1	13	-
+COUNT	f2v	first4	join	19	4	26	0	0	0	2	-
+COUNT	f3v	first4	join	19	4	30	1	0	0	0	4:3
+COUNT	f4v	first4	join	19	4	27	1	0	0	2	2:3
+COUNT	f5v	first4	join	19	4	33	0	0	1	0	-
+COUNT	f6v	first4	join	19	4	32	0	0	0	3	-
+COUNT	five-leaf-total	first4	join	19	20	148	2	0	1	7	-
+TIMAU1929	er	19	6:6,6:10,7:6,7:11,8:3,8:7,8:10,9:3,14:2,14:8,14:12,15:6,16:6,17:5,18:2,19:17,22:10,23:8.2,23:18
+TIMAU1929	es	0	-
+TIMAU1929	is	3	17:10,21:14,21:46
+TIMAU1929	s	5	21:12.2,21:21.2,21:40.2,21:45.2,22:1.2
+TIMAU1929	ist	4	3:25,17:15,18:8,22:9
+TIMAU1929	ear	0	-
+TIMAU1929	ar	0	-
+TIMAU1929_ADJACENT_WHITESPACE	er.es	0	ist.er	1
