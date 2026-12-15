@@ -1,0 +1,413 @@
+{
+  "IAU": {
+    "catalog": 451,
+    "eligible_n": {
+      "3": 117,
+      "6": 301
+    },
+    "occupied": {
+      "3": 71,
+      "6": 106
+    },
+    "valid_v_band_n": 422
+  },
+  "anagram_10_35_equal": true,
+  "changed_reading_okeor_cell": 64,
+  "changed_reading_okeor_options": [
+    "Alshain",
+    "Electra",
+    "Mahasim",
+    "Taiyi",
+    "Wasat",
+    "Wazn"
+  ],
+  "charts": {
+    "IT": {
+      "f68r1": {
+        "by_limit": {
+          "3": [
+            21,
+            9
+          ],
+          "6": [
+            27,
+            2
+          ]
+        },
+        "eligible": 29,
+        "original": 29
+      },
+      "f68r2": {
+        "by_limit": {
+          "3": [
+            18,
+            10
+          ],
+          "6": [
+            22,
+            4
+          ]
+        },
+        "eligible": 24,
+        "original": 24
+      },
+      "f68r3": {
+        "by_limit": {
+          "3": [
+            11,
+            5
+          ],
+          "6": [
+            11,
+            2
+          ]
+        },
+        "eligible": 11,
+        "original": 11
+      }
+    },
+    "RF": {
+      "f68r1": {
+        "by_limit": {
+          "3": [
+            18,
+            8
+          ],
+          "6": [
+            24,
+            2
+          ]
+        },
+        "eligible": 24,
+        "original": 29
+      },
+      "f68r2": {
+        "by_limit": {
+          "3": [
+            16,
+            9
+          ],
+          "6": [
+            20,
+            3
+          ]
+        },
+        "eligible": 21,
+        "original": 24
+      },
+      "f68r3": {
+        "by_limit": {
+          "3": [
+            7,
+            3
+          ],
+          "6": [
+            10,
+            2
+          ]
+        },
+        "eligible": 10,
+        "original": 11
+      }
+    },
+    "VT": {
+      "f68r1": {
+        "by_limit": {
+          "3": [
+            21,
+            9
+          ],
+          "6": [
+            27,
+            2
+          ]
+        },
+        "eligible": 29,
+        "original": 29
+      },
+      "f68r2": {
+        "by_limit": {
+          "3": [
+            18,
+            10
+          ],
+          "6": [
+            22,
+            4
+          ]
+        },
+        "eligible": 24,
+        "original": 24
+      },
+      "f68r3": {
+        "by_limit": {
+          "3": [
+            11,
+            5
+          ],
+          "6": [
+            11,
+            2
+          ]
+        },
+        "eligible": 11,
+        "original": 11
+      }
+    },
+    "ZL": {
+      "f68r1": {
+        "by_limit": {
+          "3": [
+            21,
+            9
+          ],
+          "6": [
+            27,
+            2
+          ]
+        },
+        "eligible": 28,
+        "original": 29
+      },
+      "f68r2": {
+        "by_limit": {
+          "3": [
+            18,
+            9
+          ],
+          "6": [
+            22,
+            3
+          ]
+        },
+        "eligible": 23,
+        "original": 24
+      },
+      "f68r3": {
+        "by_limit": {
+          "3": [
+            7,
+            3
+          ],
+          "6": [
+            11,
+            1
+          ]
+        },
+        "eligible": 11,
+        "original": 11
+      }
+    }
+  },
+  "comparator_cell_50": {
+    "f68r2.11": "shdar"
+  },
+  "fixed_anchors": {
+    "f68r1.16": {
+      "by_edition": {
+        "IT": 64,
+        "RF": null,
+        "VT": 64,
+        "ZL": 50
+      },
+      "primary_cell": 50,
+      "without_reordering": {
+        "3": [
+          "Algenib",
+          "Capella"
+        ],
+        "6": [
+          "Algenib",
+          "Capella",
+          "Elgafar",
+          "Homam",
+          "Zibal"
+        ]
+      }
+    },
+    "f68r1.18": {
+      "by_edition": {
+        "IT": 100,
+        "RF": 100,
+        "VT": 100,
+        "ZL": 100
+      },
+      "primary_cell": 100,
+      "without_reordering": {
+        "3": [
+          "Pollux"
+        ],
+        "6": [
+          "Pollux",
+          "Rasalgethi",
+          "Veritate"
+        ]
+      }
+    },
+    "f68r1.24": {
+      "by_edition": {
+        "IT": 101,
+        "RF": 101,
+        "VT": 101,
+        "ZL": 101
+      },
+      "primary_cell": 101,
+      "without_reordering": {
+        "3": [
+          "Betelgeuse"
+        ],
+        "6": [
+          "Betelgeuse",
+          "Piautos"
+        ]
+      }
+    }
+  },
+  "geometry": {
+    "great_circle_degrees": [
+      34.237032,
+      39.472414,
+      33.198277
+    ],
+    "readers": {
+      "P": {
+        "every_permutation_worst_case_at_least": 0.604976,
+        "fixed_max_error": 0.604976,
+        "min_center_uncertainty_needed_for_short_to_long_within_point1_px": 148.723,
+        "ratios": [
+          1.0,
+          0.959673,
+          0.236074
+        ],
+        "short_to_long_ratio_upper_at_20px_per_center": 0.286242
+      },
+      "Q": {
+        "every_permutation_worst_case_at_least": 0.607687,
+        "fixed_max_error": 0.607687,
+        "min_center_uncertainty_needed_for_short_to_long_within_point1_px": 150.076,
+        "ratios": [
+          1.0,
+          0.960917,
+          0.233363
+        ],
+        "short_to_long_ratio_upper_at_20px_per_center": 0.28323
+      }
+    },
+    "spherical_ratios": [
+      0.867366,
+      1.0,
+      0.84105
+    ]
+  },
+  "in_f68r3_not_Ls": {
+    "f68r3.12": "La"
+  },
+  "key_swap": {
+    "f_l": {
+      "changed": 9,
+      "n_without_loss": 28
+    },
+    "tally": {
+      "all28_hit": 9,
+      "both_unused_changed_other_cell": 60,
+      "changed_other_cell": 66,
+      "preserving_both_unused": 105,
+      "preserving_both_used_with_same_counts": 6,
+      "preserving_total": 111
+    }
+  },
+  "null": {
+    "3": [
+      {
+        "mean": 17.64245,
+        "observed": 21,
+        "p_plus_one": 0.21514
+      },
+      {
+        "mean": 8.63075,
+        "observed": 9,
+        "p_plus_one": 0.51202
+      }
+    ],
+    "6": [
+      {
+        "mean": 23.80927,
+        "observed": 27,
+        "p_plus_one": 0.16971
+      },
+      {
+        "mean": 4.39248,
+        "observed": 2,
+        "p_plus_one": 0.89579
+      }
+    ]
+  },
+  "old_name_cells": {
+    "ALHAIOT": 66,
+    "Alhaioth": 74,
+    "HIRCVS": 79,
+    "HV, D, ORIO": 91
+  },
+  "public_support": {
+    "m54norm": {
+      "top_fields_or_record_count": [
+        "stars_by_formula",
+        "stars",
+        "inv5",
+        "norms",
+        "fibonacci",
+        "norm_counts",
+        "mean_step",
+        "flower",
+        "rifts",
+        "edges",
+        "sheet",
+        "holes_210",
+        "diffraction",
+        "openings",
+        "why",
+        "sky_at_the_angles"
+      ]
+    },
+    "m54structure2.json": {
+      "top_fields_or_record_count": [
+        "MS, EVA as transliterated",
+        "MS, compound glyphs as one sign",
+        "MS, the same turned (words reversed, order reversed)",
+        "Latin",
+        "Czech (1613 Bible and later prose)",
+        "Middle High German",
+        "Early New High German",
+        "Occitan",
+        "Old French",
+        "Italian",
+        "Old Czech (Dalimil, Hus)",
+        "Hebrew (Genesis, Exodus, consonantal)",
+        "Church Slavonic, Glagolitic (Zographensis)"
+      ]
+    },
+    "m54table": {
+      "cells": 257,
+      "exact_three_names_in_cell_wordlists": {
+        "Betelgeuse": 0,
+        "Capella": 0,
+        "Pollux": 0
+      }
+    },
+    "m54voynich_87.json": {
+      "top_fields_or_record_count": [
+        "bathing",
+        "openings",
+        "holes",
+        "first_seven",
+        "sewing_holes",
+        "f49v",
+        "sequences",
+        "orbits",
+        "words",
+        "tablet_words",
+        "send42"
+      ]
+    }
+  }
+}
