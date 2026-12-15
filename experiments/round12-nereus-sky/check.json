@@ -1,0 +1,144 @@
+{
+ "exhaustive": {
+  "pooled.all": {
+   "constraint_failures": {
+    "dcholday": {
+     "must_repeat": 12,
+     "no_pool_partition": 9,
+     "reachable": 1,
+     "too_short": 11
+    },
+    "doary": {
+     "early_collision": 1,
+     "no_pool_partition": 17,
+     "reachable": 9,
+     "too_short": 6
+    },
+    "oalcheol": {
+     "must_repeat": 7,
+     "no_pool_partition": 5,
+     "reachable": 1,
+     "too_short": 20
+    },
+    "oly": {
+     "no_pool_partition": 27,
+     "reachable": 6
+    }
+   },
+   "joint": 1
+  },
+  "pooled.lex": {
+   "constraint_failures": {
+    "dcholday": {
+     "must_repeat": 12,
+     "no_pool_partition": 8,
+     "too_short": 11
+    },
+    "doary": {
+     "early_collision": 1,
+     "no_pool_partition": 15,
+     "reachable": 9,
+     "too_short": 6
+    },
+    "oalcheol": {
+     "must_repeat": 6,
+     "no_pool_partition": 5,
+     "too_short": 20
+    },
+    "oly": {
+     "no_pool_partition": 25,
+     "reachable": 6
+    }
+   },
+   "joint": 0
+  },
+  "role.all": {
+   "constraint_failures": {
+    "dcholday": {
+     "must_repeat": 4,
+     "no_pool_partition": 2,
+     "reachable": 1,
+     "too_short": 3
+    },
+    "doary": {
+     "no_pool_partition": 5,
+     "reachable": 4,
+     "too_short": 1
+    },
+    "oalcheol": {
+     "must_repeat": 1,
+     "no_pool_partition": 4,
+     "reachable": 1,
+     "too_short": 8
+    },
+    "oly": {
+     "no_pool_partition": 6,
+     "reachable": 3
+    }
+   },
+   "joint": 1
+  },
+  "role.lex": {
+   "constraint_failures": {
+    "dcholday": {
+     "must_repeat": 4,
+     "no_pool_partition": 2,
+     "too_short": 3
+    },
+    "doary": {
+     "no_pool_partition": 4,
+     "reachable": 4,
+     "too_short": 1
+    },
+    "oalcheol": {
+     "must_repeat": 1,
+     "no_pool_partition": 4,
+     "too_short": 8
+    },
+    "oly": {
+     "no_pool_partition": 6,
+     "reachable": 3
+    }
+   },
+   "joint": 0
+  }
+ },
+ "random": {
+  "ay,l": {
+   "by_hits": {
+    "0": 999936,
+    "1": 64
+   },
+   "full_permutation_trials": 1000000,
+   "pooled_by_hits": {
+    "0": 999863,
+    "1": 137
+   },
+   "seed": 42,
+   "slot_hits": [
+    0,
+    0,
+    0,
+    64
+   ]
+  },
+  "l,ay": {
+   "by_hits": {
+    "0": 999936,
+    "1": 64
+   },
+   "full_permutation_trials": 1000000,
+   "pooled_by_hits": {
+    "0": 999863,
+    "1": 137
+   },
+   "seed": 42,
+   "slot_hits": [
+    0,
+    0,
+    0,
+    64
+   ]
+  }
+ }
+}

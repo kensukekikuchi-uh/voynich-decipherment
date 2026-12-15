@@ -1,0 +1,712 @@
+{
+ "assignments": {
+  "all_consumed": 10,
+  "independent_consumed": [
+   "ay_final",
+   "l",
+   "l_final",
+   "y"
+  ],
+  "ordinary_consumed": [
+   "a",
+   "ch",
+   "d",
+   "e",
+   "o",
+   "r"
+  ],
+  "pool": 35,
+  "raw_assignment_denominator": 1753743222000000,
+  "symbols": 41
+ },
+ "authors_product_heuristic": {
+  "prob": 5.795323750740981e-26,
+  "ratio": "72/1242380979851111602783203125"
+ },
+ "overlap": {
+  "dcholday": {
+   "choices_for_new_assignments": 35,
+   "consumed": [
+    "d",
+    "ch",
+    "o",
+    "l",
+    "d",
+    "ay_final"
+   ],
+   "not_in_others": [
+    "ay_final"
+   ],
+   "output": "ΥΠΑΛΥΔΕΣ",
+   "raw_hit_giving_other_assignments": {
+    "prob": 0.02857142857142857,
+    "ratio": "1/35"
+   },
+   "skel": true
+  },
+  "doary": {
+   "choices_for_new_assignments": 30,
+   "consumed": [
+    "d",
+    "o",
+    "a",
+    "r",
+    "y"
+   ],
+   "not_in_others": [
+    "r"
+   ],
+   "output": "ΥΑΔΕΣ",
+   "raw_hit_giving_other_assignments": {
+    "prob": 0.03333333333333333,
+    "ratio": "1/30"
+   },
+   "skel": false
+  },
+  "oalcheol": {
+   "choices_for_new_assignments": 1050,
+   "consumed": [
+    "o",
+    "a",
+    "l",
+    "ch",
+    "e",
+    "o",
+    "l_final"
+   ],
+   "not_in_others": [
+    "e",
+    "l_final"
+   ],
+   "output": "ΑΔΛΠΡΑΝ",
+   "raw_hit_giving_other_assignments": {
+    "prob": 0.0009523809523809524,
+    "ratio": "1/1050"
+   },
+   "skel": true
+  },
+  "oly": {
+   "choices_for_new_assignments": 1,
+   "consumed": [
+    "o",
+    "l",
+    "y"
+   ],
+   "not_in_others": [],
+   "output": "ΑΛΣ",
+   "raw_hit_giving_other_assignments": {
+    "prob": 1.0,
+    "ratio": "1"
+   },
+   "skel": false
+  }
+ },
+ "scenarios": {
+  "pooled.all": {
+   "exact_hits": [
+    {
+     "prob": 0.9998598347328318,
+     "ratio": "4473207673757/4473834750000"
+    },
+    {
+     "prob": 0.00014016277959248472,
+     "ratio": "81936508229/584581074000000"
+    },
+    {
+     "prob": 2.4869062615826893e-09,
+     "ratio": "872279/350748644400000"
+    },
+    {
+     "prob": 6.688550440481759e-13,
+     "ratio": "23/34387122000000"
+    },
+    {
+     "prob": 5.702089037068849e-16,
+     "ratio": "1/1753743222000000"
+    }
+   ],
+   "full": {
+    "prob": 5.702089037068849e-16,
+    "ratio": "1/1753743222000000"
+   },
+   "individual": {
+    "dcholday": {
+     "canonical_in_set": true,
+     "paths": 1,
+     "raw_conditional": {
+      "prob": 2.0787535793538196e-08,
+      "ratio": "1/48105750"
+     },
+     "reachable": 1,
+     "targets": 33
+    },
+    "doary": {
+     "canonical_in_set": true,
+     "paths": 9,
+     "raw_conditional": {
+      "prob": 2.0462730546764161e-07,
+      "ratio": "3/14660800"
+     },
+     "reachable": 9,
+     "targets": 33
+    },
+    "oalcheol": {
+     "canonical_in_set": true,
+     "paths": 1,
+     "raw_conditional": {
+      "prob": 6.496104935480686e-10,
+      "ratio": "1/1539384000"
+     },
+     "reachable": 1,
+     "targets": 33
+    },
+    "oly": {
+     "canonical_in_set": true,
+     "paths": 6,
+     "raw_conditional": {
+      "prob": 0.00013994169096209912,
+      "ratio": "6/42875"
+     },
+     "reachable": 6,
+     "targets": 33
+    }
+   },
+   "intersections": {
+    "dcholday": {
+     "joint_assignments": 1,
+     "prob": 2.0787535793538196e-08,
+     "ratio": "1/48105750"
+    },
+    "dcholday+oalcheol": {
+     "joint_assignments": 1,
+     "prob": 5.987193488922291e-13,
+     "ratio": "1/1670231640000"
+    },
+    "dcholday+oalcheol+oly": {
+     "joint_assignments": 3,
+     "prob": 5.1318801333619637e-14,
+     "ratio": "1/19486035800000"
+    },
+    "dcholday+oly": {
+     "joint_assignments": 3,
+     "prob": 1.7817887823032737e-09,
+     "ratio": "1/561233750"
+    },
+    "doary": {
+     "joint_assignments": 9,
+     "prob": 2.0462730546764161e-07,
+     "ratio": "3/14660800"
+    },
+    "doary+dcholday": {
+     "joint_assignments": 2,
+     "prob": 1.1974386977844582e-12,
+     "ratio": "1/835115820000"
+    },
+    "doary+dcholday+oalcheol": {
+     "joint_assignments": 2,
+     "prob": 1.1404178074137697e-15,
+     "ratio": "1/876871611000000"
+    },
+    "doary+dcholday+oalcheol+oly": {
+     "joint_assignments": 1,
+     "prob": 5.702089037068849e-16,
+     "ratio": "1/1753743222000000"
+    },
+    "doary+dcholday+oly": {
+     "joint_assignments": 1,
+     "prob": 5.987193488922291e-13,
+     "ratio": "1/1670231640000"
+    },
+    "doary+oalcheol": {
+     "joint_assignments": 2,
+     "prob": 3.991462325948194e-14,
+     "ratio": "1/25053474600000"
+    },
+    "doary+oalcheol+oly": {
+     "joint_assignments": 1,
+     "prob": 1.995731162974097e-14,
+     "ratio": "1/50106949200000"
+    },
+    "doary+oly": {
+     "joint_assignments": 1,
+     "prob": 6.496104935480686e-10,
+     "ratio": "1/1539384000"
+    },
+    "oalcheol": {
+     "joint_assignments": 1,
+     "prob": 6.496104935480686e-10,
+     "ratio": "1/1539384000"
+    },
+    "oalcheol+oly": {
+     "joint_assignments": 3,
+     "prob": 5.5680899446977304e-11,
+     "ratio": "1/17959480000"
+    },
+    "oly": {
+     "joint_assignments": 6,
+     "prob": 0.00013994169096209912,
+     "ratio": "6/42875"
+    }
+   },
+   "maximum_hits": 4
+  },
+  "pooled.lex": {
+   "exact_hits": [
+    {
+     "prob": 0.999859854331343,
+     "ratio": "769584131/769692000"
+    },
+    {
+     "prob": 0.00014014501904657968,
+     "ratio": "215737/1539384000"
+    },
+    {
+     "prob": 6.496104935480686e-10,
+     "ratio": "1/1539384000"
+    },
+    {
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    {
+     "prob": 0.0,
+     "ratio": "0"
+    }
+   ],
+   "full": {
+    "prob": 0.0,
+    "ratio": "0"
+   },
+   "individual": {
+    "dcholday": {
+     "canonical_in_set": false,
+     "paths": 0,
+     "raw_conditional": {
+      "prob": 0.0,
+      "ratio": "0"
+     },
+     "reachable": 0,
+     "targets": 31
+    },
+    "doary": {
+     "canonical_in_set": true,
+     "paths": 9,
+     "raw_conditional": {
+      "prob": 2.0462730546764161e-07,
+      "ratio": "3/14660800"
+     },
+     "reachable": 9,
+     "targets": 31
+    },
+    "oalcheol": {
+     "canonical_in_set": false,
+     "paths": 0,
+     "raw_conditional": {
+      "prob": 0.0,
+      "ratio": "0"
+     },
+     "reachable": 0,
+     "targets": 31
+    },
+    "oly": {
+     "canonical_in_set": true,
+     "paths": 6,
+     "raw_conditional": {
+      "prob": 0.00013994169096209912,
+      "ratio": "6/42875"
+     },
+     "reachable": 6,
+     "targets": 31
+    }
+   },
+   "intersections": {
+    "dcholday": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "dcholday+oalcheol": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "dcholday+oalcheol+oly": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "dcholday+oly": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary": {
+     "joint_assignments": 9,
+     "prob": 2.0462730546764161e-07,
+     "ratio": "3/14660800"
+    },
+    "doary+dcholday": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary+dcholday+oalcheol": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary+dcholday+oalcheol+oly": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary+dcholday+oly": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary+oalcheol": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary+oalcheol+oly": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary+oly": {
+     "joint_assignments": 1,
+     "prob": 6.496104935480686e-10,
+     "ratio": "1/1539384000"
+    },
+    "oalcheol": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "oalcheol+oly": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "oly": {
+     "joint_assignments": 6,
+     "prob": 0.00013994169096209912,
+     "ratio": "6/42875"
+    }
+   },
+   "maximum_hits": 2
+  },
+  "role.all": {
+   "exact_hits": [
+    {
+     "prob": 0.9999299192601493,
+     "ratio": "17894084881403/17895339000000"
+    },
+    {
+     "prob": 7.007825227506424e-05,
+     "ratio": "40966419979/584581074000000"
+    },
+    {
+     "prob": 2.4869062615826893e-09,
+     "ratio": "872279/350748644400000"
+    },
+    {
+     "prob": 6.688550440481759e-13,
+     "ratio": "23/34387122000000"
+    },
+    {
+     "prob": 5.702089037068849e-16,
+     "ratio": "1/1753743222000000"
+    }
+   ],
+   "full": {
+    "prob": 5.702089037068849e-16,
+    "ratio": "1/1753743222000000"
+   },
+   "individual": {
+    "dcholday": {
+     "canonical_in_set": true,
+     "paths": 1,
+     "raw_conditional": {
+      "prob": 2.0787535793538196e-08,
+      "ratio": "1/48105750"
+     },
+     "reachable": 1,
+     "targets": 10
+    },
+    "doary": {
+     "canonical_in_set": true,
+     "paths": 4,
+     "raw_conditional": {
+      "prob": 9.09454690967296e-08,
+      "ratio": "1/10995600"
+     },
+     "reachable": 4,
+     "targets": 10
+    },
+    "oalcheol": {
+     "canonical_in_set": true,
+     "paths": 1,
+     "raw_conditional": {
+      "prob": 6.496104935480686e-10,
+      "ratio": "1/1539384000"
+     },
+     "reachable": 1,
+     "targets": 14
+    },
+    "oly": {
+     "canonical_in_set": true,
+     "paths": 3,
+     "raw_conditional": {
+      "prob": 6.997084548104956e-05,
+      "ratio": "3/42875"
+     },
+     "reachable": 3,
+     "targets": 9
+    }
+   },
+   "intersections": {
+    "dcholday": {
+     "joint_assignments": 1,
+     "prob": 2.0787535793538196e-08,
+     "ratio": "1/48105750"
+    },
+    "dcholday+oalcheol": {
+     "joint_assignments": 1,
+     "prob": 5.987193488922291e-13,
+     "ratio": "1/1670231640000"
+    },
+    "dcholday+oalcheol+oly": {
+     "joint_assignments": 3,
+     "prob": 5.1318801333619637e-14,
+     "ratio": "1/19486035800000"
+    },
+    "dcholday+oly": {
+     "joint_assignments": 3,
+     "prob": 1.7817887823032737e-09,
+     "ratio": "1/561233750"
+    },
+    "doary": {
+     "joint_assignments": 4,
+     "prob": 9.09454690967296e-08,
+     "ratio": "1/10995600"
+    },
+    "doary+dcholday": {
+     "joint_assignments": 2,
+     "prob": 1.1974386977844582e-12,
+     "ratio": "1/835115820000"
+    },
+    "doary+dcholday+oalcheol": {
+     "joint_assignments": 2,
+     "prob": 1.1404178074137697e-15,
+     "ratio": "1/876871611000000"
+    },
+    "doary+dcholday+oalcheol+oly": {
+     "joint_assignments": 1,
+     "prob": 5.702089037068849e-16,
+     "ratio": "1/1753743222000000"
+    },
+    "doary+dcholday+oly": {
+     "joint_assignments": 1,
+     "prob": 5.987193488922291e-13,
+     "ratio": "1/1670231640000"
+    },
+    "doary+oalcheol": {
+     "joint_assignments": 2,
+     "prob": 3.991462325948194e-14,
+     "ratio": "1/25053474600000"
+    },
+    "doary+oalcheol+oly": {
+     "joint_assignments": 1,
+     "prob": 1.995731162974097e-14,
+     "ratio": "1/50106949200000"
+    },
+    "doary+oly": {
+     "joint_assignments": 1,
+     "prob": 6.496104935480686e-10,
+     "ratio": "1/1539384000"
+    },
+    "oalcheol": {
+     "joint_assignments": 1,
+     "prob": 6.496104935480686e-10,
+     "ratio": "1/1539384000"
+    },
+    "oalcheol+oly": {
+     "joint_assignments": 3,
+     "prob": 5.5680899446977304e-11,
+     "ratio": "1/17959480000"
+    },
+    "oly": {
+     "joint_assignments": 3,
+     "prob": 6.997084548104956e-05,
+     "ratio": "3/42875"
+    }
+   },
+   "maximum_hits": 4
+  },
+  "role.lex": {
+   "exact_hits": [
+    {
+     "prob": 0.9999299388586603,
+     "ratio": "1539276149/1539384000"
+    },
+    {
+     "prob": 7.00604917291592e-05,
+     "ratio": "719/10262560"
+    },
+    {
+     "prob": 6.496104935480686e-10,
+     "ratio": "1/1539384000"
+    },
+    {
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    {
+     "prob": 0.0,
+     "ratio": "0"
+    }
+   ],
+   "full": {
+    "prob": 0.0,
+    "ratio": "0"
+   },
+   "individual": {
+    "dcholday": {
+     "canonical_in_set": false,
+     "paths": 0,
+     "raw_conditional": {
+      "prob": 0.0,
+      "ratio": "0"
+     },
+     "reachable": 0,
+     "targets": 9
+    },
+    "doary": {
+     "canonical_in_set": true,
+     "paths": 4,
+     "raw_conditional": {
+      "prob": 9.09454690967296e-08,
+      "ratio": "1/10995600"
+     },
+     "reachable": 4,
+     "targets": 9
+    },
+    "oalcheol": {
+     "canonical_in_set": false,
+     "paths": 0,
+     "raw_conditional": {
+      "prob": 0.0,
+      "ratio": "0"
+     },
+     "reachable": 0,
+     "targets": 13
+    },
+    "oly": {
+     "canonical_in_set": true,
+     "paths": 3,
+     "raw_conditional": {
+      "prob": 6.997084548104956e-05,
+      "ratio": "3/42875"
+     },
+     "reachable": 3,
+     "targets": 9
+    }
+   },
+   "intersections": {
+    "dcholday": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "dcholday+oalcheol": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "dcholday+oalcheol+oly": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "dcholday+oly": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary": {
+     "joint_assignments": 4,
+     "prob": 9.09454690967296e-08,
+     "ratio": "1/10995600"
+    },
+    "doary+dcholday": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary+dcholday+oalcheol": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary+dcholday+oalcheol+oly": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary+dcholday+oly": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary+oalcheol": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary+oalcheol+oly": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "doary+oly": {
+     "joint_assignments": 1,
+     "prob": 6.496104935480686e-10,
+     "ratio": "1/1539384000"
+    },
+    "oalcheol": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "oalcheol+oly": {
+     "joint_assignments": 0,
+     "prob": 0.0,
+     "ratio": "0"
+    },
+    "oly": {
+     "joint_assignments": 3,
+     "prob": 6.997084548104956e-05,
+     "ratio": "3/42875"
+    }
+   },
+   "maximum_hits": 2
+  }
+ },
+ "toy": {
+  "exact_ratios": [
+   "2/9",
+   "5/9",
+   "1/18",
+   "1/6"
+  ],
+  "toy_full_search": {
+   "0": 4,
+   "1": 10,
+   "2": 1,
+   "3": 3
+  }
+ }
+}
