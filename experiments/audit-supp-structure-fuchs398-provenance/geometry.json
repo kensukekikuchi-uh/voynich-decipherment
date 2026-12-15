@@ -1,0 +1,331 @@
+{
+  "comparison_x_range": [
+    30,
+    226
+  ],
+  "comparison_y_range": [
+    42,
+    184
+  ],
+  "crops_pil_xyxy": {
+    "p395-1545": [
+      "basel-113512.jpg",
+      [
+        15,
+        191,
+        739,
+        1466
+      ]
+    ],
+    "p398-1542-hazel": [
+      "basel-544107.jpg",
+      [
+        300,
+        80,
+        971,
+        1139
+      ]
+    ],
+    "p398-1545": [
+      "basel-113515.jpg",
+      [
+        260,
+        163,
+        996,
+        1465
+      ]
+    ],
+    "p398-1549-thumbnail": [
+      "bhl-8103997.jpg",
+      [
+        18,
+        70,
+        139,
+        250
+      ]
+    ],
+    "p686-1542": [
+      "basel-544395.jpg",
+      [
+        276,
+        139,
+        980,
+        1095
+      ]
+    ],
+    "p689-1542": [
+      "basel-544398.jpg",
+      [
+        32,
+        90,
+        737,
+        1135
+      ]
+    ],
+    "plate395-1543": [
+      "basel-530094.jpg",
+      [
+        171,
+        143,
+        990,
+        1395
+      ]
+    ]
+  },
+  "fixed_step": 2,
+  "pair_results": [
+    {
+      "a": "p689-1542",
+      "b": "plate395-1543",
+      "correlation_y_x": {
+        "mirrored": [
+          0.203111,
+          4,
+          -12
+        ],
+        "same": [
+          0.805533,
+          0,
+          8
+        ]
+      },
+      "role": "expected linked design, known same handedness",
+      "smoothing": 1.7
+    },
+    {
+      "a": "p689-1542",
+      "b": "plate395-1543",
+      "correlation_y_x": {
+        "mirrored": [
+          0.344341,
+          2,
+          -12
+        ],
+        "same": [
+          0.879439,
+          0,
+          8
+        ]
+      },
+      "role": "expected linked design, known same handedness",
+      "smoothing": 3.5
+    },
+    {
+      "a": "p689-1542",
+      "b": "p398-1545",
+      "correlation_y_x": {
+        "mirrored": [
+          0.376236,
+          -2,
+          2
+        ],
+        "same": [
+          0.210297,
+          4,
+          12
+        ]
+      },
+      "role": "expected linked design, known opposite handedness",
+      "smoothing": 1.7
+    },
+    {
+      "a": "p689-1542",
+      "b": "p398-1545",
+      "correlation_y_x": {
+        "mirrored": [
+          0.557536,
+          0,
+          2
+        ],
+        "same": [
+          0.314428,
+          8,
+          8
+        ]
+      },
+      "role": "expected linked design, known opposite handedness",
+      "smoothing": 3.5
+    },
+    {
+      "a": "p689-1542",
+      "b": "p398-1549-thumbnail",
+      "correlation_y_x": {
+        "mirrored": [
+          0.118852,
+          12,
+          -10
+        ],
+        "same": [
+          0.12643,
+          2,
+          -12
+        ]
+      },
+      "role": "expected linked design, check handedness",
+      "smoothing": 1.7
+    },
+    {
+      "a": "p689-1542",
+      "b": "p398-1549-thumbnail",
+      "correlation_y_x": {
+        "mirrored": [
+          0.203572,
+          12,
+          -10
+        ],
+        "same": [
+          0.211902,
+          12,
+          -8
+        ]
+      },
+      "role": "expected linked design, check handedness",
+      "smoothing": 3.5
+    },
+    {
+      "a": "p689-1542",
+      "b": "p398-1542-hazel",
+      "correlation_y_x": {
+        "mirrored": [
+          0.073216,
+          6,
+          8
+        ],
+        "same": [
+          0.073431,
+          -12,
+          -10
+        ]
+      },
+      "role": "same printed p398 of different edition is distractor",
+      "smoothing": 1.7
+    },
+    {
+      "a": "p689-1542",
+      "b": "p398-1542-hazel",
+      "correlation_y_x": {
+        "mirrored": [
+          0.094983,
+          12,
+          -12
+        ],
+        "same": [
+          0.103624,
+          -12,
+          -12
+        ]
+      },
+      "role": "same printed p398 of different edition is distractor",
+      "smoothing": 3.5
+    },
+    {
+      "a": "p689-1542",
+      "b": "p395-1545",
+      "correlation_y_x": {
+        "mirrored": [
+          0.138593,
+          12,
+          -2
+        ],
+        "same": [
+          0.130565,
+          10,
+          12
+        ]
+      },
+      "role": "nearby different Solanum picture as distractor",
+      "smoothing": 1.7
+    },
+    {
+      "a": "p689-1542",
+      "b": "p395-1545",
+      "correlation_y_x": {
+        "mirrored": [
+          0.22953,
+          12,
+          2
+        ],
+        "same": [
+          0.225334,
+          12,
+          10
+        ]
+      },
+      "role": "nearby different Solanum picture as distractor",
+      "smoothing": 3.5
+    },
+    {
+      "a": "p686-1542",
+      "b": "p395-1545",
+      "correlation_y_x": {
+        "mirrored": [
+          0.067176,
+          12,
+          2
+        ],
+        "same": [
+          0.032751,
+          -12,
+          6
+        ]
+      },
+      "role": "comparison pair of neighbouring design, known linked other plate",
+      "smoothing": 1.7
+    },
+    {
+      "a": "p686-1542",
+      "b": "p395-1545",
+      "correlation_y_x": {
+        "mirrored": [
+          0.111671,
+          12,
+          2
+        ],
+        "same": [
+          0.057648,
+          -12,
+          6
+        ]
+      },
+      "role": "comparison pair of neighbouring design, known linked other plate",
+      "smoothing": 3.5
+    },
+    {
+      "a": "p398-1545",
+      "b": "p398-1549-thumbnail",
+      "correlation_y_x": {
+        "mirrored": [
+          0.122413,
+          12,
+          8
+        ],
+        "same": [
+          0.146137,
+          12,
+          10
+        ]
+      },
+      "role": "compare same pagination pocket editions",
+      "smoothing": 1.7
+    },
+    {
+      "a": "p398-1545",
+      "b": "p398-1549-thumbnail",
+      "correlation_y_x": {
+        "mirrored": [
+          0.256062,
+          12,
+          12
+        ],
+        "same": [
+          0.247442,
+          12,
+          10
+        ]
+      },
+      "role": "compare same pagination pocket editions",
+      "smoothing": 3.5
+    }
+  ],
+  "shift_ranges_max_px": 12
+}
