@@ -1,0 +1,702 @@
+{
+  "aio_codes": [
+    "ahn",
+    "aho",
+    "ain",
+    "aio"
+  ],
+  "eva_rows": {
+    "IT2a-n.txt": {
+      "ALL": {
+        "broad": 299,
+        "hard": 37918,
+        "medium": 299,
+        "medium_with_optional_joins": 299,
+        "strict": 37757,
+        "strict_tl": 129
+      },
+      "H.P0": {
+        "broad": 73,
+        "hard": 11232,
+        "medium": 73,
+        "medium_with_optional_joins": 73,
+        "strict": 11211,
+        "strict_tl": 52
+      },
+      "P.Lf": {
+        "broad": 5,
+        "hard": 215,
+        "medium": 5,
+        "medium_with_optional_joins": 5,
+        "strict": 211,
+        "strict_tl": 1
+      }
+    },
+    "ZL3b-n.txt": {
+      "ALL": {
+        "broad": 6603,
+        "hard": 36272,
+        "medium": 1769,
+        "medium_with_optional_joins": 1769,
+        "strict": 32548,
+        "strict_tl": 115
+      },
+      "H.P0": {
+        "broad": 1961,
+        "hard": 10647,
+        "medium": 652,
+        "medium_with_optional_joins": 652,
+        "strict": 9494,
+        "strict_tl": 43
+      },
+      "P.Lf": {
+        "broad": 30,
+        "hard": 203,
+        "medium": 17,
+        "medium_with_optional_joins": 17,
+        "strict": 180,
+        "strict_tl": 0
+      }
+    }
+  },
+  "examples": {
+    "acatl": 10,
+    "auiacaxochitl": 0,
+    "cahuitl": 0,
+    "chalchiuhocoxochitl": 0,
+    "ocelotl": 80,
+    "xochitl": 20,
+    "yehuatl": 0
+  },
+  "freeze": {
+    "original_files": 19,
+    "original_manifest": "8a23c909e5f7a4b488dedee920f0af2aa530ce2e7571ed7d291298e1ea60a45f",
+    "raw_files": 86
+  },
+  "heldout": {
+    "absent": [
+      "134r"
+    ],
+    "events": [
+      {
+        "folio": "128r",
+        "one_based_word": 54,
+        "pairs": [
+          {
+            "adjacent": "quauhnextli",
+            "codes": 0,
+            "gap": ", ",
+            "missing_symbols": [
+              "n",
+              "q",
+              "u"
+            ],
+            "side": "left",
+            "valid": true
+          },
+          {
+            "adjacent": "xoxouhcaqualonj",
+            "codes": 0,
+            "gap": ", ",
+            "missing_symbols": [
+              "j",
+              "n",
+              "q",
+              "u"
+            ],
+            "side": "right",
+            "valid": true
+          }
+        ]
+      }
+    ],
+    "totals": {
+      "127_words": 1732,
+      "206_words": 2267,
+      "covered_pairs": 0,
+      "pages": 39,
+      "pairs": 2,
+      "tokens": 3999
+    },
+    "transfer": "not entered"
+  },
+  "historical": {
+    "117.nahuatl.0": {
+      "pages": 20,
+      "pages_with_tl": 20,
+      "tl": 123,
+      "tokens": 1664
+    },
+    "117.nahuatl.1": {
+      "pages": 20,
+      "pages_with_tl": 20,
+      "tl": 123,
+      "tokens": 1631
+    },
+    "117.spanish.0": {
+      "pages": 20,
+      "pages_with_tl": 14,
+      "tl": 56,
+      "tokens": 2087
+    },
+    "117.spanish.1": {
+      "pages": 20,
+      "pages_with_tl": 14,
+      "tl": 56,
+      "tokens": 2081
+    },
+    "196.nahuatl.0": {
+      "pages": 20,
+      "pages_with_tl": 20,
+      "tl": 160,
+      "tokens": 1952
+    },
+    "196.nahuatl.1": {
+      "pages": 20,
+      "pages_with_tl": 20,
+      "tl": 160,
+      "tokens": 1925
+    },
+    "196.spanish.0": {
+      "pages": 9,
+      "pages_with_tl": 4,
+      "tl": 5,
+      "tokens": 879
+    },
+    "196.spanish.1": {
+      "pages": 9,
+      "pages_with_tl": 4,
+      "tl": 5,
+      "tokens": 856
+    }
+  },
+  "historical_fits": {
+    "all": 508,
+    "all_with_h": 551
+  },
+  "join_delta": {
+    "IT2a-n.txt": [],
+    "ZL3b-n.txt": []
+  },
+  "matches": {
+    "3+.0.joined": {
+      "encodings": 14834,
+      "tests": {
+        "ALL": {
+          "IT2a-n.txt": {
+            "place_count": 86,
+            "types": [
+              "aio",
+              "caio",
+              "eoaio",
+              "octli"
+            ]
+          },
+          "ZL3b-n.txt": {
+            "place_count": 104,
+            "types": [
+              "aio"
+            ]
+          },
+          "common": {
+            "place_count": 67,
+            "types": [
+              "aio"
+            ]
+          }
+        },
+        "H.P0": {
+          "IT2a-n.txt": {
+            "place_count": 12,
+            "types": [
+              "aio",
+              "octli"
+            ]
+          },
+          "ZL3b-n.txt": {
+            "place_count": 14,
+            "types": [
+              "aio"
+            ]
+          },
+          "common": {
+            "place_count": 8,
+            "types": [
+              "aio"
+            ]
+          }
+        },
+        "P.Lf": {
+          "IT2a-n.txt": {
+            "place_count": 1,
+            "types": [
+              "aio"
+            ]
+          },
+          "ZL3b-n.txt": {
+            "place_count": 1,
+            "types": [
+              "aio"
+            ]
+          },
+          "common": {
+            "exact": [
+              [
+                "f99r.7",
+                "ain",
+                "aio"
+              ]
+            ],
+            "place_count": 1,
+            "types": [
+              "aio"
+            ]
+          }
+        }
+      },
+      "tokens": 421,
+      "types": 197
+    },
+    "3+.0.strict": {
+      "encodings": 14834,
+      "tests": {
+        "ALL": {
+          "IT2a-n.txt": {
+            "place_count": 86,
+            "types": [
+              "aio",
+              "caio",
+              "eoaio",
+              "octli"
+            ]
+          },
+          "ZL3b-n.txt": {
+            "place_count": 65,
+            "types": [
+              "aio"
+            ]
+          },
+          "common": {
+            "place_count": 52,
+            "types": [
+              "aio"
+            ]
+          }
+        },
+        "H.P0": {
+          "IT2a-n.txt": {
+            "place_count": 12,
+            "types": [
+              "aio",
+              "octli"
+            ]
+          },
+          "ZL3b-n.txt": {
+            "place_count": 10,
+            "types": [
+              "aio"
+            ]
+          },
+          "common": {
+            "place_count": 6,
+            "types": [
+              "aio"
+            ]
+          }
+        },
+        "P.Lf": {
+          "IT2a-n.txt": {
+            "place_count": 1,
+            "types": [
+              "aio"
+            ]
+          },
+          "ZL3b-n.txt": {
+            "place_count": 1,
+            "types": [
+              "aio"
+            ]
+          },
+          "common": {
+            "exact": [
+              [
+                "f99r.7",
+                "ain",
+                "aio"
+              ]
+            ],
+            "place_count": 1,
+            "types": [
+              "aio"
+            ]
+          }
+        }
+      },
+      "tokens": 421,
+      "types": 197
+    },
+    "3+.1.joined": {
+      "encodings": 88730,
+      "tests": {
+        "ALL": {
+          "IT2a-n.txt": {
+            "place_count": 86,
+            "types": [
+              "aio",
+              "caio",
+              "eoaio",
+              "octli"
+            ]
+          },
+          "ZL3b-n.txt": {
+            "place_count": 104,
+            "types": [
+              "aio"
+            ]
+          },
+          "common": {
+            "place_count": 67,
+            "types": [
+              "aio"
+            ]
+          }
+        },
+        "H.P0": {
+          "IT2a-n.txt": {
+            "place_count": 12,
+            "types": [
+              "aio",
+              "octli"
+            ]
+          },
+          "ZL3b-n.txt": {
+            "place_count": 14,
+            "types": [
+              "aio"
+            ]
+          },
+          "common": {
+            "place_count": 8,
+            "types": [
+              "aio"
+            ]
+          }
+        },
+        "P.Lf": {
+          "IT2a-n.txt": {
+            "place_count": 1,
+            "types": [
+              "aio"
+            ]
+          },
+          "ZL3b-n.txt": {
+            "place_count": 1,
+            "types": [
+              "aio"
+            ]
+          },
+          "common": {
+            "exact": [
+              [
+                "f99r.7",
+                "ain",
+                "aio"
+              ]
+            ],
+            "place_count": 1,
+            "types": [
+              "aio"
+            ]
+          }
+        }
+      },
+      "tokens": 464,
+      "types": 211
+    },
+    "3+.1.strict": {
+      "encodings": 88730,
+      "tests": {
+        "ALL": {
+          "IT2a-n.txt": {
+            "place_count": 86,
+            "types": [
+              "aio",
+              "caio",
+              "eoaio",
+              "octli"
+            ]
+          },
+          "ZL3b-n.txt": {
+            "place_count": 65,
+            "types": [
+              "aio"
+            ]
+          },
+          "common": {
+            "place_count": 52,
+            "types": [
+              "aio"
+            ]
+          }
+        },
+        "H.P0": {
+          "IT2a-n.txt": {
+            "place_count": 12,
+            "types": [
+              "aio",
+              "octli"
+            ]
+          },
+          "ZL3b-n.txt": {
+            "place_count": 10,
+            "types": [
+              "aio"
+            ]
+          },
+          "common": {
+            "place_count": 6,
+            "types": [
+              "aio"
+            ]
+          }
+        },
+        "P.Lf": {
+          "IT2a-n.txt": {
+            "place_count": 1,
+            "types": [
+              "aio"
+            ]
+          },
+          "ZL3b-n.txt": {
+            "place_count": 1,
+            "types": [
+              "aio"
+            ]
+          },
+          "common": {
+            "exact": [
+              [
+                "f99r.7",
+                "ain",
+                "aio"
+              ]
+            ],
+            "place_count": 1,
+            "types": [
+              "aio"
+            ]
+          }
+        }
+      },
+      "tokens": 464,
+      "types": 211
+    },
+    "tl.0.joined": {
+      "encodings": 2180,
+      "tests": {
+        "ALL": {
+          "IT2a-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "ZL3b-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "common": {
+            "place_count": 0,
+            "types": []
+          }
+        },
+        "H.P0": {
+          "IT2a-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "ZL3b-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "common": {
+            "place_count": 0,
+            "types": []
+          }
+        },
+        "P.Lf": {
+          "IT2a-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "ZL3b-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "common": {
+            "exact": [],
+            "place_count": 0,
+            "types": []
+          }
+        }
+      },
+      "tokens": 40,
+      "types": 21
+    },
+    "tl.0.strict": {
+      "encodings": 2180,
+      "tests": {
+        "ALL": {
+          "IT2a-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "ZL3b-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "common": {
+            "place_count": 0,
+            "types": []
+          }
+        },
+        "H.P0": {
+          "IT2a-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "ZL3b-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "common": {
+            "place_count": 0,
+            "types": []
+          }
+        },
+        "P.Lf": {
+          "IT2a-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "ZL3b-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "common": {
+            "exact": [],
+            "place_count": 0,
+            "types": []
+          }
+        }
+      },
+      "tokens": 40,
+      "types": 21
+    },
+    "tl.1.joined": {
+      "encodings": 2300,
+      "tests": {
+        "ALL": {
+          "IT2a-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "ZL3b-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "common": {
+            "place_count": 0,
+            "types": []
+          }
+        },
+        "H.P0": {
+          "IT2a-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "ZL3b-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "common": {
+            "place_count": 0,
+            "types": []
+          }
+        },
+        "P.Lf": {
+          "IT2a-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "ZL3b-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "common": {
+            "exact": [],
+            "place_count": 0,
+            "types": []
+          }
+        }
+      },
+      "tokens": 64,
+      "types": 22
+    },
+    "tl.1.strict": {
+      "encodings": 2300,
+      "tests": {
+        "ALL": {
+          "IT2a-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "ZL3b-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "common": {
+            "place_count": 0,
+            "types": []
+          }
+        },
+        "H.P0": {
+          "IT2a-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "ZL3b-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "common": {
+            "place_count": 0,
+            "types": []
+          }
+        },
+        "P.Lf": {
+          "IT2a-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "ZL3b-n.txt": {
+            "place_count": 0,
+            "types": []
+          },
+          "common": {
+            "exact": [],
+            "place_count": 0,
+            "types": []
+          }
+        }
+      },
+      "tokens": 64,
+      "types": 22
+    }
+  },
+  "tl_backform": [
+    "k",
+    "t",
+    "z",
+    "qr",
+    "qs"
+  ]
+}
