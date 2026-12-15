@@ -1,0 +1,968 @@
+{
+  "ghost": {
+    "details": {
+      "mirror": {
+        "blue_minus_red": {
+          "posthoc_disjoint_bands": [
+            0.0503856209421205,
+            14,
+            2,
+            -0.046235903431141055
+          ],
+          "same_rule": [
+            0.041421151936283915,
+            14,
+            11,
+            -0.06666379901628501
+          ]
+        },
+        "dark_G": {
+          "posthoc_disjoint_bands": [
+            0.07697973074012188,
+            -12,
+            4,
+            -0.01236196504065082
+          ],
+          "same_rule": [
+            0.05905718957714724,
+            13,
+            0,
+            -0.02833120869129612
+          ]
+        },
+        "dark_luma": {
+          "posthoc_disjoint_bands": [
+            0.08193761677746099,
+            -12,
+            4,
+            -0.01951031240142291
+          ],
+          "same_rule": [
+            0.060263461790356784,
+            13,
+            0,
+            -0.01865727576596219
+          ]
+        }
+      },
+      "mirror-down": {
+        "blue_minus_red": {
+          "posthoc_disjoint_bands": [
+            0.108304158677896,
+            -5,
+            3,
+            0.060793960954846675
+          ],
+          "same_rule": [
+            0.0932915687523039,
+            -9,
+            13,
+            -0.05656168297190646
+          ]
+        },
+        "dark_G": {
+          "posthoc_disjoint_bands": [
+            0.11273326158102684,
+            6,
+            0,
+            -0.05714688888414207
+          ],
+          "same_rule": [
+            0.10150252861869503,
+            -9,
+            -3,
+            0.07724641970177037
+          ]
+        },
+        "dark_luma": {
+          "posthoc_disjoint_bands": [
+            0.11160081391368191,
+            6,
+            0,
+            -0.04608560643444537
+          ],
+          "same_rule": [
+            0.10289821732808101,
+            -10,
+            -3,
+            0.06421413766923595
+          ]
+        }
+      },
+      "mirror-left": {
+        "blue_minus_red": {
+          "posthoc_disjoint_bands": [
+            0.08902301010269945,
+            -10,
+            14,
+            -0.014104643817024446
+          ],
+          "same_rule": [
+            0.1108046883813609,
+            -9,
+            14,
+            -0.0016912671325650973
+          ]
+        },
+        "dark_G": {
+          "posthoc_disjoint_bands": [
+            0.09119599619226784,
+            3,
+            14,
+            0.0044619797909094755
+          ],
+          "same_rule": [
+            0.10663905742345979,
+            4,
+            14,
+            0.011335080209853495
+          ]
+        },
+        "dark_luma": {
+          "posthoc_disjoint_bands": [
+            0.0918130588864401,
+            3,
+            14,
+            0.00481982430242906
+          ],
+          "same_rule": [
+            0.1081095568083197,
+            3,
+            14,
+            0.01669607499510907
+          ]
+        }
+      },
+      "mirror-right": {
+        "blue_minus_red": {
+          "posthoc_disjoint_bands": [
+            0.07687657805360998,
+            -10,
+            -6,
+            -0.00763140987497564
+          ],
+          "same_rule": [
+            0.06325847931062638,
+            -11,
+            -6,
+            0.01048631643135742
+          ]
+        },
+        "dark_G": {
+          "posthoc_disjoint_bands": [
+            0.09093223096804418,
+            8,
+            14,
+            -0.04341478207097979
+          ],
+          "same_rule": [
+            0.08720311808089141,
+            8,
+            14,
+            -0.034548422962417655
+          ]
+        },
+        "dark_luma": {
+          "posthoc_disjoint_bands": [
+            0.09264178862038072,
+            7,
+            14,
+            -0.044230576218630815
+          ],
+          "same_rule": [
+            0.0869097303616755,
+            7,
+            14,
+            -0.035305782140516946
+          ]
+        }
+      },
+      "mirror-up": {
+        "blue_minus_red": {
+          "posthoc_disjoint_bands": [
+            0.0992508241628011,
+            6,
+            10,
+            -0.032698105107724175
+          ],
+          "same_rule": [
+            0.07331788865816685,
+            6,
+            11,
+            0.0077007010631583925
+          ]
+        },
+        "dark_G": {
+          "posthoc_disjoint_bands": [
+            0.10393563494057288,
+            -13,
+            1,
+            -0.1097835588174164
+          ],
+          "same_rule": [
+            0.0898274533210355,
+            -14,
+            1,
+            -0.07971318684297016
+          ]
+        },
+        "dark_luma": {
+          "posthoc_disjoint_bands": [
+            0.10502603352160841,
+            -14,
+            1,
+            -0.09258136335876724
+          ],
+          "same_rule": [
+            0.09021289798272479,
+            -14,
+            1,
+            -0.08419236006016023
+          ]
+        }
+      },
+      "nonmirror": {
+        "blue_minus_red": {
+          "posthoc_disjoint_bands": [
+            0.08232802447723332,
+            14,
+            -14,
+            -0.003603753030129196
+          ],
+          "same_rule": [
+            0.06429398862837386,
+            14,
+            -14,
+            0.0127151057959769
+          ]
+        },
+        "dark_G": {
+          "posthoc_disjoint_bands": [
+            0.05905556028945662,
+            4,
+            1,
+            -0.031900188412254976
+          ],
+          "same_rule": [
+            0.05032685613076691,
+            5,
+            0,
+            -0.014227841234599047
+          ]
+        },
+        "dark_luma": {
+          "posthoc_disjoint_bands": [
+            0.05326381878144531,
+            4,
+            1,
+            -0.033024580278821804
+          ],
+          "same_rule": [
+            0.044730185496589345,
+            4,
+            1,
+            -0.035983933493251755
+          ]
+        }
+      }
+    },
+    "known_positive": {
+      "recto": {
+        "angle": 0,
+        "bbox": [
+          4134,
+          646,
+          4482,
+          760
+        ],
+        "best_spatially_different_variant": [
+          0.46205762028694153,
+          209,
+          214,
+          104,
+          34,
+          0.23,
+          3
+        ],
+        "ncc": 0.8407758474349976,
+        "scale_pre_q": 0.2570731707317073
+      },
+      "verso_mirror": {
+        "angle": 0,
+        "bbox": [
+          3113,
+          1424,
+          3776,
+          1637
+        ],
+        "best_spatially_different_variant": [
+          0.49170324206352234,
+          641,
+          360,
+          158,
+          51,
+          0.35,
+          3
+        ],
+        "ncc": 0.8765004277229309,
+        "scale_pre_q": 0.49
+      }
+    },
+    "simulated_exact_duplicate": [
+      1.0,
+      0,
+      0,
+      1.0
+    ]
+  },
+  "inputs": {
+    "A01-FL.jpg": {
+      "display_size": [
+        1066,
+        1600
+      ],
+      "encoded_size": [
+        1066,
+        1600
+      ],
+      "orientation": null
+    },
+    "A01-UV.jpg": {
+      "display_size": [
+        1066,
+        1600
+      ],
+      "encoded_size": [
+        1066,
+        1600
+      ],
+      "orientation": null
+    },
+    "A70-IR.jpg": {
+      "display_size": [
+        6132,
+        6786
+      ],
+      "encoded_size": [
+        6132,
+        6786
+      ],
+      "orientation": null
+    },
+    "A70-TX.jpg": {
+      "display_size": [
+        1446,
+        1600
+      ],
+      "encoded_size": [
+        1446,
+        1600
+      ],
+      "orientation": null
+    },
+    "A71-CMP.jpg": {
+      "display_size": [
+        1135,
+        1600
+      ],
+      "encoded_size": [
+        1135,
+        1600
+      ],
+      "orientation": null
+    },
+    "A71-UV.jpg": {
+      "display_size": [
+        4783,
+        6745
+      ],
+      "encoded_size": [
+        4783,
+        6745
+      ],
+      "orientation": null
+    },
+    "D-F1-side.png": {
+      "display_size": [
+        1519,
+        927
+      ],
+      "encoded_size": [
+        1519,
+        927
+      ],
+      "orientation": null
+    },
+    "D-Mirror.png": {
+      "display_size": [
+        1811,
+        579
+      ],
+      "encoded_size": [
+        1811,
+        579
+      ],
+      "orientation": null
+    },
+    "D-Pair.jpg": {
+      "display_size": [
+        1280,
+        720
+      ],
+      "encoded_size": [
+        1280,
+        720
+      ],
+      "orientation": null
+    },
+    "D-R14-crop.jpg": {
+      "display_size": [
+        4507,
+        6985
+      ],
+      "encoded_size": [
+        4507,
+        6985
+      ],
+      "orientation": null
+    },
+    "D-V71-preview": {
+      "state": "not in this audit input; not counted as scored"
+    },
+    "R70-FLB.jpg": {
+      "display_size": [
+        6132,
+        8176
+      ],
+      "encoded_size": [
+        8176,
+        6132
+      ],
+      "orientation": 8
+    },
+    "R70-FLU.jpg": {
+      "display_size": [
+        6132,
+        8176
+      ],
+      "encoded_size": [
+        8176,
+        6132
+      ],
+      "orientation": 8
+    },
+    "Y70.jpg": {
+      "display_size": [
+        2979,
+        3700
+      ],
+      "encoded_size": [
+        2979,
+        3700
+      ],
+      "orientation": null
+    },
+    "Y70R.jpg": {
+      "display_size": [
+        8886,
+        3876
+      ],
+      "encoded_size": [
+        8886,
+        3876
+      ],
+      "orientation": null
+    },
+    "Y71.jpg": {
+      "display_size": [
+        2793,
+        3762
+      ],
+      "encoded_size": [
+        2793,
+        3762
+      ],
+      "orientation": null
+    },
+    "Y71V.jpg": {
+      "display_size": [
+        8865,
+        3018
+      ],
+      "encoded_size": [
+        8865,
+        3018
+      ],
+      "orientation": null
+    }
+  },
+  "registrations": {
+    "reg70-flb.json": {
+      "accepted_held_centers_within_coarse_phase_mask": null,
+      "held": 12,
+      "held_104_square_overlaps_at_least_one_train": 0,
+      "held_152_square_overlaps_at_least_one_train": 4,
+      "held_good": 12,
+      "held_max": 1.8309746389262003,
+      "held_median": 1.1114404327054748,
+      "independent_initialization_not_implied": false,
+      "rejected_all": 1,
+      "selected_held_keys": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "target_and_fine_train_max_support_overlap": 0,
+      "target_and_fine_train_patch_overlap": 0,
+      "target_and_held_patch_overlap": 0,
+      "target_local_MSI_column_scales": [
+        1.8570079729124953,
+        1.8529703508927589
+      ],
+      "target_native_yale": [
+        1610,
+        1726,
+        1826,
+        1840
+      ],
+      "target_shift_frozen_correspondences_only_leave_a_ring": [
+        {
+          "hold_max_using_new_fit_Yale_px": 1.818117093544312,
+          "n_still_fit": 24,
+          "omitted_ring": 0,
+          "shift_max_Yale_px": 0.11014755756960529
+        },
+        {
+          "hold_max_using_new_fit_Yale_px": 1.9145281158436713,
+          "n_still_fit": 22,
+          "omitted_ring": 1,
+          "shift_max_Yale_px": 0.12713458270713598
+        },
+        {
+          "hold_max_using_new_fit_Yale_px": 1.7542205143405218,
+          "n_still_fit": 22,
+          "omitted_ring": 2,
+          "shift_max_Yale_px": 0.23577489794151996
+        }
+      ],
+      "train": 34
+    },
+    "reg70-flu.json": {
+      "accepted_held_centers_within_coarse_phase_mask": null,
+      "held": 12,
+      "held_104_square_overlaps_at_least_one_train": 0,
+      "held_152_square_overlaps_at_least_one_train": 4,
+      "held_good": 12,
+      "held_max": 2.0992156945397435,
+      "held_median": 1.0220185460590632,
+      "independent_initialization_not_implied": false,
+      "rejected_all": 1,
+      "selected_held_keys": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "target_and_fine_train_max_support_overlap": 0,
+      "target_and_fine_train_patch_overlap": 0,
+      "target_and_held_patch_overlap": 0,
+      "target_local_MSI_column_scales": [
+        1.8569503222943962,
+        1.8530633764775841
+      ],
+      "target_native_yale": [
+        1610,
+        1726,
+        1826,
+        1840
+      ],
+      "target_shift_frozen_correspondences_only_leave_a_ring": [
+        {
+          "hold_max_using_new_fit_Yale_px": 2.1446996580738147,
+          "n_still_fit": 24,
+          "omitted_ring": 0,
+          "shift_max_Yale_px": 0.1325528701036171
+        },
+        {
+          "hold_max_using_new_fit_Yale_px": 2.168482238403167,
+          "n_still_fit": 22,
+          "omitted_ring": 1,
+          "shift_max_Yale_px": 0.1070548864067388
+        },
+        {
+          "hold_max_using_new_fit_Yale_px": 2.036099635926281,
+          "n_still_fit": 22,
+          "omitted_ring": 2,
+          "shift_max_Yale_px": 0.2554702671156124
+        }
+      ],
+      "train": 34
+    },
+    "reg70-ir.json": {
+      "accepted_held_centers_within_coarse_phase_mask": 11,
+      "held": 12,
+      "held_104_square_overlaps_at_least_one_train": 0,
+      "held_152_square_overlaps_at_least_one_train": 4,
+      "held_good": 11,
+      "held_max": 1.9012599179696368,
+      "held_median": 1.1522235428341037,
+      "independent_initialization_not_implied": true,
+      "rejected_all": 1,
+      "selected_held_keys": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "target_and_fine_train_max_support_overlap": 0,
+      "target_and_fine_train_patch_overlap": 0,
+      "target_and_held_patch_overlap": 0,
+      "target_local_MSI_column_scales": [
+        1.8556931108359245,
+        1.8519886384884985
+      ],
+      "target_native_yale": [
+        1610,
+        1726,
+        1826,
+        1840
+      ],
+      "target_shift_frozen_correspondences_only_leave_a_ring": [
+        {
+          "hold_max_using_new_fit_Yale_px": 1.9039063243376493,
+          "n_still_fit": 24,
+          "omitted_ring": 0,
+          "shift_max_Yale_px": 0.25826662215355617
+        },
+        {
+          "hold_max_using_new_fit_Yale_px": 2.1041293643734953,
+          "n_still_fit": 23,
+          "omitted_ring": 1,
+          "shift_max_Yale_px": 0.13959366219248687
+        },
+        {
+          "hold_max_using_new_fit_Yale_px": 1.964285020323145,
+          "n_still_fit": 23,
+          "omitted_ring": 2,
+          "shift_max_Yale_px": 0.32694406064973774
+        }
+      ],
+      "train": 35
+    },
+    "reg71-cmp.json": {
+      "accepted_held_centers_within_coarse_phase_mask": 11,
+      "held": 12,
+      "held_104_square_overlaps_at_least_one_train": 0,
+      "held_152_square_overlaps_at_least_one_train": 3,
+      "held_good": 11,
+      "held_max": 2.4919562067803462,
+      "held_median": 1.4056888070307545,
+      "independent_initialization_not_implied": true,
+      "rejected_all": 4,
+      "selected_held_keys": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "target_and_fine_train_max_support_overlap": 0,
+      "target_and_fine_train_patch_overlap": 0,
+      "target_and_held_patch_overlap": 0,
+      "target_local_MSI_column_scales": [
+        0.4432991042014278,
+        0.4397627706273223
+      ],
+      "target_native_yale": [
+        1180,
+        1842,
+        1381,
+        1963
+      ],
+      "target_shift_frozen_correspondences_only_leave_a_ring": [
+        {
+          "hold_max_using_new_fit_Yale_px": 2.2978628912936183,
+          "n_still_fit": 23,
+          "omitted_ring": 0,
+          "shift_max_Yale_px": 0.2876656580844185
+        },
+        {
+          "hold_max_using_new_fit_Yale_px": 2.1709459737283234,
+          "n_still_fit": 22,
+          "omitted_ring": 1,
+          "shift_max_Yale_px": 0.1563096787069554
+        },
+        {
+          "hold_max_using_new_fit_Yale_px": 3.3349591686056224,
+          "n_still_fit": 21,
+          "omitted_ring": 2,
+          "shift_max_Yale_px": 0.254286640453679
+        }
+      ],
+      "train": 33
+    },
+    "reg71-uv.json": {
+      "accepted_held_centers_within_coarse_phase_mask": 12,
+      "held": 12,
+      "held_104_square_overlaps_at_least_one_train": 0,
+      "held_152_square_overlaps_at_least_one_train": 4,
+      "held_good": 12,
+      "held_max": 3.3038169108797066,
+      "held_median": 0.9476319018227541,
+      "independent_initialization_not_implied": true,
+      "rejected_all": 0,
+      "selected_held_keys": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "target_and_fine_train_max_support_overlap": 0,
+      "target_and_fine_train_patch_overlap": 0,
+      "target_and_held_patch_overlap": 0,
+      "target_local_MSI_column_scales": [
+        1.8687040927683627,
+        1.8524508567292188
+      ],
+      "target_native_yale": [
+        1180,
+        1842,
+        1381,
+        1963
+      ],
+      "target_shift_frozen_correspondences_only_leave_a_ring": [
+        {
+          "hold_max_using_new_fit_Yale_px": 3.689350706388782,
+          "n_still_fit": 24,
+          "omitted_ring": 0,
+          "shift_max_Yale_px": 0.3245914078654928
+        },
+        {
+          "hold_max_using_new_fit_Yale_px": 3.4200335776356283,
+          "n_still_fit": 24,
+          "omitted_ring": 1,
+          "shift_max_Yale_px": 0.09218022569973507
+        },
+        {
+          "hold_max_using_new_fit_Yale_px": 3.8241892877606127,
+          "n_still_fit": 24,
+          "omitted_ring": 2,
+          "shift_max_Yale_px": 0.41983097380201045
+        }
+      ],
+      "train": 36
+    }
+  }
+}
