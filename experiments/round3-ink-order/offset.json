@@ -1,0 +1,196 @@
+{
+ "source": "https://drive.usercontent.google.com/download?id=1ASjKW1ChHmYjXslaMv1f8vxGtWg5uCGn&export=download",
+ "sha256": "b25f53a0e04e70a01aa1870799e7bb6e48b85bce628c1694c324a8625c48f6ec",
+ "transform": [
+  [
+   0.9265671612,
+   -0.0021310939,
+   -11.0088909144
+  ],
+  [
+   0.0010537173,
+   0.9228616415,
+   368.1978684669
+  ]
+ ],
+ "fit_n": 30,
+ "check_n": 30,
+ "check_median_error_px": 2.491549288,
+ "check_p90_error_px": 4.07577795,
+ "median_corr": 0.575315438,
+ "reverse_exclusion_fraction": 0.188329764,
+ "tests": {
+  "f26v_mirrored": {
+   "visible": {
+    "channel": "R",
+    "sign": -1.0,
+    "dx": 72,
+    "dy": -24,
+    "train": 0.356793956,
+    "test": 0.289971205
+   },
+   "processed": {
+    "channel": "G",
+    "sign": -1.0,
+    "dx": 72,
+    "dy": -24,
+    "train": 0.317337189,
+    "test": 0.267210051
+   }
+  },
+  "f26v_as_is": {
+   "visible": {
+    "channel": "R",
+    "sign": -1.0,
+    "dx": 8,
+    "dy": 160,
+    "train": 0.089166444,
+    "test": 0.067386433
+   },
+   "processed": {
+    "channel": "G",
+    "sign": 1.0,
+    "dx": -136,
+    "dy": -8,
+    "train": 0.079033925,
+    "test": 0.0393088
+   }
+  },
+  "f25v_mirrored": {
+   "visible": {
+    "channel": "R",
+    "sign": -1.0,
+    "dx": -48,
+    "dy": 0,
+    "train": 0.08201414,
+    "test": -0.01580521
+   },
+   "visible_no_reverse": {
+    "channel": "B",
+    "sign": -1.0,
+    "dx": -32,
+    "dy": 16,
+    "train": 0.086179112,
+    "test": -0.004698229
+   },
+   "processed": {
+    "channel": "B",
+    "sign": -1.0,
+    "dx": 24,
+    "dy": -16,
+    "train": 0.039621824,
+    "test": 0.016740478
+   },
+   "processed_no_reverse": {
+    "channel": "R",
+    "sign": -1.0,
+    "dx": 32,
+    "dy": -16,
+    "train": 0.036454644,
+    "test": 0.004000153
+   }
+  },
+  "f25v_as_is": {
+   "visible": {
+    "channel": "B",
+    "sign": -1.0,
+    "dx": 64,
+    "dy": 128,
+    "train": 0.04644063,
+    "test": 0.00346175
+   },
+   "visible_no_reverse": {
+    "channel": "B",
+    "sign": -1.0,
+    "dx": 64,
+    "dy": 128,
+    "train": 0.045681815,
+    "test": -0.001335679
+   },
+   "processed": {
+    "channel": "R",
+    "sign": 1.0,
+    "dx": -160,
+    "dy": 96,
+    "train": 0.038401053,
+    "test": 0.003966107
+   },
+   "processed_no_reverse": {
+    "channel": "B",
+    "sign": 1.0,
+    "dx": -160,
+    "dy": 80,
+    "train": 0.052801336,
+    "test": 0.013901359
+   }
+  },
+  "f93v_mirrored": {
+   "visible": {
+    "channel": "R",
+    "sign": -1.0,
+    "dx": 48,
+    "dy": 0,
+    "train": 0.107615698,
+    "test": -0.01405758
+   },
+   "visible_no_reverse": {
+    "channel": "R",
+    "sign": -1.0,
+    "dx": 160,
+    "dy": -144,
+    "train": 0.085988012,
+    "test": -0.025606421
+   },
+   "processed": {
+    "channel": "G",
+    "sign": -1.0,
+    "dx": -144,
+    "dy": 8,
+    "train": 0.055057603,
+    "test": -0.004704356
+   },
+   "processed_no_reverse": {
+    "channel": "R",
+    "sign": 1.0,
+    "dx": -88,
+    "dy": -32,
+    "train": 0.068784041,
+    "test": -0.003026859
+   }
+  },
+  "f93v_as_is": {
+   "visible": {
+    "channel": "G",
+    "sign": -1.0,
+    "dx": -40,
+    "dy": -32,
+    "train": 0.079712505,
+    "test": -0.014994985
+   },
+   "visible_no_reverse": {
+    "channel": "R",
+    "sign": -1.0,
+    "dx": -136,
+    "dy": -72,
+    "train": 0.09007034,
+    "test": -0.025195161
+   },
+   "processed": {
+    "channel": "G",
+    "sign": 1.0,
+    "dx": 96,
+    "dy": 72,
+    "train": 0.063435135,
+    "test": 0.022602942
+   },
+   "processed_no_reverse": {
+    "channel": "R",
+    "sign": 1.0,
+    "dx": -128,
+    "dy": 120,
+    "train": 0.058457725,
+    "test": -0.000883195
+   }
+  }
+ }
+}

@@ -1,0 +1,456 @@
+{
+ "source": "https://drive.usercontent.google.com/download?id=1yMfk6PBNSQnWvbcigLpMnfUAhKFb9uBl&export=download",
+ "sha256": "025f78184b7ca45aad0de286134daecee901bb103b5c4f27e69aa698b9f22057",
+ "original_hw": [
+  8176,
+  6132
+ ],
+ "processed_hw": [
+  4088,
+  3066
+ ],
+ "coarse": [
+  {
+   "corr": 0.756234139,
+   "scale": 0.93,
+   "X": 780,
+   "Y": 764,
+   "x": 1040.0,
+   "y": 1084.0
+  },
+  {
+   "corr": 0.688828435,
+   "scale": 0.93,
+   "X": 780,
+   "Y": 2140,
+   "x": 1040.0,
+   "y": 2360.0
+  },
+  {
+   "corr": 0.650835527,
+   "scale": 0.93,
+   "X": 1660,
+   "Y": 904,
+   "x": 1860.0,
+   "y": 1216.0
+  }
+ ],
+ "transform": [
+  [
+   0.9338850588,
+   -0.0025826783,
+   314.3961369456
+  ],
+  [
+   0.0002392933,
+   0.9279240955,
+   373.6392060482
+  ]
+ ],
+ "accepted": 178,
+ "candidate_patches": 216,
+ "affine_fit_n": 89,
+ "check_n": 89,
+ "check_median_error_px": 1.440147477,
+ "check_p90_error_px": 3.338311769,
+ "check_median_corr": 0.719926647,
+ "check_above_12px": 0,
+ "zones": {
+  "upper": {
+   "core_px": 670,
+   "background_px": 2700,
+   "yale": {
+    "paper_or_paint": [
+     184.0,
+     151.0,
+     122.0
+    ],
+    "ink": [
+     125.0,
+     94.0,
+     72.0
+    ],
+    "green_channel_difference": 57.0
+   },
+   "lazarus": {
+    "paper_or_paint": [
+     219.0,
+     174.0,
+     109.0
+    ],
+    "ink": [
+     209.0,
+     85.0,
+     47.0
+    ],
+    "green_channel_difference": 89.0
+   },
+   "box": [
+    879,
+    517,
+    924,
+    632
+   ],
+   "local_other_patches": 8,
+   "local_offset": [
+    -0.479855921,
+    4.175778076
+   ],
+   "registered_dark_stroke_corr": 0.829472142,
+   "misplaced_80px": [
+    -0.010765375,
+    0.080678963
+   ]
+  },
+  "upper_clear": {
+   "core_px": 436,
+   "background_px": 2724,
+   "yale": {
+    "paper_or_paint": [
+     203.0,
+     184.0,
+     166.0
+    ],
+    "ink": [
+     128.0,
+     104.0,
+     83.5
+    ],
+    "green_channel_difference": 80.0
+   },
+   "lazarus": {
+    "paper_or_paint": [
+     247.0,
+     231.0,
+     235.0
+    ],
+    "ink": [
+     218.0,
+     104.5,
+     50.0
+    ],
+    "green_channel_difference": 126.5
+   },
+   "box": [
+    743,
+    517,
+    790,
+    632
+   ],
+   "local_other_patches": 8,
+   "local_offset": [
+    -0.479855921,
+    4.639620477
+   ],
+   "registered_dark_stroke_corr": 0.835658182,
+   "misplaced_80px": [
+    0.069830613,
+    0.009555612
+   ]
+  },
+  "lower": {
+   "core_px": 955,
+   "background_px": 281,
+   "yale": {
+    "paper_or_paint": [
+     180.0,
+     145.0,
+     109.0
+    ],
+    "ink": [
+     105.0,
+     82.0,
+     64.0
+    ],
+    "green_channel_difference": 63.0
+   },
+   "lazarus": {
+    "paper_or_paint": [
+     216.0,
+     162.0,
+     74.0
+    ],
+    "ink": [
+     194.0,
+     61.0,
+     38.0
+    ],
+    "green_channel_difference": 101.0
+   },
+   "box": [
+    946,
+    2142,
+    1027,
+    2181
+   ],
+   "local_other_patches": 8,
+   "local_offset": [
+    -1.865187439,
+    -0.000478587
+   ],
+   "registered_dark_stroke_corr": 0.803879201,
+   "misplaced_80px": [
+    0.004382919,
+    0.058043769
+   ]
+  },
+  "lower_clear": {
+   "core_px": 387,
+   "background_px": 349,
+   "yale": {
+    "paper_or_paint": [
+     202.0,
+     184.0,
+     166.0
+    ],
+    "ink": [
+     125.0,
+     105.0,
+     85.0
+    ],
+    "green_channel_difference": 79.0
+   },
+   "lazarus": {
+    "paper_or_paint": [
+     237.0,
+     230.0,
+     223.0
+    ],
+    "ink": [
+     215.0,
+     96.0,
+     54.0
+    ],
+    "green_channel_difference": 134.0
+   },
+   "box": [
+    750,
+    2142,
+    815,
+    2181
+   ],
+   "local_other_patches": 8,
+   "local_offset": [
+    -0.93259372,
+    -0.928163389
+   ],
+   "registered_dark_stroke_corr": 0.777759518,
+   "misplaced_80px": [
+    0.093898441,
+    0.037047539
+   ]
+  },
+  "tail": {
+   "core_px": 0,
+   "background_px": 3905,
+   "yale": {
+    "paper_or_paint": [
+     181.0,
+     146.0,
+     112.0
+    ],
+    "ink": null,
+    "green_channel_difference": null
+   },
+   "lazarus": {
+    "paper_or_paint": [
+     227.0,
+     167.0,
+     76.0
+    ],
+    "ink": null,
+    "green_channel_difference": null
+   },
+   "box": [
+    965,
+    3130,
+    1036,
+    3185
+   ],
+   "local_other_patches": 3,
+   "local_offset": [
+    -1.862604761,
+    -1.856326778
+   ]
+  },
+  "tail_clear": {
+   "core_px": 0,
+   "background_px": 3905,
+   "yale": {
+    "paper_or_paint": [
+     201.0,
+     180.0,
+     158.0
+    ],
+    "ink": null,
+    "green_channel_difference": null
+   },
+   "lazarus": {
+    "paper_or_paint": [
+     243.0,
+     235.0,
+     205.0
+    ],
+    "ink": null,
+    "green_channel_difference": null
+   },
+   "box": [
+    1110,
+    3130,
+    1181,
+    3185
+   ],
+   "local_other_patches": 3,
+   "local_offset": [
+    0.936467737,
+    -0.927684802
+   ]
+  },
+  "flower_left": {
+   "core_px": 0,
+   "background_px": 11000,
+   "yale": {
+    "paper_or_paint": [
+     164.0,
+     136.0,
+     99.0
+    ],
+    "ink": null,
+    "green_channel_difference": null
+   },
+   "lazarus": {
+    "paper_or_paint": [
+     205.0,
+     139.0,
+     48.0
+    ],
+    "ink": null,
+    "green_channel_difference": null
+   },
+   "box": [
+    1350,
+    820,
+    1460,
+    920
+   ],
+   "local_other_patches": 8,
+   "local_offset": [
+    1.866478778,
+    0.464201341
+   ]
+  },
+  "flower_right": {
+   "core_px": 0,
+   "background_px": 10800,
+   "yale": {
+    "paper_or_paint": [
+     181.0,
+     147.0,
+     104.0
+    ],
+    "ink": null,
+    "green_channel_difference": null
+   },
+   "lazarus": {
+    "paper_or_paint": [
+     228.0,
+     165.0,
+     48.0
+    ],
+    "ink": null,
+    "green_channel_difference": null
+   },
+   "box": [
+    1780,
+    770,
+    1900,
+    860
+   ],
+   "local_other_patches": 8,
+   "local_offset": [
+    0.002582678,
+    -0.927924095
+   ]
+  },
+  "leaf": {
+   "core_px": 0,
+   "background_px": 3500,
+   "yale": {
+    "paper_or_paint": [
+     103.0,
+     135.0,
+     116.0
+    ],
+    "ink": null,
+    "green_channel_difference": null
+   },
+   "lazarus": {
+    "paper_or_paint": [
+     87.0,
+     82.0,
+     43.0
+    ],
+    "ink": null,
+    "green_channel_difference": null
+   },
+   "box": [
+    1180,
+    2220,
+    1230,
+    2290
+   ],
+   "local_other_patches": 7,
+   "local_offset": [
+    0.0,
+    -0.927924095
+   ]
+  },
+  "pale": {
+   "core_px": 3669,
+   "background_px": 16967,
+   "yale": {
+    "paper_or_paint": [
+     180.0,
+     173.0,
+     154.0
+    ],
+    "ink": [
+     114.0,
+     100.0,
+     79.0
+    ],
+    "green_channel_difference": 73.0
+   },
+   "lazarus": {
+    "paper_or_paint": [
+     185.0,
+     173.0,
+     154.0
+    ],
+    "ink": [
+     165.0,
+     76.0,
+     41.0
+    ],
+    "green_channel_difference": 97.0
+   },
+   "box": [
+    390,
+    1030,
+    645,
+    1200
+   ],
+   "local_other_patches": 7,
+   "local_offset": [
+    0.93130238,
+    0.927684802
+   ]
+  }
+ },
+ "counterexample": {
+  "bands": 22,
+  "max_abs_difference": 0.0,
+  "equal_after_8bit": true,
+  "opaque_layer_control_mean_difference": 0.429271298
+ }
+}

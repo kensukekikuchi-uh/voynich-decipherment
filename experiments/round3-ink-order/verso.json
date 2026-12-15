@@ -1,0 +1,726 @@
+{
+ "controls": {
+  "f26r_f26v": {
+   "dx": 72,
+   "dy": -24,
+   "train": 0.579733764,
+   "test": 0.517277069,
+   "test_zero_shift": 0.209146054,
+   "strong_area": 13038,
+   "n_fit": 5350,
+   "n_validate": 4841
+  },
+  "f26r_f25v": {
+   "dx": -144,
+   "dy": 96,
+   "train": 0.058926063,
+   "test": 0.007427956,
+   "test_zero_shift": 0.013560001,
+   "strong_area": 20081,
+   "n_fit": 7283,
+   "n_validate": 7578
+  },
+  "f26r_f93v": {
+   "dx": -144,
+   "dy": 24,
+   "train": 0.134652863,
+   "test": 0.061333017,
+   "test_zero_shift": -0.031721056,
+   "strong_area": 7117,
+   "n_fit": 2643,
+   "n_validate": 1421
+  },
+  "f93r_f93v": {
+   "dx": 128,
+   "dy": 16,
+   "train": 0.565224423,
+   "test": 0.441295341,
+   "test_zero_shift": 0.055873127,
+   "strong_area": 7117,
+   "n_fit": 2686,
+   "n_validate": 1385
+  }
+ },
+ "items": {
+  "f10r": {
+   "verso": "f10v",
+   "source": "https://collections.library.yale.edu/iiif/2/1006095/full/full/0/default.jpg",
+   "sha": "5cff25a923f5e8173a2a8ad21ec247d7c9bd090ac379322d5dda4d17be916403",
+   "match": {
+    "dx": 88,
+    "dy": -32,
+    "train": 0.612496098,
+    "test": 0.583688288,
+    "test_zero_shift": 0.085558001,
+    "strong_area": 10358,
+    "n_fit": 4260,
+    "n_validate": 4185
+   },
+   "removed": 0.125969014,
+   "scores": {
+    "strong": {
+     "base": {
+      "pairs": 11,
+      "n": 12,
+      "actual": 0.00018916,
+      "displaced": 0.008202568,
+      "effect": 0.008013408
+     },
+     "closed": {
+      "pairs": 11,
+      "n": 12,
+      "actual": 0.00018916,
+      "displaced": 0.00880813,
+      "effect": 0.00861897
+     }
+    },
+    "remove_reverse": {
+     "base": {
+      "pairs": 11,
+      "n": 12,
+      "actual": 0.000238247,
+      "displaced": 0.003667112,
+      "effect": 0.003428865
+     },
+     "closed": {
+      "pairs": 11,
+      "n": 12,
+      "actual": 0.000238247,
+      "displaced": 0.004035309,
+      "effect": 0.003797062
+     }
+    },
+    "both": {
+     "base": {
+      "pairs": 11,
+      "n": 12,
+      "actual": 0.00018916,
+      "displaced": 0.003271446,
+      "effect": 0.003082286
+     },
+     "closed": {
+      "pairs": 11,
+      "n": 12,
+      "actual": 0.00018916,
+      "displaced": 0.003650887,
+      "effect": 0.003461727
+     }
+    }
+   }
+  },
+  "f13r": {
+   "verso": "f13v",
+   "source": "https://collections.library.yale.edu/iiif/2/1006099/full/full/0/default.jpg",
+   "sha": "79ac3ff85ed178229cd4bafc6332c606684dd0eba37221758a7ec430c86544f0",
+   "match": {
+    "dx": -48,
+    "dy": -40,
+    "train": 0.544682995,
+    "test": 0.577653149,
+    "test_zero_shift": 0.189774114,
+    "strong_area": 6164,
+    "n_fit": 2239,
+    "n_validate": 1684
+   },
+   "removed": 0.12361782,
+   "scores": {
+    "strong": {
+     "base": {
+      "pairs": 9,
+      "n": 10,
+      "actual": 0.0,
+      "displaced": 0.0,
+      "effect": 0.0
+     },
+     "closed": {
+      "pairs": 9,
+      "n": 10,
+      "actual": 0.0,
+      "displaced": 0.0,
+      "effect": 0.0
+     }
+    },
+    "remove_reverse": {
+     "base": {
+      "pairs": 9,
+      "n": 10,
+      "actual": 0.0,
+      "displaced": 1.0405e-05,
+      "effect": 1.0405e-05
+     },
+     "closed": {
+      "pairs": 9,
+      "n": 10,
+      "actual": 0.0,
+      "displaced": 1.0405e-05,
+      "effect": 1.0405e-05
+     }
+    },
+    "both": {
+     "base": {
+      "pairs": 9,
+      "n": 10,
+      "actual": 0.0,
+      "displaced": 0.0,
+      "effect": 0.0
+     },
+     "closed": {
+      "pairs": 9,
+      "n": 10,
+      "actual": 0.0,
+      "displaced": 0.0,
+      "effect": 0.0
+     }
+    }
+   }
+  },
+  "f18r": {
+   "verso": "f18v",
+   "source": "https://collections.library.yale.edu/iiif/2/1006109/full/full/0/default.jpg",
+   "sha": "a0f14ccc11f76d832def734e32e33dccea82222e0b198ac3d73c93e8d1fcc47f",
+   "match": {
+    "dx": 64,
+    "dy": -16,
+    "train": 0.469257727,
+    "test": 0.491913153,
+    "test_zero_shift": 0.239591368,
+    "strong_area": 11917,
+    "n_fit": 3269,
+    "n_validate": 4520
+   },
+   "removed": 0.179163985,
+   "scores": {
+    "strong": {
+     "base": {
+      "pairs": 12,
+      "n": 13,
+      "actual": 0.0,
+      "displaced": 0.002101927,
+      "effect": 0.002101927
+     },
+     "closed": {
+      "pairs": 12,
+      "n": 13,
+      "actual": 0.0,
+      "displaced": 0.002130767,
+      "effect": 0.002130767
+     }
+    },
+    "remove_reverse": {
+     "base": {
+      "pairs": 12,
+      "n": 13,
+      "actual": 0.007728213,
+      "displaced": 0.015303617,
+      "effect": 0.007575404
+     },
+     "closed": {
+      "pairs": 12,
+      "n": 13,
+      "actual": 0.013500709,
+      "displaced": 0.025408599,
+      "effect": 0.01190789
+     }
+    },
+    "both": {
+     "base": {
+      "pairs": 12,
+      "n": 13,
+      "actual": 0.0,
+      "displaced": 0.001622805,
+      "effect": 0.001622805
+     },
+     "closed": {
+      "pairs": 12,
+      "n": 13,
+      "actual": 0.0,
+      "displaced": 0.001648083,
+      "effect": 0.001648083
+     }
+    }
+   }
+  },
+  "f22r": {
+   "verso": "f22v",
+   "source": "https://collections.library.yale.edu/iiif/2/1006117/full/full/0/default.jpg",
+   "sha": "0243271c28759a1a45350cd058270a12ea131860652cf1a3f7c14e47fe4ed6b2",
+   "match": {
+    "dx": -40,
+    "dy": -56,
+    "train": 0.641142721,
+    "test": 0.578317079,
+    "test_zero_shift": 0.140559688,
+    "strong_area": 5509,
+    "n_fit": 2588,
+    "n_validate": 2092
+   },
+   "removed": 0.11554615,
+   "scores": {
+    "strong": {
+     "base": {
+      "pairs": 11,
+      "n": 13,
+      "actual": 0.0,
+      "displaced": 0.002035483,
+      "effect": 0.002035483
+     },
+     "closed": {
+      "pairs": 11,
+      "n": 13,
+      "actual": 0.0,
+      "displaced": 0.002077191,
+      "effect": 0.002077191
+     }
+    },
+    "remove_reverse": {
+     "base": {
+      "pairs": 11,
+      "n": 13,
+      "actual": 2.9292e-05,
+      "displaced": 0.002523798,
+      "effect": 0.002494506
+     },
+     "closed": {
+      "pairs": 11,
+      "n": 13,
+      "actual": 2.9292e-05,
+      "displaced": 0.003008525,
+      "effect": 0.002979233
+     }
+    },
+    "both": {
+     "base": {
+      "pairs": 11,
+      "n": 13,
+      "actual": 0.0,
+      "displaced": 0.001320596,
+      "effect": 0.001320596
+     },
+     "closed": {
+      "pairs": 11,
+      "n": 13,
+      "actual": 0.0,
+      "displaced": 0.001344836,
+      "effect": 0.001344836
+     }
+    }
+   }
+  },
+  "f29r": {
+   "verso": "f29v",
+   "source": "https://collections.library.yale.edu/iiif/2/1006131/full/full/0/default.jpg",
+   "sha": "1739f36ccfddb9121b2acec4faea712136aeeb4ad5fb2889ba5484549d791503",
+   "match": {
+    "dx": -16,
+    "dy": -8,
+    "train": 0.513883524,
+    "test": 0.545496061,
+    "test_zero_shift": 0.464825506,
+    "strong_area": 2384,
+    "n_fit": 982,
+    "n_validate": 1299
+   },
+   "removed": 0.050823937,
+   "scores": {
+    "strong": {
+     "base": {
+      "pairs": 8,
+      "n": 9,
+      "actual": 0.0,
+      "displaced": 0.0,
+      "effect": 0.0
+     },
+     "closed": {
+      "pairs": 8,
+      "n": 9,
+      "actual": 0.0,
+      "displaced": 0.0,
+      "effect": 0.0
+     }
+    },
+    "remove_reverse": {
+     "base": {
+      "pairs": 8,
+      "n": 9,
+      "actual": 0.0,
+      "displaced": 0.0,
+      "effect": 0.0
+     },
+     "closed": {
+      "pairs": 8,
+      "n": 9,
+      "actual": 0.0,
+      "displaced": 0.0,
+      "effect": 0.0
+     }
+    },
+    "both": {
+     "base": {
+      "pairs": 8,
+      "n": 9,
+      "actual": 0.0,
+      "displaced": 0.0,
+      "effect": 0.0
+     },
+     "closed": {
+      "pairs": 8,
+      "n": 9,
+      "actual": 0.0,
+      "displaced": 0.0,
+      "effect": 0.0
+     }
+    }
+   }
+  },
+  "f35r": {
+   "verso": "f35v",
+   "source": "https://collections.library.yale.edu/iiif/2/1006143/full/full/0/default.jpg",
+   "sha": "564412e99b04406f51afe2c8f9ab20320518b3e71b91deee48fb16ee1ad3ffbd",
+   "match": {
+    "dx": 56,
+    "dy": -8,
+    "train": 0.57535687,
+    "test": 0.436361522,
+    "test_zero_shift": 0.102361093,
+    "strong_area": 13459,
+    "n_fit": 4101,
+    "n_validate": 7044
+   },
+   "removed": 0.20036504,
+   "scores": {
+    "strong": {
+     "base": {
+      "pairs": 13,
+      "n": 15,
+      "actual": 0.0,
+      "displaced": 0.005809798,
+      "effect": 0.005809798
+     },
+     "closed": {
+      "pairs": 13,
+      "n": 15,
+      "actual": 0.0,
+      "displaced": 0.006125462,
+      "effect": 0.006125462
+     }
+    },
+    "remove_reverse": {
+     "base": {
+      "pairs": 13,
+      "n": 15,
+      "actual": 0.000798847,
+      "displaced": 0.00777959,
+      "effect": 0.006980743
+     },
+     "closed": {
+      "pairs": 13,
+      "n": 15,
+      "actual": 0.001164775,
+      "displaced": 0.008362242,
+      "effect": 0.007197467
+     }
+    },
+    "both": {
+     "base": {
+      "pairs": 13,
+      "n": 15,
+      "actual": 0.0,
+      "displaced": 0.005809798,
+      "effect": 0.005809798
+     },
+     "closed": {
+      "pairs": 13,
+      "n": 15,
+      "actual": 0.0,
+      "displaced": 0.006125462,
+      "effect": 0.006125462
+     }
+    }
+   }
+  },
+  "f44r": {
+   "verso": "f44v",
+   "source": "https://collections.library.yale.edu/iiif/2/1006161/full/full/0/default.jpg",
+   "sha": "dd57f4055f9c933913cf550f76b2786cdeeeeea74fd9641c55f148903e4cd3db",
+   "match": {
+    "dx": 0,
+    "dy": -32,
+    "train": 0.392271235,
+    "test": 0.589835209,
+    "test_zero_shift": 0.43337265,
+    "strong_area": 7821,
+    "n_fit": 4946,
+    "n_validate": 2712
+   },
+   "removed": 0.089474015,
+   "scores": {
+    "strong": {
+     "base": {
+      "pairs": 8,
+      "n": 11,
+      "actual": 0.000170742,
+      "displaced": 0.003360147,
+      "effect": 0.003189405
+     },
+     "closed": {
+      "pairs": 8,
+      "n": 11,
+      "actual": 0.000170742,
+      "displaced": 0.003851672,
+      "effect": 0.00368093
+     }
+    },
+    "remove_reverse": {
+     "base": {
+      "pairs": 8,
+      "n": 11,
+      "actual": 0.000267004,
+      "displaced": 0.004482273,
+      "effect": 0.00421527
+     },
+     "closed": {
+      "pairs": 8,
+      "n": 11,
+      "actual": 0.000267004,
+      "displaced": 0.00504809,
+      "effect": 0.004781086
+     }
+    },
+    "both": {
+     "base": {
+      "pairs": 8,
+      "n": 11,
+      "actual": 0.000170742,
+      "displaced": 0.003360147,
+      "effect": 0.003189405
+     },
+     "closed": {
+      "pairs": 8,
+      "n": 11,
+      "actual": 0.000170742,
+      "displaced": 0.003851672,
+      "effect": 0.00368093
+     }
+    }
+   }
+  },
+  "f51r": {
+   "verso": "f51v",
+   "source": "https://collections.library.yale.edu/iiif/2/1006175/full/full/0/default.jpg",
+   "sha": "7e794abb1dfddce9f2cee013a7f1aaec880b86e884ae17298354863b0108734e",
+   "match": {
+    "dx": 64,
+    "dy": -16,
+    "train": 0.556722082,
+    "test": 0.587488483,
+    "test_zero_shift": 0.204517141,
+    "strong_area": 11712,
+    "n_fit": 4731,
+    "n_validate": 6083
+   },
+   "removed": 0.175855548,
+   "scores": {
+    "strong": {
+     "base": {
+      "pairs": 14,
+      "n": 15,
+      "actual": 0.000207574,
+      "displaced": 0.000712389,
+      "effect": 0.000504815
+     },
+     "closed": {
+      "pairs": 14,
+      "n": 15,
+      "actual": 0.00021334,
+      "displaced": 0.000726108,
+      "effect": 0.000512768
+     }
+    },
+    "remove_reverse": {
+     "base": {
+      "pairs": 14,
+      "n": 15,
+      "actual": 0.0001044,
+      "displaced": 0.00055913,
+      "effect": 0.00045473
+     },
+     "closed": {
+      "pairs": 14,
+      "n": 15,
+      "actual": 0.0001044,
+      "displaced": 0.000563454,
+      "effect": 0.000459054
+     }
+    },
+    "both": {
+     "base": {
+      "pairs": 14,
+      "n": 15,
+      "actual": 9.0333e-05,
+      "displaced": 0.000450207,
+      "effect": 0.000359874
+     },
+     "closed": {
+      "pairs": 14,
+      "n": 15,
+      "actual": 9.6099e-05,
+      "displaced": 0.000459502,
+      "effect": 0.000363403
+     }
+    }
+   }
+  }
+ },
+ "totals": {
+  "strong": {
+   "base": {
+    "leaf": {
+     "n": 8,
+     "same": 2,
+     "positive": 6,
+     "mean": 0.002706854,
+     "extreme": 4,
+     "permutations": 256,
+     "p_upper": 0.015625
+    },
+    "quire": {
+     "n": 6,
+     "same": 1,
+     "positive": 5,
+     "mean": 0.002596571,
+     "extreme": 2,
+     "permutations": 64,
+     "p_upper": 0.03125
+    },
+    "original": 7.0935e-05,
+    "shifted": 0.002777789,
+    "adjacent_pairs": 86,
+    "n_rows": 98
+   },
+   "closed": {
+    "leaf": {
+     "n": 8,
+     "same": 2,
+     "positive": 6,
+     "mean": 0.002893261,
+     "extreme": 4,
+     "permutations": 256,
+     "p_upper": 0.015625
+    },
+    "quire": {
+     "n": 6,
+     "same": 1,
+     "positive": 5,
+     "mean": 0.002788771,
+     "extreme": 2,
+     "permutations": 64,
+     "p_upper": 0.03125
+    },
+    "original": 7.1655e-05,
+    "shifted": 0.002964916,
+    "adjacent_pairs": 86,
+    "n_rows": 98
+   }
+  },
+  "remove_reverse": {
+   "base": {
+    "leaf": {
+     "n": 8,
+     "same": 1,
+     "positive": 7,
+     "mean": 0.00314499,
+     "extreme": 2,
+     "permutations": 256,
+     "p_upper": 0.0078125
+    },
+    "quire": {
+     "n": 6,
+     "same": 1,
+     "positive": 5,
+     "mean": 0.003067555,
+     "extreme": 2,
+     "permutations": 64,
+     "p_upper": 0.03125
+    },
+    "original": 0.00114575,
+    "shifted": 0.004290741,
+    "adjacent_pairs": 86,
+    "n_rows": 98
+   },
+   "closed": {
+    "leaf": {
+     "n": 8,
+     "same": 1,
+     "positive": 7,
+     "mean": 0.003891525,
+     "extreme": 2,
+     "permutations": 256,
+     "p_upper": 0.0078125
+    },
+    "quire": {
+     "n": 6,
+     "same": 1,
+     "positive": 5,
+     "mean": 0.003630817,
+     "extreme": 2,
+     "permutations": 64,
+     "p_upper": 0.03125
+    },
+    "original": 0.001913053,
+    "shifted": 0.005804578,
+    "adjacent_pairs": 86,
+    "n_rows": 98
+   }
+  },
+  "both": {
+   "base": {
+    "leaf": {
+     "n": 8,
+     "same": 2,
+     "positive": 6,
+     "mean": 0.001923096,
+     "extreme": 4,
+     "permutations": 256,
+     "p_upper": 0.015625
+    },
+    "quire": {
+     "n": 6,
+     "same": 1,
+     "positive": 5,
+     "mean": 0.002061987,
+     "extreme": 2,
+     "permutations": 64,
+     "p_upper": 0.03125
+    },
+    "original": 5.6279e-05,
+    "shifted": 0.001979375,
+    "adjacent_pairs": 86,
+    "n_rows": 98
+   },
+   "closed": {
+    "leaf": {
+     "n": 8,
+     "same": 2,
+     "positive": 6,
+     "mean": 0.002078055,
+     "extreme": 4,
+     "permutations": 256,
+     "p_upper": 0.015625
+    },
+    "quire": {
+     "n": 6,
+     "same": 1,
+     "positive": 5,
+     "mean": 0.002232853,
+     "extreme": 2,
+     "permutations": 64,
+     "p_upper": 0.03125
+    },
+    "original": 5.7e-05,
+    "shifted": 0.002135055,
+    "adjacent_pairs": 86,
+    "n_rows": 98
+   }
+  }
+ }
+}
