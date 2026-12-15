@@ -1,0 +1,593 @@
+{
+  "LSI": {
+    "eva_alphabet": "acdefghiklmnopqrstvxyz",
+    "counts": {
+      "a": 14245,
+      "b": 0,
+      "c": 13273,
+      "d": 12937,
+      "e": 20004,
+      "f": 503,
+      "g": 95,
+      "h": 17808,
+      "i": 11705,
+      "j": 0,
+      "k": 10902,
+      "l": 10486,
+      "m": 1114,
+      "n": 6126,
+      "o": 25359,
+      "p": 1625,
+      "q": 5411,
+      "r": 7427,
+      "s": 7364,
+      "t": 6918,
+      "u": 0,
+      "v": 9,
+      "w": 0,
+      "x": 35,
+      "y": 17608,
+      "z": 2
+    },
+    "fixture": {
+      "exact": {
+        "supported": "ABDFG",
+        "joint": 5,
+        "role_score": 0,
+        "fixture": {
+          "A": {
+            "phrase": "lešnaki",
+            "source": [
+              "leshnaqi"
+            ],
+            "returns": [
+              "lešnaki"
+            ],
+            "edits": 0
+          },
+          "B": {
+            "phrase": "prah",
+            "source": [
+              "prah"
+            ],
+            "returns": [
+              "prah"
+            ],
+            "edits": 0
+          },
+          "D": {
+            "phrase": "prsteh",
+            "source": [
+              "prkeh"
+            ],
+            "returns": [
+              "prsteh"
+            ],
+            "edits": 0
+          },
+          "F": {
+            "phrase": "vre",
+            "source": [
+              "vre"
+            ],
+            "returns": [
+              "vre"
+            ],
+            "edits": 0
+          },
+          "G": {
+            "phrase": "devet krat",
+            "source": [
+              "devet",
+              "qrat"
+            ],
+            "returns": [
+              "devet",
+              "krat"
+            ],
+            "edits": 0
+          }
+        }
+      },
+      "soft": {
+        "supported": "ABCDEFG",
+        "joint": 7,
+        "role_score": 7,
+        "fixture": {
+          "A": {
+            "phrase": "lešnaki",
+            "source": [
+              "leshnaqi"
+            ],
+            "returns": [
+              "lešnaki"
+            ],
+            "edits": 0
+          },
+          "B": {
+            "phrase": "prah",
+            "source": [
+              "prah"
+            ],
+            "returns": [
+              "prah"
+            ],
+            "edits": 0
+          },
+          "C": {
+            "phrase": "žafrana",
+            "source": [
+              "afrana"
+            ],
+            "returns": [
+              "afrana"
+            ],
+            "edits": 1
+          },
+          "D": {
+            "phrase": "prsteh",
+            "source": [
+              "prkeh"
+            ],
+            "returns": [
+              "prsteh"
+            ],
+            "edits": 0
+          },
+          "E": {
+            "phrase": "belim vinom",
+            "source": [
+              "elim",
+              "vinom"
+            ],
+            "returns": [
+              "elim",
+              "vinom"
+            ],
+            "edits": 1
+          },
+          "F": {
+            "phrase": "vre",
+            "source": [
+              "vre"
+            ],
+            "returns": [
+              "vre"
+            ],
+            "edits": 0
+          },
+          "G": {
+            "phrase": "devet krat",
+            "source": [
+              "devet",
+              "qrat"
+            ],
+            "returns": [
+              "devet",
+              "krat"
+            ],
+            "edits": 0
+          }
+        }
+      },
+      "bilingual_sensitivity_fixture": [
+        [
+          "cilidonie",
+          "cilidonie"
+        ],
+        [
+          "rosopak",
+          "rosopast"
+        ]
+      ]
+    },
+    "batch_out_overbound_ascii": "abcdeghijklmnopqrstuvwxzš",
+    "direct_out_overbound_ascii": "abcdefghijklmnopqrstuvwxyzš"
+  },
+  "IT": {
+    "eva_alphabet": "acdefghiklmnopqrstvxyz",
+    "counts": {
+      "a": 14251,
+      "b": 0,
+      "c": 13276,
+      "d": 12940,
+      "e": 20007,
+      "f": 503,
+      "g": 95,
+      "h": 17811,
+      "i": 11707,
+      "j": 0,
+      "k": 10906,
+      "l": 10492,
+      "m": 1114,
+      "n": 6127,
+      "o": 25368,
+      "p": 1627,
+      "q": 5414,
+      "r": 7429,
+      "s": 7364,
+      "t": 6921,
+      "u": 0,
+      "v": 9,
+      "w": 0,
+      "x": 35,
+      "y": 17611,
+      "z": 2
+    },
+    "fixture": {
+      "exact": {
+        "supported": "ABDFG",
+        "joint": 5,
+        "role_score": 0,
+        "fixture": {
+          "A": {
+            "phrase": "lešnaki",
+            "source": [
+              "leshnaqi"
+            ],
+            "returns": [
+              "lešnaki"
+            ],
+            "edits": 0
+          },
+          "B": {
+            "phrase": "prah",
+            "source": [
+              "prah"
+            ],
+            "returns": [
+              "prah"
+            ],
+            "edits": 0
+          },
+          "D": {
+            "phrase": "prsteh",
+            "source": [
+              "prkeh"
+            ],
+            "returns": [
+              "prsteh"
+            ],
+            "edits": 0
+          },
+          "F": {
+            "phrase": "vre",
+            "source": [
+              "vre"
+            ],
+            "returns": [
+              "vre"
+            ],
+            "edits": 0
+          },
+          "G": {
+            "phrase": "devet krat",
+            "source": [
+              "devet",
+              "qrat"
+            ],
+            "returns": [
+              "devet",
+              "krat"
+            ],
+            "edits": 0
+          }
+        }
+      },
+      "soft": {
+        "supported": "ABCDEFG",
+        "joint": 7,
+        "role_score": 7,
+        "fixture": {
+          "A": {
+            "phrase": "lešnaki",
+            "source": [
+              "leshnaqi"
+            ],
+            "returns": [
+              "lešnaki"
+            ],
+            "edits": 0
+          },
+          "B": {
+            "phrase": "prah",
+            "source": [
+              "prah"
+            ],
+            "returns": [
+              "prah"
+            ],
+            "edits": 0
+          },
+          "C": {
+            "phrase": "žafrana",
+            "source": [
+              "afrana"
+            ],
+            "returns": [
+              "afrana"
+            ],
+            "edits": 1
+          },
+          "D": {
+            "phrase": "prsteh",
+            "source": [
+              "prkeh"
+            ],
+            "returns": [
+              "prsteh"
+            ],
+            "edits": 0
+          },
+          "E": {
+            "phrase": "belim vinom",
+            "source": [
+              "elim",
+              "vinom"
+            ],
+            "returns": [
+              "elim",
+              "vinom"
+            ],
+            "edits": 1
+          },
+          "F": {
+            "phrase": "vre",
+            "source": [
+              "vre"
+            ],
+            "returns": [
+              "vre"
+            ],
+            "edits": 0
+          },
+          "G": {
+            "phrase": "devet krat",
+            "source": [
+              "devet",
+              "qrat"
+            ],
+            "returns": [
+              "devet",
+              "krat"
+            ],
+            "edits": 0
+          }
+        }
+      },
+      "bilingual_sensitivity_fixture": [
+        [
+          "cilidonie",
+          "cilidonie"
+        ],
+        [
+          "rosopak",
+          "rosopast"
+        ]
+      ]
+    },
+    "batch_out_overbound_ascii": "abcdeghijklmnopqrstuvwxzš",
+    "direct_out_overbound_ascii": "abcdefghijklmnopqrstuvwxyzš"
+  },
+  "ZL": {
+    "eva_alphabet": "abcdefghijklmnopqrstuvxyz",
+    "counts": {
+      "a": 13999,
+      "b": 13,
+      "c": 12592,
+      "d": 12609,
+      "e": 19600,
+      "f": 443,
+      "g": 117,
+      "h": 16976,
+      "i": 11399,
+      "j": 9,
+      "k": 10550,
+      "l": 10298,
+      "m": 1005,
+      "n": 5998,
+      "o": 24294,
+      "p": 1559,
+      "q": 5284,
+      "r": 7128,
+      "s": 6984,
+      "t": 6612,
+      "u": 7,
+      "v": 10,
+      "w": 0,
+      "x": 27,
+      "y": 17093,
+      "z": 7
+    },
+    "fixture": {
+      "exact": {
+        "supported": "ABDEFGH",
+        "joint": 7,
+        "role_score": 0,
+        "fixture": {
+          "A": {
+            "phrase": "lešnaki",
+            "source": [
+              "leshnaqi"
+            ],
+            "returns": [
+              "lešnaki"
+            ],
+            "edits": 0
+          },
+          "B": {
+            "phrase": "muntare",
+            "source": [
+              "muntare"
+            ],
+            "returns": [
+              "muntare"
+            ],
+            "edits": 0
+          },
+          "D": {
+            "phrase": "prsteh",
+            "source": [
+              "prkeh"
+            ],
+            "returns": [
+              "prsteh"
+            ],
+            "edits": 0
+          },
+          "E": {
+            "phrase": "belim vinom",
+            "source": [
+              "belim",
+              "vinom"
+            ],
+            "returns": [
+              "belim",
+              "vinom"
+            ],
+            "edits": 0
+          },
+          "F": {
+            "phrase": "ognju",
+            "source": [
+              "ognju"
+            ],
+            "returns": [
+              "ognju"
+            ],
+            "edits": 0
+          },
+          "G": {
+            "phrase": "devet krat",
+            "source": [
+              "devet",
+              "qrat"
+            ],
+            "returns": [
+              "devet",
+              "krat"
+            ],
+            "edits": 0
+          },
+          "H": {
+            "phrase": "devet jutar",
+            "source": [
+              "devet",
+              "jutar"
+            ],
+            "returns": [
+              "devet",
+              "jutar"
+            ],
+            "edits": 0
+          }
+        }
+      },
+      "soft": {
+        "supported": "ABCDEFGH",
+        "joint": 8,
+        "role_score": 8,
+        "fixture": {
+          "A": {
+            "phrase": "lešnaki",
+            "source": [
+              "leshnaqi"
+            ],
+            "returns": [
+              "lešnaki"
+            ],
+            "edits": 0
+          },
+          "B": {
+            "phrase": "muntare",
+            "source": [
+              "muntare"
+            ],
+            "returns": [
+              "muntare"
+            ],
+            "edits": 0
+          },
+          "C": {
+            "phrase": "žafrana",
+            "source": [
+              "afrana"
+            ],
+            "returns": [
+              "afrana"
+            ],
+            "edits": 1
+          },
+          "D": {
+            "phrase": "prsteh",
+            "source": [
+              "prkeh"
+            ],
+            "returns": [
+              "prsteh"
+            ],
+            "edits": 0
+          },
+          "E": {
+            "phrase": "belim vinom",
+            "source": [
+              "belim",
+              "vinom"
+            ],
+            "returns": [
+              "belim",
+              "vinom"
+            ],
+            "edits": 0
+          },
+          "F": {
+            "phrase": "ognju",
+            "source": [
+              "ognju"
+            ],
+            "returns": [
+              "ognju"
+            ],
+            "edits": 0
+          },
+          "G": {
+            "phrase": "devet krat",
+            "source": [
+              "devet",
+              "qrat"
+            ],
+            "returns": [
+              "devet",
+              "krat"
+            ],
+            "edits": 0
+          },
+          "H": {
+            "phrase": "devet jutar",
+            "source": [
+              "devet",
+              "jutar"
+            ],
+            "returns": [
+              "devet",
+              "jutar"
+            ],
+            "edits": 0
+          }
+        }
+      },
+      "bilingual_sensitivity_fixture": [
+        [
+          "cilidonie",
+          "cilidonie"
+        ],
+        [
+          "rosopak",
+          "rosopast"
+        ]
+      ]
+    },
+    "batch_out_overbound_ascii": "abcdeghijklmnopqrstuvwxzš",
+    "direct_out_overbound_ascii": "abcdefghijklmnopqrstuvwxyzš"
+  }
+}

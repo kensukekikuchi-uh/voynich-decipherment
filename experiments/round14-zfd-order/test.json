@@ -1,0 +1,1539 @@
+{
+  "known_bilingual": [
+    [
+      12,
+      "cilidonie",
+      "rosopastь",
+      [
+        1
+      ]
+    ],
+    [
+      12,
+      "cilidoniê",
+      "rosopastь",
+      [
+        1
+      ]
+    ]
+  ],
+  "other_genre_same_domain": {
+    "n": 12985,
+    "one": {
+      "best": 1,
+      "score_dist": {
+        "0": 79,
+        "1": 1
+      },
+      "best_with_roles": 0,
+      "slot_events": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 0,
+        "H": 0
+      },
+      "unknown": 0,
+      "first_best": [
+        [
+          10,
+          [
+            [
+              "B",
+              170,
+              170
+            ]
+          ]
+        ]
+      ],
+      "gate_candidates": [],
+      "bilingual": {
+        "first": 0,
+        "last": 0,
+        "pairs": 0
+      },
+      "first_pairs": []
+    },
+    "exact": {
+      "best": 0,
+      "score_dist": {
+        "0": 80
+      },
+      "best_with_roles": 0,
+      "slot_events": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 0,
+        "H": 0
+      },
+      "unknown": 0,
+      "first_best": [
+        [
+          1,
+          []
+        ],
+        [
+          2,
+          []
+        ]
+      ],
+      "gate_candidates": [],
+      "bilingual": {
+        "first": 0,
+        "last": 0,
+        "pairs": 0
+      },
+      "first_pairs": []
+    }
+  },
+  "LSI": {
+    "input": {
+      "chosen_lines": {
+        "H": 5215
+      },
+      "duplicate_replaced": [
+        [
+          "f112v",
+          "44",
+          "H",
+          "H"
+        ]
+      ],
+      "total_loci": 5215
+    },
+    "pages": 225,
+    "nonempty": 225,
+    "n": 37911,
+    "modes": {
+      "recipe_CRO": {
+        "alphabet": "acdefghiklmnoprstvxyzš",
+        "known_forms": 7958,
+        "exact": {
+          "best": 0,
+          "score_dist": {
+            "0": 225
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 162,
+          "first_best": [
+            [
+              "f1r",
+              []
+            ],
+            [
+              "f1v",
+              []
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "one": {
+          "best": 0,
+          "score_dist": {
+            "0": 225
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 162,
+          "first_best": [
+            [
+              "f1r",
+              []
+            ],
+            [
+              "f1v",
+              []
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "any_unknown_one": {
+          "best": 8,
+          "score_dist": {
+            "0": 165,
+            "1": 37,
+            "2": 12,
+            "3": 3,
+            "5": 6,
+            "7": 1,
+            "8": 1
+          },
+          "best_with_roles": 8,
+          "slot_events": {
+            "A": 162,
+            "B": 162,
+            "C": 162,
+            "D": 183,
+            "E": 21,
+            "F": 162,
+            "G": 21,
+            "H": 21
+          },
+          "unknown": 162,
+          "first_best": [
+            [
+              "f57v",
+              [
+                [
+                  "A",
+                  62,
+                  62
+                ],
+                [
+                  "B",
+                  65,
+                  65
+                ],
+                [
+                  "C",
+                  66,
+                  66
+                ],
+                [
+                  "D",
+                  69,
+                  69
+                ],
+                [
+                  "E",
+                  82,
+                  83
+                ],
+                [
+                  "F",
+                  86,
+                  86
+                ],
+                [
+                  "G",
+                  99,
+                  100
+                ],
+                [
+                  "H",
+                  116,
+                  117
+                ]
+              ]
+            ]
+          ],
+          "gate_candidates": [
+            "f57v",
+            "f101v"
+          ],
+          "bilingual": {
+            "first": 162,
+            "last": 162,
+            "pairs": 2
+          },
+          "first_pairs": [
+            [
+              "f1r",
+              [
+                169,
+                196
+              ]
+            ]
+          ]
+        }
+      },
+      "batch_ZFD": {
+        "alphabet": "acdeghiklmnopqrstvxzš",
+        "known_forms": 7668,
+        "exact": {
+          "best": 0,
+          "score_dist": {
+            "0": 225
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 162,
+          "first_best": [
+            [
+              "f1r",
+              []
+            ],
+            [
+              "f1v",
+              []
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "one": {
+          "best": 1,
+          "score_dist": {
+            "0": 222,
+            "1": 3
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 3,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 162,
+          "first_best": [
+            [
+              "f1r",
+              [
+                [
+                  "B",
+                  185,
+                  185
+                ]
+              ]
+            ],
+            [
+              "f33r",
+              [
+                [
+                  "B",
+                  40,
+                  40
+                ]
+              ]
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "any_unknown_one": {
+          "best": 8,
+          "score_dist": {
+            "0": 163,
+            "1": 39,
+            "2": 12,
+            "3": 3,
+            "5": 6,
+            "7": 1,
+            "8": 1
+          },
+          "best_with_roles": 8,
+          "slot_events": {
+            "A": 162,
+            "B": 165,
+            "C": 162,
+            "D": 183,
+            "E": 21,
+            "F": 162,
+            "G": 21,
+            "H": 21
+          },
+          "unknown": 162,
+          "first_best": [
+            [
+              "f57v",
+              [
+                [
+                  "A",
+                  62,
+                  62
+                ],
+                [
+                  "B",
+                  65,
+                  65
+                ],
+                [
+                  "C",
+                  66,
+                  66
+                ],
+                [
+                  "D",
+                  69,
+                  69
+                ],
+                [
+                  "E",
+                  82,
+                  83
+                ],
+                [
+                  "F",
+                  86,
+                  86
+                ],
+                [
+                  "G",
+                  99,
+                  100
+                ],
+                [
+                  "H",
+                  116,
+                  117
+                ]
+              ]
+            ]
+          ],
+          "gate_candidates": [
+            "f57v",
+            "f101v"
+          ],
+          "bilingual": {
+            "first": 162,
+            "last": 162,
+            "pairs": 2
+          },
+          "first_pairs": [
+            [
+              "f1r",
+              [
+                169,
+                196
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "LSI+44a": {
+    "input": {
+      "chosen_lines": {
+        "H": 5216
+      },
+      "duplicate_replaced": [],
+      "total_loci": 5216
+    },
+    "pages": 225,
+    "nonempty": 225,
+    "n": 37920,
+    "modes": {
+      "recipe_CRO": {
+        "alphabet": "acdefghiklmnoprstvxyzš",
+        "known_forms": 7961,
+        "exact": {
+          "best": 0,
+          "score_dist": {
+            "0": 225
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 162,
+          "first_best": [
+            [
+              "f1r",
+              []
+            ],
+            [
+              "f1v",
+              []
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "one": {
+          "best": 0,
+          "score_dist": {
+            "0": 225
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 162,
+          "first_best": [
+            [
+              "f1r",
+              []
+            ],
+            [
+              "f1v",
+              []
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "any_unknown_one": {
+          "best": 8,
+          "score_dist": {
+            "0": 165,
+            "1": 37,
+            "2": 12,
+            "3": 3,
+            "5": 6,
+            "7": 1,
+            "8": 1
+          },
+          "best_with_roles": 8,
+          "slot_events": {
+            "A": 162,
+            "B": 162,
+            "C": 162,
+            "D": 183,
+            "E": 21,
+            "F": 162,
+            "G": 21,
+            "H": 21
+          },
+          "unknown": 162,
+          "first_best": [
+            [
+              "f57v",
+              [
+                [
+                  "A",
+                  62,
+                  62
+                ],
+                [
+                  "B",
+                  65,
+                  65
+                ],
+                [
+                  "C",
+                  66,
+                  66
+                ],
+                [
+                  "D",
+                  69,
+                  69
+                ],
+                [
+                  "E",
+                  82,
+                  83
+                ],
+                [
+                  "F",
+                  86,
+                  86
+                ],
+                [
+                  "G",
+                  99,
+                  100
+                ],
+                [
+                  "H",
+                  116,
+                  117
+                ]
+              ]
+            ]
+          ],
+          "gate_candidates": [
+            "f57v",
+            "f101v"
+          ],
+          "bilingual": {
+            "first": 162,
+            "last": 162,
+            "pairs": 2
+          },
+          "first_pairs": [
+            [
+              "f1r",
+              [
+                169,
+                196
+              ]
+            ]
+          ]
+        }
+      },
+      "batch_ZFD": {
+        "alphabet": "acdeghiklmnopqrstvxzš",
+        "known_forms": 7671,
+        "exact": {
+          "best": 0,
+          "score_dist": {
+            "0": 225
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 162,
+          "first_best": [
+            [
+              "f1r",
+              []
+            ],
+            [
+              "f1v",
+              []
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "one": {
+          "best": 1,
+          "score_dist": {
+            "0": 222,
+            "1": 3
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 3,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 162,
+          "first_best": [
+            [
+              "f1r",
+              [
+                [
+                  "B",
+                  185,
+                  185
+                ]
+              ]
+            ],
+            [
+              "f33r",
+              [
+                [
+                  "B",
+                  40,
+                  40
+                ]
+              ]
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "any_unknown_one": {
+          "best": 8,
+          "score_dist": {
+            "0": 163,
+            "1": 39,
+            "2": 12,
+            "3": 3,
+            "5": 6,
+            "7": 1,
+            "8": 1
+          },
+          "best_with_roles": 8,
+          "slot_events": {
+            "A": 162,
+            "B": 165,
+            "C": 162,
+            "D": 183,
+            "E": 21,
+            "F": 162,
+            "G": 21,
+            "H": 21
+          },
+          "unknown": 162,
+          "first_best": [
+            [
+              "f57v",
+              [
+                [
+                  "A",
+                  62,
+                  62
+                ],
+                [
+                  "B",
+                  65,
+                  65
+                ],
+                [
+                  "C",
+                  66,
+                  66
+                ],
+                [
+                  "D",
+                  69,
+                  69
+                ],
+                [
+                  "E",
+                  82,
+                  83
+                ],
+                [
+                  "F",
+                  86,
+                  86
+                ],
+                [
+                  "G",
+                  99,
+                  100
+                ],
+                [
+                  "H",
+                  116,
+                  117
+                ]
+              ]
+            ]
+          ],
+          "gate_candidates": [
+            "f57v",
+            "f101v"
+          ],
+          "bilingual": {
+            "first": 162,
+            "last": 162,
+            "pairs": 2
+          },
+          "first_pairs": [
+            [
+              "f1r",
+              [
+                169,
+                196
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "IT": {
+    "input": {
+      "chosen_lines": {
+        "IT": 5215
+      },
+      "duplicate_replaced": [],
+      "total_loci": 5215
+    },
+    "pages": 225,
+    "nonempty": 225,
+    "n": 37919,
+    "modes": {
+      "recipe_CRO": {
+        "alphabet": "acdefghiklmnoprstvxyzš",
+        "known_forms": 7961,
+        "exact": {
+          "best": 0,
+          "score_dist": {
+            "0": 225
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 160,
+          "first_best": [
+            [
+              "f1r",
+              []
+            ],
+            [
+              "f1v",
+              []
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "one": {
+          "best": 0,
+          "score_dist": {
+            "0": 225
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 160,
+          "first_best": [
+            [
+              "f1r",
+              []
+            ],
+            [
+              "f1v",
+              []
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "any_unknown_one": {
+          "best": 8,
+          "score_dist": {
+            "0": 166,
+            "1": 37,
+            "2": 10,
+            "3": 4,
+            "5": 6,
+            "7": 1,
+            "8": 1
+          },
+          "best_with_roles": 8,
+          "slot_events": {
+            "A": 160,
+            "B": 160,
+            "C": 160,
+            "D": 183,
+            "E": 23,
+            "F": 160,
+            "G": 23,
+            "H": 23
+          },
+          "unknown": 160,
+          "first_best": [
+            [
+              "f57v",
+              [
+                [
+                  "A",
+                  62,
+                  62
+                ],
+                [
+                  "B",
+                  65,
+                  65
+                ],
+                [
+                  "C",
+                  66,
+                  66
+                ],
+                [
+                  "D",
+                  69,
+                  69
+                ],
+                [
+                  "E",
+                  82,
+                  83
+                ],
+                [
+                  "F",
+                  86,
+                  86
+                ],
+                [
+                  "G",
+                  99,
+                  100
+                ],
+                [
+                  "H",
+                  116,
+                  117
+                ]
+              ]
+            ]
+          ],
+          "gate_candidates": [
+            "f57v",
+            "f101v"
+          ],
+          "bilingual": {
+            "first": 160,
+            "last": 160,
+            "pairs": 2
+          },
+          "first_pairs": [
+            [
+              "f1r",
+              [
+                169,
+                196
+              ]
+            ]
+          ]
+        }
+      },
+      "batch_ZFD": {
+        "alphabet": "acdeghiklmnopqrstvxzš",
+        "known_forms": 7671,
+        "exact": {
+          "best": 0,
+          "score_dist": {
+            "0": 225
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 160,
+          "first_best": [
+            [
+              "f1r",
+              []
+            ],
+            [
+              "f1v",
+              []
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "one": {
+          "best": 1,
+          "score_dist": {
+            "0": 222,
+            "1": 3
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 3,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 160,
+          "first_best": [
+            [
+              "f1r",
+              [
+                [
+                  "B",
+                  185,
+                  185
+                ]
+              ]
+            ],
+            [
+              "f33r",
+              [
+                [
+                  "B",
+                  40,
+                  40
+                ]
+              ]
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "any_unknown_one": {
+          "best": 8,
+          "score_dist": {
+            "0": 164,
+            "1": 39,
+            "2": 10,
+            "3": 4,
+            "5": 6,
+            "7": 1,
+            "8": 1
+          },
+          "best_with_roles": 8,
+          "slot_events": {
+            "A": 160,
+            "B": 163,
+            "C": 160,
+            "D": 183,
+            "E": 23,
+            "F": 160,
+            "G": 23,
+            "H": 23
+          },
+          "unknown": 160,
+          "first_best": [
+            [
+              "f57v",
+              [
+                [
+                  "A",
+                  62,
+                  62
+                ],
+                [
+                  "B",
+                  65,
+                  65
+                ],
+                [
+                  "C",
+                  66,
+                  66
+                ],
+                [
+                  "D",
+                  69,
+                  69
+                ],
+                [
+                  "E",
+                  82,
+                  83
+                ],
+                [
+                  "F",
+                  86,
+                  86
+                ],
+                [
+                  "G",
+                  99,
+                  100
+                ],
+                [
+                  "H",
+                  116,
+                  117
+                ]
+              ]
+            ]
+          ],
+          "gate_candidates": [
+            "f57v",
+            "f101v"
+          ],
+          "bilingual": {
+            "first": 160,
+            "last": 160,
+            "pairs": 2
+          },
+          "first_pairs": [
+            [
+              "f1r",
+              [
+                169,
+                196
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "ZL": {
+    "input": {
+      "chosen_lines": {
+        "ZL": 5225
+      },
+      "duplicate_replaced": [],
+      "total_loci": 5225
+    },
+    "pages": 226,
+    "nonempty": 226,
+    "n": 38480,
+    "modes": {
+      "recipe_CRO": {
+        "alphabet": "abcdefghijklmnoprstuvxyzš",
+        "known_forms": 7324,
+        "exact": {
+          "best": 0,
+          "score_dist": {
+            "0": 226
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 1370,
+          "first_best": [
+            [
+              "f1r",
+              []
+            ],
+            [
+              "f1v",
+              []
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "one": {
+          "best": 0,
+          "score_dist": {
+            "0": 226
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 1370,
+          "first_best": [
+            [
+              "f1r",
+              []
+            ],
+            [
+              "f1v",
+              []
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "any_unknown_one": {
+          "best": 8,
+          "score_dist": {
+            "0": 6,
+            "1": 17,
+            "2": 31,
+            "3": 41,
+            "4": 45,
+            "5": 72,
+            "6": 13,
+            "8": 1
+          },
+          "best_with_roles": 8,
+          "slot_events": {
+            "A": 1370,
+            "B": 1370,
+            "C": 1370,
+            "D": 1446,
+            "E": 76,
+            "F": 1370,
+            "G": 76,
+            "H": 76
+          },
+          "unknown": 1370,
+          "first_best": [
+            [
+              "f57v",
+              [
+                [
+                  "A",
+                  30,
+                  30
+                ],
+                [
+                  "B",
+                  58,
+                  58
+                ],
+                [
+                  "C",
+                  65,
+                  65
+                ],
+                [
+                  "D",
+                  68,
+                  68
+                ],
+                [
+                  "E",
+                  71,
+                  72
+                ],
+                [
+                  "F",
+                  82,
+                  82
+                ],
+                [
+                  "G",
+                  85,
+                  86
+                ],
+                [
+                  "H",
+                  102,
+                  103
+                ]
+              ]
+            ]
+          ],
+          "gate_candidates": [
+            "f57v",
+            "f102v1"
+          ],
+          "bilingual": {
+            "first": 1370,
+            "last": 1370,
+            "pairs": 62
+          },
+          "first_pairs": [
+            [
+              "f4v",
+              [
+                31
+              ]
+            ],
+            [
+              "f8r",
+              [
+                102
+              ]
+            ],
+            [
+              "f10r",
+              [
+                78
+              ]
+            ]
+          ]
+        }
+      },
+      "batch_ZFD": {
+        "alphabet": "abcdeghijklmnopqrstuvxzš",
+        "known_forms": 7030,
+        "exact": {
+          "best": 0,
+          "score_dist": {
+            "0": 226
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 1370,
+          "first_best": [
+            [
+              "f1r",
+              []
+            ],
+            [
+              "f1v",
+              []
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "one": {
+          "best": 1,
+          "score_dist": {
+            "0": 222,
+            "1": 4
+          },
+          "best_with_roles": 0,
+          "slot_events": {
+            "A": 0,
+            "B": 4,
+            "C": 0,
+            "D": 0,
+            "E": 0,
+            "F": 0,
+            "G": 0,
+            "H": 0
+          },
+          "unknown": 1370,
+          "first_best": [
+            [
+              "f1r",
+              [
+                [
+                  "B",
+                  187,
+                  187
+                ]
+              ]
+            ],
+            [
+              "f33r",
+              [
+                [
+                  "B",
+                  41,
+                  41
+                ]
+              ]
+            ]
+          ],
+          "gate_candidates": [],
+          "bilingual": {
+            "first": 0,
+            "last": 0,
+            "pairs": 0
+          },
+          "first_pairs": []
+        },
+        "any_unknown_one": {
+          "best": 8,
+          "score_dist": {
+            "0": 6,
+            "1": 17,
+            "2": 31,
+            "3": 41,
+            "4": 45,
+            "5": 72,
+            "6": 13,
+            "8": 1
+          },
+          "best_with_roles": 8,
+          "slot_events": {
+            "A": 1370,
+            "B": 1374,
+            "C": 1370,
+            "D": 1446,
+            "E": 76,
+            "F": 1370,
+            "G": 76,
+            "H": 76
+          },
+          "unknown": 1370,
+          "first_best": [
+            [
+              "f57v",
+              [
+                [
+                  "A",
+                  30,
+                  30
+                ],
+                [
+                  "B",
+                  58,
+                  58
+                ],
+                [
+                  "C",
+                  65,
+                  65
+                ],
+                [
+                  "D",
+                  68,
+                  68
+                ],
+                [
+                  "E",
+                  71,
+                  72
+                ],
+                [
+                  "F",
+                  82,
+                  82
+                ],
+                [
+                  "G",
+                  85,
+                  86
+                ],
+                [
+                  "H",
+                  102,
+                  103
+                ]
+              ]
+            ]
+          ],
+          "gate_candidates": [
+            "f57v",
+            "f102v1"
+          ],
+          "bilingual": {
+            "first": 1370,
+            "last": 1370,
+            "pairs": 62
+          },
+          "first_pairs": [
+            [
+              "f4v",
+              [
+                31
+              ]
+            ],
+            [
+              "f8r",
+              [
+                102
+              ]
+            ],
+            [
+              "f10r",
+              [
+                78
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  }
+}
