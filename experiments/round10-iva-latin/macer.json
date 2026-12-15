@@ -1,0 +1,210 @@
+{
+ "control_key": {
+  "all_tokens": 13967,
+  "all_types": 3892,
+  "any": {
+   "best_false": 542,
+   "false_median": 114,
+   "ge": 1,
+   "observed": 696,
+   "total": 576
+  },
+  "codes": 974,
+  "encodable_types": 1025,
+  "found": {
+   "many_correct": 185,
+   "many_wrong": 11,
+   "none": 329,
+   "one_correct": 467,
+   "one_wrong": 33
+  },
+  "one": {
+   "best_false": 381,
+   "false_median": 72,
+   "ge": 1,
+   "observed": 500,
+   "total": 576
+  }
+ },
+ "literal": {
+  "Q13": {
+   "length_bins": {
+    "blocks": 80,
+    "enough": true,
+    "macer_hi": 22,
+    "macer_le_observed": 4.248098792689654e-10,
+    "macer_lo": 10,
+    "macer_mean": 15.919579,
+    "observed": 1,
+    "possible_pairs": 92,
+    "supported_blocks": 79,
+    "supported_pairs": 89
+   },
+   "plain": {
+    "blocks": 80,
+    "enough": true,
+    "macer_hi": 26,
+    "macer_le_observed": 4.592709727650423e-08,
+    "macer_lo": 11,
+    "macer_mean": 18.348705,
+    "observed": 1,
+    "possible_pairs": 92,
+    "supported_blocks": 80,
+    "supported_pairs": 92
+   }
+  },
+  "Q20": {
+   "length_bins": {
+    "blocks": 79,
+    "enough": true,
+    "macer_hi": 25,
+    "macer_le_observed": 0.0,
+    "macer_lo": 13,
+    "macer_mean": 18.420304,
+    "observed": 0,
+    "possible_pairs": 88,
+    "supported_blocks": 79,
+    "supported_pairs": 88
+   },
+   "plain": {
+    "blocks": 79,
+    "enough": true,
+    "macer_hi": 25,
+    "macer_le_observed": 4.151025104962787e-09,
+    "macer_lo": 10,
+    "macer_mean": 17.592187,
+    "observed": 0,
+    "possible_pairs": 88,
+    "supported_blocks": 79,
+    "supported_pairs": 88
+   }
+  },
+  "full": {
+   "adjacent": 10936,
+   "both_known": 5750,
+   "both_known_as_pair": 1158,
+   "distinct_known_pairs": 642,
+   "len_ge_1": {
+    "attested_tokens": 10049,
+    "attested_types": 2044,
+    "tokens": 13967,
+    "types": 3892
+   },
+   "len_ge_3": {
+    "attested_tokens": 9051,
+    "attested_types": 2019,
+    "tokens": 12969,
+    "types": 3867
+   },
+   "null": {
+    "eligible_rows": 1388,
+    "exact_mean": 805.761905,
+    "hi": 848,
+    "lo": 764,
+    "mean": 806.176088,
+    "n_ge": 0,
+    "observed": 1158,
+    "p_plus_1": 0.0005,
+    "permutations": 1999,
+    "sd": 21.264788
+   },
+   "rows": 2269,
+   "slots": 16385,
+   "unread_slots": 2418
+  }
+ },
+ "no_et": {
+  "Q13": {
+   "length_bins": {
+    "blocks": 80,
+    "enough": true,
+    "macer_hi": 21,
+    "macer_le_observed": 1.897454224903827e-09,
+    "macer_lo": 10,
+    "macer_mean": 15.292815,
+    "observed": 1,
+    "possible_pairs": 92,
+    "supported_blocks": 79,
+    "supported_pairs": 89
+   },
+   "plain": {
+    "blocks": 80,
+    "enough": true,
+    "macer_hi": 24,
+    "macer_le_observed": 4.84215422264285e-07,
+    "macer_lo": 9,
+    "macer_mean": 16.274056,
+    "observed": 1,
+    "possible_pairs": 92,
+    "supported_blocks": 80,
+    "supported_pairs": 92
+   }
+  },
+  "Q20": {
+   "length_bins": {
+    "blocks": 79,
+    "enough": true,
+    "macer_hi": 24,
+    "macer_le_observed": 0.0,
+    "macer_lo": 12,
+    "macer_mean": 17.725095,
+    "observed": 0,
+    "possible_pairs": 88,
+    "supported_blocks": 79,
+    "supported_pairs": 88
+   },
+   "plain": {
+    "blocks": 79,
+    "enough": true,
+    "macer_hi": 23,
+    "macer_le_observed": 4.7116509414803744e-08,
+    "macer_lo": 9,
+    "macer_mean": 15.583758,
+    "observed": 0,
+    "possible_pairs": 88,
+    "supported_blocks": 79,
+    "supported_pairs": 88
+   }
+  },
+  "full": {
+   "adjacent": 10601,
+   "both_known": 5477,
+   "both_known_as_pair": 973,
+   "distinct_known_pairs": 537,
+   "len_ge_1": {
+    "attested_tokens": 9714,
+    "attested_types": 2043,
+    "tokens": 13632,
+    "types": 3891
+   },
+   "len_ge_3": {
+    "attested_tokens": 9051,
+    "attested_types": 2019,
+    "tokens": 12969,
+    "types": 3867
+   },
+   "null": {
+    "eligible_rows": 1219,
+    "exact_mean": 625.552381,
+    "hi": 663,
+    "lo": 589,
+    "mean": 625.793397,
+    "n_ge": 0,
+    "observed": 973,
+    "p_plus_1": 0.0005,
+    "permutations": 1999,
+    "sd": 18.816479
+   },
+   "rows": 2269,
+   "slots": 16050,
+   "unread_slots": 2418
+  }
+ },
+ "source": {
+  "oldid": 272959,
+  "passages": 77,
+  "rows": 2269,
+  "sha256_file": "94a2f172151e16d43837a78d0ac60a1da2b6e5c9c9f783e2e9114122dcf2f6e2",
+  "url": "https://la.wikisource.org/wiki/De_viribus_herbarum"
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "seed": 24680,
+ "variants": {
+  "literal": {
+   "distinct_pairs": 275095,
+   "samples": {
+    "Latin": {
+     "adjacent": 68551,
+     "both_known": 58670,
+     "both_known_as_pair": 38534,
+     "distinct_known_pairs": 14391,
+     "len_ge_1": {
+      "attested_tokens": 74138,
+      "attested_types": 9552,
+      "tokens": 80807,
+      "types": 14772
+     },
+     "len_ge_3": {
+      "attested_tokens": 63209,
+      "attested_types": 9494,
+      "tokens": 69838,
+      "types": 14698
+     },
+     "null": {
+      "eligible_rows": 5088,
+      "exact_mean": 18077.251031,
+      "hi": 18252,
+      "lo": 17903,
+      "mean": 18079.745373,
+      "n_ge": 0,
+      "observed": 38534,
+      "p_plus_1": 0.0005,
+      "permutations": 1999,
+      "sd": 89.726487
+     },
+     "rows": 5605,
+     "slots": 92452,
+     "unread_slots": 11645
+    },
+    "Q13": {
+     "adjacent": 5401,
+     "both_known": 92,
+     "both_known_as_pair": 1,
+     "distinct_known_pairs": 1,
+     "len_ge_1": {
+      "attested_tokens": 813,
+      "attested_types": 73,
+      "tokens": 6122,
+      "types": 1268
+     },
+     "len_ge_3": {
+      "attested_tokens": 758,
+      "attested_types": 63,
+      "tokens": 6025,
+      "types": 1253
+     },
+     "null": {
+      "eligible_rows": 3,
+      "exact_mean": 0.257576,
+      "hi": 1,
+      "lo": 0,
+      "mean": 0.271636,
+      "n_ge": 498,
+      "observed": 1,
+      "p_plus_1": 0.2495,
+      "permutations": 1999,
+      "sd": 0.492944
+     },
+     "rows": 719,
+     "slots": 6127,
+     "unread_slots": 5
+    },
+    "Q13.collapse": {
+     "adjacent": 5404,
+     "both_known": 92,
+     "both_known_as_pair": 1,
+     "distinct_known_pairs": 1,
+     "len_ge_1": {
+      "attested_tokens": 813,
+      "attested_types": 73,
+      "tokens": 6124,
+      "types": 1269
+     },
+     "len_ge_3": {
+      "attested_tokens": 758,
+      "attested_types": 63,
+      "tokens": 6027,
+      "types": 1254
+     },
+     "null": {
+      "eligible_rows": 3,
+      "exact_mean": 0.257576,
+      "hi": 2,
+      "lo": 0,
+      "mean": 0.261131,
+      "n_ge": 467,
+      "observed": 1,
+      "p_plus_1": 0.234,
+      "permutations": 1999,
+      "sd": 0.500095
+     },
+     "rows": 719,
+     "slots": 6127,
+     "unread_slots": 3
+    },
+    "Q20": {
+     "adjacent": 9365,
+     "both_known": 88,
+     "both_known_as_pair": 0,
+     "distinct_known_pairs": 0,
+     "len_ge_1": {
+      "attested_tokens": 1045,
+      "attested_types": 126,
+      "tokens": 10436,
+      "types": 2709
+     },
+     "len_ge_3": {
+      "attested_tokens": 926,
+      "attested_types": 112,
+      "tokens": 10046,
+      "types": 2685
+     },
+     "null": {
+      "eligible_rows": 6,
+      "exact_mean": 0.648601,
+      "hi": 2,
+      "lo": 0,
+      "mean": 0.662831,
+      "n_ge": 1999,
+      "observed": 0,
+      "p_plus_1": 1.0,
+      "permutations": 1999,
+      "sd": 0.756271
+     },
+     "rows": 1060,
+     "slots": 10457,
+     "unread_slots": 21
+    },
+    "Q20.collapse": {
+     "adjacent": 9383,
+     "both_known": 88,
+     "both_known_as_pair": 0,
+     "distinct_known_pairs": 0,
+     "len_ge_1": {
+      "attested_tokens": 1045,
+      "attested_types": 126,
+      "tokens": 10449,
+      "types": 2717
+     },
+     "len_ge_3": {
+      "attested_tokens": 926,
+      "attested_types": 112,
+      "tokens": 10059,
+      "types": 2693
+     },
+     "null": {
+      "eligible_rows": 6,
+      "exact_mean": 0.65257,
+      "hi": 2,
+      "lo": 0,
+      "mean": 0.64082,
+      "n_ge": 1999,
+      "observed": 0,
+      "p_plus_1": 1.0,
+      "permutations": 1999,
+      "sd": 0.755397
+     },
+     "rows": 1060,
+     "slots": 10457,
+     "unread_slots": 8
+    }
+   },
+   "vocabulary": 48767
+  },
+  "no_et": {
+   "distinct_pairs": 272431,
+   "samples": {
+    "Latin": {
+     "adjacent": 65374,
+     "both_known": 55681,
+     "both_known_as_pair": 35549,
+     "distinct_known_pairs": 13378,
+     "len_ge_1": {
+      "attested_tokens": 70938,
+      "attested_types": 9551,
+      "tokens": 77607,
+      "types": 14771
+     },
+     "len_ge_3": {
+      "attested_tokens": 63209,
+      "attested_types": 9494,
+      "tokens": 69838,
+      "types": 14698
+     },
+     "null": {
+      "eligible_rows": 5013,
+      "exact_mean": 15477.497431,
+      "hi": 15643,
+      "lo": 15317,
+      "mean": 15477.935968,
+      "n_ge": 0,
+      "observed": 35549,
+      "p_plus_1": 0.0005,
+      "permutations": 1999,
+      "sd": 83.932709
+     },
+     "rows": 5605,
+     "slots": 89252,
+     "unread_slots": 11645
+    },
+    "Q13": {
+     "adjacent": 5401,
+     "both_known": 92,
+     "both_known_as_pair": 1,
+     "distinct_known_pairs": 1,
+     "len_ge_1": {
+      "attested_tokens": 813,
+      "attested_types": 73,
+      "tokens": 6122,
+      "types": 1268
+     },
+     "len_ge_3": {
+      "attested_tokens": 758,
+      "attested_types": 63,
+      "tokens": 6025,
+      "types": 1253
+     },
+     "null": {
+      "eligible_rows": 3,
+      "exact_mean": 0.257576,
+      "hi": 1,
+      "lo": 0,
+      "mean": 0.261631,
+      "n_ge": 485,
+      "observed": 1,
+      "p_plus_1": 0.243,
+      "permutations": 1999,
+      "sd": 0.483029
+     },
+     "rows": 719,
+     "slots": 6127,
+     "unread_slots": 5
+    },
+    "Q20": {
+     "adjacent": 9365,
+     "both_known": 88,
+     "both_known_as_pair": 0,
+     "distinct_known_pairs": 0,
+     "len_ge_1": {
+      "attested_tokens": 1045,
+      "attested_types": 126,
+      "tokens": 10436,
+      "types": 2709
+     },
+     "len_ge_3": {
+      "attested_tokens": 926,
+      "attested_types": 112,
+      "tokens": 10046,
+      "types": 2685
+     },
+     "null": {
+      "eligible_rows": 7,
+      "exact_mean": 0.791459,
+      "hi": 3,
+      "lo": 0,
+      "mean": 0.785893,
+      "n_ge": 1999,
+      "observed": 0,
+      "p_plus_1": 1.0,
+      "permutations": 1999,
+      "sd": 0.840766
+     },
+     "rows": 1060,
+     "slots": 10457,
+     "unread_slots": 21
+    }
+   },
+   "vocabulary": 48766
+  }
+ }
+}

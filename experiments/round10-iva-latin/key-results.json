@@ -1,0 +1,1393 @@
+{
+ "corpora": {
+  "ITTB": {
+   "test": {
+    "tokens": 25502,
+    "types": 3165
+   },
+   "train": {
+    "tokens": 334471,
+    "types": 18059
+   }
+  },
+  "LLCT": {
+   "test": {
+    "tokens": 20713,
+    "types": 1932
+   },
+   "train": {
+    "tokens": 165306,
+    "types": 8510
+   }
+  },
+  "PROIEL": {
+   "test": {
+    "tokens": 14043,
+    "types": 5000
+   },
+   "train": {
+    "tokens": 177004,
+    "types": 26638
+   }
+  },
+  "Perseus": {
+   "test": {
+    "tokens": 9122,
+    "types": 4721
+   },
+   "train": {
+    "tokens": 15595,
+    "types": 6655
+   }
+  },
+  "UDante": {
+   "test": {
+    "tokens": 11427,
+    "types": 3913
+   },
+   "train": {
+    "tokens": 25727,
+    "types": 6713
+   }
+  }
+ },
+ "diagnostics": {
+  "Q13.agree": {
+   "all_choices": [
+    [
+     1,
+     41
+    ],
+    [
+     2,
+     100
+    ],
+    [
+     4,
+     120
+    ],
+    [
+     5,
+     24
+    ],
+    [
+     8,
+     55
+    ],
+    [
+     10,
+     96
+    ],
+    [
+     16,
+     22
+    ],
+    [
+     20,
+     157
+    ],
+    [
+     32,
+     5
+    ],
+    [
+     40,
+     107
+    ],
+    [
+     64,
+     1
+    ],
+    [
+     80,
+     38
+    ],
+    [
+     160,
+     11
+    ],
+    [
+     320,
+     4
+    ]
+   ],
+   "covered": [
+    [
+     0,
+     705
+    ],
+    [
+     1,
+     41
+    ],
+    [
+     2,
+     22
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "total_tokens": 3127,
+   "unique_seen": 353
+  },
+  "Q13.zl": {
+   "all_choices": [
+    [
+     1,
+     41
+    ],
+    [
+     2,
+     108
+    ],
+    [
+     4,
+     128
+    ],
+    [
+     5,
+     25
+    ],
+    [
+     8,
+     62
+    ],
+    [
+     10,
+     104
+    ],
+    [
+     16,
+     22
+    ],
+    [
+     20,
+     169
+    ],
+    [
+     32,
+     5
+    ],
+    [
+     40,
+     120
+    ],
+    [
+     64,
+     1
+    ],
+    [
+     80,
+     44
+    ],
+    [
+     160,
+     12
+    ],
+    [
+     320,
+     5
+    ]
+   ],
+   "covered": [
+    [
+     0,
+     767
+    ],
+    [
+     1,
+     42
+    ],
+    [
+     2,
+     24
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "total_tokens": 3290,
+   "unique_seen": 361
+  },
+  "Q20.agree": {
+   "all_choices": [
+    [
+     1,
+     64
+    ],
+    [
+     2,
+     216
+    ],
+    [
+     4,
+     309
+    ],
+    [
+     5,
+     26
+    ],
+    [
+     8,
+     221
+    ],
+    [
+     10,
+     135
+    ],
+    [
+     16,
+     91
+    ],
+    [
+     20,
+     229
+    ],
+    [
+     32,
+     24
+    ],
+    [
+     40,
+     175
+    ],
+    [
+     64,
+     6
+    ],
+    [
+     80,
+     88
+    ],
+    [
+     160,
+     32
+    ],
+    [
+     320,
+     13
+    ],
+    [
+     640,
+     1
+    ],
+    [
+     1280,
+     1
+    ]
+   ],
+   "covered": [
+    [
+     0,
+     1503
+    ],
+    [
+     1,
+     73
+    ],
+    [
+     2,
+     31
+    ],
+    [
+     3,
+     18
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     2
+    ]
+   ],
+   "total_tokens": 5422,
+   "unique_seen": 431
+  },
+  "Q20.zl": {
+   "all_choices": [
+    [
+     1,
+     65
+    ],
+    [
+     2,
+     233
+    ],
+    [
+     4,
+     339
+    ],
+    [
+     5,
+     27
+    ],
+    [
+     8,
+     236
+    ],
+    [
+     10,
+     139
+    ],
+    [
+     16,
+     104
+    ],
+    [
+     20,
+     240
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     40,
+     187
+    ],
+    [
+     64,
+     9
+    ],
+    [
+     80,
+     97
+    ],
+    [
+     160,
+     37
+    ],
+    [
+     320,
+     14
+    ],
+    [
+     640,
+     1
+    ],
+    [
+     1280,
+     1
+    ]
+   ],
+   "covered": [
+    [
+     0,
+     1627
+    ],
+    [
+     1,
+     77
+    ],
+    [
+     2,
+     33
+    ],
+    [
+     3,
+     18
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     2
+    ]
+   ],
+   "total_tokens": 5740,
+   "unique_seen": 444
+  }
+ },
+ "examples": {
+  "f65v_1_IT": {
+   "assumed_EVA": "ykchhdy",
+   "choices": 0,
+   "exact": false,
+   "goal": "confictus",
+   "lexicon": [],
+   "minimum_edits": null,
+   "nearest": [],
+   "units": []
+  },
+  "f65v_1_ZL": {
+   "assumed_EVA": "ykchedy",
+   "choices": 80,
+   "exact": true,
+   "goal": "confictus",
+   "lexicon": [
+    "confictus"
+   ],
+   "minimum_edits": 0,
+   "nearest": [
+    "confictus"
+   ],
+   "units": [
+    "Y",
+    "k",
+    "ch",
+    "e",
+    "d",
+    "y"
+   ]
+  },
+  "f65v_2": {
+   "assumed_EVA": "chedy",
+   "choices": 10,
+   "exact": true,
+   "goal": "ictus",
+   "lexicon": [
+    "ictus"
+   ],
+   "minimum_edits": 0,
+   "nearest": [
+    "ictus"
+   ],
+   "units": [
+    "ch",
+    "e",
+    "d",
+    "y"
+   ]
+  },
+  "f65v_3": {
+   "assumed_EVA": "shckhdy",
+   "choices": 20,
+   "exact": true,
+   "goal": "infinitus",
+   "lexicon": [
+    "infinitum",
+    "infinitus"
+   ],
+   "minimum_edits": 0,
+   "nearest": [
+    "infinitus"
+   ],
+   "units": [
+    "sh",
+    "ckh",
+    "d",
+    "y"
+   ]
+  },
+  "f66r_1": {
+   "assumed_EVA": "otcheo",
+   "choices": 4,
+   "exact": true,
+   "goal": "amica",
+   "lexicon": [],
+   "minimum_edits": 0,
+   "nearest": [
+    "amica"
+   ],
+   "units": [
+    "o",
+    "t",
+    "ch",
+    "e",
+    "o"
+   ]
+  },
+  "f66r_2_complete": {
+   "assumed_EVA": "daiin",
+   "choices": 2,
+   "exact": false,
+   "goal": "tundebat",
+   "lexicon": [],
+   "minimum_edits": 4,
+   "nearest": [
+    "tund"
+   ],
+   "units": [
+    "d",
+    "a",
+    "ii",
+    "n"
+   ]
+  },
+  "f66r_2_raw": {
+   "assumed_EVA": "daiin",
+   "choices": 2,
+   "exact": true,
+   "goal": "tund",
+   "lexicon": [],
+   "minimum_edits": 0,
+   "nearest": [
+    "tund"
+   ],
+   "units": [
+    "d",
+    "a",
+    "ii",
+    "n"
+   ]
+  },
+  "f66r_3": {
+   "assumed_EVA": "chty",
+   "choices": 10,
+   "exact": true,
+   "goal": "imum",
+   "lexicon": [
+    "imum",
+    "imus",
+    "ius"
+   ],
+   "minimum_edits": 0,
+   "nearest": [
+    "imum"
+   ],
+   "units": [
+    "ch",
+    "t",
+    "y"
+   ]
+  },
+  "f66r_4_complete": {
+   "assumed_EVA": "ykees",
+   "choices": 32,
+   "exact": false,
+   "goal": "confecerat",
+   "lexicon": [],
+   "minimum_edits": 3,
+   "nearest": [
+    "confcecer",
+    "confeccer",
+    "confeecer"
+   ],
+   "units": [
+    "Y",
+    "k",
+    "e",
+    "e",
+    "s"
+   ]
+  },
+  "f66r_4_raw": {
+   "assumed_EVA": "ykees",
+   "choices": 32,
+   "exact": true,
+   "goal": "confeccer",
+   "lexicon": [],
+   "minimum_edits": 0,
+   "nearest": [
+    "confeccer"
+   ],
+   "units": [
+    "Y",
+    "k",
+    "e",
+    "e",
+    "s"
+   ]
+  },
+  "f66r_5_optionA": {
+   "assumed_EVA": "cheg",
+   "choices": 2,
+   "exact": false,
+   "goal": "iecur",
+   "lexicon": [],
+   "minimum_edits": 2,
+   "nearest": [
+    "iecis"
+   ],
+   "units": [
+    "ch",
+    "e",
+    "g"
+   ]
+  },
+  "f66r_5_optionB": {
+   "assumed_EVA": "cheg",
+   "choices": 2,
+   "exact": false,
+   "goal": "iecinoris",
+   "lexicon": [],
+   "minimum_edits": 4,
+   "nearest": [
+    "iecis"
+   ],
+   "units": [
+    "ch",
+    "e",
+    "g"
+   ]
+  },
+  "f66r_5_raw": {
+   "assumed_EVA": "cheg",
+   "choices": 2,
+   "exact": true,
+   "goal": "iecis",
+   "lexicon": [],
+   "minimum_edits": 0,
+   "nearest": [
+    "iecis"
+   ],
+   "units": [
+    "ch",
+    "e",
+    "g"
+   ]
+  },
+  "sec1_ZL_IT": {
+   "assumed_EVA": "doaro",
+   "choices": 2,
+   "exact": false,
+   "goal": "taurus",
+   "lexicon": [],
+   "minimum_edits": 2,
+   "nearest": [
+    "taura"
+   ],
+   "units": [
+    "d",
+    "o",
+    "a",
+    "r",
+    "o"
+   ]
+  },
+  "sec1_report_as_y": {
+   "assumed_EVA": "doary",
+   "choices": 10,
+   "exact": true,
+   "goal": "taurus",
+   "lexicon": [
+    "tauros",
+    "taurum",
+    "taurus"
+   ],
+   "minimum_edits": 0,
+   "nearest": [
+    "taurus"
+   ],
+   "units": [
+    "d",
+    "o",
+    "a",
+    "r",
+    "y"
+   ]
+  },
+  "sec2": {
+   "assumed_EVA": "todaraiily",
+   "choices": 40,
+   "exact": true,
+   "goal": "maturandus",
+   "lexicon": [
+    "maturandum"
+   ],
+   "minimum_edits": 0,
+   "nearest": [
+    "maturandus"
+   ],
+   "units": [
+    "t",
+    "o",
+    "d",
+    "a",
+    "r",
+    "a",
+    "ii",
+    "l",
+    "y"
+   ]
+  },
+  "sec6": {
+   "assumed_EVA": "pchocthy",
+   "choices": 20,
+   "exact": true,
+   "goal": "piaminis",
+   "lexicon": [],
+   "minimum_edits": 0,
+   "nearest": [
+    "piaminis"
+   ],
+   "units": [
+    "p",
+    "ch",
+    "o",
+    "cth",
+    "y"
+   ]
+  },
+  "suffixes": {
+   "dy": {
+    "full_choices": 5,
+    "with_us": [
+     "tus"
+    ]
+   },
+   "edy": {
+    "full_choices": 10,
+    "with_us": [
+     "ctus",
+     "etus"
+    ]
+   },
+   "eedy": {
+    "full_choices": 20,
+    "with_us": [
+     "cctus",
+     "cetus",
+     "ectus",
+     "eetus"
+    ]
+   },
+   "eeedy": {
+    "full_choices": 40,
+    "with_us": [
+     "ccctus",
+     "ccetus",
+     "cectus",
+     "ceetus",
+     "ecctus",
+     "ecetus",
+     "eectus",
+     "eeetus"
+    ]
+   }
+  }
+ },
+ "medieval_types": 28245,
+ "pooled_types": 48767,
+ "positive": {
+  "all_types": 14772,
+  "code_collisions": 206,
+  "distinct_codes": 3689,
+  "encodable": 3928,
+  "found_as": {
+   "many_correct": 717,
+   "many_wrong": 47,
+   "none": 1005,
+   "one_correct": 2053,
+   "one_wrong": 106
+  },
+  "witnesses": [
+   {
+    "attested_truths_here": [
+     "audiant",
+     "audiunt"
+    ],
+    "choices_in_train": [
+     "audiant",
+     "audiunt"
+    ],
+    "code": "aalchaiid"
+   },
+   {
+    "attested_truths_here": [
+     "auditum",
+     "auditus"
+    ],
+    "choices_in_train": [
+     "auditum",
+     "auditus"
+    ],
+    "code": "aalchdy"
+   },
+   {
+    "attested_truths_here": [
+     "aures",
+     "aurum"
+    ],
+    "choices_in_train": [
+     "aures",
+     "aurum"
+    ],
+    "code": "aary"
+   },
+   {
+    "attested_truths_here": [
+     "uiuentis",
+     "uiuentium",
+     "uiuentius"
+    ],
+    "choices_in_train": [
+     "uiuentis",
+     "uiuentium",
+     "uiuentius"
+    ],
+    "code": "achaeiidchy"
+   }
+  ]
+ },
+ "source_stats": {
+  "Q13": {
+   "counts": {
+    "agree": {
+     "codable_tokens": 3457,
+     "codable_types": 813,
+     "eligible_tokens": 3127,
+     "eligible_types": 781,
+     "tokens": 5268,
+     "types": 1172
+    },
+    "slots": {
+     "tokens": 6074,
+     "types": 1755
+    },
+    "zl": {
+     "codable_tokens": 3640,
+     "codable_types": 881,
+     "eligible_tokens": 3290,
+     "eligible_types": 846,
+     "tokens": 5563,
+     "types": 1293
+    }
+   },
+   "faces": [
+    "f75r",
+    "f75v",
+    "f76r",
+    "f76v",
+    "f77r",
+    "f77v",
+    "f78r",
+    "f78v",
+    "f79r",
+    "f79v",
+    "f80r",
+    "f80v",
+    "f81r",
+    "f81v",
+    "f82r",
+    "f82v",
+    "f83r",
+    "f83v",
+    "f84r",
+    "f84v"
+   ],
+   "lines": 721
+  },
+  "Q20": {
+   "counts": {
+    "agree": {
+     "codable_tokens": 5861,
+     "codable_types": 1680,
+     "eligible_tokens": 5422,
+     "eligible_types": 1631,
+     "tokens": 8566,
+     "types": 2467
+    },
+    "slots": {
+     "tokens": 10076,
+     "types": 3591
+    },
+    "zl": {
+     "codable_tokens": 6225,
+     "codable_types": 1811,
+     "eligible_tokens": 5740,
+     "eligible_types": 1761,
+     "tokens": 9130,
+     "types": 2712
+    }
+   },
+   "faces": [
+    "f103r",
+    "f103v",
+    "f104r",
+    "f104v",
+    "f105r",
+    "f105v",
+    "f106r",
+    "f106v",
+    "f107r",
+    "f107v",
+    "f108r",
+    "f108v",
+    "f111r",
+    "f111v",
+    "f112r",
+    "f112v",
+    "f113r",
+    "f113v",
+    "f114r",
+    "f114v",
+    "f115r",
+    "f115v",
+    "f116r"
+   ],
+   "lines": 1080
+  }
+ },
+ "totals": {
+  "medieval3.Latin.test.distinct_codes": {
+   "any": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 1411,
+    "min_false": 111,
+    "observed": 1993,
+    "p50_false": 177,
+    "total": 576
+   },
+   "many": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 227,
+    "min_false": 24,
+    "observed": 330,
+    "p50_false": 46,
+    "total": 576
+   },
+   "one": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 1184,
+    "min_false": 81,
+    "observed": 1663,
+    "p50_false": 130,
+    "total": 576
+   },
+   "zero": {
+    "ge_including_true": 576,
+    "gt": 575,
+    "max_false": 3578,
+    "min_false": 2278,
+    "observed": 1696,
+    "p50_false": 3512,
+    "total": 576
+   }
+  },
+  "medieval3.Latin.test.encoded": {
+   "any": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 1585,
+    "min_false": 141,
+    "observed": 2203,
+    "p50_false": 220,
+    "total": 576
+   },
+   "many": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 344,
+    "min_false": 33,
+    "observed": 485,
+    "p50_false": 68,
+    "total": 576
+   },
+   "one": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 1241,
+    "min_false": 97,
+    "observed": 1718,
+    "p50_false": 152,
+    "total": 576
+   },
+   "zero": {
+    "ge_including_true": 576,
+    "gt": 575,
+    "max_false": 3787,
+    "min_false": 2343,
+    "observed": 1725,
+    "p50_false": 3708,
+    "total": 576
+   }
+  },
+  "medieval3.Q13.agree": {
+   "any": {
+    "ge_including_true": 147,
+    "gt": 124,
+    "max_false": 61,
+    "min_false": 20,
+    "observed": 47,
+    "p50_false": 40,
+    "total": 576
+   },
+   "many": {
+    "ge_including_true": 235,
+    "gt": 174,
+    "max_false": 21,
+    "min_false": 2,
+    "observed": 13,
+    "p50_false": 12,
+    "total": 576
+   },
+   "one": {
+    "ge_including_true": 134,
+    "gt": 110,
+    "max_false": 47,
+    "min_false": 17,
+    "observed": 34,
+    "p50_false": 29,
+    "total": 576
+   },
+   "zero": {
+    "ge_including_true": 452,
+    "gt": 429,
+    "max_false": 761,
+    "min_false": 720,
+    "observed": 734,
+    "p50_false": 741,
+    "total": 576
+   }
+  },
+  "medieval3.Q13.zl": {
+   "any": {
+    "ge_including_true": 109,
+    "gt": 94,
+    "max_false": 64,
+    "min_false": 20,
+    "observed": 50,
+    "p50_false": 41,
+    "total": 576
+   },
+   "many": {
+    "ge_including_true": 252,
+    "gt": 193,
+    "max_false": 21,
+    "min_false": 2,
+    "observed": 13,
+    "p50_false": 12,
+    "total": 576
+   },
+   "one": {
+    "ge_including_true": 80,
+    "gt": 56,
+    "max_false": 47,
+    "min_false": 17,
+    "observed": 37,
+    "p50_false": 30,
+    "total": 576
+   },
+   "zero": {
+    "ge_including_true": 482,
+    "gt": 467,
+    "max_false": 826,
+    "min_false": 782,
+    "observed": 796,
+    "p50_false": 805,
+    "total": 576
+   }
+  },
+  "medieval3.Q20.agree": {
+   "any": {
+    "ge_including_true": 10,
+    "gt": 6,
+    "max_false": 88,
+    "min_false": 30,
+    "observed": 83,
+    "p50_false": 59,
+    "total": 576
+   },
+   "many": {
+    "ge_including_true": 9,
+    "gt": 5,
+    "max_false": 27,
+    "min_false": 3,
+    "observed": 24,
+    "p50_false": 13,
+    "total": 576
+   },
+   "one": {
+    "ge_including_true": 47,
+    "gt": 34,
+    "max_false": 71,
+    "min_false": 24,
+    "observed": 59,
+    "p50_false": 46,
+    "total": 576
+   },
+   "zero": {
+    "ge_including_true": 570,
+    "gt": 566,
+    "max_false": 1601,
+    "min_false": 1543,
+    "observed": 1548,
+    "p50_false": 1572,
+    "total": 576
+   }
+  },
+  "medieval3.Q20.zl": {
+   "any": {
+    "ge_including_true": 9,
+    "gt": 6,
+    "max_false": 91,
+    "min_false": 34,
+    "observed": 86,
+    "p50_false": 62,
+    "total": 576
+   },
+   "many": {
+    "ge_including_true": 6,
+    "gt": 3,
+    "max_false": 29,
+    "min_false": 4,
+    "observed": 26,
+    "p50_false": 14,
+    "total": 576
+   },
+   "one": {
+    "ge_including_true": 61,
+    "gt": 50,
+    "max_false": 74,
+    "min_false": 28,
+    "observed": 60,
+    "p50_false": 48,
+    "total": 576
+   },
+   "zero": {
+    "ge_including_true": 570,
+    "gt": 567,
+    "max_false": 1727,
+    "min_false": 1670,
+    "observed": 1675,
+    "p50_false": 1699,
+    "total": 576
+   }
+  },
+  "pooled.Latin.test.distinct_codes": {
+   "any": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 1932,
+    "min_false": 160,
+    "observed": 2690,
+    "p50_false": 258,
+    "total": 576
+   },
+   "many": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 392,
+    "min_false": 50,
+    "observed": 554,
+    "p50_false": 84,
+    "total": 576
+   },
+   "one": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 1540,
+    "min_false": 109,
+    "observed": 2136,
+    "p50_false": 176,
+    "total": 576
+   },
+   "zero": {
+    "ge_including_true": 576,
+    "gt": 575,
+    "max_false": 3529,
+    "min_false": 1757,
+    "observed": 999,
+    "p50_false": 3431,
+    "total": 576
+   }
+  },
+  "pooled.Latin.test.encoded": {
+   "any": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 2128,
+    "min_false": 204,
+    "observed": 2923,
+    "p50_false": 319,
+    "total": 576
+   },
+   "many": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 561,
+    "min_false": 65,
+    "observed": 764,
+    "p50_false": 117,
+    "total": 576
+   },
+   "one": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 1567,
+    "min_false": 128,
+    "observed": 2159,
+    "p50_false": 200,
+    "total": 576
+   },
+   "zero": {
+    "ge_including_true": 576,
+    "gt": 575,
+    "max_false": 3724,
+    "min_false": 1800,
+    "observed": 1005,
+    "p50_false": 3609,
+    "total": 576
+   }
+  },
+  "pooled.Q13.agree": {
+   "any": {
+    "ge_including_true": 70,
+    "gt": 60,
+    "max_false": 91,
+    "min_false": 38,
+    "observed": 76,
+    "p50_false": 62,
+    "total": 576
+   },
+   "many": {
+    "ge_including_true": 63,
+    "gt": 45,
+    "max_false": 40,
+    "min_false": 10,
+    "observed": 35,
+    "p50_false": 25,
+    "total": 576
+   },
+   "one": {
+    "ge_including_true": 194,
+    "gt": 172,
+    "max_false": 55,
+    "min_false": 21,
+    "observed": 41,
+    "p50_false": 37,
+    "total": 576
+   },
+   "zero": {
+    "ge_including_true": 516,
+    "gt": 506,
+    "max_false": 743,
+    "min_false": 690,
+    "observed": 705,
+    "p50_false": 719,
+    "total": 576
+   }
+  },
+  "pooled.Q13.zl": {
+   "any": {
+    "ge_including_true": 66,
+    "gt": 54,
+    "max_false": 92,
+    "min_false": 40,
+    "observed": 79,
+    "p50_false": 64,
+    "total": 576
+   },
+   "many": {
+    "ge_including_true": 42,
+    "gt": 28,
+    "max_false": 41,
+    "min_false": 10,
+    "observed": 37,
+    "p50_false": 26,
+    "total": 576
+   },
+   "one": {
+    "ge_including_true": 201,
+    "gt": 179,
+    "max_false": 56,
+    "min_false": 22,
+    "observed": 42,
+    "p50_false": 39,
+    "total": 576
+   },
+   "zero": {
+    "ge_including_true": 522,
+    "gt": 510,
+    "max_false": 806,
+    "min_false": 754,
+    "observed": 767,
+    "p50_false": 782,
+    "total": 576
+   }
+  },
+  "pooled.Q20.agree": {
+   "any": {
+    "ge_including_true": 4,
+    "gt": 2,
+    "max_false": 131,
+    "min_false": 62,
+    "observed": 128,
+    "p50_false": 94,
+    "total": 576
+   },
+   "many": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 54,
+    "min_false": 16,
+    "observed": 55,
+    "p50_false": 31,
+    "total": 576
+   },
+   "one": {
+    "ge_including_true": 117,
+    "gt": 105,
+    "max_false": 93,
+    "min_false": 37,
+    "observed": 73,
+    "p50_false": 63,
+    "total": 576
+   },
+   "zero": {
+    "ge_including_true": 574,
+    "gt": 572,
+    "max_false": 1569,
+    "min_false": 1500,
+    "observed": 1503,
+    "p50_false": 1537,
+    "total": 576
+   }
+  },
+  "pooled.Q20.zl": {
+   "any": {
+    "ge_including_true": 3,
+    "gt": 2,
+    "max_false": 135,
+    "min_false": 66,
+    "observed": 134,
+    "p50_false": 98,
+    "total": 576
+   },
+   "many": {
+    "ge_including_true": 1,
+    "gt": 0,
+    "max_false": 56,
+    "min_false": 17,
+    "observed": 57,
+    "p50_false": 32,
+    "total": 576
+   },
+   "one": {
+    "ge_including_true": 103,
+    "gt": 94,
+    "max_false": 95,
+    "min_false": 40,
+    "observed": 77,
+    "p50_false": 66,
+    "total": 576
+   },
+   "zero": {
+    "ge_including_true": 574,
+    "gt": 573,
+    "max_false": 1695,
+    "min_false": 1626,
+    "observed": 1627,
+    "p50_false": 1663,
+    "total": 576
+   }
+  }
+ }
+}
