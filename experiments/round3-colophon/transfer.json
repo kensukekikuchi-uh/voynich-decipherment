@@ -1,0 +1,467 @@
+{
+  "files": {
+    "physica.html": {
+      "url": "https://monumenta.ch/latein/text.php?inframe=1&links=1&rumpfid=Hildegardis+Abbatissa%2C+Physica&tabelle=Hildegardis_Abbatissa",
+      "n": 1279897,
+      "sha256": "43059ea63fad7fad64c1628df12cbd8323ef8008e1050a64547b4abc7eee2e09"
+    },
+    "1_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/1*.html",
+      "n": 67947,
+      "sha256": "0e63dfd08eb21e2c6399138de36228e8c459c05cf483ddf9e9376ae5128092cf"
+    },
+    "2_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/2*.html",
+      "n": 189939,
+      "sha256": "f1bd0fafa429d3714ce02dddec6bd00f734f76d1829518011001dfab9723e342"
+    },
+    "3_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/3*.html",
+      "n": 172721,
+      "sha256": "d882fdee024d63fb34524d3d5edab06e95eea0cbe1322215e02c164356571e0d"
+    },
+    "4_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/4*.html",
+      "n": 144203,
+      "sha256": "44b07950a69a0379dcdbc565dea35c047fc3427190d57c91709d5d0b26420be8"
+    },
+    "5_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/5*.html",
+      "n": 215869,
+      "sha256": "9b45a6e24849ec0e9e7c726b0fadf8c5140a5244a36fd69bbe6639b29ac5bb43"
+    },
+    "6_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/6*.html",
+      "n": 130927,
+      "sha256": "d049046a55e8c412d1e4cd02e267f5923b9ab253e87742d8809a0011adf3b33b"
+    },
+    "7_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/7*.html",
+      "n": 207876,
+      "sha256": "06a9e47024a46206afcae7c560faba6f23fc23214bf962f4d07caa126ccb511d"
+    },
+    "8_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/8*.html",
+      "n": 164929,
+      "sha256": "bf7db96c39f89b3542c744c8baba6b023a8ed5243711662e16c8cffd3f90971e"
+    }
+  },
+  "n_reference": 71907,
+  "ref_types": 8043,
+  "n_celsus": {
+    "1": 3858,
+    "2": 13133,
+    "3": 13244,
+    "4": 10888,
+    "5": 17479,
+    "6": 11123,
+    "7": 17568,
+    "8": 11452
+  },
+  "n_held_eligible": 4718,
+  "results": [
+    {
+      "target": "dies lune",
+      "rows": [
+        "f107v.10",
+        "f115r.34"
+      ],
+      "values": [
+        "d",
+        "e",
+        "i",
+        "l",
+        "n",
+        "s",
+        "u"
+      ],
+      "observed": {
+        "n": 952,
+        "n_types": 151,
+        "in_reference": 32,
+        "lexical": 0.033613,
+        "lexical_control_mean": 0.028371,
+        "lexical_p": 0.221,
+        "trigram": -8.483367,
+        "trigram_control_mean": -9.993459,
+        "trigram_p": 0.047,
+        "top_predictions": [
+          [
+            "lune",
+            184,
+            false
+          ],
+          [
+            "nies",
+            119,
+            false
+          ],
+          [
+            "lue",
+            116,
+            false
+          ],
+          [
+            "ies",
+            80,
+            false
+          ],
+          [
+            "dies",
+            32,
+            true
+          ],
+          [
+            "lunies",
+            28,
+            false
+          ],
+          [
+            "lne",
+            27,
+            false
+          ],
+          [
+            "nid",
+            23,
+            false
+          ],
+          [
+            "nied",
+            16,
+            false
+          ],
+          [
+            "luid",
+            15,
+            false
+          ]
+        ]
+      },
+      "control_56": {
+        "n": 1350,
+        "n_types": 89,
+        "in_reference": 975,
+        "lexical": 0.722222,
+        "lexical_control_mean": 0.034619,
+        "lexical_p": 0.001,
+        "trigram": -7.714769,
+        "trigram_control_mean": -10.688391,
+        "trigram_p": 0.001
+      },
+      "control_all": {
+        "n": 4612,
+        "n_types": 151,
+        "in_reference": 3818,
+        "lexical": 0.82784,
+        "lexical_control_mean": 0.040352,
+        "lexical_p": 0.001,
+        "trigram": -7.131336,
+        "trigram_control_mean": -10.358042,
+        "trigram_p": 0.001
+      }
+    },
+    {
+      "target": "finita est",
+      "rows": [
+        "f104r.4",
+        "f107r.17"
+      ],
+      "values": [
+        "a",
+        "e",
+        "f",
+        "i",
+        "n",
+        "s",
+        "t"
+      ],
+      "observed": {
+        "n": 1016,
+        "n_types": 251,
+        "in_reference": 134,
+        "lexical": 0.13189,
+        "lexical_control_mean": 0.017569,
+        "lexical_p": 0.01,
+        "trigram": -8.883494,
+        "trigram_control_mean": -10.477802,
+        "trigram_p": 0.03,
+        "top_predictions": [
+          [
+            "esnt",
+            109,
+            false
+          ],
+          [
+            "nita",
+            95,
+            false
+          ],
+          [
+            "est",
+            63,
+            true
+          ],
+          [
+            "ita",
+            57,
+            true
+          ],
+          [
+            "esif",
+            34,
+            false
+          ],
+          [
+            "fesnt",
+            29,
+            false
+          ],
+          [
+            "eif",
+            25,
+            false
+          ],
+          [
+            "nis",
+            23,
+            false
+          ],
+          [
+            "nif",
+            21,
+            false
+          ],
+          [
+            "fif",
+            19,
+            false
+          ]
+        ]
+      },
+      "control_56": {
+        "n": 1699,
+        "n_types": 75,
+        "in_reference": 1393,
+        "lexical": 0.819894,
+        "lexical_control_mean": 0.031472,
+        "lexical_p": 0.001,
+        "trigram": -6.622403,
+        "trigram_control_mean": -10.698715,
+        "trigram_p": 0.001
+      },
+      "control_all": {
+        "n": 6254,
+        "n_types": 161,
+        "in_reference": 5462,
+        "lexical": 0.873361,
+        "lexical_control_mean": 0.033168,
+        "lexical_p": 0.001,
+        "trigram": -6.275482,
+        "trigram_control_mean": -10.499469,
+        "trigram_p": 0.001
+      }
+    },
+    {
+      "target": "quod tenet",
+      "rows": [
+        "f113r.44",
+        "f113v.35"
+      ],
+      "values": [
+        "d",
+        "e",
+        "n",
+        "o",
+        "q",
+        "t",
+        "u"
+      ],
+      "observed": {
+        "n": 1504,
+        "n_types": 338,
+        "in_reference": 271,
+        "lexical": 0.180186,
+        "lexical_control_mean": 0.007954,
+        "lexical_p": 0.001,
+        "trigram": -8.632855,
+        "trigram_control_mean": -11.826416,
+        "trigram_p": 0.001,
+        "top_predictions": [
+          [
+            "tenet",
+            159,
+            true
+          ],
+          [
+            "quod",
+            109,
+            true
+          ],
+          [
+            "onet",
+            106,
+            false
+          ],
+          [
+            "net",
+            84,
+            false
+          ],
+          [
+            "teuod",
+            83,
+            false
+          ],
+          [
+            "qud",
+            63,
+            false
+          ],
+          [
+            "tent",
+            40,
+            false
+          ],
+          [
+            "tquod",
+            31,
+            false
+          ],
+          [
+            "teud",
+            27,
+            false
+          ],
+          [
+            "ted",
+            24,
+            false
+          ]
+        ]
+      },
+      "control_56": {
+        "n": 914,
+        "n_types": 22,
+        "in_reference": 793,
+        "lexical": 0.867615,
+        "lexical_control_mean": 0.013333,
+        "lexical_p": 0.001,
+        "trigram": -6.509089,
+        "trigram_control_mean": -11.620234,
+        "trigram_p": 0.001
+      },
+      "control_all": {
+        "n": 3445,
+        "n_types": 44,
+        "in_reference": 2810,
+        "lexical": 0.815675,
+        "lexical_control_mean": 0.014844,
+        "lexical_p": 0.001,
+        "trigram": -6.643749,
+        "trigram_control_mean": -11.612985,
+        "trigram_p": 0.001
+      }
+    },
+    {
+      "target": "uini amen",
+      "rows": [
+        "f107v.10",
+        "f115r.34"
+      ],
+      "values": [
+        "a",
+        "e",
+        "i",
+        "m",
+        "n",
+        "u"
+      ],
+      "observed": {
+        "n": 952,
+        "n_types": 151,
+        "in_reference": 217,
+        "lexical": 0.227941,
+        "lexical_control_mean": 0.033853,
+        "lexical_p": 0.006,
+        "trigram": -8.07836,
+        "trigram_control_mean": -9.180304,
+        "trigram_p": 0.066,
+        "top_predictions": [
+          [
+            "amen",
+            184,
+            true
+          ],
+          [
+            "eini",
+            119,
+            false
+          ],
+          [
+            "amn",
+            116,
+            false
+          ],
+          [
+            "ini",
+            80,
+            false
+          ],
+          [
+            "uini",
+            32,
+            true
+          ],
+          [
+            "ameini",
+            28,
+            false
+          ],
+          [
+            "aen",
+            27,
+            false
+          ],
+          [
+            "eiu",
+            23,
+            false
+          ],
+          [
+            "einu",
+            16,
+            false
+          ],
+          [
+            "amiu",
+            15,
+            false
+          ]
+        ]
+      },
+      "control_56": {
+        "n": 544,
+        "n_types": 58,
+        "in_reference": 246,
+        "lexical": 0.452206,
+        "lexical_control_mean": 0.027772,
+        "lexical_p": 0.002,
+        "trigram": -8.904864,
+        "trigram_control_mean": -10.984941,
+        "trigram_p": 0.002
+      },
+      "control_all": {
+        "n": 1665,
+        "n_types": 103,
+        "in_reference": 1104,
+        "lexical": 0.663063,
+        "lexical_control_mean": 0.039966,
+        "lexical_p": 0.002,
+        "trigram": -7.829106,
+        "trigram_control_mean": -9.962173,
+        "trigram_p": 0.002
+      }
+    }
+  ]
+}
