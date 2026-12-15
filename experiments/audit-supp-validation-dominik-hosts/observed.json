@@ -1,0 +1,368 @@
+{
+  "chaucer_positional_positive_control": {
+    "positions": [
+      [
+        [
+          5,
+          "ring"
+        ]
+      ],
+      [
+        [
+          2,
+          "ring"
+        ],
+        [
+          7,
+          "turet"
+        ],
+        [
+          11,
+          "moder"
+        ]
+      ]
+    ],
+    "scores": {
+      "all_known_literals": 1,
+      "preserves_equality_pattern": 6
+    }
+  },
+  "comparison_labels_are_the_original_authors": true,
+  "csv_field_string_reproduction": [
+    1609,
+    1609,
+    2
+  ],
+  "fidelity_without_exact": {
+    "deterministic_route_counts": {
+      "boundedE": 220,
+      "stack": 4027,
+      "stageE": 11
+    },
+    "explicit_stack_witnesses": 4258,
+    "positions": 4258,
+    "types": 1540
+  },
+  "fixed_core_not_in_discovery_ledger_hit_on_any_test_position": 0,
+  "fixed_six_rows_position_audit": {
+    "RF1b-er.txt": {
+      "f18r.4": {
+        "authors_opaque": 0,
+        "different_source_forms": [],
+        "positions": 5
+      },
+      "f18r.5": {
+        "authors_opaque": 0,
+        "different_source_forms": [],
+        "positions": 6
+      },
+      "f18r.6": {
+        "authors_opaque": 0,
+        "different_source_forms": [],
+        "positions": 8
+      },
+      "f58v.17": {
+        "authors_opaque": 1,
+        "different_source_forms": [
+          [
+            4,
+            "qokiir",
+            "qokar"
+          ]
+        ],
+        "positions": 10
+      },
+      "f58v.18": {
+        "authors_opaque": 1,
+        "different_source_forms": [],
+        "positions": 10
+      },
+      "f58v.19": {
+        "authors_opaque": 0,
+        "different_source_forms": [],
+        "positions": 9
+      }
+    },
+    "ZL3b-n.txt": {
+      "f18r.4": {
+        "authors_opaque": 0,
+        "different_source_forms": [],
+        "positions": 5
+      },
+      "f18r.5": {
+        "authors_opaque": 0,
+        "different_source_forms": [],
+        "positions": 6
+      },
+      "f18r.6": {
+        "authors_opaque": 0,
+        "different_source_forms": [],
+        "positions": 8
+      },
+      "f58v.17": {
+        "authors_opaque": 1,
+        "different_source_forms": [],
+        "positions": 10
+      },
+      "f58v.18": {
+        "authors_opaque": 1,
+        "different_source_forms": [],
+        "positions": 10
+      },
+      "f58v.19": {
+        "authors_opaque": 0,
+        "different_source_forms": [],
+        "positions": 9
+      }
+    }
+  },
+  "full_vs_novel_holdout": {
+    "audit_no_stack_or_atom_at_all": {
+      "all": {
+        "ab_licensed": 683,
+        "ab_licensed_unique_types": 326,
+        "ab_recursive_licensed": 84,
+        "ab_recursive_routes": {
+          "exact": 84
+        },
+        "ab_recursive_total": 135,
+        "ab_total": 780,
+        "cd_licensed": 0,
+        "cd_total": 126
+      },
+      "novel": {
+        "ab_licensed": 0,
+        "ab_licensed_unique_types": 0,
+        "ab_recursive_licensed": 0,
+        "ab_recursive_routes": {},
+        "ab_recursive_total": 51,
+        "ab_total": 97,
+        "cd_licensed": 0,
+        "cd_total": 92
+      },
+      "novel_leaf18": {
+        "ab_licensed": 0,
+        "ab_licensed_unique_types": 0,
+        "ab_recursive_licensed": 0,
+        "ab_recursive_routes": {},
+        "ab_recursive_total": 6,
+        "ab_total": 13,
+        "cd_licensed": 0,
+        "cd_total": 8
+      },
+      "novel_leaf58": {
+        "ab_licensed": 0,
+        "ab_licensed_unique_types": 0,
+        "ab_recursive_licensed": 0,
+        "ab_recursive_routes": {},
+        "ab_recursive_total": 45,
+        "ab_total": 84,
+        "cd_licensed": 0,
+        "cd_total": 84
+      }
+    },
+    "exact_including_core": {
+      "all": {
+        "ab_licensed": 683,
+        "ab_licensed_unique_types": 326,
+        "ab_recursive_licensed": 84,
+        "ab_recursive_routes": {
+          "exact": 84
+        },
+        "ab_recursive_total": 135,
+        "ab_total": 780,
+        "cd_licensed": 0,
+        "cd_total": 126
+      },
+      "novel": {
+        "ab_licensed": 0,
+        "ab_licensed_unique_types": 0,
+        "ab_recursive_licensed": 0,
+        "ab_recursive_routes": {},
+        "ab_recursive_total": 51,
+        "ab_total": 97,
+        "cd_licensed": 0,
+        "cd_total": 92
+      },
+      "novel_leaf18": {
+        "ab_licensed": 0,
+        "ab_licensed_unique_types": 0,
+        "ab_recursive_licensed": 0,
+        "ab_recursive_routes": {},
+        "ab_recursive_total": 6,
+        "ab_total": 13,
+        "cd_licensed": 0,
+        "cd_total": 8
+      },
+      "novel_leaf58": {
+        "ab_licensed": 0,
+        "ab_licensed_unique_types": 0,
+        "ab_recursive_licensed": 0,
+        "ab_recursive_routes": {},
+        "ab_recursive_total": 45,
+        "ab_total": 84,
+        "cd_licensed": 0,
+        "cd_total": 84
+      }
+    },
+    "full": {
+      "all": {
+        "ab_licensed": 704,
+        "ab_licensed_unique_types": 347,
+        "ab_recursive_licensed": 99,
+        "ab_recursive_routes": {
+          "exact": 84,
+          "outer": 11,
+          "stack": 4
+        },
+        "ab_recursive_total": 135,
+        "ab_total": 780,
+        "cd_licensed": 0,
+        "cd_total": 126
+      },
+      "novel": {
+        "ab_licensed": 21,
+        "ab_licensed_unique_types": 21,
+        "ab_recursive_licensed": 15,
+        "ab_recursive_routes": {
+          "outer": 11,
+          "stack": 4
+        },
+        "ab_recursive_total": 51,
+        "ab_total": 97,
+        "cd_licensed": 0,
+        "cd_total": 92
+      },
+      "novel_leaf18": {
+        "ab_licensed": 5,
+        "ab_licensed_unique_types": 5,
+        "ab_recursive_licensed": 3,
+        "ab_recursive_routes": {
+          "outer": 1,
+          "stack": 2
+        },
+        "ab_recursive_total": 6,
+        "ab_total": 13,
+        "cd_licensed": 0,
+        "cd_total": 8
+      },
+      "novel_leaf58": {
+        "ab_licensed": 16,
+        "ab_licensed_unique_types": 16,
+        "ab_recursive_licensed": 12,
+        "ab_recursive_routes": {
+          "outer": 10,
+          "stack": 2
+        },
+        "ab_recursive_total": 45,
+        "ab_total": 84,
+        "cd_licensed": 0,
+        "cd_total": 84
+      }
+    },
+    "rival_same_frozen_hash_rotation": {
+      "all": {
+        "ab_licensed": 691,
+        "ab_licensed_unique_types": 334,
+        "ab_recursive_licensed": 89,
+        "ab_recursive_routes": {
+          "exact": 84,
+          "outer": 2,
+          "stack": 3
+        },
+        "ab_recursive_total": 135,
+        "ab_total": 780,
+        "cd_licensed": 0,
+        "cd_total": 126
+      },
+      "novel": {
+        "ab_licensed": 8,
+        "ab_licensed_unique_types": 8,
+        "ab_recursive_licensed": 5,
+        "ab_recursive_routes": {
+          "outer": 2,
+          "stack": 3
+        },
+        "ab_recursive_total": 51,
+        "ab_total": 97,
+        "cd_licensed": 0,
+        "cd_total": 92
+      },
+      "novel_leaf18": {
+        "ab_licensed": 0,
+        "ab_licensed_unique_types": 0,
+        "ab_recursive_licensed": 0,
+        "ab_recursive_routes": {},
+        "ab_recursive_total": 6,
+        "ab_total": 13,
+        "cd_licensed": 0,
+        "cd_total": 8
+      },
+      "novel_leaf58": {
+        "ab_licensed": 8,
+        "ab_licensed_unique_types": 8,
+        "ab_recursive_licensed": 5,
+        "ab_recursive_routes": {
+          "outer": 2,
+          "stack": 3
+        },
+        "ab_recursive_total": 45,
+        "ab_total": 84,
+        "cd_licensed": 0,
+        "cd_total": 84
+      }
+    }
+  },
+  "published_selection_lines_positions_opaque": [
+    1609,
+    12495,
+    201
+  ],
+  "split_census": {
+    "fused_leaf": {
+      "all_groups": 98,
+      "mixed_groups": 37,
+      "pure_holdout_reading_edition": [
+        36,
+        290
+      ]
+    },
+    "fused_side": {
+      "all_groups": 190,
+      "mixed_groups": 5,
+      "pure_holdout_reading_edition": [
+        297,
+        2356
+      ]
+    },
+    "leaf": {
+      "all_groups": 100,
+      "mixed_groups": 37,
+      "pure_holdout_reading_edition": [
+        36,
+        290
+      ]
+    },
+    "panel": {
+      "all_groups": 206,
+      "mixed_groups": 0,
+      "pure_holdout_reading_edition": [
+        323,
+        2618
+      ]
+    },
+    "side": {
+      "all_groups": 191,
+      "mixed_groups": 5,
+      "pure_holdout_reading_edition": [
+        297,
+        2356
+      ]
+    }
+  },
+  "verified_archive_contents": 23,
+  "xml_manifest_label_group_separation_test_leaves": [
+    "18",
+    "58"
+  ]
+}
