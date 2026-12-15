@@ -1,0 +1,63 @@
+PLAN.md: OK
+SAMPLE.md: OK
+SIGNATURE.md: OK
+READERS.json: OK
+LOCK: OK
+PLAN.md: OK
+READERS.json: OK
+READERS.md: OK
+README.md: OK
+SAMPLE.md: OK
+SAMPLE.sha256: OK
+SIGNATURE.md: OK
+SIGNATURE.sha256: OK
+alignment.json: OK
+alignment.py: OK
+check.json: OK
+check.py: OK
+fetch.py: OK
+geometry.json: OK
+geometry.py: OK
+key.py: OK
+sources.txt: OK
+stations.json: OK
+stations.py: OK
+ok m30kb2.zip
+ok m30kb4.zip
+ok m30supp6.zip
+ok m30paper7.md
+ok m30manifest7.md
+ok m30dp.zip
+ok ZL3b-n.txt
+ok structure/IT2a-n.txt
+ok structure/VT0e-n.txt
+ok structure/RF1b-e.txt
+ok m30bm.pdf
+ok f69v+f70r.jpg
+ok glyph.zip
+ok 1006252.jpg
+ok 1006253.jpg
+ok m32f73v.jpg
+ok f67r.jpg
+H wheel: 22 n,KT,TK,all samples 37920 {'KT': 2, 'TK': 0, 'sample': 0, 'section_begin': 0, 'same_unit': 6}
+db17 wheel: 22 n,KT,TK,all samples 36633 {'KT': 2, 'TK': 0, 'sample': 0, 'section_begin': 0, 'same_unit': 6}
+db20 wheel: 0 n,KT,TK,all samples 36633 {'KT': 2, 'TK': 0, 'sample': 0, 'section_begin': 0, 'same_unit': 6}
+db17_merged wheel: 0 n,KT,TK,all samples 36633 {'KT': 1, 'TK': 1, 'sample': 0, 'section_begin': 1, 'same_unit': 7}
+db20_merged wheel: 0 n,KT,TK,all samples 36633 {'KT': 1, 'TK': 1, 'sample': 0, 'section_begin': 1, 'same_unit': 6}
+ZL wheel: 21 n,KT,TK,all samples 35783 {'KT': 2, 'TK': 0, 'sample': 0, 'section_begin': 0, 'same_unit': 6}
+ZL_split wheel: 21 n,KT,TK,all samples 38480 {'KT': 3, 'TK': 0, 'sample': 0, 'section_begin': 0, 'same_unit': 7}
+IT wheel: 22 n,KT,TK,all samples 37919 {'KT': 2, 'TK': 0, 'sample': 0, 'section_begin': 0, 'same_unit': 6}
+IT_split wheel: 22 n,KT,TK,all samples 37919 {'KT': 2, 'TK': 0, 'sample': 0, 'section_begin': 0, 'same_unit': 6}
+VT wheel: 22 n,KT,TK,all samples 37886 {'KT': 2, 'TK': 0, 'sample': 0, 'section_begin': 0, 'same_unit': 6}
+VT_split wheel: 22 n,KT,TK,all samples 37886 {'KT': 2, 'TK': 0, 'sample': 0, 'section_begin': 0, 'same_unit': 6}
+RF wheel: 17 n,KT,TK,all samples 37328 {'KT': 2, 'TK': 0, 'sample': 0, 'section_begin': 0, 'same_unit': 7}
+RF_split wheel: 17 n,KT,TK,all samples 37982 {'KT': 2, 'TK': 0, 'sample': 0, 'section_begin': 0, 'same_unit': 7}
+stations.py: byte-identical output
+[('V17', 0, {0: 96}, 0), ('coalesced20', 1, {0: 48, 1: 48}, 0)]
+alignment.py: byte-identical output
+{'kuda': {'section': {'ASTRO': 16, 'COSMO': 39, 'HERBAL': 29, 'OTHER': 2, 'PHARMA': 30, 'RECIPE': 28}, 'distinct_eva': 28, 'total': 144}, 'tusa': {'section': {'ASTRO': 1, 'COSMO': 37, 'HERBAL': 5, 'PHARMA': 8, 'RECIPE': 6}, 'distinct_eva': 11, 'total': 57}, 'acena': {'section': {'COSMO': 2}, 'distinct_eva': 2, 'total': 2}} {'acena': {'DPD': 0, 'archive_Sinhala_member': False}, 'kuda': {'DPD': 0, 'archive_Sinhala_member': True}, 'tusa': {'DPD': 0, 'archive_Sinhala_member': True}, 'assayuja': {'DPD': 2, 'archive_Sinhala_member': True}, 'kattikā': {'DPD': 2, 'archive_Sinhala_member': False}, 'kattika': {'DPD': 0, 'archive_Sinhala_member': True}, 'phussa': {'DPD': 6, 'archive_Sinhala_member': True}}
+check.py: byte-identical output
+S [(1.8538095238095256, 22, 1), (12.174761904761906, 23, 1)] {'printed_CCW': (8, 'BGGBGB'), 'printed_other_side': (5, 'GBBGBG'), 'measured': (8, 'BGGBGB')}
+L [(2.330000000000002, 22, 1), (12.127142857142859, 23, 1)] {'printed_CCW': (8, 'BGGBGB'), 'printed_other_side': (5, 'GBBGBG'), 'measured': (8, 'BGGBGB')}
+names dict_keys(['f70r1.6.w2', 'f70r1.13.w1', 'f70r1.13.w11', 'f70r1.15.w1']) 13
+geometry.py: byte-identical output

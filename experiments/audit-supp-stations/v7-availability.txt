@@ -1,0 +1,5 @@
+2026-12-15 / read-only public checks from the pinned V7 MANIFEST's GitHub link
+https://api.github.com/repos/kamb-code/Voynich/commits/d32bc5e -> HTTP 404
+https://api.github.com/repos/kamb-code/Voynich/contents/translation/voynich_v20_corpus.db?ref=d32bc5e -> HTTP 404
+https://raw.githubusercontent.com/kamb-code/Voynich/d32bc5e/translation/voynich_v20_corpus.db -> HTTP 404
+No inference about deletion or access outside this run. The manifest SHA d32bc5e / 9de4c7032311ea627e0d89f5c04f7b4ced83c2369f4c0e630580e536081522a3 differs from 947e429d384fa17022fc3ac370d559a7b17650890972bad0b37959ea865251cd for the internal SQLite blob of the Zenodo legacy ZIP. This is distinct from the SHA for the ZIP container itself.
