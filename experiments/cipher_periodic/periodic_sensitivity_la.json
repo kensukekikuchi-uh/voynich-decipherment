@@ -1,0 +1,495 @@
+{
+  "mixed_2": {
+    "test_fit_lm3": {
+      "n": 14081,
+      "bits": 3.597980856425938,
+      "by_phase": [
+        3.5979808564259406,
+        9.186333075045809
+      ],
+      "gain_vs_other": 5.588352218619877,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 6.3959355806823455,
+        "lower5_bpc": 6.174443967257082
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 6.380432165396253,
+        "lower5_bpc": 4.635473383527132
+      }
+    },
+    "test_unseen_lm4": {
+      "n": 14081,
+      "bits": 5.079273072697553,
+      "by_phase": [
+        5.079273072697554,
+        11.135470742894725
+      ],
+      "gain_vs_other": 6.056197670197175,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 8.110805987798749,
+        "lower5_bpc": 7.868654993856824
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 8.093946193680745,
+        "lower5_bpc": 6.218072603096253
+      }
+    },
+    "glyph_phase": {
+      "n": 15530,
+      "bits": 4.037750291788072,
+      "by_phase": [
+        4.037750291788071,
+        5.175480828205386
+      ],
+      "gain_vs_other": 1.1377305364173127,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 4.607328998217432,
+        "lower5_bpc": 4.562248894218586
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 4.603986681310949,
+        "lower5_bpc": 4.259372840317898
+      }
+    },
+    "train_lines": 1168,
+    "test_lines": 483,
+    "test_interior_chars": 15530,
+    "keys": [
+      "rzomgpacidfytbveunlqxsh",
+      "hfzmaousbgcplynvrxitdeq"
+    ],
+    "distinct_slots_vs_phase0": [
+      22
+    ],
+    "agreement_over_nine_starts": 1.0,
+    "roundtrip_test_lines": 483,
+    "baseline1_bpc4": 7.666444793469064,
+    "improvement_over_period1_bpc4": 2.5871717207715115,
+    "heldout_correct": 15530,
+    "heldout_accuracy": 1.0,
+    "planted_keys": [
+      "rzomgpacidfytbveunlqxsh",
+      "hfzmaousbgcplynvrxitdeq"
+    ],
+    "test_language_characters": {
+      "la": 11317,
+      "it": 4213
+    },
+    "switched_pair": null,
+    "mixed_languages": true,
+    "period": 2
+  },
+  "mixed_3": {
+    "test_fit_lm3": {
+      "n": 14081,
+      "bits": 3.597980856425938,
+      "by_phase": [
+        3.5979808564259406,
+        8.989739960201172,
+        9.048854936761046
+      ],
+      "gain_vs_other": 5.421316592055168,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 7.216235209825731,
+        "lower5_bpc": 6.995205360406909
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 7.2033787821039255,
+        "lower5_bpc": 5.447516771291949
+      }
+    },
+    "test_unseen_lm4": {
+      "n": 14081,
+      "bits": 5.079273072697553,
+      "by_phase": [
+        5.079273072697554,
+        10.995413362409874,
+        10.199425969474584
+      ],
+      "gain_vs_other": 5.518146593244688,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 8.761283533058249,
+        "lower5_bpc": 8.527971752449373
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 8.750141879937948,
+        "lower5_bpc": 6.969982281965969
+      }
+    },
+    "glyph_phase": {
+      "n": 15530,
+      "bits": 4.038838319223274,
+      "by_phase": [
+        4.038838319223275,
+        5.357411816689526,
+        5.190206903372618
+      ],
+      "gain_vs_other": 1.2349710408077985,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 4.863134097838832,
+        "lower5_bpc": 4.810804516388307
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 4.860086112007231,
+        "lower5_bpc": 4.4670406598429375
+      }
+    },
+    "train_lines": 1168,
+    "test_lines": 483,
+    "test_interior_chars": 15530,
+    "keys": [
+      "dbynqhczprlsgfeoutivxam",
+      "bztpqgadfimnuelscryxhvo",
+      "gsiyxpumevtdrzacholbnqf"
+    ],
+    "distinct_slots_vs_phase0": [
+      22,
+      23
+    ],
+    "agreement_over_nine_starts": 1.0,
+    "roundtrip_test_lines": 483,
+    "baseline1_bpc4": 8.336133458754107,
+    "improvement_over_period1_bpc4": 3.2568603860565544,
+    "heldout_correct": 15530,
+    "heldout_accuracy": 1.0,
+    "planted_keys": [
+      "dbynqhczprlsgfeoutivxam",
+      "bztpqgadfimnuelscryxhvo",
+      "gsiyxpumevtdrzacholbnqf"
+    ],
+    "test_language_characters": {
+      "la": 11317,
+      "it": 4213
+    },
+    "switched_pair": null,
+    "mixed_languages": true,
+    "period": 3
+  },
+  "ae": {
+    "test_fit_lm3": {
+      "n": 14081,
+      "bits": 3.4022996140622617,
+      "by_phase": [
+        3.4022996140622612,
+        3.645812257934175
+      ],
+      "gain_vs_other": 0.24351264387191496,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 3.5240116391570764,
+        "lower5_bpc": 3.510930486168784
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 3.523610708252035,
+        "lower5_bpc": 3.4447530843688234
+      }
+    },
+    "test_unseen_lm4": {
+      "n": 14081,
+      "bits": 4.820730883046445,
+      "by_phase": [
+        4.820730883046446,
+        5.153855559785467
+      ],
+      "gain_vs_other": 0.33312467673902085,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 4.987426352379311,
+        "lower5_bpc": 4.964735347619939
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 4.986676744372167,
+        "lower5_bpc": 4.871115373731217
+      }
+    },
+    "glyph_phase": {
+      "n": 15530,
+      "bits": 4.022186568609643,
+      "by_phase": [
+        4.022186568609646,
+        4.031158117265144
+      ],
+      "gain_vs_other": 0.008971548655501262,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 4.026659618743591,
+        "lower5_bpc": 4.025460796851078
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 4.026631545192925,
+        "lower5_bpc": 4.023719895907794
+      }
+    },
+    "train_lines": 1168,
+    "test_lines": 483,
+    "test_interior_chars": 15530,
+    "keys": [
+      "rzomgpacidfytbveunlqxsh",
+      "rzomgpecidfytbvaunlqxsh"
+    ],
+    "distinct_slots_vs_phase0": [
+      2
+    ],
+    "agreement_over_nine_starts": 1.0,
+    "roundtrip_test_lines": 483,
+    "baseline1_bpc4": 5.027432277511601,
+    "improvement_over_period1_bpc4": 0.20670139446515634,
+    "heldout_correct": 15530,
+    "heldout_accuracy": 1.0,
+    "planted_keys": [
+      "rzomgpacidfytbveunlqxsh",
+      "rzomgpecidfytbvaunlqxsh"
+    ],
+    "test_language_characters": {
+      "la": 15530
+    },
+    "switched_pair": "ae",
+    "mixed_languages": false,
+    "period": 2
+  },
+  "nr": {
+    "test_fit_lm3": {
+      "n": 14081,
+      "bits": 3.4022996140622617,
+      "by_phase": [
+        3.4022996140622612,
+        3.813531475642711
+      ],
+      "gain_vs_other": 0.4112318615804508,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 3.608136492422002,
+        "lower5_bpc": 3.588275852273159
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 3.607017009364498,
+        "lower5_bpc": 3.479699159065429
+      }
+    },
+    "test_unseen_lm4": {
+      "n": 14081,
+      "bits": 4.820730883046445,
+      "by_phase": [
+        4.820730883046446,
+        5.38591513711597
+      ],
+      "gain_vs_other": 0.5651842540695228,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 5.103562785753576,
+        "lower5_bpc": 5.074045859184705
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 5.101845127969919,
+        "lower5_bpc": 4.922821777666911
+      }
+    },
+    "glyph_phase": {
+      "n": 15530,
+      "bits": 4.022186568609643,
+      "by_phase": [
+        4.022186568609646,
+        4.027427635185205
+      ],
+      "gain_vs_other": 0.005241066575561704,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 4.024793489541715,
+        "lower5_bpc": 4.023909094412386
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0015,
+        "null_mean_bpc": 4.024793292883547,
+        "lower5_bpc": 4.02301082516375
+      }
+    },
+    "train_lines": 1168,
+    "test_lines": 483,
+    "test_interior_chars": 15530,
+    "keys": [
+      "rzomgpacidfytbveunlqxsh",
+      "nzomgpacidfytbveurlqxsh"
+    ],
+    "distinct_slots_vs_phase0": [
+      2
+    ],
+    "agreement_over_nine_starts": 1.0,
+    "roundtrip_test_lines": 483,
+    "baseline1_bpc4": 5.103520771628428,
+    "improvement_over_period1_bpc4": 0.2827898885819833,
+    "heldout_correct": 15530,
+    "heldout_accuracy": 1.0,
+    "planted_keys": [
+      "rzomgpacidfytbveunlqxsh",
+      "nzomgpacidfytbveurlqxsh"
+    ],
+    "test_language_characters": {
+      "la": 15530
+    },
+    "switched_pair": "nr",
+    "mixed_languages": false,
+    "period": 2
+  },
+  "qz": {
+    "test_fit_lm3": {
+      "n": 14081,
+      "bits": 3.4022996140622617,
+      "by_phase": [
+        3.4022996140622612,
+        3.7761898010694996
+      ],
+      "gain_vs_other": 0.3738901870072401,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 3.589311650535052,
+        "lower5_bpc": 3.565103524486017
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 3.588290245574824,
+        "lower5_bpc": 3.4727890380707556
+      }
+    },
+    "test_unseen_lm4": {
+      "n": 14081,
+      "bits": 4.820730883046445,
+      "by_phase": [
+        4.820730883046446,
+        5.346167506583168
+      ],
+      "gain_vs_other": 0.5254366235367194,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 5.083578269414756,
+        "lower5_bpc": 5.050177380904874
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 5.082243227259992,
+        "lower5_bpc": 4.9169485985586805
+      }
+    },
+    "glyph_phase": {
+      "n": 15530,
+      "bits": 4.022186568609643,
+      "by_phase": [
+        4.022186568609646,
+        4.154053539508457
+      ],
+      "gain_vs_other": 0.13186697089881136,
+      "line": {
+        "groups": 483,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 4.088074429403721,
+        "lower5_bpc": 4.079891981547655
+      },
+      "bifolium": {
+        "groups": 14,
+        "replicates": 1999,
+        "phase_p": 0.0005,
+        "null_mean_bpc": 4.087792266062473,
+        "lower5_bpc": 4.047533997537364
+      }
+    },
+    "train_lines": 1168,
+    "test_lines": 483,
+    "test_interior_chars": 15530,
+    "keys": [
+      "rzomgpacidfytbveunlqxsh",
+      "rqomgpacidfytbveunlzxsh"
+    ],
+    "distinct_slots_vs_phase0": [
+      2
+    ],
+    "agreement_over_nine_starts": 1.0,
+    "roundtrip_test_lines": 483,
+    "baseline1_bpc4": 5.1008210902336435,
+    "improvement_over_period1_bpc4": 0.28009020718719846,
+    "heldout_correct": 15530,
+    "heldout_accuracy": 1.0,
+    "planted_keys": [
+      "rzomgpacidfytbveunlqxsh",
+      "rqomgpacidfytbveunlzxsh"
+    ],
+    "test_language_characters": {
+      "la": 15530
+    },
+    "switched_pair": "qz",
+    "mixed_languages": false,
+    "period": 2
+  }
+}
