@@ -1,0 +1,1311 @@
+{
+ "conditions": "Only alternate fit, not public original key. f65r/f23r additional locations for this fit; all readings originally published, and f80v/f106v were already inspected.",
+ "key": {
+  "a": "a",
+  "ch": "ĺ",
+  "d": "ð",
+  "e": "i",
+  "k": "t",
+  "l": "h",
+  "o": "o",
+  "q": "g",
+  "r": "r",
+  "sh": "ŕ",
+  "t": "θ",
+  "y": "ã"
+ },
+ "outcomes": {
+  "IT": {
+   "False": {
+    "before_read_f80_f106": false,
+    "diagnostic_106": [
+     {
+      "conflict_positions": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "expected": "teiṇ",
+      "glyph_units": [
+       "sh",
+       "o",
+       "d",
+       "y"
+      ],
+      "locus": 6,
+      "out": "ŕoðã",
+      "position": 2,
+      "raw": "shody",
+      "same_length": true,
+      "strict": false,
+      "unknown_units": []
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕtar",
+      "glyph_units": [
+       "k",
+       "ch",
+       "e",
+       "d",
+       "y"
+      ],
+      "locus": 6,
+      "out": "tĺiðã",
+      "position": 3,
+      "raw": "kchedy",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": []
+     },
+     {
+      "conflict_positions": null,
+      "expected": "θah",
+      "glyph_units": [
+       "o",
+       "l",
+       "k",
+       "a",
+       "i",
+       "i",
+       "n"
+      ],
+      "locus": 6,
+      "out": "ohta???",
+      "position": 5,
+      "raw": "olkaiin",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕθã",
+      "glyph_units": [
+       "sh",
+       "k",
+       "a",
+       "r"
+      ],
+      "locus": 6,
+      "out": "ŕtar",
+      "position": 6,
+      "raw": "shkar",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": []
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕoh",
+      "glyph_units": [
+       "k",
+       "a",
+       "i",
+       "n"
+      ],
+      "locus": 7,
+      "out": "ta??",
+      "position": 5,
+      "raw": "kain",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       3,
+       4
+      ]
+     },
+     {
+      "conflict_positions": null,
+      "expected": "teṇ",
+      "glyph_units": [
+       "sh",
+       "o",
+       "k",
+       "a",
+       "i",
+       "i",
+       "n"
+      ],
+      "locus": 7,
+      "out": "ŕota???",
+      "position": 6,
+      "raw": "shokaiin",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕoteiṇ",
+      "glyph_units": [
+       "q",
+       "o",
+       "t",
+       "a",
+       "i",
+       "i",
+       "n"
+      ],
+      "locus": 7,
+      "out": "goθa???",
+      "position": 7,
+      "raw": "qotaiin",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       5,
+       6,
+       7
+      ]
+     }
+    ],
+    "diagnostic_80": {
+     "locus": 20,
+     "read": [
+      {
+       "conflict_positions": null,
+       "expected": "goteiṇ",
+       "glyph_units": [
+        "q",
+        "o",
+        "k",
+        "a",
+        "i",
+        "i",
+        "n"
+       ],
+       "out": "gota???",
+       "raw": "qokaiin",
+       "same_length": false,
+       "strict": false,
+       "unknown_units": [
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "conflict_positions": [],
+       "expected": "oh",
+       "glyph_units": [
+        "o",
+        "l"
+       ],
+       "out": "oh",
+       "raw": "ol",
+       "same_length": true,
+       "strict": true,
+       "unknown_units": []
+      },
+      {
+       "conflict_positions": null,
+       "expected": "oteiṇ",
+       "glyph_units": [
+        "o",
+        "k",
+        "a",
+        "i",
+        "i",
+        "n"
+       ],
+       "out": "ota???",
+       "raw": "okaiin",
+       "same_length": false,
+       "strict": false,
+       "unknown_units": [
+        4,
+        5,
+        6
+       ]
+      }
+     ],
+     "slot": 7
+    },
+    "f23r": {
+     "locus": 1,
+     "outcome": {
+      "conflict_positions": null,
+      "expected": "ðĺðois",
+      "glyph_units": [
+       "ch",
+       "y"
+      ],
+      "out": "ĺã",
+      "raw": "chy",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": []
+     },
+     "position": 2
+    },
+    "f65r": {
+     "admitted": true,
+     "locus": 1,
+     "outcome": [
+      {
+       "conflict_positions": [
+        3
+       ],
+       "expected": "oθeis",
+       "glyph_units": [
+        "o",
+        "t",
+        "a",
+        "i",
+        "m"
+       ],
+       "out": "oθa??",
+       "raw": "otaim",
+       "same_length": true,
+       "strict": false,
+       "unknown_units": [
+        4,
+        5
+       ]
+      },
+      {
+       "conflict_positions": [
+        2
+       ],
+       "expected": "ðes",
+       "glyph_units": [
+        "d",
+        "a",
+        "m"
+       ],
+       "out": "ða?",
+       "raw": "dam",
+       "same_length": true,
+       "strict": false,
+       "unknown_units": [
+        3
+       ]
+      },
+      {
+       "conflict_positions": [
+        3
+       ],
+       "expected": "ahes",
+       "glyph_units": [
+        "a",
+        "l",
+        "a",
+        "m"
+       ],
+       "out": "aha?",
+       "raw": "alam",
+       "same_length": true,
+       "strict": false,
+       "unknown_units": [
+        4
+       ]
+      }
+     ],
+     "raw_parts": [
+      "otaim",
+      "dam",
+      "alam"
+     ]
+    },
+    "f76_author_favorable": [
+     {
+      "expected": "gotar",
+      "raw": "qokar",
+      "shown_vms": "qokar"
+     },
+     {
+      "expected": "ŕiðã",
+      "raw": "shedy",
+      "shown_vms": "shedy"
+     },
+     {
+      "expected": "ŕiðã",
+      "raw": "shedy",
+      "shown_vms": "shedy"
+     },
+     {
+      "expected": "hŕiðã",
+      "raw": "lshedy",
+      "shown_vms": "lshedy"
+     },
+     {
+      "expected": "gohĺiðã",
+      "raw": "qolchedy",
+      "shown_vms": "qolchedy"
+     },
+     {
+      "expected": "oθiðã",
+      "raw": "otedyl",
+      "shown_vms": "otedy"
+     },
+     {
+      "expected": "h",
+      "raw": "",
+      "shown_vms": "l"
+     }
+    ]
+   },
+   "True": {
+    "before_read_f80_f106": false,
+    "diagnostic_106": [
+     {
+      "conflict_positions": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "expected": "teiṇ",
+      "glyph_units": [
+       "sh",
+       "o",
+       "d",
+       "y"
+      ],
+      "locus": 6,
+      "out": "ŕoðã",
+      "position": 2,
+      "raw": "shody",
+      "same_length": true,
+      "strict": false,
+      "unknown_units": []
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕtar",
+      "glyph_units": [
+       "k",
+       "ch",
+       "e",
+       "d",
+       "y"
+      ],
+      "locus": 6,
+      "out": "tĺiðã",
+      "position": 3,
+      "raw": "kchedy",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": []
+     },
+     {
+      "conflict_positions": null,
+      "expected": "θah",
+      "glyph_units": [
+       "o",
+       "l",
+       "k",
+       "a",
+       "i",
+       "i",
+       "n"
+      ],
+      "locus": 6,
+      "out": "ohta???",
+      "position": 5,
+      "raw": "olkaiin",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕθã",
+      "glyph_units": [
+       "sh",
+       "k",
+       "a",
+       "r"
+      ],
+      "locus": 6,
+      "out": "ŕtar",
+      "position": 6,
+      "raw": "shkar",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": []
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕoh",
+      "glyph_units": [
+       "k",
+       "a",
+       "i",
+       "n"
+      ],
+      "locus": 7,
+      "out": "ta??",
+      "position": 5,
+      "raw": "kain",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       3,
+       4
+      ]
+     },
+     {
+      "conflict_positions": null,
+      "expected": "teṇ",
+      "glyph_units": [
+       "sh",
+       "o",
+       "k",
+       "a",
+       "i",
+       "i",
+       "n"
+      ],
+      "locus": 7,
+      "out": "ŕota???",
+      "position": 6,
+      "raw": "shokaiin",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕoteiṇ",
+      "glyph_units": [
+       "q",
+       "o",
+       "t",
+       "a",
+       "i",
+       "i",
+       "n"
+      ],
+      "locus": 7,
+      "out": "goθa???",
+      "position": 7,
+      "raw": "qotaiin",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       5,
+       6,
+       7
+      ]
+     }
+    ],
+    "diagnostic_80": {
+     "locus": 20,
+     "read": [
+      {
+       "conflict_positions": null,
+       "expected": "goteiṇ",
+       "glyph_units": [
+        "q",
+        "o",
+        "k",
+        "a",
+        "i",
+        "i",
+        "n"
+       ],
+       "out": "gota???",
+       "raw": "qokaiin",
+       "same_length": false,
+       "strict": false,
+       "unknown_units": [
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "conflict_positions": [],
+       "expected": "oh",
+       "glyph_units": [
+        "o",
+        "l"
+       ],
+       "out": "oh",
+       "raw": "ol",
+       "same_length": true,
+       "strict": true,
+       "unknown_units": []
+      },
+      {
+       "conflict_positions": null,
+       "expected": "oteiṇ",
+       "glyph_units": [
+        "o",
+        "k",
+        "a",
+        "i",
+        "i",
+        "n"
+       ],
+       "out": "ota???",
+       "raw": "okaiin",
+       "same_length": false,
+       "strict": false,
+       "unknown_units": [
+        4,
+        5,
+        6
+       ]
+      }
+     ],
+     "slot": 7
+    },
+    "f23r": {
+     "locus": 1,
+     "outcome": {
+      "conflict_positions": null,
+      "expected": "ðĺðois",
+      "glyph_units": [
+       "ch",
+       "y"
+      ],
+      "out": "ĺã",
+      "raw": "chy",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": []
+     },
+     "position": 2
+    },
+    "f65r": {
+     "admitted": true,
+     "locus": 1,
+     "outcome": [
+      {
+       "conflict_positions": [
+        3
+       ],
+       "expected": "oθeis",
+       "glyph_units": [
+        "o",
+        "t",
+        "a",
+        "i",
+        "m"
+       ],
+       "out": "oθa??",
+       "raw": "otaim",
+       "same_length": true,
+       "strict": false,
+       "unknown_units": [
+        4,
+        5
+       ]
+      },
+      {
+       "conflict_positions": [
+        2
+       ],
+       "expected": "ðes",
+       "glyph_units": [
+        "d",
+        "a",
+        "m"
+       ],
+       "out": "ða?",
+       "raw": "dam",
+       "same_length": true,
+       "strict": false,
+       "unknown_units": [
+        3
+       ]
+      },
+      {
+       "conflict_positions": [
+        3
+       ],
+       "expected": "ahes",
+       "glyph_units": [
+        "a",
+        "l",
+        "a",
+        "m"
+       ],
+       "out": "aha?",
+       "raw": "alam",
+       "same_length": true,
+       "strict": false,
+       "unknown_units": [
+        4
+       ]
+      }
+     ],
+     "raw_parts": [
+      "otaim",
+      "dam",
+      "alam"
+     ]
+    },
+    "f76_author_favorable": [
+     {
+      "expected": "gotar",
+      "raw": "qokar",
+      "shown_vms": "qokar"
+     },
+     {
+      "expected": "ŕiðã",
+      "raw": "shedy",
+      "shown_vms": "shedy"
+     },
+     {
+      "expected": "ŕiðã",
+      "raw": "shedy",
+      "shown_vms": "shedy"
+     },
+     {
+      "expected": "hŕiðã",
+      "raw": "lshedy",
+      "shown_vms": "lshedy"
+     },
+     {
+      "expected": "gohĺiðã",
+      "raw": "qolchedy",
+      "shown_vms": "qolchedy"
+     },
+     {
+      "expected": "oθiðã",
+      "raw": "otedyl",
+      "shown_vms": "otedy"
+     },
+     {
+      "expected": "h",
+      "raw": "",
+      "shown_vms": "l"
+     }
+    ]
+   }
+  },
+  "ZL": {
+   "False": {
+    "before_read_f80_f106": false,
+    "diagnostic_106": [
+     {
+      "conflict_positions": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "expected": "teiṇ",
+      "glyph_units": [
+       "sh",
+       "o",
+       "d",
+       "y"
+      ],
+      "locus": 6,
+      "out": "ŕoðã",
+      "position": 2,
+      "raw": "shody",
+      "same_length": true,
+      "strict": false,
+      "unknown_units": []
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕtar",
+      "glyph_units": [
+       "k",
+       "ch",
+       "e",
+       "d",
+       "y"
+      ],
+      "locus": 6,
+      "out": "tĺiðã",
+      "position": 3,
+      "raw": "kchedy",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": []
+     },
+     {
+      "conflict_positions": null,
+      "expected": "θah",
+      "glyph_units": [
+       "o",
+       "l",
+       "k",
+       "a",
+       "i",
+       "i",
+       "n"
+      ],
+      "locus": 6,
+      "out": "ohta???",
+      "position": 5,
+      "raw": "olkaiin",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕθã",
+      "glyph_units": [
+       "sh",
+       "k",
+       "a",
+       "r"
+      ],
+      "locus": 6,
+      "out": "ŕtar",
+      "position": 6,
+      "raw": "shkar",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": []
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕoh",
+      "glyph_units": [
+       "k",
+       "a",
+       "i",
+       "n"
+      ],
+      "locus": 7,
+      "out": "ta??",
+      "position": 5,
+      "raw": "kain",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       3,
+       4
+      ]
+     },
+     {
+      "conflict_positions": null,
+      "expected": "teṇ",
+      "glyph_units": [
+       "sh",
+       "o",
+       "k",
+       "a",
+       "i",
+       "i",
+       "n"
+      ],
+      "locus": 7,
+      "out": "ŕota???",
+      "position": 6,
+      "raw": "shokaiin",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕoteiṇ",
+      "glyph_units": [
+       "q",
+       "o",
+       "t",
+       "a",
+       "i",
+       "i",
+       "n"
+      ],
+      "locus": 7,
+      "out": "goθa???",
+      "position": 7,
+      "raw": "qotaiin",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       5,
+       6,
+       7
+      ]
+     }
+    ],
+    "diagnostic_80": {
+     "locus": 20,
+     "read": [
+      {
+       "conflict_positions": null,
+       "expected": "goteiṇ",
+       "glyph_units": [
+        "q",
+        "o",
+        "k",
+        "a",
+        "i",
+        "i",
+        "n"
+       ],
+       "out": "gota???",
+       "raw": "qokaiin",
+       "same_length": false,
+       "strict": false,
+       "unknown_units": [
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "conflict_positions": [],
+       "expected": "oh",
+       "glyph_units": [
+        "o",
+        "l"
+       ],
+       "out": "oh",
+       "raw": "ol",
+       "same_length": true,
+       "strict": true,
+       "unknown_units": []
+      },
+      {
+       "conflict_positions": null,
+       "expected": "oteiṇ",
+       "glyph_units": [
+        "o",
+        "k",
+        "a",
+        "i",
+        "i",
+        "n"
+       ],
+       "out": "ota???",
+       "raw": "okaiin",
+       "same_length": false,
+       "strict": false,
+       "unknown_units": [
+        4,
+        5,
+        6
+       ]
+      }
+     ],
+     "slot": 6
+    },
+    "f23r": {
+     "locus": 1,
+     "outcome": {
+      "conflict_positions": null,
+      "expected": "ðĺðois",
+      "glyph_units": [
+       "ch",
+       "y"
+      ],
+      "out": "ĺã",
+      "raw": "chy",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": []
+     },
+     "position": 2
+    },
+    "f65r": {
+     "admitted": false,
+     "locus": 1,
+     "outcome": [],
+     "raw_parts": [
+      "otaim,dam",
+      "alam"
+     ]
+    },
+    "f76_author_favorable": [
+     {
+      "expected": "gotar",
+      "raw": "qokar",
+      "shown_vms": "qokar"
+     },
+     {
+      "expected": "ŕiðã",
+      "raw": "shedy",
+      "shown_vms": "shedy"
+     },
+     {
+      "expected": "ŕiðã",
+      "raw": "shedy",
+      "shown_vms": "shedy"
+     },
+     {
+      "expected": "hŕiðã",
+      "raw": "lshedy",
+      "shown_vms": "lshedy"
+     },
+     {
+      "expected": "gohĺiðã",
+      "raw": "qolchedy",
+      "shown_vms": "qolchedy"
+     },
+     {
+      "expected": "oθiðã",
+      "raw": "otedyl",
+      "shown_vms": "otedy"
+     },
+     {
+      "expected": "h",
+      "raw": "",
+      "shown_vms": "l"
+     }
+    ]
+   },
+   "True": {
+    "before_read_f80_f106": false,
+    "diagnostic_106": [
+     {
+      "conflict_positions": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "expected": "teiṇ",
+      "glyph_units": [
+       "sh",
+       "o",
+       "d",
+       "y"
+      ],
+      "locus": 6,
+      "out": "ŕoðã",
+      "position": 2,
+      "raw": "shody",
+      "same_length": true,
+      "strict": false,
+      "unknown_units": []
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕtar",
+      "glyph_units": [
+       "k",
+       "ch",
+       "e",
+       "d",
+       "y"
+      ],
+      "locus": 6,
+      "out": "tĺiðã",
+      "position": 3,
+      "raw": "kchedy",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": []
+     },
+     {
+      "conflict_positions": null,
+      "expected": "θah",
+      "glyph_units": [
+       "o",
+       "l",
+       "k",
+       "a",
+       "i",
+       "i",
+       "n"
+      ],
+      "locus": 6,
+      "out": "ohta???",
+      "position": 5,
+      "raw": "olkaiin",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕθã",
+      "glyph_units": [
+       "sh",
+       "k",
+       "a",
+       "r"
+      ],
+      "locus": 6,
+      "out": "ŕtar",
+      "position": 6,
+      "raw": "shkar",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": []
+     },
+     {
+      "conflict_positions": [],
+      "expected": "ŕoh",
+      "glyph_units": [
+       "sh",
+       "o",
+       "l"
+      ],
+      "locus": 7,
+      "out": "ŕoh",
+      "position": 5,
+      "raw": "shol",
+      "same_length": true,
+      "strict": true,
+      "unknown_units": []
+     },
+     {
+      "conflict_positions": null,
+      "expected": "teṇ",
+      "glyph_units": [
+       "k",
+       "a",
+       "i",
+       "n"
+      ],
+      "locus": 7,
+      "out": "ta??",
+      "position": 6,
+      "raw": "kain",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       3,
+       4
+      ]
+     },
+     {
+      "conflict_positions": null,
+      "expected": "ŕoteiṇ",
+      "glyph_units": [
+       "sh",
+       "o",
+       "k",
+       "a",
+       "i",
+       "i",
+       "n"
+      ],
+      "locus": 7,
+      "out": "ŕota???",
+      "position": 7,
+      "raw": "shokaiin",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": [
+       5,
+       6,
+       7
+      ]
+     }
+    ],
+    "diagnostic_80": {
+     "locus": 20,
+     "read": [
+      {
+       "conflict_positions": null,
+       "expected": "goteiṇ",
+       "glyph_units": [
+        "q",
+        "o",
+        "k",
+        "a",
+        "i",
+        "i",
+        "n"
+       ],
+       "out": "gota???",
+       "raw": "qokaiin",
+       "same_length": false,
+       "strict": false,
+       "unknown_units": [
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "conflict_positions": [],
+       "expected": "oh",
+       "glyph_units": [
+        "o",
+        "l"
+       ],
+       "out": "oh",
+       "raw": "ol",
+       "same_length": true,
+       "strict": true,
+       "unknown_units": []
+      },
+      {
+       "conflict_positions": null,
+       "expected": "oteiṇ",
+       "glyph_units": [
+        "o",
+        "k",
+        "a",
+        "i",
+        "i",
+        "n"
+       ],
+       "out": "ota???",
+       "raw": "okaiin",
+       "same_length": false,
+       "strict": false,
+       "unknown_units": [
+        4,
+        5,
+        6
+       ]
+      }
+     ],
+     "slot": 6
+    },
+    "f23r": {
+     "locus": 1,
+     "outcome": {
+      "conflict_positions": null,
+      "expected": "ðĺðois",
+      "glyph_units": [
+       "ch",
+       "y"
+      ],
+      "out": "ĺã",
+      "raw": "chy",
+      "same_length": false,
+      "strict": false,
+      "unknown_units": []
+     },
+     "position": 2
+    },
+    "f65r": {
+     "admitted": true,
+     "locus": 1,
+     "outcome": [
+      {
+       "conflict_positions": [
+        3
+       ],
+       "expected": "oθeis",
+       "glyph_units": [
+        "o",
+        "t",
+        "a",
+        "i",
+        "m"
+       ],
+       "out": "oθa??",
+       "raw": "otaim",
+       "same_length": true,
+       "strict": false,
+       "unknown_units": [
+        4,
+        5
+       ]
+      },
+      {
+       "conflict_positions": [
+        2
+       ],
+       "expected": "ðes",
+       "glyph_units": [
+        "d",
+        "a",
+        "m"
+       ],
+       "out": "ða?",
+       "raw": "dam",
+       "same_length": true,
+       "strict": false,
+       "unknown_units": [
+        3
+       ]
+      },
+      {
+       "conflict_positions": [
+        3
+       ],
+       "expected": "ahes",
+       "glyph_units": [
+        "a",
+        "l",
+        "a",
+        "m"
+       ],
+       "out": "aha?",
+       "raw": "alam",
+       "same_length": true,
+       "strict": false,
+       "unknown_units": [
+        4
+       ]
+      }
+     ],
+     "raw_parts": [
+      "otaim",
+      "dam",
+      "alam"
+     ]
+    },
+    "f76_author_favorable": [
+     {
+      "expected": "gotar",
+      "raw": "qokar",
+      "shown_vms": "qokar"
+     },
+     {
+      "expected": "ŕiðã",
+      "raw": "shedy",
+      "shown_vms": "shedy"
+     },
+     {
+      "expected": "ŕiðã",
+      "raw": "shedy",
+      "shown_vms": "shedy"
+     },
+     {
+      "expected": "hŕiðã",
+      "raw": "lshedy",
+      "shown_vms": "lshedy"
+     },
+     {
+      "expected": "gohĺiðã",
+      "raw": "qolchedy",
+      "shown_vms": "qolchedy"
+     },
+     {
+      "expected": "oθiðã",
+      "raw": "otedyl",
+      "shown_vms": "otedy"
+     },
+     {
+      "expected": "h",
+      "raw": "",
+      "shown_vms": "l"
+     }
+    ]
+   }
+  }
+ }
+}

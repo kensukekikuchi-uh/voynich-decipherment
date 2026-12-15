@@ -1,0 +1,1519 @@
+{
+ "IT_comma_bench": {
+  "fit": {
+   "conflicts": {},
+   "partial": {
+    "d": "i",
+    "o": "e",
+    "sh": "t",
+    "y": "ṇ"
+   },
+   "training": {
+    "6.2": {
+     "admitted": true,
+     "expected": "teiṇ",
+     "internal_compatible": true,
+     "raw": "shody",
+     "units": [
+      "sh",
+      "o",
+      "d",
+      "y"
+     ]
+    },
+    "6.3": {
+     "admitted": false,
+     "expected": "ŕtar",
+     "internal_compatible": false,
+     "raw": "kchedy",
+     "units": [
+      "k",
+      "ch",
+      "e",
+      "d",
+      "y"
+     ]
+    },
+    "6.5": {
+     "admitted": false,
+     "expected": "θah",
+     "internal_compatible": false,
+     "raw": "olkaiin",
+     "units": [
+      "o",
+      "l",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "6.6": {
+     "admitted": false,
+     "expected": "ŕθã",
+     "internal_compatible": false,
+     "raw": "shkar",
+     "units": [
+      "sh",
+      "k",
+      "a",
+      "r"
+     ]
+    },
+    "7.5": {
+     "admitted": false,
+     "expected": "ŕoh",
+     "internal_compatible": false,
+     "raw": "kain",
+     "units": [
+      "k",
+      "a",
+      "i",
+      "n"
+     ]
+    },
+    "7.6": {
+     "admitted": false,
+     "expected": "teṇ",
+     "internal_compatible": false,
+     "raw": "shokaiin",
+     "units": [
+      "sh",
+      "o",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "7.7": {
+     "admitted": false,
+     "expected": "ŕoteiṇ",
+     "internal_compatible": false,
+     "raw": "qotaiin",
+     "units": [
+      "q",
+      "o",
+      "t",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    }
+   }
+  },
+  "held": {
+   "f76r": {
+    "controls": {
+     "N": 451,
+     "both": 1,
+     "equal": 7,
+     "prefix": 2
+    },
+    "exact": false,
+    "expected": [
+     "gotar",
+     "ŕiðã",
+     "ŕiðã",
+     "hŕiðã",
+     "gohĺiðã",
+     "oθiðã",
+     "h"
+    ],
+    "locus": 19,
+    "partial": [
+     "t?iṇ",
+     "t?iṇ",
+     "?t?iṇ",
+     "?e???iṇ",
+     "e??iṇ?"
+    ],
+    "pattern": [
+     false,
+     false
+    ],
+    "raw_short": [
+     "shedy",
+     "shedy",
+     "lshedy",
+     "qolchedy",
+     "otedyl"
+    ],
+    "row_slots": 11,
+    "slots": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "word_hits": 0
+   },
+   "f80v": {
+    "controls": {
+     "N": 283,
+     "prefix": 1
+    },
+    "eligible_windows": 7,
+    "exact_hits": 0,
+    "excerpt": [
+     {
+      "offset": 7,
+      "partial": [
+       "?e?????",
+       "e?",
+       "e?????"
+      ],
+      "shape": true,
+      "token_excerpt": [
+       "qokaiin",
+       "ol",
+       "okaiin"
+      ]
+     }
+    ],
+    "expected": [
+     "goteiṇ",
+     "oh",
+     "oteiṇ"
+    ],
+    "locus": 20,
+    "row_slots": 9,
+    "shape_hits": 1,
+    "total_windows": 7
+   }
+  }
+ },
+ "IT_comma_unit": {
+  "fit": {
+   "conflicts": {},
+   "partial": {},
+   "training": {
+    "6.2": {
+     "admitted": false,
+     "expected": "teiṇ",
+     "internal_compatible": false,
+     "raw": "shody",
+     "units": [
+      "s",
+      "h",
+      "o",
+      "d",
+      "y"
+     ]
+    },
+    "6.3": {
+     "admitted": false,
+     "expected": "ŕtar",
+     "internal_compatible": false,
+     "raw": "kchedy",
+     "units": [
+      "k",
+      "c",
+      "h",
+      "e",
+      "d",
+      "y"
+     ]
+    },
+    "6.5": {
+     "admitted": false,
+     "expected": "θah",
+     "internal_compatible": false,
+     "raw": "olkaiin",
+     "units": [
+      "o",
+      "l",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "6.6": {
+     "admitted": false,
+     "expected": "ŕθã",
+     "internal_compatible": false,
+     "raw": "shkar",
+     "units": [
+      "s",
+      "h",
+      "k",
+      "a",
+      "r"
+     ]
+    },
+    "7.5": {
+     "admitted": false,
+     "expected": "ŕoh",
+     "internal_compatible": false,
+     "raw": "kain",
+     "units": [
+      "k",
+      "a",
+      "i",
+      "n"
+     ]
+    },
+    "7.6": {
+     "admitted": false,
+     "expected": "teṇ",
+     "internal_compatible": false,
+     "raw": "shokaiin",
+     "units": [
+      "s",
+      "h",
+      "o",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "7.7": {
+     "admitted": false,
+     "expected": "ŕoteiṇ",
+     "internal_compatible": false,
+     "raw": "qotaiin",
+     "units": [
+      "q",
+      "o",
+      "t",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    }
+   }
+  },
+  "held": {
+   "f76r": {
+    "controls": {
+     "N": 451,
+     "both": 1,
+     "equal": 7,
+     "prefix": 2
+    },
+    "exact": false,
+    "expected": [
+     "gotar",
+     "ŕiðã",
+     "ŕiðã",
+     "hŕiðã",
+     "gohĺiðã",
+     "oθiðã",
+     "h"
+    ],
+    "locus": 19,
+    "partial": [
+     "?????",
+     "?????",
+     "??????",
+     "????????",
+     "??????"
+    ],
+    "pattern": [
+     false,
+     false
+    ],
+    "raw_short": [
+     "shedy",
+     "shedy",
+     "lshedy",
+     "qolchedy",
+     "otedyl"
+    ],
+    "row_slots": 11,
+    "slots": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "word_hits": 0
+   },
+   "f80v": {
+    "controls": {
+     "N": 283,
+     "prefix": 1
+    },
+    "eligible_windows": 7,
+    "exact_hits": 0,
+    "excerpt": [
+     {
+      "offset": 7,
+      "partial": [
+       "???????",
+       "??",
+       "??????"
+      ],
+      "shape": true,
+      "token_excerpt": [
+       "qokaiin",
+       "ol",
+       "okaiin"
+      ]
+     }
+    ],
+    "expected": [
+     "goteiṇ",
+     "oh",
+     "oteiṇ"
+    ],
+    "locus": 20,
+    "row_slots": 9,
+    "shape_hits": 1,
+    "total_windows": 7
+   }
+  }
+ },
+ "IT_strict_bench": {
+  "fit": {
+   "conflicts": {},
+   "partial": {
+    "d": "i",
+    "o": "e",
+    "sh": "t",
+    "y": "ṇ"
+   },
+   "training": {
+    "6.2": {
+     "admitted": true,
+     "expected": "teiṇ",
+     "internal_compatible": true,
+     "raw": "shody",
+     "units": [
+      "sh",
+      "o",
+      "d",
+      "y"
+     ]
+    },
+    "6.3": {
+     "admitted": false,
+     "expected": "ŕtar",
+     "internal_compatible": false,
+     "raw": "kchedy",
+     "units": [
+      "k",
+      "ch",
+      "e",
+      "d",
+      "y"
+     ]
+    },
+    "6.5": {
+     "admitted": false,
+     "expected": "θah",
+     "internal_compatible": false,
+     "raw": "olkaiin",
+     "units": [
+      "o",
+      "l",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "6.6": {
+     "admitted": false,
+     "expected": "ŕθã",
+     "internal_compatible": false,
+     "raw": "shkar",
+     "units": [
+      "sh",
+      "k",
+      "a",
+      "r"
+     ]
+    },
+    "7.5": {
+     "admitted": false,
+     "expected": "ŕoh",
+     "internal_compatible": false,
+     "raw": "kain",
+     "units": [
+      "k",
+      "a",
+      "i",
+      "n"
+     ]
+    },
+    "7.6": {
+     "admitted": false,
+     "expected": "teṇ",
+     "internal_compatible": false,
+     "raw": "shokaiin",
+     "units": [
+      "sh",
+      "o",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "7.7": {
+     "admitted": false,
+     "expected": "ŕoteiṇ",
+     "internal_compatible": false,
+     "raw": "qotaiin",
+     "units": [
+      "q",
+      "o",
+      "t",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    }
+   }
+  },
+  "held": {
+   "f76r": {
+    "controls": {
+     "N": 451,
+     "both": 1,
+     "equal": 7,
+     "prefix": 2
+    },
+    "exact": false,
+    "expected": [
+     "gotar",
+     "ŕiðã",
+     "ŕiðã",
+     "hŕiðã",
+     "gohĺiðã",
+     "oθiðã",
+     "h"
+    ],
+    "locus": 19,
+    "partial": [
+     "t?iṇ",
+     "t?iṇ",
+     "?t?iṇ",
+     "?e???iṇ",
+     "e??iṇ?"
+    ],
+    "pattern": [
+     false,
+     false
+    ],
+    "raw_short": [
+     "shedy",
+     "shedy",
+     "lshedy",
+     "qolchedy",
+     "otedyl"
+    ],
+    "row_slots": 11,
+    "slots": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "word_hits": 0
+   },
+   "f80v": {
+    "controls": {
+     "N": 283,
+     "prefix": 1
+    },
+    "eligible_windows": 7,
+    "exact_hits": 0,
+    "excerpt": [
+     {
+      "offset": 7,
+      "partial": [
+       "?e?????",
+       "e?",
+       "e?????"
+      ],
+      "shape": true,
+      "token_excerpt": [
+       "qokaiin",
+       "ol",
+       "okaiin"
+      ]
+     }
+    ],
+    "expected": [
+     "goteiṇ",
+     "oh",
+     "oteiṇ"
+    ],
+    "locus": 20,
+    "row_slots": 9,
+    "shape_hits": 1,
+    "total_windows": 7
+   }
+  }
+ },
+ "IT_strict_unit": {
+  "fit": {
+   "conflicts": {},
+   "partial": {},
+   "training": {
+    "6.2": {
+     "admitted": false,
+     "expected": "teiṇ",
+     "internal_compatible": false,
+     "raw": "shody",
+     "units": [
+      "s",
+      "h",
+      "o",
+      "d",
+      "y"
+     ]
+    },
+    "6.3": {
+     "admitted": false,
+     "expected": "ŕtar",
+     "internal_compatible": false,
+     "raw": "kchedy",
+     "units": [
+      "k",
+      "c",
+      "h",
+      "e",
+      "d",
+      "y"
+     ]
+    },
+    "6.5": {
+     "admitted": false,
+     "expected": "θah",
+     "internal_compatible": false,
+     "raw": "olkaiin",
+     "units": [
+      "o",
+      "l",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "6.6": {
+     "admitted": false,
+     "expected": "ŕθã",
+     "internal_compatible": false,
+     "raw": "shkar",
+     "units": [
+      "s",
+      "h",
+      "k",
+      "a",
+      "r"
+     ]
+    },
+    "7.5": {
+     "admitted": false,
+     "expected": "ŕoh",
+     "internal_compatible": false,
+     "raw": "kain",
+     "units": [
+      "k",
+      "a",
+      "i",
+      "n"
+     ]
+    },
+    "7.6": {
+     "admitted": false,
+     "expected": "teṇ",
+     "internal_compatible": false,
+     "raw": "shokaiin",
+     "units": [
+      "s",
+      "h",
+      "o",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "7.7": {
+     "admitted": false,
+     "expected": "ŕoteiṇ",
+     "internal_compatible": false,
+     "raw": "qotaiin",
+     "units": [
+      "q",
+      "o",
+      "t",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    }
+   }
+  },
+  "held": {
+   "f76r": {
+    "controls": {
+     "N": 451,
+     "both": 1,
+     "equal": 7,
+     "prefix": 2
+    },
+    "exact": false,
+    "expected": [
+     "gotar",
+     "ŕiðã",
+     "ŕiðã",
+     "hŕiðã",
+     "gohĺiðã",
+     "oθiðã",
+     "h"
+    ],
+    "locus": 19,
+    "partial": [
+     "?????",
+     "?????",
+     "??????",
+     "????????",
+     "??????"
+    ],
+    "pattern": [
+     false,
+     false
+    ],
+    "raw_short": [
+     "shedy",
+     "shedy",
+     "lshedy",
+     "qolchedy",
+     "otedyl"
+    ],
+    "row_slots": 11,
+    "slots": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "word_hits": 0
+   },
+   "f80v": {
+    "controls": {
+     "N": 283,
+     "prefix": 1
+    },
+    "eligible_windows": 7,
+    "exact_hits": 0,
+    "excerpt": [
+     {
+      "offset": 7,
+      "partial": [
+       "???????",
+       "??",
+       "??????"
+      ],
+      "shape": true,
+      "token_excerpt": [
+       "qokaiin",
+       "ol",
+       "okaiin"
+      ]
+     }
+    ],
+    "expected": [
+     "goteiṇ",
+     "oh",
+     "oteiṇ"
+    ],
+    "locus": 20,
+    "row_slots": 9,
+    "shape_hits": 1,
+    "total_windows": 7
+   }
+  }
+ },
+ "ZL_comma_bench": {
+  "fit": {
+   "conflicts": {
+    "o": [
+     "e",
+     "o"
+    ],
+    "sh": [
+     "t",
+     "ŕ"
+    ]
+   },
+   "partial": {
+    "d": "i",
+    "l": "h",
+    "y": "ṇ"
+   },
+   "training": {
+    "6.2": {
+     "admitted": true,
+     "expected": "teiṇ",
+     "internal_compatible": false,
+     "raw": "shody",
+     "units": [
+      "sh",
+      "o",
+      "d",
+      "y"
+     ]
+    },
+    "6.3": {
+     "admitted": false,
+     "expected": "ŕtar",
+     "internal_compatible": false,
+     "raw": "kchedy",
+     "units": [
+      "k",
+      "ch",
+      "e",
+      "d",
+      "y"
+     ]
+    },
+    "6.5": {
+     "admitted": false,
+     "expected": "θah",
+     "internal_compatible": false,
+     "raw": "olkaiin",
+     "units": [
+      "o",
+      "l",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "6.6": {
+     "admitted": false,
+     "expected": "ŕθã",
+     "internal_compatible": false,
+     "raw": "shkar",
+     "units": [
+      "sh",
+      "k",
+      "a",
+      "r"
+     ]
+    },
+    "7.5": {
+     "admitted": true,
+     "expected": "ŕoh",
+     "internal_compatible": false,
+     "raw": "shol",
+     "units": [
+      "sh",
+      "o",
+      "l"
+     ]
+    },
+    "7.6": {
+     "admitted": false,
+     "expected": "teṇ",
+     "internal_compatible": false,
+     "raw": "kain",
+     "units": [
+      "k",
+      "a",
+      "i",
+      "n"
+     ]
+    },
+    "7.7": {
+     "admitted": false,
+     "expected": "ŕoteiṇ",
+     "internal_compatible": false,
+     "raw": "shokaiin",
+     "units": [
+      "sh",
+      "o",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    }
+   }
+  },
+  "held": {
+   "f76r": {
+    "controls": {
+     "N": 444,
+     "both": 1,
+     "equal": 8,
+     "prefix": 2
+    },
+    "exact": false,
+    "expected": [
+     "gotar",
+     "ŕiðã",
+     "ŕiðã",
+     "hŕiðã",
+     "gohĺiðã",
+     "oθiðã",
+     "h"
+    ],
+    "locus": 19,
+    "partial": [
+     "??iṇ",
+     "??iṇ",
+     "h??iṇ",
+     "??h??iṇ",
+     "???iṇh"
+    ],
+    "pattern": [
+     false,
+     false
+    ],
+    "raw_short": [
+     "shedy",
+     "shedy",
+     "lshedy",
+     "qolchedy",
+     "otedyl"
+    ],
+    "row_slots": 11,
+    "slots": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "word_hits": 0
+   },
+   "f80v": {
+    "controls": {
+     "N": 266,
+     "prefix": 1
+    },
+    "eligible_windows": 6,
+    "exact_hits": 0,
+    "excerpt": [
+     {
+      "offset": 6,
+      "partial": [
+       "???????",
+       "?h",
+       "??????"
+      ],
+      "shape": true,
+      "token_excerpt": [
+       "qokaiin",
+       "ol",
+       "okaiin"
+      ]
+     }
+    ],
+    "expected": [
+     "goteiṇ",
+     "oh",
+     "oteiṇ"
+    ],
+    "locus": 20,
+    "row_slots": 8,
+    "shape_hits": 1,
+    "total_windows": 6
+   }
+  }
+ },
+ "ZL_comma_unit": {
+  "fit": {
+   "conflicts": {},
+   "partial": {},
+   "training": {
+    "6.2": {
+     "admitted": false,
+     "expected": "teiṇ",
+     "internal_compatible": false,
+     "raw": "shody",
+     "units": [
+      "s",
+      "h",
+      "o",
+      "d",
+      "y"
+     ]
+    },
+    "6.3": {
+     "admitted": false,
+     "expected": "ŕtar",
+     "internal_compatible": false,
+     "raw": "kchedy",
+     "units": [
+      "k",
+      "c",
+      "h",
+      "e",
+      "d",
+      "y"
+     ]
+    },
+    "6.5": {
+     "admitted": false,
+     "expected": "θah",
+     "internal_compatible": false,
+     "raw": "olkaiin",
+     "units": [
+      "o",
+      "l",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "6.6": {
+     "admitted": false,
+     "expected": "ŕθã",
+     "internal_compatible": false,
+     "raw": "shkar",
+     "units": [
+      "s",
+      "h",
+      "k",
+      "a",
+      "r"
+     ]
+    },
+    "7.5": {
+     "admitted": false,
+     "expected": "ŕoh",
+     "internal_compatible": false,
+     "raw": "shol",
+     "units": [
+      "s",
+      "h",
+      "o",
+      "l"
+     ]
+    },
+    "7.6": {
+     "admitted": false,
+     "expected": "teṇ",
+     "internal_compatible": false,
+     "raw": "kain",
+     "units": [
+      "k",
+      "a",
+      "i",
+      "n"
+     ]
+    },
+    "7.7": {
+     "admitted": false,
+     "expected": "ŕoteiṇ",
+     "internal_compatible": false,
+     "raw": "shokaiin",
+     "units": [
+      "s",
+      "h",
+      "o",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    }
+   }
+  },
+  "held": {
+   "f76r": {
+    "controls": {
+     "N": 444,
+     "both": 1,
+     "equal": 8,
+     "prefix": 2
+    },
+    "exact": false,
+    "expected": [
+     "gotar",
+     "ŕiðã",
+     "ŕiðã",
+     "hŕiðã",
+     "gohĺiðã",
+     "oθiðã",
+     "h"
+    ],
+    "locus": 19,
+    "partial": [
+     "?????",
+     "?????",
+     "??????",
+     "????????",
+     "??????"
+    ],
+    "pattern": [
+     false,
+     false
+    ],
+    "raw_short": [
+     "shedy",
+     "shedy",
+     "lshedy",
+     "qolchedy",
+     "otedyl"
+    ],
+    "row_slots": 11,
+    "slots": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "word_hits": 0
+   },
+   "f80v": {
+    "controls": {
+     "N": 266,
+     "prefix": 1
+    },
+    "eligible_windows": 6,
+    "exact_hits": 0,
+    "excerpt": [
+     {
+      "offset": 6,
+      "partial": [
+       "???????",
+       "??",
+       "??????"
+      ],
+      "shape": true,
+      "token_excerpt": [
+       "qokaiin",
+       "ol",
+       "okaiin"
+      ]
+     }
+    ],
+    "expected": [
+     "goteiṇ",
+     "oh",
+     "oteiṇ"
+    ],
+    "locus": 20,
+    "row_slots": 8,
+    "shape_hits": 1,
+    "total_windows": 6
+   }
+  }
+ },
+ "ZL_strict_bench": {
+  "fit": {
+   "conflicts": {},
+   "partial": {
+    "d": "i",
+    "o": "e",
+    "sh": "t",
+    "y": "ṇ"
+   },
+   "training": {
+    "6.2": {
+     "admitted": true,
+     "expected": "teiṇ",
+     "internal_compatible": true,
+     "raw": "shody",
+     "units": [
+      "sh",
+      "o",
+      "d",
+      "y"
+     ]
+    },
+    "6.3": {
+     "admitted": false,
+     "expected": "ŕtar",
+     "internal_compatible": false,
+     "raw": "kchedy",
+     "units": [
+      "k",
+      "ch",
+      "e",
+      "d",
+      "y"
+     ]
+    },
+    "6.5": {
+     "admitted": false,
+     "expected": "θah",
+     "internal_compatible": false,
+     "raw": "olkaiin",
+     "units": [
+      "o",
+      "l",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "6.6": {
+     "admitted": false,
+     "expected": "ŕθã",
+     "internal_compatible": false,
+     "raw": "shkar",
+     "units": [
+      "sh",
+      "k",
+      "a",
+      "r"
+     ]
+    },
+    "7.5": {
+     "admitted": false,
+     "expected": "ŕoh",
+     "internal_compatible": false,
+     "raw": "kain",
+     "units": [
+      "k",
+      "a",
+      "i",
+      "n"
+     ]
+    },
+    "7.6": {
+     "admitted": false,
+     "expected": "teṇ",
+     "internal_compatible": false,
+     "raw": "shokaiin",
+     "units": [
+      "sh",
+      "o",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "7.7": {
+     "admitted": false,
+     "expected": "ŕoteiṇ",
+     "internal_compatible": false,
+     "raw": "qotaiin",
+     "units": [
+      "q",
+      "o",
+      "t",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    }
+   }
+  },
+  "held": {
+   "f76r": {
+    "controls": {
+     "N": 327,
+     "both": 1,
+     "equal": 5,
+     "prefix": 2
+    },
+    "exact": false,
+    "expected": [
+     "gotar",
+     "ŕiðã",
+     "ŕiðã",
+     "hŕiðã",
+     "gohĺiðã",
+     "oθiðã",
+     "h"
+    ],
+    "locus": 19,
+    "partial": [
+     "t?iṇ",
+     "t?iṇ",
+     "?t?iṇ",
+     "?e???iṇ",
+     "e??iṇ?"
+    ],
+    "pattern": [
+     false,
+     false
+    ],
+    "raw_short": [
+     "shedy",
+     "shedy",
+     "lshedy",
+     "qolchedy",
+     "otedyl"
+    ],
+    "row_slots": 11,
+    "slots": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "word_hits": 0
+   },
+   "f80v": {
+    "controls": {
+     "N": 201,
+     "prefix": 1
+    },
+    "eligible_windows": 6,
+    "exact_hits": 0,
+    "excerpt": [
+     {
+      "offset": 6,
+      "partial": [
+       "?e?????",
+       "e?",
+       "e?????"
+      ],
+      "shape": true,
+      "token_excerpt": [
+       "qokaiin",
+       "ol",
+       "okaiin"
+      ]
+     }
+    ],
+    "expected": [
+     "goteiṇ",
+     "oh",
+     "oteiṇ"
+    ],
+    "locus": 20,
+    "row_slots": 8,
+    "shape_hits": 1,
+    "total_windows": 6
+   }
+  }
+ },
+ "ZL_strict_unit": {
+  "fit": {
+   "conflicts": {},
+   "partial": {},
+   "training": {
+    "6.2": {
+     "admitted": false,
+     "expected": "teiṇ",
+     "internal_compatible": false,
+     "raw": "shody",
+     "units": [
+      "s",
+      "h",
+      "o",
+      "d",
+      "y"
+     ]
+    },
+    "6.3": {
+     "admitted": false,
+     "expected": "ŕtar",
+     "internal_compatible": false,
+     "raw": "kchedy",
+     "units": [
+      "k",
+      "c",
+      "h",
+      "e",
+      "d",
+      "y"
+     ]
+    },
+    "6.5": {
+     "admitted": false,
+     "expected": "θah",
+     "internal_compatible": false,
+     "raw": "olkaiin",
+     "units": [
+      "o",
+      "l",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "6.6": {
+     "admitted": false,
+     "expected": "ŕθã",
+     "internal_compatible": false,
+     "raw": "shkar",
+     "units": [
+      "s",
+      "h",
+      "k",
+      "a",
+      "r"
+     ]
+    },
+    "7.5": {
+     "admitted": false,
+     "expected": "ŕoh",
+     "internal_compatible": false,
+     "raw": "kain",
+     "units": [
+      "k",
+      "a",
+      "i",
+      "n"
+     ]
+    },
+    "7.6": {
+     "admitted": false,
+     "expected": "teṇ",
+     "internal_compatible": false,
+     "raw": "shokaiin",
+     "units": [
+      "s",
+      "h",
+      "o",
+      "k",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    },
+    "7.7": {
+     "admitted": false,
+     "expected": "ŕoteiṇ",
+     "internal_compatible": false,
+     "raw": "qotaiin",
+     "units": [
+      "q",
+      "o",
+      "t",
+      "a",
+      "i",
+      "i",
+      "n"
+     ]
+    }
+   }
+  },
+  "held": {
+   "f76r": {
+    "controls": {
+     "N": 327,
+     "both": 1,
+     "equal": 5,
+     "prefix": 2
+    },
+    "exact": false,
+    "expected": [
+     "gotar",
+     "ŕiðã",
+     "ŕiðã",
+     "hŕiðã",
+     "gohĺiðã",
+     "oθiðã",
+     "h"
+    ],
+    "locus": 19,
+    "partial": [
+     "?????",
+     "?????",
+     "??????",
+     "????????",
+     "??????"
+    ],
+    "pattern": [
+     false,
+     false
+    ],
+    "raw_short": [
+     "shedy",
+     "shedy",
+     "lshedy",
+     "qolchedy",
+     "otedyl"
+    ],
+    "row_slots": 11,
+    "slots": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "word_hits": 0
+   },
+   "f80v": {
+    "controls": {
+     "N": 201,
+     "prefix": 1
+    },
+    "eligible_windows": 6,
+    "exact_hits": 0,
+    "excerpt": [
+     {
+      "offset": 6,
+      "partial": [
+       "???????",
+       "??",
+       "??????"
+      ],
+      "shape": true,
+      "token_excerpt": [
+       "qokaiin",
+       "ol",
+       "okaiin"
+      ]
+     }
+    ],
+    "expected": [
+     "goteiṇ",
+     "oh",
+     "oteiṇ"
+    ],
+    "locus": 20,
+    "row_slots": 8,
+    "shape_hits": 1,
+    "total_windows": 6
+   }
+  }
+ }
+}
