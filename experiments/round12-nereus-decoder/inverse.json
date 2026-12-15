@@ -1,0 +1,880 @@
+{
+  "primary": {
+    "deposited_raw": {
+      "not_in_image_examples": [
+        [
+          "ΑΒΔΕΚΒΑΗ",
+          1,
+          "f71v.13:1"
+        ],
+        [
+          "ΑΕΚ",
+          1,
+          "f53v.9:1"
+        ],
+        [
+          "ΑΕΚΒΧΣ",
+          1,
+          "f72v1.7:1"
+        ],
+        [
+          "ΑΕΚΘΣ",
+          1,
+          "f29r.5:8"
+        ],
+        [
+          "ΑΕΚΙΑ",
+          1,
+          "f68v1.2:17"
+        ],
+        [
+          "ΑΕΚΝ",
+          1,
+          "f67v2.15:1"
+        ],
+        [
+          "ΑΘΑΕΚΙΕΙ",
+          1,
+          "f99v.12:7"
+        ],
+        [
+          "ΑΘΑΕΚΝ",
+          1,
+          "f67r2.16:2"
+        ],
+        [
+          "ΑΘΕΚΝΕΙ",
+          1,
+          "f68r1.14:1"
+        ],
+        [
+          "ΑΘΕΚΝΥΑ",
+          1,
+          "f68r1.23:1"
+        ],
+        [
+          "ΑΘΡΑΕΚ",
+          1,
+          "f93v.5:8"
+        ],
+        [
+          "ΑΘΣΕΚΑΣΝ",
+          1,
+          "f72v2.1:8"
+        ],
+        [
+          "ΑΙΟΕΑΛΕΚΣ",
+          1,
+          "f107r.8:10"
+        ],
+        [
+          "ΑΛΕΚΝΡΥΣ",
+          1,
+          "f84r.40:3"
+        ],
+        [
+          "ΑΜΕΚΝΡΥΣ",
+          1,
+          "f83r.1:3"
+        ]
+      ],
+      "output_tokens": 37761,
+      "output_types": 7799,
+      "preimages_per_instance": {
+        "0": 137,
+        "1": 16333,
+        "10": 5,
+        "12": 6,
+        "15": 5,
+        "18": 3,
+        "2": 15538,
+        "27": 1,
+        "3": 4845,
+        "4": 550,
+        "5": 79,
+        "6": 229,
+        "7": 1,
+        "8": 1,
+        "9": 28
+      },
+      "preimages_per_type": {
+        "0": 112,
+        "1": 3403,
+        "10": 5,
+        "12": 6,
+        "15": 4,
+        "18": 3,
+        "2": 2825,
+        "27": 1,
+        "3": 1010,
+        "4": 191,
+        "5": 62,
+        "6": 148,
+        "7": 1,
+        "8": 1,
+        "9": 27
+      }
+    },
+    "exhaustive_checks": {
+      "distinct_chunk_words": 79318,
+      "distinct_positive_outputs": 15431,
+      "longer_word_roundtrip_cases": 21164,
+      "number_of_short_preimages": 32482,
+      "short_output_count": 18278
+    },
+    "fixtures": {
+      "chol": {
+        "count": 2,
+        "observed": {
+          "chol": [
+            396,
+            "f1r.14:3"
+          ],
+          "chos": [
+            38,
+            "f15r.9:3"
+          ]
+        },
+        "witnesses": [
+          "chos",
+          "chol"
+        ],
+        "y": "ΠΑΝ"
+      },
+      "daiiin": {
+        "count": 3,
+        "observed": {
+          "daiiin": [
+            17,
+            "f1r.21:2"
+          ]
+        },
+        "witnesses": [
+          "daiiin",
+          "daiiire",
+          "dane"
+        ],
+        "y": "ΥΔΩΡ"
+      },
+      "daiin": {
+        "count": 2,
+        "observed": {
+          "daiin": [
+            863,
+            "f1r.4:6"
+          ]
+        },
+        "witnesses": [
+          "daiin",
+          "daiy"
+        ],
+        "y": "ΥΔΟΣ"
+      },
+      "dain": {
+        "count": 3,
+        "observed": {
+          "dain": [
+            211,
+            "f1r.8:7"
+          ],
+          "dary": [
+            24,
+            "f9v.9:5"
+          ],
+          "day": [
+            1,
+            "f80r.17:13"
+          ]
+        },
+        "witnesses": [
+          "day",
+          "dain",
+          "dary"
+        ],
+        "y": "ΥΔΕΣ"
+      },
+      "dar": {
+        "count": 1,
+        "observed": {
+          "dar": [
+            318,
+            "f1r.23:5"
+          ]
+        },
+        "witnesses": [
+          "dar"
+        ],
+        "y": "ΥΔΕ"
+      },
+      "dcholday": {
+        "count": 3,
+        "observed": {},
+        "witnesses": [
+          "dcholday",
+          "dcholdain",
+          "dcholdary"
+        ],
+        "y": "ΥΠΑΛΥΔΕΣ"
+      },
+      "doary": {
+        "count": 3,
+        "observed": {},
+        "witnesses": [
+          "doay",
+          "doain",
+          "doary"
+        ],
+        "y": "ΥΑΔΕΣ"
+      },
+      "oalcheol": {
+        "count": 2,
+        "observed": {
+          "oalcheol": [
+            1,
+            "f68r3.12:1"
+          ]
+        },
+        "witnesses": [
+          "oalcheos",
+          "oalcheol"
+        ],
+        "y": "ΑΔΛΠΡΑΝ"
+      },
+      "oly": {
+        "count": 1,
+        "observed": {
+          "oly": [
+            57,
+            "f3v.1:8"
+          ]
+        },
+        "witnesses": [
+          "oly"
+        ],
+        "y": "ΑΛΣ"
+      },
+      "otol": {
+        "count": 2,
+        "observed": {
+          "otol": [
+            86,
+            "f1r.21:1"
+          ],
+          "otos": [
+            4,
+            "f53r.7:2"
+          ]
+        },
+        "witnesses": [
+          "otos",
+          "otol"
+        ],
+        "y": "ΑΘΑΝ"
+      },
+      "yps": {
+        "count": 2,
+        "observed": {},
+        "witnesses": [
+          "yps",
+          "ypl"
+        ],
+        "y": "ΣΜΝ"
+      }
+    },
+    "observed_positive_counts": {
+      "collisions": {
+        "minimum_token_errors_one_word_inverse": 697,
+        "output_types_with_observed_collisions": 228,
+        "source_types_in_collisions": 459,
+        "token_instances_in_observed_collisions": 7544
+      },
+      "distinct_surface_types": 7904,
+      "instances": 37613,
+      "num_observed_surfaces_per_type": {
+        "1": 7445,
+        "2": 225,
+        "3": 3
+      },
+      "num_preimages_per_instance": {
+        "1": 16329,
+        "10": 5,
+        "12": 6,
+        "15": 5,
+        "18": 3,
+        "2": 15538,
+        "27": 1,
+        "3": 4845,
+        "4": 548,
+        "5": 78,
+        "6": 226,
+        "7": 1,
+        "8": 1,
+        "9": 27
+      },
+      "num_preimages_per_type": {
+        "1": 3399,
+        "10": 5,
+        "12": 6,
+        "15": 4,
+        "18": 3,
+        "2": 2823,
+        "27": 1,
+        "3": 1008,
+        "4": 190,
+        "5": 61,
+        "6": 145,
+        "7": 1,
+        "8": 1,
+        "9": 26
+      },
+      "output_types": 7673,
+      "top_witnesses": [
+        {
+          "observed_types": 2,
+          "output": "ΑΝ",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "ol",
+              537,
+              "f1r.11:4"
+            ],
+            [
+              "os",
+              29,
+              "f1r.10:2"
+            ]
+          ]
+        },
+        {
+          "observed_types": 2,
+          "output": "ΔΟΣ",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "aiin",
+              469,
+              "f3r.20:6"
+            ],
+            [
+              "aiy",
+              1,
+              "f114r.25:9"
+            ]
+          ]
+        },
+        {
+          "observed_types": 2,
+          "output": "ΠΑΝ",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "chol",
+              396,
+              "f1r.14:3"
+            ],
+            [
+              "chos",
+              38,
+              "f15r.9:3"
+            ]
+          ]
+        },
+        {
+          "observed_types": 2,
+          "output": "Ν",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "s",
+              243,
+              "f1r.7:9"
+            ],
+            [
+              "l",
+              58,
+              "f21v.5:4"
+            ]
+          ]
+        },
+        {
+          "observed_types": 3,
+          "output": "ΤΑΙΔΕΣ",
+          "potential_types": 3,
+          "witnesses": [
+            [
+              "qokain",
+              279,
+              "f24r.11:5"
+            ],
+            [
+              "qokary",
+              1,
+              "f112r.9:9"
+            ],
+            [
+              "qokay",
+              1,
+              "f18v.4:2"
+            ]
+          ]
+        },
+        {
+          "observed_types": 2,
+          "output": "ΔΝ",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "al",
+              260,
+              "f2r.5:2"
+            ],
+            [
+              "as",
+              5,
+              "f55r.10:7"
+            ]
+          ]
+        },
+        {
+          "observed_types": 2,
+          "output": "ΤΑΙΔΟΣ",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "qokaiin",
+              262,
+              "f5r.2:3"
+            ],
+            [
+              "qokaiy",
+              1,
+              "f107v.6:3"
+            ]
+          ]
+        },
+        {
+          "observed_types": 2,
+          "output": "ΥΔΝ",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "dal",
+              253,
+              "f1r.25:9"
+            ],
+            [
+              "das",
+              4,
+              "f40r.4:4"
+            ]
+          ]
+        }
+      ]
+    },
+    "skipped": {
+      "source_skipped_unresolved": 306,
+      "target_skipped_nonmap_or_unresolved": 150
+    }
+  },
+  "residual_c": {
+    "deposited_raw": {
+      "not_in_image_examples": [],
+      "output_tokens": 37761,
+      "output_types": 7799,
+      "preimages_per_instance": {
+        "1": 16403,
+        "10": 5,
+        "12": 6,
+        "15": 5,
+        "18": 3,
+        "2": 15594,
+        "27": 1,
+        "3": 4849,
+        "4": 554,
+        "5": 79,
+        "6": 232,
+        "7": 1,
+        "8": 1,
+        "9": 28
+      },
+      "preimages_per_type": {
+        "1": 3457,
+        "10": 5,
+        "12": 6,
+        "15": 4,
+        "18": 3,
+        "2": 2872,
+        "27": 1,
+        "3": 1014,
+        "4": 195,
+        "5": 62,
+        "6": 151,
+        "7": 1,
+        "8": 1,
+        "9": 27
+      }
+    },
+    "exhaustive_checks": {
+      "distinct_chunk_words": 79318,
+      "distinct_positive_outputs": 15479,
+      "longer_word_roundtrip_cases": 37448,
+      "number_of_short_preimages": 32544,
+      "short_output_count": 18278
+    },
+    "fixtures": {
+      "chol": {
+        "count": 2,
+        "observed": {
+          "chol": [
+            396,
+            "f1r.14:3"
+          ],
+          "chos": [
+            38,
+            "f15r.9:3"
+          ]
+        },
+        "witnesses": [
+          "chos",
+          "chol"
+        ],
+        "y": "ΠΑΝ"
+      },
+      "daiiin": {
+        "count": 3,
+        "observed": {
+          "daiiin": [
+            17,
+            "f1r.21:2"
+          ]
+        },
+        "witnesses": [
+          "daiiin",
+          "daiiire",
+          "dane"
+        ],
+        "y": "ΥΔΩΡ"
+      },
+      "daiin": {
+        "count": 2,
+        "observed": {
+          "daiin": [
+            863,
+            "f1r.4:6"
+          ]
+        },
+        "witnesses": [
+          "daiin",
+          "daiy"
+        ],
+        "y": "ΥΔΟΣ"
+      },
+      "dain": {
+        "count": 3,
+        "observed": {
+          "dain": [
+            211,
+            "f1r.8:7"
+          ],
+          "dary": [
+            24,
+            "f9v.9:5"
+          ],
+          "day": [
+            1,
+            "f80r.17:13"
+          ]
+        },
+        "witnesses": [
+          "day",
+          "dain",
+          "dary"
+        ],
+        "y": "ΥΔΕΣ"
+      },
+      "dar": {
+        "count": 1,
+        "observed": {
+          "dar": [
+            318,
+            "f1r.23:5"
+          ]
+        },
+        "witnesses": [
+          "dar"
+        ],
+        "y": "ΥΔΕ"
+      },
+      "dcholday": {
+        "count": 3,
+        "observed": {},
+        "witnesses": [
+          "dcholday",
+          "dcholdain",
+          "dcholdary"
+        ],
+        "y": "ΥΠΑΛΥΔΕΣ"
+      },
+      "doary": {
+        "count": 3,
+        "observed": {},
+        "witnesses": [
+          "doay",
+          "doain",
+          "doary"
+        ],
+        "y": "ΥΑΔΕΣ"
+      },
+      "oalcheol": {
+        "count": 2,
+        "observed": {
+          "oalcheol": [
+            1,
+            "f68r3.12:1"
+          ]
+        },
+        "witnesses": [
+          "oalcheos",
+          "oalcheol"
+        ],
+        "y": "ΑΔΛΠΡΑΝ"
+      },
+      "oly": {
+        "count": 1,
+        "observed": {
+          "oly": [
+            57,
+            "f3v.1:8"
+          ]
+        },
+        "witnesses": [
+          "oly"
+        ],
+        "y": "ΑΛΣ"
+      },
+      "otol": {
+        "count": 2,
+        "observed": {
+          "otol": [
+            86,
+            "f1r.21:1"
+          ],
+          "otos": [
+            4,
+            "f53r.7:2"
+          ]
+        },
+        "witnesses": [
+          "otos",
+          "otol"
+        ],
+        "y": "ΑΘΑΝ"
+      },
+      "yps": {
+        "count": 2,
+        "observed": {},
+        "witnesses": [
+          "yps",
+          "ypl"
+        ],
+        "y": "ΣΜΝ"
+      }
+    },
+    "observed_positive_counts": {
+      "collisions": {
+        "minimum_token_errors_one_word_inverse": 699,
+        "output_types_with_observed_collisions": 229,
+        "source_types_in_collisions": 461,
+        "token_instances_in_observed_collisions": 7548
+      },
+      "distinct_surface_types": 8026,
+      "instances": 37759,
+      "num_observed_surfaces_per_type": {
+        "1": 7565,
+        "2": 226,
+        "3": 3
+      },
+      "num_preimages_per_instance": {
+        "1": 16406,
+        "10": 5,
+        "12": 6,
+        "15": 5,
+        "18": 3,
+        "2": 15595,
+        "27": 1,
+        "3": 4850,
+        "4": 552,
+        "5": 78,
+        "6": 229,
+        "7": 1,
+        "8": 1,
+        "9": 27
+      },
+      "num_preimages_per_type": {
+        "1": 3460,
+        "10": 5,
+        "12": 6,
+        "15": 4,
+        "18": 3,
+        "2": 2871,
+        "27": 1,
+        "3": 1013,
+        "4": 194,
+        "5": 61,
+        "6": 148,
+        "7": 1,
+        "8": 1,
+        "9": 26
+      },
+      "output_types": 7794,
+      "top_witnesses": [
+        {
+          "observed_types": 2,
+          "output": "ΑΝ",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "ol",
+              537,
+              "f1r.11:4"
+            ],
+            [
+              "os",
+              29,
+              "f1r.10:2"
+            ]
+          ]
+        },
+        {
+          "observed_types": 2,
+          "output": "ΔΟΣ",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "aiin",
+              469,
+              "f3r.20:6"
+            ],
+            [
+              "aiy",
+              1,
+              "f114r.25:9"
+            ]
+          ]
+        },
+        {
+          "observed_types": 2,
+          "output": "ΠΑΝ",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "chol",
+              396,
+              "f1r.14:3"
+            ],
+            [
+              "chos",
+              38,
+              "f15r.9:3"
+            ]
+          ]
+        },
+        {
+          "observed_types": 2,
+          "output": "Ν",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "s",
+              243,
+              "f1r.7:9"
+            ],
+            [
+              "l",
+              58,
+              "f21v.5:4"
+            ]
+          ]
+        },
+        {
+          "observed_types": 3,
+          "output": "ΤΑΙΔΕΣ",
+          "potential_types": 3,
+          "witnesses": [
+            [
+              "qokain",
+              279,
+              "f24r.11:5"
+            ],
+            [
+              "qokary",
+              1,
+              "f112r.9:9"
+            ],
+            [
+              "qokay",
+              1,
+              "f18v.4:2"
+            ]
+          ]
+        },
+        {
+          "observed_types": 2,
+          "output": "ΔΝ",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "al",
+              260,
+              "f2r.5:2"
+            ],
+            [
+              "as",
+              5,
+              "f55r.10:7"
+            ]
+          ]
+        },
+        {
+          "observed_types": 2,
+          "output": "ΤΑΙΔΟΣ",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "qokaiin",
+              262,
+              "f5r.2:3"
+            ],
+            [
+              "qokaiy",
+              1,
+              "f107v.6:3"
+            ]
+          ]
+        },
+        {
+          "observed_types": 2,
+          "output": "ΥΔΝ",
+          "potential_types": 2,
+          "witnesses": [
+            [
+              "dal",
+              253,
+              "f1r.25:9"
+            ],
+            [
+              "das",
+              4,
+              "f40r.4:4"
+            ]
+          ]
+        }
+      ]
+    },
+    "skipped": {
+      "source_skipped_unresolved": 160,
+      "target_skipped_nonmap_or_unresolved": 150
+    }
+  }
+}
