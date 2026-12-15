@@ -1,0 +1,886 @@
+{
+  "inputs": {
+    "physica.html": {
+      "url": "https://monumenta.ch/latein/text.php?inframe=1&links=1&rumpfid=Hildegardis+Abbatissa%2C+Physica&tabelle=Hildegardis_Abbatissa",
+      "sha256": "43059ea63fad7fad64c1628df12cbd8323ef8008e1050a64547b4abc7eee2e09"
+    },
+    "titus.html": {
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/germ/mhd/konrmeg/konrm001.htm",
+      "sha256": "dfe6de15c95d9f0bf4b49561c17b9eb516bfd721aaf28f958d4520cc68844ca4"
+    },
+    "tit02.html": {
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/germ/mhd/konrmeg/konrm002.htm",
+      "sha256": "040af194140fc399757623f573479af1a3e515bbb342f1ee3e3646c73711b7c7"
+    },
+    "tit09.html": {
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/germ/mhd/konrmeg/konrm009.htm",
+      "sha256": "b459c01acb176ed5c6d8ad264305f2d88adbbafb53fe5ed541d90f2f00c8f98b"
+    },
+    "tit10.html": {
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/germ/mhd/konrmeg/konrm010.htm",
+      "sha256": "43b3e8830696b93d4dfc7c2fe8cf204a61429b2653fccad6e9e3d0d6b1d46cac"
+    },
+    "tit11.html": {
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/germ/mhd/konrmeg/konrm011.htm",
+      "sha256": "25f054ff3810f2c33b7d121b8d7ccbfbd1c782d7f42691a95abfb6f826093dfa"
+    },
+    "tit13.html": {
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/germ/mhd/konrmeg/konrm013.htm",
+      "sha256": "1fc14902873a594f6094ea4b648c6e648954778714ebbc98b74f39c0471a5bf7"
+    }
+  },
+  "dates": {
+    "using_treated_f68": {
+      "age_BP": 515.6751687921981,
+      "sd_BP": 17.734734779647145
+    },
+    "using_untreated_f68": {
+      "age_BP": 499.75656414103526,
+      "sd_BP": 17.734734779647145
+    },
+    "dating_source": "https://voynich.nu/papers/Carbon_GH_2009.pdf"
+  },
+  "openings": {
+    "Konrad_V": {
+      "first_5": {
+        "n": 89,
+        "width": 5,
+        "one": 64,
+        "two": 87,
+        "uncertain": 0,
+        "min_forms_for_Konrad_ratio_ignoring_overlaps": 2,
+        "top": [
+          "haizt",
+          "daz"
+        ],
+        "distinct_first": 89
+      },
+      "first_8": {
+        "n": 89,
+        "width": 8,
+        "one": 64,
+        "two": 87,
+        "uncertain": 0,
+        "min_forms_for_Konrad_ratio_ignoring_overlaps": 2,
+        "top": [
+          "haizt",
+          "daz"
+        ],
+        "distinct_first": 89
+      },
+      "second_word_max": 58,
+      "counts_w5": {
+        "haizt": 64,
+        "haizet": 24,
+        "est": 0,
+        "et": 0
+      },
+      "haiz_union": 87,
+      "est_et_union": 0,
+      "Latin_first": 89
+    },
+    "Konrad_IV": {
+      "first_5": {
+        "n": 85,
+        "width": 5,
+        "one": 70,
+        "two": 77,
+        "uncertain": 0,
+        "min_forms_for_Konrad_ratio_ignoring_overlaps": 2,
+        "top": [
+          "ain",
+          "haizt"
+        ],
+        "distinct_first": 83
+      },
+      "first_8": {
+        "n": 85,
+        "width": 8,
+        "one": 74,
+        "two": 79,
+        "uncertain": 0,
+        "min_forms_for_Konrad_ratio_ignoring_overlaps": 2,
+        "top": [
+          "ain",
+          "haizt"
+        ],
+        "distinct_first": 83
+      },
+      "second_word_max": 47,
+      "counts_w5": {
+        "haizt": 61,
+        "haizet": 1,
+        "est": 0,
+        "et": 0
+      },
+      "haiz_union": 62,
+      "est_et_union": 0
+    },
+    "Physica_I": {
+      "first_5": {
+        "n": 229,
+        "width": 5,
+        "one": 145,
+        "two": 178,
+        "uncertain": 0,
+        "min_forms_for_Konrad_ratio_ignoring_overlaps": 2,
+        "top": [
+          "et",
+          "est"
+        ],
+        "distinct_first": 220
+      },
+      "first_8": {
+        "n": 229,
+        "width": 8,
+        "one": 177,
+        "two": 202,
+        "uncertain": 0,
+        "min_forms_for_Konrad_ratio_ignoring_overlaps": 2,
+        "top": [
+          "et",
+          "est"
+        ],
+        "distinct_first": 220
+      },
+      "second_word_max": 51,
+      "counts_w5": {
+        "haizt": 0,
+        "haizet": 0,
+        "est": 142,
+        "et": 145
+      },
+      "haiz_union": 0,
+      "est_et_union": 178
+    },
+    "Physica_III": {
+      "first_5": {
+        "n": 63,
+        "width": 5,
+        "one": 44,
+        "two": 51,
+        "uncertain": 0,
+        "min_forms_for_Konrad_ratio_ignoring_overlaps": 2,
+        "top": [
+          "est",
+          "calida"
+        ],
+        "distinct_first": 63
+      },
+      "first_8": {
+        "n": 63,
+        "width": 8,
+        "one": 49,
+        "two": 56,
+        "uncertain": 0,
+        "min_forms_for_Konrad_ratio_ignoring_overlaps": 2,
+        "top": [
+          "est",
+          "et"
+        ],
+        "distinct_first": 63
+      },
+      "second_word_max": 14,
+      "counts_w5": {
+        "haizt": 0,
+        "haizet": 0,
+        "est": 44,
+        "et": 27
+      },
+      "haiz_union": 0,
+      "est_et_union": 48
+    },
+    "VMS": {
+      "ZL3b-n.txt": {
+        "primary": {
+          "n": 128,
+          "width": 5,
+          "one": 10,
+          "two": 19,
+          "uncertain": 12,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 32,
+          "top": [
+            "daiin",
+            "shol"
+          ],
+          "distinct_first": 123
+        },
+        "first_8": {
+          "n": 128,
+          "width": 8,
+          "one": 21,
+          "two": 33,
+          "uncertain": 14,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 10,
+          "top": [
+            "daiin",
+            "dy"
+          ],
+          "distinct_first": 123
+        },
+        "first_12": {
+          "n": 128,
+          "width": 12,
+          "one": 37,
+          "two": 51,
+          "uncertain": 17,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 6,
+          "top": [
+            "daiin",
+            "chor"
+          ],
+          "distinct_first": 123
+        },
+        "no_prose": [
+          "f65r"
+        ],
+        "A": {
+          "n": 95,
+          "width": 5,
+          "one": 10,
+          "two": 18,
+          "uncertain": 10,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 23,
+          "top": [
+            "shol",
+            "daiin"
+          ],
+          "distinct_first": 91
+        },
+        "B": {
+          "n": 32,
+          "width": 5,
+          "one": 3,
+          "two": 5,
+          "uncertain": 2,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 23,
+          "top": [
+            "chdy",
+            "or"
+          ],
+          "distinct_first": 32
+        },
+        "join_soft": {
+          "n": 128,
+          "width": 5,
+          "one": 11,
+          "two": 20,
+          "uncertain": 13,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 36,
+          "top": [
+            "daiin",
+            "shol"
+          ],
+          "distinct_first": 124
+        },
+        "max_uncertainty": {
+          "n": 128,
+          "width": 5,
+          "one": 10,
+          "two": 19,
+          "uncertain": 59,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 38,
+          "top": [
+            "daiin",
+            "shol"
+          ],
+          "distinct_first": 124
+        },
+        "anagram": {
+          "n": 128,
+          "width": 5,
+          "one": 10,
+          "two": 19,
+          "uncertain": 12,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 28,
+          "top": [
+            "adiin",
+            "hlos"
+          ],
+          "distinct_first": 123
+        },
+        "drop_first_char": {
+          "n": 128,
+          "width": 5,
+          "one": 13,
+          "two": 25,
+          "uncertain": 12,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 19,
+          "top": [
+            "aiin",
+            "hol"
+          ],
+          "distinct_first": 115
+        }
+      },
+      "IT2a-n.txt": {
+        "primary": {
+          "n": 128,
+          "width": 5,
+          "one": 11,
+          "two": 20,
+          "uncertain": 1,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 34,
+          "top": [
+            "daiin",
+            "shol"
+          ],
+          "distinct_first": 121
+        },
+        "first_8": {
+          "n": 128,
+          "width": 8,
+          "one": 25,
+          "two": 36,
+          "uncertain": 2,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 11,
+          "top": [
+            "daiin",
+            "dy"
+          ],
+          "distinct_first": 121
+        },
+        "first_12": {
+          "n": 128,
+          "width": 12,
+          "one": 38,
+          "two": 52,
+          "uncertain": 3,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 7,
+          "top": [
+            "daiin",
+            "chor"
+          ],
+          "distinct_first": 121
+        },
+        "no_prose": [
+          "f65r"
+        ],
+        "A": {
+          "n": 95,
+          "width": 5,
+          "one": 10,
+          "two": 18,
+          "uncertain": 0,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 24,
+          "top": [
+            "shol",
+            "daiin"
+          ],
+          "distinct_first": 90
+        },
+        "B": {
+          "n": 32,
+          "width": 5,
+          "one": 3,
+          "two": 5,
+          "uncertain": 1,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 22,
+          "top": [
+            "chdy",
+            "aiin"
+          ],
+          "distinct_first": 31
+        },
+        "join_soft": {
+          "n": 128,
+          "width": 5,
+          "one": 11,
+          "two": 20,
+          "uncertain": 1,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 34,
+          "top": [
+            "daiin",
+            "shol"
+          ],
+          "distinct_first": 121
+        },
+        "max_uncertainty": {
+          "n": 128,
+          "width": 5,
+          "one": 11,
+          "two": 20,
+          "uncertain": 1,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 34,
+          "top": [
+            "daiin",
+            "shol"
+          ],
+          "distinct_first": 121
+        },
+        "anagram": {
+          "n": 128,
+          "width": 5,
+          "one": 11,
+          "two": 20,
+          "uncertain": 1,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 29,
+          "top": [
+            "adiin",
+            "hlos"
+          ],
+          "distinct_first": 121
+        },
+        "drop_first_char": {
+          "n": 128,
+          "width": 5,
+          "one": 15,
+          "two": 27,
+          "uncertain": 1,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 19,
+          "top": [
+            "aiin",
+            "hol"
+          ],
+          "distinct_first": 112
+        }
+      },
+      "CD2a-n.txt": {
+        "primary": {
+          "n": 110,
+          "width": 5,
+          "one": 11,
+          "two": 19,
+          "uncertain": 5,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 25,
+          "top": [
+            "8AM",
+            "ZOE"
+          ],
+          "distinct_first": 105
+        },
+        "first_8": {
+          "n": 110,
+          "width": 8,
+          "one": 24,
+          "two": 35,
+          "uncertain": 9,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 9,
+          "top": [
+            "8AM",
+            "89"
+          ],
+          "distinct_first": 105
+        },
+        "first_12": {
+          "n": 110,
+          "width": 12,
+          "one": 37,
+          "two": 52,
+          "uncertain": 14,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 5,
+          "top": [
+            "8AM",
+            "89"
+          ],
+          "distinct_first": 105
+        },
+        "no_prose": [
+          "f65r",
+          "f65v",
+          "f66v",
+          "f87r",
+          "f87v",
+          "f90r1",
+          "f90r2",
+          "f90v1",
+          "f90v2",
+          "f93r",
+          "f93v",
+          "f94r",
+          "f94v",
+          "f95r1",
+          "f95r2",
+          "f95v1",
+          "f95v2",
+          "f96r",
+          "f96v"
+        ],
+        "A": {
+          "n": 85,
+          "width": 5,
+          "one": 9,
+          "two": 17,
+          "uncertain": 5,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 17,
+          "top": [
+            "8AM",
+            "ZOE"
+          ],
+          "distinct_first": 80
+        },
+        "B": {
+          "n": 25,
+          "width": 5,
+          "one": 2,
+          "two": 4,
+          "uncertain": 0,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 21,
+          "top": [
+            "8AM",
+            "OBSC9"
+          ],
+          "distinct_first": 25
+        },
+        "join_soft": {
+          "n": 110,
+          "width": 5,
+          "one": 11,
+          "two": 19,
+          "uncertain": 5,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 25,
+          "top": [
+            "8AM",
+            "ZOE"
+          ],
+          "distinct_first": 105
+        },
+        "max_uncertainty": {
+          "n": 110,
+          "width": 5,
+          "one": 11,
+          "two": 19,
+          "uncertain": 5,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 25,
+          "top": [
+            "8AM",
+            "ZOE"
+          ],
+          "distinct_first": 105
+        },
+        "anagram": {
+          "n": 110,
+          "width": 5,
+          "one": 11,
+          "two": 19,
+          "uncertain": 5,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 23,
+          "top": [
+            "8AM",
+            "EOZ"
+          ],
+          "distinct_first": 105
+        },
+        "drop_first_char": {
+          "n": 110,
+          "width": 5,
+          "one": 22,
+          "two": 37,
+          "uncertain": 5,
+          "min_forms_for_Konrad_ratio_ignoring_overlaps": 9,
+          "top": [
+            "9",
+            "OR"
+          ],
+          "distinct_first": 98
+        }
+      }
+    }
+  },
+  "passages": {
+    "reference_sizes": {
+      "Konrad_V": {
+        "chunks": 89,
+        "tokens": 13474
+      },
+      "Konrad_IV": {
+        "chunks": 85,
+        "tokens": 20520
+      },
+      "Konrad_I": {
+        "chunks": 87,
+        "tokens": 15775
+      },
+      "Konrad_II": {
+        "chunks": 33,
+        "tokens": 19596
+      },
+      "Konrad_VI": {
+        "chunks": 86,
+        "tokens": 12039
+      },
+      "Konrad_VIII": {
+        "chunks": 1,
+        "tokens": 3985
+      },
+      "Physica_I": {
+        "chunks": 229,
+        "tokens": 25889
+      },
+      "Physica_III": {
+        "chunks": 63,
+        "tokens": 11338
+      },
+      "Physica_other": {
+        "chunks": 219,
+        "tokens": 34680
+      }
+    },
+    "target_sizes": {
+      "IT2a-n.txt": {
+        "pages": 206,
+        "tokens": 34491
+      },
+      "IT2a-n.txt_bench": {
+        "pages": 206,
+        "tokens": 34491
+      },
+      "ZL3b-n.txt": {
+        "pages": 207,
+        "tokens": 35069
+      },
+      "ZL3b-n.txt_bench": {
+        "pages": 207,
+        "tokens": 35069
+      },
+      "CD2a-n.txt": {
+        "pages": 131,
+        "tokens": 16231
+      },
+      "ZL_join_bench": {
+        "pages": 207,
+        "tokens": 32606
+      }
+    },
+    "Konrad": {
+      "known_recoveries_12_of_100": 100,
+      "tests": {
+        "IT2a-n.txt": {
+          "exact_pairs_ge_4": {
+            "4": 184,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "max_if_ge_4": 4,
+          "example": {
+            "reference": "Konrad_IV_1",
+            "offset_1": 287,
+            "query": "f1v",
+            "query_offset_1": 76
+          }
+        },
+        "IT2a-n.txt_bench": {
+          "exact_pairs_ge_4": {
+            "4": 937,
+            "5": 3,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "max_if_ge_4": 5,
+          "example": {
+            "reference": "Konrad_I_85",
+            "offset_1": 115,
+            "query": "f27r",
+            "query_offset_1": 17
+          }
+        },
+        "ZL3b-n.txt": {
+          "exact_pairs_ge_4": {
+            "4": 183,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "max_if_ge_4": 4,
+          "example": {
+            "reference": "Konrad_IV_54",
+            "offset_1": 389,
+            "query": "f1r",
+            "query_offset_1": 62
+          }
+        },
+        "ZL3b-n.txt_bench": {
+          "exact_pairs_ge_4": {
+            "4": 988,
+            "5": 3,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "max_if_ge_4": 5,
+          "example": {
+            "reference": "Konrad_IV_57",
+            "offset_1": 192,
+            "query": "f45r",
+            "query_offset_1": 2
+          }
+        },
+        "CD2a-n.txt": {
+          "exact_pairs_ge_4": {
+            "4": 1868,
+            "5": 6,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "max_if_ge_4": 5,
+          "example": {
+            "reference": "Konrad_I_31",
+            "offset_1": 101,
+            "query": "f28v",
+            "query_offset_1": 56
+          }
+        },
+        "ZL_join_bench": {
+          "exact_pairs_ge_4": {
+            "4": 673,
+            "5": 2,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "max_if_ge_4": 5,
+          "example": {
+            "reference": "Konrad_IV_18",
+            "offset_1": 244,
+            "query": "f42r",
+            "query_offset_1": 36
+          }
+        }
+      },
+      "same_domain_other_book": {
+        "exact_pairs_ge_4": {
+          "4": 3437,
+          "5": 638,
+          "6": 201,
+          "7": 72,
+          "8": 27,
+          "9": 9,
+          "10": 1
+        },
+        "max_if_ge_4": 10,
+        "example": {
+          "reference": "Konrad_V_41",
+          "offset_1": 70,
+          "query": "Konrad_IV_54",
+          "query_offset_1": 649
+        }
+      }
+    },
+    "Physica": {
+      "known_recoveries_12_of_100": 100,
+      "tests": {
+        "IT2a-n.txt": {
+          "exact_pairs_ge_4": {
+            "4": 55,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "max_if_ge_4": 4,
+          "example": {
+            "reference": "Physica_I_166",
+            "offset_1": 48,
+            "query": "f8v",
+            "query_offset_1": 17
+          }
+        },
+        "IT2a-n.txt_bench": {
+          "exact_pairs_ge_4": {
+            "4": 139,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "max_if_ge_4": 4,
+          "example": {
+            "reference": "Physica_I_121",
+            "offset_1": 10,
+            "query": "f1r",
+            "query_offset_1": 136
+          }
+        },
+        "ZL3b-n.txt": {
+          "exact_pairs_ge_4": {
+            "4": 99,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "max_if_ge_4": 4,
+          "example": {
+            "reference": "Physica_other_163",
+            "offset_1": 50,
+            "query": "f1v",
+            "query_offset_1": 51
+          }
+        },
+        "ZL3b-n.txt_bench": {
+          "exact_pairs_ge_4": {
+            "4": 184,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "max_if_ge_4": 4,
+          "example": {
+            "reference": "Physica_III_16",
+            "offset_1": 60,
+            "query": "f1v",
+            "query_offset_1": 50
+          }
+        },
+        "CD2a-n.txt": {
+          "exact_pairs_ge_4": {
+            "4": 161,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "max_if_ge_4": 4,
+          "example": {
+            "reference": "Physica_other_72",
+            "offset_1": 64,
+            "query": "f1r",
+            "query_offset_1": 110
+          }
+        },
+        "ZL_join_bench": {
+          "exact_pairs_ge_4": {
+            "4": 120,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "max_if_ge_4": 4,
+          "example": {
+            "reference": "Physica_other_41",
+            "offset_1": 347,
+            "query": "f2v",
+            "query_offset_1": 21
+          }
+        }
+      },
+      "same_domain_other_book": {
+        "exact_pairs_ge_4": {
+          "4": 2948,
+          "5": 790,
+          "6": 152,
+          "7": 39,
+          "8": 10,
+          "9": 4,
+          "10": 3,
+          "11": 2,
+          "12": 1
+        },
+        "max_if_ge_4": 12,
+        "example": {
+          "reference": "Physica_I_152",
+          "offset_1": 74,
+          "query": "Physica_III_1",
+          "query_offset_1": 318
+        }
+      }
+    }
+  }
+}

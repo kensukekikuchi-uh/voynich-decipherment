@@ -1,0 +1,854 @@
+{
+  "inputs": {
+    "bc906cd9b2206081f3d41276ae46d768f7f57094.zip": {
+      "url": "https://codeload.github.com/scott-schechter/voynich-decoded/zip/bc906cd9b2206081f3d41276ae46d768f7f57094",
+      "sha256": "5202c35fce7b884d5cd797e453cb188ad9b6b9e8a591964f4b54f4c652c21e84"
+    },
+    "71f2f3c91e9113d285ab21e024f1dd70c1f43c44.zip": {
+      "url": "https://codeload.github.com/scott-schechter/voynich-decoded/zip/71f2f3c91e9113d285ab21e024f1dd70c1f43c44",
+      "sha256": "f5594cb3bd2d92be874daa70fad2a03c66743cacb23e4f6ed41c5779ef6a7729"
+    },
+    "2_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/2*.html",
+      "sha256": "f1bd0fafa429d3714ce02dddec6bd00f734f76d1829518011001dfab9723e342"
+    },
+    "3_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/3*.html",
+      "sha256": "d882fdee024d63fb34524d3d5edab06e95eea0cbe1322215e02c164356571e0d"
+    },
+    "4_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/4*.html",
+      "sha256": "44b07950a69a0379dcdbc565dea35c047fc3427190d57c91709d5d0b26420be8"
+    },
+    "5_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/5*.html",
+      "sha256": "9b45a6e24849ec0e9e7c726b0fadf8c5140a5244a36fd69bbe6639b29ac5bb43"
+    },
+    "6_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/6*.html",
+      "sha256": "d049046a55e8c412d1e4cd02e267f5923b9ab253e87742d8809a0011adf3b33b"
+    },
+    "7_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/7*.html",
+      "sha256": "06a9e47024a46206afcae7c560faba6f23fc23214bf962f4d07caa126ccb511d"
+    },
+    "8_.html": {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/8*.html",
+      "sha256": "bf7db96c39f89b3542c744c8baba6b023a8ed5243711662e16c8cffd3f90971e"
+    }
+  },
+  "initial": {
+    "revision": "bc906cd9b2206081f3d41276ae46d768f7f57094",
+    "prose_only": false,
+    "dictionary": 3648,
+    "distinct_glosses": 913,
+    "pages": 225,
+    "lines": 5207,
+    "types": 8078,
+    "tokens": 37886,
+    "direct": 31877,
+    "entries_seen": 3620,
+    "covered": 33247,
+    "fully_covered_lines": 2377,
+    "direct_top_k": 33456,
+    "top_k_plus_fallback": 33625,
+    "shuffled_covered": 33247,
+    "changed_glosses_at_tokens": 32966,
+    "null_strips_comparable": 8,
+    "null_strips_occurrences": 512,
+    "contradictory_strips": 2,
+    "contradictory_occurrences": 95,
+    "examples": [
+      [
+        "shckhy",
+        "HEUS",
+        [
+          "f6v.4",
+          2
+        ],
+        "shy",
+        "HIC",
+        [
+          "f1v.3",
+          5
+        ],
+        60
+      ],
+      [
+        "sheckhy",
+        "HEUS",
+        [
+          "f46r.2",
+          11
+        ],
+        "shey",
+        "HEC",
+        [
+          "f1r.15",
+          5
+        ],
+        35
+      ]
+    ],
+    "parity": {
+      "train_even": {
+        "train_size": 19607,
+        "train_types": 5121,
+        "test_size": 18279,
+        "test_types": 4821,
+        "known_type_only": 14932,
+        "top_k_exact": 14473,
+        "top_k_plus_fallback": 14623
+      },
+      "train_odd": {
+        "train_size": 18279,
+        "train_types": 4821,
+        "test_size": 19607,
+        "test_types": 5121,
+        "known_type_only": 15845,
+        "top_k_exact": 15394,
+        "top_k_plus_fallback": 15555
+      }
+    },
+    "botanical": {
+      "all": {
+        "n": 225,
+        "tokens": 37886,
+        "f33v_size": 109,
+        "counts": {
+          "THUS": 60,
+          "FUMUM": 80,
+          "TARTARUM": 57,
+          "FILUM": 72,
+          "FOCAR": 145,
+          "AMARA": 681,
+          "OLEUM": 1021,
+          "LAIN": 293
+        },
+        "tests": {
+          "3": {
+            "terms": [
+              "THUS",
+              "FUMUM",
+              "TARTARUM"
+            ],
+            "pages": [
+              "f33v",
+              "f86v4",
+              "f86v5",
+              "f95v1",
+              "f106v",
+              "f107v",
+              "f111r",
+              "f113r",
+              "f115r"
+            ],
+            "slot_shuffle_f33v": 0.004848775828480162,
+            "expected_matching_pages": 7.3612758775184775
+          },
+          "5": {
+            "terms": [
+              "THUS",
+              "FUMUM",
+              "TARTARUM",
+              "FILUM",
+              "FOCAR"
+            ],
+            "pages": [
+              "f33v",
+              "f106v",
+              "f107v"
+            ],
+            "slot_shuffle_f33v": 0.00029569049990316545,
+            "expected_matching_pages": 3.0386880873301236
+          },
+          "8": {
+            "terms": [
+              "THUS",
+              "FUMUM",
+              "TARTARUM",
+              "FILUM",
+              "FOCAR",
+              "AMARA",
+              "OLEUM",
+              "LAIN"
+            ],
+            "pages": [
+              "f33v",
+              "f106v",
+              "f107v"
+            ],
+            "slot_shuffle_f33v": 0.00013139427599772086,
+            "expected_matching_pages": 2.899070710446238
+          }
+        }
+      },
+      "first_56_numeric": {
+        "n": 110,
+        "tokens": 9943,
+        "f33v_size": 109,
+        "counts": {
+          "THUS": 12,
+          "FUMUM": 33,
+          "TARTARUM": 11,
+          "FILUM": 11,
+          "FOCAR": 34,
+          "AMARA": 146,
+          "OLEUM": 495,
+          "LAIN": 109
+        },
+        "tests": {
+          "3": {
+            "terms": [
+              "THUS",
+              "FUMUM",
+              "TARTARUM"
+            ],
+            "pages": [
+              "f33v"
+            ],
+            "slot_shuffle_f33v": 0.004228127392334425,
+            "expected_matching_pages": 0.3438959128912146
+          },
+          "5": {
+            "terms": [
+              "THUS",
+              "FUMUM",
+              "TARTARUM",
+              "FILUM",
+              "FOCAR"
+            ],
+            "pages": [
+              "f33v"
+            ],
+            "slot_shuffle_f33v": 0.0001435378832288929,
+            "expected_matching_pages": 0.014284549403426335
+          },
+          "8": {
+            "terms": [
+              "THUS",
+              "FUMUM",
+              "TARTARUM",
+              "FILUM",
+              "FOCAR",
+              "AMARA",
+              "OLEUM",
+              "LAIN"
+            ],
+            "pages": [
+              "f33v"
+            ],
+            "slot_shuffle_f33v": 7.711766180143032e-05,
+            "expected_matching_pages": 0.009182198585556382
+          }
+        }
+      },
+      "negative_terms_first_six": {
+        "f1v": {
+          "BAIN": 0,
+          "GARUM": 0,
+          "AURUM": 0
+        },
+        "f2v": {
+          "BAIN": 0,
+          "GARUM": 0,
+          "AURUM": 0
+        },
+        "f3v": {
+          "BAIN": 0,
+          "GARUM": 0,
+          "AURUM": 0
+        },
+        "f33v": {
+          "BAIN": 0,
+          "GARUM": 0,
+          "AURUM": 0
+        },
+        "f38r": {
+          "BAIN": 1,
+          "GARUM": 0,
+          "AURUM": 0
+        },
+        "f15r": {
+          "BAIN": 0,
+          "GARUM": 0,
+          "AURUM": 0
+        }
+      },
+      "loci": [
+        [
+          "f33v.1",
+          1,
+          "tar",
+          "TARTARUM"
+        ],
+        [
+          "f33v.5",
+          1,
+          "tchdy",
+          "THUS"
+        ],
+        [
+          "f33v.6",
+          3,
+          "olaiin",
+          "FILUM"
+        ],
+        [
+          "f33v.6",
+          4,
+          "okar",
+          "FOCAR"
+        ],
+        [
+          "f33v.6",
+          8,
+          "okar",
+          "FOCAR"
+        ],
+        [
+          "f33v.7",
+          1,
+          "tshdy",
+          "THUS"
+        ],
+        [
+          "f33v.8",
+          5,
+          "okar",
+          "FOCAR"
+        ],
+        [
+          "f33v.10",
+          4,
+          "lodaiin",
+          "FUMUM"
+        ],
+        [
+          "f33v.11",
+          1,
+          "tar",
+          "TARTARUM"
+        ],
+        [
+          "f38r.5",
+          3,
+          "kain",
+          "BAIN"
+        ]
+      ]
+    }
+  },
+  "initial_prose": {
+    "revision": "bc906cd9b2206081f3d41276ae46d768f7f57094",
+    "prose_only": true,
+    "dictionary": 3648,
+    "distinct_glosses": 913,
+    "pages": 205,
+    "lines": 4054,
+    "types": 7017,
+    "tokens": 34024,
+    "direct": 29130,
+    "entries_seen": 3405,
+    "covered": 30429,
+    "fully_covered_lines": 1801,
+    "direct_top_k": 30655,
+    "top_k_plus_fallback": 30797,
+    "shuffled_covered": 30429,
+    "changed_glosses_at_tokens": 30164,
+    "null_strips_comparable": 8,
+    "null_strips_occurrences": 497,
+    "contradictory_strips": 2,
+    "contradictory_occurrences": 93,
+    "examples": [
+      [
+        "shckhy",
+        "HEUS",
+        [
+          "f6v.4",
+          2
+        ],
+        "shy",
+        "HIC",
+        [
+          "f1v.3",
+          5
+        ],
+        58
+      ],
+      [
+        "sheckhy",
+        "HEUS",
+        [
+          "f46r.2",
+          11
+        ],
+        "shey",
+        "HEC",
+        [
+          "f1r.15",
+          5
+        ],
+        35
+      ]
+    ],
+    "parity": {
+      "train_even": {
+        "train_size": 17399,
+        "train_types": 4419,
+        "test_size": 16625,
+        "test_types": 4296,
+        "known_type_only": 13696,
+        "top_k_exact": 13434,
+        "top_k_plus_fallback": 13566
+      },
+      "train_odd": {
+        "train_size": 16625,
+        "train_types": 4296,
+        "test_size": 17399,
+        "test_types": 4419,
+        "known_type_only": 14239,
+        "top_k_exact": 14007,
+        "top_k_plus_fallback": 14174
+      }
+    }
+  },
+  "latin": {
+    "reference_sizes": {
+      "2": 13133,
+      "3": 13244,
+      "4": 10888,
+      "5": 17479,
+      "6": 11124,
+      "7": 17568,
+      "8": 11452
+    },
+    "common_vocabulary": 122,
+    "comparisons": {
+      "ordered_neighbors": {
+        "glossed": {
+          "eligible_pairs": 4598,
+          "real_hits": 173,
+          "rate": 0.037625054371465856,
+          "shuffled_mean": 191.48296593186373,
+          "shuffled_2p5_97p5": [
+            169,
+            216
+          ],
+          "upper_tail": 0.952
+        },
+        "positive": {
+          "eligible_pairs": 253,
+          "real_hits": 194,
+          "rate": 0.766798418972332,
+          "shuffled_mean": 87.61723446893788,
+          "shuffled_2p5_97p5": [
+            74,
+            102
+          ],
+          "upper_tail": 0.002
+        }
+      },
+      "unordered_window_8": {
+        "glossed": {
+          "eligible_pairs": 34671,
+          "real_hits": 7516,
+          "rate": 0.21678059473335065,
+          "shuffled_mean": 7574.412825651302,
+          "shuffled_2p5_97p5": [
+            7436,
+            7693
+          ],
+          "upper_tail": 0.812
+        },
+        "positive": {
+          "eligible_pairs": 2599,
+          "real_hits": 2395,
+          "rate": 0.9215082724124664,
+          "shuffled_mean": 2383.7895791583164,
+          "shuffled_2p5_97p5": [
+            2362,
+            2406
+          ],
+          "upper_tail": 0.176
+        }
+      }
+    }
+  },
+  "later": {
+    "revision": "71f2f3c91e9113d285ab21e024f1dd70c1f43c44",
+    "prose_only": false,
+    "dictionary": 4063,
+    "distinct_glosses": 947,
+    "pages": 225,
+    "lines": 5207,
+    "types": 8078,
+    "tokens": 37886,
+    "direct": 32410,
+    "entries_seen": 3997,
+    "covered": 33785,
+    "fully_covered_lines": 2613,
+    "direct_top_k": 33871,
+    "top_k_plus_fallback": 34017,
+    "shuffled_covered": 33785,
+    "changed_glosses_at_tokens": 33611,
+    "null_strips_comparable": 9,
+    "null_strips_occurrences": 516,
+    "contradictory_strips": 2,
+    "contradictory_occurrences": 95,
+    "examples": [
+      [
+        "shckhy",
+        "HEUS",
+        [
+          "f6v.4",
+          2
+        ],
+        "shy",
+        "HIC",
+        [
+          "f1v.3",
+          5
+        ],
+        60
+      ],
+      [
+        "sheckhy",
+        "HEUS",
+        [
+          "f46r.2",
+          11
+        ],
+        "shey",
+        "HEC",
+        [
+          "f1r.15",
+          5
+        ],
+        35
+      ]
+    ],
+    "parity": {
+      "train_even": {
+        "train_size": 19607,
+        "train_types": 5121,
+        "test_size": 18279,
+        "test_types": 4821,
+        "known_type_only": 14932,
+        "top_k_exact": 14610,
+        "top_k_plus_fallback": 14756
+      },
+      "train_odd": {
+        "train_size": 18279,
+        "train_types": 4821,
+        "test_size": 19607,
+        "test_types": 5121,
+        "known_type_only": 15845,
+        "top_k_exact": 15557,
+        "top_k_plus_fallback": 15728
+      }
+    },
+    "botanical": {
+      "all": {
+        "n": 225,
+        "tokens": 37886,
+        "f33v_size": 109,
+        "counts": {
+          "THUS": 60,
+          "FUMUM": 80,
+          "TARTARUM": 57,
+          "FILUM": 74,
+          "FOCAR": 145,
+          "AMARA": 686,
+          "OLEUM": 1024,
+          "LAIN": 295
+        },
+        "tests": {
+          "3": {
+            "terms": [
+              "THUS",
+              "FUMUM",
+              "TARTARUM"
+            ],
+            "pages": [
+              "f33v",
+              "f86v4",
+              "f86v5",
+              "f95v1",
+              "f106v",
+              "f107v",
+              "f111r",
+              "f113r",
+              "f115r"
+            ],
+            "slot_shuffle_f33v": 0.004848775828480162,
+            "expected_matching_pages": 7.3612758775184775
+          },
+          "5": {
+            "terms": [
+              "THUS",
+              "FUMUM",
+              "TARTARUM",
+              "FILUM",
+              "FOCAR"
+            ],
+            "pages": [
+              "f33v",
+              "f106v",
+              "f107v"
+            ],
+            "slot_shuffle_f33v": 0.00030309331862336895,
+            "expected_matching_pages": 3.091706816665208
+          },
+          "8": {
+            "terms": [
+              "THUS",
+              "FUMUM",
+              "TARTARUM",
+              "FILUM",
+              "FOCAR",
+              "AMARA",
+              "OLEUM",
+              "LAIN"
+            ],
+            "pages": [
+              "f33v",
+              "f106v",
+              "f107v"
+            ],
+            "slot_shuffle_f33v": 0.00013569291916624195,
+            "expected_matching_pages": 2.9519768789071357
+          }
+        }
+      },
+      "first_56_numeric": {
+        "n": 110,
+        "tokens": 9943,
+        "f33v_size": 109,
+        "counts": {
+          "THUS": 12,
+          "FUMUM": 33,
+          "TARTARUM": 11,
+          "FILUM": 11,
+          "FOCAR": 34,
+          "AMARA": 146,
+          "OLEUM": 496,
+          "LAIN": 109
+        },
+        "tests": {
+          "3": {
+            "terms": [
+              "THUS",
+              "FUMUM",
+              "TARTARUM"
+            ],
+            "pages": [
+              "f33v"
+            ],
+            "slot_shuffle_f33v": 0.004228127392334425,
+            "expected_matching_pages": 0.3438959128912146
+          },
+          "5": {
+            "terms": [
+              "THUS",
+              "FUMUM",
+              "TARTARUM",
+              "FILUM",
+              "FOCAR"
+            ],
+            "pages": [
+              "f33v"
+            ],
+            "slot_shuffle_f33v": 0.0001435378832288929,
+            "expected_matching_pages": 0.014284549403426335
+          },
+          "8": {
+            "terms": [
+              "THUS",
+              "FUMUM",
+              "TARTARUM",
+              "FILUM",
+              "FOCAR",
+              "AMARA",
+              "OLEUM",
+              "LAIN"
+            ],
+            "pages": [
+              "f33v"
+            ],
+            "slot_shuffle_f33v": 7.712182484692999e-05,
+            "expected_matching_pages": 0.00918248020430696
+          }
+        }
+      },
+      "negative_terms_first_six": {
+        "f1v": {
+          "BAIN": 0,
+          "GARUM": 0,
+          "AURUM": 0
+        },
+        "f2v": {
+          "BAIN": 0,
+          "GARUM": 0,
+          "AURUM": 0
+        },
+        "f3v": {
+          "BAIN": 0,
+          "GARUM": 0,
+          "AURUM": 0
+        },
+        "f33v": {
+          "BAIN": 0,
+          "GARUM": 0,
+          "AURUM": 0
+        },
+        "f38r": {
+          "BAIN": 1,
+          "GARUM": 0,
+          "AURUM": 0
+        },
+        "f15r": {
+          "BAIN": 0,
+          "GARUM": 0,
+          "AURUM": 0
+        }
+      },
+      "loci": [
+        [
+          "f33v.1",
+          1,
+          "tar",
+          "TARTARUM"
+        ],
+        [
+          "f33v.5",
+          1,
+          "tchdy",
+          "THUS"
+        ],
+        [
+          "f33v.6",
+          3,
+          "olaiin",
+          "FILUM"
+        ],
+        [
+          "f33v.6",
+          4,
+          "okar",
+          "FOCAR"
+        ],
+        [
+          "f33v.6",
+          8,
+          "okar",
+          "FOCAR"
+        ],
+        [
+          "f33v.7",
+          1,
+          "tshdy",
+          "THUS"
+        ],
+        [
+          "f33v.8",
+          5,
+          "okar",
+          "FOCAR"
+        ],
+        [
+          "f33v.10",
+          4,
+          "lodaiin",
+          "FUMUM"
+        ],
+        [
+          "f33v.11",
+          1,
+          "tar",
+          "TARTARUM"
+        ],
+        [
+          "f38r.5",
+          3,
+          "kain",
+          "BAIN"
+        ]
+      ]
+    }
+  },
+  "later_prose": {
+    "revision": "71f2f3c91e9113d285ab21e024f1dd70c1f43c44",
+    "prose_only": true,
+    "dictionary": 4063,
+    "distinct_glosses": 947,
+    "pages": 205,
+    "lines": 4054,
+    "types": 7017,
+    "tokens": 34024,
+    "direct": 29589,
+    "entries_seen": 3734,
+    "covered": 30893,
+    "fully_covered_lines": 1999,
+    "direct_top_k": 31070,
+    "top_k_plus_fallback": 31198,
+    "shuffled_covered": 30893,
+    "changed_glosses_at_tokens": 30729,
+    "null_strips_comparable": 9,
+    "null_strips_occurrences": 501,
+    "contradictory_strips": 2,
+    "contradictory_occurrences": 93,
+    "examples": [
+      [
+        "shckhy",
+        "HEUS",
+        [
+          "f6v.4",
+          2
+        ],
+        "shy",
+        "HIC",
+        [
+          "f1v.3",
+          5
+        ],
+        58
+      ],
+      [
+        "sheckhy",
+        "HEUS",
+        [
+          "f46r.2",
+          11
+        ],
+        "shey",
+        "HEC",
+        [
+          "f1r.15",
+          5
+        ],
+        35
+      ]
+    ],
+    "parity": {
+      "train_even": {
+        "train_size": 17399,
+        "train_types": 4419,
+        "test_size": 16625,
+        "test_types": 4296,
+        "known_type_only": 13696,
+        "top_k_exact": 13590,
+        "top_k_plus_fallback": 13722
+      },
+      "train_odd": {
+        "train_size": 16625,
+        "train_types": 4296,
+        "test_size": 17399,
+        "test_types": 4419,
+        "known_type_only": 14239,
+        "top_k_exact": 14144,
+        "top_k_plus_fallback": 14303
+      }
+    }
+  }
+}
