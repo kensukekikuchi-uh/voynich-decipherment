@@ -1,0 +1,1778 @@
+{
+  "table": {
+    "cth": "acetum",
+    "yk": "mel",
+    "cht": "piper",
+    "shocthy": "mastix",
+    "shotch": "nigella",
+    "chk": "oleum",
+    "otoly": "sal"
+  },
+  "dict_forms": {
+    "acetum": [
+      "aceto",
+      "acetum",
+      "aceti"
+    ],
+    "mel": [
+      "melle",
+      "mel",
+      "mellis"
+    ],
+    "piper": [
+      "piper",
+      "pipere",
+      "piperis"
+    ],
+    "mastix": [
+      "mastice",
+      "mastix"
+    ],
+    "nigella": null,
+    "oleum": [
+      "oleum",
+      "oleo",
+      "olei"
+    ],
+    "sal": [
+      "sale",
+      "sal",
+      "salis"
+    ]
+  },
+  "saved_latin_sets_reproduced": 77,
+  "sal_piper_mero_location": {
+    "3": [
+      98
+    ]
+  },
+  "clitic_additions_by_chapter": {
+    "3": [
+      "I_nitrum",
+      "I_piper",
+      "I_sal"
+    ],
+    "4": [
+      "I_piper"
+    ],
+    "9": [
+      "I_mel",
+      "I_vesica",
+      "P_adeps"
+    ],
+    "13": [
+      "I_thus"
+    ],
+    "19": [
+      "I_vesica"
+    ],
+    "21": [
+      "I_mel"
+    ],
+    "27": [
+      "I_succus"
+    ],
+    "29": [
+      "I_mel"
+    ],
+    "40": [
+      "I_crocus"
+    ],
+    "60": [
+      "I_oleum"
+    ],
+    "62": [
+      "I_succus"
+    ],
+    "64": [
+      "I_crocus"
+    ],
+    "65": [
+      "P_adeps"
+    ],
+    "77": [
+      "I_mel",
+      "I_oleum"
+    ]
+  },
+  "rows": {
+    "f48v.10": {
+      "positions": [
+        7,
+        10
+      ],
+      "target": [
+        "chtol",
+        "cthey"
+      ],
+      "README_words": 13,
+      "editions": {
+        "ZL": {
+          "n": 12,
+          "line": false,
+          "pair": [
+            [
+              7,
+              10
+            ]
+          ],
+          "target_columns": [
+            "chtol",
+            "cthey"
+          ],
+          "not_in_row": [],
+          "line_number": 2088,
+          "weak": true,
+          "weak_split_line": true,
+          "marked_breaks": 2,
+          "breaks_in_ordered_pair": [
+            1
+          ]
+        },
+        "IT": {
+          "n": 13,
+          "line": true,
+          "pair": [
+            [
+              7,
+              10
+            ]
+          ],
+          "target_columns": [
+            "chtol",
+            "cthey"
+          ],
+          "not_in_row": [],
+          "line_number": 1281,
+          "weak": false,
+          "weak_split_line": true,
+          "marked_breaks": 2,
+          "breaks_in_ordered_pair": [
+            1
+          ]
+        },
+        "VT": {
+          "n": 13,
+          "line": true,
+          "pair": [
+            [
+              7,
+              10
+            ]
+          ],
+          "target_columns": [
+            "chtol",
+            "cthey"
+          ],
+          "not_in_row": [],
+          "line_number": 1278,
+          "weak": false,
+          "weak_split_line": true,
+          "marked_breaks": 0,
+          "breaks_in_ordered_pair": [
+            0
+          ]
+        },
+        "RF": {
+          "n": 13,
+          "line": false,
+          "pair": [
+            [
+              7,
+              10
+            ]
+          ],
+          "target_columns": [
+            "chtol",
+            "cthey"
+          ],
+          "not_in_row": [],
+          "line_number": 1282,
+          "weak": false,
+          "weak_split_line": false,
+          "marked_breaks": 2,
+          "breaks_in_ordered_pair": [
+            1
+          ]
+        }
+      },
+      "structured": {
+        "n": 13,
+        "line": true,
+        "pair": [
+          [
+            7,
+            10
+          ]
+        ],
+        "target_columns": [
+          "chtol",
+          "cthey"
+        ],
+        "not_in_row": [],
+        "table_hits": [
+          {
+            "index": 4,
+            "eva": "ykeol",
+            "root": "yk",
+            "label": "mel",
+            "in_five": true,
+            "i_count": null
+          },
+          {
+            "index": 7,
+            "eva": "chtol",
+            "root": "cht",
+            "label": "piper",
+            "in_five": true,
+            "i_count": null
+          },
+          {
+            "index": 10,
+            "eva": "cthey",
+            "root": "cth",
+            "label": "acetum",
+            "in_five": true,
+            "i_count": null
+          }
+        ]
+      },
+      "Macer": {
+        "chapter": 7,
+        "name": "Ruta",
+        "expected": [
+          "piper",
+          "acetum"
+        ],
+        "quote_parts": {},
+        "ordered_quotes": [],
+        "strict": {
+          "current": {
+            "hits": {
+              "I_piper": [
+                [
+                  15,
+                  10,
+                  "piper"
+                ]
+              ],
+              "I_acetum": [
+                [
+                  7,
+                  8,
+                  "aceto"
+                ],
+                [
+                  9,
+                  17,
+                  "aceto"
+                ]
+              ]
+            },
+            "both": true,
+            "same_10_forward": [],
+            "same_10_reverse": [],
+            "any_forward": false
+          },
+          "corpus_both": [
+            7,
+            23
+          ],
+          "corpus_fwd10": []
+        },
+        "clitic": {
+          "current": {
+            "hits": {
+              "I_piper": [
+                [
+                  15,
+                  10,
+                  "piper"
+                ]
+              ],
+              "I_acetum": [
+                [
+                  7,
+                  8,
+                  "aceto"
+                ],
+                [
+                  9,
+                  17,
+                  "aceto"
+                ]
+              ]
+            },
+            "both": true,
+            "same_10_forward": [],
+            "same_10_reverse": [],
+            "any_forward": false
+          },
+          "corpus_both": [
+            3,
+            7,
+            23
+          ],
+          "corpus_fwd10": []
+        }
+      }
+    },
+    "f48v.8": {
+      "positions": [
+        2,
+        7
+      ],
+      "target": [
+        "chkedy",
+        "otolychdy"
+      ],
+      "README_words": 10,
+      "editions": {
+        "ZL": {
+          "n": 11,
+          "line": false,
+          "pair": [],
+          "target_columns": [
+            "chkey",
+            "otoly"
+          ],
+          "not_in_row": [
+            "chkedy",
+            "otolychdy"
+          ],
+          "line_number": 2086,
+          "weak": false,
+          "weak_split_line": false,
+          "marked_breaks": 2,
+          "breaks_in_ordered_pair": []
+        },
+        "IT": {
+          "n": 11,
+          "line": false,
+          "pair": [],
+          "target_columns": [
+            "chkey",
+            "otoly"
+          ],
+          "not_in_row": [
+            "chkedy",
+            "otolychdy"
+          ],
+          "line_number": 1279,
+          "weak": false,
+          "weak_split_line": false,
+          "marked_breaks": 2,
+          "breaks_in_ordered_pair": []
+        },
+        "VT": {
+          "n": 11,
+          "line": false,
+          "pair": [],
+          "target_columns": [
+            "chkey",
+            "otoly"
+          ],
+          "not_in_row": [
+            "chkedy",
+            "otolychdy"
+          ],
+          "line_number": 1276,
+          "weak": false,
+          "weak_split_line": false,
+          "marked_breaks": 0,
+          "breaks_in_ordered_pair": []
+        },
+        "RF": {
+          "n": 11,
+          "line": false,
+          "pair": [],
+          "target_columns": [
+            "chkey",
+            "otoly"
+          ],
+          "not_in_row": [
+            "chkedy",
+            "otolychdy"
+          ],
+          "line_number": 1280,
+          "weak": false,
+          "weak_split_line": false,
+          "marked_breaks": 2,
+          "breaks_in_ordered_pair": []
+        }
+      },
+      "structured": {
+        "n": 11,
+        "line": false,
+        "pair": [],
+        "target_columns": [
+          "chkey",
+          "otoly"
+        ],
+        "not_in_row": [
+          "chkedy",
+          "otolychdy"
+        ],
+        "table_hits": [
+          {
+            "index": 2,
+            "eva": "chkey",
+            "root": "chk",
+            "label": "oleum",
+            "in_five": false,
+            "i_count": null
+          },
+          {
+            "index": 5,
+            "eva": "ykedy",
+            "root": "yk",
+            "label": "mel",
+            "in_five": true,
+            "i_count": null
+          },
+          {
+            "index": 7,
+            "eva": "otoly",
+            "root": "otoly",
+            "label": "sal",
+            "in_five": false,
+            "i_count": null
+          }
+        ]
+      },
+      "Macer": {
+        "chapter": 7,
+        "name": "Ruta",
+        "expected": [
+          "oleum",
+          "sal"
+        ],
+        "quote_parts": {},
+        "ordered_quotes": [],
+        "strict": {
+          "current": {
+            "hits": {
+              "I_oleum": [
+                [
+                  3,
+                  35,
+                  "oleo"
+                ],
+                [
+                  4,
+                  19,
+                  "oleo"
+                ],
+                [
+                  7,
+                  4,
+                  "oleo"
+                ],
+                [
+                  9,
+                  14,
+                  "oleo"
+                ],
+                [
+                  12,
+                  4,
+                  "oleo"
+                ]
+              ],
+              "I_sal": [
+                [
+                  10,
+                  34,
+                  "sale"
+                ]
+              ]
+            },
+            "both": true,
+            "same_10_forward": [],
+            "same_10_reverse": [],
+            "any_forward": true
+          },
+          "corpus_both": [
+            4,
+            7,
+            15,
+            16,
+            33,
+            36
+          ],
+          "corpus_fwd10": []
+        },
+        "clitic": {
+          "current": {
+            "hits": {
+              "I_oleum": [
+                [
+                  3,
+                  35,
+                  "oleo"
+                ],
+                [
+                  4,
+                  19,
+                  "oleo"
+                ],
+                [
+                  7,
+                  4,
+                  "oleo"
+                ],
+                [
+                  9,
+                  14,
+                  "oleo"
+                ],
+                [
+                  12,
+                  4,
+                  "oleo"
+                ]
+              ],
+              "I_sal": [
+                [
+                  10,
+                  34,
+                  "sale"
+                ]
+              ]
+            },
+            "both": true,
+            "same_10_forward": [],
+            "same_10_reverse": [],
+            "any_forward": true
+          },
+          "corpus_both": [
+            3,
+            4,
+            7,
+            15,
+            16,
+            33,
+            36,
+            60
+          ],
+          "corpus_fwd10": []
+        }
+      }
+    },
+    "f9v.2": {
+      "positions": [
+        3,
+        4
+      ],
+      "target": [
+        "chkaiin",
+        "cthor"
+      ],
+      "README_words": 11,
+      "editions": {
+        "ZL": {
+          "n": 11,
+          "line": true,
+          "pair": [
+            [
+              3,
+              4
+            ]
+          ],
+          "target_columns": [
+            "chkaiin",
+            "cthor"
+          ],
+          "not_in_row": [],
+          "line_number": 441,
+          "weak": false,
+          "weak_split_line": true,
+          "marked_breaks": 1,
+          "breaks_in_ordered_pair": [
+            0
+          ]
+        },
+        "IT": {
+          "n": 11,
+          "line": true,
+          "pair": [
+            [
+              3,
+              4
+            ]
+          ],
+          "target_columns": [
+            "chkaiin",
+            "cthor"
+          ],
+          "not_in_row": [],
+          "line_number": 259,
+          "weak": false,
+          "weak_split_line": true,
+          "marked_breaks": 1,
+          "breaks_in_ordered_pair": [
+            0
+          ]
+        },
+        "VT": {
+          "n": 11,
+          "line": true,
+          "pair": [
+            [
+              3,
+              4
+            ]
+          ],
+          "target_columns": [
+            "chkaiin",
+            "cthor"
+          ],
+          "not_in_row": [],
+          "line_number": 256,
+          "weak": false,
+          "weak_split_line": true,
+          "marked_breaks": 0,
+          "breaks_in_ordered_pair": [
+            0
+          ]
+        },
+        "RF": {
+          "n": 11,
+          "line": true,
+          "pair": [
+            [
+              3,
+              4
+            ]
+          ],
+          "target_columns": [
+            "chkaiin",
+            "cthor"
+          ],
+          "not_in_row": [],
+          "line_number": 258,
+          "weak": false,
+          "weak_split_line": true,
+          "marked_breaks": 1,
+          "breaks_in_ordered_pair": [
+            0
+          ]
+        }
+      },
+      "structured": {
+        "n": 11,
+        "line": true,
+        "pair": [
+          [
+            3,
+            4
+          ]
+        ],
+        "target_columns": [
+          "chkaiin",
+          "cthor"
+        ],
+        "not_in_row": [],
+        "table_hits": [
+          {
+            "index": 3,
+            "eva": "chkaiin",
+            "root": "chk",
+            "label": "oleum",
+            "in_five": false,
+            "i_count": 2
+          },
+          {
+            "index": 4,
+            "eva": "cthor",
+            "root": "cth",
+            "label": "acetum",
+            "in_five": true,
+            "i_count": null
+          }
+        ]
+      },
+      "Macer": {
+        "chapter": 40,
+        "name": "Violae",
+        "expected": [
+          "oleum",
+          "acetum"
+        ],
+        "quote_parts": {
+          "40": [
+            [
+              200
+            ],
+            []
+          ]
+        },
+        "ordered_quotes": [],
+        "strict": {
+          "current": {
+            "hits": {
+              "I_oleum": [
+                [
+                  18,
+                  3,
+                  "oleum"
+                ],
+                [
+                  18,
+                  40,
+                  "oleo"
+                ]
+              ],
+              "I_acetum": [
+                [
+                  11,
+                  3,
+                  "acetum"
+                ],
+                [
+                  14,
+                  17,
+                  "aceto"
+                ]
+              ]
+            },
+            "both": true,
+            "same_10_forward": [],
+            "same_10_reverse": [],
+            "any_forward": false
+          },
+          "corpus_both": [
+            3,
+            5,
+            7,
+            14,
+            16,
+            17,
+            21,
+            27,
+            33,
+            35,
+            36,
+            38,
+            40,
+            54,
+            59,
+            67
+          ],
+          "corpus_fwd10": [
+            7,
+            27,
+            38
+          ]
+        },
+        "clitic": {
+          "current": {
+            "hits": {
+              "I_oleum": [
+                [
+                  18,
+                  3,
+                  "oleum"
+                ],
+                [
+                  18,
+                  40,
+                  "oleo"
+                ]
+              ],
+              "I_acetum": [
+                [
+                  11,
+                  3,
+                  "acetum"
+                ],
+                [
+                  14,
+                  17,
+                  "aceto"
+                ]
+              ]
+            },
+            "both": true,
+            "same_10_forward": [],
+            "same_10_reverse": [],
+            "any_forward": false
+          },
+          "corpus_both": [
+            3,
+            5,
+            7,
+            14,
+            16,
+            17,
+            21,
+            27,
+            33,
+            35,
+            36,
+            38,
+            40,
+            54,
+            59,
+            67
+          ],
+          "corpus_fwd10": [
+            7,
+            27,
+            38
+          ]
+        }
+      }
+    },
+    "f28r.4": {
+      "positions": [
+        2,
+        5
+      ],
+      "target": [
+        "chtol",
+        "cthol"
+      ],
+      "README_words": 8,
+      "editions": {
+        "ZL": {
+          "n": 8,
+          "line": false,
+          "pair": [
+            [
+              2,
+              5
+            ]
+          ],
+          "target_columns": [
+            "chtol",
+            "cthol"
+          ],
+          "not_in_row": [],
+          "line_number": 1164,
+          "weak": false,
+          "weak_split_line": false,
+          "marked_breaks": 1,
+          "breaks_in_ordered_pair": [
+            0
+          ]
+        },
+        "IT": {
+          "n": 8,
+          "line": false,
+          "pair": [
+            [
+              2,
+              5
+            ]
+          ],
+          "target_columns": [
+            "chtol",
+            "cthol"
+          ],
+          "not_in_row": [],
+          "line_number": 707,
+          "weak": false,
+          "weak_split_line": false,
+          "marked_breaks": 1,
+          "breaks_in_ordered_pair": [
+            0
+          ]
+        },
+        "VT": {
+          "n": 8,
+          "line": false,
+          "pair": [
+            [
+              2,
+              5
+            ]
+          ],
+          "target_columns": [
+            "chtol",
+            "cthol"
+          ],
+          "not_in_row": [],
+          "line_number": 704,
+          "weak": false,
+          "weak_split_line": false,
+          "marked_breaks": 0,
+          "breaks_in_ordered_pair": [
+            0
+          ]
+        },
+        "RF": {
+          "n": 8,
+          "line": false,
+          "pair": [
+            [
+              2,
+              5
+            ]
+          ],
+          "target_columns": [
+            "chtol",
+            "cthol"
+          ],
+          "not_in_row": [],
+          "line_number": 708,
+          "weak": false,
+          "weak_split_line": false,
+          "marked_breaks": 1,
+          "breaks_in_ordered_pair": [
+            0
+          ]
+        }
+      },
+      "structured": {
+        "n": 8,
+        "line": false,
+        "pair": [
+          [
+            2,
+            5
+          ]
+        ],
+        "target_columns": [
+          "chtol",
+          "cthol"
+        ],
+        "not_in_row": [],
+        "table_hits": [
+          {
+            "index": 2,
+            "eva": "chtol",
+            "root": "cht",
+            "label": "piper",
+            "in_five": true,
+            "i_count": null
+          },
+          {
+            "index": 5,
+            "eva": "cthol",
+            "root": "cth",
+            "label": "acetum",
+            "in_five": true,
+            "i_count": null
+          }
+        ]
+      },
+      "Macer": {
+        "chapter": 41,
+        "name": "Aristolochia",
+        "expected": [
+          "piper",
+          "acetum"
+        ],
+        "quote_parts": {},
+        "ordered_quotes": [],
+        "strict": {
+          "current": {
+            "hits": {
+              "I_piper": [
+                [
+                  4,
+                  21,
+                  "pipere"
+                ]
+              ],
+              "I_acetum": []
+            },
+            "both": false,
+            "same_10_forward": [],
+            "same_10_reverse": [],
+            "any_forward": false
+          },
+          "corpus_both": [
+            7,
+            23
+          ],
+          "corpus_fwd10": []
+        },
+        "clitic": {
+          "current": {
+            "hits": {
+              "I_piper": [
+                [
+                  4,
+                  21,
+                  "pipere"
+                ]
+              ],
+              "I_acetum": []
+            },
+            "both": false,
+            "same_10_forward": [],
+            "same_10_reverse": [],
+            "any_forward": false
+          },
+          "corpus_both": [
+            3,
+            7,
+            23
+          ],
+          "corpus_fwd10": []
+        }
+      }
+    }
+  },
+  "fp": {
+    "anchors": 100,
+    "retained": 19,
+    "distinct_herb_titles": 16,
+    "distinct_folios": 19,
+    "excluded": {
+      "unmatched": 81
+    },
+    "chapter_names_overwritten": {
+      "elleborus": [
+        56,
+        57
+      ]
+    },
+    "sections": {
+      "H": 19
+    },
+    "retained_rows": [
+      {
+        "folio": "f9v",
+        "chosen": 40,
+        "name": "violae",
+        "matched": {
+          "violae": [
+            "viola"
+          ]
+        },
+        "confidence": 0.95,
+        "source_species": "Viola tricolor / V. bertolonii",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "chk",
+          "cth",
+          "yk"
+        ]
+      },
+      {
+        "folio": "f29r",
+        "chosen": 20,
+        "name": "lactuca",
+        "matched": {
+          "lactuca": [
+            "lactuca"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Lactuca sativa var. longifolia",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "cth",
+          "shocthy",
+          "yk"
+        ]
+      },
+      {
+        "folio": "f44v",
+        "chosen": 8,
+        "name": "apium",
+        "matched": {
+          "apium": [
+            "apium"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Apium graveolens",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "cth"
+        ]
+      },
+      {
+        "folio": "f48v",
+        "chosen": 7,
+        "name": "ruta",
+        "matched": {
+          "ruta": [
+            "ruta"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Ruta graveolens",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "chk",
+          "cht",
+          "cth",
+          "otoly",
+          "yk"
+        ]
+      },
+      {
+        "folio": "f51v",
+        "chosen": 24,
+        "name": "salvia",
+        "matched": {
+          "salvia": [
+            "salvia"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Salvia officinalis",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "yk"
+        ]
+      },
+      {
+        "folio": "f34v",
+        "chosen": 6,
+        "name": "plantago",
+        "matched": {
+          "plantago": [
+            "plant"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Lunaria annua",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "chk",
+          "yk"
+        ]
+      },
+      {
+        "folio": "f3v",
+        "chosen": 57,
+        "name": "elleborus",
+        "matched": {
+          "elleborus": [
+            "helleborus"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Helleborus foetidus",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "cth",
+          "yk"
+        ]
+      },
+      {
+        "folio": "f41v",
+        "chosen": 29,
+        "name": "coriandrum",
+        "matched": {
+          "coriandrum": [
+            "coriandrum"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Coriandrum sativum",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "yk"
+        ]
+      },
+      {
+        "folio": "f45r",
+        "chosen": 28,
+        "name": "atriplex",
+        "matched": {
+          "atriplex": [
+            "atriplex"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Atriplex hortensis",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "cth",
+          "yk"
+        ]
+      },
+      {
+        "folio": "f6v",
+        "chosen": 6,
+        "name": "plantago",
+        "matched": {
+          "plantago": [
+            "plant"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Ricinus communis",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "cth"
+        ]
+      },
+      {
+        "folio": "f22r",
+        "chosen": 58,
+        "name": "verbena",
+        "matched": {
+          "verbena": [
+            "verbena"
+          ]
+        },
+        "confidence": 0.4,
+        "source_species": "Verbena officinalis",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "cth",
+          "yk"
+        ]
+      },
+      {
+        "folio": "f37r",
+        "chosen": 47,
+        "name": "mentha",
+        "matched": {
+          "mentha": [
+            "mentha"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Mentha longifolia",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "chk",
+          "cth",
+          "otoly",
+          "yk"
+        ]
+      },
+      {
+        "folio": "f41r",
+        "chosen": 38,
+        "name": "origanum",
+        "matched": {
+          "origanum": [
+            "origanum"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Origanum vulgare",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "chk",
+          "yk"
+        ]
+      },
+      {
+        "folio": "f5v",
+        "chosen": 62,
+        "name": "malva",
+        "matched": {
+          "malva": [
+            "malva"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Malva sylvestris",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "cth"
+        ]
+      },
+      {
+        "folio": "f6r",
+        "chosen": 76,
+        "name": "thus",
+        "matched": {
+          "thus": [
+            "acanthus",
+            "acanthus"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Acanthus mollis",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "cth"
+        ]
+      },
+      {
+        "folio": "f93r",
+        "chosen": 76,
+        "name": "thus",
+        "matched": {
+          "thus": [
+            "helianthus"
+          ]
+        },
+        "confidence": 0.65,
+        "source_species": "Helianthus annuus",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "cth"
+        ]
+      },
+      {
+        "folio": "f28r",
+        "chosen": 41,
+        "name": "aristolochia",
+        "matched": {
+          "aristolochia": [
+            "aristolochia"
+          ]
+        },
+        "confidence": 0.6,
+        "source_species": "Aristolochia sp.",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "cht",
+          "cth",
+          "shocthy"
+        ]
+      },
+      {
+        "folio": "f27v",
+        "chosen": 76,
+        "name": "thus",
+        "matched": {
+          "thus": [
+            "dianthus",
+            "dianthus"
+          ]
+        },
+        "confidence": 0.4,
+        "source_species": "Dianthus superbus",
+        "ZL_section": "H",
+        "candidate_roots": [
+          "chk"
+        ]
+      },
+      {
+        "folio": "f65v",
+        "chosen": 53,
+        "name": "centaurea",
+        "matched": {
+          "centaurea": [
+            "centaurea"
+          ]
+        },
+        "confidence": 0.4,
+        "source_species": "Centaurea cyanus",
+        "ZL_section": "H",
+        "candidate_roots": []
+      }
+    ],
+    "root_fingerprints": 135,
+    "all_author_cht_instances": 36,
+    "strict": {
+      "ingredient_fingerprints": 17,
+      "exact": [
+        {
+          "roots": [
+            "cht"
+          ],
+          "ingredients": [
+            "I_piper"
+          ],
+          "folios": [
+            "f48v",
+            "f28r"
+          ],
+          "unique": true
+        }
+      ],
+      "unique": [
+        {
+          "root": "cht",
+          "ingredient": "I_piper",
+          "n_folios": 2,
+          "folios": [
+            "f48v",
+            "f28r"
+          ],
+          "freq": 36
+        }
+      ],
+      "seven": {
+        "cth": {
+          "root_folios": [
+            "f9v",
+            "f29r",
+            "f44v",
+            "f48v",
+            "f3v",
+            "f45r",
+            "f6v",
+            "f22r",
+            "f37r",
+            "f5v",
+            "f6r",
+            "f93r",
+            "f28r"
+          ],
+          "target": "acetum",
+          "latin_folios": [
+            "f9v",
+            "f44v",
+            "f48v",
+            "f34v",
+            "f3v",
+            "f41v",
+            "f45r",
+            "f6v",
+            "f37r",
+            "f41r",
+            "f6r",
+            "f93r",
+            "f27v"
+          ],
+          "TP_FP_FN": [
+            9,
+            4,
+            4
+          ],
+          "global_freq": 246
+        },
+        "yk": {
+          "root_folios": [
+            "f9v",
+            "f29r",
+            "f48v",
+            "f51v",
+            "f34v",
+            "f3v",
+            "f41v",
+            "f45r",
+            "f22r",
+            "f37r",
+            "f41r"
+          ],
+          "target": "mel",
+          "latin_folios": [
+            "f9v",
+            "f48v",
+            "f34v",
+            "f45r",
+            "f6v",
+            "f37r",
+            "f41r",
+            "f28r",
+            "f65v"
+          ],
+          "TP_FP_FN": [
+            6,
+            5,
+            3
+          ],
+          "global_freq": 313
+        },
+        "cht": {
+          "root_folios": [
+            "f48v",
+            "f28r"
+          ],
+          "target": "piper",
+          "latin_folios": [
+            "f48v",
+            "f28r"
+          ],
+          "TP_FP_FN": [
+            2,
+            0,
+            0
+          ],
+          "global_freq": 36
+        },
+        "shocthy": {
+          "root_folios": [
+            "f29r",
+            "f28r"
+          ],
+          "target": "mastix",
+          "latin_folios": [],
+          "TP_FP_FN": [
+            0,
+            2,
+            0
+          ],
+          "global_freq": 12
+        },
+        "shotch": {
+          "root_folios": [],
+          "target": "nigella",
+          "latin_folios": null,
+          "TP_FP_FN": null,
+          "global_freq": 4
+        },
+        "chk": {
+          "root_folios": [
+            "f9v",
+            "f48v",
+            "f34v",
+            "f37r",
+            "f41r",
+            "f27v"
+          ],
+          "target": "oleum",
+          "latin_folios": [
+            "f9v",
+            "f48v",
+            "f41r"
+          ],
+          "TP_FP_FN": [
+            3,
+            3,
+            0
+          ],
+          "global_freq": 99
+        },
+        "otoly": {
+          "root_folios": [
+            "f48v",
+            "f37r"
+          ],
+          "target": "sal",
+          "latin_folios": [
+            "f48v",
+            "f34v",
+            "f6v",
+            "f37r",
+            "f5v"
+          ],
+          "TP_FP_FN": [
+            2,
+            0,
+            3
+          ],
+          "global_freq": 9
+        }
+      },
+      "stored_equivalent": true,
+      "permutation": {
+        "root_singletons": {
+          "13": 2,
+          "9": 4,
+          "10": 2,
+          "3": 21,
+          "2": 42,
+          "5": 10,
+          "4": 13,
+          "6": 5,
+          "7": 9,
+          "11": 2,
+          "15": 3,
+          "17": 1,
+          "8": 2,
+          "18": 2
+        },
+        "ingredient_singletons": {
+          "13": 1,
+          "8": 1,
+          "9": 1,
+          "3": 3,
+          "11": 1,
+          "15": 1,
+          "6": 2,
+          "2": 4,
+          "5": 1
+        },
+        "perm_assignment": "old Latin chapter row i moves to order[i]",
+        "ntests": 99999,
+        "dist": {
+          "0": 29868,
+          "1": 41956,
+          "2": 21985,
+          "3": 5519,
+          "4": 642,
+          "5": 28,
+          "6": 1
+        },
+        "ge": 70131,
+        "p_plus": 0.70132,
+        "exact_first_moment": 1.0496441123376108,
+        "empirical_mean": 1.0519805198051981,
+        "selected_pair_only": 0.005847953216374269
+      }
+    },
+    "clitic": {
+      "ingredient_fingerprints": 17,
+      "exact": [
+        {
+          "roots": [
+            "cht"
+          ],
+          "ingredients": [
+            "I_piper"
+          ],
+          "folios": [
+            "f48v",
+            "f28r"
+          ],
+          "unique": true
+        }
+      ],
+      "unique": [
+        {
+          "root": "cht",
+          "ingredient": "I_piper",
+          "n_folios": 2,
+          "folios": [
+            "f48v",
+            "f28r"
+          ],
+          "freq": 36
+        }
+      ],
+      "seven": {
+        "cth": {
+          "root_folios": [
+            "f9v",
+            "f29r",
+            "f44v",
+            "f48v",
+            "f3v",
+            "f45r",
+            "f6v",
+            "f22r",
+            "f37r",
+            "f5v",
+            "f6r",
+            "f93r",
+            "f28r"
+          ],
+          "target": "acetum",
+          "latin_folios": [
+            "f9v",
+            "f44v",
+            "f48v",
+            "f34v",
+            "f3v",
+            "f41v",
+            "f45r",
+            "f6v",
+            "f37r",
+            "f41r",
+            "f6r",
+            "f93r",
+            "f27v"
+          ],
+          "TP_FP_FN": [
+            9,
+            4,
+            4
+          ],
+          "global_freq": 246
+        },
+        "yk": {
+          "root_folios": [
+            "f9v",
+            "f29r",
+            "f48v",
+            "f51v",
+            "f34v",
+            "f3v",
+            "f41v",
+            "f45r",
+            "f22r",
+            "f37r",
+            "f41r"
+          ],
+          "target": "mel",
+          "latin_folios": [
+            "f9v",
+            "f48v",
+            "f34v",
+            "f41v",
+            "f45r",
+            "f6v",
+            "f37r",
+            "f41r",
+            "f28r",
+            "f65v"
+          ],
+          "TP_FP_FN": [
+            7,
+            4,
+            3
+          ],
+          "global_freq": 313
+        },
+        "cht": {
+          "root_folios": [
+            "f48v",
+            "f28r"
+          ],
+          "target": "piper",
+          "latin_folios": [
+            "f48v",
+            "f28r"
+          ],
+          "TP_FP_FN": [
+            2,
+            0,
+            0
+          ],
+          "global_freq": 36
+        },
+        "shocthy": {
+          "root_folios": [
+            "f29r",
+            "f28r"
+          ],
+          "target": "mastix",
+          "latin_folios": [],
+          "TP_FP_FN": [
+            0,
+            2,
+            0
+          ],
+          "global_freq": 12
+        },
+        "shotch": {
+          "root_folios": [],
+          "target": "nigella",
+          "latin_folios": null,
+          "TP_FP_FN": null,
+          "global_freq": 4
+        },
+        "chk": {
+          "root_folios": [
+            "f9v",
+            "f48v",
+            "f34v",
+            "f37r",
+            "f41r",
+            "f27v"
+          ],
+          "target": "oleum",
+          "latin_folios": [
+            "f9v",
+            "f48v",
+            "f41r"
+          ],
+          "TP_FP_FN": [
+            3,
+            3,
+            0
+          ],
+          "global_freq": 99
+        },
+        "otoly": {
+          "root_folios": [
+            "f48v",
+            "f37r"
+          ],
+          "target": "sal",
+          "latin_folios": [
+            "f48v",
+            "f34v",
+            "f6v",
+            "f37r",
+            "f5v"
+          ],
+          "TP_FP_FN": [
+            2,
+            0,
+            3
+          ],
+          "global_freq": 9
+        }
+      }
+    }
+  }
+}
