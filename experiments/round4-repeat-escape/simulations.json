@@ -1,0 +1,140 @@
+{
+  "M": {
+    "fixed": {
+      "all": {
+        "fn": 1996,
+        "fp": 0,
+        "n": 373436,
+        "tn": 366315,
+        "tp": 5125
+      },
+      "base_visible": 1057152,
+      "contradictions": 0,
+      "inputs": 1075612,
+      "known": {
+        "fn": 0,
+        "fp": 0,
+        "n": 267652,
+        "tn": 262527,
+        "tp": 5125
+      },
+      "min_exception_range": [
+        0,
+        0
+      ],
+      "novel": {
+        "fn": 1996,
+        "fp": 0,
+        "n": 105784,
+        "tn": 103788,
+        "tp": 0
+      },
+      "total": 192,
+      "trials_known_error": 0,
+      "trials_known_positive": 192
+    },
+    "lexical_repeats_once": 18,
+    "permuted": {
+      "all": {
+        "fn": 7055,
+        "fp": 513,
+        "n": 373364,
+        "tn": 365752,
+        "tp": 44
+      },
+      "base_visible": 1057152,
+      "contradictions": 192,
+      "inputs": 1075612,
+      "known": {
+        "fn": 5016,
+        "fp": 513,
+        "n": 267566,
+        "tn": 261993,
+        "tp": 44
+      },
+      "min_exception_range": [
+        13,
+        252
+      ],
+      "novel": {
+        "fn": 2039,
+        "fp": 0,
+        "n": 105798,
+        "tn": 103759,
+        "tp": 0
+      },
+      "total": 192,
+      "trials_known_error": 192,
+      "trials_known_positive": 192
+    }
+  },
+  "T": {
+    "fixed": {
+      "all": {
+        "fn": 3623,
+        "fp": 0,
+        "n": 635766,
+        "tn": 623666,
+        "tp": 8477
+      },
+      "base_visible": 1738944,
+      "contradictions": 0,
+      "inputs": 1769379,
+      "known": {
+        "fn": 0,
+        "fp": 0,
+        "n": 443403,
+        "tn": 434926,
+        "tp": 8477
+      },
+      "min_exception_range": [
+        0,
+        0
+      ],
+      "novel": {
+        "fn": 3623,
+        "fp": 0,
+        "n": 192363,
+        "tn": 188740,
+        "tp": 0
+      },
+      "total": 192,
+      "trials_known_error": 0,
+      "trials_known_positive": 192
+    },
+    "lexical_repeats_once": 40,
+    "permuted": {
+      "all": {
+        "fn": 12107,
+        "fp": 743,
+        "n": 635785,
+        "tn": 622906,
+        "tp": 29
+      },
+      "base_visible": 1738944,
+      "contradictions": 192,
+      "inputs": 1769379,
+      "known": {
+        "fn": 8468,
+        "fp": 743,
+        "n": 443410,
+        "tn": 434170,
+        "tp": 29
+      },
+      "min_exception_range": [
+        22,
+        423
+      ],
+      "novel": {
+        "fn": 3639,
+        "fp": 0,
+        "n": 192375,
+        "tn": 188736,
+        "tp": 0
+      },
+      "total": 192,
+      "trials_known_error": 192,
+      "trials_known_positive": 192
+    }
+  }
+}

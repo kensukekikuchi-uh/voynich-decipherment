@@ -1,0 +1,181 @@
+{
+  "IT": {
+    "all": {
+      "fn": 52,
+      "fp": 1,
+      "n": 7165,
+      "tn": 7112,
+      "tp": 0
+    },
+    "complete": 16974,
+    "distinct_inconsistent_per_section": 72,
+    "exceptions": 144,
+    "first_after_run": {
+      "baseline": 2,
+      "correct": 0,
+      "n": 48,
+      "prior_x": 48,
+      "prior_y": 41
+    },
+    "known": {
+      "fn": 52,
+      "fp": 1,
+      "n": 5559,
+      "tn": 5506,
+      "tp": 0
+    }
+  },
+  "RF": {
+    "all": {
+      "fn": 31,
+      "fp": 0,
+      "n": 4650,
+      "tn": 4619,
+      "tp": 0
+    },
+    "complete": 11087,
+    "distinct_inconsistent_per_section": 46,
+    "exceptions": 69,
+    "first_after_run": {
+      "baseline": 1,
+      "correct": 0,
+      "n": 22,
+      "prior_x": 22,
+      "prior_y": 20
+    },
+    "known": {
+      "fn": 31,
+      "fp": 0,
+      "n": 3426,
+      "tn": 3395,
+      "tp": 0
+    }
+  },
+  "ZL": {
+    "all": {
+      "fn": 41,
+      "fp": 1,
+      "n": 5244,
+      "tn": 5202,
+      "tp": 0
+    },
+    "complete": 12476,
+    "distinct_inconsistent_per_section": 59,
+    "exceptions": 105,
+    "first_after_run": {
+      "baseline": 0,
+      "correct": 0,
+      "n": 35,
+      "prior_x": 35,
+      "prior_y": 32
+    },
+    "known": {
+      "fn": 41,
+      "fp": 1,
+      "n": 4019,
+      "tn": 3977,
+      "tp": 0
+    }
+  },
+  "fixed": {
+    "fail": 0,
+    "known": {
+      "fn": 0,
+      "fp": 0,
+      "n": 711055,
+      "tn": 697453,
+      "tp": 13602
+    },
+    "novel": {
+      "fn": 5619,
+      "fp": 0,
+      "n": 298147,
+      "tn": 292528,
+      "tp": 0
+    },
+    "total": 384
+  },
+  "marks": {
+    "editorial": {
+      "exact": 8,
+      "n": 7927,
+      "normalized": 15
+    },
+    "exclusion": {
+      "exact": 0,
+      "n": 71,
+      "normalized": 0
+    },
+    "line": {
+      "exact": 7,
+      "n": 9269,
+      "normalized": 8
+    },
+    "no_mark": {
+      "exact": 33,
+      "n": 110574,
+      "normalized": 39
+    },
+    "other": {
+      "exact": 0,
+      "n": 55,
+      "normalized": 0
+    },
+    "printed": {
+      "exact": 13,
+      "n": 15243,
+      "normalized": 51
+    }
+  },
+  "morphology": {
+    "both_lemma": 30,
+    "both_pos": 30,
+    "different_lemma": 19,
+    "different_pos": 20,
+    "pairs": 30
+  },
+  "permuted": {
+    "fail": 384,
+    "known": {
+      "fn": 13484,
+      "fp": 1256,
+      "n": 710976,
+      "tn": 696163,
+      "tp": 73
+    },
+    "novel": {
+      "fn": 5678,
+      "fp": 0,
+      "n": 298173,
+      "tn": 292495,
+      "tp": 0
+    },
+    "total": 384
+  },
+  "same": {
+    "all": {
+      "fn": 15,
+      "fp": 0,
+      "n": 1913,
+      "tn": 1898,
+      "tp": 0
+    },
+    "complete": 4431,
+    "distinct_inconsistent_per_section": 23,
+    "exceptions": 29,
+    "first_after_run": {
+      "baseline": 0,
+      "correct": 0,
+      "n": 9,
+      "prior_x": 9,
+      "prior_y": 7
+    },
+    "known": {
+      "fn": 15,
+      "fp": 0,
+      "n": 1290,
+      "tn": 1275,
+      "tp": 0
+    }
+  }
+}

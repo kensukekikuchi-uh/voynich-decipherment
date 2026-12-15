@@ -1,0 +1,1047 @@
+{
+  "projected": {
+    "M": {
+      "aligned_min_range": [
+        3932,
+        4100
+      ],
+      "exclusions": {
+        "adj": 0,
+        "adjA": 0,
+        "adjB": 0,
+        "bag_lower": 72,
+        "cross": 72,
+        "line": 61,
+        "max_lower": 72,
+        "packing": 72,
+        "pooled_lower": 72,
+        "rank": 64,
+        "same_lines": 72,
+        "same_lines_adj": 0,
+        "types": 42
+      },
+      "n": 72,
+      "original": {
+        "B_seen": 2059,
+        "adj": 55,
+        "adjA": 35,
+        "adjB": 20,
+        "cross": 1807,
+        "line": 250,
+        "lineA": 139,
+        "lineB": 111,
+        "n": 5563,
+        "nA": 3034,
+        "nB": 2529,
+        "n_possible": 4510,
+        "raw_adjacencies": 57,
+        "types": 1293
+      },
+      "prior_exclusions": {
+        "adj": 72,
+        "adjA": 72,
+        "adjB": 72,
+        "bag_lower": 72,
+        "cross": 72,
+        "line": 67,
+        "max_lower": 72,
+        "packing": 72,
+        "pooled_lower": 72,
+        "rank": 67,
+        "same_lines": 72,
+        "same_lines_adj": 72,
+        "types": 44
+      },
+      "projected": {
+        "B_seen": 2039,
+        "adj": 0,
+        "adjA": 0,
+        "adjB": 0,
+        "cross": 1787,
+        "line": 205,
+        "lineA": 110,
+        "lineB": 95,
+        "n": 5506,
+        "nA": 2997,
+        "nB": 2509,
+        "n_possible": 4453,
+        "raw_adjacencies": 0,
+        "types": 1293
+      },
+      "quota": 6017
+    },
+    "T": {
+      "aligned_min_range": [
+        5964,
+        6178
+      ],
+      "exclusions": {
+        "adj": 0,
+        "adjA": 0,
+        "adjB": 0,
+        "bag_lower": 12,
+        "cross": 28,
+        "line": 0,
+        "max_lower": 72,
+        "packing": 12,
+        "pooled_lower": 28,
+        "rank": 12,
+        "same_lines": 72,
+        "same_lines_adj": 0,
+        "types": 12
+      },
+      "n": 72,
+      "original": {
+        "B_seen": 3212,
+        "adj": 72,
+        "adjA": 47,
+        "adjB": 25,
+        "cross": 2659,
+        "line": 235,
+        "lineA": 134,
+        "lineB": 101,
+        "n": 9131,
+        "nA": 4719,
+        "nB": 4412,
+        "n_possible": 7506,
+        "raw_adjacencies": 74,
+        "types": 2712
+      },
+      "prior_exclusions": {
+        "adj": 72,
+        "adjA": 72,
+        "adjB": 72,
+        "bag_lower": 12,
+        "cross": 28,
+        "line": 0,
+        "max_lower": 72,
+        "packing": 12,
+        "pooled_lower": 72,
+        "rank": 12,
+        "same_lines": 72,
+        "same_lines_adj": 72,
+        "types": 12
+      },
+      "projected": {
+        "B_seen": 3187,
+        "adj": 0,
+        "adjA": 0,
+        "adjB": 0,
+        "cross": 2637,
+        "line": 175,
+        "lineA": 93,
+        "lineB": 82,
+        "n": 9057,
+        "nA": 4670,
+        "nB": 4387,
+        "n_possible": 7432,
+        "raw_adjacencies": 0,
+        "types": 2712
+      },
+      "quota": 10002
+    }
+  },
+  "raw_separators": {
+    "M,": {
+      "equalities": 3,
+      "opportunities": 435
+    },
+    "M.": {
+      "equalities": 64,
+      "opportunities": 5114
+    },
+    "M|": {
+      "equalities": 1,
+      "opportunities": 58
+    },
+    "T,": {
+      "equalities": 1,
+      "opportunities": 767
+    },
+    "T.": {
+      "equalities": 79,
+      "opportunities": 8588
+    }
+  },
+  "section": {
+    "IT_M": {
+      "A": {
+        "all_runs": 3528,
+        "complete": 3525,
+        "complete_lengths": {
+          "1": 3482,
+          "2": 41,
+          "3": 2
+        },
+        "lengths": {
+          "1": 3485,
+          "2": 41,
+          "3": 2
+        },
+        "slots": 3573
+      },
+      "A_codes": 956,
+      "A_codes_repeat": 0,
+      "A_modes_digest": "290669691d373d8c195b705985565e412b00089c9ddd597da62918c1bab64514",
+      "A_table_min": 43,
+      "B": {
+        "all_runs": 2890,
+        "complete": 2890,
+        "complete_lengths": {
+          "1": 2867,
+          "2": 22,
+          "3": 1
+        },
+        "lengths": {
+          "1": 2867,
+          "2": 22,
+          "3": 1
+        },
+        "slots": 2914
+      },
+      "B_table_min": 23,
+      "all_table_min": 66,
+      "ambiguous_codes": 29,
+      "codes": 1444,
+      "cross_conflicts": 8,
+      "followers": {
+        "repeated": {
+          "baseline": 2,
+          "bits": -17.872645488,
+          "correct": 0,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -21.011917482,
+          "gained": 0,
+          "lost": 2,
+          "n": 20,
+          "prior_x": 20,
+          "prior_y": 19
+        },
+        "single": {
+          "baseline": 82,
+          "bits": -1759.903838507,
+          "correct": 83,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -1756.764566513,
+          "gained": 53,
+          "lost": 52,
+          "n": 2535,
+          "prior_x": 2074,
+          "prior_y": 2100
+        }
+      },
+      "predict": {
+        "all": {
+          "fn": 23,
+          "fp": 0,
+          "n": 2558,
+          "tn": 2535,
+          "tp": 0
+        },
+        "known": {
+          "fn": 23,
+          "fp": 0,
+          "n": 2116,
+          "tn": 2093,
+          "tp": 0
+        },
+        "novel": {
+          "fn": 0,
+          "fp": 0,
+          "n": 442,
+          "tn": 442,
+          "tp": 0
+        }
+      },
+      "projected_slots": 6420,
+      "verified_rows": 721,
+      "whole": {
+        "all": {
+          "matches": 2867,
+          "n": 2890,
+          "repeat": 23,
+          "repeat_matches": 0
+        },
+        "known": {
+          "matches": 2331,
+          "n": 2354,
+          "repeat": 23,
+          "repeat_matches": 0
+        },
+        "novel": {
+          "matches": 536,
+          "n": 536,
+          "repeat": 0,
+          "repeat_matches": 0
+        }
+      }
+    },
+    "IT_T": {
+      "A": {
+        "all_runs": 5438,
+        "complete": 5432,
+        "complete_lengths": {
+          "1": 5383,
+          "2": 47,
+          "3": 2
+        },
+        "lengths": {
+          "1": 5389,
+          "2": 47,
+          "3": 2
+        },
+        "slots": 5489
+      },
+      "A_codes": 1906,
+      "A_codes_repeat": 1,
+      "A_modes_digest": "047bff4ae895b4bf43e81bd2b0c50c26f86a64355a88f8b6bd376f91ed666a42",
+      "A_table_min": 48,
+      "B": {
+        "all_runs": 5138,
+        "complete": 5127,
+        "complete_lengths": {
+          "1": 5098,
+          "2": 29
+        },
+        "lengths": {
+          "1": 5109,
+          "2": 29
+        },
+        "slots": 5167
+      },
+      "B_table_min": 29,
+      "all_table_min": 78,
+      "ambiguous_codes": 43,
+      "codes": 3082,
+      "cross_conflicts": 16,
+      "followers": {
+        "repeated": {
+          "baseline": 0,
+          "bits": -50.022299815,
+          "correct": 0,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -40.055271704,
+          "gained": 0,
+          "lost": 0,
+          "n": 28,
+          "prior_x": 28,
+          "prior_y": 22
+        },
+        "single": {
+          "baseline": 90,
+          "bits": -3376.925918114,
+          "correct": 116,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -3386.892946225,
+          "gained": 65,
+          "lost": 39,
+          "n": 4578,
+          "prior_x": 3376,
+          "prior_y": 3443
+        }
+      },
+      "predict": {
+        "all": {
+          "fn": 29,
+          "fp": 1,
+          "n": 4607,
+          "tn": 4577,
+          "tp": 0
+        },
+        "known": {
+          "fn": 29,
+          "fp": 1,
+          "n": 3443,
+          "tn": 3413,
+          "tp": 0
+        },
+        "novel": {
+          "fn": 0,
+          "fp": 0,
+          "n": 1164,
+          "tn": 1164,
+          "tp": 0
+        }
+      },
+      "projected_slots": 10585,
+      "verified_rows": 1079,
+      "whole": {
+        "all": {
+          "matches": 5097,
+          "n": 5127,
+          "repeat": 29,
+          "repeat_matches": 0
+        },
+        "known": {
+          "matches": 3723,
+          "n": 3753,
+          "repeat": 29,
+          "repeat_matches": 0
+        },
+        "novel": {
+          "matches": 1374,
+          "n": 1374,
+          "repeat": 0,
+          "repeat_matches": 0
+        }
+      }
+    },
+    "RF_M": {
+      "A": {
+        "all_runs": 2894,
+        "complete": 2133,
+        "complete_lengths": {
+          "1": 2117,
+          "2": 15,
+          "3": 1
+        },
+        "lengths": {
+          "1": 2865,
+          "2": 28,
+          "3": 1
+        },
+        "slots": 2924
+      },
+      "A_codes": 691,
+      "A_codes_repeat": 0,
+      "A_modes_digest": "0fb43f834775f67a8c0869695f11f6c4af5a99f3bc6c7e80595f16f2c76cd52a",
+      "A_table_min": 16,
+      "B": {
+        "all_runs": 2375,
+        "complete": 1734,
+        "complete_lengths": {
+          "1": 1723,
+          "2": 11
+        },
+        "lengths": {
+          "1": 2359,
+          "2": 16
+        },
+        "slots": 2391
+      },
+      "B_table_min": 11,
+      "all_table_min": 27,
+      "ambiguous_codes": 18,
+      "codes": 1015,
+      "cross_conflicts": 7,
+      "followers": {
+        "repeated": {
+          "baseline": 1,
+          "bits": -9.17483813,
+          "correct": 0,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -6.351540321,
+          "gained": 0,
+          "lost": 1,
+          "n": 8,
+          "prior_x": 8,
+          "prior_y": 7
+        },
+        "single": {
+          "baseline": 79,
+          "bits": -864.160931416,
+          "correct": 34,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -866.984229225,
+          "gained": 21,
+          "lost": 66,
+          "n": 1502,
+          "prior_x": 1194,
+          "prior_y": 1240
+        }
+      },
+      "predict": {
+        "all": {
+          "fn": 14,
+          "fp": 0,
+          "n": 1516,
+          "tn": 1502,
+          "tp": 0
+        },
+        "known": {
+          "fn": 14,
+          "fp": 0,
+          "n": 1220,
+          "tn": 1206,
+          "tp": 0
+        },
+        "novel": {
+          "fn": 0,
+          "fp": 0,
+          "n": 296,
+          "tn": 296,
+          "tp": 0
+        }
+      },
+      "projected_slots": 6365,
+      "verified_rows": 721,
+      "whole": {
+        "all": {
+          "matches": 1723,
+          "n": 1734,
+          "repeat": 11,
+          "repeat_matches": 0
+        },
+        "known": {
+          "matches": 1358,
+          "n": 1369,
+          "repeat": 11,
+          "repeat_matches": 0
+        },
+        "novel": {
+          "matches": 365,
+          "n": 365,
+          "repeat": 0,
+          "repeat_matches": 0
+        }
+      }
+    },
+    "RF_T": {
+      "A": {
+        "all_runs": 4712,
+        "complete": 3707,
+        "complete_lengths": {
+          "1": 3678,
+          "2": 28,
+          "3": 1
+        },
+        "lengths": {
+          "1": 4679,
+          "2": 32,
+          "3": 1
+        },
+        "slots": 4746
+      },
+      "A_codes": 1418,
+      "A_codes_repeat": 1,
+      "A_modes_digest": "7088c963712fb5a12475ec68016d8070b67e5d348de5ca0020f4e0be8d9fe34f",
+      "A_table_min": 28,
+      "B": {
+        "all_runs": 4451,
+        "complete": 3513,
+        "complete_lengths": {
+          "1": 3499,
+          "2": 14
+        },
+        "lengths": {
+          "1": 4431,
+          "2": 20
+        },
+        "slots": 4471
+      },
+      "B_table_min": 14,
+      "all_table_min": 42,
+      "ambiguous_codes": 28,
+      "codes": 2371,
+      "cross_conflicts": 9,
+      "followers": {
+        "repeated": {
+          "baseline": 0,
+          "bits": -10.945348359,
+          "correct": 0,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -15.126462573,
+          "gained": 0,
+          "lost": 0,
+          "n": 14,
+          "prior_x": 14,
+          "prior_y": 13
+        },
+        "single": {
+          "baseline": 73,
+          "bits": -1949.043396505,
+          "correct": 85,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -1944.862282291,
+          "gained": 37,
+          "lost": 25,
+          "n": 3117,
+          "prior_x": 2165,
+          "prior_y": 2296
+        }
+      },
+      "predict": {
+        "all": {
+          "fn": 17,
+          "fp": 0,
+          "n": 3134,
+          "tn": 3117,
+          "tp": 0
+        },
+        "known": {
+          "fn": 17,
+          "fp": 0,
+          "n": 2206,
+          "tn": 2189,
+          "tp": 0
+        },
+        "novel": {
+          "fn": 0,
+          "fp": 0,
+          "n": 928,
+          "tn": 928,
+          "tp": 0
+        }
+      },
+      "projected_slots": 10533,
+      "verified_rows": 1080,
+      "whole": {
+        "all": {
+          "matches": 3499,
+          "n": 3513,
+          "repeat": 14,
+          "repeat_matches": 0
+        },
+        "known": {
+          "matches": 2386,
+          "n": 2400,
+          "repeat": 14,
+          "repeat_matches": 0
+        },
+        "novel": {
+          "matches": 1113,
+          "n": 1113,
+          "repeat": 0,
+          "repeat_matches": 0
+        }
+      }
+    },
+    "ZL_M": {
+      "A": {
+        "all_runs": 2997,
+        "complete": 2580,
+        "complete_lengths": {
+          "1": 2552,
+          "2": 27,
+          "3": 1
+        },
+        "lengths": {
+          "1": 2962,
+          "2": 33,
+          "3": 2
+        },
+        "slots": 3034
+      },
+      "A_codes": 776,
+      "A_codes_repeat": 0,
+      "A_modes_digest": "a561bdf72de4dca6c5a6da099558a5000d81c2b2f87c68b01923a3cb3f88f6f7",
+      "A_table_min": 28,
+      "B": {
+        "all_runs": 2509,
+        "complete": 2204,
+        "complete_lengths": {
+          "1": 2188,
+          "2": 16
+        },
+        "lengths": {
+          "1": 2489,
+          "2": 20
+        },
+        "slots": 2529
+      },
+      "B_table_min": 16,
+      "all_table_min": 44,
+      "ambiguous_codes": 22,
+      "codes": 1171,
+      "cross_conflicts": 7,
+      "followers": {
+        "repeated": {
+          "baseline": 0,
+          "bits": -19.714794961,
+          "correct": 0,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -14.008760669,
+          "gained": 0,
+          "lost": 0,
+          "n": 14,
+          "prior_x": 14,
+          "prior_y": 14
+        },
+        "single": {
+          "baseline": 88,
+          "bits": -1197.645355839,
+          "correct": 68,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -1203.351390131,
+          "gained": 41,
+          "lost": 61,
+          "n": 1924,
+          "prior_x": 1562,
+          "prior_y": 1599
+        }
+      },
+      "predict": {
+        "all": {
+          "fn": 18,
+          "fp": 0,
+          "n": 1942,
+          "tn": 1924,
+          "tp": 0
+        },
+        "known": {
+          "fn": 18,
+          "fp": 0,
+          "n": 1598,
+          "tn": 1580,
+          "tp": 0
+        },
+        "novel": {
+          "fn": 0,
+          "fp": 0,
+          "n": 344,
+          "tn": 344,
+          "tp": 0
+        }
+      },
+      "projected_slots": 6017,
+      "verified_rows": 721,
+      "whole": {
+        "all": {
+          "matches": 2188,
+          "n": 2204,
+          "repeat": 16,
+          "repeat_matches": 0
+        },
+        "known": {
+          "matches": 1752,
+          "n": 1768,
+          "repeat": 16,
+          "repeat_matches": 0
+        },
+        "novel": {
+          "matches": 436,
+          "n": 436,
+          "repeat": 0,
+          "repeat_matches": 0
+        }
+      }
+    },
+    "ZL_T": {
+      "A": {
+        "all_runs": 4670,
+        "complete": 3995,
+        "complete_lengths": {
+          "1": 3955,
+          "2": 38,
+          "3": 2
+        },
+        "lengths": {
+          "1": 4623,
+          "2": 45,
+          "3": 2
+        },
+        "slots": 4719
+      },
+      "A_codes": 1492,
+      "A_codes_repeat": 1,
+      "A_modes_digest": "b6cde628a8fe91e3039dd710beb053c6685c91feb8bd4d47442e71fa0d0436fa",
+      "A_table_min": 39,
+      "B": {
+        "all_runs": 4387,
+        "complete": 3697,
+        "complete_lengths": {
+          "1": 3676,
+          "2": 21
+        },
+        "lengths": {
+          "1": 4362,
+          "2": 25
+        },
+        "slots": 4412
+      },
+      "B_table_min": 21,
+      "all_table_min": 61,
+      "ambiguous_codes": 37,
+      "codes": 2397,
+      "cross_conflicts": 13,
+      "followers": {
+        "repeated": {
+          "baseline": 0,
+          "bits": -28.610992399,
+          "correct": 0,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -28.445634733,
+          "gained": 0,
+          "lost": 0,
+          "n": 21,
+          "prior_x": 21,
+          "prior_y": 18
+        },
+        "single": {
+          "baseline": 91,
+          "bits": -2192.967801581,
+          "correct": 68,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -2193.133159247,
+          "gained": 41,
+          "lost": 64,
+          "n": 3279,
+          "prior_x": 2377,
+          "prior_y": 2459
+        }
+      },
+      "predict": {
+        "all": {
+          "fn": 23,
+          "fp": 1,
+          "n": 3302,
+          "tn": 3278,
+          "tp": 0
+        },
+        "known": {
+          "fn": 23,
+          "fp": 1,
+          "n": 2421,
+          "tn": 2397,
+          "tp": 0
+        },
+        "novel": {
+          "fn": 0,
+          "fp": 0,
+          "n": 881,
+          "tn": 881,
+          "tp": 0
+        }
+      },
+      "projected_slots": 10002,
+      "verified_rows": 1080,
+      "whole": {
+        "all": {
+          "matches": 3675,
+          "n": 3697,
+          "repeat": 21,
+          "repeat_matches": 0
+        },
+        "known": {
+          "matches": 2623,
+          "n": 2645,
+          "repeat": 21,
+          "repeat_matches": 0
+        },
+        "novel": {
+          "matches": 1052,
+          "n": 1052,
+          "repeat": 0,
+          "repeat_matches": 0
+        }
+      }
+    },
+    "same_M": {
+      "A": {
+        "all_runs": 1276,
+        "complete": 854,
+        "complete_lengths": {
+          "1": 847,
+          "2": 7
+        },
+        "lengths": {
+          "1": 1264,
+          "2": 12
+        },
+        "slots": 1288
+      },
+      "A_codes": 360,
+      "A_codes_repeat": 0,
+      "A_modes_digest": "0f2717bd580216cb6d27a6094ef587b8921abb1ba9ef02a11ac52dc8dc360cd8",
+      "A_table_min": 7,
+      "B": {
+        "all_runs": 1184,
+        "complete": 804,
+        "complete_lengths": {
+          "1": 799,
+          "2": 5
+        },
+        "lengths": {
+          "1": 1178,
+          "2": 6
+        },
+        "slots": 1190
+      },
+      "B_table_min": 5,
+      "all_table_min": 12,
+      "ambiguous_codes": 10,
+      "codes": 549,
+      "cross_conflicts": 5,
+      "followers": {
+        "repeated": {
+          "baseline": 0,
+          "bits": -3.372048825,
+          "correct": 0,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -2.25598824,
+          "gained": 0,
+          "lost": 0,
+          "n": 3,
+          "prior_x": 3,
+          "prior_y": 2
+        },
+        "single": {
+          "baseline": 19,
+          "bits": -291.072241779,
+          "correct": 12,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -292.188302365,
+          "gained": 8,
+          "lost": 15,
+          "n": 686,
+          "prior_x": 503,
+          "prior_y": 534
+        }
+      },
+      "predict": {
+        "all": {
+          "fn": 6,
+          "fp": 0,
+          "n": 692,
+          "tn": 686,
+          "tp": 0
+        },
+        "known": {
+          "fn": 6,
+          "fp": 0,
+          "n": 521,
+          "tn": 515,
+          "tp": 0
+        },
+        "novel": {
+          "fn": 0,
+          "fp": 0,
+          "n": 171,
+          "tn": 171,
+          "tp": 0
+        }
+      },
+      "projected_slots": 6056,
+      "verified_rows": 721,
+      "whole": {
+        "all": {
+          "matches": 799,
+          "n": 804,
+          "repeat": 5,
+          "repeat_matches": 0
+        },
+        "known": {
+          "matches": 577,
+          "n": 582,
+          "repeat": 5,
+          "repeat_matches": 0
+        },
+        "novel": {
+          "matches": 222,
+          "n": 222,
+          "repeat": 0,
+          "repeat_matches": 0
+        }
+      }
+    },
+    "same_T": {
+      "A": {
+        "all_runs": 2007,
+        "complete": 1397,
+        "complete_lengths": {
+          "1": 1385,
+          "2": 12
+        },
+        "lengths": {
+          "1": 1994,
+          "2": 13
+        },
+        "slots": 2020
+      },
+      "A_codes": 662,
+      "A_codes_repeat": 1,
+      "A_modes_digest": "fe8e49929405254a91f210a550f39ba677c74a53ede21b86706c4ff2b046c173",
+      "A_table_min": 11,
+      "B": {
+        "all_runs": 2003,
+        "complete": 1376,
+        "complete_lengths": {
+          "1": 1370,
+          "2": 6
+        },
+        "lengths": {
+          "1": 1992,
+          "2": 11
+        },
+        "slots": 2014
+      },
+      "B_table_min": 6,
+      "all_table_min": 17,
+      "ambiguous_codes": 13,
+      "codes": 1124,
+      "cross_conflicts": 4,
+      "followers": {
+        "repeated": {
+          "baseline": 0,
+          "bits": -3.613670424,
+          "correct": 0,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -5.324336701,
+          "gained": 0,
+          "lost": 0,
+          "n": 6,
+          "prior_x": 6,
+          "prior_y": 5
+        },
+        "single": {
+          "baseline": 23,
+          "bits": -480.957381006,
+          "correct": 17,
+          "exact_locs": [],
+          "expected_if_duration_exchanged_within_x": -479.246714729,
+          "gained": 10,
+          "lost": 16,
+          "n": 1212,
+          "prior_x": 751,
+          "prior_y": 825
+        }
+      },
+      "predict": {
+        "all": {
+          "fn": 9,
+          "fp": 0,
+          "n": 1221,
+          "tn": 1212,
+          "tp": 0
+        },
+        "known": {
+          "fn": 9,
+          "fp": 0,
+          "n": 769,
+          "tn": 760,
+          "tp": 0
+        },
+        "novel": {
+          "fn": 0,
+          "fp": 0,
+          "n": 452,
+          "tn": 452,
+          "tp": 0
+        }
+      },
+      "projected_slots": 10052,
+      "verified_rows": 1080,
+      "whole": {
+        "all": {
+          "matches": 1370,
+          "n": 1376,
+          "repeat": 6,
+          "repeat_matches": 0
+        },
+        "known": {
+          "matches": 834,
+          "n": 840,
+          "repeat": 6,
+          "repeat_matches": 0
+        },
+        "novel": {
+          "matches": 536,
+          "n": 536,
+          "repeat": 0,
+          "repeat_matches": 0
+        }
+      }
+    }
+  },
+  "small_round_trips": 27993
+}

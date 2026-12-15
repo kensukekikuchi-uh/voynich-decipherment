@@ -1,0 +1,157 @@
+{
+  "editions": {
+    "anchors": {
+      "F001": {
+        "line_id": "l286",
+        "loc": "10va.40",
+        "tags": [
+          [
+            "dasz",
+            "KOUS"
+          ],
+          [
+            "der",
+            "DDART"
+          ]
+        ],
+        "tok_anno": [
+          "t1452_m1",
+          "t1453_m1"
+        ]
+      },
+      "F120": {
+        "line_id": "l232",
+        "loc": "56r",
+        "marks": "o/o/o/",
+        "tokens": [
+          "t1381",
+          "t1382",
+          "t1383"
+        ]
+      }
+    },
+    "raw_exact_no_mark": {
+      "F001": {
+        "both_lemma": 18,
+        "both_pos": 18,
+        "different_lemma": 17,
+        "different_pos": 17,
+        "pairs": 18
+      },
+      "F120": {},
+      "F167": {
+        "both_lemma": 4,
+        "both_pos": 4,
+        "different_lemma": 2,
+        "different_pos": 3,
+        "pairs": 4
+      },
+      "F292": {
+        "both_lemma": 8,
+        "both_pos": 8,
+        "different_lemma": 0,
+        "different_pos": 0,
+        "pairs": 8
+      }
+    }
+  },
+  "followup": {
+    "F001": {
+      "attribution": "M\u00fcnchen, Bayerische Staatsbibliothek, Cgm 38, f. 10va, line 40, Public Domain Mark 1.0",
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043227_00026/385,2260,734,177/full/0/default.jpg",
+      "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00043227/manifest",
+      "sha256": "d4828f89257527c9cfa05ede36e2a84861af1b7ff6c4751d4c4dceae248e285d"
+    },
+    "documented_liturgical_contrast": {
+      "base": "ABA",
+      "demonstration_only": "Both A and B encode same word. Duration A=2 and B=1. Not readings of Voynich.",
+      "expanded": "AABAA",
+      "locator": "PL-Kkar Ms. 4, folio 052, seq. 2",
+      "naive_length_without_d": 1,
+      "normalized_initial_tokens": [
+        "sanctus",
+        "sanctus",
+        "sanctus"
+      ],
+      "recovered": [
+        "sanctus",
+        "sanctus",
+        "sanctus"
+      ],
+      "source": "https://cantusdatabase.org/chant/321408/"
+    }
+  },
+  "voynich": {
+    "11": {
+      "gaps": [
+        {
+          "after1": 6,
+          "h": 25.5,
+          "max_px": 34,
+          "min_px": 33,
+          "px": 33
+        },
+        {
+          "after1": 7,
+          "h": 25.5,
+          "max_px": 28,
+          "min_px": 28,
+          "px": 28
+        },
+        {
+          "after1": 8,
+          "h": 25.5,
+          "max_px": 31,
+          "min_px": 30,
+          "px": 30
+        }
+      ],
+      "location": [
+        7,
+        8
+      ],
+      "page": "f104v",
+      "public_image": "https://collections.library.yale.edu/iiif/2/1006257/1550,735,702,165/full/0/default.jpg",
+      "sha256": "4654865fdd2eb94d18d724020e5b9606e4e2a86a3d70573eddfa0e4bc472252d",
+      "sources": [
+        "ZL3b-n.txt",
+        "IT2a-n.txt",
+        "RF1b-e.txt",
+        "VT0e-n.txt"
+      ],
+      "word": "qokol"
+    },
+    "20": {
+      "gaps": [
+        {
+          "after1": 7,
+          "h": 22.5,
+          "max_px": 31,
+          "min_px": 30,
+          "px": 31
+        },
+        {
+          "after1": 8,
+          "h": 22.5,
+          "max_px": 30,
+          "min_px": 28,
+          "px": 30
+        }
+      ],
+      "location": [
+        8,
+        8
+      ],
+      "page": "f104v",
+      "public_image": "https://collections.library.yale.edu/iiif/2/1006257/1500,1382,702,165/full/0/default.jpg",
+      "sha256": "0cbd81441e5c47bea911ef29d487873dadf62296c54329c397b6b570611fcf56",
+      "sources": [
+        "ZL3b-n.txt",
+        "IT2a-n.txt",
+        "RF1b-e.txt",
+        "VT0e-n.txt"
+      ],
+      "word": "qokol"
+    }
+  }
+}
