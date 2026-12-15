@@ -1,0 +1,7764 @@
+{
+  "group_counts": {
+    "ReM-blessings": {
+      "units": 31,
+      "words": 3431,
+      "maria": 1,
+      "milch": 1
+    },
+    "ReM-other": {
+      "units": 362,
+      "words": 2258879,
+      "goat_as_word": 103,
+      "latin_take": 37,
+      "maria": 474,
+      "so_nim": 16,
+      "so_nim_family": 18,
+      "milch": 23,
+      "portas": 15,
+      "multos": 2,
+      "engl_take": 79
+    },
+    "ReM-medicine": {
+      "units": 12,
+      "words": 19180,
+      "milch": 11,
+      "goat_as_word": 7,
+      "latin_take": 11,
+      "so_nim": 76,
+      "so_nim_family": 76,
+      "goat_milk_with_l": 4,
+      "so_nim_to_milk_within6": 3,
+      "liver_end": 1,
+      "rex_pax": 1
+    },
+    "ReM-cooking": {
+      "units": 1,
+      "words": 8143,
+      "so_nim": 26,
+      "so_nim_family": 26,
+      "so_nim_to_milk_within6": 3,
+      "milch": 2
+    },
+    "ReF-other": {
+      "units": 180,
+      "words": 2939506,
+      "milch": 62,
+      "goat_as_word": 194,
+      "maria": 586,
+      "latin_take": 47,
+      "multos": 1,
+      "engl_take": 57,
+      "liver_end": 24,
+      "so_nim": 34,
+      "so_nim_family": 57,
+      "musdel": 6,
+      "goat_milk_with_l": 5,
+      "portas": 1,
+      "so_nim_to_milk_within6": 1
+    },
+    "ReF-medicine+recipe": {
+      "units": 10,
+      "words": 195533,
+      "so_nim": 51,
+      "so_nim_family": 260,
+      "goat_milk_with_l": 8,
+      "liver_end": 77,
+      "milch": 59,
+      "goat_as_word": 26,
+      "so_nim_to_milk_within6": 4,
+      "musmel": 1,
+      "maria": 15,
+      "latin_take": 4
+    },
+    "Physica": {
+      "units": 512,
+      "words": 71907,
+      "latin_take": 77,
+      "latin_goat_lac": 3,
+      "multos": 6,
+      "milch": 5,
+      "portas": 1
+    },
+    "Cambridge-catalog-excerpts": {
+      "units": 479,
+      "words": 6954,
+      "latin_take": 10,
+      "engl_take": 27,
+      "maria": 2
+    },
+    "Cambridge-Add9308-ab": {
+      "units": 186,
+      "words": 21807,
+      "engl_take": 312,
+      "maria": 12
+    }
+  },
+  "query": {
+    "so_nim": "so nim",
+    "so_nim_family": "so n[iy]mm?",
+    "one_word_sonim": "son[iy]mm?",
+    "gasmich": "gas ?mich",
+    "gaf_mich": "gaf ?mich",
+    "ga_nicht": "ga ?nicht",
+    "ganz_mich": "ga[nm][zst]+ ?mich",
+    "nim_gas_mich": "so n[iy]mm? gas ?mich",
+    "so_nim_ganz_mich": "so n[iy]mm? ga[nm][zst]+ ?mich",
+    "nim_mich_ganz": "n[iy]mm? mich ga[nm][zst]+",
+    "goat_milk_with_l": "g(?:a|ei|ai|ay|ey)[sz]{1,3}(?:[ei]ne?[rnm]?)? ?m[iy]ll?[ei]?ch",
+    "goat_mich": "g(?:a|ei|ai|ay|ey)[sz]{1,3}(?:[ei]ne?[rnm]?)? ?m[iy]ch",
+    "so_nim_goat_milk": "so n[iy]mm? g(?:a|ei|ai|ay|ey)[sz]{1,3}(?:[ei]ne?[rnm]?)? ?m[yi](?:ll?|l[ei]|u|w|e|a|lc)?c?h",
+    "so_nim_to_milk_within6": "so n[iy]mm?(?: [a-z]+){0,5} (?:g(?:a|ei|ai|ay|ey)[sz]{1,3}(?:[ei]ne?[rnm]?)?|[a-z]*)?m[iy]ll?[ei]?ch",
+    "liver": "[bp][oau][cxksz]{1,4} ?leber",
+    "liver_end": "leber",
+    "milch": "milch",
+    "goat_as_word": "g(?:a|ei|ai|ay|ey)[sz]{1,3}(?:[ei]ne?[rnm]?)?",
+    "musdel": "m[uoe](?:o|e)?[sz]{1,3}[td][eh]?i?l[e]?",
+    "musmel": "mu[sz]{1,3}mel",
+    "bread_cheese": "bro[tde]* (?:un[dt]|vn[dt]) k[aee]se?",
+    "der_musmel": "der mu[sz]{1,3}mel",
+    "der_musdel": "der mu[sz]{1,3}del",
+    "musdel_literal": "musdel",
+    "valsch_vbren": "(?:valsch|ualsch|palden|valden|palsen) [uvp]bren",
+    "anchiton": "(?:anchiton|michiton|michicon|michiton|anichiton)",
+    "oladabas": "o[lt]adaba[sd]",
+    "anchor1": "(?:anchiton|michiton|anichiton) ?o[lt]adaba[sd]",
+    "multos": "multos",
+    "portas": "portas",
+    "maria": "maria",
+    "marix": "marix",
+    "morix": "morix",
+    "rex_pax": "rex pax nax",
+    "arex": "arex",
+    "rymex": "rymex",
+    "erex_arex": "erex arex rymex",
+    "ixpair": "ma[rc]ix mo[rc]ix",
+    "ixfull": "[fs]ix ma[rc]ix mo[rc]ix [uv]ix",
+    "ix4words": "(?:[a-z]+ix ){3}[a-z]+ix",
+    "ex3words": "(?:[a-z]+ex ){2}[a-z]+ex",
+    "latin_take": "(?:recipe|accipe|sume|tolle)",
+    "engl_take": "(?:tak|take)",
+    "latin_goat_lac": "(?:lac (?:capre|caprae|caprinum)|caprinum lac)"
+  },
+  "docs": [
+    {
+      "group": "ReM-blessings",
+      "doc": "M001",
+      "words": 91,
+      "counts": {},
+      "title": "Ad equum errehet",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M002",
+      "words": 44,
+      "counts": {},
+      "title": "Ad fluxum sanguinis narium",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M003",
+      "words": 85,
+      "counts": {
+        "maria": 1
+      },
+      "title": "Ad restringendum sanguinem [=Blutsegen, Erfurter]",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M004",
+      "words": 1252,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M005",
+      "words": 8091,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M006",
+      "words": 567,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M007",
+      "words": 824,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M008",
+      "words": 32512,
+      "counts": {
+        "goat_as_word": 1,
+        "latin_take": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M009",
+      "words": 8578,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M010",
+      "words": 1230,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M011",
+      "words": 437,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M012",
+      "words": 16110,
+      "counts": {
+        "goat_as_word": 2,
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M013B",
+      "words": 358,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M013O",
+      "words": 4691,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M014",
+      "words": 4535,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-medicine",
+      "doc": "M015",
+      "words": 1283,
+      "counts": {
+        "milch": 1,
+        "goat_as_word": 1
+      },
+      "title": "Bamberger Arzneibuch ['Arzenîbuoch Ipocratis' (B)]",
+      "cat": "Arzneibuch"
+    },
+    {
+      "group": "ReM-medicine",
+      "doc": "M016",
+      "words": 919,
+      "counts": {
+        "latin_take": 9
+      },
+      "title": "Innsbrucker Arzneibuch",
+      "cat": "Arzneibuch"
+    },
+    {
+      "group": "ReM-medicine",
+      "doc": "M017",
+      "words": 2708,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "milch": 1
+      },
+      "title": "Arzneibuch, Züricher",
+      "cat": "Arzneibuch"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M018",
+      "words": 127,
+      "counts": {},
+      "title": "Augensegen, Cambridger A75",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M019",
+      "words": 51,
+      "counts": {},
+      "title": "Augensegen, Münchner (Regensburger)",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M020",
+      "words": 277,
+      "counts": {},
+      "title": "Münchener Ausfahrtsegen",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M021",
+      "words": 1395,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M022",
+      "words": 565,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M023",
+      "words": 1772,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M024",
+      "words": 11551,
+      "counts": {
+        "maria": 17,
+        "latin_take": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M026",
+      "words": 27,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M027",
+      "words": 682,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M028",
+      "words": 2229,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M029",
+      "words": 88,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M030",
+      "words": 479,
+      "counts": {}
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M031",
+      "words": 106,
+      "counts": {},
+      "title": "Blutsegen (Uppsalaer)",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M032",
+      "words": 51,
+      "counts": {},
+      "title": "Blutsegen, Abdinghofer",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M033",
+      "words": 118,
+      "counts": {},
+      "title": "Bamberger Blutsegen",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M034",
+      "words": 17,
+      "counts": {},
+      "title": "Blutsegen Contra fluxum sanguinis",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M035",
+      "words": 66,
+      "counts": {}
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M036",
+      "words": 19,
+      "counts": {},
+      "title": "Schlettstädter Blutsegen",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M037",
+      "words": 53,
+      "counts": {},
+      "title": "Straßburger Blutsegen",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M038",
+      "words": 513,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M040",
+      "words": 340,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M041",
+      "words": 18,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M044",
+      "words": 6,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M045",
+      "words": 642,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M046",
+      "words": 371,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M047",
+      "words": 155,
+      "counts": {}
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M048M",
+      "words": 65,
+      "counts": {},
+      "title": "Contra caducum morbum (M)",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M048P",
+      "words": 136,
+      "counts": {},
+      "title": "Contra caducum morbum (P)",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M049",
+      "words": 51,
+      "counts": {},
+      "title": "Contra malum malannum",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-medicine",
+      "doc": "M050",
+      "words": 140,
+      "counts": {},
+      "title": "Contra paralysin theutonice",
+      "cat": "Rezept gegen Gicht"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M051",
+      "words": 34,
+      "counts": {},
+      "title": "Contra rehin",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M052",
+      "words": 56,
+      "counts": {},
+      "title": "Contra uberbein",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M053",
+      "words": 95,
+      "counts": {},
+      "title": "Contra vermem edentem",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M054",
+      "words": 25,
+      "counts": {},
+      "title": "Contra vermes pecus edentes",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M055",
+      "words": 1146,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M056",
+      "words": 333,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M058",
+      "words": 19,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M059",
+      "words": 28,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M060",
+      "words": 59,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M061B",
+      "words": 2699,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M061W",
+      "words": 157,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M062",
+      "words": 1090,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M063",
+      "words": 28,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M064M",
+      "words": 1801,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M064R",
+      "words": 1802,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M064S",
+      "words": 2306,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M065",
+      "words": 5819,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M066",
+      "words": 847,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M067",
+      "words": 9664,
+      "counts": {
+        "maria": 6
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M068",
+      "words": 6292,
+      "counts": {
+        "milch": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M069",
+      "words": 379,
+      "counts": {}
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M070",
+      "words": 225,
+      "counts": {},
+      "title": "Gothaer Fiebersegen",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M071U",
+      "words": 1998,
+      "counts": {
+        "maria": 11
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M071W",
+      "words": 128,
+      "counts": {}
+    },
+    {
+      "group": "ReM-medicine",
+      "doc": "M072",
+      "words": 210,
+      "counts": {
+        "latin_take": 2
+      },
+      "title": "Frauengeheimnisse",
+      "cat": "Arzneibuch"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M073",
+      "words": 1658,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M074",
+      "words": 524,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M075",
+      "words": 82,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M076A",
+      "words": 827,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M076B",
+      "words": 109,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M077",
+      "words": 5763,
+      "counts": {
+        "maria": 14
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M078",
+      "words": 1100,
+      "counts": {
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M079",
+      "words": 485,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M080",
+      "words": 1483,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M081A",
+      "words": 1090,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M081B",
+      "words": 1168,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M082",
+      "words": 1202,
+      "counts": {
+        "maria": 5
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M083",
+      "words": 47,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M084A",
+      "words": 1545,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M084B",
+      "words": 60,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M084E",
+      "words": 87,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M084L",
+      "words": 14,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M084M",
+      "words": 14,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M085",
+      "words": 34,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M086",
+      "words": 96,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M087",
+      "words": 6176,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M088",
+      "words": 28141,
+      "counts": {
+        "goat_as_word": 4
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M089",
+      "words": 2656,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M090",
+      "words": 459,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M091",
+      "words": 519,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M092",
+      "words": 1503,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M093",
+      "words": 246,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M094",
+      "words": 552,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M095",
+      "words": 249,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M096",
+      "words": 714,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M097",
+      "words": 1664,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M098",
+      "words": 623,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M099",
+      "words": 455,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M100",
+      "words": 7045,
+      "counts": {}
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M101",
+      "words": 96,
+      "counts": {},
+      "title": "Grazer Hagelsegen",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M102",
+      "words": 48,
+      "counts": {},
+      "title": "Münchner Halssegen",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M103",
+      "words": 15213,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M104",
+      "words": 23,
+      "counts": {},
+      "title": "Zürcher Hausbesegnung",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M105",
+      "words": 693,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M106",
+      "words": 3642,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M107G",
+      "words": 4889,
+      "counts": {
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M107S",
+      "words": 7620,
+      "counts": {
+        "maria": 4
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M108M",
+      "words": 309,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M108P",
+      "words": 1593,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M108S",
+      "words": 513,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M109",
+      "words": 623,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M110",
+      "words": 3063,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M111",
+      "words": 2231,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M112",
+      "words": 5360,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M113",
+      "words": 10976,
+      "counts": {
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M113Y",
+      "words": 12445,
+      "counts": {
+        "milch": 1,
+        "goat_as_word": 1,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M114",
+      "words": 1325,
+      "counts": {
+        "goat_as_word": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M115",
+      "words": 409,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M116",
+      "words": 12248,
+      "counts": {
+        "milch": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M117",
+      "words": 120,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M118",
+      "words": 198,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M119",
+      "words": 9755,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M120",
+      "words": 714,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M121F",
+      "words": 3963,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M121G",
+      "words": 251,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M121K",
+      "words": 1378,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M121N",
+      "words": 1875,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M121S",
+      "words": 987,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M121V",
+      "words": 13516,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M121W",
+      "words": 4097,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M121Y",
+      "words": 77186,
+      "counts": {
+        "so_nim": 2,
+        "so_nim_family": 2,
+        "goat_as_word": 2,
+        "portas": 1,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M122",
+      "words": 140,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M123",
+      "words": 206,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M124",
+      "words": 136,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1
+      }
+    },
+    {
+      "group": "ReM-medicine",
+      "doc": "M125",
+      "words": 351,
+      "counts": {},
+      "title": "Kräuterbuch, Innsbrucker Fassung",
+      "cat": "medizinisch-magische Praktik"
+    },
+    {
+      "group": "ReM-medicine",
+      "doc": "M126",
+      "words": 447,
+      "counts": {},
+      "title": "Kräuterbuch, Prüller Fassung",
+      "cat": "Kräuterbuch"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M127",
+      "words": 13,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M128",
+      "words": 16,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M129",
+      "words": 25,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M130",
+      "words": 24,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M131",
+      "words": 1241,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M132G",
+      "words": 6548,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M132W",
+      "words": 120,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M133",
+      "words": 596,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M134",
+      "words": 26,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M135",
+      "words": 945,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M136",
+      "words": 1524,
+      "counts": {
+        "maria": 9
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M137",
+      "words": 378,
+      "counts": {
+        "maria": 14
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M138",
+      "words": 541,
+      "counts": {
+        "milch": 1,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M139",
+      "words": 1301,
+      "counts": {
+        "milch": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M140",
+      "words": 390,
+      "counts": {
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M140B",
+      "words": 388,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M140C",
+      "words": 186,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M140D",
+      "words": 382,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M141",
+      "words": 177,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M142",
+      "words": 824,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M143",
+      "words": 1001,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M144",
+      "words": 79,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M145",
+      "words": 227,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M146",
+      "words": 289,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M147",
+      "words": 214,
+      "counts": {
+        "milch": 1,
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M148",
+      "words": 372,
+      "counts": {},
+      "title": "Kölner Morgensegen",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M149",
+      "words": 6705,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M150",
+      "words": 877,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M151",
+      "words": 643,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M152",
+      "words": 722,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M153",
+      "words": 76,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M154",
+      "words": 85,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M155",
+      "words": 1601,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M156",
+      "words": 6415,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M157",
+      "words": 5925,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M158",
+      "words": 2805,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M159",
+      "words": 814,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M160H",
+      "words": 3795,
+      "counts": {
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M160M",
+      "words": 671,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M160P",
+      "words": 1771,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M160R",
+      "words": 10085,
+      "counts": {
+        "maria": 6
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M161",
+      "words": 3975,
+      "counts": {
+        "multos": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M163B",
+      "words": 1703,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M163K",
+      "words": 5048,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 4
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M165",
+      "words": 11738,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 6
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M167",
+      "words": 523,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M168",
+      "words": 10363,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M171",
+      "words": 11896,
+      "counts": {
+        "portas": 4,
+        "maria": 15,
+        "engl_take": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M172",
+      "words": 4252,
+      "counts": {
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M173",
+      "words": 1391,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M174",
+      "words": 489,
+      "counts": {
+        "engl_take": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M177",
+      "words": 2506,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M178",
+      "words": 766,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M182A",
+      "words": 1385,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M182B",
+      "words": 1761,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M182C",
+      "words": 693,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M185",
+      "words": 860,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M186",
+      "words": 603,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M187",
+      "words": 2443,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M188",
+      "words": 12619,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M188Y",
+      "words": 15118,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M189",
+      "words": 1368,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M191",
+      "words": 430,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M192",
+      "words": 178,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M193",
+      "words": 11977,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M194",
+      "words": 394,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M195",
+      "words": 12705,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M195Y",
+      "words": 12996,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M196",
+      "words": 943,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M197",
+      "words": 276,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M198",
+      "words": 2739,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M199A",
+      "words": 3784,
+      "counts": {
+        "maria": 4
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M199B",
+      "words": 4111,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M199C",
+      "words": 498,
+      "counts": {}
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M200",
+      "words": 135,
+      "counts": {},
+      "title": "Londoner Reisesegen und Bruchstücke eines Gebets",
+      "cat": "Segen, Gebetsanweisung"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M201",
+      "words": 91,
+      "counts": {},
+      "title": "Weingartner Reisesegen",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-medicine",
+      "doc": "M202",
+      "words": 116,
+      "counts": {
+        "goat_as_word": 1
+      },
+      "title": "Codex Falkensteinensis: Rezept gegen den Stein",
+      "cat": "Rezept"
+    },
+    {
+      "group": "ReM-medicine",
+      "doc": "M203",
+      "words": 135,
+      "counts": {},
+      "title": "Rezept gegen Lähmung  'Contra paralisin id est vergiht'",
+      "cat": "Rezept"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M204",
+      "words": 425,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M205A",
+      "words": 21734,
+      "counts": {
+        "latin_take": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M205E",
+      "words": 357,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M205M",
+      "words": 137,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M205P",
+      "words": 44048,
+      "counts": {
+        "latin_take": 7
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M205S",
+      "words": 5615,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M205T",
+      "words": 489,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M205W",
+      "words": 457,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M206",
+      "words": 24844,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M207",
+      "words": 521,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M208",
+      "words": 2887,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M209",
+      "words": 1659,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M210",
+      "words": 191,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M212",
+      "words": 520,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M213",
+      "words": 4442,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M214",
+      "words": 14414,
+      "counts": {
+        "goat_as_word": 2,
+        "maria": 9
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M214W",
+      "words": 281,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M214Y",
+      "words": 15312,
+      "counts": {
+        "portas": 1,
+        "maria": 3,
+        "engl_take": 14
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M217",
+      "words": 420,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M218A",
+      "words": 182,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M218B",
+      "words": 30,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M219",
+      "words": 290,
+      "counts": {}
+    },
+    {
+      "group": "ReM-medicine",
+      "doc": "M220M",
+      "words": 266,
+      "counts": {},
+      "title": "Prüler Steinbuch",
+      "cat": "Medizinliteratur"
+    },
+    {
+      "group": "ReM-medicine",
+      "doc": "M220P",
+      "words": 630,
+      "counts": {},
+      "title": "Prüler Steinbuch (M1)",
+      "cat": "Medizinliteratur"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M221",
+      "words": 3994,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M222",
+      "words": 331,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M223",
+      "words": 4087,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M224",
+      "words": 1840,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M225",
+      "words": 327,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M226",
+      "words": 1438,
+      "counts": {}
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M227",
+      "words": 115,
+      "counts": {},
+      "title": "Tobiassegen G",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M228",
+      "words": 452,
+      "counts": {},
+      "title": "Tobiassegen U",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M229",
+      "words": 112,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M230",
+      "words": 372,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M232",
+      "words": 2768,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M233",
+      "words": 29,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M234",
+      "words": 67,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M235",
+      "words": 206,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M236",
+      "words": 321,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M238",
+      "words": 955,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M239",
+      "words": 4000,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M240B",
+      "words": 768,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M241",
+      "words": 12906,
+      "counts": {
+        "milch": 1,
+        "goat_as_word": 1,
+        "maria": 2,
+        "engl_take": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M241E",
+      "words": 885,
+      "counts": {
+        "goat_as_word": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M241I",
+      "words": 561,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M241Y",
+      "words": 11503,
+      "counts": {
+        "milch": 1,
+        "goat_as_word": 2,
+        "maria": 4,
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M242",
+      "words": 17398,
+      "counts": {
+        "portas": 2,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M242Y",
+      "words": 4485,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M243",
+      "words": 9258,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M244",
+      "words": 14563,
+      "counts": {
+        "portas": 1,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M246",
+      "words": 211,
+      "counts": {
+        "milch": 1
+      },
+      "title": "Münchener Wundsegen",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M247",
+      "words": 62,
+      "counts": {},
+      "title": "Prüler Wurmsegen",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-blessings",
+      "doc": "M248",
+      "words": 100,
+      "counts": {},
+      "title": "Grazer Wurmsegen (B)",
+      "cat": "Segen"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M249",
+      "words": 55,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M250",
+      "words": 34,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M251",
+      "words": 673,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M252",
+      "words": 826,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M253",
+      "words": 834,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M254",
+      "words": 123,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M255",
+      "words": 1630,
+      "counts": {
+        "maria": 7
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M301",
+      "words": 6339,
+      "counts": {
+        "goat_as_word": 4
+      }
+    },
+    {
+      "group": "ReM-medicine",
+      "doc": "M302",
+      "words": 11975,
+      "counts": {
+        "so_nim": 75,
+        "so_nim_family": 75,
+        "goat_milk_with_l": 4,
+        "so_nim_to_milk_within6": 3,
+        "liver_end": 1,
+        "milch": 9,
+        "goat_as_word": 5,
+        "rex_pax": 1
+      },
+      "title": "Bartholomäus (M1)",
+      "cat": "Arzneibuch"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M303",
+      "words": 3240,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M304",
+      "words": 13338,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M305",
+      "words": 24309,
+      "counts": {
+        "goat_as_word": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M306",
+      "words": 11122,
+      "counts": {
+        "milch": 1,
+        "portas": 1,
+        "maria": 4
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M307",
+      "words": 3353,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M308",
+      "words": 3152,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M309",
+      "words": 17803,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M310",
+      "words": 9487,
+      "counts": {
+        "maria": 16
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M311",
+      "words": 13728,
+      "counts": {
+        "goat_as_word": 2,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M312",
+      "words": 13125,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M313",
+      "words": 3039,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M314",
+      "words": 12687,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M315",
+      "words": 13730,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M316",
+      "words": 5584,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M317",
+      "words": 15425,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M318",
+      "words": 16305,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "goat_as_word": 1,
+        "maria": 8
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M319",
+      "words": 6834,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "maria": 6
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M320",
+      "words": 12848,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M321",
+      "words": 15063,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M322",
+      "words": 21352,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "maria": 7
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M323",
+      "words": 12969,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "goat_as_word": 1,
+        "maria": 15
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M324",
+      "words": 15138,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M325",
+      "words": 13031,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M326",
+      "words": 16817,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "maria": 35
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M327",
+      "words": 3965,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M328",
+      "words": 10279,
+      "counts": {
+        "milch": 3,
+        "maria": 5
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M329",
+      "words": 13680,
+      "counts": {
+        "goat_as_word": 1,
+        "portas": 2,
+        "maria": 2,
+        "engl_take": 14
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M330",
+      "words": 9151,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 2,
+        "engl_take": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M331",
+      "words": 12311,
+      "counts": {
+        "milch": 3,
+        "maria": 12
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M332",
+      "words": 16056,
+      "counts": {
+        "goat_as_word": 1,
+        "multos": 1,
+        "portas": 3,
+        "maria": 5
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M333",
+      "words": 13726,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M334",
+      "words": 12781,
+      "counts": {
+        "goat_as_word": 2,
+        "maria": 1,
+        "engl_take": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M335",
+      "words": 31059,
+      "counts": {
+        "milch": 1,
+        "maria": 23
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M336",
+      "words": 12367,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M337",
+      "words": 14449,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M338",
+      "words": 4881,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M339",
+      "words": 12678,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M340",
+      "words": 17374,
+      "counts": {
+        "so_nim_family": 2,
+        "goat_as_word": 3,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M341",
+      "words": 5002,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M342",
+      "words": 13031,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M343",
+      "words": 13300,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M344",
+      "words": 6329,
+      "counts": {
+        "engl_take": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M345",
+      "words": 12703,
+      "counts": {
+        "goat_as_word": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M346",
+      "words": 16681,
+      "counts": {
+        "goat_as_word": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M347",
+      "words": 12681,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M348",
+      "words": 1755,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M349",
+      "words": 17098,
+      "counts": {
+        "latin_take": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M350",
+      "words": 8105,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M351",
+      "words": 11126,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M352",
+      "words": 12386,
+      "counts": {
+        "goat_as_word": 4
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M353",
+      "words": 15511,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M354",
+      "words": 15043,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M355",
+      "words": 7789,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M356",
+      "words": 8499,
+      "counts": {
+        "goat_as_word": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M357",
+      "words": 12296,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "goat_as_word": 4
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M358",
+      "words": 16059,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M359",
+      "words": 12333,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M401",
+      "words": 12823,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M402",
+      "words": 16435,
+      "counts": {
+        "maria": 16,
+        "engl_take": 4
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M402Y",
+      "words": 7379,
+      "counts": {
+        "goat_as_word": 1,
+        "engl_take": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M403",
+      "words": 12331,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M403Y",
+      "words": 6917,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M404",
+      "words": 14084,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M405",
+      "words": 13104,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M405Y",
+      "words": 5570,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M406",
+      "words": 12351,
+      "counts": {
+        "goat_as_word": 2,
+        "maria": 5
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M406Y",
+      "words": 5768,
+      "counts": {
+        "maria": 10,
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M407",
+      "words": 14621,
+      "counts": {
+        "milch": 1,
+        "goat_as_word": 1,
+        "maria": 6
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M407Y",
+      "words": 11297,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M408",
+      "words": 13850,
+      "counts": {
+        "milch": 1,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M409",
+      "words": 13056,
+      "counts": {
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M410",
+      "words": 12809,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M411",
+      "words": 20090,
+      "counts": {
+        "goat_as_word": 1,
+        "engl_take": 22
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M501",
+      "words": 4054,
+      "counts": {
+        "maria": 9
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M503",
+      "words": 9217,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M504",
+      "words": 1050,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M505",
+      "words": 861,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M506",
+      "words": 13548,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M507",
+      "words": 614,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M508",
+      "words": 17142,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M509",
+      "words": 6213,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M510",
+      "words": 13135,
+      "counts": {
+        "milch": 2,
+        "goat_as_word": 3,
+        "maria": 14,
+        "engl_take": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M512",
+      "words": 3115,
+      "counts": {
+        "engl_take": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M513",
+      "words": 16682,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M514",
+      "words": 2863,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M516",
+      "words": 12697,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M517",
+      "words": 13133,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M518",
+      "words": 12494,
+      "counts": {
+        "maria": 15
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M520",
+      "words": 13806,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M521",
+      "words": 2944,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M522",
+      "words": 3094,
+      "counts": {
+        "engl_take": 5
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M523",
+      "words": 7017,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M524",
+      "words": 11841,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M525",
+      "words": 2983,
+      "counts": {
+        "maria": 1,
+        "engl_take": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M527",
+      "words": 8787,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M528",
+      "words": 4061,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M529",
+      "words": 740,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M530",
+      "words": 1817,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M531",
+      "words": 1715,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M532",
+      "words": 7678,
+      "counts": {
+        "maria": 11
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M533",
+      "words": 3789,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M536",
+      "words": 3681,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M537",
+      "words": 13862,
+      "counts": {
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M538",
+      "words": 10924,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReM-cooking",
+      "doc": "M539",
+      "words": 8143,
+      "counts": {
+        "so_nim": 26,
+        "so_nim_family": 26,
+        "so_nim_to_milk_within6": 3,
+        "milch": 2
+      },
+      "title": "Das Buch von guter Speise (A)",
+      "cat": "Kochbuch"
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M540",
+      "words": 11755,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M541B",
+      "words": 2464,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M541H",
+      "words": 86367,
+      "counts": {
+        "goat_as_word": 5,
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M541S",
+      "words": 3308,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M543",
+      "words": 531,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M544A",
+      "words": 22658,
+      "counts": {
+        "latin_take": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M544B",
+      "words": 10865,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M544C",
+      "words": 15096,
+      "counts": {
+        "latin_take": 3
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M544D",
+      "words": 7278,
+      "counts": {
+        "latin_take": 4
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M545",
+      "words": 48351,
+      "counts": {
+        "goat_as_word": 2,
+        "latin_take": 6
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M546",
+      "words": 843,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M547",
+      "words": 11937,
+      "counts": {
+        "goat_as_word": 2,
+        "maria": 8
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M548",
+      "words": 5546,
+      "counts": {}
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M549",
+      "words": 4700,
+      "counts": {
+        "goat_as_word": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M550",
+      "words": 30203,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M551",
+      "words": 17602,
+      "counts": {
+        "goat_as_word": 1,
+        "engl_take": 2
+      }
+    },
+    {
+      "group": "ReM-other",
+      "doc": "M552",
+      "words": 16708,
+      "counts": {
+        "goat_as_word": 3
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F087",
+      "words": 23793,
+      "counts": {
+        "milch": 2,
+        "goat_as_word": 4,
+        "maria": 4,
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F308",
+      "words": 16401,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F067",
+      "words": 23590,
+      "counts": {
+        "milch": 1,
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F010",
+      "words": 3755,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F278",
+      "words": 18160,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F092",
+      "words": 12131,
+      "counts": {
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F016",
+      "words": 8460,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F248",
+      "words": 12310,
+      "counts": {
+        "goat_as_word": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F303",
+      "words": 16406,
+      "counts": {
+        "goat_as_word": 1,
+        "multos": 1,
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F298",
+      "words": 8024,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F008",
+      "words": 22810,
+      "counts": {
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F246",
+      "words": 20355,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 2,
+        "latin_take": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F286",
+      "words": 12399,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F070",
+      "words": 20400,
+      "counts": {
+        "goat_as_word": 3
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F241",
+      "words": 18731,
+      "counts": {
+        "goat_as_word": 4,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F280",
+      "words": 21635,
+      "counts": {
+        "engl_take": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F099",
+      "words": 30448,
+      "counts": {
+        "liver_end": 3,
+        "milch": 2,
+        "goat_as_word": 7
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F033",
+      "words": 7844,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F038",
+      "words": 18471,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 4
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F071",
+      "words": 17158,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "maria": 4
+      }
+    },
+    {
+      "group": "ReF-medicine+recipe",
+      "doc": "F058",
+      "words": 19450,
+      "counts": {
+        "so_nim": 2,
+        "so_nim_family": 4,
+        "goat_milk_with_l": 1,
+        "liver_end": 1,
+        "milch": 2,
+        "goat_as_word": 1
+      },
+      "title": "Schatzkemmerlin wider gifft",
+      "cat": "3. RE: Realientexte/Wissenschaftstexte (Medizin: Arzneibuch)",
+      "period": "16,2",
+      "date": "1574",
+      "area": "südbairisch",
+      "medium": "Druck"
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F274",
+      "words": 8125,
+      "counts": {
+        "so_nim_family": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F240",
+      "words": 4518,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F262",
+      "words": 8958,
+      "counts": {
+        "milch": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F272",
+      "words": 12673,
+      "counts": {
+        "goat_as_word": 7
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F321",
+      "words": 6060,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F270",
+      "words": 12021,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F279",
+      "words": 18616,
+      "counts": {
+        "goat_as_word": 2,
+        "maria": 4,
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F056",
+      "words": 16757,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 19
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F074",
+      "words": 19125,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F310",
+      "words": 5945,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 24
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F133",
+      "words": 20777,
+      "counts": {
+        "liver_end": 1,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F309",
+      "words": 2519,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F293",
+      "words": 16057,
+      "counts": {
+        "goat_as_word": 4,
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F138",
+      "words": 19627,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 81
+      }
+    },
+    {
+      "group": "ReF-medicine+recipe",
+      "doc": "F120",
+      "words": 20518,
+      "counts": {
+        "so_nim_family": 81,
+        "so_nim_to_milk_within6": 1,
+        "liver_end": 1,
+        "milch": 11,
+        "musmel": 1,
+        "maria": 7,
+        "latin_take": 2
+      },
+      "title": "Ulmer Wundarznei",
+      "cat": "RE (Realientexte: Wundarznei)",
+      "period": "15,2",
+      "date": "4. V. 15. Jh.",
+      "area": "schwäbisch",
+      "medium": "Handschrift"
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F124",
+      "words": 14885,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F005",
+      "words": 3766,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F296",
+      "words": 4814,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F332",
+      "words": 18315,
+      "counts": {}
+    },
+    {
+      "group": "ReF-medicine+recipe",
+      "doc": "F151",
+      "words": 26882,
+      "counts": {
+        "so_nim": 24,
+        "so_nim_family": 24,
+        "goat_milk_with_l": 2,
+        "liver_end": 4,
+        "milch": 6
+      },
+      "title": "Gabelkover: Arzneibuch",
+      "cat": "RE: Arzneibuch",
+      "period": "17,1",
+      "date": "1603",
+      "area": "gesamtschwäbisch",
+      "medium": "Druck"
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F152",
+      "words": 15819,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F118",
+      "words": 16824,
+      "counts": {
+        "goat_as_word": 4
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F019",
+      "words": 33386,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 6
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F110",
+      "words": 16757,
+      "counts": {
+        "milch": 1,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F260",
+      "words": 9032,
+      "counts": {
+        "goat_as_word": 4
+      }
+    },
+    {
+      "group": "ReF-medicine+recipe",
+      "doc": "F258",
+      "words": 4066,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "liver_end": 2
+      },
+      "title": "Bericht über die rote Ruhr",
+      "cat": "RE (Realientexte: Medizin)",
+      "period": "16,2",
+      "date": "1599",
+      "area": "thüringisch",
+      "medium": "Druck"
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F077",
+      "words": 12809,
+      "counts": {
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F059",
+      "words": 17805,
+      "counts": {
+        "goat_as_word": 3,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F105",
+      "words": 21964,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F018",
+      "words": 6419,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F281",
+      "words": 25213,
+      "counts": {
+        "engl_take": 49
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F024",
+      "words": 23882,
+      "counts": {
+        "engl_take": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F046",
+      "words": 19343,
+      "counts": {
+        "goat_as_word": 5
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F036",
+      "words": 19118,
+      "counts": {
+        "milch": 1,
+        "goat_as_word": 4,
+        "maria": 4
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F045",
+      "words": 16163,
+      "counts": {
+        "so_nim_family": 1,
+        "liver_end": 1,
+        "goat_as_word": 2,
+        "musdel": 1,
+        "maria": 7
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F322",
+      "words": 22082,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F313",
+      "words": 3341,
+      "counts": {
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F128",
+      "words": 5981,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F256",
+      "words": 27247,
+      "counts": {
+        "goat_as_word": 2,
+        "maria": 4
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F096",
+      "words": 6355,
+      "counts": {
+        "goat_as_word": 3,
+        "maria": 5
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F101",
+      "words": 4377,
+      "counts": {
+        "milch": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F245",
+      "words": 20574,
+      "counts": {
+        "maria": 3,
+        "latin_take": 3
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F021",
+      "words": 26960,
+      "counts": {
+        "goat_as_word": 2,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F142",
+      "words": 20251,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F326",
+      "words": 11724,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F327",
+      "words": 29305,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F116",
+      "words": 23331,
+      "counts": {
+        "so_nim": 3,
+        "so_nim_family": 3,
+        "liver_end": 4,
+        "milch": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F034",
+      "words": 5803,
+      "counts": {}
+    },
+    {
+      "group": "ReF-medicine+recipe",
+      "doc": "F086",
+      "words": 18141,
+      "counts": {
+        "liver_end": 13,
+        "milch": 1
+      },
+      "title": "Beschreibung Vnd Widerlegung / Etlicher Mißbrauche vnd Irrthumb / so biß anhero in dem G",
+      "cat": "3. RE Realientexte (Medizin, Baden, Kuren)",
+      "period": "17,1",
+      "date": "1655",
+      "area": "oberrheinisch",
+      "medium": "Druck"
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F062",
+      "words": 16232,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 14
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F032",
+      "words": 16939,
+      "counts": {
+        "so_nim_family": 4,
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F040",
+      "words": 5297,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F251",
+      "words": 8280,
+      "counts": {
+        "goat_as_word": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F315",
+      "words": 30699,
+      "counts": {
+        "milch": 2,
+        "goat_as_word": 4,
+        "maria": 1,
+        "latin_take": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F295",
+      "words": 7870,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F089",
+      "words": 20365,
+      "counts": {
+        "maria": 15,
+        "latin_take": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F025",
+      "words": 19660,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F103",
+      "words": 3876,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F007",
+      "words": 12991,
+      "counts": {
+        "so_nim_family": 2,
+        "goat_as_word": 3,
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F243",
+      "words": 26245,
+      "counts": {
+        "maria": 19,
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F271",
+      "words": 13446,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F054",
+      "words": 20525,
+      "counts": {
+        "goat_milk_with_l": 1,
+        "liver_end": 1,
+        "milch": 7,
+        "goat_as_word": 6,
+        "portas": 1,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F319",
+      "words": 15549,
+      "counts": {
+        "milch": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F029",
+      "words": 4351,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F108",
+      "words": 23508,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "goat_as_word": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F126",
+      "words": 16458,
+      "counts": {
+        "so_nim_family": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F022",
+      "words": 13885,
+      "counts": {
+        "milch": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F011",
+      "words": 1339,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F001",
+      "words": 17106,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "goat_milk_with_l": 1,
+        "liver_end": 1,
+        "milch": 5,
+        "goat_as_word": 3,
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F113",
+      "words": 11316,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F084",
+      "words": 19033,
+      "counts": {
+        "so_nim_family": 3,
+        "milch": 2,
+        "goat_as_word": 1,
+        "latin_take": 18
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F080",
+      "words": 27339,
+      "counts": {
+        "maria": 7
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F079",
+      "words": 10480,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F115",
+      "words": 13155,
+      "counts": {
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F283",
+      "words": 18784,
+      "counts": {
+        "musdel": 4
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F111",
+      "words": 18111,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-medicine+recipe",
+      "doc": "F081",
+      "words": 20623,
+      "counts": {
+        "so_nim": 24,
+        "so_nim_family": 24,
+        "liver_end": 4,
+        "milch": 4
+      },
+      "title": "Feldbuch der Wundarznei",
+      "cat": "RE (Medizin: Wundarznei/Chirurgie)",
+      "period": "16,1",
+      "date": "1517",
+      "area": "oberrheinisch",
+      "medium": "Druck"
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F137",
+      "words": 21348,
+      "counts": {
+        "liver_end": 2,
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReF-medicine+recipe",
+      "doc": "F015",
+      "words": 18416,
+      "counts": {
+        "so_nim_family": 91,
+        "goat_milk_with_l": 3,
+        "so_nim_to_milk_within6": 2,
+        "liver_end": 1,
+        "milch": 6,
+        "goat_as_word": 1,
+        "maria": 6,
+        "latin_take": 1
+      },
+      "title": "Hausbuch Prell",
+      "cat": "Realientexte (Hausbuch, Rezeptbuch)",
+      "period": "16,1",
+      "date": "1. Viertel 16. Jh.",
+      "area": "nordbairisch",
+      "medium": "Handschrift"
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F091",
+      "words": 16878,
+      "counts": {
+        "goat_as_word": 3,
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F028",
+      "words": 2072,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F264",
+      "words": 10411,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F048",
+      "words": 6858,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F329",
+      "words": 6054,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F052",
+      "words": 20518,
+      "counts": {
+        "maria": 9
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F037",
+      "words": 15778,
+      "counts": {}
+    },
+    {
+      "group": "ReF-medicine+recipe",
+      "doc": "F292",
+      "words": 25537,
+      "counts": {
+        "so_nim_family": 35,
+        "so_nim_to_milk_within6": 1,
+        "liver_end": 1,
+        "milch": 1,
+        "maria": 1,
+        "latin_take": 1
+      },
+      "title": "Wundarznei",
+      "cat": "RE (Realientexte/Wissenschaftstexte: Wundarznei)",
+      "period": "16,1",
+      "date": "1495-1505",
+      "area": "schlesisch",
+      "medium": "Handschrift"
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F145",
+      "words": 4327,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F065",
+      "words": 16543,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F306",
+      "words": 11731,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F061",
+      "words": 15851,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F324",
+      "words": 8101,
+      "counts": {
+        "liver_end": 1,
+        "milch": 1,
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F252",
+      "words": 21325,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F027",
+      "words": 15824,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F002",
+      "words": 13485,
+      "counts": {
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F078",
+      "words": 20374,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "goat_as_word": 3,
+        "musdel": 1,
+        "maria": 29
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F004",
+      "words": 2963,
+      "counts": {
+        "so_nim_family": 1,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F014",
+      "words": 19350,
+      "counts": {
+        "so_nim_family": 1,
+        "milch": 1,
+        "goat_as_word": 1,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F057",
+      "words": 2980,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F069",
+      "words": 16682,
+      "counts": {
+        "liver_end": 1,
+        "milch": 3,
+        "goat_as_word": 6,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F317",
+      "words": 6916,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F123",
+      "words": 8141,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F268",
+      "words": 19895,
+      "counts": {
+        "maria": 5,
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F300",
+      "words": 2055,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F312",
+      "words": 15311,
+      "counts": {
+        "maria": 10
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F146",
+      "words": 19222,
+      "counts": {
+        "goat_as_word": 5,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F129",
+      "words": 19416,
+      "counts": {
+        "milch": 4,
+        "goat_as_word": 4
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F301",
+      "words": 15432,
+      "counts": {
+        "so_nim": 3,
+        "so_nim_family": 3,
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F253",
+      "words": 7065,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F259",
+      "words": 21223,
+      "counts": {
+        "maria": 10,
+        "latin_take": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F143",
+      "words": 15723,
+      "counts": {
+        "goat_as_word": 6,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F102",
+      "words": 29400,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "liver_end": 1,
+        "goat_as_word": 2,
+        "maria": 4
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F249",
+      "words": 2499,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F275",
+      "words": 19306,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "goat_as_word": 3,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F304",
+      "words": 22032,
+      "counts": {
+        "liver_end": 1,
+        "engl_take": 5
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F106",
+      "words": 20294,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 14
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F202",
+      "words": 21961,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F190",
+      "words": 15838,
+      "counts": {
+        "so_nim": 10,
+        "so_nim_family": 10,
+        "goat_as_word": 3
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F165",
+      "words": 17885,
+      "counts": {
+        "maria": 7
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F236",
+      "words": 18661,
+      "counts": {
+        "milch": 1,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F216",
+      "words": 18705,
+      "counts": {
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F149",
+      "words": 22187,
+      "counts": {
+        "goat_as_word": 6,
+        "maria": 7
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F082",
+      "words": 21586,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F166",
+      "words": 1256,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F161",
+      "words": 22825,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 4
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F195",
+      "words": 21184,
+      "counts": {
+        "maria": 31
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F218",
+      "words": 21876,
+      "counts": {
+        "goat_as_word": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F164",
+      "words": 23606,
+      "counts": {
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F235",
+      "words": 20028,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 19
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F201",
+      "words": 20774,
+      "counts": {
+        "milch": 6
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F232",
+      "words": 25501,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F192",
+      "words": 20738,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "maria": 8
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F169",
+      "words": 21812,
+      "counts": {}
+    },
+    {
+      "group": "ReF-medicine+recipe",
+      "doc": "F167",
+      "words": 20718,
+      "counts": {
+        "goat_milk_with_l": 1,
+        "milch": 10,
+        "goat_as_word": 20,
+        "maria": 1
+      },
+      "title": "Kräuterbuch/Rezeptsammlung",
+      "cat": "RE",
+      "period": "16,1",
+      "date": "1511",
+      "area": "ripuarisch",
+      "medium": "Handschrift"
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F194",
+      "words": 20303,
+      "counts": {
+        "milch": 5,
+        "maria": 18
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F225",
+      "words": 15758,
+      "counts": {
+        "goat_as_word": 3,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F219",
+      "words": 8974,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F203",
+      "words": 22401,
+      "counts": {
+        "milch": 1,
+        "goat_as_word": 2,
+        "maria": 2,
+        "latin_take": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F174",
+      "words": 20118,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F088",
+      "words": 6272,
+      "counts": {
+        "goat_milk_with_l": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F229",
+      "words": 25624,
+      "counts": {
+        "so_nim_family": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F193",
+      "words": 23345,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F131",
+      "words": 28650,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F212",
+      "words": 21783,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "liver_end": 1,
+        "milch": 1,
+        "goat_as_word": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F173",
+      "words": 21971,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 4
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F181",
+      "words": 3682,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F163",
+      "words": 22036,
+      "counts": {
+        "milch": 1,
+        "goat_as_word": 1,
+        "latin_take": 4
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F206",
+      "words": 24747,
+      "counts": {
+        "goat_as_word": 5,
+        "maria": 17
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F228",
+      "words": 22805,
+      "counts": {
+        "so_nim_family": 3,
+        "maria": 21
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F220",
+      "words": 20449,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F170",
+      "words": 21035,
+      "counts": {
+        "goat_as_word": 1,
+        "maria": 37
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F073",
+      "words": 21066,
+      "counts": {
+        "so_nim": 6,
+        "so_nim_family": 6,
+        "goat_milk_with_l": 1,
+        "so_nim_to_milk_within6": 1,
+        "liver_end": 1,
+        "goat_as_word": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F139",
+      "words": 21500,
+      "counts": {
+        "liver_end": 1,
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F175",
+      "words": 9525,
+      "counts": {
+        "so_nim_family": 2,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F155",
+      "words": 20384,
+      "counts": {
+        "so_nim_family": 1,
+        "goat_as_word": 2,
+        "maria": 3
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F210",
+      "words": 22073,
+      "counts": {
+        "maria": 30
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F154",
+      "words": 13694,
+      "counts": {
+        "goat_as_word": 2
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F159",
+      "words": 20136,
+      "counts": {
+        "goat_as_word": 1,
+        "latin_take": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F112",
+      "words": 21285,
+      "counts": {
+        "milch": 2,
+        "goat_as_word": 2,
+        "maria": 2
+      }
+    },
+    {
+      "group": "ReF-medicine+recipe",
+      "doc": "F211",
+      "words": 21182,
+      "counts": {
+        "goat_milk_with_l": 1,
+        "liver_end": 50,
+        "milch": 18,
+        "goat_as_word": 4
+      },
+      "title": "DEr gantzen Artzenei gemeyner Inhalt / [...] Newlich in Truck verordnet durch D. Ioan. D",
+      "cat": "RE",
+      "period": "16,1",
+      "date": "1542",
+      "area": "hessisch",
+      "medium": "Druck"
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F148",
+      "words": 20666,
+      "counts": {
+        "so_nim": 1,
+        "so_nim_family": 1,
+        "maria": 6
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F205",
+      "words": 25129,
+      "counts": {
+        "so_nim_family": 2,
+        "liver_end": 2,
+        "milch": 2,
+        "goat_as_word": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F121",
+      "words": 19800,
+      "counts": {
+        "goat_as_word": 8
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F064",
+      "words": 20960,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F172",
+      "words": 23771,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F215",
+      "words": 12516,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F094",
+      "words": 19696,
+      "counts": {}
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F234",
+      "words": 20392,
+      "counts": {
+        "maria": 1
+      }
+    },
+    {
+      "group": "ReF-other",
+      "doc": "F237",
+      "words": 25611,
+      "counts": {
+        "goat_milk_with_l": 1,
+        "liver_end": 2,
+        "milch": 5,
+        "goat_as_word": 2
+      }
+    }
+  ],
+  "examples": {
+    "goat_as_word": [
+      [
+        "M008",
+        7817,
+        "gazen"
+      ],
+      [
+        "M012",
+        6937,
+        "gazzen"
+      ],
+      [
+        "M012",
+        7124,
+        "gaz"
+      ]
+    ],
+    "so_nim_family": [
+      [
+        "M017",
+        1363,
+        "so nim"
+      ],
+      [
+        "M064S",
+        2242,
+        "so nim"
+      ],
+      [
+        "M121S",
+        767,
+        "so nim"
+      ]
+    ],
+    "goat_milk_with_l": [
+      [
+        "M302",
+        3074,
+        "geizine milch"
+      ],
+      [
+        "M302",
+        7155,
+        "geiziner milch"
+      ],
+      [
+        "M302",
+        10170,
+        "geiziner milch"
+      ],
+      [
+        "M302",
+        11862,
+        "geizine milch"
+      ],
+      [
+        "F058",
+        17180,
+        "geissmilch"
+      ],
+      [
+        "F151",
+        11512,
+        "geissmilch"
+      ],
+      [
+        "F151",
+        13153,
+        "geissmilch"
+      ],
+      [
+        "F054",
+        8827,
+        "gaismilch"
+      ],
+      [
+        "F001",
+        6804,
+        "gaiss milch"
+      ],
+      [
+        "F015",
+        6477,
+        "gaissmilch"
+      ],
+      [
+        "F015",
+        7972,
+        "gayssmilch"
+      ],
+      [
+        "F015",
+        17423,
+        "gayssmilch"
+      ],
+      [
+        "F167",
+        1444,
+        "geyssen milch"
+      ],
+      [
+        "F088",
+        2008,
+        "geismilch"
+      ],
+      [
+        "F073",
+        14686,
+        "geissmilch"
+      ],
+      [
+        "F211",
+        18026,
+        "geyssmilch"
+      ],
+      [
+        "F237",
+        20896,
+        "geissmilch"
+      ]
+    ],
+    "so_nim_to_milk_within6": [
+      [
+        "M302",
+        3069,
+        "so nim wilden chressen vn geizine milch"
+      ],
+      [
+        "M302",
+        3498,
+        "so nim einer eselinne milch"
+      ],
+      [
+        "M302",
+        3557,
+        "so nim honech vn milch"
+      ],
+      [
+        "M539",
+        5761,
+        "so nim bersige vn dicke mandelmilich"
+      ],
+      [
+        "M539",
+        6154,
+        "so nim mandelmilch"
+      ],
+      [
+        "M539",
+        6333,
+        "so nim aber mandelkern gestoezzen zvo einer milich"
+      ],
+      [
+        "F120",
+        10234,
+        "so nym frowemilch"
+      ],
+      [
+        "F015",
+        3155,
+        "so nym ir milch"
+      ],
+      [
+        "F015",
+        17418,
+        "so nym wilden kressen vnnd gayssmilch"
+      ],
+      [
+        "F292",
+        14216,
+        "so nym vngesaltzen buttern oder zigenmilch"
+      ],
+      [
+        "F073",
+        14679,
+        "so nim du geyss oder kumilch doch geissmilch"
+      ]
+    ],
+    "musmel": [
+      [
+        "F120",
+        15212,
+        "musmel"
+      ]
+    ],
+    "musdel": [
+      [
+        "F045",
+        10856,
+        "mostel"
+      ],
+      [
+        "F283",
+        2080,
+        "musteile"
+      ],
+      [
+        "F283",
+        2083,
+        "musteil"
+      ],
+      [
+        "F283",
+        2088,
+        "musteil"
+      ],
+      [
+        "F283",
+        2095,
+        "musteil"
+      ],
+      [
+        "F078",
+        2357,
+        "mesteil"
+      ]
+    ],
+    "latin_goat_lac": [
+      [
+        "phys1-23",
+        57,
+        "caprinum lac"
+      ],
+      [
+        "phys1-23",
+        105,
+        "lac caprinum"
+      ],
+      [
+        "phys1-42",
+        54,
+        "caprinum lac"
+      ]
+    ]
+  },
+  "forms": {
+    "ReM-medicine": {
+      "so nim": 76
+    },
+    "ReM-other": {
+      "so nim": 16,
+      "so nym": 2
+    },
+    "ReM-cooking": {
+      "so nim": 26
+    },
+    "ReF-other": {
+      "so nim": 34,
+      "so nym": 20,
+      "so nimm": 3
+    },
+    "ReF-medicine+recipe": {
+      "so nim": 51,
+      "so nym": 209
+    }
+  },
+  "evidence": {
+    "s_final_ref_dipl": {
+      "15,1": {
+        "long_s_initial": 34206,
+        "round_s_final": 27003,
+        "round_s_initial": 4110,
+        "long_s_final": 465
+      },
+      "15,2": {
+        "long_s_initial": 39423,
+        "round_s_initial": 3641,
+        "round_s_final": 27163,
+        "long_s_final": 1279
+      },
+      "14,2": {
+        "long_s_initial": 42989,
+        "round_s_final": 21153,
+        "round_s_initial": 2952,
+        "long_s_final": 1702
+      },
+      "16,1": {
+        "round_s_final": 29166,
+        "long_s_initial": 34121,
+        "round_s_initial": 5561,
+        "long_s_final": 1735
+      }
+    },
+    "form_gas": [
+      {
+        "id": "M055",
+        "tok": "t1256_m1",
+        "form": "gaſ",
+        "lemma": "gâs"
+      },
+      {
+        "id": "M301",
+        "tok": "t2424_m1",
+        "form": "gaſ",
+        "lemma": "gâhes"
+      },
+      {
+        "id": "M301",
+        "tok": "t3803_m1",
+        "form": "gâſ",
+        "lemma": "gâhes"
+      },
+      {
+        "id": "M301",
+        "tok": "t4906_m1",
+        "form": "gâſ",
+        "lemma": "gâhes"
+      },
+      {
+        "id": "M301",
+        "tok": "t5357_m1",
+        "form": "gâſ",
+        "lemma": "gâhes"
+      },
+      {
+        "id": "M311",
+        "tok": "t6061_m1",
+        "form": "gas",
+        "lemma": "geaz"
+      }
+    ],
+    "goat+milk_lemma": [
+      [
+        "M302",
+        "t3496_m1",
+        "geizine",
+        "t3497_m1",
+        "milch"
+      ],
+      [
+        "M302",
+        "t8132_m1",
+        "geiziner",
+        "t8133_m1",
+        "milch"
+      ],
+      [
+        "M302",
+        "t11507_m1",
+        "geiziner",
+        "t11508_m1",
+        "milch"
+      ],
+      [
+        "M302",
+        "t13419_m1",
+        "geizine",
+        "t13420_m1",
+        "milch"
+      ]
+    ],
+    "milk_lemma_forms": {
+      "m\n          ie\n          lch": 1,
+      "milch": 30,
+      "milich": 20,
+      "miclch": 1,
+      "milc": 1,
+      "milc\n          h": 1,
+      "mílch": 5,
+      "miˡch": 1,
+      "milh": 1,
+      "mílich": 6,
+      "mílích": 5,
+      "milích": 1
+    },
+    "ganz_lemma_forms": {
+      "ganz": 94,
+      "gantz": 56,
+      "gancz": 4,
+      "gans": 3,
+      "gaz": 1,
+      "gatz": 1
+    },
+    "gaahes_lemma_forms": {
+      "gahes": 28,
+      "gahest": 1,
+      "gahis": 2,
+      "gas": 4,
+      "gahs": 1
+    }
+  },
+  "details": {
+    "ReF-medicine+recipe": {
+      "oror.sheey:0": {
+        "cipher": [
+          "oror",
+          "sheey",
+          "olkeechy",
+          "or",
+          "char",
+          "cheeol"
+        ],
+        "counts": {
+          "total": 260,
+          "all_reverse_with_null": 63
+        },
+        "source_matches": []
+      },
+      "aror.sheey:0": {
+        "cipher": [
+          "aror",
+          "sheey",
+          "olkeechy",
+          "or",
+          "char",
+          "cheeol"
+        ],
+        "counts": {
+          "total": 260,
+          "all_reverse_with_null": 63
+        },
+        "source_matches": []
+      },
+      "oror.sheey:1": {
+        "cipher": [
+          "oror",
+          "Seey",
+          "olkeeCy",
+          "or",
+          "Car",
+          "Ceeol"
+        ],
+        "counts": {
+          "total": 260,
+          "all_reverse_with_null": 63
+        },
+        "source_matches": []
+      },
+      "aror.sheey:1": {
+        "cipher": [
+          "aror",
+          "Seey",
+          "olkeeCy",
+          "or",
+          "Car",
+          "Ceeol"
+        ],
+        "counts": {
+          "total": 260,
+          "all_reverse_with_null": 63
+        },
+        "source_matches": []
+      },
+      "oror.sheey:2": {
+        "cipher": [
+          "oror",
+          "SEy",
+          "olkECy",
+          "or",
+          "Car",
+          "CEol"
+        ],
+        "counts": {
+          "total": 260,
+          "all_reverse_with_null": 63,
+          "post_first_two": 5
+        },
+        "source_matches": []
+      },
+      "aror.sheey:2": {
+        "cipher": [
+          "aror",
+          "SEy",
+          "olkECy",
+          "or",
+          "Car",
+          "CEol"
+        ],
+        "counts": {
+          "total": 260,
+          "all_reverse_with_null": 63,
+          "immediately_before": 27,
+          "first_pair": 8,
+          "post_first_two": 5
+        },
+        "source_matches": []
+      },
+      "oror.sheey:3": {
+        "cipher": [
+          "RR",
+          "SEy",
+          "LkECy",
+          "R",
+          "CA",
+          "CEL"
+        ],
+        "counts": {
+          "total": 260,
+          "post_first_two": 136,
+          "all_reverse_with_null": 63
+        },
+        "source_matches": []
+      },
+      "aror.sheey:3": {
+        "cipher": [
+          "AR",
+          "SEy",
+          "LkECy",
+          "R",
+          "CA",
+          "CEL"
+        ],
+        "counts": {
+          "total": 260,
+          "first_pair": 211,
+          "immediately_before": 255,
+          "post_first_two": 136,
+          "all_reverse_with_null": 63
+        },
+        "source_matches": []
+      }
+    },
+    "ReF-other": {
+      "oror.sheey:0": {
+        "cipher": [
+          "oror",
+          "sheey",
+          "olkeechy",
+          "or",
+          "char",
+          "cheeol"
+        ],
+        "counts": {
+          "total": 57,
+          "all_reverse_with_null": 10
+        },
+        "source_matches": []
+      },
+      "aror.sheey:0": {
+        "cipher": [
+          "aror",
+          "sheey",
+          "olkeechy",
+          "or",
+          "char",
+          "cheeol"
+        ],
+        "counts": {
+          "total": 57,
+          "all_reverse_with_null": 9,
+          "first_pair": 2,
+          "immediately_before": 3
+        },
+        "source_matches": []
+      },
+      "oror.sheey:1": {
+        "cipher": [
+          "oror",
+          "Seey",
+          "olkeeCy",
+          "or",
+          "Car",
+          "Ceeol"
+        ],
+        "counts": {
+          "total": 57,
+          "all_reverse_with_null": 10
+        },
+        "source_matches": []
+      },
+      "aror.sheey:1": {
+        "cipher": [
+          "aror",
+          "Seey",
+          "olkeeCy",
+          "or",
+          "Car",
+          "Ceeol"
+        ],
+        "counts": {
+          "total": 57,
+          "all_reverse_with_null": 9,
+          "first_pair": 2,
+          "immediately_before": 3
+        },
+        "source_matches": []
+      },
+      "oror.sheey:2": {
+        "cipher": [
+          "oror",
+          "SEy",
+          "olkECy",
+          "or",
+          "Car",
+          "CEol"
+        ],
+        "counts": {
+          "total": 57,
+          "all_reverse_with_null": 10
+        },
+        "source_matches": []
+      },
+      "aror.sheey:2": {
+        "cipher": [
+          "aror",
+          "SEy",
+          "olkECy",
+          "or",
+          "Car",
+          "CEol"
+        ],
+        "counts": {
+          "total": 57,
+          "immediately_before": 10,
+          "all_reverse_with_null": 9,
+          "first_pair": 3
+        },
+        "source_matches": []
+      },
+      "oror.sheey:3": {
+        "cipher": [
+          "RR",
+          "SEy",
+          "LkECy",
+          "R",
+          "CA",
+          "CEL"
+        ],
+        "counts": {
+          "total": 57,
+          "post_first_two": 25,
+          "all_reverse_with_null": 10
+        },
+        "source_matches": []
+      },
+      "aror.sheey:3": {
+        "cipher": [
+          "AR",
+          "SEy",
+          "LkECy",
+          "R",
+          "CA",
+          "CEL"
+        ],
+        "counts": {
+          "total": 57,
+          "first_pair": 51,
+          "immediately_before": 55,
+          "post_first_two": 25,
+          "all_reverse_with_null": 9
+        },
+        "source_matches": []
+      }
+    },
+    "ReM-cooking": {
+      "oror.sheey:0": {
+        "cipher": [
+          "oror",
+          "sheey",
+          "olkeechy",
+          "or",
+          "char",
+          "cheeol"
+        ],
+        "counts": {
+          "total": 26
+        },
+        "source_matches": []
+      },
+      "aror.sheey:0": {
+        "cipher": [
+          "aror",
+          "sheey",
+          "olkeechy",
+          "or",
+          "char",
+          "cheeol"
+        ],
+        "counts": {
+          "total": 26
+        },
+        "source_matches": []
+      },
+      "oror.sheey:1": {
+        "cipher": [
+          "oror",
+          "Seey",
+          "olkeeCy",
+          "or",
+          "Car",
+          "Ceeol"
+        ],
+        "counts": {
+          "total": 26
+        },
+        "source_matches": []
+      },
+      "aror.sheey:1": {
+        "cipher": [
+          "aror",
+          "Seey",
+          "olkeeCy",
+          "or",
+          "Car",
+          "Ceeol"
+        ],
+        "counts": {
+          "total": 26
+        },
+        "source_matches": []
+      },
+      "oror.sheey:2": {
+        "cipher": [
+          "oror",
+          "SEy",
+          "olkECy",
+          "or",
+          "Car",
+          "CEol"
+        ],
+        "counts": {
+          "total": 26
+        },
+        "source_matches": []
+      },
+      "aror.sheey:2": {
+        "cipher": [
+          "aror",
+          "SEy",
+          "olkECy",
+          "or",
+          "Car",
+          "CEol"
+        ],
+        "counts": {
+          "total": 26,
+          "first_pair": 4,
+          "immediately_before": 5
+        },
+        "source_matches": []
+      },
+      "oror.sheey:3": {
+        "cipher": [
+          "RR",
+          "SEy",
+          "LkECy",
+          "R",
+          "CA",
+          "CEL"
+        ],
+        "counts": {
+          "total": 26,
+          "post_first_two": 12
+        },
+        "source_matches": []
+      },
+      "aror.sheey:3": {
+        "cipher": [
+          "AR",
+          "SEy",
+          "LkECy",
+          "R",
+          "CA",
+          "CEL"
+        ],
+        "counts": {
+          "total": 26,
+          "first_pair": 22,
+          "immediately_before": 25,
+          "post_first_two": 12
+        },
+        "source_matches": []
+      }
+    },
+    "ReM-medicine": {
+      "oror.sheey:0": {
+        "cipher": [
+          "oror",
+          "sheey",
+          "olkeechy",
+          "or",
+          "char",
+          "cheeol"
+        ],
+        "counts": {
+          "total": 76,
+          "all_reverse_with_null": 18
+        },
+        "source_matches": []
+      },
+      "aror.sheey:0": {
+        "cipher": [
+          "aror",
+          "sheey",
+          "olkeechy",
+          "or",
+          "char",
+          "cheeol"
+        ],
+        "counts": {
+          "total": 76,
+          "all_reverse_with_null": 17
+        },
+        "source_matches": []
+      },
+      "oror.sheey:1": {
+        "cipher": [
+          "oror",
+          "Seey",
+          "olkeeCy",
+          "or",
+          "Car",
+          "Ceeol"
+        ],
+        "counts": {
+          "total": 76,
+          "all_reverse_with_null": 18
+        },
+        "source_matches": []
+      },
+      "aror.sheey:1": {
+        "cipher": [
+          "aror",
+          "Seey",
+          "olkeeCy",
+          "or",
+          "Car",
+          "Ceeol"
+        ],
+        "counts": {
+          "total": 76,
+          "all_reverse_with_null": 17
+        },
+        "source_matches": []
+      },
+      "oror.sheey:2": {
+        "cipher": [
+          "oror",
+          "SEy",
+          "olkECy",
+          "or",
+          "Car",
+          "CEol"
+        ],
+        "counts": {
+          "total": 76,
+          "all_reverse_with_null": 18,
+          "post_first_two": 2
+        },
+        "source_matches": []
+      },
+      "aror.sheey:2": {
+        "cipher": [
+          "aror",
+          "SEy",
+          "olkECy",
+          "or",
+          "Car",
+          "CEol"
+        ],
+        "counts": {
+          "total": 76,
+          "all_reverse_with_null": 17,
+          "post_first_two": 2,
+          "first_pair": 6,
+          "immediately_before": 4
+        },
+        "source_matches": []
+      },
+      "oror.sheey:3": {
+        "cipher": [
+          "RR",
+          "SEy",
+          "LkECy",
+          "R",
+          "CA",
+          "CEL"
+        ],
+        "counts": {
+          "total": 76,
+          "post_first_two": 25,
+          "all_reverse_with_null": 18
+        },
+        "source_matches": []
+      },
+      "aror.sheey:3": {
+        "cipher": [
+          "AR",
+          "SEy",
+          "LkECy",
+          "R",
+          "CA",
+          "CEL"
+        ],
+        "counts": {
+          "total": 76,
+          "immediately_before": 72,
+          "first_pair": 53,
+          "post_first_two": 25,
+          "all_reverse_with_null": 17
+        },
+        "source_matches": []
+      }
+    },
+    "ReM-other": {
+      "oror.sheey:0": {
+        "cipher": [
+          "oror",
+          "sheey",
+          "olkeechy",
+          "or",
+          "char",
+          "cheeol"
+        ],
+        "counts": {
+          "total": 18,
+          "all_reverse_with_null": 1
+        },
+        "source_matches": []
+      },
+      "aror.sheey:0": {
+        "cipher": [
+          "aror",
+          "sheey",
+          "olkeechy",
+          "or",
+          "char",
+          "cheeol"
+        ],
+        "counts": {
+          "total": 18,
+          "first_pair": 1,
+          "immediately_before": 1,
+          "all_reverse_with_null": 1
+        },
+        "source_matches": []
+      },
+      "oror.sheey:1": {
+        "cipher": [
+          "oror",
+          "Seey",
+          "olkeeCy",
+          "or",
+          "Car",
+          "Ceeol"
+        ],
+        "counts": {
+          "total": 18,
+          "all_reverse_with_null": 1
+        },
+        "source_matches": []
+      },
+      "aror.sheey:1": {
+        "cipher": [
+          "aror",
+          "Seey",
+          "olkeeCy",
+          "or",
+          "Car",
+          "Ceeol"
+        ],
+        "counts": {
+          "total": 18,
+          "first_pair": 1,
+          "immediately_before": 1,
+          "all_reverse_with_null": 1
+        },
+        "source_matches": []
+      },
+      "oror.sheey:2": {
+        "cipher": [
+          "oror",
+          "SEy",
+          "olkECy",
+          "or",
+          "Car",
+          "CEol"
+        ],
+        "counts": {
+          "total": 18,
+          "all_reverse_with_null": 1
+        },
+        "source_matches": []
+      },
+      "aror.sheey:2": {
+        "cipher": [
+          "aror",
+          "SEy",
+          "olkECy",
+          "or",
+          "Car",
+          "CEol"
+        ],
+        "counts": {
+          "total": 18,
+          "first_pair": 2,
+          "immediately_before": 3,
+          "all_reverse_with_null": 1
+        },
+        "source_matches": []
+      },
+      "oror.sheey:3": {
+        "cipher": [
+          "RR",
+          "SEy",
+          "LkECy",
+          "R",
+          "CA",
+          "CEL"
+        ],
+        "counts": {
+          "total": 18,
+          "post_first_two": 6,
+          "all_reverse_with_null": 1
+        },
+        "source_matches": []
+      },
+      "aror.sheey:3": {
+        "cipher": [
+          "AR",
+          "SEy",
+          "LkECy",
+          "R",
+          "CA",
+          "CEL"
+        ],
+        "counts": {
+          "total": 18,
+          "first_pair": 12,
+          "immediately_before": 14,
+          "post_first_two": 6,
+          "all_reverse_with_null": 1
+        },
+        "source_matches": []
+      }
+    }
+  },
+  "windows_4_before": {
+    "oror.sheey:0": {
+      "cipher": [
+        "oror",
+        "sheey",
+        "olkeechy",
+        "or",
+        "char",
+        "cheeol"
+      ],
+      "counts": {
+        "total": 437,
+        "all_reverse_with_null": 92
+      },
+      "source_matches": []
+    },
+    "aror.sheey:0": {
+      "cipher": [
+        "aror",
+        "sheey",
+        "olkeechy",
+        "or",
+        "char",
+        "cheeol"
+      ],
+      "counts": {
+        "total": 437,
+        "first_pair": 3,
+        "all_reverse_with_null": 90,
+        "immediately_before": 4
+      },
+      "source_matches": []
+    },
+    "oror.sheey:1": {
+      "cipher": [
+        "oror",
+        "Seey",
+        "olkeeCy",
+        "or",
+        "Car",
+        "Ceeol"
+      ],
+      "counts": {
+        "total": 437,
+        "all_reverse_with_null": 92
+      },
+      "source_matches": []
+    },
+    "aror.sheey:1": {
+      "cipher": [
+        "aror",
+        "Seey",
+        "olkeeCy",
+        "or",
+        "Car",
+        "Ceeol"
+      ],
+      "counts": {
+        "total": 437,
+        "first_pair": 3,
+        "all_reverse_with_null": 90,
+        "immediately_before": 4
+      },
+      "source_matches": []
+    },
+    "oror.sheey:2": {
+      "cipher": [
+        "oror",
+        "SEy",
+        "olkECy",
+        "or",
+        "Car",
+        "CEol"
+      ],
+      "counts": {
+        "total": 437,
+        "all_reverse_with_null": 92,
+        "post_first_two": 7
+      },
+      "source_matches": []
+    },
+    "aror.sheey:2": {
+      "cipher": [
+        "aror",
+        "SEy",
+        "olkECy",
+        "or",
+        "Car",
+        "CEol"
+      ],
+      "counts": {
+        "total": 437,
+        "first_pair": 23,
+        "all_reverse_with_null": 90,
+        "post_first_two": 7,
+        "immediately_before": 49
+      },
+      "source_matches": []
+    },
+    "oror.sheey:3": {
+      "cipher": [
+        "RR",
+        "SEy",
+        "LkECy",
+        "R",
+        "CA",
+        "CEL"
+      ],
+      "counts": {
+        "total": 437,
+        "post_first_two": 204,
+        "all_reverse_with_null": 92
+      },
+      "source_matches": []
+    },
+    "aror.sheey:3": {
+      "cipher": [
+        "AR",
+        "SEy",
+        "LkECy",
+        "R",
+        "CA",
+        "CEL"
+      ],
+      "counts": {
+        "total": 437,
+        "immediately_before": 421,
+        "first_pair": 349,
+        "post_first_two": 204,
+        "all_reverse_with_null": 90
+      },
+      "source_matches": []
+    }
+  },
+  "windows_ids": [
+    [
+      "M017",
+      1363
+    ],
+    [
+      "M064S",
+      2242
+    ],
+    [
+      "M121S",
+      767
+    ],
+    [
+      "M121Y",
+      12515
+    ],
+    [
+      "M121Y",
+      27579
+    ],
+    [
+      "M124",
+      11
+    ],
+    [
+      "M146",
+      191
+    ],
+    [
+      "M217",
+      166
+    ],
+    [
+      "M302",
+      1809
+    ],
+    [
+      "M302",
+      1929
+    ],
+    [
+      "M302",
+      2033
+    ],
+    [
+      "M302",
+      2146
+    ],
+    [
+      "M302",
+      2304
+    ],
+    [
+      "M302",
+      2359
+    ],
+    [
+      "M302",
+      2406
+    ],
+    [
+      "M302",
+      2429
+    ],
+    [
+      "M302",
+      2476
+    ],
+    [
+      "M302",
+      2514
+    ],
+    [
+      "M302",
+      2851
+    ],
+    [
+      "M302",
+      2949
+    ],
+    [
+      "M302",
+      3047
+    ],
+    [
+      "M302",
+      3069
+    ],
+    [
+      "M302",
+      3094
+    ],
+    [
+      "M302",
+      3498
+    ],
+    [
+      "M302",
+      3557
+    ],
+    [
+      "M302",
+      3590
+    ],
+    [
+      "M302",
+      3656
+    ],
+    [
+      "M302",
+      3875
+    ],
+    [
+      "M302",
+      3958
+    ],
+    [
+      "M302",
+      4004
+    ],
+    [
+      "M302",
+      4121
+    ],
+    [
+      "M302",
+      4143
+    ],
+    [
+      "M302",
+      4170
+    ],
+    [
+      "M302",
+      4240
+    ],
+    [
+      "M302",
+      4263
+    ],
+    [
+      "M302",
+      4630
+    ],
+    [
+      "M302",
+      4679
+    ],
+    [
+      "M302",
+      4721
+    ],
+    [
+      "M302",
+      4748
+    ],
+    [
+      "M302",
+      4814
+    ],
+    [
+      "M302",
+      4995
+    ],
+    [
+      "M302",
+      5030
+    ],
+    [
+      "M302",
+      5140
+    ],
+    [
+      "M302",
+      5340
+    ],
+    [
+      "M302",
+      5373
+    ],
+    [
+      "M302",
+      5457
+    ],
+    [
+      "M302",
+      5531
+    ],
+    [
+      "M302",
+      5589
+    ],
+    [
+      "M302",
+      5637
+    ],
+    [
+      "M302",
+      5747
+    ],
+    [
+      "M302",
+      5809
+    ],
+    [
+      "M302",
+      5847
+    ],
+    [
+      "M302",
+      5988
+    ],
+    [
+      "M302",
+      6037
+    ],
+    [
+      "M302",
+      6134
+    ],
+    [
+      "M302",
+      6164
+    ],
+    [
+      "M302",
+      6196
+    ],
+    [
+      "M302",
+      6367
+    ],
+    [
+      "M302",
+      6683
+    ],
+    [
+      "M302",
+      6730
+    ],
+    [
+      "M302",
+      6860
+    ],
+    [
+      "M302",
+      6884
+    ],
+    [
+      "M302",
+      6943
+    ],
+    [
+      "M302",
+      7018
+    ],
+    [
+      "M302",
+      7071
+    ],
+    [
+      "M302",
+      7320
+    ],
+    [
+      "M302",
+      7395
+    ],
+    [
+      "M302",
+      7628
+    ],
+    [
+      "M302",
+      7655
+    ],
+    [
+      "M302",
+      7840
+    ],
+    [
+      "M302",
+      7854
+    ],
+    [
+      "M302",
+      8011
+    ],
+    [
+      "M302",
+      8097
+    ],
+    [
+      "M302",
+      8876
+    ],
+    [
+      "M302",
+      9343
+    ],
+    [
+      "M302",
+      9366
+    ],
+    [
+      "M302",
+      9790
+    ],
+    [
+      "M302",
+      9845
+    ],
+    [
+      "M302",
+      9928
+    ],
+    [
+      "M302",
+      10161
+    ],
+    [
+      "M302",
+      10533
+    ],
+    [
+      "M302",
+      11254
+    ],
+    [
+      "M302",
+      11757
+    ],
+    [
+      "M316",
+      4146
+    ],
+    [
+      "M318",
+      10969
+    ],
+    [
+      "M319",
+      5751
+    ],
+    [
+      "M322",
+      11301
+    ],
+    [
+      "M323",
+      289
+    ],
+    [
+      "M326",
+      1528
+    ],
+    [
+      "M340",
+      5775
+    ],
+    [
+      "M340",
+      10532
+    ],
+    [
+      "M342",
+      7119
+    ],
+    [
+      "M357",
+      10430
+    ],
+    [
+      "M513",
+      11087
+    ],
+    [
+      "M539",
+      802
+    ],
+    [
+      "M539",
+      823
+    ],
+    [
+      "M539",
+      1186
+    ],
+    [
+      "M539",
+      1396
+    ],
+    [
+      "M539",
+      2533
+    ],
+    [
+      "M539",
+      2728
+    ],
+    [
+      "M539",
+      3516
+    ],
+    [
+      "M539",
+      3544
+    ],
+    [
+      "M539",
+      4236
+    ],
+    [
+      "M539",
+      5274
+    ],
+    [
+      "M539",
+      5313
+    ],
+    [
+      "M539",
+      5499
+    ],
+    [
+      "M539",
+      5596
+    ],
+    [
+      "M539",
+      5650
+    ],
+    [
+      "M539",
+      5761
+    ],
+    [
+      "M539",
+      5801
+    ],
+    [
+      "M539",
+      6038
+    ],
+    [
+      "M539",
+      6094
+    ],
+    [
+      "M539",
+      6154
+    ],
+    [
+      "M539",
+      6208
+    ],
+    [
+      "M539",
+      6269
+    ],
+    [
+      "M539",
+      6333
+    ],
+    [
+      "M539",
+      6799
+    ],
+    [
+      "M539",
+      6851
+    ],
+    [
+      "M539",
+      7523
+    ],
+    [
+      "M539",
+      7588
+    ],
+    [
+      "F071",
+      7926
+    ],
+    [
+      "F058",
+      3942
+    ],
+    [
+      "F058",
+      8887
+    ],
+    [
+      "F058",
+      9794
+    ],
+    [
+      "F058",
+      17241
+    ],
+    [
+      "F274",
+      7055
+    ],
+    [
+      "F120",
+      42
+    ],
+    [
+      "F120",
+      477
+    ],
+    [
+      "F120",
+      587
+    ],
+    [
+      "F120",
+      757
+    ],
+    [
+      "F120",
+      917
+    ],
+    [
+      "F120",
+      1003
+    ],
+    [
+      "F120",
+      2001
+    ],
+    [
+      "F120",
+      2155
+    ],
+    [
+      "F120",
+      3148
+    ],
+    [
+      "F120",
+      3175
+    ],
+    [
+      "F120",
+      3815
+    ],
+    [
+      "F120",
+      3832
+    ],
+    [
+      "F120",
+      3851
+    ],
+    [
+      "F120",
+      3995
+    ],
+    [
+      "F120",
+      4216
+    ],
+    [
+      "F120",
+      4320
+    ],
+    [
+      "F120",
+      4506
+    ],
+    [
+      "F120",
+      4591
+    ],
+    [
+      "F120",
+      5171
+    ],
+    [
+      "F120",
+      5196
+    ],
+    [
+      "F120",
+      5238
+    ],
+    [
+      "F120",
+      5378
+    ],
+    [
+      "F120",
+      5407
+    ],
+    [
+      "F120",
+      5809
+    ],
+    [
+      "F120",
+      6125
+    ],
+    [
+      "F120",
+      6162
+    ],
+    [
+      "F120",
+      6373
+    ],
+    [
+      "F120",
+      6515
+    ],
+    [
+      "F120",
+      6644
+    ],
+    [
+      "F120",
+      7098
+    ],
+    [
+      "F120",
+      7168
+    ],
+    [
+      "F120",
+      7441
+    ],
+    [
+      "F120",
+      7937
+    ],
+    [
+      "F120",
+      7971
+    ],
+    [
+      "F120",
+      8022
+    ],
+    [
+      "F120",
+      8536
+    ],
+    [
+      "F120",
+      8876
+    ],
+    [
+      "F120",
+      9037
+    ],
+    [
+      "F120",
+      9058
+    ],
+    [
+      "F120",
+      9245
+    ],
+    [
+      "F120",
+      9437
+    ],
+    [
+      "F120",
+      9468
+    ],
+    [
+      "F120",
+      9676
+    ],
+    [
+      "F120",
+      9767
+    ],
+    [
+      "F120",
+      9943
+    ],
+    [
+      "F120",
+      10086
+    ],
+    [
+      "F120",
+      10191
+    ],
+    [
+      "F120",
+      10211
+    ],
+    [
+      "F120",
+      10234
+    ],
+    [
+      "F120",
+      10353
+    ],
+    [
+      "F120",
+      10509
+    ],
+    [
+      "F120",
+      10609
+    ],
+    [
+      "F120",
+      10676
+    ],
+    [
+      "F120",
+      10802
+    ],
+    [
+      "F120",
+      11369
+    ],
+    [
+      "F120",
+      11403
+    ],
+    [
+      "F120",
+      11658
+    ],
+    [
+      "F120",
+      11725
+    ],
+    [
+      "F120",
+      12042
+    ],
+    [
+      "F120",
+      12457
+    ],
+    [
+      "F120",
+      12513
+    ],
+    [
+      "F120",
+      12592
+    ],
+    [
+      "F120",
+      12651
+    ],
+    [
+      "F120",
+      12664
+    ],
+    [
+      "F120",
+      12995
+    ],
+    [
+      "F120",
+      13754
+    ],
+    [
+      "F120",
+      13846
+    ],
+    [
+      "F120",
+      13888
+    ],
+    [
+      "F120",
+      14056
+    ],
+    [
+      "F120",
+      14122
+    ],
+    [
+      "F120",
+      14156
+    ],
+    [
+      "F120",
+      14219
+    ],
+    [
+      "F120",
+      14484
+    ],
+    [
+      "F120",
+      14624
+    ],
+    [
+      "F120",
+      14773
+    ],
+    [
+      "F120",
+      14813
+    ],
+    [
+      "F120",
+      15460
+    ],
+    [
+      "F120",
+      15569
+    ],
+    [
+      "F120",
+      15611
+    ],
+    [
+      "F120",
+      16173
+    ],
+    [
+      "F120",
+      19686
+    ],
+    [
+      "F151",
+      4898
+    ],
+    [
+      "F151",
+      4926
+    ],
+    [
+      "F151",
+      4955
+    ],
+    [
+      "F151",
+      5004
+    ],
+    [
+      "F151",
+      5041
+    ],
+    [
+      "F151",
+      5831
+    ],
+    [
+      "F151",
+      8318
+    ],
+    [
+      "F151",
+      10132
+    ],
+    [
+      "F151",
+      10827
+    ],
+    [
+      "F151",
+      11264
+    ],
+    [
+      "F151",
+      11569
+    ],
+    [
+      "F151",
+      11665
+    ],
+    [
+      "F151",
+      13718
+    ],
+    [
+      "F151",
+      16180
+    ],
+    [
+      "F151",
+      19597
+    ],
+    [
+      "F151",
+      21114
+    ],
+    [
+      "F151",
+      21846
+    ],
+    [
+      "F151",
+      21983
+    ],
+    [
+      "F151",
+      22029
+    ],
+    [
+      "F151",
+      22743
+    ],
+    [
+      "F151",
+      23224
+    ],
+    [
+      "F151",
+      25169
+    ],
+    [
+      "F151",
+      25974
+    ],
+    [
+      "F151",
+      26680
+    ],
+    [
+      "F258",
+      3403
+    ],
+    [
+      "F045",
+      4601
+    ],
+    [
+      "F116",
+      21195
+    ],
+    [
+      "F116",
+      21260
+    ],
+    [
+      "F116",
+      21367
+    ],
+    [
+      "F032",
+      260
+    ],
+    [
+      "F032",
+      10816
+    ],
+    [
+      "F032",
+      11086
+    ],
+    [
+      "F032",
+      12999
+    ],
+    [
+      "F007",
+      687
+    ],
+    [
+      "F007",
+      9342
+    ],
+    [
+      "F271",
+      4133
+    ],
+    [
+      "F108",
+      3461
+    ],
+    [
+      "F126",
+      5783
+    ],
+    [
+      "F001",
+      6845
+    ],
+    [
+      "F084",
+      10392
+    ],
+    [
+      "F084",
+      17167
+    ],
+    [
+      "F084",
+      17257
+    ],
+    [
+      "F081",
+      8887
+    ],
+    [
+      "F081",
+      9253
+    ],
+    [
+      "F081",
+      9353
+    ],
+    [
+      "F081",
+      10188
+    ],
+    [
+      "F081",
+      10432
+    ],
+    [
+      "F081",
+      10536
+    ],
+    [
+      "F081",
+      10726
+    ],
+    [
+      "F081",
+      10792
+    ],
+    [
+      "F081",
+      10848
+    ],
+    [
+      "F081",
+      11516
+    ],
+    [
+      "F081",
+      11694
+    ],
+    [
+      "F081",
+      11928
+    ],
+    [
+      "F081",
+      12011
+    ],
+    [
+      "F081",
+      12073
+    ],
+    [
+      "F081",
+      12231
+    ],
+    [
+      "F081",
+      12861
+    ],
+    [
+      "F081",
+      13080
+    ],
+    [
+      "F081",
+      13186
+    ],
+    [
+      "F081",
+      13208
+    ],
+    [
+      "F081",
+      13378
+    ],
+    [
+      "F081",
+      18627
+    ],
+    [
+      "F081",
+      19473
+    ],
+    [
+      "F081",
+      19506
+    ],
+    [
+      "F081",
+      19972
+    ],
+    [
+      "F015",
+      179
+    ],
+    [
+      "F015",
+      652
+    ],
+    [
+      "F015",
+      929
+    ],
+    [
+      "F015",
+      976
+    ],
+    [
+      "F015",
+      1793
+    ],
+    [
+      "F015",
+      2737
+    ],
+    [
+      "F015",
+      3022
+    ],
+    [
+      "F015",
+      3059
+    ],
+    [
+      "F015",
+      3111
+    ],
+    [
+      "F015",
+      3155
+    ],
+    [
+      "F015",
+      3198
+    ],
+    [
+      "F015",
+      3263
+    ],
+    [
+      "F015",
+      3294
+    ],
+    [
+      "F015",
+      3317
+    ],
+    [
+      "F015",
+      3380
+    ],
+    [
+      "F015",
+      3405
+    ],
+    [
+      "F015",
+      4767
+    ],
+    [
+      "F015",
+      6277
+    ],
+    [
+      "F015",
+      6501
+    ],
+    [
+      "F015",
+      6643
+    ],
+    [
+      "F015",
+      6666
+    ],
+    [
+      "F015",
+      6753
+    ],
+    [
+      "F015",
+      6948
+    ],
+    [
+      "F015",
+      7214
+    ],
+    [
+      "F015",
+      7260
+    ],
+    [
+      "F015",
+      7320
+    ],
+    [
+      "F015",
+      7333
+    ],
+    [
+      "F015",
+      7396
+    ],
+    [
+      "F015",
+      7874
+    ],
+    [
+      "F015",
+      8040
+    ],
+    [
+      "F015",
+      8477
+    ],
+    [
+      "F015",
+      9008
+    ],
+    [
+      "F015",
+      9730
+    ],
+    [
+      "F015",
+      10188
+    ],
+    [
+      "F015",
+      10269
+    ],
+    [
+      "F015",
+      10491
+    ],
+    [
+      "F015",
+      10691
+    ],
+    [
+      "F015",
+      10862
+    ],
+    [
+      "F015",
+      10927
+    ],
+    [
+      "F015",
+      10977
+    ],
+    [
+      "F015",
+      11096
+    ],
+    [
+      "F015",
+      11270
+    ],
+    [
+      "F015",
+      11413
+    ],
+    [
+      "F015",
+      11498
+    ],
+    [
+      "F015",
+      11652
+    ],
+    [
+      "F015",
+      12051
+    ],
+    [
+      "F015",
+      12126
+    ],
+    [
+      "F015",
+      12524
+    ],
+    [
+      "F015",
+      12628
+    ],
+    [
+      "F015",
+      12692
+    ],
+    [
+      "F015",
+      13320
+    ],
+    [
+      "F015",
+      13393
+    ],
+    [
+      "F015",
+      13540
+    ],
+    [
+      "F015",
+      13565
+    ],
+    [
+      "F015",
+      13586
+    ],
+    [
+      "F015",
+      13667
+    ],
+    [
+      "F015",
+      13712
+    ],
+    [
+      "F015",
+      13756
+    ],
+    [
+      "F015",
+      13811
+    ],
+    [
+      "F015",
+      13997
+    ],
+    [
+      "F015",
+      14155
+    ],
+    [
+      "F015",
+      14240
+    ],
+    [
+      "F015",
+      14409
+    ],
+    [
+      "F015",
+      14471
+    ],
+    [
+      "F015",
+      14579
+    ],
+    [
+      "F015",
+      14609
+    ],
+    [
+      "F015",
+      14710
+    ],
+    [
+      "F015",
+      14744
+    ],
+    [
+      "F015",
+      14837
+    ],
+    [
+      "F015",
+      14889
+    ],
+    [
+      "F015",
+      14992
+    ],
+    [
+      "F015",
+      15155
+    ],
+    [
+      "F015",
+      15293
+    ],
+    [
+      "F015",
+      15320
+    ],
+    [
+      "F015",
+      15492
+    ],
+    [
+      "F015",
+      15540
+    ],
+    [
+      "F015",
+      15721
+    ],
+    [
+      "F015",
+      15860
+    ],
+    [
+      "F015",
+      15906
+    ],
+    [
+      "F015",
+      15941
+    ],
+    [
+      "F015",
+      15993
+    ],
+    [
+      "F015",
+      16033
+    ],
+    [
+      "F015",
+      16068
+    ],
+    [
+      "F015",
+      16188
+    ],
+    [
+      "F015",
+      16223
+    ],
+    [
+      "F015",
+      16242
+    ],
+    [
+      "F015",
+      17050
+    ],
+    [
+      "F015",
+      17160
+    ],
+    [
+      "F015",
+      17418
+    ],
+    [
+      "F015",
+      17514
+    ],
+    [
+      "F015",
+      17549
+    ],
+    [
+      "F292",
+      1316
+    ],
+    [
+      "F292",
+      3832
+    ],
+    [
+      "F292",
+      6672
+    ],
+    [
+      "F292",
+      6783
+    ],
+    [
+      "F292",
+      6961
+    ],
+    [
+      "F292",
+      7339
+    ],
+    [
+      "F292",
+      7769
+    ],
+    [
+      "F292",
+      7885
+    ],
+    [
+      "F292",
+      8088
+    ],
+    [
+      "F292",
+      8681
+    ],
+    [
+      "F292",
+      9573
+    ],
+    [
+      "F292",
+      11432
+    ],
+    [
+      "F292",
+      11779
+    ],
+    [
+      "F292",
+      12298
+    ],
+    [
+      "F292",
+      12334
+    ],
+    [
+      "F292",
+      14216
+    ],
+    [
+      "F292",
+      17309
+    ],
+    [
+      "F292",
+      17482
+    ],
+    [
+      "F292",
+      18012
+    ],
+    [
+      "F292",
+      20297
+    ],
+    [
+      "F292",
+      21509
+    ],
+    [
+      "F292",
+      22587
+    ],
+    [
+      "F292",
+      22906
+    ],
+    [
+      "F292",
+      22961
+    ],
+    [
+      "F292",
+      23386
+    ],
+    [
+      "F292",
+      23542
+    ],
+    [
+      "F292",
+      23639
+    ],
+    [
+      "F292",
+      23670
+    ],
+    [
+      "F292",
+      23722
+    ],
+    [
+      "F292",
+      23741
+    ],
+    [
+      "F292",
+      23792
+    ],
+    [
+      "F292",
+      23853
+    ],
+    [
+      "F292",
+      24400
+    ],
+    [
+      "F292",
+      24904
+    ],
+    [
+      "F292",
+      25119
+    ],
+    [
+      "F078",
+      17443
+    ],
+    [
+      "F004",
+      1344
+    ],
+    [
+      "F014",
+      12253
+    ],
+    [
+      "F123",
+      4124
+    ],
+    [
+      "F301",
+      8680
+    ],
+    [
+      "F301",
+      9862
+    ],
+    [
+      "F301",
+      11790
+    ],
+    [
+      "F102",
+      25499
+    ],
+    [
+      "F275",
+      15395
+    ],
+    [
+      "F190",
+      1528
+    ],
+    [
+      "F190",
+      2164
+    ],
+    [
+      "F190",
+      3168
+    ],
+    [
+      "F190",
+      5395
+    ],
+    [
+      "F190",
+      5572
+    ],
+    [
+      "F190",
+      6815
+    ],
+    [
+      "F190",
+      7164
+    ],
+    [
+      "F190",
+      8545
+    ],
+    [
+      "F190",
+      8712
+    ],
+    [
+      "F190",
+      13448
+    ],
+    [
+      "F192",
+      3762
+    ],
+    [
+      "F219",
+      6676
+    ],
+    [
+      "F229",
+      9153
+    ],
+    [
+      "F212",
+      17870
+    ],
+    [
+      "F228",
+      16780
+    ],
+    [
+      "F228",
+      16973
+    ],
+    [
+      "F228",
+      19836
+    ],
+    [
+      "F073",
+      8920
+    ],
+    [
+      "F073",
+      10933
+    ],
+    [
+      "F073",
+      14518
+    ],
+    [
+      "F073",
+      14679
+    ],
+    [
+      "F073",
+      14782
+    ],
+    [
+      "F073",
+      15036
+    ],
+    [
+      "F175",
+      1199
+    ],
+    [
+      "F175",
+      1307
+    ],
+    [
+      "F155",
+      1187
+    ],
+    [
+      "F148",
+      11884
+    ],
+    [
+      "F205",
+      1376
+    ],
+    [
+      "F205",
+      14750
+    ]
+  ],
+  "files": {
+    "remtei.zip": {
+      "url": "https://zenodo.org/records/13982324/files/ReM-v2.1_tei.zip?download=1",
+      "bytes": 27899230,
+      "sha256": "a04e8ac60c87b24eadd7ff3155040c09fccbd359a229fec3fdebae53295351d1"
+    },
+    "ref.tar.gz": {
+      "url": "https://zenodo.org/api/records/5793616/files/ReF-v1.0.2.tar.gz/content",
+      "bytes": 143463482,
+      "sha256": "288a478d02de5796d14faa0b669879dc6bf67c47e2d7ee261815e15120b99f0e"
+    },
+    "physica.html": {
+      "url": "https://monumenta.ch/latein/text.php?inframe=1&links=1&rumpfid=Hildegardis+Abbatissa%2C+Physica&tabelle=Hildegardis_Abbatissa",
+      "bytes": 1279897,
+      "sha256": "43059ea63fad7fad64c1628df12cbd8323ef8008e1050a64547b4abc7eee2e09"
+    },
+    "MS-ADD-04087.xml": {
+      "url": "https://services.cudl.lib.cam.ac.uk/v1/metadata/tei/MS-ADD-04087/",
+      "bytes": 243677,
+      "sha256": "a115cdcbbe6c6c7ecb6d82539fdf2569d1db134707f3ed99bf3d8bd74310c3d9"
+    },
+    "MS-ADD-09308.xml": {
+      "url": "https://services.cudl.lib.cam.ac.uk/v1/metadata/tei/MS-ADD-09308/",
+      "bytes": 1744545,
+      "sha256": "343c744096d36e190175c951c6cfee6a16bf01feb65ace57960c661be2bcd320"
+    },
+    "MS-DD-00005-00076.xml": {
+      "url": "https://services.cudl.lib.cam.ac.uk/v1/metadata/tei/MS-DD-00005-00076/",
+      "bytes": 147704,
+      "sha256": "138e540f677f714344bdfe787479f32155aa92b90e8f9e622a771aedebf904b3"
+    },
+    "MS-EE-00001-00015.xml": {
+      "url": "https://services.cudl.lib.cam.ac.uk/v1/metadata/tei/MS-EE-00001-00015/",
+      "bytes": 191144,
+      "sha256": "4f3fda14b4d4287114ae01b9414464d54f4888e028455f5a38bb3b5fa1202a62"
+    },
+    "MS-GONVILLE-AND-CAIUS-00178-00211.xml": {
+      "url": "https://services.cudl.lib.cam.ac.uk/v1/metadata/tei/MS-GONVILLE-AND-CAIUS-00178-00211/",
+      "bytes": 221417,
+      "sha256": "dbbc26110a3b4ee147196e0de4bc1c1dbdeca58bf1a8b39a3b2d4b946c247434"
+    },
+    "MS-GONVILLE-AND-CAIUS-00451-A-00750.xml": {
+      "url": "https://services.cudl.lib.cam.ac.uk/v1/metadata/tei/MS-GONVILLE-AND-CAIUS-00451-A-00750/",
+      "bytes": 47299,
+      "sha256": "404f0a8d40cee6002f03d0f394229b6621d6fc865fc8b3eb21f7ae39008edb69"
+    },
+    "MS-SJC-B-00015.xml": {
+      "url": "https://services.cudl.lib.cam.ac.uk/v1/metadata/tei/MS-SJC-B-00015/",
+      "bytes": 229538,
+      "sha256": "4b140babb8bd381b8e94923c4377eb5e23f531e518f153bd9b72615ab031e8f3"
+    },
+    "MS-TRINITY-COLLEGE-O-00008-00002.xml": {
+      "url": "https://services.cudl.lib.cam.ac.uk/v1/metadata/tei/MS-TRINITY-COLLEGE-O-00008-00002/",
+      "bytes": 147090,
+      "sha256": "0e3b42f90dc7f88889674dc32dfa50f5701c5e52251968bb21e3d671fd929a84"
+    }
+  }
+}
