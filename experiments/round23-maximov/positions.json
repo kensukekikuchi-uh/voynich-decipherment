@@ -1,0 +1,2215 @@
+{
+  "deposited": {
+    "lines": 5086,
+    "diff_to_annotated": [],
+    "pages": 226,
+    "all": 36108,
+    "plant": 72,
+    "func": 3783,
+    "mapped": 3855,
+    "vocab_counts": {
+      "aral": 20,
+      "chedar": 34,
+      "chedy": 503,
+      "cheeos": 7,
+      "choto": 2,
+      "daiin": 845,
+      "dain": 212,
+      "kaiin": 79,
+      "kain": 42,
+      "okeeos": 7,
+      "ol": 547,
+      "podair": 2,
+      "qokaiin": 265,
+      "qokain": 277,
+      "qokedy": 273,
+      "qokeedy": 306,
+      "shedy": 434
+    }
+  },
+  "p4": {
+    "f26v.8": {
+      "expected_positions": [
+        2,
+        3,
+        8
+      ],
+      "observed_positions": [
+        2,
+        3,
+        8
+      ],
+      "class": "+P0",
+      "observed_forms": [
+        "okeeos",
+        "cheeos",
+        "cheeos"
+      ],
+      "matches": true
+    },
+    "f73r.32": {
+      "expected_positions": [
+        1
+      ],
+      "observed_positions": [
+        1
+      ],
+      "class": "&Lz",
+      "observed_forms": [
+        "okeeos"
+      ],
+      "matches": true
+    },
+    "f100r.16": {
+      "expected_positions": [
+        1
+      ],
+      "observed_positions": [
+        1
+      ],
+      "class": "@Lf",
+      "observed_forms": [
+        "okeeos"
+      ],
+      "matches": true
+    },
+    "f113r.50": {
+      "expected_positions": [
+        3
+      ],
+      "observed_positions": [
+        3
+      ],
+      "class": "+P0",
+      "observed_forms": [
+        "cheeos"
+      ],
+      "matches": true
+    },
+    "f114v.16": {
+      "expected_positions": [
+        6
+      ],
+      "observed_positions": [
+        6
+      ],
+      "class": "+P0",
+      "observed_forms": [
+        "chedar"
+      ],
+      "matches": true
+    },
+    "f115v.19": {
+      "expected_positions": [
+        5
+      ],
+      "observed_positions": [
+        5
+      ],
+      "class": "+P0",
+      "observed_forms": [
+        "choto"
+      ],
+      "matches": true
+    }
+  },
+  "strict": {
+    "all": 72,
+    "specified": {
+      "V": {
+        "f26v": [
+          [
+            "f26v.8",
+            "+P0",
+            2,
+            "okeeos"
+          ],
+          [
+            "f26v.8",
+            "+P0",
+            3,
+            "cheeos"
+          ],
+          [
+            "f26v.8",
+            "+P0",
+            8,
+            "cheeos"
+          ]
+        ],
+        "f73r": [
+          [
+            "f73r.32",
+            "&Lz",
+            1,
+            "okeeos"
+          ]
+        ],
+        "f100r": [
+          [
+            "f100r.16",
+            "@Lf",
+            1,
+            "okeeos"
+          ]
+        ],
+        "f102v2": [
+          [
+            "f102v2.19",
+            "+P0",
+            5,
+            "okeeos"
+          ]
+        ]
+      },
+      "L": {
+        "f31v": [
+          [
+            "f31v.1",
+            "@P0",
+            1,
+            "podair"
+          ],
+          [
+            "f31v.4",
+            "+P0",
+            5,
+            "chedar"
+          ]
+        ],
+        "f73r": [
+          [
+            "f73r.5",
+            "@Cc",
+            18,
+            "chedar"
+          ]
+        ],
+        "f94v": [
+          [
+            "f94v.1",
+            "@P0",
+            2,
+            "chedar"
+          ]
+        ]
+      },
+      "I": {
+        "f8r": [
+          [
+            "f8r.7",
+            "+P0",
+            1,
+            "choto"
+          ]
+        ],
+        "f115v": [
+          [
+            "f115v.19",
+            "+P0",
+            5,
+            "choto"
+          ]
+        ]
+      },
+      "A": {
+        "f42v": [
+          [
+            "f42v.14",
+            "+P0",
+            8,
+            "aral"
+          ]
+        ],
+        "f90r2": [
+          [
+            "f90r2.4",
+            "+P0",
+            8,
+            "aral"
+          ]
+        ],
+        "f94v": [
+          [
+            "f94v.6",
+            "+P0",
+            6,
+            "aral"
+          ]
+        ]
+      }
+    },
+    "stats": {
+      "V": {
+        "all": 14,
+        "forms": {
+          "okeeos": 7,
+          "cheeos": 7
+        },
+        "class": {
+          "P0": 8,
+          "Cc": 4,
+          "Lz": 1,
+          "Lf": 1
+        },
+        "same_as_origin": [
+          "f73r",
+          "f100r",
+          "f102v2"
+        ]
+      },
+      "L": {
+        "all": 36,
+        "forms": {
+          "podair": 2,
+          "chedar": 34
+        },
+        "class": {
+          "P0": 33,
+          "Cc": 2,
+          "Pc": 1
+        },
+        "same_as_origin": [
+          "f73r",
+          "f94v"
+        ]
+      },
+      "I": {
+        "all": 2,
+        "forms": {
+          "choto": 2
+        },
+        "class": {
+          "P0": 2
+        },
+        "same_as_origin": [
+          "f115v"
+        ]
+      },
+      "A": {
+        "all": 20,
+        "forms": {
+          "aral": 20
+        },
+        "class": {
+          "P0": 16,
+          "Ro": 1,
+          "Cc": 2,
+          "Lz": 1
+        },
+        "same_as_origin": [
+          "f90r2",
+          "f94v"
+        ]
+      }
+    },
+    "table_forms": {
+      "f26v.8": [
+        "okeeos",
+        "cheeos",
+        "cheeos"
+      ],
+      "f73r.32": [
+        "okeeos"
+      ],
+      "f100r.16": [
+        "okeeos"
+      ],
+      "f113r.50": [
+        "cheeos"
+      ],
+      "f114v.16": [
+        "chedar"
+      ],
+      "f115v.19": [
+        "choto"
+      ]
+    },
+    "label_hits": [
+      [
+        "f72r3.32",
+        "&Lz",
+        1,
+        "aral",
+        "A"
+      ],
+      [
+        "f73r.32",
+        "&Lz",
+        1,
+        "okeeos",
+        "V"
+      ],
+      [
+        "f100r.16",
+        "@Lf",
+        1,
+        "okeeos",
+        "V"
+      ]
+    ]
+  },
+  "other": {
+    "ZL3b-n.txt": {
+      "surface": {
+        "all": 72,
+        "specified": {
+          "V": {
+            "f26v": [
+              [
+                "f26v.8",
+                "+P0",
+                2,
+                "okeeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                3,
+                "cheeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                9,
+                "cheeos"
+              ]
+            ],
+            "f73r": [
+              [
+                "f73r.32",
+                "&Lz",
+                1,
+                "okeeos"
+              ]
+            ],
+            "f100r": [
+              [
+                "f100r.16",
+                "@Lf",
+                1,
+                "okeeos"
+              ]
+            ],
+            "f102v2": [
+              [
+                "f102v2.19",
+                "+P0",
+                12,
+                "okeeos"
+              ]
+            ]
+          },
+          "L": {
+            "f31v": [
+              [
+                "f31v.1",
+                "@P0",
+                1,
+                "podair"
+              ],
+              [
+                "f31v.4",
+                "+P0",
+                5,
+                "chedar"
+              ]
+            ],
+            "f73r": [
+              [
+                "f73r.5",
+                "@Cc",
+                22,
+                "chedar"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.1",
+                "@P0",
+                2,
+                "chedar"
+              ]
+            ]
+          },
+          "I": {
+            "f8r": [
+              [
+                "f8r.7",
+                "+P0",
+                1,
+                "choto"
+              ]
+            ],
+            "f115v": [
+              [
+                "f115v.19",
+                "+P0",
+                5,
+                "choto"
+              ]
+            ]
+          },
+          "A": {
+            "f42v": [
+              [
+                "f42v.14",
+                "+P0",
+                8,
+                "aral"
+              ]
+            ],
+            "f90r2": [
+              [
+                "f90r2.4",
+                "+P0",
+                9,
+                "aral"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.6",
+                "+P0",
+                6,
+                "aral"
+              ]
+            ]
+          }
+        },
+        "stats": {
+          "V": {
+            "all": 14,
+            "forms": {
+              "okeeos": 7,
+              "cheeos": 7
+            },
+            "class": {
+              "P0": 8,
+              "Cc": 4,
+              "Lz": 1,
+              "Lf": 1
+            },
+            "same_as_origin": [
+              "f73r",
+              "f100r",
+              "f102v2"
+            ]
+          },
+          "L": {
+            "all": 36,
+            "forms": {
+              "podair": 2,
+              "chedar": 34
+            },
+            "class": {
+              "P0": 33,
+              "Cc": 2,
+              "Pc": 1
+            },
+            "same_as_origin": [
+              "f73r",
+              "f94v"
+            ]
+          },
+          "I": {
+            "all": 2,
+            "forms": {
+              "choto": 2
+            },
+            "class": {
+              "P0": 2
+            },
+            "same_as_origin": [
+              "f115v"
+            ]
+          },
+          "A": {
+            "all": 20,
+            "forms": {
+              "aral": 20
+            },
+            "class": {
+              "P0": 16,
+              "Ro": 1,
+              "Cc": 2,
+              "Lz": 1
+            },
+            "same_as_origin": [
+              "f90r2",
+              "f94v"
+            ]
+          }
+        },
+        "table_forms": {
+          "f26v.8": [
+            "okeeos",
+            "cheeos",
+            "cheeos"
+          ],
+          "f73r.32": [
+            "okeeos"
+          ],
+          "f100r.16": [
+            "okeeos"
+          ],
+          "f113r.50": [
+            "cheeos"
+          ],
+          "f114v.16": [
+            "chedar"
+          ],
+          "f115v.19": [
+            "choto"
+          ]
+        },
+        "label_hits": [
+          [
+            "f72r3.32",
+            "&Lz",
+            1,
+            "aral",
+            "A"
+          ],
+          [
+            "f73r.32",
+            "&Lz",
+            1,
+            "okeeos",
+            "V"
+          ],
+          [
+            "f100r.16",
+            "@Lf",
+            1,
+            "okeeos",
+            "V"
+          ]
+        ]
+      },
+      "strong": {
+        "all": 68,
+        "specified": {
+          "V": {
+            "f26v": [
+              [
+                "f26v.8",
+                "+P0",
+                2,
+                "okeeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                3,
+                "cheeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                8,
+                "cheeos"
+              ]
+            ],
+            "f73r": [
+              [
+                "f73r.32",
+                "&Lz",
+                1,
+                "okeeos"
+              ]
+            ],
+            "f100r": [
+              [
+                "f100r.16",
+                "@Lf",
+                1,
+                "okeeos"
+              ]
+            ],
+            "f102v2": [
+              [
+                "f102v2.19",
+                "+P0",
+                9,
+                "okeeos"
+              ]
+            ]
+          },
+          "L": {
+            "f31v": [
+              [
+                "f31v.1",
+                "@P0",
+                1,
+                "podair"
+              ],
+              [
+                "f31v.4",
+                "+P0",
+                5,
+                "chedar"
+              ]
+            ],
+            "f73r": [
+              [
+                "f73r.5",
+                "@Cc",
+                17,
+                "chedar"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.1",
+                "@P0",
+                2,
+                "chedar"
+              ]
+            ]
+          },
+          "I": {
+            "f8r": [
+              [
+                "f8r.7",
+                "+P0",
+                1,
+                "choto"
+              ]
+            ],
+            "f115v": [
+              [
+                "f115v.19",
+                "+P0",
+                4,
+                "choto"
+              ]
+            ]
+          },
+          "A": {
+            "f42v": [
+              [
+                "f42v.14",
+                "+P0",
+                8,
+                "aral"
+              ]
+            ],
+            "f90r2": [
+              [
+                "f90r2.4",
+                "+P0",
+                9,
+                "aral"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.6",
+                "+P0",
+                6,
+                "aral"
+              ]
+            ]
+          }
+        },
+        "stats": {
+          "V": {
+            "all": 14,
+            "forms": {
+              "okeeos": 8,
+              "cheeos": 6
+            },
+            "class": {
+              "P0": 9,
+              "Cc": 3,
+              "Lz": 1,
+              "Lf": 1
+            },
+            "same_as_origin": [
+              "f73r",
+              "f100r",
+              "f102v2"
+            ]
+          },
+          "L": {
+            "all": 30,
+            "forms": {
+              "podair": 2,
+              "chedar": 28
+            },
+            "class": {
+              "P0": 27,
+              "Cc": 3
+            },
+            "same_as_origin": [
+              "f73r",
+              "f94v"
+            ]
+          },
+          "I": {
+            "all": 2,
+            "forms": {
+              "choto": 2
+            },
+            "class": {
+              "P0": 2
+            },
+            "same_as_origin": [
+              "f115v"
+            ]
+          },
+          "A": {
+            "all": 22,
+            "forms": {
+              "aral": 22
+            },
+            "class": {
+              "P0": 18,
+              "Ro": 1,
+              "Cc": 2,
+              "Lz": 1
+            },
+            "same_as_origin": [
+              "f90r2",
+              "f94v"
+            ]
+          }
+        },
+        "table_forms": {
+          "f26v.8": [
+            "okeeos",
+            "cheeos",
+            "cheeos"
+          ],
+          "f73r.32": [
+            "okeeos"
+          ],
+          "f100r.16": [
+            "okeeos"
+          ],
+          "f113r.50": [
+            "cheeos"
+          ],
+          "f114v.16": [
+            "chedar"
+          ],
+          "f115v.19": [
+            "choto"
+          ]
+        },
+        "label_hits": [
+          [
+            "f72r3.32",
+            "&Lz",
+            1,
+            "aral",
+            "A"
+          ],
+          [
+            "f73r.32",
+            "&Lz",
+            1,
+            "okeeos",
+            "V"
+          ],
+          [
+            "f100r.16",
+            "@Lf",
+            1,
+            "okeeos",
+            "V"
+          ]
+        ]
+      }
+    },
+    "IT2a-n.txt": {
+      "surface": {
+        "all": 64,
+        "specified": {
+          "V": {
+            "f26v": [
+              [
+                "f26v.8",
+                "+P0",
+                2,
+                "okeeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                3,
+                "cheeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                8,
+                "cheeos"
+              ]
+            ],
+            "f73r": [],
+            "f100r": [
+              [
+                "f100r.16",
+                "@Lf",
+                1,
+                "okeeos"
+              ]
+            ],
+            "f102v2": []
+          },
+          "L": {
+            "f31v": [
+              [
+                "f31v.1",
+                "@P0",
+                1,
+                "podair"
+              ],
+              [
+                "f31v.4",
+                "+P0",
+                5,
+                "chedar"
+              ]
+            ],
+            "f73r": [
+              [
+                "f73r.5",
+                "@Cc",
+                21,
+                "chedar"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.1",
+                "@P0",
+                2,
+                "chedar"
+              ]
+            ]
+          },
+          "I": {
+            "f8r": [
+              [
+                "f8r.7",
+                "+P0",
+                1,
+                "choto"
+              ]
+            ],
+            "f115v": [
+              [
+                "f115v.19",
+                "+P0",
+                5,
+                "choto"
+              ]
+            ]
+          },
+          "A": {
+            "f42v": [],
+            "f90r2": [
+              [
+                "f90r2.4",
+                "+P0",
+                9,
+                "aral"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.6",
+                "+P0",
+                6,
+                "aral"
+              ]
+            ]
+          }
+        },
+        "stats": {
+          "V": {
+            "all": 13,
+            "forms": {
+              "okeeos": 6,
+              "cheeos": 7
+            },
+            "class": {
+              "P0": 9,
+              "Cc": 3,
+              "Lf": 1
+            },
+            "same_as_origin": [
+              "f100r"
+            ]
+          },
+          "L": {
+            "all": 32,
+            "forms": {
+              "podair": 2,
+              "chedar": 30
+            },
+            "class": {
+              "P0": 29,
+              "Cc": 2,
+              "Pc": 1
+            },
+            "same_as_origin": [
+              "f73r",
+              "f94v"
+            ]
+          },
+          "I": {
+            "all": 3,
+            "forms": {
+              "choto": 3
+            },
+            "class": {
+              "P0": 3
+            },
+            "same_as_origin": [
+              "f115v"
+            ]
+          },
+          "A": {
+            "all": 16,
+            "forms": {
+              "aral": 16
+            },
+            "class": {
+              "P0": 14,
+              "Ro": 1,
+              "Cc": 1
+            },
+            "same_as_origin": []
+          }
+        },
+        "table_forms": {
+          "f26v.8": [
+            "okeeos",
+            "cheeos",
+            "cheeos"
+          ],
+          "f73r.32": [],
+          "f100r.16": [
+            "okeeos"
+          ],
+          "f113r.50": [
+            "cheeos"
+          ],
+          "f114v.16": [
+            "chedar"
+          ],
+          "f115v.19": [
+            "choto"
+          ]
+        },
+        "label_hits": [
+          [
+            "f100r.16",
+            "@Lf",
+            1,
+            "okeeos",
+            "V"
+          ]
+        ]
+      },
+      "strong": {
+        "all": 64,
+        "specified": {
+          "V": {
+            "f26v": [
+              [
+                "f26v.8",
+                "+P0",
+                2,
+                "okeeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                3,
+                "cheeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                8,
+                "cheeos"
+              ]
+            ],
+            "f73r": [],
+            "f100r": [
+              [
+                "f100r.16",
+                "@Lf",
+                1,
+                "okeeos"
+              ]
+            ],
+            "f102v2": []
+          },
+          "L": {
+            "f31v": [
+              [
+                "f31v.1",
+                "@P0",
+                1,
+                "podair"
+              ],
+              [
+                "f31v.4",
+                "+P0",
+                5,
+                "chedar"
+              ]
+            ],
+            "f73r": [
+              [
+                "f73r.5",
+                "@Cc",
+                21,
+                "chedar"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.1",
+                "@P0",
+                2,
+                "chedar"
+              ]
+            ]
+          },
+          "I": {
+            "f8r": [
+              [
+                "f8r.7",
+                "+P0",
+                1,
+                "choto"
+              ]
+            ],
+            "f115v": [
+              [
+                "f115v.19",
+                "+P0",
+                5,
+                "choto"
+              ]
+            ]
+          },
+          "A": {
+            "f42v": [],
+            "f90r2": [
+              [
+                "f90r2.4",
+                "+P0",
+                9,
+                "aral"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.6",
+                "+P0",
+                6,
+                "aral"
+              ]
+            ]
+          }
+        },
+        "stats": {
+          "V": {
+            "all": 13,
+            "forms": {
+              "okeeos": 6,
+              "cheeos": 7
+            },
+            "class": {
+              "P0": 9,
+              "Cc": 3,
+              "Lf": 1
+            },
+            "same_as_origin": [
+              "f100r"
+            ]
+          },
+          "L": {
+            "all": 32,
+            "forms": {
+              "podair": 2,
+              "chedar": 30
+            },
+            "class": {
+              "P0": 29,
+              "Cc": 2,
+              "Pc": 1
+            },
+            "same_as_origin": [
+              "f73r",
+              "f94v"
+            ]
+          },
+          "I": {
+            "all": 3,
+            "forms": {
+              "choto": 3
+            },
+            "class": {
+              "P0": 3
+            },
+            "same_as_origin": [
+              "f115v"
+            ]
+          },
+          "A": {
+            "all": 16,
+            "forms": {
+              "aral": 16
+            },
+            "class": {
+              "P0": 14,
+              "Ro": 1,
+              "Cc": 1
+            },
+            "same_as_origin": []
+          }
+        },
+        "table_forms": {
+          "f26v.8": [
+            "okeeos",
+            "cheeos",
+            "cheeos"
+          ],
+          "f73r.32": [],
+          "f100r.16": [
+            "okeeos"
+          ],
+          "f113r.50": [
+            "cheeos"
+          ],
+          "f114v.16": [
+            "chedar"
+          ],
+          "f115v.19": [
+            "choto"
+          ]
+        },
+        "label_hits": [
+          [
+            "f100r.16",
+            "@Lf",
+            1,
+            "okeeos",
+            "V"
+          ]
+        ]
+      }
+    },
+    "VT0e-n.txt": {
+      "surface": {
+        "all": 64,
+        "specified": {
+          "V": {
+            "f26v": [
+              [
+                "f26v.8",
+                "+P0",
+                2,
+                "okeeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                3,
+                "cheeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                8,
+                "cheeos"
+              ]
+            ],
+            "f73r": [],
+            "f100r": [
+              [
+                "f100r.16",
+                "@Lf",
+                1,
+                "okeeos"
+              ]
+            ],
+            "f102v2": []
+          },
+          "L": {
+            "f31v": [
+              [
+                "f31v.1",
+                "@P0",
+                1,
+                "podair"
+              ],
+              [
+                "f31v.4",
+                "+P0",
+                5,
+                "chedar"
+              ]
+            ],
+            "f73r": [
+              [
+                "f73r.5",
+                "@Cc",
+                21,
+                "chedar"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.1",
+                "@P0",
+                2,
+                "chedar"
+              ]
+            ]
+          },
+          "I": {
+            "f8r": [
+              [
+                "f8r.7",
+                "+P0",
+                1,
+                "choto"
+              ]
+            ],
+            "f115v": [
+              [
+                "f115v.19",
+                "+P0",
+                5,
+                "choto"
+              ]
+            ]
+          },
+          "A": {
+            "f42v": [],
+            "f90r2": [
+              [
+                "f90r2.4",
+                "+P0",
+                9,
+                "aral"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.6",
+                "+P0",
+                6,
+                "aral"
+              ]
+            ]
+          }
+        },
+        "stats": {
+          "V": {
+            "all": 13,
+            "forms": {
+              "okeeos": 6,
+              "cheeos": 7
+            },
+            "class": {
+              "P0": 9,
+              "Cc": 3,
+              "Lf": 1
+            },
+            "same_as_origin": [
+              "f100r"
+            ]
+          },
+          "L": {
+            "all": 32,
+            "forms": {
+              "podair": 2,
+              "chedar": 30
+            },
+            "class": {
+              "P0": 29,
+              "Cc": 2,
+              "Pc": 1
+            },
+            "same_as_origin": [
+              "f73r",
+              "f94v"
+            ]
+          },
+          "I": {
+            "all": 3,
+            "forms": {
+              "choto": 3
+            },
+            "class": {
+              "P0": 3
+            },
+            "same_as_origin": [
+              "f115v"
+            ]
+          },
+          "A": {
+            "all": 16,
+            "forms": {
+              "aral": 16
+            },
+            "class": {
+              "P0": 14,
+              "Ro": 1,
+              "Cc": 1
+            },
+            "same_as_origin": []
+          }
+        },
+        "table_forms": {
+          "f26v.8": [
+            "okeeos",
+            "cheeos",
+            "cheeos"
+          ],
+          "f73r.32": [],
+          "f100r.16": [
+            "okeeos"
+          ],
+          "f113r.50": [
+            "cheeos"
+          ],
+          "f114v.16": [
+            "chedar"
+          ],
+          "f115v.19": [
+            "choto"
+          ]
+        },
+        "label_hits": [
+          [
+            "f100r.16",
+            "@Lf",
+            1,
+            "okeeos",
+            "V"
+          ]
+        ]
+      },
+      "strong": {
+        "all": 64,
+        "specified": {
+          "V": {
+            "f26v": [
+              [
+                "f26v.8",
+                "+P0",
+                2,
+                "okeeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                3,
+                "cheeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                8,
+                "cheeos"
+              ]
+            ],
+            "f73r": [],
+            "f100r": [
+              [
+                "f100r.16",
+                "@Lf",
+                1,
+                "okeeos"
+              ]
+            ],
+            "f102v2": []
+          },
+          "L": {
+            "f31v": [
+              [
+                "f31v.1",
+                "@P0",
+                1,
+                "podair"
+              ],
+              [
+                "f31v.4",
+                "+P0",
+                5,
+                "chedar"
+              ]
+            ],
+            "f73r": [
+              [
+                "f73r.5",
+                "@Cc",
+                21,
+                "chedar"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.1",
+                "@P0",
+                2,
+                "chedar"
+              ]
+            ]
+          },
+          "I": {
+            "f8r": [
+              [
+                "f8r.7",
+                "+P0",
+                1,
+                "choto"
+              ]
+            ],
+            "f115v": [
+              [
+                "f115v.19",
+                "+P0",
+                5,
+                "choto"
+              ]
+            ]
+          },
+          "A": {
+            "f42v": [],
+            "f90r2": [
+              [
+                "f90r2.4",
+                "+P0",
+                9,
+                "aral"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.6",
+                "+P0",
+                6,
+                "aral"
+              ]
+            ]
+          }
+        },
+        "stats": {
+          "V": {
+            "all": 13,
+            "forms": {
+              "okeeos": 6,
+              "cheeos": 7
+            },
+            "class": {
+              "P0": 9,
+              "Cc": 3,
+              "Lf": 1
+            },
+            "same_as_origin": [
+              "f100r"
+            ]
+          },
+          "L": {
+            "all": 32,
+            "forms": {
+              "podair": 2,
+              "chedar": 30
+            },
+            "class": {
+              "P0": 29,
+              "Cc": 2,
+              "Pc": 1
+            },
+            "same_as_origin": [
+              "f73r",
+              "f94v"
+            ]
+          },
+          "I": {
+            "all": 3,
+            "forms": {
+              "choto": 3
+            },
+            "class": {
+              "P0": 3
+            },
+            "same_as_origin": [
+              "f115v"
+            ]
+          },
+          "A": {
+            "all": 16,
+            "forms": {
+              "aral": 16
+            },
+            "class": {
+              "P0": 14,
+              "Ro": 1,
+              "Cc": 1
+            },
+            "same_as_origin": []
+          }
+        },
+        "table_forms": {
+          "f26v.8": [
+            "okeeos",
+            "cheeos",
+            "cheeos"
+          ],
+          "f73r.32": [],
+          "f100r.16": [
+            "okeeos"
+          ],
+          "f113r.50": [
+            "cheeos"
+          ],
+          "f114v.16": [
+            "chedar"
+          ],
+          "f115v.19": [
+            "choto"
+          ]
+        },
+        "label_hits": [
+          [
+            "f100r.16",
+            "@Lf",
+            1,
+            "okeeos",
+            "V"
+          ]
+        ]
+      }
+    },
+    "RF1b-e.txt": {
+      "surface": {
+        "all": 58,
+        "specified": {
+          "V": {
+            "f26v": [
+              [
+                "f26v.8",
+                "+P0",
+                2,
+                "okeeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                3,
+                "cheeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                9,
+                "cheeos"
+              ]
+            ],
+            "f73r": [
+              [
+                "f73r.32",
+                "&Lz",
+                1,
+                "okeeos"
+              ]
+            ],
+            "f100r": [
+              [
+                "f100r.16",
+                "@Lf",
+                1,
+                "okeeos"
+              ]
+            ],
+            "f102v2": [
+              [
+                "f102v2.19",
+                "+P0",
+                10,
+                "okeeos"
+              ]
+            ]
+          },
+          "L": {
+            "f31v": [
+              [
+                "f31v.1",
+                "@P0",
+                1,
+                "podair"
+              ]
+            ],
+            "f73r": [
+              [
+                "f73r.5",
+                "@Cc",
+                19,
+                "chedar"
+              ]
+            ],
+            "f94v": []
+          },
+          "I": {
+            "f8r": [
+              [
+                "f8r.7",
+                "+P0",
+                1,
+                "choto"
+              ]
+            ],
+            "f115v": [
+              [
+                "f115v.19",
+                "+P0",
+                6,
+                "choto"
+              ]
+            ]
+          },
+          "A": {
+            "f42v": [],
+            "f90r2": [
+              [
+                "f90r2.4",
+                "+P0",
+                9,
+                "aral"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.6",
+                "+P0",
+                6,
+                "aral"
+              ]
+            ]
+          }
+        },
+        "stats": {
+          "V": {
+            "all": 14,
+            "forms": {
+              "okeeos": 8,
+              "cheeos": 6
+            },
+            "class": {
+              "P0": 8,
+              "Cc": 4,
+              "Lz": 1,
+              "Lf": 1
+            },
+            "same_as_origin": [
+              "f73r",
+              "f100r",
+              "f102v2"
+            ]
+          },
+          "L": {
+            "all": 23,
+            "forms": {
+              "podair": 2,
+              "chedar": 21
+            },
+            "class": {
+              "P0": 21,
+              "Cc": 2
+            },
+            "same_as_origin": []
+          },
+          "I": {
+            "all": 2,
+            "forms": {
+              "choto": 2
+            },
+            "class": {
+              "P0": 2
+            },
+            "same_as_origin": [
+              "f115v"
+            ]
+          },
+          "A": {
+            "all": 19,
+            "forms": {
+              "aral": 19
+            },
+            "class": {
+              "P0": 15,
+              "Cc": 3,
+              "Ro": 1
+            },
+            "same_as_origin": []
+          }
+        },
+        "table_forms": {
+          "f26v.8": [
+            "okeeos",
+            "cheeos",
+            "cheeos"
+          ],
+          "f73r.32": [
+            "okeeos"
+          ],
+          "f100r.16": [
+            "okeeos"
+          ],
+          "f113r.50": [
+            "cheeos"
+          ],
+          "f114v.16": [
+            "chedar"
+          ],
+          "f115v.19": [
+            "choto"
+          ]
+        },
+        "label_hits": [
+          [
+            "f73r.32",
+            "&Lz",
+            1,
+            "okeeos",
+            "V"
+          ],
+          [
+            "f100r.16",
+            "@Lf",
+            1,
+            "okeeos",
+            "V"
+          ]
+        ]
+      },
+      "strong": {
+        "all": 59,
+        "specified": {
+          "V": {
+            "f26v": [
+              [
+                "f26v.8",
+                "+P0",
+                2,
+                "okeeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                3,
+                "cheeos"
+              ],
+              [
+                "f26v.8",
+                "+P0",
+                9,
+                "cheeos"
+              ]
+            ],
+            "f73r": [
+              [
+                "f73r.32",
+                "&Lz",
+                1,
+                "okeeos"
+              ]
+            ],
+            "f100r": [
+              [
+                "f100r.16",
+                "@Lf",
+                1,
+                "okeeos"
+              ]
+            ],
+            "f102v2": [
+              [
+                "f102v2.19",
+                "+P0",
+                10,
+                "okeeos"
+              ]
+            ]
+          },
+          "L": {
+            "f31v": [
+              [
+                "f31v.1",
+                "@P0",
+                1,
+                "podair"
+              ]
+            ],
+            "f73r": [
+              [
+                "f73r.5",
+                "@Cc",
+                19,
+                "chedar"
+              ]
+            ],
+            "f94v": []
+          },
+          "I": {
+            "f8r": [
+              [
+                "f8r.7",
+                "+P0",
+                1,
+                "choto"
+              ]
+            ],
+            "f115v": [
+              [
+                "f115v.19",
+                "+P0",
+                5,
+                "choto"
+              ]
+            ]
+          },
+          "A": {
+            "f42v": [
+              [
+                "f42v.14",
+                "+P0",
+                8,
+                "aral"
+              ]
+            ],
+            "f90r2": [
+              [
+                "f90r2.4",
+                "+P0",
+                9,
+                "aral"
+              ]
+            ],
+            "f94v": [
+              [
+                "f94v.6",
+                "+P0",
+                6,
+                "aral"
+              ]
+            ]
+          }
+        },
+        "stats": {
+          "V": {
+            "all": 14,
+            "forms": {
+              "okeeos": 8,
+              "cheeos": 6
+            },
+            "class": {
+              "P0": 8,
+              "Cc": 4,
+              "Lz": 1,
+              "Lf": 1
+            },
+            "same_as_origin": [
+              "f73r",
+              "f100r",
+              "f102v2"
+            ]
+          },
+          "L": {
+            "all": 22,
+            "forms": {
+              "podair": 2,
+              "chedar": 20
+            },
+            "class": {
+              "P0": 20,
+              "Cc": 2
+            },
+            "same_as_origin": []
+          },
+          "I": {
+            "all": 2,
+            "forms": {
+              "choto": 2
+            },
+            "class": {
+              "P0": 2
+            },
+            "same_as_origin": [
+              "f115v"
+            ]
+          },
+          "A": {
+            "all": 21,
+            "forms": {
+              "aral": 21
+            },
+            "class": {
+              "P0": 18,
+              "Ro": 1,
+              "Cc": 2
+            },
+            "same_as_origin": [
+              "f90r2",
+              "f94v"
+            ]
+          }
+        },
+        "table_forms": {
+          "f26v.8": [
+            "okeeos",
+            "cheeos",
+            "cheeos"
+          ],
+          "f73r.32": [
+            "okeeos"
+          ],
+          "f100r.16": [
+            "okeeos"
+          ],
+          "f113r.50": [
+            "cheeos"
+          ],
+          "f114v.16": [
+            "chedar"
+          ],
+          "f115v.19": [
+            "choto"
+          ]
+        },
+        "label_hits": [
+          [
+            "f73r.32",
+            "&Lz",
+            1,
+            "okeeos",
+            "V"
+          ],
+          [
+            "f100r.16",
+            "@Lf",
+            1,
+            "okeeos",
+            "V"
+          ]
+        ]
+      }
+    }
+  },
+  "repeats": {
+    "ZL3b-n.txt": {
+      "f8v.8": {
+        "expected_word": "chol",
+        "expected_run": 3,
+        "exact_longest": 3,
+        "segment_lengths": [
+          [
+            "okcholksh",
+            1
+          ],
+          [
+            "chol",
+            3
+          ],
+          [
+            "cthaiin",
+            1
+          ],
+          [
+            "dain",
+            1
+          ]
+        ]
+      },
+      "f75r.38": {
+        "expected_word": "qokeedy",
+        "expected_run": 5,
+        "exact_longest": 2,
+        "segment_lengths": [
+          [
+            "qokeedy",
+            2
+          ],
+          [
+            "qokedy",
+            2
+          ],
+          [
+            "qokeedy",
+            1
+          ],
+          [
+            "ldy",
+            1
+          ]
+        ]
+      }
+    },
+    "IT2a-n.txt": {
+      "f8v.8": {
+        "expected_word": "chol",
+        "expected_run": 3,
+        "exact_longest": 3,
+        "segment_lengths": [
+          [
+            "okchol",
+            1
+          ],
+          [
+            "ksh",
+            1
+          ],
+          [
+            "chol",
+            3
+          ],
+          [
+            "cthaiin",
+            1
+          ],
+          [
+            "dain",
+            1
+          ]
+        ]
+      },
+      "f75r.38": {
+        "expected_word": "qokeedy",
+        "expected_run": 5,
+        "exact_longest": 2,
+        "segment_lengths": [
+          [
+            "qokeedy",
+            2
+          ],
+          [
+            "qokedy",
+            2
+          ],
+          [
+            "qokeedy",
+            1
+          ],
+          [
+            "ldy",
+            1
+          ]
+        ]
+      }
+    },
+    "VT0e-n.txt": {
+      "f8v.8": {
+        "expected_word": "chol",
+        "expected_run": 3,
+        "exact_longest": 3,
+        "segment_lengths": [
+          [
+            "okchol",
+            1
+          ],
+          [
+            "ksh",
+            1
+          ],
+          [
+            "chol",
+            3
+          ],
+          [
+            "cthaiin",
+            1
+          ],
+          [
+            "dain",
+            1
+          ]
+        ]
+      },
+      "f75r.38": {
+        "expected_word": "qokeedy",
+        "expected_run": 5,
+        "exact_longest": 2,
+        "segment_lengths": [
+          [
+            "qokeedy",
+            2
+          ],
+          [
+            "qokedy",
+            2
+          ],
+          [
+            "qokeedy",
+            1
+          ],
+          [
+            "ldy",
+            1
+          ]
+        ]
+      }
+    },
+    "RF1b-e.txt": {
+      "f8v.8": {
+        "expected_word": "chol",
+        "expected_run": 3,
+        "exact_longest": 3,
+        "segment_lengths": [
+          [
+            "okcholksh",
+            1
+          ],
+          [
+            "chol",
+            3
+          ],
+          [
+            "cthaiin",
+            1
+          ],
+          [
+            "?ain",
+            1
+          ]
+        ]
+      },
+      "f75r.38": {
+        "expected_word": "qokeedy",
+        "expected_run": 5,
+        "exact_longest": 0,
+        "segment_lengths": [
+          [
+            "qokee?y",
+            2
+          ],
+          [
+            "qokedy",
+            2
+          ],
+          [
+            "qokee?y",
+            1
+          ],
+          [
+            "ldy",
+            1
+          ]
+        ]
+      }
+    }
+  }
+}
