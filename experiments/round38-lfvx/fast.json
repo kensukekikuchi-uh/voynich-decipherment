@@ -1,0 +1,220 @@
+{
+ "primary": {
+  "bbfjj": {
+   "remove_n": 8,
+   "domain": 231,
+   "raw_size": 177891195843900,
+   "visited": 7917543,
+   "passed_additive": 2672670,
+   "passed_all": 3780,
+   "exclude_exact": [
+    [
+     "qokairor",
+     "qokalam",
+     "qokalkeol",
+     "qokalol",
+     "qokcheey",
+     "qokchol",
+     "qokeeol",
+     "qokeol",
+     "qokol"
+    ],
+    [
+     "qokairor",
+     "qokalam",
+     "qokalkeol",
+     "qokalol",
+     "qokchol",
+     "qokeeol",
+     "qokeol",
+     "qokoiiin",
+     "qokol"
+    ]
+   ],
+   "excluded_always": [
+    "qokalkeol",
+    "qokchol",
+    "qokeeol",
+    "qokeol",
+    "qokol"
+   ],
+   "solutions_sha256": "5dc288071cbd5a4aca370e2f1f0cf3f617eba2db19998f70670ec94e4336051f",
+   "right_shedy_optional": {}
+  },
+  "bbfjb": {
+   "remove_n": 8,
+   "domain": 231,
+   "raw_size": 177891195843900,
+   "visited": 3,
+   "passed_additive": 0,
+   "passed_all": 0,
+   "exclude_exact": [],
+   "excluded_always": [],
+   "solutions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "right_shedy_optional": {
+    "qoked": {
+     "failed_by": [
+      "left.qokedy",
+      "right.qokedy"
+     ],
+     "nshedy": 1,
+     "nchedy": 0,
+     "details": []
+    },
+    "qokedal": {
+     "failed_by": [
+      "left.qokedy"
+     ],
+     "nshedy": 1,
+     "nchedy": 0,
+     "details": []
+    },
+    "qokeeey": {
+     "failed_by": [
+      "right.qokedy"
+     ],
+     "nshedy": 1,
+     "nchedy": 1,
+     "details": []
+    },
+    "qokeeol": {
+     "failed_by": [],
+     "nshedy": 1,
+     "nchedy": 1,
+     "details": [
+      [
+       "f111r.28",
+       1
+      ],
+      [
+       "f113r.16",
+       8
+      ]
+     ]
+    },
+    "qokeol": {
+     "failed_by": [
+      "pos.last"
+     ],
+     "nshedy": 1,
+     "nchedy": 0,
+     "details": []
+    },
+    "qokeor": {
+     "failed_by": [
+      "pos.last"
+     ],
+     "nshedy": 2,
+     "nchedy": 1,
+     "details": []
+    },
+    "qokoiin": {
+     "failed_by": [],
+     "nshedy": 1,
+     "nchedy": 1,
+     "details": [
+      [
+       "f82r.28",
+       1
+      ],
+      [
+       "f115r.11",
+       5
+      ]
+     ]
+    },
+    "qokor": {
+     "failed_by": [
+      "pos.last"
+     ],
+     "nshedy": 1,
+     "nchedy": 0,
+     "details": []
+    }
+   }
+  },
+  "bbfbj": {
+   "remove_n": 3,
+   "domain": 226,
+   "raw_size": 1898400,
+   "visited": 4,
+   "passed_additive": 0,
+   "passed_all": 0,
+   "exclude_exact": [],
+   "excluded_always": [],
+   "solutions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "right_shedy_optional": {}
+  }
+ },
+ "overlap": {
+  "bbfjj": {
+   "remove_n": 9,
+   "domain": 232,
+   "raw_size": 4585639715087200,
+   "visited": 7917548,
+   "passed_additive": 2672670,
+   "passed_all": 3780,
+   "exclude_exact": [
+    [
+     "qokairor",
+     "qokalam",
+     "qokalkeol",
+     "qokalol",
+     "qokcheey",
+     "qokchol",
+     "qokeeol",
+     "qokeol",
+     "qokol"
+    ],
+    [
+     "qokairor",
+     "qokalam",
+     "qokalkeol",
+     "qokalol",
+     "qokchol",
+     "qokeeol",
+     "qokeol",
+     "qokoiiin",
+     "qokol"
+    ]
+   ],
+   "excluded_always": [
+    "qokalkeol",
+    "qokchol",
+    "qokeeol",
+    "qokeol",
+    "qokol"
+   ],
+   "solutions_sha256": "5dc288071cbd5a4aca370e2f1f0cf3f617eba2db19998f70670ec94e4336051f",
+   "right_shedy_optional": {}
+  },
+  "bbfjb": {
+   "remove_n": 9,
+   "domain": 232,
+   "raw_size": 4585639715087200,
+   "visited": 11,
+   "passed_additive": 0,
+   "passed_all": 0,
+   "exclude_exact": [],
+   "excluded_always": [],
+   "solutions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "right_shedy_optional": {}
+  },
+  "bbfbj": {
+   "remove_n": 4,
+   "domain": 227,
+   "raw_size": 107734200,
+   "visited": 9,
+   "passed_additive": 0,
+   "passed_all": 0,
+   "exclude_exact": [],
+   "excluded_always": [],
+   "solutions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "right_shedy_optional": {}
+  }
+ },
+ "positive": {
+  "brute_instances": 792,
+  "brute_passed": 1
+ }
+}
