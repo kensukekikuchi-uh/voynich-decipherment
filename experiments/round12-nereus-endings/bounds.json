@@ -1,0 +1,808 @@
+{
+  "ambiguous_last": [
+    "h"
+  ],
+  "cases": {
+    "clear": {
+      "all": {
+        "actual": {
+          "bi": 30903,
+          "mono": 37460,
+          "n": 37715
+        },
+        "suffix_preserved": {
+          "0": {
+            "attainable_pair_frequencies": {
+              "00|10|11": 37715
+            },
+            "bounds": {
+              "bi_forced": 0,
+              "bi_max": 37715,
+              "bi_min": 0,
+              "mono_forced": 0,
+              "mono_max": 37715,
+              "mono_min": 0,
+              "n": 37715
+            },
+            "examples": {
+              "00|10|11": {
+                "max_example": "d",
+                "min_example": "a",
+                "n": 1,
+                "suffix": ""
+              }
+            }
+          },
+          "1": {
+            "attainable_pair_frequencies": {
+              "00": 205,
+              "00|10|11": 50,
+              "00|11": 19,
+              "10": 455,
+              "10|11": 22251,
+              "11": 14735
+            },
+            "bounds": {
+              "bi_forced": 15395,
+              "bi_max": 37055,
+              "bi_min": 14735,
+              "mono_forced": 37646,
+              "mono_max": 37510,
+              "mono_min": 37441,
+              "n": 37715
+            },
+            "examples": {
+              "00": {
+                "max_example": "a",
+                "min_example": "a",
+                "n": 1,
+                "suffix": "a"
+              },
+              "00|10|11": {
+                "max_example": "dah",
+                "min_example": "cfh",
+                "n": 3,
+                "suffix": "h"
+              },
+              "00|11": {
+                "max_example": "ah",
+                "min_example": "ch",
+                "n": 2,
+                "suffix": "h"
+              },
+              "10": {
+                "max_example": "e",
+                "min_example": "e",
+                "n": 1,
+                "suffix": "e"
+              },
+              "10|11": {
+                "max_example": "he",
+                "min_example": "ae",
+                "n": 2,
+                "suffix": "e"
+              },
+              "11": {
+                "max_example": "d",
+                "min_example": "d",
+                "n": 1,
+                "suffix": "d"
+              }
+            }
+          },
+          "2": {
+            "attainable_pair_frequencies": {
+              "00": 255,
+              "10": 4263,
+              "10|11": 2573,
+              "11": 30624
+            },
+            "bounds": {
+              "bi_forced": 35142,
+              "bi_max": 33197,
+              "bi_min": 30624,
+              "mono_forced": 37715,
+              "mono_max": 37460,
+              "mono_min": 37460,
+              "n": 37715
+            },
+            "examples": {
+              "00": {
+                "max_example": "a",
+                "min_example": "a",
+                "n": 1,
+                "suffix": "a"
+              },
+              "10": {
+                "max_example": "e",
+                "min_example": "e",
+                "n": 1,
+                "suffix": "e"
+              },
+              "10|11": {
+                "max_example": "aay",
+                "min_example": "yay",
+                "n": 3,
+                "suffix": "ay"
+              },
+              "11": {
+                "max_example": "d",
+                "min_example": "d",
+                "n": 1,
+                "suffix": "d"
+              }
+            }
+          }
+        }
+      },
+      "at_least_three": {
+        "actual": {
+          "bi": 28766,
+          "mono": 34504,
+          "n": 34680
+        },
+        "suffix_preserved": {
+          "0": {
+            "attainable_pair_frequencies": {
+              "00|10|11": 34680
+            },
+            "bounds": {
+              "bi_forced": 0,
+              "bi_max": 34680,
+              "bi_min": 0,
+              "mono_forced": 0,
+              "mono_max": 34680,
+              "mono_min": 0,
+              "n": 34680
+            },
+            "examples": {
+              "00|10|11": {
+                "max_example": "eey",
+                "min_example": "cfh",
+                "n": 3,
+                "suffix": ""
+              }
+            }
+          },
+          "1": {
+            "attainable_pair_frequencies": {
+              "00": 145,
+              "00|10|11": 50,
+              "10|11": 20979,
+              "11": 13506
+            },
+            "bounds": {
+              "bi_forced": 13651,
+              "bi_max": 34535,
+              "bi_min": 13506,
+              "mono_forced": 34630,
+              "mono_max": 34535,
+              "mono_min": 34485,
+              "n": 34680
+            },
+            "examples": {
+              "00": {
+                "max_example": "daa",
+                "min_example": "daa",
+                "n": 3,
+                "suffix": "a"
+              },
+              "00|10|11": {
+                "max_example": "dah",
+                "min_example": "cfh",
+                "n": 3,
+                "suffix": "h"
+              },
+              "10|11": {
+                "max_example": "eye",
+                "min_example": "dae",
+                "n": 3,
+                "suffix": "e"
+              },
+              "11": {
+                "max_example": "dad",
+                "min_example": "dad",
+                "n": 3,
+                "suffix": "d"
+              }
+            }
+          },
+          "2": {
+            "attainable_pair_frequencies": {
+              "00": 176,
+              "10": 3444,
+              "10|11": 2573,
+              "11": 28487
+            },
+            "bounds": {
+              "bi_forced": 32107,
+              "bi_max": 31060,
+              "bi_min": 28487,
+              "mono_forced": 34680,
+              "mono_max": 34504,
+              "mono_min": 34504,
+              "n": 34680
+            },
+            "examples": {
+              "00": {
+                "max_example": "ach",
+                "min_example": "ach",
+                "n": 3,
+                "suffix": "ch"
+              },
+              "10": {
+                "max_example": "dal",
+                "min_example": "dal",
+                "n": 3,
+                "suffix": "al"
+              },
+              "10|11": {
+                "max_example": "aay",
+                "min_example": "yay",
+                "n": 3,
+                "suffix": "ay"
+              },
+              "11": {
+                "max_example": "dag",
+                "min_example": "dag",
+                "n": 3,
+                "suffix": "ag"
+              }
+            }
+          }
+        }
+      }
+    },
+    "matched": {
+      "all": {
+        "actual": {
+          "bi": 30795,
+          "mono": 37325,
+          "n": 37576
+        },
+        "suffix_preserved": {
+          "0": {
+            "attainable_pair_frequencies": {
+              "00|10|11": 37576
+            },
+            "bounds": {
+              "bi_forced": 0,
+              "bi_max": 37576,
+              "bi_min": 0,
+              "mono_forced": 0,
+              "mono_max": 37576,
+              "mono_min": 0,
+              "n": 37576
+            },
+            "examples": {
+              "00|10|11": {
+                "max_example": "d",
+                "min_example": "a",
+                "n": 1,
+                "suffix": ""
+              }
+            }
+          },
+          "1": {
+            "attainable_pair_frequencies": {
+              "00": 202,
+              "00|10|11": 50,
+              "00|11": 18,
+              "10": 451,
+              "10|11": 22176,
+              "11": 14679
+            },
+            "bounds": {
+              "bi_forced": 15332,
+              "bi_max": 36923,
+              "bi_min": 14679,
+              "mono_forced": 37508,
+              "mono_max": 37374,
+              "mono_min": 37306,
+              "n": 37576
+            },
+            "examples": {
+              "00": {
+                "max_example": "a",
+                "min_example": "a",
+                "n": 1,
+                "suffix": "a"
+              },
+              "00|10|11": {
+                "max_example": "dah",
+                "min_example": "cfh",
+                "n": 3,
+                "suffix": "h"
+              },
+              "00|11": {
+                "max_example": "ah",
+                "min_example": "ch",
+                "n": 2,
+                "suffix": "h"
+              },
+              "10": {
+                "max_example": "e",
+                "min_example": "e",
+                "n": 1,
+                "suffix": "e"
+              },
+              "10|11": {
+                "max_example": "he",
+                "min_example": "ae",
+                "n": 2,
+                "suffix": "e"
+              },
+              "11": {
+                "max_example": "d",
+                "min_example": "d",
+                "n": 1,
+                "suffix": "d"
+              }
+            }
+          },
+          "2": {
+            "attainable_pair_frequencies": {
+              "00": 251,
+              "10": 4247,
+              "10|11": 2559,
+              "11": 30519
+            },
+            "bounds": {
+              "bi_forced": 35017,
+              "bi_max": 33078,
+              "bi_min": 30519,
+              "mono_forced": 37576,
+              "mono_max": 37325,
+              "mono_min": 37325,
+              "n": 37576
+            },
+            "examples": {
+              "00": {
+                "max_example": "a",
+                "min_example": "a",
+                "n": 1,
+                "suffix": "a"
+              },
+              "10": {
+                "max_example": "e",
+                "min_example": "e",
+                "n": 1,
+                "suffix": "e"
+              },
+              "10|11": {
+                "max_example": "aay",
+                "min_example": "yay",
+                "n": 3,
+                "suffix": "ay"
+              },
+              "11": {
+                "max_example": "d",
+                "min_example": "d",
+                "n": 1,
+                "suffix": "d"
+              }
+            }
+          }
+        }
+      },
+      "at_least_three": {
+        "actual": {
+          "bi": 28663,
+          "mono": 34380,
+          "n": 34554
+        },
+        "suffix_preserved": {
+          "0": {
+            "attainable_pair_frequencies": {
+              "00|10|11": 34554
+            },
+            "bounds": {
+              "bi_forced": 0,
+              "bi_max": 34554,
+              "bi_min": 0,
+              "mono_forced": 0,
+              "mono_max": 34554,
+              "mono_min": 0,
+              "n": 34554
+            },
+            "examples": {
+              "00|10|11": {
+                "max_example": "eey",
+                "min_example": "cfh",
+                "n": 3,
+                "suffix": ""
+              }
+            }
+          },
+          "1": {
+            "attainable_pair_frequencies": {
+              "00": 143,
+              "00|10|11": 50,
+              "10|11": 20908,
+              "11": 13453
+            },
+            "bounds": {
+              "bi_forced": 13596,
+              "bi_max": 34411,
+              "bi_min": 13453,
+              "mono_forced": 34504,
+              "mono_max": 34411,
+              "mono_min": 34361,
+              "n": 34554
+            },
+            "examples": {
+              "00": {
+                "max_example": "daa",
+                "min_example": "daa",
+                "n": 3,
+                "suffix": "a"
+              },
+              "00|10|11": {
+                "max_example": "dah",
+                "min_example": "cfh",
+                "n": 3,
+                "suffix": "h"
+              },
+              "10|11": {
+                "max_example": "eye",
+                "min_example": "dae",
+                "n": 3,
+                "suffix": "e"
+              },
+              "11": {
+                "max_example": "dad",
+                "min_example": "dad",
+                "n": 3,
+                "suffix": "d"
+              }
+            }
+          },
+          "2": {
+            "attainable_pair_frequencies": {
+              "00": 174,
+              "10": 3434,
+              "10|11": 2559,
+              "11": 28387
+            },
+            "bounds": {
+              "bi_forced": 31995,
+              "bi_max": 30946,
+              "bi_min": 28387,
+              "mono_forced": 34554,
+              "mono_max": 34380,
+              "mono_min": 34380,
+              "n": 34554
+            },
+            "examples": {
+              "00": {
+                "max_example": "ach",
+                "min_example": "ach",
+                "n": 3,
+                "suffix": "ch"
+              },
+              "10": {
+                "max_example": "dal",
+                "min_example": "dal",
+                "n": 3,
+                "suffix": "al"
+              },
+              "10|11": {
+                "max_example": "aay",
+                "min_example": "yay",
+                "n": 3,
+                "suffix": "ay"
+              },
+              "11": {
+                "max_example": "dag",
+                "min_example": "dag",
+                "n": 3,
+                "suffix": "ag"
+              }
+            }
+          }
+        }
+      }
+    },
+    "strict": {
+      "all": {
+        "actual": {
+          "bi": 30703,
+          "mono": 37186,
+          "n": 37432
+        },
+        "suffix_preserved": {
+          "0": {
+            "attainable_pair_frequencies": {
+              "00|10|11": 37432
+            },
+            "bounds": {
+              "bi_forced": 0,
+              "bi_max": 37432,
+              "bi_min": 0,
+              "mono_forced": 0,
+              "mono_max": 37432,
+              "mono_min": 0,
+              "n": 37432
+            },
+            "examples": {
+              "00|10|11": {
+                "max_example": "d",
+                "min_example": "a",
+                "n": 1,
+                "suffix": ""
+              }
+            }
+          },
+          "1": {
+            "attainable_pair_frequencies": {
+              "00": 197,
+              "00|10|11": 50,
+              "00|11": 18,
+              "10": 451,
+              "10|11": 22065,
+              "11": 14651
+            },
+            "bounds": {
+              "bi_forced": 15299,
+              "bi_max": 36784,
+              "bi_min": 14651,
+              "mono_forced": 37364,
+              "mono_max": 37235,
+              "mono_min": 37167,
+              "n": 37432
+            },
+            "examples": {
+              "00": {
+                "max_example": "a",
+                "min_example": "a",
+                "n": 1,
+                "suffix": "a"
+              },
+              "00|10|11": {
+                "max_example": "dah",
+                "min_example": "cfh",
+                "n": 3,
+                "suffix": "h"
+              },
+              "00|11": {
+                "max_example": "ah",
+                "min_example": "ch",
+                "n": 2,
+                "suffix": "h"
+              },
+              "10": {
+                "max_example": "e",
+                "min_example": "e",
+                "n": 1,
+                "suffix": "e"
+              },
+              "10|11": {
+                "max_example": "he",
+                "min_example": "ae",
+                "n": 2,
+                "suffix": "e"
+              },
+              "11": {
+                "max_example": "d",
+                "min_example": "d",
+                "n": 1,
+                "suffix": "d"
+              }
+            }
+          },
+          "2": {
+            "attainable_pair_frequencies": {
+              "00": 246,
+              "10": 4209,
+              "10|11": 2546,
+              "11": 30431
+            },
+            "bounds": {
+              "bi_forced": 34886,
+              "bi_max": 32977,
+              "bi_min": 30431,
+              "mono_forced": 37432,
+              "mono_max": 37186,
+              "mono_min": 37186,
+              "n": 37432
+            },
+            "examples": {
+              "00": {
+                "max_example": "a",
+                "min_example": "a",
+                "n": 1,
+                "suffix": "a"
+              },
+              "10": {
+                "max_example": "e",
+                "min_example": "e",
+                "n": 1,
+                "suffix": "e"
+              },
+              "10|11": {
+                "max_example": "aay",
+                "min_example": "yay",
+                "n": 3,
+                "suffix": "ay"
+              },
+              "11": {
+                "max_example": "d",
+                "min_example": "d",
+                "n": 1,
+                "suffix": "d"
+              }
+            }
+          }
+        }
+      },
+      "at_least_three": {
+        "actual": {
+          "bi": 28572,
+          "mono": 34248,
+          "n": 34418
+        },
+        "suffix_preserved": {
+          "0": {
+            "attainable_pair_frequencies": {
+              "00|10|11": 34418
+            },
+            "bounds": {
+              "bi_forced": 0,
+              "bi_max": 34418,
+              "bi_min": 0,
+              "mono_forced": 0,
+              "mono_max": 34418,
+              "mono_min": 0,
+              "n": 34418
+            },
+            "examples": {
+              "00|10|11": {
+                "max_example": "eey",
+                "min_example": "cfh",
+                "n": 3,
+                "suffix": ""
+              }
+            }
+          },
+          "1": {
+            "attainable_pair_frequencies": {
+              "00": 139,
+              "00|10|11": 50,
+              "10|11": 20803,
+              "11": 13426
+            },
+            "bounds": {
+              "bi_forced": 13565,
+              "bi_max": 34279,
+              "bi_min": 13426,
+              "mono_forced": 34368,
+              "mono_max": 34279,
+              "mono_min": 34229,
+              "n": 34418
+            },
+            "examples": {
+              "00": {
+                "max_example": "daa",
+                "min_example": "daa",
+                "n": 3,
+                "suffix": "a"
+              },
+              "00|10|11": {
+                "max_example": "dah",
+                "min_example": "cfh",
+                "n": 3,
+                "suffix": "h"
+              },
+              "10|11": {
+                "max_example": "eye",
+                "min_example": "dae",
+                "n": 3,
+                "suffix": "e"
+              },
+              "11": {
+                "max_example": "dad",
+                "min_example": "dad",
+                "n": 3,
+                "suffix": "d"
+              }
+            }
+          },
+          "2": {
+            "attainable_pair_frequencies": {
+              "00": 170,
+              "10": 3402,
+              "10|11": 2546,
+              "11": 28300
+            },
+            "bounds": {
+              "bi_forced": 31872,
+              "bi_max": 30846,
+              "bi_min": 28300,
+              "mono_forced": 34418,
+              "mono_max": 34248,
+              "mono_min": 34248,
+              "n": 34418
+            },
+            "examples": {
+              "00": {
+                "max_example": "ach",
+                "min_example": "ach",
+                "n": 3,
+                "suffix": "ch"
+              },
+              "10": {
+                "max_example": "dal",
+                "min_example": "dal",
+                "n": 3,
+                "suffix": "al"
+              },
+              "10|11": {
+                "max_example": "aay",
+                "min_example": "yay",
+                "n": 3,
+                "suffix": "ay"
+              },
+              "11": {
+                "max_example": "dag",
+                "min_example": "dag",
+                "n": 3,
+                "suffix": "ag"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "cases_check": 168420,
+  "keys_check": 1304,
+  "mono_illegal_regardless_of_last_unit": [
+    "a",
+    "c",
+    "f",
+    "p",
+    "q",
+    "t",
+    "z"
+  ],
+  "mono_legal_regardless_of_last_unit": [
+    "d",
+    "e",
+    "g",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "r",
+    "s",
+    "y"
+  ],
+  "published": {
+    "k_total_deposited": 1134,
+    "lambda_exclusion_mono": 37599,
+    "lambda_forms": 0,
+    "list_bigrams": 37,
+    "raw_before_normalizing": {},
+    "raw_legal": {
+      "bi": 31025,
+      "mono": 37599,
+      "n": 37864
+    },
+    "raw_non_letters": {
+      "'": 35,
+      "-": 875,
+      "2": 1,
+      "3": 1,
+      "=": 2,
+      "?": 243,
+      "@": 2,
+      "∠": 9
+    },
+    "script_bigrams": 48,
+    "tokens": 37864,
+    "vowel_redundant_entries": 11
+  },
+  "source_alphabet": "acdefghiklmnopqrstyz"
+}
