@@ -1,0 +1,132 @@
+{
+  "Aries": {
+    "reference_bsb_no_human_degrees": [
+      12,
+      21,
+      22,
+      23,
+      26,
+      27
+    ],
+    "reference_cpg_no_human_degrees": [
+      12,
+      21,
+      22,
+      23,
+      26,
+      27
+    ],
+    "reference_shared_no_human_degrees": [
+      12,
+      21,
+      22,
+      23,
+      26,
+      27
+    ],
+    "reference_positive_control": {
+      "same_degree_overlap": 6,
+      "nonidentity_opportunities": 59,
+      "best_nonidentity_overlap": 4,
+      "nonidentity_phases_tying_or_beating_identity": 0,
+      "nonidentity_overlap_histogram": {
+        "0": 21,
+        "1": 17,
+        "2": 16,
+        "3": 3,
+        "4": 2
+      },
+      "positive_check": true
+    },
+    "native_panel_counts": {
+      "f70v1": {
+        "outer": 10,
+        "inner": 5
+      },
+      "f71r": {
+        "outer": 10,
+        "inner": 5
+      }
+    },
+    "native_total_stations": 30,
+    "native_human": 30,
+    "native_nonhuman": 0,
+    "native_unknown": 0,
+    "capacity_including_unknown": 0,
+    "nonhuman_degree_positions_required_by_both_sources": 6,
+    "minimum_unmatched_nonhuman_required_positions_even_under_any_permutation": 6,
+    "strictly_animal_nonhuman_positions_required_in_both": 5,
+    "strictly_animal_minimum_unmatched": 5,
+    "result": "literal_retention_fails_necessary_condition"
+  },
+  "Taurus": {
+    "reference_bsb_no_human_degrees": [
+      5,
+      11,
+      15,
+      17,
+      18,
+      20,
+      21,
+      27,
+      30
+    ],
+    "reference_cpg_no_human_degrees": [
+      5,
+      11,
+      15,
+      17,
+      18,
+      20,
+      21,
+      27,
+      30
+    ],
+    "reference_shared_no_human_degrees": [
+      5,
+      11,
+      15,
+      17,
+      18,
+      20,
+      21,
+      27,
+      30
+    ],
+    "reference_positive_control": {
+      "same_degree_overlap": 9,
+      "nonidentity_opportunities": 59,
+      "best_nonidentity_overlap": 6,
+      "nonidentity_phases_tying_or_beating_identity": 0,
+      "nonidentity_overlap_histogram": {
+        "0": 2,
+        "1": 6,
+        "2": 28,
+        "3": 7,
+        "4": 13,
+        "6": 3
+      },
+      "positive_check": true
+    },
+    "native_panel_counts": {
+      "f71v": {
+        "outer": 10,
+        "inner": 5
+      },
+      "f72r1": {
+        "outer": 10,
+        "inner": 5
+      }
+    },
+    "native_total_stations": 30,
+    "native_human": 30,
+    "native_nonhuman": 0,
+    "native_unknown": 0,
+    "capacity_including_unknown": 0,
+    "nonhuman_degree_positions_required_by_both_sources": 9,
+    "minimum_unmatched_nonhuman_required_positions_even_under_any_permutation": 9,
+    "strictly_animal_nonhuman_positions_required_in_both": 7,
+    "strictly_animal_minimum_unmatched": 7,
+    "result": "literal_retention_fails_necessary_condition"
+  }
+}
