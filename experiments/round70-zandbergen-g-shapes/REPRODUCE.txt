@@ -1,0 +1,20 @@
+Use Python 3.12.16; Pillow 13.0.0 only for image plate.
+Working shell in frozen pack; replace paths as appropriate, allocate outside checkout.
+The full JSON is deliberately reproducible but not included in the compact summary files;
+its SHA256 is 3a5ca0a9c360c9630358d1ae9d67b59fd506e99f6bd5c0df9a6dc1d652f317b9.
+
+    sha256sum -c SHA256SUMS
+    out=$(mktemp -d)
+    python -B measure.py /path/to/voynich-decipherment > "$out/full.json"
+    python -B export.py "$out/full.json" "$out/compact"
+    for s in CASES.tsv SUMMARY.json COUNTS.tsv GTOKENS.tsv; do cmp "$s" "$out/compact/$s"; done
+    python -B select_sites.py /path/to/voynich-decipherment | cmp - selection.json
+    python -B geometry.py selection.json /path/to/ssr-folio-json | cmp - geometry.json
+    python -B plate.py --geometry geometry.json --regions /path/to/iiif-rect-jpegs        --fallback /path/to/local-master-path-and-sha.json --replay-map IMAGING.json --out "$out" | cmp - IMAGING.json
+
+The region filename for each geometry label is 03.jpg etc. 01 and 02 expect the full-size
+Yale JPEGs shown in IMAGING.json; they were available from an earlier official acquisition.
+The JSON maps their folio names to [["/path/to/full-file.jpg","expected64HexSHA"]] lists;
+source URLs, hashes and sizes are registered in IMAGING/GEOMETRY. Use original matching bytes, no synthesis.
+Optional ANCHORS TSV documents exact position and source hashes for a post-hoc location comparison.
+Reading notes and figure interpretation are not generated or proved by code.
