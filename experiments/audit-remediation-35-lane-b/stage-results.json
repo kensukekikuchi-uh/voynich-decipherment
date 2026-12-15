@@ -1,0 +1,121 @@
+{
+  "A024": {
+    "archive_files_verified": 4,
+    "archive_hash": "518c4fce7777ebbe266ff8395279439506e1f8d2b61f993726bf4479b0b86b30",
+    "archived": "1c44e39a814397b8fccb24d981eed3ab84a90672",
+    "excluded_exact": {
+      "../round5-face-repeat/triples.py": "b513f6b9ef4b51aefe80c39a21bdca6f37f382b3cbd4363bea831c904684dc3d",
+      "START": "fee69c96e2d62d5eb31afbf8bd4a20379b415658e8d6f6a914d9a39536571cff"
+    },
+    "initial": {
+      "row": "A024\tround13-caccabus\tarchived\t1c44e39a814397b8fccb24d981eed3ab84a90672\t518c4fce7777ebbe266ff8395279439506e1f8d2b61f993726bf4479b0b86b30\t資料不足・ブロック\tHannig 2020 PDF物理56/印刷55・脚注56／Yale f8r.13 と f2v／IVTFF 2.0.1 pp.22,24／Macer Spuria 1852 pp.127–128\t監査の別コピーで原著フォント・原画像・3転写・START条件を再計算。f8r.13 はPt、*は文字コードU+F02Aで疑問符でない。f2v 8行は全P0。葉身から480px、上限2字高310px。結果 same_role_pairs=0、score=null。\t原字と論文の指定箇所は確認。両面に規定を満たす葉札がないためスイレンへの語の持ち越しは採点していない。鍋・植物の異名・葉の比喩の文献例を同義にしない。目視の上限とPt分類は葉と無関係である証明ではない。\tSTARTと兄弟コードは元SHA照合、公開資料に必要な固定PDFあり。GitのみではSTARTチェックが失敗。スコア用資料・同役割ペアは未成立で、探索の0件を確認済みの意味試験に数えない。",
+      "table": "audit-voynich-max-language/reviews.tsv"
+    },
+    "source": "round13-caccabus"
+  },
+  "A085": {
+    "archive_files_verified": 19,
+    "archive_hash": "9bfa116d799ec2909f95e1f4a0f927fbdf603a871181abf29c641253aea83316",
+    "archived": "282bed55bdf396d429fe2c8c760d51cf97143756",
+    "excluded_exact": {
+      "clearance.json.gz": "2a17cf55ad665c03f14337d5a4987a3d140f498aacd865468f3deb2322bbe26c",
+      "margins.json.gz": "81e995dbb3eb0bb1078981fac7c355cf2451bba42192c4fdaecdf33afbbd96d6",
+      "measurements.json.gz": "d26e62085526eddabf7eb7bf1c7237f93176d0fe14d6ad55cc540fa0b5ffb557"
+    },
+    "initial": {
+      "row": "A085\tround3-headings\tarchived\t282bed55bdf396d429fe2c8c760d51cf97143756\t9bfa116d799ec2909f95e1f4a0f927fbdf603a871181abf29c641253aea83316\t要再検証\t星色からp/tを選ぶ91例では最大51/91対多数派57、白隙pは0/42・補足0/56。色の交替があっても段頭の字には直結しない。p単体削除の主条件は両側0なので復元検査は判定不能。指定Gitのverify.pyは測定・余白の3つの .json.gz が取り込み外で起動不可。一方ローカルで元ハッシュを一致させて同じコードと集計の再実行は成功。\tREADME.md 18–53行；stars.json；verify.py/run；IMPORT.md；UPSTREAM-SHA256SUMS.txt",
+      "table": "audit-structure/AUDIT.tsv"
+    },
+    "source": "round3-headings"
+  },
+  "A129": {
+    "archive_files_verified": 14,
+    "archive_hash": "24006b8accc87dd2c555cd8f33d1d9914321c2131c34e43f9387299e2a804025",
+    "archived": "82dbd2ae755cf469b0dd4a4884231d4d8433451a",
+    "excluded_exact": {},
+    "initial": {
+      "row": "A129\tround5-f1r\tarchived\t82dbd2ae755cf469b0dd4a4884231d4d8433451a\t24006b8accc87dd2c555cd8f33d1d9914321c2131c34e43f9387299e2a804025\t資料不足・ブロック\t固定Gitのgate.py再実行で一致。匿名2読者の高さ合わせ±95px、左右配列は見えるが中央に確定組0、楽観的に公開表を全採用しても左46/60字・2語、右29/60字・0語で必要4語に未達。他葉の一致検索は未実施で、0件の陰性ではない。書き手候補と対応を知っていた可能性は別。\tgate.py（固定Git）・gate.json一致；readerC.txt/readerLg.txt；公開Davis 2024 MSI説明",
+      "table": "audit-structure/AUDIT.tsv"
+    },
+    "source": "round5-f1r"
+  },
+  "A133": {
+    "archive_files_verified": 16,
+    "archive_hash": "66ba926f7004d7b38ade12709a04af1aadde94eb4030e27dcd5800afb2bc4ee1",
+    "archived": "aafac87920ba7f20c77b9721dd46e449c64f62e2",
+    "excluded_exact": {},
+    "initial": {
+      "row": "A133\tround5-pivot-attachment\tarchived\taafac87920ba7f20c77b9721dd46e449c64f62e2\t66ba926f7004d7b38ade12709a04af1aadde94eb4030e27dcd5800afb2bc4ee1\t資料不足・ブロック\t現存の円盤部品が見えない観察は原図2件とAshmole陽性に範囲限定。f57v中心の裏は顔料、約20pxの位置誤差、f70r1は背の座標を粗く投影しただけ。両者とも穿孔細部をscoreable=false。Chantillyの丸い点は非可動例、反射/蛍光2系列も透過ではない。過去に失われた部材／軸孔の判定のための資料が足りない。\tcondition_results.json/f57v,f70r1,specificity_Chantilly；projected.json；msi-geometries.json；FACE_ANCHORS.md",
+      "table": "audit-structure/AUDIT.tsv"
+    },
+    "source": "round5-pivot-attachment"
+  },
+  "A137": {
+    "archive_files_verified": 23,
+    "archive_hash": "2483a33742fc79dde20b04b0df5c298ee17c5d8a63734ae947636fd1e0870285",
+    "archived": "4a6abaca4a09244fcc245cc85956c5208968db67",
+    "excluded_exact": {
+      "LOCK": "667b4f29f4795dfdc50d97229d2914b5c4b868f6eb7a49ea01fe8069d1d3ada7",
+      "LOCK-RECTO": "833fa00ae7a4acd87665ba3c054db11c98ac552b10264ceff0c71f0271c406ab"
+    },
+    "initial": {
+      "row": "A137\tround6-colour-instructions\tarchived\t4a6abaca4a09244fcc245cc85956c5208968db67\t2483a33742fc79dde20b04b0df5c298ee17c5d8a63734ae947636fd1e0870285\t要再検証\t匿名切片29、色候補15に対し確実6・不確実5、対照書込み0/10。f2r.15は切片で3語を立証しない。赤の局所登録成功9/26のみ、正位置以上の暗さ536/999は独立pでない。ZL/RFだけが対象.14/.15を収録しRFは派生。GitはLOCK、LOCK-RECTO未収録でverify.py停止、元のハッシュ一致ローカルで29切片・5転写・999移動検算は成功。\ttext.json 五転写；registration.json；BLIND.md；verify.py（ローカル）成功；IMPORT.md",
+      "table": "audit-structure/AUDIT.tsv"
+    },
+    "source": "round6-colour-instructions"
+  },
+  "A141": {
+    "archive_files_verified": 8,
+    "archive_hash": "e4b8657f11756421dac1e17e373c76ecfb613cb4541daf6d8a720f0e3214a36d",
+    "archived": "49fac4658501cdadf8762fe1a7f43ae8e910bcc9",
+    "excluded_exact": {},
+    "initial": {
+      "row": "A141\tround6-marginal-references\tarchived\t49fac4658501cdadf8762fe1a7f43ae8e910bcc9\te4b8657f11756421dac1e17e373c76ecfb613cb4541daf6d8a720f0e3214a36d\t資料不足・ブロック\t照合値は再実行一致。Michigan本文→Chicago索引は2/2、索引取り違え0/2・別欄0/4は固定した2行内だけ、同じ冊子のI/VIは低解像度で未追認。MS408 f66r 15語枠＋34記号枠、f11v dd候補は同葉第5行だけ。だが対応物のあるnative参照鎖を得ず、役割の主検査は未成立。\tverify.py（固定Git＋ZL）・result.json一致；observations.json；MARK-POINTERS.md；f49v/f66r/f11v",
+      "table": "audit-structure/AUDIT.tsv"
+    },
+    "source": "round6-marginal-references"
+  },
+  "A145": {
+    "archive_files_verified": 13,
+    "archive_hash": "6c1b3363f732cbba998ca6d91f5e4afb1951e330c54fda10ed9dd35d3d117fb2",
+    "archived": "1edc3f565e2f004016a0395cb65e16cf7d74c8fe",
+    "excluded_exact": {
+      "BASELINE": "5dce9abee2da08c636dc19ebac582417646d0b46a8b76a2e7a7d4d0f6c627c6e",
+      "BEFORE-INK": "773c8066c685f55792a5560dbffcde0cf92034aceb4f271955c37c43306c63c1",
+      "outcomes.jsonl.gz": "e5079ec30fcc5069ff5ed15dc9338e06a2e5fa5819a5d1abc1df523d4dc6391b",
+      "ref-prediction.jsonl.gz": "5b4250170f75ed53e95103a6bf08dcd031916b71ae4de409ea758f6a5dab869e",
+      "vo-prediction.jsonl.gz": "05d6c6597c91b74fa12ade64c6643b7885fb045d1def055794bbbbdaf53344aa"
+    },
+    "initial": {
+      "row": "A145\tround7-lexical-seam\tarchived\t1edc3f565e2f004016a0395cb65e16cf7d74c8fe\t6c1b3363f732cbba998ca6d91f5e4afb1951e330c54fda10ed9dd35d3d117fb2\t要再検証\t既出8字列と同一試験内重複を排除。16,148予測・14,746幅が確定・確認主条件は同中心959枠/1,024対・6二つ折り、全点95％と独立の読解を混同しない。既知ドイツ語対照では改善、手稿写真R−Fは逆方向、W追加も基準未達。Gitの .jsonl.gz×3＋BEFORE-INK/BASELINE欠落で再実行不可、固定ハッシュを保つローカルの独立比較は成功。\tscores.json/quality,all；verify.py（ローカル）成功；protocol.md；IMPORT.md",
+      "table": "audit-structure/AUDIT.tsv"
+    },
+    "source": "round7-lexical-seam"
+  },
+  "A149": {
+    "archive_files_verified": 28,
+    "archive_hash": "8effdd8c7d3354738f182b1bde8289dae0fc5061de693bee53a32698bae9d23a",
+    "archived": "4472c026a1b4bb477b4322b288ed3430c2e332b1",
+    "excluded_exact": {
+      "factors.gz": "8a5e1ad67f2930ffb6142909708fbacb0e9e8cc414ed79f57663caa5ee61d67d"
+    },
+    "initial": {
+      "row": "A149\tround7-phrase-bound\tarchived\t4472c026a1b4bb477b4322b288ed3430c2e332b1\t8effdd8c7d3354738f182b1bde8289dae0fc5061de693bee53a32698bae9d23a\t要再検証\t90％以上、略号追加費8、不明記号最大4、各記号の固定写像の有限資料検査。180組の内訳39短／88LZ／14全域頻度／39窓上限を確認。ZLのM区画から独自にedyqokの476回を抽出、28被覆で3字上限421、総長上限19,537<29,298の論法を点検。Gitでは非負乗数のfactors.gzが欠落しREADME簡易再集計さえ停止。局所のハッシュ一致保存版でsummary.py --check成功、902証明書全部を原資料から新規生成したわけではない。\tsummary.json・proof-audit.json；streams.py,proof-audit.py；summary.py（ローカル）成功；IMPORT.md",
+      "table": "audit-structure/AUDIT.tsv"
+    },
+    "source": "round7-phrase-bound"
+  },
+  "A157": {
+    "archive_files_verified": 13,
+    "archive_hash": "09483f4c3ebf94120c5900a55886693402a0a138cc11e9c10bc6751ccb482719",
+    "archived": "1bcd0a7f7934edd2eba374d1c1c3c2d7dbde46b8",
+    "excluded_exact": {
+      "START": "9002a8ae6265f5f2127ddfc14587c723ad821d165817900b2aeac6c7ec440e97"
+    },
+    "initial": {
+      "row": "A157\tround9-bax-anchor\tarchived\t1bcd0a7f7934edd2eba374d1c1c3c2d7dbde46b8\t09483f4c3ebf94120c5900a55886693402a0a138cc11e9c10bc6751ccb482719\t要再検証\tBax図20の画像IDを再確認。右はLeiden 359/177aのTithymalos雌第2種、黒ヘレボルスの見出し355/175aと次頁。左Princeton 89/42aは目録1700–1767で、旧広報の15世紀と不一致のまま。これは同株2独立図という主張の再点検で、MS408植物同定全体の棄却でない。f3vの同形と後続葉への完全一致失敗を区別。ローカルaudit.py成功も、GitではREADME指定のSTART照合不能。\tfig20.json；origin.json；measure.json；audit.py（ローカル）成功；IMPORT.md；Leiden Or.289館資料",
+      "table": "audit-structure/AUDIT.tsv"
+    },
+    "source": "round9-bax-anchor"
+  }
+}

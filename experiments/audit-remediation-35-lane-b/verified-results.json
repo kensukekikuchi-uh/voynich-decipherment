@@ -1,0 +1,165 @@
+{
+  "archive_files_verified": 138,
+  "archive_receipt_snapshot": "e150475e34e5dde77b28dc25e6a00a5dc5b232ba",
+  "cases": {
+    "A024": {
+      "fixed_case_gate": {
+        "reason": "Neither plate has an L label. f8r.13 is a Pt without a leaf leader and is too far from either leaf blade.",
+        "same_role_pairs": 0,
+        "score": null,
+        "target_text_tested": false
+      },
+      "replay": {
+        "log_sha256": "bafe691d046bcc80b98fab81df66fd45f91aa6f48d4e6ffdb1f106addeea61b7",
+        "observed_markers": [
+          "same_role_pairs",
+          "target_text_tested"
+        ]
+      }
+    },
+    "A085": {
+      "raw_recreated": {
+        "clearance.json.gz": "2a17cf55ad665c03f14337d5a4987a3d140f498aacd865468f3deb2322bbe26c",
+        "margins.json.gz": "81e995dbb3eb0bb1078981fac7c355cf2451bba42192c4fdaecdf33afbbd96d6",
+        "measurements.json.gz": "d26e62085526eddabf7eb7bf1c7237f93176d0fe14d6ad55cc540fa0b5ffb557",
+        "stars.json": "77f449180b22e9908330a949e98a93a69ff4df8cee8395f33fed2aa4f0a567b8"
+      },
+      "replay": {
+        "log_sha256": "07cbd4bc21c610998e650323c3d14866183d6c8fe87fd1beb5d34e6ec66a5e8e",
+        "observed_markers": [
+          "23 sides",
+          "0/42 and 0/56",
+          "250/263"
+        ]
+      }
+    },
+    "A129": {
+      "optimistic_coverage": [
+        46,
+        29
+      ],
+      "optimistic_full_words": [
+        2,
+        0
+      ],
+      "other_leaf_test_run": false,
+      "replay": {
+        "log_sha256": "206656b5d5baadff210f2d69c119f7f1e7bc3f920da46232204fe1522c51dec9",
+        "observed_markers": [
+          "gate, crop SHA and contrast all matched"
+        ]
+      },
+      "secure_glyph_pairs_two_original_readers": 0
+    },
+    "A133": {
+      "blocked_asset_response_sha256": "73d9634708a52acd23689b50767bf2d3b6410c4a2ce0da46e95dfdd69be415b1",
+      "f70v1_raw_image_retrieved": false,
+      "f70v1_transmission_filename_confirmed": "Voynich_70v1+TX940IR_046_F.tif",
+      "replay": {
+        "log_sha256": "3323e422ce93198636727ddd7acea34f353d7a113cd4ba8afede35083deb8544",
+        "observed_markers": [
+          "source SHA, bleed, projected windows, dimple and MSI geometry all matched"
+        ]
+      },
+      "scorable_pivot_targets": 0
+    },
+    "A137": {
+      "image_register": {
+        "log_sha256": "1fb152f359faba73e37a2fc38c1269b3df5e7a70287afac326e68d7ef413008e",
+        "observed_markers": [
+          "red True 0.067645",
+          "unflipped False",
+          "green True",
+          "blue False",
+          "nLow': 536"
+        ]
+      },
+      "locks_and_original_images": {
+        "log_sha256": "82efde6fa5a6fee0c291f380408653c45d16ca3bb4003902ca67bd30d2675de7",
+        "observed_markers": [
+          "Both locks and published result verified",
+          "Ten Yale photograph SHA hashes exact."
+        ]
+      },
+      "transcripts_and_pixel_roi": {
+        "log_sha256": "1e66625a1ae6ee34644a5ce249191cc388224e42c583626aee46f966aecb79a6",
+        "observed_markers": [
+          "VT 5207",
+          "RF 5385",
+          "GC 5367",
+          "inkHeightQuartiles"
+        ]
+      }
+    },
+    "A141": {
+      "actual_ivtff_record_dd": "f11v.6",
+      "external_same_witness_rows_confirmed": 0,
+      "is_standalone_dd": false,
+      "physical_P0_rank_dd": 5,
+      "replay": {
+        "log_sha256": "9c8d34d24a1eb8d65f77fb97bcb338b6749633bb21bba8b3b1a27ccff14a1c9d",
+        "observed_markers": [
+          "Frozen result byte match"
+        ]
+      }
+    },
+    "A145": {
+      "predictors": {
+        "log_sha256": "b12441897facd37c40816495a35c031a6bd0df625ec88f4fdf76d73a25e3f899",
+        "observed_markers": [
+          "ReF prediction model and uncompressed ledger exact.",
+          "VMS prediction model and uncompressed ledger exact.",
+          "1024 {"
+        ]
+      },
+      "recalculated": {
+        "log_sha256": "a80364bb59351bccdc9eb14a17baf7a7858a05d5a5ee34b6cc579cee344f3371",
+        "observed_markers": [
+          "16148 site types",
+          "1024 pairs",
+          "R_vs_F -0.027475",
+          "867 pairs",
+          "confirmed: {'R_vs_F': False}"
+        ]
+      }
+    },
+    "A149": {
+      "certificate_file": "a149-certificate.json",
+      "derived": {
+        "log_sha256": "e40e97ef206d444df01f489a941ed3d9e8a3e0bba541eb15729896bc5562abff",
+        "observed_markers": [
+          "8a5e1ad67f2930ffb6142909708fbacb0e9e8cc414ed79f57663caa5ee61d67d"
+        ]
+      },
+      "integer_check": {
+        "log_sha256": "da7fe27c469685084e8be188addcaa890203adc740f4acf4d0e0c4f382af5015",
+        "observed_markers": [
+          "bounds': 902",
+          "covers': 849",
+          "bounds': 26",
+          "maxAny3gramInCovers': 421",
+          "sourceCount': 476"
+        ]
+      }
+    },
+    "A157": {
+      "alt_transliterations": {
+        "log_sha256": "5711a1e1c4a2fc2da7d17ba46b4e81c45e28b372888157e2872ab4652656d903",
+        "observed_markers": [
+          "OK: two published images"
+        ]
+      },
+      "text_and_asset_independent_replay": {
+        "log_sha256": "349f1ff387859b1e99310bfbd0bae1bc94da21a944538c9b35399e3e6d109c85",
+        "observed_markers": [
+          "P89': 0.6931",
+          "L359': 0.7392",
+          "L93': 0.3273",
+          "ZL3b-n.txt other H1 P0 94 72 6506"
+        ]
+      }
+    }
+  },
+  "cohort_archive": "d000f39b92bcbe8adba34e9676d1c8616de22814",
+  "previously_omitted_exact_files_recovered": 14
+}
