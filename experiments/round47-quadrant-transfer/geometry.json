@@ -1,0 +1,30 @@
+{
+ "order": ["N","E","S","W"],
+ "A": {
+  "folio":"f85r2", "image":"1006229", "size":[7754,3890],
+  "sha256":"dde619e85e35601b9206051389873f6cb092a17f04a8fcd02b32fe3961ea37ce",
+  "center":[1850,1725], "heads":[[1790,1225],[2310,1725],[1930,2275],[1330,1725]],
+  "role_lines":[[2,3,4,5,6],[7,8,9,10,11],[12,13,14,15,16,17],[18,19,20,21,22,23]],
+  "confirmed_isolated":[0,0,0,0],"uncertain_short_loci":[6],
+  "excluded_lines":[1,24]
+ },
+ "B": {
+  "folio":"f86v4", "image":"1006229", "size":[7754,3890],
+  "sha256":"dde619e85e35601b9206051389873f6cb092a17f04a8fcd02b32fe3961ea37ce",
+  "center":[4196,1725],"heads":[[4056,1196],[4740,1644],[4288,2381],[3618,2001]],
+  "uncertain_band_degrees":8, "box_center_radii":[790,1170],
+  "confirmed_isolated":[0,0,0,0],"circle_lines":[1,2,3,4],"excluded_lines":[5,6,7,8,9]
+ },
+ "H": {
+  "folio":"f67v2", "image":"1006195", "size":[5059,3753],
+  "sha256":"4799e8ebd8d968ea28dae919cfb86065566662b4e77c8b429d12e3e6e685638b",
+  "center":[1370,1400],"role_lines":[[3,4],[5,6],[7,8],[9,10]],
+  "has_confirmed_one_name_per_role":false,
+  "excluded_lines":[1,2,11,12,13,14,15,16,17,18,19,20,21,22]
+ },
+ "control": {
+  "W73_upper":[["N","ver"],["E","estas"],["S","autumnus"],["W","hyemps"]],
+  "W73_lower":[["N","estas"],["NE","ver"],["E","hyemps"],["SE","autumnus"]],
+  "W49":[["NE","ver"],["SE","hiemps"],["SW","autumpnus"],["NW","estas"]]
+ }
+}

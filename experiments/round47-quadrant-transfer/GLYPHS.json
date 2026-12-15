@@ -1,0 +1,90 @@
+{
+  "IT": {
+    "join": {
+      "role_exclusive_center": {
+        "D4_max": 2,
+        "D4_tied_candidates": 2,
+        "max_if_any_order": 2,
+        "max_unlocalized_but_in_same_annuli": 2
+      },
+      "unfiltered_flexible": {
+        "D4_max": 4,
+        "D4_tied_candidates": 8,
+        "max_if_any_order": 4,
+        "max_unlocalized_but_in_same_annuli": 4
+      }
+    },
+    "split": {
+      "role_exclusive_center": {
+        "D4_max": 2,
+        "D4_tied_candidates": 2,
+        "max_if_any_order": 2,
+        "max_unlocalized_but_in_same_annuli": 2
+      },
+      "unfiltered_flexible": {
+        "D4_max": 4,
+        "D4_tied_candidates": 8,
+        "max_if_any_order": 4,
+        "max_unlocalized_but_in_same_annuli": 4
+      }
+    },
+    "strict": {
+      "role_exclusive_center": {
+        "D4_max": 2,
+        "D4_tied_candidates": 2,
+        "max_if_any_order": 2,
+        "max_unlocalized_but_in_same_annuli": 2
+      },
+      "unfiltered_flexible": {
+        "D4_max": 4,
+        "D4_tied_candidates": 8,
+        "max_if_any_order": 4,
+        "max_unlocalized_but_in_same_annuli": 4
+      }
+    }
+  },
+  "ZL": {
+    "join": {
+      "role_exclusive_center": {
+        "D4_max": 1,
+        "D4_tied_candidates": 4,
+        "max_if_any_order": 2,
+        "max_unlocalized_but_in_same_annuli": 2
+      },
+      "unfiltered_flexible": {
+        "D4_max": 4,
+        "D4_tied_candidates": 3,
+        "max_if_any_order": 4,
+        "max_unlocalized_but_in_same_annuli": 4
+      }
+    },
+    "split": {
+      "role_exclusive_center": {
+        "D4_max": 2,
+        "D4_tied_candidates": 1,
+        "max_if_any_order": 2,
+        "max_unlocalized_but_in_same_annuli": 2
+      },
+      "unfiltered_flexible": {
+        "D4_max": 4,
+        "D4_tied_candidates": 6,
+        "max_if_any_order": 4,
+        "max_unlocalized_but_in_same_annuli": 4
+      }
+    },
+    "strict": {
+      "role_exclusive_center": {
+        "D4_max": 2,
+        "D4_tied_candidates": 1,
+        "max_if_any_order": 2,
+        "max_unlocalized_but_in_same_annuli": 2
+      },
+      "unfiltered_flexible": {
+        "D4_max": 4,
+        "D4_tied_candidates": 3,
+        "max_if_any_order": 4,
+        "max_unlocalized_but_in_same_annuli": 4
+      }
+    }
+  }
+}
