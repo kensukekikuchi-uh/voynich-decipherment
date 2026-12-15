@@ -1,0 +1,143 @@
+{
+  "toy": {
+    "compared_inputs": 18278,
+    "compared_outputs": 18278,
+    "nonempty_outputs": 18017,
+    "brief_examples": {
+      "kor": {
+        "(3, 3)": 1,
+        "(3, 2)": 1
+      },
+      "th": {
+        "(2, 2)": 1,
+        "(2, 1)": 1
+      },
+      "sh": {
+        "(2, 1)": 1
+      },
+      "shalom": {
+        "(6, 5)": 1
+      },
+      "theekar": {
+        "(8, 7)": 1,
+        "(9, 7)": 1,
+        "(8, 6)": 1,
+        "(9, 6)": 1
+      }
+    }
+  },
+  "author": {
+    "sha": "f0a1383586cad2c126130ed8a5fc7593562976394e64d1e07268b101bbde7da5",
+    "letters": 1842,
+    "printed_types": 19,
+    "alphabet": "acdefghiklmnoprstyz",
+    "max_inventory_by_singletons": 25,
+    "requested_letters": 1914,
+    "requested_units": 1650,
+    "unrestricted": {
+      "total": 19246976706688548246163661003046366923092992717600,
+      "minmax_raw_minmax_units": [
+        1846,
+        2010,
+        1649,
+        1793
+      ],
+      "n_factors": 373
+    },
+    "dictionary": {
+      "total": 194617600085349233113353027808813608428370,
+      "minmax_raw_minmax_units": [
+        1846,
+        2010,
+        1649,
+        1793
+      ],
+      "n_factors": 283
+    }
+  },
+  "known": {
+    "sha": "1e269b1d928dabee84992b9f07ecaf306e86d71a6132095f51c16023a9cf5dce",
+    "letters": 1845,
+    "printed_types": 19,
+    "alphabet": "acdefghiklmnoprstyz",
+    "max_inventory_by_singletons": 25,
+    "requested_letters": 1914,
+    "requested_units": 1658,
+    "unrestricted": {
+      "total": 1189737114321003492352096681344596327218783538708305188000,
+      "minmax_raw_minmax_units": [
+        1848,
+        2013,
+        1652,
+        1796
+      ],
+      "n_factors": 367
+    },
+    "dictionary": {
+      "total": 12992696069995727193482952332431292195865075290500,
+      "minmax_raw_minmax_units": [
+        1848,
+        2013,
+        1652,
+        1796
+      ],
+      "n_factors": 283
+    }
+  },
+  "diagnostics": {
+    "printed_affixes_nonempty": {
+      "prefix": {
+        "tho": 26,
+        "ota": 18,
+        "kok": 17
+      },
+      "suffix": {
+        "aly": 24,
+        "iin": 22,
+        "hol": 14
+      }
+    },
+    "standalone_iin": 5,
+    "positions_kor": [
+      [
+        1,
+        1,
+        "kor"
+      ],
+      [
+        5,
+        1,
+        "qor"
+      ]
+    ],
+    "test_nonreversibility": [
+      [
+        "kor",
+        "kor"
+      ],
+      [
+        "qor",
+        "kor"
+      ],
+      [
+        "th",
+        "th"
+      ],
+      [
+        "ch",
+        "th"
+      ],
+      [
+        "sh",
+        "sh"
+      ]
+    ],
+    "standalone_shalom": [
+      [
+        4,
+        4,
+        "shalom"
+      ]
+    ]
+  }
+}

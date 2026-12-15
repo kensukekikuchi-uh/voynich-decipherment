@@ -1,0 +1,2139 @@
+{
+  "eval": {
+    "P2": [
+      {
+        "score": {
+          "predicted_sha": "224475dff9d27d4e5d95f12eedd62b067e28bd2c2a98d192d0542c0430c7d8c7",
+          "target_sha": "5585027a4d55bbefd93d4f87ffef7f7599cf6cf3227ce418169660040849ef98",
+          "exact_lines": 8,
+          "lines": 10,
+          "exact_without_spaces": 9,
+          "word_edits": 3,
+          "words_predict": 93,
+          "words_target": 94,
+          "same_position_words": 88,
+          "same_position_den": 94,
+          "unequal": [
+            {
+              "row": 23,
+              "n_pred": 9,
+              "n_print": 10,
+              "edit": 2,
+              "hash_pred": "0f6873465382f86d2b0c02690f3cbd866ef541c556da4dd46624d1862a871de9",
+              "hash_print": "db112f4756c083ab1ef18a1ae68141ebbf4ac70f012cdec7bc5122c0694ae33f",
+              "equal_wo_spaces": true
+            },
+            {
+              "row": 24,
+              "n_pred": 8,
+              "n_print": 8,
+              "edit": 1,
+              "hash_pred": "59fcf2097ca82f813ef4ebb9c5009ca8f7b24993ef6df3e80468588adf4b127c",
+              "hash_print": "a9dd3a25f6932561a09512b4229ecec9ceb0424d34e32cd87cad46822f4802ed",
+              "equal_wo_spaces": false
+            }
+          ]
+        },
+        "editions": {
+          "ITjoin": 722,
+          "ITsplit": 722,
+          "VTjoin": 722,
+          "VTsplit": 722
+        }
+      }
+    ],
+    "P3_descriptive": [
+      {
+        "score": {
+          "predicted_sha": "d0ed15d3396a0cc7ca1c30dc2e7da9f1be4fa7ddb7d8e0f1be74c30d270cf38d",
+          "target_sha": "ade78d019baaf5541be34ba889cf33f0271b2edc9327bbbd1fd22e1f197e056c",
+          "exact_lines": 12,
+          "lines": 16,
+          "exact_without_spaces": 13,
+          "word_edits": 5,
+          "words_predict": 136,
+          "words_target": 137,
+          "same_position_words": 132,
+          "same_position_den": 137,
+          "unequal": [
+            {
+              "row": 33,
+              "n_pred": 8,
+              "n_print": 8,
+              "edit": 1,
+              "hash_pred": "123a82b6454c4c9fa080110fe87d4b070d64b49f1ea6ffe968757c1be29e1c8f",
+              "hash_print": "03d7d830c747b92e1d75d7b7e106e82cf06c7c9d38f508fcdedf6b30079767f8",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 36,
+              "n_pred": 7,
+              "n_print": 7,
+              "edit": 1,
+              "hash_pred": "833079a3945fa92d5be9bc40d2484b16a4ed28e373e1e37106436c2553086e2b",
+              "hash_print": "5cd119e479826cc46059edee4de0c8c0c1f932910cd51dbeeeb519eac3c8c5b5",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 39,
+              "n_pred": 9,
+              "n_print": 9,
+              "edit": 1,
+              "hash_pred": "33fba4f5bc937be6bad254d409a437ea0def13ef758d33d1694fe2b58ca84362",
+              "hash_print": "26d37c7785d7fff1958d551d7c1e80d6b582f8d9db1d66794172eae015c842ae",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 41,
+              "n_pred": 5,
+              "n_print": 6,
+              "edit": 2,
+              "hash_pred": "0199212748f0f112cdcdd77ed583616a767a0a5214fa9d4def86873e7b61532d",
+              "hash_print": "f2b8fd74ab0fcc103b818d62cac8596b960df44b3cc9d5beee0c3ca5d8feb4d1",
+              "equal_wo_spaces": true
+            }
+          ]
+        },
+        "editions": {
+          "ITjoin": 722,
+          "ITsplit": 722,
+          "VTjoin": 722,
+          "VTsplit": 722
+        }
+      }
+    ],
+    "entire_descriptive": [
+      {
+        "score": {
+          "predicted_sha": "1e269b1d928dabee84992b9f07ecaf306e86d71a6132095f51c16023a9cf5dce",
+          "target_sha": "f0a1383586cad2c126130ed8a5fc7593562976394e64d1e07268b101bbde7da5",
+          "exact_lines": 32,
+          "lines": 41,
+          "exact_without_spaces": 37,
+          "word_edits": 16,
+          "words_predict": 367,
+          "words_target": 373,
+          "same_position_words": 335,
+          "same_position_den": 373,
+          "unequal": [
+            {
+              "row": 3,
+              "n_pred": 8,
+              "n_print": 9,
+              "edit": 2,
+              "hash_pred": "598c55b3d963a4d7155dcda2401b2688d540508bec1cbd565b7a7bf18e5f9e35",
+              "hash_print": "9fb837e616b14e04c844d1831c92f3e00093faa81bd3a5b613dc982924352f84",
+              "equal_wo_spaces": true
+            },
+            {
+              "row": 7,
+              "n_pred": 10,
+              "n_print": 12,
+              "edit": 4,
+              "hash_pred": "3f1d830f925a92f36304c8c236206c4e0b991c33613b9961aa53f8857b9bd5c5",
+              "hash_print": "0757754bd4081c84f3030839a681279ab0850573a20f02d5258b7cfaf72188b9",
+              "equal_wo_spaces": true
+            },
+            {
+              "row": 9,
+              "n_pred": 9,
+              "n_print": 10,
+              "edit": 2,
+              "hash_pred": "818b2a82c02ecdfbfe1f385d84923806e056d3e98fab241a224bdeae5b61d80d",
+              "hash_print": "1b43f773c3e6d638a19ee1a7a28e75e20e3e42c74ac5b2061c728cf60bc135d7",
+              "equal_wo_spaces": true
+            },
+            {
+              "row": 23,
+              "n_pred": 9,
+              "n_print": 10,
+              "edit": 2,
+              "hash_pred": "0f6873465382f86d2b0c02690f3cbd866ef541c556da4dd46624d1862a871de9",
+              "hash_print": "db112f4756c083ab1ef18a1ae68141ebbf4ac70f012cdec7bc5122c0694ae33f",
+              "equal_wo_spaces": true
+            },
+            {
+              "row": 24,
+              "n_pred": 8,
+              "n_print": 8,
+              "edit": 1,
+              "hash_pred": "59fcf2097ca82f813ef4ebb9c5009ca8f7b24993ef6df3e80468588adf4b127c",
+              "hash_print": "a9dd3a25f6932561a09512b4229ecec9ceb0424d34e32cd87cad46822f4802ed",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 33,
+              "n_pred": 8,
+              "n_print": 8,
+              "edit": 1,
+              "hash_pred": "123a82b6454c4c9fa080110fe87d4b070d64b49f1ea6ffe968757c1be29e1c8f",
+              "hash_print": "03d7d830c747b92e1d75d7b7e106e82cf06c7c9d38f508fcdedf6b30079767f8",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 36,
+              "n_pred": 7,
+              "n_print": 7,
+              "edit": 1,
+              "hash_pred": "833079a3945fa92d5be9bc40d2484b16a4ed28e373e1e37106436c2553086e2b",
+              "hash_print": "5cd119e479826cc46059edee4de0c8c0c1f932910cd51dbeeeb519eac3c8c5b5",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 39,
+              "n_pred": 9,
+              "n_print": 9,
+              "edit": 1,
+              "hash_pred": "33fba4f5bc937be6bad254d409a437ea0def13ef758d33d1694fe2b58ca84362",
+              "hash_print": "26d37c7785d7fff1958d551d7c1e80d6b582f8d9db1d66794172eae015c842ae",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 41,
+              "n_pred": 5,
+              "n_print": 6,
+              "edit": 2,
+              "hash_pred": "0199212748f0f112cdcdd77ed583616a767a0a5214fa9d4def86873e7b61532d",
+              "hash_print": "f2b8fd74ab0fcc103b818d62cac8596b960df44b3cc9d5beee0c3ca5d8feb4d1",
+              "equal_wo_spaces": true
+            }
+          ]
+        },
+        "editions": {
+          "ITjoin": 722,
+          "ITsplit": 722,
+          "VTjoin": 722,
+          "VTsplit": 722
+        }
+      }
+    ],
+    "control_P2": [
+      {
+        "score": {
+          "predicted_sha": "224475dff9d27d4e5d95f12eedd62b067e28bd2c2a98d192d0542c0430c7d8c7",
+          "target_sha": "224475dff9d27d4e5d95f12eedd62b067e28bd2c2a98d192d0542c0430c7d8c7",
+          "exact_lines": 10,
+          "lines": 10,
+          "exact_without_spaces": 10,
+          "word_edits": 0,
+          "words_predict": 93,
+          "words_target": 93,
+          "same_position_words": 93,
+          "same_position_den": 93,
+          "unequal": []
+        },
+        "editions": {
+          "ITjoin": 722,
+          "ITsplit": 722,
+          "VTjoin": 722,
+          "VTsplit": 722
+        }
+      }
+    ],
+    "control_P2_shuffled": [
+      {
+        "score": {
+          "predicted_sha": "224475dff9d27d4e5d95f12eedd62b067e28bd2c2a98d192d0542c0430c7d8c7",
+          "target_sha": "04ca8e32ca556dbe35b8f3fcaea4cb943d7145fe8e998cdd5c42a2d3bdc5da8a",
+          "exact_lines": 0,
+          "lines": 10,
+          "exact_without_spaces": 0,
+          "word_edits": 75,
+          "words_predict": 93,
+          "words_target": 93,
+          "same_position_words": 10,
+          "same_position_den": 93,
+          "unequal": [
+            {
+              "row": 16,
+              "n_pred": 10,
+              "n_print": 10,
+              "edit": 9,
+              "hash_pred": "f6b2c980c5ae6fe5e3af34a23a80200ade335dd8d38a68adcad916d2384cea1e",
+              "hash_print": "6a9345809c3060fe1e10e217e65f5cac977616ffa486e1dc9b1216f267782bd0",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 17,
+              "n_pred": 10,
+              "n_print": 10,
+              "edit": 8,
+              "hash_pred": "6ebbd76e5ea3c873c8e1c703e083f76e3843bf66f081e30a0ab57b195b0807d3",
+              "hash_print": "4965f5674202378f0bfeeae56241b3c5c3bef2e9dbdac26e8297700f5639f126",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 18,
+              "n_pred": 10,
+              "n_print": 10,
+              "edit": 9,
+              "hash_pred": "d510683edf0213941c53a3da478e9c4ea4108220c6b1c94ebed52f539e546897",
+              "hash_print": "b4bacf24a716b160ddff5677c9aed8ce248326de5e5069e95bab57b54fd8458f",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 19,
+              "n_pred": 10,
+              "n_print": 10,
+              "edit": 8,
+              "hash_pred": "4f086485a7580f5afa4ca70a6465ccde8caa7034a5d79540887202b0f8722c71",
+              "hash_print": "93a3fdb3158a0a7a7a484b13c1b666e8eab731866d13b2455ea83e2e602b0141",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 20,
+              "n_pred": 9,
+              "n_print": 9,
+              "edit": 9,
+              "hash_pred": "4508dd0510f2bc1e9a461cbf8cb0be320cfbf37266a76d3d0a7ef706aad02a7d",
+              "hash_print": "600657866959d558ed715df8f1f418106ab0ff8dc31a1e73bcce76e92fcb5ae2",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 21,
+              "n_pred": 10,
+              "n_print": 10,
+              "edit": 7,
+              "hash_pred": "9f2e6d075bb27fffe1e21e4f4fd9d9283346c7cfb404805a6a99efb8dcf1a741",
+              "hash_print": "2e5f22f1a14e0a4419c953c81f5750f8dd5d41cd738b2b9b905713bf05d4f18c",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 22,
+              "n_pred": 10,
+              "n_print": 10,
+              "edit": 7,
+              "hash_pred": "20ebc84d0d224f82435ecad0b721ab23f94ef52f1bc65e5599281830c98f091d",
+              "hash_print": "2e64e845554d7ca7348dd7827b863a5c93a6c008b89df630a40553ff37140b58",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 23,
+              "n_pred": 9,
+              "n_print": 9,
+              "edit": 7,
+              "hash_pred": "0f6873465382f86d2b0c02690f3cbd866ef541c556da4dd46624d1862a871de9",
+              "hash_print": "07d80eb8004e99ef83d644df4173ff9e14b85cbf20dbdf5884eebe149102351d",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 24,
+              "n_pred": 8,
+              "n_print": 8,
+              "edit": 7,
+              "hash_pred": "59fcf2097ca82f813ef4ebb9c5009ca8f7b24993ef6df3e80468588adf4b127c",
+              "hash_print": "75b6fae29d072ce5499447ed5c62e86e93d949cf8ea1ce593252b9d884b08e86",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 25,
+              "n_pred": 7,
+              "n_print": 7,
+              "edit": 4,
+              "hash_pred": "8247078b344028d99581d5d9c4e07270103bfcd7ba9c320a76acb0a67272fad3",
+              "hash_print": "cc9edd62b4d6128480743327a33cf2d549ade93f44e2fcdea09f1c26c521bd84",
+              "equal_wo_spaces": false
+            }
+          ]
+        },
+        "editions": {
+          "ITjoin": 722,
+          "ITsplit": 722,
+          "VTjoin": 722,
+          "VTsplit": 722
+        }
+      }
+    ],
+    "printed_P2_shuffled": [
+      {
+        "score": {
+          "predicted_sha": "224475dff9d27d4e5d95f12eedd62b067e28bd2c2a98d192d0542c0430c7d8c7",
+          "target_sha": "d840787b2f878cdd6cd78c613bd1a30ba8defba556144e41667bb987833d2772",
+          "exact_lines": 0,
+          "lines": 10,
+          "exact_without_spaces": 0,
+          "word_edits": 76,
+          "words_predict": 93,
+          "words_target": 94,
+          "same_position_words": 12,
+          "same_position_den": 94,
+          "unequal": [
+            {
+              "row": 16,
+              "n_pred": 10,
+              "n_print": 10,
+              "edit": 9,
+              "hash_pred": "f6b2c980c5ae6fe5e3af34a23a80200ade335dd8d38a68adcad916d2384cea1e",
+              "hash_print": "6a9345809c3060fe1e10e217e65f5cac977616ffa486e1dc9b1216f267782bd0",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 17,
+              "n_pred": 10,
+              "n_print": 10,
+              "edit": 8,
+              "hash_pred": "6ebbd76e5ea3c873c8e1c703e083f76e3843bf66f081e30a0ab57b195b0807d3",
+              "hash_print": "4965f5674202378f0bfeeae56241b3c5c3bef2e9dbdac26e8297700f5639f126",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 18,
+              "n_pred": 10,
+              "n_print": 10,
+              "edit": 9,
+              "hash_pred": "d510683edf0213941c53a3da478e9c4ea4108220c6b1c94ebed52f539e546897",
+              "hash_print": "b4bacf24a716b160ddff5677c9aed8ce248326de5e5069e95bab57b54fd8458f",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 19,
+              "n_pred": 10,
+              "n_print": 10,
+              "edit": 8,
+              "hash_pred": "4f086485a7580f5afa4ca70a6465ccde8caa7034a5d79540887202b0f8722c71",
+              "hash_print": "93a3fdb3158a0a7a7a484b13c1b666e8eab731866d13b2455ea83e2e602b0141",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 20,
+              "n_pred": 9,
+              "n_print": 9,
+              "edit": 9,
+              "hash_pred": "4508dd0510f2bc1e9a461cbf8cb0be320cfbf37266a76d3d0a7ef706aad02a7d",
+              "hash_print": "600657866959d558ed715df8f1f418106ab0ff8dc31a1e73bcce76e92fcb5ae2",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 21,
+              "n_pred": 10,
+              "n_print": 10,
+              "edit": 7,
+              "hash_pred": "9f2e6d075bb27fffe1e21e4f4fd9d9283346c7cfb404805a6a99efb8dcf1a741",
+              "hash_print": "2e5f22f1a14e0a4419c953c81f5750f8dd5d41cd738b2b9b905713bf05d4f18c",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 22,
+              "n_pred": 10,
+              "n_print": 10,
+              "edit": 7,
+              "hash_pred": "20ebc84d0d224f82435ecad0b721ab23f94ef52f1bc65e5599281830c98f091d",
+              "hash_print": "2e64e845554d7ca7348dd7827b863a5c93a6c008b89df630a40553ff37140b58",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 23,
+              "n_pred": 9,
+              "n_print": 10,
+              "edit": 8,
+              "hash_pred": "0f6873465382f86d2b0c02690f3cbd866ef541c556da4dd46624d1862a871de9",
+              "hash_print": "5141e2d43a1a5ecfe47b49d69bb80bdc14aa7a0972e58736c2b2d9802875073b",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 24,
+              "n_pred": 8,
+              "n_print": 8,
+              "edit": 7,
+              "hash_pred": "59fcf2097ca82f813ef4ebb9c5009ca8f7b24993ef6df3e80468588adf4b127c",
+              "hash_print": "562aba22ba2cf0eb9562a81d670ce0c2e1eb8dc76646ac3b5a75e907be70f0bc",
+              "equal_wo_spaces": false
+            },
+            {
+              "row": 25,
+              "n_pred": 7,
+              "n_print": 7,
+              "edit": 4,
+              "hash_pred": "8247078b344028d99581d5d9c4e07270103bfcd7ba9c320a76acb0a67272fad3",
+              "hash_print": "cc9edd62b4d6128480743327a33cf2d549ade93f44e2fcdea09f1c26c521bd84",
+              "equal_wo_spaces": false
+            }
+          ]
+        },
+        "editions": {
+          "ITjoin": 722,
+          "ITsplit": 722,
+          "VTjoin": 722,
+          "VTsplit": 722
+        }
+      }
+    ]
+  },
+  "input": {
+    "ZLsplit": {
+      "words": 378,
+      "chars": 1963,
+      "units": 1706,
+      "unit_types": 37,
+      "raw_types": 32,
+      "letters_only": 1922,
+      "marked_forms": 13,
+      "unit_inventory": {
+        "'": 1,
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        ":": 9,
+        ";": 1,
+        "?": 2,
+        "@": 1,
+        "[": 9,
+        "]": 9,
+        "a": 234,
+        "ai": 45,
+        "c": 7,
+        "ch": 109,
+        "ck": 5,
+        "d": 85,
+        "e": 68,
+        "ee": 18,
+        "f": 6,
+        "g": 1,
+        "h": 12,
+        "i": 31,
+        "k": 75,
+        "l": 212,
+        "m": 31,
+        "n": 30,
+        "o": 215,
+        "p": 15,
+        "qo": 29,
+        "r": 112,
+        "s": 31,
+        "sh": 51,
+        "t": 82,
+        "y": 160,
+        "z": 1,
+        "{": 3,
+        "}": 3
+      }
+    },
+    "ZLjoin": {
+      "words": 344,
+      "chars": 1963,
+      "units": 1706,
+      "unit_types": 37,
+      "raw_types": 32,
+      "letters_only": 1922,
+      "marked_forms": 13,
+      "unit_inventory": {
+        "'": 1,
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        ":": 9,
+        ";": 1,
+        "?": 2,
+        "@": 1,
+        "[": 9,
+        "]": 9,
+        "a": 234,
+        "ai": 45,
+        "c": 7,
+        "ch": 109,
+        "ck": 5,
+        "d": 85,
+        "e": 68,
+        "ee": 18,
+        "f": 6,
+        "g": 1,
+        "h": 12,
+        "i": 31,
+        "k": 75,
+        "l": 212,
+        "m": 31,
+        "n": 30,
+        "o": 215,
+        "p": 15,
+        "qo": 29,
+        "r": 112,
+        "s": 31,
+        "sh": 51,
+        "t": 82,
+        "y": 160,
+        "z": 1,
+        "{": 3,
+        "}": 3
+      }
+    },
+    "ITsplit": {
+      "words": 367,
+      "chars": 1914,
+      "units": 1658,
+      "unit_types": 25,
+      "raw_types": 20,
+      "letters_only": 1914,
+      "marked_forms": 0,
+      "unit_inventory": {
+        "a": 233,
+        "ai": 45,
+        "c": 8,
+        "ch": 109,
+        "ck": 6,
+        "d": 85,
+        "e": 68,
+        "ee": 18,
+        "f": 5,
+        "g": 1,
+        "h": 12,
+        "i": 30,
+        "k": 73,
+        "l": 212,
+        "m": 31,
+        "n": 30,
+        "o": 213,
+        "p": 17,
+        "qo": 29,
+        "r": 112,
+        "s": 28,
+        "sh": 49,
+        "t": 82,
+        "y": 161,
+        "z": 1
+      }
+    },
+    "ITjoin": {
+      "words": 367,
+      "chars": 1914,
+      "units": 1658,
+      "unit_types": 25,
+      "raw_types": 20,
+      "letters_only": 1914,
+      "marked_forms": 0,
+      "unit_inventory": {
+        "a": 233,
+        "ai": 45,
+        "c": 8,
+        "ch": 109,
+        "ck": 6,
+        "d": 85,
+        "e": 68,
+        "ee": 18,
+        "f": 5,
+        "g": 1,
+        "h": 12,
+        "i": 30,
+        "k": 73,
+        "l": 212,
+        "m": 31,
+        "n": 30,
+        "o": 213,
+        "p": 17,
+        "qo": 29,
+        "r": 112,
+        "s": 28,
+        "sh": 49,
+        "t": 82,
+        "y": 161,
+        "z": 1
+      }
+    },
+    "RFsplit": {
+      "words": 372,
+      "chars": 1917,
+      "units": 1660,
+      "unit_types": 25,
+      "raw_types": 20,
+      "letters_only": 1917,
+      "marked_forms": 0,
+      "unit_inventory": {
+        "a": 231,
+        "ai": 45,
+        "c": 7,
+        "ch": 107,
+        "ck": 5,
+        "d": 84,
+        "e": 69,
+        "ee": 19,
+        "f": 6,
+        "g": 2,
+        "h": 12,
+        "i": 32,
+        "j": 2,
+        "k": 74,
+        "l": 212,
+        "m": 30,
+        "n": 30,
+        "o": 215,
+        "p": 15,
+        "qo": 29,
+        "r": 110,
+        "s": 29,
+        "sh": 52,
+        "t": 83,
+        "y": 160
+      }
+    },
+    "RFjoin": {
+      "words": 369,
+      "chars": 1917,
+      "units": 1660,
+      "unit_types": 25,
+      "raw_types": 20,
+      "letters_only": 1917,
+      "marked_forms": 0,
+      "unit_inventory": {
+        "a": 231,
+        "ai": 45,
+        "c": 7,
+        "ch": 107,
+        "ck": 5,
+        "d": 84,
+        "e": 69,
+        "ee": 19,
+        "f": 6,
+        "g": 2,
+        "h": 12,
+        "i": 32,
+        "j": 2,
+        "k": 74,
+        "l": 212,
+        "m": 30,
+        "n": 30,
+        "o": 215,
+        "p": 15,
+        "qo": 29,
+        "r": 110,
+        "s": 29,
+        "sh": 52,
+        "t": 83,
+        "y": 160
+      }
+    },
+    "VTsplit": {
+      "words": 367,
+      "chars": 1914,
+      "units": 1658,
+      "unit_types": 25,
+      "raw_types": 20,
+      "letters_only": 1914,
+      "marked_forms": 0,
+      "unit_inventory": {
+        "a": 233,
+        "ai": 45,
+        "c": 8,
+        "ch": 109,
+        "ck": 6,
+        "d": 85,
+        "e": 68,
+        "ee": 18,
+        "f": 5,
+        "g": 1,
+        "h": 12,
+        "i": 30,
+        "k": 73,
+        "l": 212,
+        "m": 31,
+        "n": 30,
+        "o": 213,
+        "p": 17,
+        "qo": 29,
+        "r": 112,
+        "s": 28,
+        "sh": 49,
+        "t": 82,
+        "y": 161,
+        "z": 1
+      }
+    },
+    "VTjoin": {
+      "words": 367,
+      "chars": 1914,
+      "units": 1658,
+      "unit_types": 25,
+      "raw_types": 20,
+      "letters_only": 1914,
+      "marked_forms": 0,
+      "unit_inventory": {
+        "a": 233,
+        "ai": 45,
+        "c": 8,
+        "ch": 109,
+        "ck": 6,
+        "d": 85,
+        "e": 68,
+        "ee": 18,
+        "f": 5,
+        "g": 1,
+        "h": 12,
+        "i": 30,
+        "k": 73,
+        "l": 212,
+        "m": 31,
+        "n": 30,
+        "o": 213,
+        "p": 17,
+        "qo": 29,
+        "r": 112,
+        "s": 28,
+        "sh": 49,
+        "t": 82,
+        "y": 161,
+        "z": 1
+      }
+    }
+  },
+  "boundary_witnesses": {
+    "ITsplit": [
+      {
+        "row": 3,
+        "equal_letters": true,
+        "extra_in_print": [
+          12
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 7,
+        "equal_letters": true,
+        "extra_in_print": [
+          8,
+          22
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 9,
+        "equal_letters": true,
+        "extra_in_print": [
+          15
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 23,
+        "equal_letters": true,
+        "extra_in_print": [
+          31
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 24,
+        "equal_letters": false,
+        "extra_in_print": [
+          30,
+          35
+        ],
+        "extra_in_pred": [
+          31,
+          36
+        ]
+      },
+      {
+        "row": 33,
+        "equal_letters": false,
+        "extra_in_print": [
+          33,
+          39,
+          44
+        ],
+        "extra_in_pred": [
+          34,
+          40,
+          45
+        ]
+      },
+      {
+        "row": 36,
+        "equal_letters": false,
+        "extra_in_print": [],
+        "extra_in_pred": []
+      },
+      {
+        "row": 39,
+        "equal_letters": false,
+        "extra_in_print": [],
+        "extra_in_pred": []
+      },
+      {
+        "row": 41,
+        "equal_letters": true,
+        "extra_in_print": [
+          23
+        ],
+        "extra_in_pred": []
+      }
+    ],
+    "ITjoin": [
+      {
+        "row": 3,
+        "equal_letters": true,
+        "extra_in_print": [
+          12
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 7,
+        "equal_letters": true,
+        "extra_in_print": [
+          8,
+          22
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 9,
+        "equal_letters": true,
+        "extra_in_print": [
+          15
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 23,
+        "equal_letters": true,
+        "extra_in_print": [
+          31
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 24,
+        "equal_letters": false,
+        "extra_in_print": [
+          30,
+          35
+        ],
+        "extra_in_pred": [
+          31,
+          36
+        ]
+      },
+      {
+        "row": 33,
+        "equal_letters": false,
+        "extra_in_print": [
+          33,
+          39,
+          44
+        ],
+        "extra_in_pred": [
+          34,
+          40,
+          45
+        ]
+      },
+      {
+        "row": 36,
+        "equal_letters": false,
+        "extra_in_print": [],
+        "extra_in_pred": []
+      },
+      {
+        "row": 39,
+        "equal_letters": false,
+        "extra_in_print": [],
+        "extra_in_pred": []
+      },
+      {
+        "row": 41,
+        "equal_letters": true,
+        "extra_in_print": [
+          23
+        ],
+        "extra_in_pred": []
+      }
+    ],
+    "VTsplit": [
+      {
+        "row": 3,
+        "equal_letters": true,
+        "extra_in_print": [
+          12
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 7,
+        "equal_letters": true,
+        "extra_in_print": [
+          8,
+          22
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 9,
+        "equal_letters": true,
+        "extra_in_print": [
+          15
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 23,
+        "equal_letters": true,
+        "extra_in_print": [
+          31
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 24,
+        "equal_letters": false,
+        "extra_in_print": [
+          30,
+          35
+        ],
+        "extra_in_pred": [
+          31,
+          36
+        ]
+      },
+      {
+        "row": 33,
+        "equal_letters": false,
+        "extra_in_print": [
+          33,
+          39,
+          44
+        ],
+        "extra_in_pred": [
+          34,
+          40,
+          45
+        ]
+      },
+      {
+        "row": 36,
+        "equal_letters": false,
+        "extra_in_print": [],
+        "extra_in_pred": []
+      },
+      {
+        "row": 39,
+        "equal_letters": false,
+        "extra_in_print": [],
+        "extra_in_pred": []
+      },
+      {
+        "row": 41,
+        "equal_letters": true,
+        "extra_in_print": [
+          23
+        ],
+        "extra_in_pred": []
+      }
+    ],
+    "VTjoin": [
+      {
+        "row": 3,
+        "equal_letters": true,
+        "extra_in_print": [
+          12
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 7,
+        "equal_letters": true,
+        "extra_in_print": [
+          8,
+          22
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 9,
+        "equal_letters": true,
+        "extra_in_print": [
+          15
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 23,
+        "equal_letters": true,
+        "extra_in_print": [
+          31
+        ],
+        "extra_in_pred": []
+      },
+      {
+        "row": 24,
+        "equal_letters": false,
+        "extra_in_print": [
+          30,
+          35
+        ],
+        "extra_in_pred": [
+          31,
+          36
+        ]
+      },
+      {
+        "row": 33,
+        "equal_letters": false,
+        "extra_in_print": [
+          33,
+          39,
+          44
+        ],
+        "extra_in_pred": [
+          34,
+          40,
+          45
+        ]
+      },
+      {
+        "row": 36,
+        "equal_letters": false,
+        "extra_in_print": [],
+        "extra_in_pred": []
+      },
+      {
+        "row": 39,
+        "equal_letters": false,
+        "extra_in_print": [],
+        "extra_in_pred": []
+      },
+      {
+        "row": 41,
+        "equal_letters": true,
+        "extra_in_print": [
+          23
+        ],
+        "extra_in_pred": []
+      }
+    ]
+  },
+  "raw_anchors": {
+    "ITsplit": {
+      "root": {
+        "dal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 9
+        },
+        "kal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 1
+        },
+        "thal": {
+          "overlap_inside_words": 0,
+          "nonoverlap_inside_words": 0,
+          "containing_words": 0,
+          "whole_words": 0
+        },
+        "otal": {
+          "overlap_inside_words": 12,
+          "nonoverlap_inside_words": 12,
+          "containing_words": 12,
+          "whole_words": 4
+        },
+        "shol": {
+          "overlap_inside_words": 9,
+          "nonoverlap_inside_words": 9,
+          "containing_words": 9,
+          "whole_words": 2
+        },
+        "shar": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 2
+        },
+        "alam": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 1
+        },
+        "kor": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 1
+        },
+        "tham": {
+          "overlap_inside_words": 1,
+          "nonoverlap_inside_words": 1,
+          "containing_words": 1,
+          "whole_words": 0
+        },
+        "theol": {
+          "overlap_inside_words": 0,
+          "nonoverlap_inside_words": 0,
+          "containing_words": 0,
+          "whole_words": 0
+        },
+        "dam": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 0
+        },
+        "daly": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 1
+        },
+        "arar": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 0
+        },
+        "shalom": {
+          "overlap_inside_words": 1,
+          "nonoverlap_inside_words": 1,
+          "containing_words": 1,
+          "whole_words": 1
+        }
+      },
+      "suffix": {
+        "aly": 24,
+        "iin": 27,
+        "hol": 12
+      },
+      "prefix": {
+        "tho": 0,
+        "ota": 19,
+        "kok": 0
+      },
+      "match_count_of_14": {
+        "overlap_inside_words": 9,
+        "nonoverlap_inside_words": 9,
+        "containing_words": 9,
+        "whole_words": 1
+      }
+    },
+    "ITjoin": {
+      "root": {
+        "dal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 9
+        },
+        "kal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 1
+        },
+        "thal": {
+          "overlap_inside_words": 0,
+          "nonoverlap_inside_words": 0,
+          "containing_words": 0,
+          "whole_words": 0
+        },
+        "otal": {
+          "overlap_inside_words": 12,
+          "nonoverlap_inside_words": 12,
+          "containing_words": 12,
+          "whole_words": 4
+        },
+        "shol": {
+          "overlap_inside_words": 9,
+          "nonoverlap_inside_words": 9,
+          "containing_words": 9,
+          "whole_words": 2
+        },
+        "shar": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 2
+        },
+        "alam": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 1
+        },
+        "kor": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 1
+        },
+        "tham": {
+          "overlap_inside_words": 1,
+          "nonoverlap_inside_words": 1,
+          "containing_words": 1,
+          "whole_words": 0
+        },
+        "theol": {
+          "overlap_inside_words": 0,
+          "nonoverlap_inside_words": 0,
+          "containing_words": 0,
+          "whole_words": 0
+        },
+        "dam": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 0
+        },
+        "daly": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 1
+        },
+        "arar": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 0
+        },
+        "shalom": {
+          "overlap_inside_words": 1,
+          "nonoverlap_inside_words": 1,
+          "containing_words": 1,
+          "whole_words": 1
+        }
+      },
+      "suffix": {
+        "aly": 24,
+        "iin": 27,
+        "hol": 12
+      },
+      "prefix": {
+        "tho": 0,
+        "ota": 19,
+        "kok": 0
+      },
+      "match_count_of_14": {
+        "overlap_inside_words": 9,
+        "nonoverlap_inside_words": 9,
+        "containing_words": 9,
+        "whole_words": 1
+      }
+    },
+    "VTsplit": {
+      "root": {
+        "dal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 9
+        },
+        "kal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 1
+        },
+        "thal": {
+          "overlap_inside_words": 0,
+          "nonoverlap_inside_words": 0,
+          "containing_words": 0,
+          "whole_words": 0
+        },
+        "otal": {
+          "overlap_inside_words": 12,
+          "nonoverlap_inside_words": 12,
+          "containing_words": 12,
+          "whole_words": 4
+        },
+        "shol": {
+          "overlap_inside_words": 9,
+          "nonoverlap_inside_words": 9,
+          "containing_words": 9,
+          "whole_words": 2
+        },
+        "shar": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 2
+        },
+        "alam": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 1
+        },
+        "kor": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 1
+        },
+        "tham": {
+          "overlap_inside_words": 1,
+          "nonoverlap_inside_words": 1,
+          "containing_words": 1,
+          "whole_words": 0
+        },
+        "theol": {
+          "overlap_inside_words": 0,
+          "nonoverlap_inside_words": 0,
+          "containing_words": 0,
+          "whole_words": 0
+        },
+        "dam": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 0
+        },
+        "daly": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 1
+        },
+        "arar": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 0
+        },
+        "shalom": {
+          "overlap_inside_words": 1,
+          "nonoverlap_inside_words": 1,
+          "containing_words": 1,
+          "whole_words": 1
+        }
+      },
+      "suffix": {
+        "aly": 24,
+        "iin": 27,
+        "hol": 12
+      },
+      "prefix": {
+        "tho": 0,
+        "ota": 19,
+        "kok": 0
+      },
+      "match_count_of_14": {
+        "overlap_inside_words": 9,
+        "nonoverlap_inside_words": 9,
+        "containing_words": 9,
+        "whole_words": 1
+      }
+    },
+    "VTjoin": {
+      "root": {
+        "dal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 9
+        },
+        "kal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 1
+        },
+        "thal": {
+          "overlap_inside_words": 0,
+          "nonoverlap_inside_words": 0,
+          "containing_words": 0,
+          "whole_words": 0
+        },
+        "otal": {
+          "overlap_inside_words": 12,
+          "nonoverlap_inside_words": 12,
+          "containing_words": 12,
+          "whole_words": 4
+        },
+        "shol": {
+          "overlap_inside_words": 9,
+          "nonoverlap_inside_words": 9,
+          "containing_words": 9,
+          "whole_words": 2
+        },
+        "shar": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 2
+        },
+        "alam": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 1
+        },
+        "kor": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 1
+        },
+        "tham": {
+          "overlap_inside_words": 1,
+          "nonoverlap_inside_words": 1,
+          "containing_words": 1,
+          "whole_words": 0
+        },
+        "theol": {
+          "overlap_inside_words": 0,
+          "nonoverlap_inside_words": 0,
+          "containing_words": 0,
+          "whole_words": 0
+        },
+        "dam": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 0
+        },
+        "daly": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 1
+        },
+        "arar": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 0
+        },
+        "shalom": {
+          "overlap_inside_words": 1,
+          "nonoverlap_inside_words": 1,
+          "containing_words": 1,
+          "whole_words": 1
+        }
+      },
+      "suffix": {
+        "aly": 24,
+        "iin": 27,
+        "hol": 12
+      },
+      "prefix": {
+        "tho": 0,
+        "ota": 19,
+        "kok": 0
+      },
+      "match_count_of_14": {
+        "overlap_inside_words": 9,
+        "nonoverlap_inside_words": 9,
+        "containing_words": 9,
+        "whole_words": 1
+      }
+    }
+  },
+  "pred_anchors": {
+    "ITsplit": {
+      "root": {
+        "dal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 9
+        },
+        "kal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 1
+        },
+        "thal": {
+          "overlap_inside_words": 14,
+          "nonoverlap_inside_words": 14,
+          "containing_words": 14,
+          "whole_words": 7
+        },
+        "otal": {
+          "overlap_inside_words": 12,
+          "nonoverlap_inside_words": 12,
+          "containing_words": 12,
+          "whole_words": 4
+        },
+        "shol": {
+          "overlap_inside_words": 9,
+          "nonoverlap_inside_words": 9,
+          "containing_words": 9,
+          "whole_words": 2
+        },
+        "shar": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 2
+        },
+        "alam": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 1
+        },
+        "kor": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 2
+        },
+        "tham": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 1
+        },
+        "theol": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 1
+        },
+        "dam": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 0
+        },
+        "daly": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 1
+        },
+        "arar": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 0
+        },
+        "shalom": {
+          "overlap_inside_words": 1,
+          "nonoverlap_inside_words": 1,
+          "containing_words": 1,
+          "whole_words": 1
+        }
+      },
+      "suffix": {
+        "aly": 24,
+        "iin": 27,
+        "hol": 12
+      },
+      "prefix": {
+        "tho": 26,
+        "ota": 18,
+        "kok": 17
+      },
+      "match_count_of_14": {
+        "overlap_inside_words": 13,
+        "nonoverlap_inside_words": 13,
+        "containing_words": 13,
+        "whole_words": 1
+      }
+    },
+    "ITjoin": {
+      "root": {
+        "dal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 9
+        },
+        "kal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 1
+        },
+        "thal": {
+          "overlap_inside_words": 14,
+          "nonoverlap_inside_words": 14,
+          "containing_words": 14,
+          "whole_words": 7
+        },
+        "otal": {
+          "overlap_inside_words": 12,
+          "nonoverlap_inside_words": 12,
+          "containing_words": 12,
+          "whole_words": 4
+        },
+        "shol": {
+          "overlap_inside_words": 9,
+          "nonoverlap_inside_words": 9,
+          "containing_words": 9,
+          "whole_words": 2
+        },
+        "shar": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 2
+        },
+        "alam": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 1
+        },
+        "kor": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 2
+        },
+        "tham": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 1
+        },
+        "theol": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 1
+        },
+        "dam": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 0
+        },
+        "daly": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 1
+        },
+        "arar": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 0
+        },
+        "shalom": {
+          "overlap_inside_words": 1,
+          "nonoverlap_inside_words": 1,
+          "containing_words": 1,
+          "whole_words": 1
+        }
+      },
+      "suffix": {
+        "aly": 24,
+        "iin": 27,
+        "hol": 12
+      },
+      "prefix": {
+        "tho": 26,
+        "ota": 18,
+        "kok": 17
+      },
+      "match_count_of_14": {
+        "overlap_inside_words": 13,
+        "nonoverlap_inside_words": 13,
+        "containing_words": 13,
+        "whole_words": 1
+      }
+    },
+    "VTsplit": {
+      "root": {
+        "dal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 9
+        },
+        "kal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 1
+        },
+        "thal": {
+          "overlap_inside_words": 14,
+          "nonoverlap_inside_words": 14,
+          "containing_words": 14,
+          "whole_words": 7
+        },
+        "otal": {
+          "overlap_inside_words": 12,
+          "nonoverlap_inside_words": 12,
+          "containing_words": 12,
+          "whole_words": 4
+        },
+        "shol": {
+          "overlap_inside_words": 9,
+          "nonoverlap_inside_words": 9,
+          "containing_words": 9,
+          "whole_words": 2
+        },
+        "shar": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 2
+        },
+        "alam": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 1
+        },
+        "kor": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 2
+        },
+        "tham": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 1
+        },
+        "theol": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 1
+        },
+        "dam": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 0
+        },
+        "daly": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 1
+        },
+        "arar": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 0
+        },
+        "shalom": {
+          "overlap_inside_words": 1,
+          "nonoverlap_inside_words": 1,
+          "containing_words": 1,
+          "whole_words": 1
+        }
+      },
+      "suffix": {
+        "aly": 24,
+        "iin": 27,
+        "hol": 12
+      },
+      "prefix": {
+        "tho": 26,
+        "ota": 18,
+        "kok": 17
+      },
+      "match_count_of_14": {
+        "overlap_inside_words": 13,
+        "nonoverlap_inside_words": 13,
+        "containing_words": 13,
+        "whole_words": 1
+      }
+    },
+    "VTjoin": {
+      "root": {
+        "dal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 9
+        },
+        "kal": {
+          "overlap_inside_words": 28,
+          "nonoverlap_inside_words": 28,
+          "containing_words": 28,
+          "whole_words": 1
+        },
+        "thal": {
+          "overlap_inside_words": 14,
+          "nonoverlap_inside_words": 14,
+          "containing_words": 14,
+          "whole_words": 7
+        },
+        "otal": {
+          "overlap_inside_words": 12,
+          "nonoverlap_inside_words": 12,
+          "containing_words": 12,
+          "whole_words": 4
+        },
+        "shol": {
+          "overlap_inside_words": 9,
+          "nonoverlap_inside_words": 9,
+          "containing_words": 9,
+          "whole_words": 2
+        },
+        "shar": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 2
+        },
+        "alam": {
+          "overlap_inside_words": 5,
+          "nonoverlap_inside_words": 5,
+          "containing_words": 5,
+          "whole_words": 1
+        },
+        "kor": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 2
+        },
+        "tham": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 1
+        },
+        "theol": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 1
+        },
+        "dam": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 0
+        },
+        "daly": {
+          "overlap_inside_words": 2,
+          "nonoverlap_inside_words": 2,
+          "containing_words": 2,
+          "whole_words": 1
+        },
+        "arar": {
+          "overlap_inside_words": 3,
+          "nonoverlap_inside_words": 3,
+          "containing_words": 3,
+          "whole_words": 0
+        },
+        "shalom": {
+          "overlap_inside_words": 1,
+          "nonoverlap_inside_words": 1,
+          "containing_words": 1,
+          "whole_words": 1
+        }
+      },
+      "suffix": {
+        "aly": 24,
+        "iin": 27,
+        "hol": 12
+      },
+      "prefix": {
+        "tho": 26,
+        "ota": 18,
+        "kok": 17
+      },
+      "match_count_of_14": {
+        "overlap_inside_words": 13,
+        "nonoverlap_inside_words": 13,
+        "containing_words": 13,
+        "whole_words": 1
+      }
+    }
+  },
+  "printed_anchors": {
+    "root": {
+      "dal": {
+        "overlap_inside_words": 28,
+        "nonoverlap_inside_words": 28,
+        "containing_words": 28,
+        "whole_words": 9
+      },
+      "kal": {
+        "overlap_inside_words": 28,
+        "nonoverlap_inside_words": 28,
+        "containing_words": 28,
+        "whole_words": 1
+      },
+      "thal": {
+        "overlap_inside_words": 14,
+        "nonoverlap_inside_words": 14,
+        "containing_words": 14,
+        "whole_words": 7
+      },
+      "otal": {
+        "overlap_inside_words": 12,
+        "nonoverlap_inside_words": 12,
+        "containing_words": 12,
+        "whole_words": 4
+      },
+      "shol": {
+        "overlap_inside_words": 9,
+        "nonoverlap_inside_words": 9,
+        "containing_words": 9,
+        "whole_words": 3
+      },
+      "shar": {
+        "overlap_inside_words": 5,
+        "nonoverlap_inside_words": 5,
+        "containing_words": 5,
+        "whole_words": 2
+      },
+      "alam": {
+        "overlap_inside_words": 5,
+        "nonoverlap_inside_words": 5,
+        "containing_words": 5,
+        "whole_words": 1
+      },
+      "kor": {
+        "overlap_inside_words": 3,
+        "nonoverlap_inside_words": 3,
+        "containing_words": 3,
+        "whole_words": 2
+      },
+      "tham": {
+        "overlap_inside_words": 3,
+        "nonoverlap_inside_words": 3,
+        "containing_words": 3,
+        "whole_words": 1
+      },
+      "theol": {
+        "overlap_inside_words": 3,
+        "nonoverlap_inside_words": 3,
+        "containing_words": 3,
+        "whole_words": 1
+      },
+      "dam": {
+        "overlap_inside_words": 2,
+        "nonoverlap_inside_words": 2,
+        "containing_words": 2,
+        "whole_words": 1
+      },
+      "daly": {
+        "overlap_inside_words": 2,
+        "nonoverlap_inside_words": 2,
+        "containing_words": 2,
+        "whole_words": 1
+      },
+      "arar": {
+        "overlap_inside_words": 3,
+        "nonoverlap_inside_words": 3,
+        "containing_words": 3,
+        "whole_words": 0
+      },
+      "shalom": {
+        "overlap_inside_words": 1,
+        "nonoverlap_inside_words": 1,
+        "containing_words": 1,
+        "whole_words": 1
+      }
+    },
+    "suffix": {
+      "aly": 24,
+      "iin": 27,
+      "hol": 14
+    },
+    "prefix": {
+      "tho": 26,
+      "ota": 18,
+      "kok": 17
+    },
+    "match_count_of_14": {
+      "overlap_inside_words": 13,
+      "nonoverlap_inside_words": 13,
+      "containing_words": 13,
+      "whole_words": 1
+    }
+  },
+  "printed_words": 373,
+  "printed_letters": 1842,
+  "collisions": {
+    "ITsplit": {
+      "raw_types": 284,
+      "pred_types": 283,
+      "collapsing_types": 1,
+      "impacted_tokens": 2,
+      "witnesses": {
+        "kor": {
+          "kor": 1,
+          "qor": 1
+        }
+      }
+    },
+    "ITjoin": {
+      "raw_types": 284,
+      "pred_types": 283,
+      "collapsing_types": 1,
+      "impacted_tokens": 2,
+      "witnesses": {
+        "kor": {
+          "kor": 1,
+          "qor": 1
+        }
+      }
+    },
+    "VTsplit": {
+      "raw_types": 284,
+      "pred_types": 283,
+      "collapsing_types": 1,
+      "impacted_tokens": 2,
+      "witnesses": {
+        "kor": {
+          "kor": 1,
+          "qor": 1
+        }
+      }
+    },
+    "VTjoin": {
+      "raw_types": 284,
+      "pred_types": 283,
+      "collapsing_types": 1,
+      "impacted_tokens": 2,
+      "witnesses": {
+        "kor": {
+          "kor": 1,
+          "qor": 1
+        }
+      }
+    }
+  },
+  "source_shalom": {
+    "ZLsplit": [
+      [
+        4,
+        4
+      ]
+    ],
+    "ZLjoin": [],
+    "ITsplit": [
+      [
+        4,
+        4
+      ]
+    ],
+    "ITjoin": [
+      [
+        4,
+        4
+      ]
+    ],
+    "RFsplit": [
+      [
+        4,
+        4
+      ]
+    ],
+    "RFjoin": [
+      [
+        4,
+        4
+      ]
+    ],
+    "VTsplit": [
+      [
+        4,
+        4
+      ]
+    ],
+    "VTjoin": [
+      [
+        4,
+        4
+      ]
+    ]
+  }
+}
