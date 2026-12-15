@@ -1,0 +1,127 @@
+{
+  "source_September_date_scale": {
+    "n_named_day_slots": 30,
+    "visible_painted_intervals": 15,
+    "inferred_uncolored_intentionally_allocated_intervals": 15,
+    "pitch_review_pixels": 19.6,
+    "phase_fitted": false,
+    "rms_dark_center_deviation_in_single_day_units": 0.108471,
+    "max_dark_center_deviation_in_single_day_units": 0.214286,
+    "decade_boundary_deviation_in_units": [
+      -0.255102,
+      -0.05102,
+      0.0
+    ],
+    "second_month_complete": false
+  },
+  "source_requested_exact_29_on_58_moon_scale_observed": false,
+  "f70r1": {
+    "all_observed_bays": {
+      "n": 58,
+      "unit_deg": 6.206897,
+      "half_step_deg": 3.103448,
+      "min_width": 4.6,
+      "max_width": 8.42,
+      "width_cv": 0.133801,
+      "rms_phase_deg": 3.315497,
+      "max_ls_phase_deg": 6.365172,
+      "count_above_half_step_ls": 27,
+      "best_minimax_residual_with_no_free_scale_deg": 5.563448
+    },
+    "phase_only_skip_half_of_visible_bay_edges": {
+      "first_parity": {
+        "n": 29,
+        "unit_deg": 12.413793,
+        "half_step_deg": 6.206897,
+        "min_width": 10.1,
+        "max_width": 15.5,
+        "width_cv": 0.103761,
+        "rms_phase_deg": 3.458939,
+        "max_ls_phase_deg": 6.394483,
+        "count_above_half_step_ls": 1,
+        "best_minimax_residual_with_no_free_scale_deg": 5.563448
+      },
+      "second_parity": {
+        "n": 29,
+        "unit_deg": 12.413793,
+        "half_step_deg": 6.206897,
+        "min_width": 10.18,
+        "max_width": 14.75,
+        "width_cv": 0.091123,
+        "rms_phase_deg": 3.165291,
+        "max_ls_phase_deg": 5.958966,
+        "count_above_half_step_ls": 0,
+        "best_minimax_residual_with_no_free_scale_deg": 4.946552
+      }
+    },
+    "hypothetical_shift_of_origin_radius_px": {
+      "3": {
+        "n_fits": 15,
+        "best_minimax_residual_deg": 4.99189,
+        "over_half_step_even_at_best": true,
+        "most_favorable_illustrative_origin_and_nominal_r": [
+          0,
+          -3,
+          250
+        ]
+      },
+      "6": {
+        "n_fits": 39,
+        "best_minimax_residual_deg": 4.420022,
+        "over_half_step_even_at_best": true,
+        "most_favorable_illustrative_origin_and_nominal_r": [
+          0,
+          -6,
+          250
+        ]
+      },
+      "9": {
+        "n_fits": 87,
+        "best_minimax_residual_deg": 3.847805,
+        "over_half_step_even_at_best": true,
+        "most_favorable_illustrative_origin_and_nominal_r": [
+          0,
+          -9,
+          250
+        ]
+      },
+      "12": {
+        "n_fits": 147,
+        "best_minimax_residual_deg": 3.275201,
+        "over_half_step_even_at_best": true,
+        "most_favorable_illustrative_origin_and_nominal_r": [
+          0,
+          -12,
+          250
+        ]
+      },
+      "18": {
+        "n_fits": 339,
+        "best_minimax_residual_deg": 2.704736,
+        "over_half_step_even_at_best": false,
+        "most_favorable_illustrative_origin_and_nominal_r": [
+          3,
+          -15,
+          250
+        ]
+      },
+      "24": {
+        "n_fits": 591,
+        "best_minimax_residual_deg": 2.101564,
+        "over_half_step_even_at_best": false,
+        "most_favorable_illustrative_origin_and_nominal_r": [
+          6,
+          -21,
+          270
+        ]
+      }
+    },
+    "per_bay_registered_external_index_observed": false
+  },
+  "holdout_f85r2": {
+    "outer_band_sections_from_visible_cuts": 4,
+    "discrete_one_per_point_bounded_slots": 0,
+    "per_slot_registration_test_possible": false
+  },
+  "interpretation": "Visible allocated blank slots can be counted in a period date ring, but no transfer of operational scale registration to VMS. Geometry-only best-case phases cannot manufacture cross-ring co-reference."
+}
