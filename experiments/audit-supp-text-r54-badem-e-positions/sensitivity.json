@@ -1,0 +1,1498 @@
+{
+ "applied_exclusions": {
+  "explicitly_found_ranges": [
+   [
+    103,
+    116
+   ],
+   [
+    75,
+    84
+   ],
+   [
+    75,
+    80
+   ]
+  ],
+  "numbers": [
+   1,
+   2,
+   6,
+   10,
+   39,
+   43,
+   72,
+   73,
+   75,
+   77,
+   80,
+   84,
+   86,
+   101,
+   103,
+   104,
+   108
+  ],
+  "other_than_22_predeclared": {
+   "101": [
+    "fol. 101r"
+   ],
+   "103": [
+    "Folios 103r"
+   ]
+  },
+  "union": [
+   1,
+   2,
+   3,
+   6,
+   10,
+   39,
+   43,
+   72,
+   73,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   86,
+   101,
+   103,
+   104,
+   108
+  ]
+ },
+ "each_modern_transcription_by_scope": {
+  "omit_external_caption_add_range_end_116": {
+   "IT2a-n.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 7951,
+     "expected_exact": "1207321/840",
+     "expected_rate": 0.6477182986759372,
+     "n": 2219,
+     "observed": 2006,
+     "observed_rate": 0.90401081568274
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 4509,
+     "expected_exact": "14477/10",
+     "expected_rate": 0.6923481587757054,
+     "n": 2091,
+     "observed": 1970,
+     "observed_rate": 0.9421329507412721
+    },
+    "conditional_A_primary": {
+     "available_slots": 19209,
+     "expected_exact": "1156859/280",
+     "expected_rate": 0.6753251529444729,
+     "n": 6118,
+     "observed": 5851,
+     "observed_rate": 0.9563582870219026
+    },
+    "conditional_B_primary": {
+     "available_slots": 190,
+     "expected_exact": "131737/27720",
+     "expected_rate": 0.18278527028527028,
+     "n": 26,
+     "observed": 8,
+     "observed_rate": 0.3076923076923077
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 449,
+      "both_gets_true": 6800,
+      "left_and_bilateral_unknown": 3,
+      "left_gets_false": 209,
+      "left_gets_true": 7040,
+      "left_known": 7249,
+      "total": 7252
+     },
+     "literal": {
+      "both_gets_false": 426,
+      "both_gets_true": 6823,
+      "left_and_bilateral_unknown": 3,
+      "left_gets_false": 209,
+      "left_gets_true": 7040,
+      "left_known": 7249,
+      "total": 7252
+     }
+    },
+    "eligibility": {
+     "core_words": 19995,
+     "input_P0_rows": 2525,
+     "marked_or_noncore": 951,
+     "runs_4_plus": 10
+    },
+    "eligible_input_physical_leaves": 76,
+    "eligible_input_surfaces": 158,
+    "excluded_P0_physical_leaves": 22,
+    "excluded_present_physical_leaves": 24,
+    "excluded_without_any_p0": [
+     72,
+     73
+    ],
+    "layout_symbol_counts": {
+     "*": 8,
+     "+": 2314,
+     "=": 27,
+     "@": 176
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 24,
+     "unique_prefix_suffix_position": 22
+    },
+    "physical_leaves_with_counted_runs": 76,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 156
+   },
+   "RF1b-er.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 8486,
+     "expected_exact": "3422233/2310",
+     "expected_rate": 0.639674502239269,
+     "n": 2316,
+     "observed": 2097,
+     "observed_rate": 0.905440414507772
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 4781,
+     "expected_exact": "10489/7",
+     "expected_rate": 0.6882997572019162,
+     "n": 2177,
+     "observed": 2049,
+     "observed_rate": 0.9412034910427194
+    },
+    "conditional_A_primary": {
+     "available_slots": 19371,
+     "expected_exact": "12418477/3080",
+     "expected_rate": 0.6656716281902018,
+     "n": 6057,
+     "observed": 5782,
+     "observed_rate": 0.954597985801552
+    },
+    "conditional_B_primary": {
+     "available_slots": 177,
+     "expected_exact": "20297/3960",
+     "expected_rate": 0.22284804567413263,
+     "n": 23,
+     "observed": 7,
+     "observed_rate": 0.30434782608695654
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 443,
+      "both_gets_true": 6704,
+      "left_and_bilateral_unknown": 4,
+      "left_gets_false": 191,
+      "left_gets_true": 6956,
+      "left_known": 7147,
+      "total": 7151
+     },
+     "literal": {
+      "both_gets_false": 417,
+      "both_gets_true": 6730,
+      "left_and_bilateral_unknown": 4,
+      "left_gets_false": 191,
+      "left_gets_true": 6956,
+      "left_known": 7147,
+      "total": 7151
+     }
+    },
+    "eligibility": {
+     "core_words": 19424,
+     "input_P0_rows": 2526,
+     "marked_or_noncore": 1213,
+     "runs_4_plus": 7
+    },
+    "eligible_input_physical_leaves": 76,
+    "eligible_input_surfaces": 158,
+    "excluded_P0_physical_leaves": 22,
+    "excluded_present_physical_leaves": 24,
+    "excluded_without_any_p0": [
+     72,
+     73
+    ],
+    "layout_symbol_counts": {
+     "*": 8,
+     "+": 2315,
+     "=": 27,
+     "@": 176
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 28,
+     "unique_prefix_suffix_position": 26
+    },
+    "physical_leaves_with_counted_runs": 76,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 156
+   },
+   "VT0e-n.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 7953,
+     "expected_exact": "1208161/840",
+     "expected_rate": 0.6478769841269841,
+     "n": 2220,
+     "observed": 2007,
+     "observed_rate": 0.904054054054054
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 4513,
+     "expected_exact": "14497/10",
+     "expected_rate": 0.6926421404682275,
+     "n": 2093,
+     "observed": 1972,
+     "observed_rate": 0.9421882465360726
+    },
+    "conditional_A_primary": {
+     "available_slots": 19226,
+     "expected_exact": "1158259/280",
+     "expected_rate": 0.675479961743025,
+     "n": 6124,
+     "observed": 5857,
+     "observed_rate": 0.9564010450685826
+    },
+    "conditional_B_primary": {
+     "available_slots": 234,
+     "expected_exact": "183247/36036",
+     "expected_rate": 0.18161104768247627,
+     "n": 28,
+     "observed": 8,
+     "observed_rate": 0.2857142857142857
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 453,
+      "both_gets_true": 6811,
+      "left_and_bilateral_unknown": 2,
+      "left_gets_false": 212,
+      "left_gets_true": 7052,
+      "left_known": 7264,
+      "total": 7266
+     },
+     "literal": {
+      "both_gets_false": 430,
+      "both_gets_true": 6834,
+      "left_and_bilateral_unknown": 2,
+      "left_gets_false": 212,
+      "left_gets_true": 7052,
+      "left_known": 7264,
+      "total": 7266
+     }
+    },
+    "eligibility": {
+     "core_words": 20040,
+     "input_P0_rows": 2525,
+     "marked_or_noncore": 904,
+     "runs_4_plus": 10
+    },
+    "eligible_input_physical_leaves": 76,
+    "eligible_input_surfaces": 158,
+    "excluded_P0_physical_leaves": 22,
+    "excluded_present_physical_leaves": 24,
+    "excluded_without_any_p0": [
+     72,
+     73
+    ],
+    "layout_symbol_counts": {
+     "*": 8,
+     "+": 2314,
+     "=": 27,
+     "@": 176
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 24,
+     "unique_prefix_suffix_position": 22
+    },
+    "physical_leaves_with_counted_runs": 76,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 156
+   },
+   "ZL3b-n.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 7193,
+     "expected_exact": "216317/168",
+     "expected_rate": 0.647686715531283,
+     "n": 1988,
+     "observed": 1822,
+     "observed_rate": 0.9164989939637826
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 4241,
+     "expected_exact": "80741/60",
+     "expected_rate": 0.6890339648404165,
+     "n": 1953,
+     "observed": 1850,
+     "observed_rate": 0.9472606246799795
+    },
+    "conditional_A_primary": {
+     "available_slots": 17492,
+     "expected_exact": "1547977/420",
+     "expected_rate": 0.6707296676632436,
+     "n": 5495,
+     "observed": 5285,
+     "observed_rate": 0.9617834394904459
+    },
+    "conditional_B_primary": {
+     "available_slots": 104,
+     "expected_exact": "827/280",
+     "expected_rate": 0.1845982142857143,
+     "n": 16,
+     "observed": 6,
+     "observed_rate": 0.375
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 349,
+      "both_gets_true": 6083,
+      "left_and_bilateral_unknown": 4,
+      "left_gets_false": 145,
+      "left_gets_true": 6287,
+      "left_known": 6432,
+      "total": 6436
+     },
+     "literal": {
+      "both_gets_false": 325,
+      "both_gets_true": 6107,
+      "left_and_bilateral_unknown": 4,
+      "left_gets_false": 145,
+      "left_gets_true": 6287,
+      "left_known": 6432,
+      "total": 6436
+     }
+    },
+    "eligibility": {
+     "core_words": 17173,
+     "input_P0_rows": 2526,
+     "marked_or_noncore": 2628,
+     "runs_4_plus": 4
+    },
+    "eligible_input_physical_leaves": 76,
+    "eligible_input_surfaces": 158,
+    "excluded_P0_physical_leaves": 22,
+    "excluded_present_physical_leaves": 24,
+    "excluded_without_any_p0": [
+     72,
+     73
+    ],
+    "layout_symbol_counts": {
+     "*": 8,
+     "+": 2315,
+     "=": 27,
+     "@": 176
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 25,
+     "unique_prefix_suffix_position": 23
+    },
+    "physical_leaves_with_counted_runs": 76,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 155
+   }
+  },
+  "omit_external_caption_exclude_full_named_range_103_116": {
+   "IT2a-n.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 4796,
+     "expected_exact": "99668/105",
+     "expected_rate": 0.677529655688114,
+     "n": 1401,
+     "observed": 1270,
+     "observed_rate": 0.9064953604568166
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 2160,
+     "expected_exact": "45391/60",
+     "expected_rate": 0.7475461133069828,
+     "n": 1012,
+     "observed": 949,
+     "observed_rate": 0.9377470355731226
+    },
+    "conditional_A_primary": {
+     "available_slots": 9930,
+     "expected_exact": "35194/15",
+     "expected_rate": 0.7199345402475197,
+     "n": 3259,
+     "observed": 3112,
+     "observed_rate": 0.9548941393065358
+    },
+    "conditional_B_primary": {
+     "available_slots": 115,
+     "expected_exact": "9577/2520",
+     "expected_rate": 0.2111331569664903,
+     "n": 18,
+     "observed": 6,
+     "observed_rate": 0.3333333333333333
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 277,
+      "both_gets_true": 3712,
+      "left_and_bilateral_unknown": 1,
+      "left_gets_false": 141,
+      "left_gets_true": 3848,
+      "left_known": 3989,
+      "total": 3990
+     },
+     "literal": {
+      "both_gets_false": 266,
+      "both_gets_true": 3723,
+      "left_and_bilateral_unknown": 1,
+      "left_gets_false": 141,
+      "left_gets_true": 3848,
+      "left_known": 3989,
+      "total": 3990
+     }
+    },
+    "eligibility": {
+     "core_words": 13074,
+     "input_P0_rows": 1787,
+     "marked_or_noncore": 673,
+     "runs_4_plus": 7
+    },
+    "eligible_input_physical_leaves": 68,
+    "eligible_input_surfaces": 142,
+    "excluded_P0_physical_leaves": 30,
+    "excluded_present_physical_leaves": 32,
+    "excluded_without_any_p0": [
+     72,
+     73,
+     109,
+     110
+    ],
+    "layout_symbol_counts": {
+     "*": 6,
+     "+": 1594,
+     "=": 27,
+     "@": 160
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 12,
+     "unique_prefix_suffix_position": 12
+    },
+    "physical_leaves_with_counted_runs": 68,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 140
+   },
+   "RF1b-er.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 5052,
+     "expected_exact": "26805043/27720",
+     "expected_rate": 0.6710568308243534,
+     "n": 1441,
+     "observed": 1311,
+     "observed_rate": 0.9097848716169327
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 2311,
+     "expected_exact": "110779/140",
+     "expected_rate": 0.7429845741113347,
+     "n": 1065,
+     "observed": 1000,
+     "observed_rate": 0.9389671361502347
+    },
+    "conditional_A_primary": {
+     "available_slots": 10046,
+     "expected_exact": "63594829/27720",
+     "expected_rate": 0.7109345368332043,
+     "n": 3227,
+     "observed": 3083,
+     "observed_rate": 0.9553765106910443
+    },
+    "conditional_B_primary": {
+     "available_slots": 92,
+     "expected_exact": "7741/1980",
+     "expected_rate": 0.27925685425685426,
+     "n": 14,
+     "observed": 6,
+     "observed_rate": 0.42857142857142855
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 255,
+      "both_gets_true": 3666,
+      "left_and_bilateral_unknown": 1,
+      "left_gets_false": 126,
+      "left_gets_true": 3795,
+      "left_known": 3921,
+      "total": 3922
+     },
+     "literal": {
+      "both_gets_false": 242,
+      "both_gets_true": 3679,
+      "left_and_bilateral_unknown": 1,
+      "left_gets_false": 126,
+      "left_gets_true": 3795,
+      "left_known": 3921,
+      "total": 3922
+     }
+    },
+    "eligibility": {
+     "core_words": 12660,
+     "input_P0_rows": 1787,
+     "marked_or_noncore": 836,
+     "runs_4_plus": 6
+    },
+    "eligible_input_physical_leaves": 68,
+    "eligible_input_surfaces": 142,
+    "excluded_P0_physical_leaves": 30,
+    "excluded_present_physical_leaves": 32,
+    "excluded_without_any_p0": [
+     72,
+     73,
+     109,
+     110
+    ],
+    "layout_symbol_counts": {
+     "*": 6,
+     "+": 1594,
+     "=": 27,
+     "@": 160
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 15,
+     "unique_prefix_suffix_position": 15
+    },
+    "physical_leaves_with_counted_runs": 68,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 140
+   },
+   "VT0e-n.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 4798,
+     "expected_exact": "99773/105",
+     "expected_rate": 0.6777596630663678,
+     "n": 1402,
+     "observed": 1271,
+     "observed_rate": 0.9065620542082738
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 2164,
+     "expected_exact": "45511/60",
+     "expected_rate": 0.7480440499671269,
+     "n": 1014,
+     "observed": 951,
+     "observed_rate": 0.9378698224852071
+    },
+    "conditional_A_primary": {
+     "available_slots": 9945,
+     "expected_exact": "70523/30",
+     "expected_rate": 0.7202103758169934,
+     "n": 3264,
+     "observed": 3117,
+     "observed_rate": 0.9549632352941176
+    },
+    "conditional_B_primary": {
+     "available_slots": 159,
+     "expected_exact": "3385/819",
+     "expected_rate": 0.20665445665445664,
+     "n": 20,
+     "observed": 6,
+     "observed_rate": 0.3
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 281,
+      "both_gets_true": 3722,
+      "left_gets_false": 144,
+      "left_gets_true": 3859,
+      "left_known": 4003,
+      "total": 4003
+     },
+     "literal": {
+      "both_gets_false": 270,
+      "both_gets_true": 3733,
+      "left_gets_false": 144,
+      "left_gets_true": 3859,
+      "left_known": 4003,
+      "total": 4003
+     }
+    },
+    "eligibility": {
+     "core_words": 13115,
+     "input_P0_rows": 1787,
+     "marked_or_noncore": 630,
+     "runs_4_plus": 7
+    },
+    "eligible_input_physical_leaves": 68,
+    "eligible_input_surfaces": 142,
+    "excluded_P0_physical_leaves": 30,
+    "excluded_present_physical_leaves": 32,
+    "excluded_without_any_p0": [
+     72,
+     73,
+     109,
+     110
+    ],
+    "layout_symbol_counts": {
+     "*": 6,
+     "+": 1594,
+     "=": 27,
+     "@": 160
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 12,
+     "unique_prefix_suffix_position": 12
+    },
+    "physical_leaves_with_counted_runs": 68,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 140
+   },
+   "ZL3b-n.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 4303,
+     "expected_exact": "709717/840",
+     "expected_rate": 0.6780908430788045,
+     "n": 1246,
+     "observed": 1145,
+     "observed_rate": 0.9189406099518459
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 2015,
+     "expected_exact": "21053/30",
+     "expected_rate": 0.7441852244609403,
+     "n": 943,
+     "observed": 888,
+     "observed_rate": 0.9416755037115588
+    },
+    "conditional_A_primary": {
+     "available_slots": 9030,
+     "expected_exact": "117431/56",
+     "expected_rate": 0.7156935641150658,
+     "n": 2930,
+     "observed": 2818,
+     "observed_rate": 0.9617747440273038
+    },
+    "conditional_B_primary": {
+     "available_slots": 59,
+     "expected_exact": "547/280",
+     "expected_rate": 0.19535714285714287,
+     "n": 10,
+     "observed": 4,
+     "observed_rate": 0.4
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 208,
+      "both_gets_true": 3336,
+      "left_and_bilateral_unknown": 1,
+      "left_gets_false": 98,
+      "left_gets_true": 3446,
+      "left_known": 3544,
+      "total": 3545
+     },
+     "literal": {
+      "both_gets_false": 196,
+      "both_gets_true": 3348,
+      "left_and_bilateral_unknown": 1,
+      "left_gets_false": 98,
+      "left_gets_true": 3446,
+      "left_known": 3544,
+      "total": 3545
+     }
+    },
+    "eligibility": {
+     "core_words": 11218,
+     "input_P0_rows": 1787,
+     "marked_or_noncore": 1798,
+     "runs_4_plus": 4
+    },
+    "eligible_input_physical_leaves": 68,
+    "eligible_input_surfaces": 142,
+    "excluded_P0_physical_leaves": 30,
+    "excluded_present_physical_leaves": 32,
+    "excluded_without_any_p0": [
+     72,
+     73,
+     109,
+     110
+    ],
+    "layout_symbol_counts": {
+     "*": 6,
+     "+": 1594,
+     "=": 27,
+     "@": 160
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 13,
+     "unique_prefix_suffix_position": 13
+    },
+    "physical_leaves_with_counted_runs": 68,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 139
+   }
+  },
+  "omit_external_caption_false_positive": {
+   "IT2a-n.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 8046,
+     "expected_exact": "1223533/840",
+     "expected_rate": 0.6488137660409375,
+     "n": 2245,
+     "observed": 2030,
+     "observed_rate": 0.9042316258351893
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 4560,
+     "expected_exact": "21958/15",
+     "expected_rate": 0.6921355397951142,
+     "n": 2115,
+     "observed": 1994,
+     "observed_rate": 0.9427895981087471
+    },
+    "conditional_A_primary": {
+     "available_slots": 19671,
+     "expected_exact": "3565889/840",
+     "expected_rate": 0.6752196520408704,
+     "n": 6287,
+     "observed": 6015,
+     "observed_rate": 0.9567361221568316
+    },
+    "conditional_B_primary": {
+     "available_slots": 190,
+     "expected_exact": "131737/27720",
+     "expected_rate": 0.18278527028527028,
+     "n": 26,
+     "observed": 8,
+     "observed_rate": 0.3076923076923077
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 454,
+      "both_gets_true": 7011,
+      "left_and_bilateral_unknown": 3,
+      "left_gets_false": 209,
+      "left_gets_true": 7256,
+      "left_known": 7465,
+      "total": 7468
+     },
+     "literal": {
+      "both_gets_false": 431,
+      "both_gets_true": 7034,
+      "left_and_bilateral_unknown": 3,
+      "left_gets_false": 209,
+      "left_gets_true": 7256,
+      "left_known": 7465,
+      "total": 7468
+     }
+    },
+    "eligibility": {
+     "core_words": 20507,
+     "input_P0_rows": 2575,
+     "marked_or_noncore": 978,
+     "runs_4_plus": 10
+    },
+    "eligible_input_physical_leaves": 77,
+    "eligible_input_surfaces": 159,
+    "excluded_P0_physical_leaves": 21,
+    "excluded_present_physical_leaves": 23,
+    "excluded_without_any_p0": [
+     72,
+     73
+    ],
+    "layout_symbol_counts": {
+     "*": 8,
+     "+": 2363,
+     "=": 27,
+     "@": 177
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 24,
+     "unique_prefix_suffix_position": 22
+    },
+    "physical_leaves_with_counted_runs": 77,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 157
+   },
+   "RF1b-er.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 8583,
+     "expected_exact": "2771959/1848",
+     "expected_rate": 0.6407423382540853,
+     "n": 2341,
+     "observed": 2120,
+     "observed_rate": 0.905595899188381
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 4830,
+     "expected_exact": "31796/21",
+     "expected_rate": 0.6882251082251082,
+     "n": 2200,
+     "observed": 2072,
+     "observed_rate": 0.9418181818181818
+    },
+    "conditional_A_primary": {
+     "available_slots": 19831,
+     "expected_exact": "19141267/4620",
+     "expected_rate": 0.6656702097174462,
+     "n": 6224,
+     "observed": 5942,
+     "observed_rate": 0.9546915167095116
+    },
+    "conditional_B_primary": {
+     "available_slots": 177,
+     "expected_exact": "20297/3960",
+     "expected_rate": 0.22284804567413263,
+     "n": 23,
+     "observed": 7,
+     "observed_rate": 0.30434782608695654
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 450,
+      "both_gets_true": 6910,
+      "left_and_bilateral_unknown": 4,
+      "left_gets_false": 193,
+      "left_gets_true": 7167,
+      "left_known": 7360,
+      "total": 7364
+     },
+     "literal": {
+      "both_gets_false": 424,
+      "both_gets_true": 6936,
+      "left_and_bilateral_unknown": 4,
+      "left_gets_false": 193,
+      "left_gets_true": 7167,
+      "left_known": 7360,
+      "total": 7364
+     }
+    },
+    "eligibility": {
+     "core_words": 19917,
+     "input_P0_rows": 2576,
+     "marked_or_noncore": 1255,
+     "runs_4_plus": 7
+    },
+    "eligible_input_physical_leaves": 77,
+    "eligible_input_surfaces": 159,
+    "excluded_P0_physical_leaves": 21,
+    "excluded_present_physical_leaves": 23,
+    "excluded_without_any_p0": [
+     72,
+     73
+    ],
+    "layout_symbol_counts": {
+     "*": 8,
+     "+": 2364,
+     "=": 27,
+     "@": 177
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 28,
+     "unique_prefix_suffix_position": 26
+    },
+    "physical_leaves_with_counted_runs": 77,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 157
+   },
+   "VT0e-n.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 8050,
+     "expected_exact": "1224793/840",
+     "expected_rate": 0.6489038294445504,
+     "n": 2247,
+     "observed": 2032,
+     "observed_rate": 0.9043168669336894
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 4564,
+     "expected_exact": "21988/15",
+     "expected_rate": 0.6924263895449535,
+     "n": 2117,
+     "observed": 1996,
+     "observed_rate": 0.9428436466698158
+    },
+    "conditional_A_primary": {
+     "available_slots": 19690,
+     "expected_exact": "3570509/840",
+     "expected_rate": 0.6753425408930652,
+     "n": 6294,
+     "observed": 6022,
+     "observed_rate": 0.9567842389577376
+    },
+    "conditional_B_primary": {
+     "available_slots": 234,
+     "expected_exact": "183247/36036",
+     "expected_rate": 0.18161104768247627,
+     "n": 28,
+     "observed": 8,
+     "observed_rate": 0.2857142857142857
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 458,
+      "both_gets_true": 7023,
+      "left_and_bilateral_unknown": 2,
+      "left_gets_false": 212,
+      "left_gets_true": 7269,
+      "left_known": 7481,
+      "total": 7483
+     },
+     "literal": {
+      "both_gets_false": 435,
+      "both_gets_true": 7046,
+      "left_and_bilateral_unknown": 2,
+      "left_gets_false": 212,
+      "left_gets_true": 7269,
+      "left_known": 7481,
+      "total": 7483
+     }
+    },
+    "eligibility": {
+     "core_words": 20553,
+     "input_P0_rows": 2575,
+     "marked_or_noncore": 929,
+     "runs_4_plus": 10
+    },
+    "eligible_input_physical_leaves": 77,
+    "eligible_input_surfaces": 159,
+    "excluded_P0_physical_leaves": 21,
+    "excluded_present_physical_leaves": 23,
+    "excluded_without_any_p0": [
+     72,
+     73
+    ],
+    "layout_symbol_counts": {
+     "*": 8,
+     "+": 2363,
+     "=": 27,
+     "@": 177
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 24,
+     "unique_prefix_suffix_position": 22
+    },
+    "physical_leaves_with_counted_runs": 77,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 157
+   },
+   "ZL3b-n.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 7279,
+     "expected_exact": "91199/70",
+     "expected_rate": 0.6478582084250906,
+     "n": 2011,
+     "observed": 1843,
+     "observed_rate": 0.9164594728990552
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 4293,
+     "expected_exact": "81731/60",
+     "expected_rate": 0.6886670037074486,
+     "n": 1978,
+     "observed": 1875,
+     "observed_rate": 0.9479271991911021
+    },
+    "conditional_A_primary": {
+     "available_slots": 17924,
+     "expected_exact": "3183797/840",
+     "expected_rate": 0.6704819606951219,
+     "n": 5653,
+     "observed": 5438,
+     "observed_rate": 0.9619670971165752
+    },
+    "conditional_B_primary": {
+     "available_slots": 104,
+     "expected_exact": "827/280",
+     "expected_rate": 0.1845982142857143,
+     "n": 16,
+     "observed": 6,
+     "observed_rate": 0.375
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 354,
+      "both_gets_true": 6275,
+      "left_and_bilateral_unknown": 4,
+      "left_gets_false": 145,
+      "left_gets_true": 6484,
+      "left_known": 6629,
+      "total": 6633
+     },
+     "literal": {
+      "both_gets_false": 330,
+      "both_gets_true": 6299,
+      "left_and_bilateral_unknown": 4,
+      "left_gets_false": 145,
+      "left_gets_true": 6484,
+      "left_known": 6629,
+      "total": 6633
+     }
+    },
+    "eligibility": {
+     "core_words": 17630,
+     "input_P0_rows": 2576,
+     "marked_or_noncore": 2690,
+     "runs_4_plus": 4
+    },
+    "eligible_input_physical_leaves": 77,
+    "eligible_input_surfaces": 159,
+    "excluded_P0_physical_leaves": 21,
+    "excluded_present_physical_leaves": 23,
+    "excluded_without_any_p0": [
+     72,
+     73
+    ],
+    "layout_symbol_counts": {
+     "*": 8,
+     "+": 2364,
+     "=": 27,
+     "@": 177
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 25,
+     "unique_prefix_suffix_position": 23
+    },
+    "physical_leaves_with_counted_runs": 77,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 156
+   }
+  },
+  "saved_literal_exclusion": {
+   "IT2a-n.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 7942,
+     "expected_exact": "1204031/840",
+     "expected_rate": 0.6471197463183919,
+     "n": 2215,
+     "observed": 2001,
+     "observed_rate": 0.9033860045146727
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 4506,
+     "expected_exact": "14417/10",
+     "expected_rate": 0.6901388224030637,
+     "n": 2089,
+     "observed": 1968,
+     "observed_rate": 0.9420775490665391
+    },
+    "conditional_A_primary": {
+     "available_slots": 19302,
+     "expected_exact": "1157321/280",
+     "expected_rate": 0.6716427178606249,
+     "n": 6154,
+     "observed": 5885,
+     "observed_rate": 0.9562885927851804
+    },
+    "conditional_B_primary": {
+     "available_slots": 190,
+     "expected_exact": "131737/27720",
+     "expected_rate": 0.18278527028527028,
+     "n": 26,
+     "observed": 8,
+     "observed_rate": 0.3076923076923077
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 446,
+      "both_gets_true": 6848,
+      "left_and_bilateral_unknown": 3,
+      "left_gets_false": 205,
+      "left_gets_true": 7089,
+      "left_known": 7294,
+      "total": 7297
+     },
+     "literal": {
+      "both_gets_false": 423,
+      "both_gets_true": 6871,
+      "left_and_bilateral_unknown": 3,
+      "left_gets_false": 205,
+      "left_gets_true": 7089,
+      "left_known": 7294,
+      "total": 7297
+     }
+    },
+    "eligibility": {
+     "core_words": 20143,
+     "input_P0_rows": 2556,
+     "marked_or_noncore": 947,
+     "runs_4_plus": 10
+    },
+    "eligible_input_physical_leaves": 76,
+    "eligible_input_surfaces": 157,
+    "excluded_P0_physical_leaves": 22,
+    "excluded_present_physical_leaves": 24,
+    "excluded_without_any_p0": [
+     72,
+     73
+    ],
+    "layout_symbol_counts": {
+     "*": 8,
+     "+": 2346,
+     "=": 27,
+     "@": 175
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 24,
+     "unique_prefix_suffix_position": 22
+    },
+    "physical_leaves_with_counted_runs": 76,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 155
+   },
+   "RF1b-er.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 8473,
+     "expected_exact": "4540981/3080",
+     "expected_rate": 0.6393514659668172,
+     "n": 2306,
+     "observed": 2088,
+     "observed_rate": 0.9054640069384216
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 4780,
+     "expected_exact": "62717/42",
+     "expected_rate": 0.6862416841736695,
+     "n": 2176,
+     "observed": 2048,
+     "observed_rate": 0.9411764705882353
+    },
+    "conditional_A_primary": {
+     "available_slots": 19477,
+     "expected_exact": "18652009/4620",
+     "expected_rate": 0.6622754897115133,
+     "n": 6096,
+     "observed": 5818,
+     "observed_rate": 0.9543963254593176
+    },
+    "conditional_B_primary": {
+     "available_slots": 177,
+     "expected_exact": "20297/3960",
+     "expected_rate": 0.22284804567413263,
+     "n": 23,
+     "observed": 7,
+     "observed_rate": 0.30434782608695654
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 441,
+      "both_gets_true": 6746,
+      "left_and_bilateral_unknown": 4,
+      "left_gets_false": 189,
+      "left_gets_true": 6998,
+      "left_known": 7187,
+      "total": 7191
+     },
+     "literal": {
+      "both_gets_false": 415,
+      "both_gets_true": 6772,
+      "left_and_bilateral_unknown": 4,
+      "left_gets_false": 189,
+      "left_gets_true": 6998,
+      "left_known": 7187,
+      "total": 7191
+     }
+    },
+    "eligibility": {
+     "core_words": 19546,
+     "input_P0_rows": 2557,
+     "marked_or_noncore": 1219,
+     "runs_4_plus": 7
+    },
+    "eligible_input_physical_leaves": 76,
+    "eligible_input_surfaces": 157,
+    "excluded_P0_physical_leaves": 22,
+    "excluded_present_physical_leaves": 24,
+    "excluded_without_any_p0": [
+     72,
+     73
+    ],
+    "layout_symbol_counts": {
+     "*": 8,
+     "+": 2347,
+     "=": 27,
+     "@": 175
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 28,
+     "unique_prefix_suffix_position": 26
+    },
+    "physical_leaves_with_counted_runs": 76,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 155
+   },
+   "VT0e-n.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 7946,
+     "expected_exact": "1205291/840",
+     "expected_rate": 0.647212556650987,
+     "n": 2217,
+     "observed": 2003,
+     "observed_rate": 0.9034731619305367
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 4506,
+     "expected_exact": "14417/10",
+     "expected_rate": 0.6901388224030637,
+     "n": 2089,
+     "observed": 1968,
+     "observed_rate": 0.9420775490665391
+    },
+    "conditional_A_primary": {
+     "available_slots": 19311,
+     "expected_exact": "1158161/280",
+     "expected_rate": 0.6716936157379483,
+     "n": 6158,
+     "observed": 5889,
+     "observed_rate": 0.9563169860344267
+    },
+    "conditional_B_primary": {
+     "available_slots": 234,
+     "expected_exact": "183247/36036",
+     "expected_rate": 0.18161104768247627,
+     "n": 28,
+     "observed": 8,
+     "observed_rate": 0.2857142857142857
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 449,
+      "both_gets_true": 6854,
+      "left_and_bilateral_unknown": 2,
+      "left_gets_false": 207,
+      "left_gets_true": 7096,
+      "left_known": 7303,
+      "total": 7305
+     },
+     "literal": {
+      "both_gets_false": 426,
+      "both_gets_true": 6877,
+      "left_and_bilateral_unknown": 2,
+      "left_gets_false": 207,
+      "left_gets_true": 7096,
+      "left_known": 7303,
+      "total": 7305
+     }
+    },
+    "eligibility": {
+     "core_words": 20171,
+     "input_P0_rows": 2556,
+     "marked_or_noncore": 917,
+     "runs_4_plus": 10
+    },
+    "eligible_input_physical_leaves": 76,
+    "eligible_input_surfaces": 157,
+    "excluded_P0_physical_leaves": 22,
+    "excluded_present_physical_leaves": 24,
+    "excluded_without_any_p0": [
+     72,
+     73
+    ],
+    "layout_symbol_counts": {
+     "*": 8,
+     "+": 2346,
+     "=": 27,
+     "@": 175
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 24,
+     "unique_prefix_suffix_position": 22
+    },
+    "physical_leaves_with_counted_runs": 76,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 155
+   },
+   "ZL3b-n.txt": {
+    "conditional_A_each_word_shape_and_index_once": {
+     "available_slots": 7190,
+     "expected_exact": "134597/105",
+     "expected_rate": 0.646106950844854,
+     "n": 1984,
+     "observed": 1819,
+     "observed_rate": 0.9168346774193549
+    },
+    "conditional_A_keep_original_half_of_moved_word_skeleton": {
+     "available_slots": 4245,
+     "expected_exact": "80441/60",
+     "expected_rate": 0.686122483793927,
+     "n": 1954,
+     "observed": 1851,
+     "observed_rate": 0.9472876151484135
+    },
+    "conditional_A_primary": {
+     "available_slots": 17593,
+     "expected_exact": "1032827/280",
+     "expected_rate": 0.6665464143734834,
+     "n": 5534,
+     "observed": 5323,
+     "observed_rate": 0.9618720636067943
+    },
+    "conditional_B_primary": {
+     "available_slots": 104,
+     "expected_exact": "827/280",
+     "expected_rate": 0.1845982142857143,
+     "n": 16,
+     "observed": 6,
+     "observed_rate": 0.375
+    },
+    "counts": {
+     "both_edges_at_glyph_boundaries": {
+      "both_gets_false": 347,
+      "both_gets_true": 6129,
+      "left_and_bilateral_unknown": 4,
+      "left_gets_false": 142,
+      "left_gets_true": 6334,
+      "left_known": 6476,
+      "total": 6480
+     },
+     "literal": {
+      "both_gets_false": 323,
+      "both_gets_true": 6153,
+      "left_and_bilateral_unknown": 4,
+      "left_gets_false": 142,
+      "left_gets_true": 6334,
+      "left_known": 6476,
+      "total": 6480
+     }
+    },
+    "eligibility": {
+     "core_words": 17312,
+     "input_P0_rows": 2557,
+     "marked_or_noncore": 2629,
+     "runs_4_plus": 4
+    },
+    "eligible_input_physical_leaves": 76,
+    "eligible_input_surfaces": 157,
+    "excluded_P0_physical_leaves": 22,
+    "excluded_present_physical_leaves": 24,
+    "excluded_without_any_p0": [
+     72,
+     73
+    ],
+    "layout_symbol_counts": {
+     "*": 8,
+     "+": 2347,
+     "=": 27,
+     "@": 175
+    },
+    "literal_vs_glyph_boundary_difference": {
+     "total": 25,
+     "unique_prefix_suffix_position": 23
+    },
+    "physical_leaves_with_counted_runs": 76,
+    "present_source_physical_leaves": 102,
+    "surfaces_with_counted_runs": 154
+   }
+  }
+ },
+ "posthoc_scope_sensitivity": {
+  "omit_external_caption_add_range_end_116": [
+   1,
+   2,
+   3,
+   6,
+   10,
+   39,
+   43,
+   72,
+   73,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   86,
+   103,
+   104,
+   108,
+   116
+  ],
+  "omit_external_caption_exclude_full_named_range_103_116": [
+   1,
+   2,
+   3,
+   6,
+   10,
+   39,
+   43,
+   72,
+   73,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   86,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116
+  ],
+  "omit_external_caption_false_positive": [
+   1,
+   2,
+   3,
+   6,
+   10,
+   39,
+   43,
+   72,
+   73,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   86,
+   103,
+   104,
+   108
+  ],
+  "saved_literal_exclusion": [
+   1,
+   2,
+   3,
+   6,
+   10,
+   39,
+   43,
+   72,
+   73,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   86,
+   101,
+   103,
+   104,
+   108
+  ]
+ }
+}
