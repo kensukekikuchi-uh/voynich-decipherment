@@ -1,0 +1,1256 @@
+{
+  "isolated_subkey_tests": {
+    "fixed_fig5_fig7": {
+      "f2r.3.5-T1-positive": {
+        "literal": true,
+        "output_set": [
+          "قار",
+          "قحر",
+          "قهر"
+        ],
+        "target": "قار"
+      },
+      "f2r.3.6-T1": {
+        "literal": false,
+        "output_set": [
+          "قو",
+          "قى"
+        ],
+        "target": "قاء"
+      },
+      "f2r.5.6-T1": {
+        "literal": false,
+        "output_set": [
+          "قاا",
+          "قحا",
+          "قها"
+        ],
+        "target": "قاء"
+      },
+      "f2r.7.5-T1": {
+        "literal": false,
+        "output_set": [
+          "قاا",
+          "قحا",
+          "قها"
+        ],
+        "target": "قاع"
+      },
+      "f67v1-ray1.4-T2": {
+        "literal": false,
+        "output_set": [
+          "قو",
+          "قى"
+        ],
+        "target": "قاع"
+      },
+      "f67v1-ray2.2-T2": {
+        "literal": false,
+        "output_set": [
+          "قو",
+          "قى"
+        ],
+        "target": "قاء"
+      }
+    },
+    "wider_literals_fig5_fig6_fig7_p97": {
+      "f2r.3.5-T1-positive": {
+        "literal": true,
+        "output_set": [
+          "قاا",
+          "قااا",
+          "قاار",
+          "قاحا",
+          "قاحر",
+          "قار",
+          "قاها",
+          "قاهر",
+          "قحا",
+          "قحر",
+          "قعاا",
+          "قعار",
+          "قعحا",
+          "قعحر",
+          "قعها",
+          "قعهر",
+          "قها",
+          "قهر"
+        ],
+        "target": "قار"
+      },
+      "f2r.3.6-T1": {
+        "literal": false,
+        "output_set": [
+          "قاو",
+          "قاى",
+          "قعو",
+          "قعى",
+          "قو",
+          "قى"
+        ],
+        "target": "قاء"
+      },
+      "f2r.5.6-T1": {
+        "literal": true,
+        "output_set": [
+          "قاء",
+          "قاا",
+          "قااء",
+          "قااا",
+          "قااال",
+          "قااع",
+          "قاال",
+          "قاحء",
+          "قاحا",
+          "قاحال",
+          "قاحع",
+          "قاع",
+          "قاهء",
+          "قاها",
+          "قاهال",
+          "قاهع",
+          "قحء",
+          "قحا",
+          "قحال",
+          "قحع",
+          "قعاء",
+          "قعاا",
+          "قعاال",
+          "قعاع",
+          "قعحء",
+          "قعحا",
+          "قعحال",
+          "قعحع",
+          "قعهء",
+          "قعها",
+          "قعهال",
+          "قعهع",
+          "قهء",
+          "قها",
+          "قهال",
+          "قهع"
+        ],
+        "target": "قاء"
+      },
+      "f2r.7.5-T1": {
+        "literal": true,
+        "output_set": [
+          "قاء",
+          "قاا",
+          "قااء",
+          "قااا",
+          "قااال",
+          "قااع",
+          "قاال",
+          "قاحء",
+          "قاحا",
+          "قاحال",
+          "قاحع",
+          "قاع",
+          "قاهء",
+          "قاها",
+          "قاهال",
+          "قاهع",
+          "قحء",
+          "قحا",
+          "قحال",
+          "قحع",
+          "قعاء",
+          "قعاا",
+          "قعاال",
+          "قعاع",
+          "قعحء",
+          "قعحا",
+          "قعحال",
+          "قعحع",
+          "قعهء",
+          "قعها",
+          "قعهال",
+          "قعهع",
+          "قهء",
+          "قها",
+          "قهال",
+          "قهع"
+        ],
+        "target": "قاع"
+      },
+      "f67v1-ray1.4-T2": {
+        "literal": false,
+        "output_set": [
+          "قاو",
+          "قاى",
+          "قعو",
+          "قعى",
+          "قو",
+          "قى"
+        ],
+        "target": "قاع"
+      },
+      "f67v1-ray2.2-T2": {
+        "literal": false,
+        "output_set": [
+          "قاو",
+          "قاى",
+          "قعو",
+          "قعى",
+          "قو",
+          "قى"
+        ],
+        "target": "قاء"
+      }
+    }
+  },
+  "printed_in_article": {
+    "combined_where_same_roman": {
+      "disposition": {
+        "name-no-arabic": 5,
+        "printed": 89,
+        "suspected-typo-no-arabic": 1
+      },
+      "distinct_roman": 65,
+      "least_errors_deterministic_unconditioned": 5,
+      "non_unique": [
+        {
+          "arabic_class_sizes": [
+            1,
+            1
+          ],
+          "entries": [
+            "f2r/1/6b",
+            "f2r/5/3"
+          ],
+          "min_changed": 1,
+          "roman_id": "a43e0d8c064762266df4"
+        },
+        {
+          "arabic_class_sizes": [
+            1,
+            1
+          ],
+          "entries": [
+            "f2r/5/6",
+            "f2r/7/5"
+          ],
+          "min_changed": 1,
+          "roman_id": "e86c5dab6a12feebcd7f"
+        },
+        {
+          "arabic_class_sizes": [
+            1,
+            1,
+            3
+          ],
+          "entries": [
+            "f67v1/1/2",
+            "f67v1/1/4",
+            "f67v1/2/2",
+            "f67v1/6/1b",
+            "f67v1/7/3"
+          ],
+          "min_changed": 2,
+          "roman_id": "7223a684708f0e3872bd"
+        },
+        {
+          "arabic_class_sizes": [
+            1,
+            1
+          ],
+          "entries": [
+            "f67v1/3/5",
+            "f67v1/4/3"
+          ],
+          "min_changed": 1,
+          "roman_id": "f453c3b4ec395bdc7e51"
+        }
+      ],
+      "roman_types_repeated": 11,
+      "total": 95
+    },
+    "f2r": {
+      "by_unit": [
+        11,
+        6,
+        8,
+        9,
+        10,
+        9,
+        6
+      ],
+      "disposition": {
+        "name-no-arabic": 4,
+        "printed": 54,
+        "suspected-typo-no-arabic": 1
+      },
+      "distinct_roman": 39,
+      "least_errors_deterministic_unconditioned": 2,
+      "non_unique": [
+        {
+          "arabic_class_sizes": [
+            1,
+            1
+          ],
+          "entries": [
+            "f2r/1/6b",
+            "f2r/5/3"
+          ],
+          "min_changed": 1,
+          "roman_id": "a43e0d8c064762266df4"
+        },
+        {
+          "arabic_class_sizes": [
+            1,
+            1
+          ],
+          "entries": [
+            "f2r/5/6",
+            "f2r/7/5"
+          ],
+          "min_changed": 1,
+          "roman_id": "e86c5dab6a12feebcd7f"
+        }
+      ],
+      "roman_types_repeated": 8,
+      "total": 59
+    },
+    "f67v1": {
+      "by_unit": [
+        6,
+        4,
+        5,
+        5,
+        6,
+        6,
+        4
+      ],
+      "disposition": {
+        "name-no-arabic": 1,
+        "printed": 35
+      },
+      "distinct_roman": 29,
+      "least_errors_deterministic_unconditioned": 3,
+      "non_unique": [
+        {
+          "arabic_class_sizes": [
+            1,
+            1,
+            3
+          ],
+          "entries": [
+            "f67v1/1/2",
+            "f67v1/1/4",
+            "f67v1/2/2",
+            "f67v1/6/1b",
+            "f67v1/7/3"
+          ],
+          "min_changed": 2,
+          "roman_id": "7223a684708f0e3872bd"
+        },
+        {
+          "arabic_class_sizes": [
+            1,
+            1
+          ],
+          "entries": [
+            "f67v1/3/5",
+            "f67v1/4/3"
+          ],
+          "min_changed": 1,
+          "roman_id": "f453c3b4ec395bdc7e51"
+        }
+      ],
+      "roman_types_repeated": 3,
+      "total": 36
+    }
+  },
+  "scans": {
+    "IT2a-n.txt": {
+      "f2r": {
+        "join": {
+          "groups_by_line": [
+            6,
+            6,
+            7,
+            7,
+            7,
+            8,
+            5
+          ],
+          "n": 46,
+          "nonwhole_suffix_chy": [
+            [
+              "f2r.6",
+              7,
+              "dchy"
+            ]
+          ],
+          "plain_groups": 46,
+          "whole": {
+            "chol": [
+              [
+                "f2r.5",
+                4,
+                "dan"
+              ],
+              [
+                "f2r.7",
+                4,
+                "dan"
+              ]
+            ],
+            "chor": [
+              [
+                "f2r.3",
+                4,
+                "chy"
+              ]
+            ],
+            "chy": [
+              [
+                "f2r.3",
+                5,
+                "ydy"
+              ]
+            ],
+            "daiin": [
+              [
+                "f2r.1",
+                3,
+                "otchal"
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups_by_line": [
+            6,
+            6,
+            7,
+            7,
+            7,
+            8,
+            5
+          ],
+          "n": 46,
+          "nonwhole_suffix_chy": [
+            [
+              "f2r.6",
+              7,
+              "dchy"
+            ]
+          ],
+          "plain_groups": 46,
+          "whole": {
+            "chol": [
+              [
+                "f2r.5",
+                4,
+                "dan"
+              ],
+              [
+                "f2r.7",
+                4,
+                "dan"
+              ]
+            ],
+            "chor": [
+              [
+                "f2r.3",
+                4,
+                "chy"
+              ]
+            ],
+            "chy": [
+              [
+                "f2r.3",
+                5,
+                "ydy"
+              ]
+            ],
+            "daiin": [
+              [
+                "f2r.1",
+                3,
+                "otchal"
+              ]
+            ]
+          }
+        }
+      },
+      "f3r": {
+        "join": {
+          "groups_by_line": [
+            5,
+            5,
+            5,
+            6,
+            5,
+            5,
+            5
+          ],
+          "n": 36,
+          "nonwhole_suffix_chy": [],
+          "plain_groups": 36,
+          "whole": {
+            "chol": [
+              [
+                "f3r.1",
+                3,
+                "cthol"
+              ],
+              [
+                "f3r.3",
+                3,
+                "daiin"
+              ]
+            ],
+            "chor": [
+              [
+                "f3r.2",
+                2,
+                "dam"
+              ],
+              [
+                "f3r.4",
+                2,
+                "chal"
+              ],
+              [
+                "f3r.6",
+                2,
+                "cthom"
+              ]
+            ],
+            "chy": [],
+            "daiin": [
+              [
+                "f3r.3",
+                4,
+                "cthy"
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups_by_line": [
+            5,
+            5,
+            5,
+            6,
+            5,
+            5,
+            5
+          ],
+          "n": 36,
+          "nonwhole_suffix_chy": [],
+          "plain_groups": 36,
+          "whole": {
+            "chol": [
+              [
+                "f3r.1",
+                3,
+                "cthol"
+              ],
+              [
+                "f3r.3",
+                3,
+                "daiin"
+              ]
+            ],
+            "chor": [
+              [
+                "f3r.2",
+                2,
+                "dam"
+              ],
+              [
+                "f3r.4",
+                2,
+                "chal"
+              ],
+              [
+                "f3r.6",
+                2,
+                "cthom"
+              ]
+            ],
+            "chy": [],
+            "daiin": [
+              [
+                "f3r.3",
+                4,
+                "cthy"
+              ]
+            ]
+          }
+        }
+      },
+      "f67v1": {
+        "join": {
+          "groups_by_line": [
+            4,
+            3,
+            3,
+            4,
+            5,
+            4,
+            3
+          ],
+          "n": 26,
+          "nonwhole_suffix_chy": [
+            [
+              "f67v1.17",
+              2,
+              "kchochy"
+            ]
+          ],
+          "plain_groups": 26,
+          "whole": {
+            "chol": [],
+            "chor": [],
+            "chy": [
+              [
+                "f67v1.18",
+                2,
+                "koldy"
+              ]
+            ],
+            "daiin": [
+              [
+                "f67v1.21",
+                3,
+                "ypcheg"
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups_by_line": [
+            4,
+            3,
+            3,
+            4,
+            5,
+            4,
+            3
+          ],
+          "n": 26,
+          "nonwhole_suffix_chy": [
+            [
+              "f67v1.17",
+              2,
+              "kchochy"
+            ]
+          ],
+          "plain_groups": 26,
+          "whole": {
+            "chol": [],
+            "chor": [],
+            "chy": [
+              [
+                "f67v1.18",
+                2,
+                "koldy"
+              ]
+            ],
+            "daiin": [
+              [
+                "f67v1.21",
+                3,
+                "ypcheg"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "RF1b-er.txt": {
+      "f2r": {
+        "join": {
+          "groups_by_line": [
+            6,
+            6,
+            7,
+            6,
+            7,
+            8,
+            5
+          ],
+          "n": 45,
+          "nonwhole_suffix_chy": [
+            [
+              "f2r.6",
+              7,
+              "dchy"
+            ]
+          ],
+          "plain_groups": 45,
+          "whole": {
+            "chol": [
+              [
+                "f2r.5",
+                4,
+                "dan"
+              ],
+              [
+                "f2r.7",
+                4,
+                "dan"
+              ]
+            ],
+            "chor": [
+              [
+                "f2r.3",
+                4,
+                "chy"
+              ]
+            ],
+            "chy": [
+              [
+                "f2r.3",
+                5,
+                "ydy"
+              ]
+            ],
+            "daiin": [
+              [
+                "f2r.1",
+                3,
+                "otchal"
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups_by_line": [
+            6,
+            6,
+            7,
+            6,
+            7,
+            8,
+            5
+          ],
+          "n": 45,
+          "nonwhole_suffix_chy": [
+            [
+              "f2r.6",
+              7,
+              "dchy"
+            ]
+          ],
+          "plain_groups": 45,
+          "whole": {
+            "chol": [
+              [
+                "f2r.5",
+                4,
+                "dan"
+              ],
+              [
+                "f2r.7",
+                4,
+                "dan"
+              ]
+            ],
+            "chor": [
+              [
+                "f2r.3",
+                4,
+                "chy"
+              ]
+            ],
+            "chy": [
+              [
+                "f2r.3",
+                5,
+                "ydy"
+              ]
+            ],
+            "daiin": [
+              [
+                "f2r.1",
+                3,
+                "otchal"
+              ]
+            ]
+          }
+        }
+      },
+      "f3r": {
+        "join": {
+          "groups_by_line": [
+            5,
+            5,
+            5,
+            6,
+            5,
+            4,
+            5
+          ],
+          "n": 35,
+          "nonwhole_suffix_chy": [],
+          "plain_groups": 35,
+          "whole": {
+            "chol": [
+              [
+                "f3r.1",
+                3,
+                "cthol"
+              ],
+              [
+                "f3r.3",
+                3,
+                "daiin"
+              ]
+            ],
+            "chor": [
+              [
+                "f3r.2",
+                2,
+                "dam"
+              ],
+              [
+                "f3r.4",
+                2,
+                "chal"
+              ],
+              [
+                "f3r.6",
+                2,
+                "cthom"
+              ]
+            ],
+            "chy": [],
+            "daiin": [
+              [
+                "f3r.3",
+                4,
+                "cthy"
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups_by_line": [
+            5,
+            5,
+            5,
+            6,
+            5,
+            4,
+            5
+          ],
+          "n": 35,
+          "nonwhole_suffix_chy": [],
+          "plain_groups": 35,
+          "whole": {
+            "chol": [
+              [
+                "f3r.1",
+                3,
+                "cthol"
+              ],
+              [
+                "f3r.3",
+                3,
+                "daiin"
+              ]
+            ],
+            "chor": [
+              [
+                "f3r.2",
+                2,
+                "dam"
+              ],
+              [
+                "f3r.4",
+                2,
+                "chal"
+              ],
+              [
+                "f3r.6",
+                2,
+                "cthom"
+              ]
+            ],
+            "chy": [],
+            "daiin": [
+              [
+                "f3r.3",
+                4,
+                "cthy"
+              ]
+            ]
+          }
+        }
+      },
+      "f67v1": {
+        "join": {
+          "groups_by_line": [
+            4,
+            3,
+            3,
+            4,
+            5,
+            4,
+            4
+          ],
+          "n": 27,
+          "nonwhole_suffix_chy": [
+            [
+              "f67v1.17",
+              2,
+              "keeochy"
+            ]
+          ],
+          "plain_groups": 27,
+          "whole": {
+            "chol": [],
+            "chor": [],
+            "chy": [
+              [
+                "f67v1.18",
+                2,
+                "koldy"
+              ]
+            ],
+            "daiin": [
+              [
+                "f67v1.21",
+                3,
+                "ypcheg"
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups_by_line": [
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            4
+          ],
+          "n": 28,
+          "nonwhole_suffix_chy": [
+            [
+              "f67v1.17",
+              2,
+              "keeochy"
+            ]
+          ],
+          "plain_groups": 28,
+          "whole": {
+            "chol": [],
+            "chor": [],
+            "chy": [
+              [
+                "f67v1.18",
+                2,
+                "koldy"
+              ]
+            ],
+            "daiin": [
+              [
+                "f67v1.21",
+                3,
+                "ypcheg"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "ZL3b-n.txt": {
+      "f2r": {
+        "join": {
+          "groups_by_line": [
+            6,
+            6,
+            7,
+            6,
+            6,
+            8,
+            4
+          ],
+          "n": 43,
+          "nonwhole_suffix_chy": [
+            [
+              "f2r.6",
+              7,
+              "dchy"
+            ]
+          ],
+          "plain_groups": 41,
+          "whole": {
+            "chol": [],
+            "chor": [
+              [
+                "f2r.3",
+                4,
+                "chy"
+              ]
+            ],
+            "chy": [
+              [
+                "f2r.3",
+                5,
+                "ydy"
+              ]
+            ],
+            "daiin": [
+              [
+                "f2r.1",
+                3,
+                "otchal"
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups_by_line": [
+            6,
+            6,
+            7,
+            7,
+            7,
+            9,
+            5
+          ],
+          "n": 47,
+          "nonwhole_suffix_chy": [
+            [
+              "f2r.6",
+              8,
+              "dchy"
+            ]
+          ],
+          "plain_groups": 45,
+          "whole": {
+            "chol": [
+              [
+                "f2r.5",
+                4,
+                "dan"
+              ],
+              [
+                "f2r.7",
+                4,
+                "dan"
+              ]
+            ],
+            "chor": [
+              [
+                "f2r.3",
+                4,
+                "chy"
+              ]
+            ],
+            "chy": [
+              [
+                "f2r.3",
+                5,
+                "ydy"
+              ]
+            ],
+            "daiin": [
+              [
+                "f2r.1",
+                3,
+                "otchal"
+              ]
+            ]
+          }
+        }
+      },
+      "f3r": {
+        "join": {
+          "groups_by_line": [
+            5,
+            5,
+            5,
+            6,
+            5,
+            4,
+            5
+          ],
+          "n": 35,
+          "nonwhole_suffix_chy": [],
+          "plain_groups": 35,
+          "whole": {
+            "chol": [
+              [
+                "f3r.1",
+                3,
+                "cthol"
+              ],
+              [
+                "f3r.3",
+                3,
+                "daiin"
+              ]
+            ],
+            "chor": [
+              [
+                "f3r.2",
+                2,
+                "dam"
+              ],
+              [
+                "f3r.4",
+                2,
+                "chal"
+              ],
+              [
+                "f3r.6",
+                2,
+                "cthom"
+              ]
+            ],
+            "chy": [],
+            "daiin": [
+              [
+                "f3r.3",
+                4,
+                "cthy"
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups_by_line": [
+            5,
+            5,
+            5,
+            6,
+            5,
+            4,
+            5
+          ],
+          "n": 35,
+          "nonwhole_suffix_chy": [],
+          "plain_groups": 35,
+          "whole": {
+            "chol": [
+              [
+                "f3r.1",
+                3,
+                "cthol"
+              ],
+              [
+                "f3r.3",
+                3,
+                "daiin"
+              ]
+            ],
+            "chor": [
+              [
+                "f3r.2",
+                2,
+                "dam"
+              ],
+              [
+                "f3r.4",
+                2,
+                "chal"
+              ],
+              [
+                "f3r.6",
+                2,
+                "cthom"
+              ]
+            ],
+            "chy": [],
+            "daiin": [
+              [
+                "f3r.3",
+                4,
+                "cthy"
+              ]
+            ]
+          }
+        }
+      },
+      "f67v1": {
+        "join": {
+          "groups_by_line": [
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            4
+          ],
+          "n": 28,
+          "nonwhole_suffix_chy": [
+            [
+              "f67v1.17",
+              2,
+              "keeochy"
+            ]
+          ],
+          "plain_groups": 28,
+          "whole": {
+            "chol": [],
+            "chor": [],
+            "chy": [
+              [
+                "f67v1.18",
+                2,
+                "koldy"
+              ]
+            ],
+            "daiin": [
+              [
+                "f67v1.21",
+                3,
+                "ypcheg"
+              ]
+            ]
+          }
+        },
+        "split": {
+          "groups_by_line": [
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            4
+          ],
+          "n": 28,
+          "nonwhole_suffix_chy": [
+            [
+              "f67v1.17",
+              2,
+              "keeochy"
+            ]
+          ],
+          "plain_groups": 28,
+          "whole": {
+            "chol": [],
+            "chor": [],
+            "chy": [
+              [
+                "f67v1.18",
+                2,
+                "koldy"
+              ]
+            ],
+            "daiin": [
+              [
+                "f67v1.21",
+                3,
+                "ypcheg"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}
