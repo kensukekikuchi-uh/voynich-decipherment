@@ -1,0 +1,858 @@
+{
+ "ZL": {
+  "artificial_only": [
+   [
+    "f68r1.9:1",
+    "f68r2.24:1",
+    "odchecthy",
+    "otcheodar",
+    "odchetchy",
+    0
+   ],
+   [
+    "f68r1.12:1",
+    "f68r2.23:1",
+    "chocfhy",
+    "ofcheody",
+    "chofchy",
+    -1
+   ],
+   [
+    "f68r1.13:1",
+    "f68r2.24:1",
+    "octhey",
+    "otcheodar",
+    "otchey",
+    -3
+   ],
+   [
+    "f68r1.21:1",
+    "f68r2.15:1",
+    "ockhy",
+    "okchor",
+    "okchy",
+    -1
+   ]
+  ],
+  "counts": {
+   "astro": 98,
+   "figures": 72,
+   "pharma": 209,
+   "zodiac": 307
+  },
+  "eligibility": {
+   "astro-back_other": {
+    "opposite": 2,
+    "slots": 116
+   },
+   "astro-gap": {
+    "opposite": 1,
+    "slots": 168
+   },
+   "astro-gap_other": {
+    "slots": 28
+   },
+   "astro-near": {
+    "opposite": 4,
+    "slots": 782
+   },
+   "astro-near_other": {
+    "slots": 23
+   },
+   "astro-same_other": {
+    "slots": 6
+   },
+   "figures-back": {
+    "exact": 1,
+    "slots": 103
+   },
+   "figures-back_other": {
+    "slots": 68
+   },
+   "figures-far": {
+    "exact": 1,
+    "slots": 855
+   },
+   "figures-far_other": {
+    "exact": 4,
+    "slots": 970
+   },
+   "figures-same_other": {
+    "slots": 78
+   },
+   "pharma-back": {
+    "exact": 1,
+    "opposite": 4,
+    "slots": 1376
+   },
+   "pharma-back_other": {
+    "exact": 1,
+    "slots": 555
+   },
+   "pharma-far": {
+    "ends": 1,
+    "exact": 9,
+    "hits": 1,
+    "length_offset": 1,
+    "opposite": 6,
+    "slots": 10240
+   },
+   "pharma-far_other": {
+    "exact": 2,
+    "opposite": 2,
+    "slots": 3518
+   },
+   "pharma-near": {
+    "slots": 326
+   },
+   "pharma-near_other": {
+    "slots": 136
+   },
+   "pharma-same_other": {
+    "slots": 379
+   },
+   "zodiac-back": {
+    "exact": 15,
+    "opposite": 3,
+    "slots": 7427
+   },
+   "zodiac-far": {
+    "exact": 21,
+    "opposite": 2,
+    "slots": 14056
+   },
+   "zodiac-gap": {
+    "opposite": 3,
+    "slots": 1332
+   },
+   "zodiac-near": {
+    "exact": 9,
+    "slots": 3600
+   }
+  },
+  "forms": {
+   "astro:cross": 6,
+   "astro:serial": 12,
+   "figures:serial": 4,
+   "pharma:cross": 5,
+   "pharma:serial": 17,
+   "zodiac:cross": 5,
+   "zodiac:serial": 10
+  },
+  "forms_by_locus": [
+   [
+    "f68r1.9:1",
+    "odchecthy",
+    "cross"
+   ],
+   [
+    "f68r1.10:1",
+    "otcheody",
+    "serial"
+   ],
+   [
+    "f68r1.12:1",
+    "chocfhy",
+    "cross"
+   ],
+   [
+    "f68r1.13:1",
+    "octhey",
+    "cross"
+   ],
+   [
+    "f68r1.18:1",
+    "ytchody",
+    "serial"
+   ],
+   [
+    "f68r1.21:1",
+    "ockhy",
+    "cross"
+   ],
+   [
+    "f68r1.22:1",
+    "ofcheor",
+    "serial"
+   ],
+   [
+    "f68r1.23:1",
+    "otchdy",
+    "serial"
+   ],
+   [
+    "f68r1.24:1",
+    "otykchs",
+    "serial"
+   ],
+   [
+    "f68r1.29:1",
+    "ykchdy",
+    "serial"
+   ],
+   [
+    "f68r1.31:1",
+    "ocphy",
+    "cross"
+   ],
+   [
+    "f68r2.15:1",
+    "okchor",
+    "serial"
+   ],
+   [
+    "f68r2.23:1",
+    "ofcheody",
+    "serial"
+   ],
+   [
+    "f68r2.24:1",
+    "otcheodar",
+    "serial"
+   ],
+   [
+    "f68r2.26:1",
+    "opocphor",
+    "cross"
+   ],
+   [
+    "f68r3.21:1",
+    "okchody",
+    "serial"
+   ],
+   [
+    "f68v3.16:1",
+    "opcholdg",
+    "serial"
+   ],
+   [
+    "f69r.20:1",
+    "ytcheodytor",
+    "serial"
+   ],
+   [
+    "f70v1.3:1",
+    "opchey",
+    "serial"
+   ],
+   [
+    "f70v1.8:1",
+    "otchodals",
+    "serial"
+   ],
+   [
+    "f71v.5:1",
+    "otchody",
+    "serial"
+   ],
+   [
+    "f71v.6:1",
+    "alcphy",
+    "cross"
+   ],
+   [
+    "f72r1.14:1",
+    "otchoshy",
+    "serial"
+   ],
+   [
+    "f72r1.15:1",
+    "otchdal",
+    "serial"
+   ],
+   [
+    "f72r2.1:1",
+    "ofchdamy",
+    "serial"
+   ],
+   [
+    "f72r3.31:1",
+    "octho",
+    "cross"
+   ],
+   [
+    "f72v3.6:1",
+    "otcheody",
+    "serial"
+   ],
+   [
+    "f72v2.12:1",
+    "ofchdysd",
+    "serial"
+   ],
+   [
+    "f72v2.22:1",
+    "ockhol",
+    "cross"
+   ],
+   [
+    "f72v2.29:1",
+    "ofcheay",
+    "serial"
+   ],
+   [
+    "f72v1.3:1",
+    "octhy",
+    "cross"
+   ],
+   [
+    "f73r.2:1",
+    "chockhy",
+    "cross"
+   ],
+   [
+    "f73v.16:1",
+    "ofcheesy",
+    "serial"
+   ],
+   [
+    "f77r.49:1",
+    "otchdy",
+    "serial"
+   ],
+   [
+    "f78r.1:1",
+    "okchdldlo",
+    "serial"
+   ],
+   [
+    "f78r.2:1",
+    "okchdy",
+    "serial"
+   ],
+   [
+    "f83v.34:1",
+    "okchdy",
+    "serial"
+   ],
+   [
+    "f88v.2:1",
+    "cheocthy",
+    "cross"
+   ],
+   [
+    "f89r1.1:1",
+    "okchshy",
+    "serial"
+   ],
+   [
+    "f89r1.24:1",
+    "ykocfhy",
+    "cross"
+   ],
+   [
+    "f89r2.3:1",
+    "opchosam",
+    "serial"
+   ],
+   [
+    "f89r2.5:1",
+    "opcheor",
+    "serial"
+   ],
+   [
+    "f89r2.11:1",
+    "opchoroiin",
+    "serial"
+   ],
+   [
+    "f89v2.14:1",
+    "opcheedey",
+    "serial"
+   ],
+   [
+    "f89v2.25:1",
+    "chtchy",
+    "serial"
+   ],
+   [
+    "f89v1.3:1",
+    "otchar",
+    "serial"
+   ],
+   [
+    "f99r.27:1",
+    "cheotchy",
+    "serial"
+   ],
+   [
+    "f100r.2:1",
+    "sochorcfhy",
+    "cross"
+   ],
+   [
+    "f100r.17:1",
+    "shockhey",
+    "cross"
+   ],
+   [
+    "f100v.3:1",
+    "opchor",
+    "serial"
+   ],
+   [
+    "f100v.6:1",
+    "ykchochdy",
+    "serial"
+   ],
+   [
+    "f100v.7:1",
+    "ykchdy",
+    "serial"
+   ],
+   [
+    "f100v.10:1",
+    "okcheor",
+    "serial"
+   ],
+   [
+    "f100v.11:1",
+    "ytchol",
+    "serial"
+   ],
+   [
+    "f100v.12:1",
+    "dykchal",
+    "serial"
+   ],
+   [
+    "f102v2.13:1",
+    "opchy",
+    "serial"
+   ],
+   [
+    "f102v2.28:1",
+    "okockhy",
+    "cross"
+   ],
+   [
+    "f102v1.16:1",
+    "ypcholdy",
+    "serial"
+   ],
+   [
+    "f102v1.18:1",
+    "opchdard",
+    "serial"
+   ]
+  ],
+  "hits": [
+   [
+    "pharma",
+    "far",
+    "f88v.2:1",
+    "f99r.27:1",
+    "cheocthy",
+    "cheotchy",
+    "cheo[t]y"
+   ]
+  ],
+  "insertions": {
+   "far": 1
+  },
+  "labels": 686,
+  "near_exact": [
+   [
+    "f70v2.15:1",
+    "f70v1.6:1",
+    "otaly"
+   ],
+   [
+    "f70v2.16:1",
+    "f70v1.11:1",
+    "otal"
+   ],
+   [
+    "f70v2.16:1",
+    "f70v1.16:2",
+    "otal"
+   ],
+   [
+    "f70v2.22:2",
+    "f70v1.2:3",
+    "am"
+   ],
+   [
+    "f72r1.8:1",
+    "f72r2.7:1",
+    "otaraldy"
+   ],
+   [
+    "f72r1.16:1",
+    "f72r2.12:1",
+    "okeey"
+   ],
+   [
+    "f72r1.16:2",
+    "f72r2.12:2",
+    "ary"
+   ],
+   [
+    "f72r2.8:1",
+    "f72r3.22:1",
+    "okalar"
+   ],
+   [
+    "f72v3.25:1",
+    "f72v2.23:1",
+    "oeedy"
+   ]
+  ],
+  "permutations": {
+   "far": {
+    "1": 5000
+   }
+  }
+ },
+ "three": {
+  "artificial_only": [
+   [
+    "f68r1.9",
+    "f68r2.24",
+    "odchecthy",
+    "otcheodar",
+    "odchetchy",
+    0
+   ],
+   [
+    "f68r1.13",
+    "f68r2.24",
+    "octhey",
+    "otcheodar",
+    "otchey",
+    -3
+   ],
+   [
+    "f68r1.21",
+    "f68r2.15",
+    "ockhy",
+    "okchor",
+    "okchy",
+    -1
+   ]
+  ],
+  "counts": {
+   "astro": 45,
+   "figures": 41,
+   "pharma": 122,
+   "zodiac": 131
+  },
+  "eligibility": {
+   "astro-back_other": {
+    "opposite": 2,
+    "slots": 38
+   },
+   "astro-gap": {
+    "slots": 40
+   },
+   "astro-gap_other": {
+    "slots": 20
+   },
+   "astro-near": {
+    "opposite": 3,
+    "slots": 330
+   },
+   "astro-near_other": {
+    "slots": 15
+   },
+   "astro-same_other": {
+    "slots": 2
+   },
+   "figures-back": {
+    "slots": 44
+   },
+   "figures-back_other": {
+    "slots": 24
+   },
+   "figures-far": {
+    "exact": 1,
+    "slots": 261
+   },
+   "figures-far_other": {
+    "exact": 2,
+    "slots": 288
+   },
+   "figures-same_other": {
+    "slots": 34
+   },
+   "pharma-back": {
+    "opposite": 4,
+    "slots": 498
+   },
+   "pharma-back_other": {
+    "slots": 138
+   },
+   "pharma-far": {
+    "ends": 1,
+    "exact": 4,
+    "hits": 1,
+    "length_offset": 1,
+    "opposite": 5,
+    "slots": 3540
+   },
+   "pharma-far_other": {
+    "slots": 984
+   },
+   "pharma-near": {
+    "slots": 80
+   },
+   "pharma-near_other": {
+    "slots": 25
+   },
+   "pharma-same_other": {
+    "slots": 127
+   },
+   "zodiac-back": {
+    "exact": 3,
+    "opposite": 2,
+    "slots": 1493
+   },
+   "zodiac-far": {
+    "exact": 3,
+    "opposite": 2,
+    "slots": 2290
+   },
+   "zodiac-gap": {
+    "opposite": 2,
+    "slots": 207
+   },
+   "zodiac-near": {
+    "exact": 2,
+    "slots": 658
+   }
+  },
+  "forms": {
+   "astro:cross": 5,
+   "astro:serial": 9,
+   "figures:serial": 2,
+   "pharma:cross": 5,
+   "pharma:serial": 11,
+   "zodiac:cross": 3,
+   "zodiac:serial": 3
+  },
+  "forms_by_locus": [
+   [
+    "f68r1.9",
+    "odchecthy",
+    "cross"
+   ],
+   [
+    "f68r1.10",
+    "otcheody",
+    "serial"
+   ],
+   [
+    "f68r1.13",
+    "octhey",
+    "cross"
+   ],
+   [
+    "f68r1.18",
+    "ytchody",
+    "serial"
+   ],
+   [
+    "f68r1.21",
+    "ockhy",
+    "cross"
+   ],
+   [
+    "f68r1.22",
+    "ofcheor",
+    "serial"
+   ],
+   [
+    "f68r1.24",
+    "otykchs",
+    "serial"
+   ],
+   [
+    "f68r1.29",
+    "ykchdy",
+    "serial"
+   ],
+   [
+    "f68r1.31",
+    "ocphy",
+    "cross"
+   ],
+   [
+    "f68r2.15",
+    "okchor",
+    "serial"
+   ],
+   [
+    "f68r2.24",
+    "otcheodar",
+    "serial"
+   ],
+   [
+    "f68r2.26",
+    "opocphor",
+    "cross"
+   ],
+   [
+    "f68v3.16",
+    "opcholdg",
+    "serial"
+   ],
+   [
+    "f69r.20",
+    "ytcheodytor",
+    "serial"
+   ],
+   [
+    "f70v1.8",
+    "otchodals",
+    "serial"
+   ],
+   [
+    "f72r1.14",
+    "otchoshy",
+    "serial"
+   ],
+   [
+    "f72r1.15",
+    "otchdal",
+    "serial"
+   ],
+   [
+    "f72r3.31",
+    "octho",
+    "cross"
+   ],
+   [
+    "f72v1.3",
+    "octhy",
+    "cross"
+   ],
+   [
+    "f73r.2",
+    "chockhy",
+    "cross"
+   ],
+   [
+    "f77r.49",
+    "otchdy",
+    "serial"
+   ],
+   [
+    "f78r.1",
+    "okchdldlo",
+    "serial"
+   ],
+   [
+    "f88v.2",
+    "cheocthy",
+    "cross"
+   ],
+   [
+    "f89r1.24",
+    "ykocfhy",
+    "cross"
+   ],
+   [
+    "f89r2.3",
+    "opchosam",
+    "serial"
+   ],
+   [
+    "f89v1.3",
+    "otchar",
+    "serial"
+   ],
+   [
+    "f99r.27",
+    "cheotchy",
+    "serial"
+   ],
+   [
+    "f100r.2",
+    "sochorcfhy",
+    "cross"
+   ],
+   [
+    "f100r.17",
+    "shockhey",
+    "cross"
+   ],
+   [
+    "f100v.3",
+    "opchor",
+    "serial"
+   ],
+   [
+    "f100v.6",
+    "ykchochdy",
+    "serial"
+   ],
+   [
+    "f100v.7",
+    "ykchdy",
+    "serial"
+   ],
+   [
+    "f100v.10",
+    "okcheor",
+    "serial"
+   ],
+   [
+    "f100v.12",
+    "dykchal",
+    "serial"
+   ],
+   [
+    "f102v2.13",
+    "opchy",
+    "serial"
+   ],
+   [
+    "f102v2.28",
+    "okockhy",
+    "cross"
+   ],
+   [
+    "f102v1.16",
+    "ypcholdy",
+    "serial"
+   ],
+   [
+    "f102v1.18",
+    "opchdard",
+    "serial"
+   ]
+  ],
+  "hits": [
+   [
+    "pharma",
+    "far",
+    "f88v.2",
+    "f99r.27",
+    "cheocthy",
+    "cheotchy",
+    "cheo[t]y"
+   ]
+  ],
+  "insertions": {
+   "far": 1
+  },
+  "labels": 339,
+  "near_exact": [
+   [
+    "f72r1.8",
+    "f72r2.7",
+    "otaraldy"
+   ],
+   [
+    "f72r2.8",
+    "f72r3.22",
+    "okalar"
+   ]
+  ],
+  "permutations": {
+   "far": {
+    "1": 5000
+   }
+  }
+ }
+}
