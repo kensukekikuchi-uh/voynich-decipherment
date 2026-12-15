@@ -1,0 +1,2456 @@
+{
+ "q3": {
+  "counts": {
+   "ZL_lines": 214,
+   "ZL_windows": 929,
+   "shared_lines": 214,
+   "same_position": 495,
+   "new_triple": 494,
+   "mapped": 462,
+   "with_following": 309,
+   "new_two": 57
+  },
+  "faces": [
+   "f17r",
+   "f17v",
+   "f18r",
+   "f18v",
+   "f19r",
+   "f19v",
+   "f20r",
+   "f20v",
+   "f21r",
+   "f21v",
+   "f22r",
+   "f22v",
+   "f23r",
+   "f23v",
+   "f24r",
+   "f24v"
+  ],
+  "prediction_hash": "dc89b065d0ec8bc6479ddf2359b8ddacac4b1eb2501c0b3ffa1c280130d9dc56"
+ },
+ "corpora": {
+  "P": {
+   "training": {
+    "docs": 40,
+    "tokens": 7593,
+    "lexicon": 3170,
+    "signature_types": 1754,
+    "pair_types": 4044,
+    "triple_types": 2768
+   },
+   "historic": {
+    "docs": 25,
+    "docs_containing_valid_triples": 25,
+    "docs_with_exact": 21,
+    "test_tokens": 3738,
+    "groups": {
+     "all": {
+      "n": 1692,
+      "true_forms_in_vocabulary": 384,
+      "preserved_rotations": 13,
+      "main_available": 1029,
+      "main_exact": 95,
+      "main_tie": 139,
+      "main_exact_no_tie": 87,
+      "main_one_path": 3,
+      "main_exact_tokens": 1195,
+      "mode_exact": 35,
+      "mode_token_exact": 1035,
+      "lengths_available": 847,
+      "lengths_exact": 120,
+      "lengths_tie": 107,
+      "lengths_exact_no_tie": 111,
+      "lengths_one_path": 13,
+      "lengths_exact_tokens": 1234,
+      "reversed_available": 1029,
+      "reversed_exact": 49,
+      "reversed_tie": 160,
+      "reversed_exact_no_tie": 46,
+      "reversed_one_path": 3,
+      "reversed_exact_tokens": 1033,
+      "rotated_available": 106,
+      "rotated_exact": 4,
+      "rotated_tie": 11,
+      "rotated_exact_no_tie": 4,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 85
+     },
+     "first_signature_only": {
+      "n": 1507,
+      "true_forms_in_vocabulary": 315,
+      "preserved_rotations": 11,
+      "main_available": 884,
+      "main_exact": 74,
+      "main_tie": 130,
+      "main_exact_no_tie": 67,
+      "main_one_path": 3,
+      "main_exact_tokens": 1002,
+      "mode_exact": 29,
+      "mode_token_exact": 891,
+      "lengths_available": 711,
+      "lengths_exact": 98,
+      "lengths_tie": 99,
+      "lengths_exact_no_tie": 90,
+      "lengths_one_path": 10,
+      "lengths_exact_tokens": 1036,
+      "reversed_available": 884,
+      "reversed_exact": 42,
+      "reversed_tie": 141,
+      "reversed_exact_no_tie": 39,
+      "reversed_one_path": 3,
+      "reversed_exact_tokens": 886,
+      "rotated_available": 98,
+      "rotated_exact": 2,
+      "rotated_tie": 11,
+      "rotated_exact_no_tie": 2,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 72
+     },
+     "unseen_sequence": {
+      "n": 1574,
+      "true_forms_in_vocabulary": 299,
+      "preserved_rotations": 9,
+      "main_available": 911,
+      "main_exact": 49,
+      "main_tie": 138,
+      "main_exact_no_tie": 41,
+      "main_one_path": 3,
+      "main_exact_tokens": 956,
+      "mode_exact": 28,
+      "mode_token_exact": 874,
+      "lengths_available": 738,
+      "lengths_exact": 72,
+      "lengths_tie": 104,
+      "lengths_exact_no_tie": 63,
+      "lengths_one_path": 13,
+      "lengths_exact_tokens": 1000,
+      "reversed_available": 911,
+      "reversed_exact": 38,
+      "reversed_tie": 154,
+      "reversed_exact_no_tie": 35,
+      "reversed_one_path": 3,
+      "reversed_exact_tokens": 868,
+      "rotated_available": 85,
+      "rotated_exact": 1,
+      "rotated_tie": 10,
+      "rotated_exact_no_tie": 1,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 54
+     }
+    },
+    "locators": {
+     "all": {
+      "doc": "P61",
+      "place": "P61.1",
+      "start": 16,
+      "signs": [
+       "КТ",
+       "КЛ",
+       "Н"
+      ],
+      "forms": [
+       "кто",
+       "коли",
+       "на"
+      ],
+      "tags": [
+       [
+        16,
+        "",
+        -1,
+        ""
+       ],
+       [
+        17,
+        "",
+        -1,
+        ""
+       ],
+       [
+        18,
+        "",
+        -1,
+        ""
+       ]
+      ]
+     },
+     "first_signature_only": {
+      "doc": "P61",
+      "place": "P61.1",
+      "start": 16,
+      "signs": [
+       "КТ",
+       "КЛ",
+       "Н"
+      ],
+      "forms": [
+       "кто",
+       "коли",
+       "на"
+      ],
+      "tags": [
+       [
+        16,
+        "",
+        -1,
+        ""
+       ],
+       [
+        17,
+        "",
+        -1,
+        ""
+       ],
+       [
+        18,
+        "",
+        -1,
+        ""
+       ]
+      ]
+     },
+     "unseen_sequence": {
+      "doc": "P61",
+      "place": "P61.1",
+      "start": 20,
+      "signs": [
+       "ВЗРТ",
+       "Л",
+       "ПК"
+      ],
+      "forms": [
+       "возрить",
+       "или",
+       "пакъ"
+      ],
+      "tags": [
+       [
+        20,
+        "",
+        -1,
+        ""
+       ],
+       [
+        21,
+        "",
+        -1,
+        ""
+       ],
+       [
+        22,
+        "",
+        -1,
+        ""
+       ]
+      ]
+     }
+    },
+    "digest": "6b5dfa2d6693e93b4b0a9cccf124c65e1c4eade8b94eb4357f489f3840028c36",
+    "breakdown": {
+     "P61": {
+      "n": 39,
+      "mapped": 35,
+      "exact": 7
+     },
+     "P62": {
+      "n": 168,
+      "mapped": 94,
+      "exact": 3
+     },
+     "P63": {
+      "n": 245,
+      "mapped": 160,
+      "exact": 6
+     },
+     "P64": {
+      "n": 38,
+      "mapped": 26,
+      "exact": 6
+     },
+     "P65": {
+      "n": 65,
+      "mapped": 47,
+      "exact": 4
+     },
+     "P66": {
+      "n": 336,
+      "mapped": 224,
+      "exact": 21
+     },
+     "P67": {
+      "n": 32,
+      "mapped": 23,
+      "exact": 3
+     },
+     "P68": {
+      "n": 22,
+      "mapped": 8,
+      "exact": 0
+     },
+     "P69": {
+      "n": 43,
+      "mapped": 26,
+      "exact": 4
+     },
+     "P70": {
+      "n": 73,
+      "mapped": 31,
+      "exact": 1
+     },
+     "P71": {
+      "n": 29,
+      "mapped": 15,
+      "exact": 2
+     },
+     "P72": {
+      "n": 96,
+      "mapped": 37,
+      "exact": 3
+     },
+     "P73": {
+      "n": 19,
+      "mapped": 11,
+      "exact": 0
+     },
+     "P74": {
+      "n": 11,
+      "mapped": 7,
+      "exact": 0
+     },
+     "P75": {
+      "n": 19,
+      "mapped": 14,
+      "exact": 6
+     },
+     "P76": {
+      "n": 65,
+      "mapped": 45,
+      "exact": 0
+     },
+     "P77": {
+      "n": 52,
+      "mapped": 26,
+      "exact": 4
+     },
+     "P78": {
+      "n": 25,
+      "mapped": 19,
+      "exact": 3
+     },
+     "P79": {
+      "n": 20,
+      "mapped": 19,
+      "exact": 2
+     },
+     "P80": {
+      "n": 21,
+      "mapped": 13,
+      "exact": 1
+     },
+     "P81": {
+      "n": 2,
+      "mapped": 2,
+      "exact": 1
+     },
+     "P82": {
+      "n": 64,
+      "mapped": 34,
+      "exact": 4
+     },
+     "P83": {
+      "n": 126,
+      "mapped": 74,
+      "exact": 11
+     },
+     "P84": {
+      "n": 32,
+      "mapped": 21,
+      "exact": 2
+     },
+     "P85": {
+      "n": 50,
+      "mapped": 18,
+      "exact": 1
+     }
+    }
+   },
+   "native": {
+    "groups": {
+     "main": {
+      "n": 462,
+      "available_parts": 200,
+      "all_words": 3,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "main_unseen_sequence": {
+      "n": 462,
+      "available_parts": 200,
+      "all_words": 3,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "reverse": {
+      "n": 462,
+      "available_parts": 200,
+      "all_words": 3,
+      "one_path": 0,
+      "score_tie": 1,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "reverse_unseen_sequence": {
+      "n": 462,
+      "available_parts": 200,
+      "all_words": 3,
+      "one_path": 0,
+      "score_tie": 1,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "rotated": {
+      "n": 462,
+      "available_parts": 173,
+      "all_words": 2,
+      "one_path": 0,
+      "score_tie": 1,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "rotated_unseen_sequence": {
+      "n": 462,
+      "available_parts": 173,
+      "all_words": 2,
+      "one_path": 0,
+      "score_tie": 1,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "main_two_fresh": {
+      "n": 57,
+      "available_parts": 13,
+      "all_words": 0,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "reverse_two_fresh": {
+      "n": 57,
+      "available_parts": 13,
+      "all_words": 0,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "rotated_two_fresh": {
+      "n": 57,
+      "available_parts": 9,
+      "all_words": 0,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     }
+    },
+    "anchors": [
+     {
+      "test": "main",
+      "loc": "f23r.5",
+      "start": 6,
+      "input": [
+       "ПВЛ",
+       "БР",
+       "ВЛ"
+      ],
+      "n": 48,
+      "tie": false,
+      "proposal_hash": "195030a67a5a57395da2ece82328ee9f7e8b2594693309540fbeca26884a5dfc",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "reverse",
+      "loc": "f23r.5",
+      "start": 6,
+      "input": [
+       "ВЛ",
+       "БР",
+       "ПВЛ"
+      ],
+      "n": 48,
+      "tie": false,
+      "proposal_hash": "2451da221d8d6c7dd0a9f336059fdd8b7a7140bef0dd389aecf8bde40faced0f",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "main",
+      "loc": "f23r.5",
+      "start": 7,
+      "input": [
+       "БР",
+       "ВЛ",
+       "ВЛ"
+      ],
+      "n": 384,
+      "tie": false,
+      "proposal_hash": "aadabccf6a94af7918b1b909b1e5495a6f413816132826159f60013d0f1a7808",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "reverse",
+      "loc": "f23r.5",
+      "start": 7,
+      "input": [
+       "ВЛ",
+       "ВЛ",
+       "БР"
+      ],
+      "n": 384,
+      "tie": true,
+      "proposal_hash": "8173e6313f0c7c468bb320c93128294db0f6f19d434c9600c86953ac244033b9",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "rotated",
+      "loc": "f23r.5",
+      "start": 8,
+      "input": [
+       "ЛВ",
+       "ЛВ",
+       "ВЛК"
+      ],
+      "n": 8,
+      "tie": false,
+      "proposal_hash": "29485e6f374b6390aa27c2d496da88318b9ba13d5416741df351957ecc36b2e2",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "main",
+      "loc": "f24r.15",
+      "start": 3,
+      "input": [
+       "ВЛ",
+       "КБЛ",
+       "Д"
+      ],
+      "n": 32,
+      "tie": false,
+      "proposal_hash": "86ebb227e9314cb8e26be12ff136c82e727c42a7f5c797f062d9cdeecbc88ffe",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "reverse",
+      "loc": "f24r.15",
+      "start": 3,
+      "input": [
+       "Д",
+       "КБЛ",
+       "ВЛ"
+      ],
+      "n": 32,
+      "tie": false,
+      "proposal_hash": "b007ca2e3d6df69b67232044e57f9260f2bbc8239a58ae135d46bbbfc2f8934e",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "rotated",
+      "loc": "f24r.15",
+      "start": 3,
+      "input": [
+       "ЛВ",
+       "БЛК",
+       "Д"
+      ],
+      "n": 8,
+      "tie": true,
+      "proposal_hash": "035e7dcafc43529f7627a9c4856498c3eeaad2f1c115c475336acd3e8f670989",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     }
+    ]
+   }
+  },
+  "U": {
+   "training": {
+    "docs": 262,
+    "tokens": 54498,
+    "lexicon": 11211,
+    "signature_types": 4439,
+    "pair_types": 23730,
+    "triple_types": 21179
+   },
+   "historic": {
+    "docs": 69,
+    "docs_containing_valid_triples": 69,
+    "docs_with_exact": 49,
+    "test_tokens": 8662,
+    "groups": {
+     "all": {
+      "n": 3658,
+      "true_forms_in_vocabulary": 1421,
+      "preserved_rotations": 51,
+      "main_available": 2800,
+      "main_exact": 264,
+      "main_tie": 289,
+      "main_exact_no_tie": 253,
+      "main_one_path": 0,
+      "main_exact_tokens": 3332,
+      "mode_exact": 177,
+      "mode_token_exact": 3087,
+      "lengths_available": 2490,
+      "lengths_exact": 498,
+      "lengths_tie": 240,
+      "lengths_exact_no_tie": 481,
+      "lengths_one_path": 13,
+      "lengths_exact_tokens": 4103,
+      "reversed_available": 2800,
+      "reversed_exact": 92,
+      "reversed_tie": 310,
+      "reversed_exact_no_tie": 87,
+      "reversed_one_path": 0,
+      "reversed_exact_tokens": 2634,
+      "rotated_available": 531,
+      "rotated_exact": 10,
+      "rotated_tie": 128,
+      "rotated_exact_no_tie": 10,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 337
+     },
+     "unseen_sequence": {
+      "n": 3271,
+      "true_forms_in_vocabulary": 1123,
+      "preserved_rotations": 30,
+      "main_available": 2413,
+      "main_exact": 169,
+      "main_tie": 281,
+      "main_exact_no_tie": 159,
+      "main_one_path": 0,
+      "main_exact_tokens": 2656,
+      "mode_exact": 134,
+      "mode_token_exact": 2526,
+      "lengths_available": 2118,
+      "lengths_exact": 346,
+      "lengths_tie": 227,
+      "lengths_exact_no_tie": 333,
+      "lengths_one_path": 12,
+      "lengths_exact_tokens": 3316,
+      "reversed_available": 2413,
+      "reversed_exact": 81,
+      "reversed_tie": 302,
+      "reversed_exact_no_tie": 76,
+      "reversed_one_path": 0,
+      "reversed_exact_tokens": 2221,
+      "rotated_available": 418,
+      "rotated_exact": 8,
+      "rotated_tie": 103,
+      "rotated_exact_no_tie": 8,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 232
+     },
+     "first_signature_only": {
+      "n": 3066,
+      "true_forms_in_vocabulary": 1101,
+      "preserved_rotations": 38,
+      "main_available": 2291,
+      "main_exact": 177,
+      "main_tie": 245,
+      "main_exact_no_tie": 171,
+      "main_one_path": 0,
+      "main_exact_tokens": 2577,
+      "mode_exact": 123,
+      "mode_token_exact": 2414,
+      "lengths_available": 2007,
+      "lengths_exact": 351,
+      "lengths_tie": 201,
+      "lengths_exact_no_tie": 341,
+      "lengths_one_path": 11,
+      "lengths_exact_tokens": 3196,
+      "reversed_available": 2291,
+      "reversed_exact": 72,
+      "reversed_tie": 264,
+      "reversed_exact_no_tie": 67,
+      "reversed_one_path": 0,
+      "reversed_exact_tokens": 2101,
+      "rotated_available": 441,
+      "rotated_exact": 6,
+      "rotated_tie": 115,
+      "rotated_exact_no_tie": 6,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 249
+     },
+     "ud_verb_subject_or_object_unseen": {
+      "n": 330,
+      "true_forms_in_vocabulary": 118,
+      "preserved_rotations": 0,
+      "main_available": 250,
+      "main_exact": 8,
+      "main_tie": 38,
+      "main_exact_no_tie": 8,
+      "main_one_path": 0,
+      "main_exact_tokens": 260,
+      "mode_exact": 4,
+      "mode_token_exact": 230,
+      "lengths_available": 223,
+      "lengths_exact": 27,
+      "lengths_tie": 32,
+      "lengths_exact_no_tie": 25,
+      "lengths_one_path": 0,
+      "lengths_exact_tokens": 342,
+      "reversed_available": 250,
+      "reversed_exact": 7,
+      "reversed_tie": 31,
+      "reversed_exact_no_tie": 6,
+      "reversed_one_path": 0,
+      "reversed_exact_tokens": 225,
+      "rotated_available": 28,
+      "rotated_exact": 0,
+      "rotated_tie": 11,
+      "rotated_exact_no_tie": 0,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 7
+     }
+    },
+    "locators": {
+     "all": {
+      "doc": "polotsk__68",
+      "place": "polotsk__68-2",
+      "start": 44,
+      "signs": [
+       "П",
+       "СВ",
+       "ВЛ"
+      ],
+      "forms": [
+       "по",
+       "своеи",
+       "воли"
+      ],
+      "tags": [
+       [
+        44,
+        "ADP",
+        46,
+        "case"
+       ],
+       [
+        45,
+        "DET",
+        46,
+        "det"
+       ],
+       [
+        46,
+        "NOUN",
+        43,
+        "obl"
+       ]
+      ]
+     },
+     "unseen_sequence": {
+      "doc": "polotsk__68",
+      "place": "polotsk__68-2",
+      "start": 44,
+      "signs": [
+       "П",
+       "СВ",
+       "ВЛ"
+      ],
+      "forms": [
+       "по",
+       "своеи",
+       "воли"
+      ],
+      "tags": [
+       [
+        44,
+        "ADP",
+        46,
+        "case"
+       ],
+       [
+        45,
+        "DET",
+        46,
+        "det"
+       ],
+       [
+        46,
+        "NOUN",
+        43,
+        "obl"
+       ]
+      ]
+     },
+     "first_signature_only": {
+      "doc": "polotsk__68",
+      "place": "polotsk__68-2",
+      "start": 44,
+      "signs": [
+       "П",
+       "СВ",
+       "ВЛ"
+      ],
+      "forms": [
+       "по",
+       "своеи",
+       "воли"
+      ],
+      "tags": [
+       [
+        44,
+        "ADP",
+        46,
+        "case"
+       ],
+       [
+        45,
+        "DET",
+        46,
+        "det"
+       ],
+       [
+        46,
+        "NOUN",
+        43,
+        "obl"
+       ]
+      ]
+     },
+     "ud_verb_subject_or_object_unseen": {
+      "doc": "polotsk__101",
+      "place": "polotsk__101-13",
+      "start": 4,
+      "signs": [
+       "Н",
+       "БРНМ",
+       "ВМ"
+      ],
+      "forms": [
+       "не",
+       "бороним",
+       "вам"
+      ],
+      "tags": [
+       [
+        4,
+        "PART",
+        5,
+        "advmod"
+       ],
+       [
+        5,
+        "VERB",
+        0,
+        "root"
+       ],
+       [
+        6,
+        "PRON",
+        5,
+        "iobj"
+       ]
+      ]
+     },
+     "ud_without_tie": {
+      "doc": "polotsk__101",
+      "place": "polotsk__101-13",
+      "start": 4,
+      "signs": [
+       "Н",
+       "БРНМ",
+       "ВМ"
+      ],
+      "forms": [
+       "не",
+       "бороним",
+       "вам"
+      ],
+      "tags": [
+       [
+        4,
+        "PART",
+        5,
+        "advmod"
+       ],
+       [
+        5,
+        "VERB",
+        0,
+        "root"
+       ],
+       [
+        6,
+        "PRON",
+        5,
+        "iobj"
+       ]
+      ]
+     }
+    },
+    "digest": "ec79731d946af0c1c062e83e0915d89d11107ed801491a79930b4885d03fe141",
+    "breakdown": {
+     "polotsk__68": {
+      "n": 36,
+      "mapped": 32,
+      "exact": 2
+     },
+     "polotsk__71": {
+      "n": 35,
+      "mapped": 27,
+      "exact": 1
+     },
+     "polotsk__74": {
+      "n": 26,
+      "mapped": 22,
+      "exact": 1
+     },
+     "polotsk__75": {
+      "n": 23,
+      "mapped": 23,
+      "exact": 2
+     },
+     "polotsk__77": {
+      "n": 5,
+      "mapped": 4,
+      "exact": 0
+     },
+     "polotsk__78": {
+      "n": 2,
+      "mapped": 2,
+      "exact": 0
+     },
+     "polotsk__79": {
+      "n": 2,
+      "mapped": 1,
+      "exact": 0
+     },
+     "polotsk__80": {
+      "n": 9,
+      "mapped": 6,
+      "exact": 3
+     },
+     "polotsk__81": {
+      "n": 4,
+      "mapped": 3,
+      "exact": 0
+     },
+     "polotsk__97": {
+      "n": 22,
+      "mapped": 19,
+      "exact": 3
+     },
+     "polotsk__98-1": {
+      "n": 3,
+      "mapped": 2,
+      "exact": 0
+     },
+     "polotsk__98": {
+      "n": 47,
+      "mapped": 37,
+      "exact": 4
+     },
+     "polotsk__101": {
+      "n": 101,
+      "mapped": 78,
+      "exact": 12
+     },
+     "polotsk__102": {
+      "n": 43,
+      "mapped": 35,
+      "exact": 3
+     },
+     "polotsk__104": {
+      "n": 17,
+      "mapped": 15,
+      "exact": 0
+     },
+     "polotsk__105": {
+      "n": 82,
+      "mapped": 70,
+      "exact": 7
+     },
+     "polotsk__107": {
+      "n": 128,
+      "mapped": 113,
+      "exact": 25
+     },
+     "polotsk__108": {
+      "n": 124,
+      "mapped": 110,
+      "exact": 21
+     },
+     "polotsk__109": {
+      "n": 14,
+      "mapped": 10,
+      "exact": 1
+     },
+     "polotsk__110": {
+      "n": 64,
+      "mapped": 53,
+      "exact": 9
+     },
+     "polotsk__111": {
+      "n": 80,
+      "mapped": 56,
+      "exact": 1
+     },
+     "polotsk__112": {
+      "n": 56,
+      "mapped": 50,
+      "exact": 2
+     },
+     "polotsk__113": {
+      "n": 22,
+      "mapped": 21,
+      "exact": 3
+     },
+     "polotsk__117": {
+      "n": 12,
+      "mapped": 8,
+      "exact": 2
+     },
+     "polotsk__118": {
+      "n": 112,
+      "mapped": 96,
+      "exact": 5
+     },
+     "polotsk__121": {
+      "n": 152,
+      "mapped": 125,
+      "exact": 7
+     },
+     "polotsk__122": {
+      "n": 26,
+      "mapped": 18,
+      "exact": 6
+     },
+     "polotsk__123": {
+      "n": 20,
+      "mapped": 15,
+      "exact": 0
+     },
+     "polotsk__124": {
+      "n": 32,
+      "mapped": 26,
+      "exact": 4
+     },
+     "polotsk__125": {
+      "n": 26,
+      "mapped": 19,
+      "exact": 3
+     },
+     "polotsk__126": {
+      "n": 67,
+      "mapped": 55,
+      "exact": 3
+     },
+     "polotsk__127": {
+      "n": 44,
+      "mapped": 33,
+      "exact": 6
+     },
+     "polotsk__128": {
+      "n": 73,
+      "mapped": 56,
+      "exact": 7
+     },
+     "polotsk__129": {
+      "n": 50,
+      "mapped": 47,
+      "exact": 7
+     },
+     "polotsk__130": {
+      "n": 11,
+      "mapped": 11,
+      "exact": 4
+     },
+     "polotsk__131": {
+      "n": 128,
+      "mapped": 111,
+      "exact": 11
+     },
+     "polotsk__132": {
+      "n": 7,
+      "mapped": 3,
+      "exact": 0
+     },
+     "polotsk__133": {
+      "n": 7,
+      "mapped": 4,
+      "exact": 0
+     },
+     "polotsk__134": {
+      "n": 55,
+      "mapped": 46,
+      "exact": 4
+     },
+     "polotsk__1": {
+      "n": 69,
+      "mapped": 49,
+      "exact": 5
+     },
+     "polotsk__2": {
+      "n": 43,
+      "mapped": 25,
+      "exact": 1
+     },
+     "polotsk__3": {
+      "n": 45,
+      "mapped": 35,
+      "exact": 0
+     },
+     "polotsk__4": {
+      "n": 16,
+      "mapped": 15,
+      "exact": 0
+     },
+     "polotsk__4pril": {
+      "n": 93,
+      "mapped": 69,
+      "exact": 8
+     },
+     "polotsk__5": {
+      "n": 17,
+      "mapped": 13,
+      "exact": 1
+     },
+     "polotsk__5pril": {
+      "n": 60,
+      "mapped": 57,
+      "exact": 7
+     },
+     "polotsk__8": {
+      "n": 67,
+      "mapped": 41,
+      "exact": 0
+     },
+     "polotsk__10": {
+      "n": 16,
+      "mapped": 9,
+      "exact": 3
+     },
+     "polotsk__11": {
+      "n": 95,
+      "mapped": 48,
+      "exact": 15
+     },
+     "polotsk__15": {
+      "n": 20,
+      "mapped": 14,
+      "exact": 0
+     },
+     "polotsk__16": {
+      "n": 245,
+      "mapped": 166,
+      "exact": 6
+     },
+     "polotsk__32": {
+      "n": 41,
+      "mapped": 33,
+      "exact": 1
+     },
+     "polotsk__39": {
+      "n": 38,
+      "mapped": 33,
+      "exact": 2
+     },
+     "polotsk__40": {
+      "n": 63,
+      "mapped": 48,
+      "exact": 1
+     },
+     "polotsk__44": {
+      "n": 28,
+      "mapped": 23,
+      "exact": 0
+     },
+     "polotsk__48": {
+      "n": 148,
+      "mapped": 87,
+      "exact": 0
+     },
+     "polotsk__49": {
+      "n": 121,
+      "mapped": 78,
+      "exact": 1
+     },
+     "polotsk__52": {
+      "n": 65,
+      "mapped": 50,
+      "exact": 4
+     },
+     "polotsk__53": {
+      "n": 15,
+      "mapped": 13,
+      "exact": 3
+     },
+     "polotsk__54": {
+      "n": 127,
+      "mapped": 99,
+      "exact": 15
+     },
+     "polotsk__55": {
+      "n": 148,
+      "mapped": 114,
+      "exact": 18
+     },
+     "polotsk__57": {
+      "n": 54,
+      "mapped": 36,
+      "exact": 2
+     },
+     "polotsk__58": {
+      "n": 21,
+      "mapped": 19,
+      "exact": 0
+     },
+     "polotsk__61": {
+      "n": 29,
+      "mapped": 28,
+      "exact": 0
+     },
+     "polotsk__62": {
+      "n": 35,
+      "mapped": 30,
+      "exact": 1
+     },
+     "polotsk__63": {
+      "n": 21,
+      "mapped": 13,
+      "exact": 0
+     },
+     "polotsk__65": {
+      "n": 21,
+      "mapped": 15,
+      "exact": 1
+     },
+     "polotsk__66": {
+      "n": 24,
+      "mapped": 17,
+      "exact": 0
+     },
+     "polotsk__67": {
+      "n": 106,
+      "mapped": 61,
+      "exact": 0
+     }
+    }
+   },
+   "native": {
+    "groups": {
+     "main": {
+      "n": 462,
+      "available_parts": 282,
+      "all_words": 8,
+      "one_path": 0,
+      "score_tie": 1,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "main_unseen_sequence": {
+      "n": 462,
+      "available_parts": 282,
+      "all_words": 8,
+      "one_path": 0,
+      "score_tie": 1,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "reverse": {
+      "n": 462,
+      "available_parts": 282,
+      "all_words": 8,
+      "one_path": 0,
+      "score_tie": 2,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "reverse_unseen_sequence": {
+      "n": 462,
+      "available_parts": 282,
+      "all_words": 8,
+      "one_path": 0,
+      "score_tie": 2,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "rotated": {
+      "n": 462,
+      "available_parts": 225,
+      "all_words": 6,
+      "one_path": 0,
+      "score_tie": 2,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "rotated_unseen_sequence": {
+      "n": 462,
+      "available_parts": 225,
+      "all_words": 6,
+      "one_path": 0,
+      "score_tie": 2,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "main_two_fresh": {
+      "n": 57,
+      "available_parts": 17,
+      "all_words": 0,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "reverse_two_fresh": {
+      "n": 57,
+      "available_parts": 17,
+      "all_words": 0,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "rotated_two_fresh": {
+      "n": 57,
+      "available_parts": 10,
+      "all_words": 0,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     }
+    },
+    "anchors": [
+     {
+      "test": "main",
+      "loc": "f17r.3",
+      "start": 1,
+      "input": [
+       "ПВЛ",
+       "ВР",
+       "ПС"
+      ],
+      "n": 45,
+      "tie": false,
+      "proposal_hash": "b7b0c498eb4300f7e55ce6749a595bad99f41b7efcb2c0d60776abdee2187300",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "reverse",
+      "loc": "f17r.3",
+      "start": 1,
+      "input": [
+       "ПС",
+       "ВР",
+       "ПВЛ"
+      ],
+      "n": 45,
+      "tie": false,
+      "proposal_hash": "07ad0e45a2ca2edb95edb7e0df7d820ccd0c847b5ccc0493165adc3901bc6e43",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "rotated",
+      "loc": "f17v.8",
+      "start": 2,
+      "input": [
+       "ПБРТ",
+       "ЛВ",
+       "СК"
+      ],
+      "n": 25,
+      "tie": false,
+      "proposal_hash": "4d9acd5e90dc540eec16ec98937a9e72d717e4ee06a054de15709a3bfc2fe147",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "rotated",
+      "loc": "f18v.7",
+      "start": 1,
+      "input": [
+       "ПВЛС",
+       "ВРК",
+       "ВКП"
+      ],
+      "n": 2,
+      "tie": false,
+      "proposal_hash": "9b068992fa9fb8828b86f76bb9e07aae44902cd23030bdc86326dfdbd770b958",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "main",
+      "loc": "f19r.2",
+      "start": 3,
+      "input": [
+       "С",
+       "ТПС",
+       "ПВЛ"
+      ],
+      "n": 440,
+      "tie": true,
+      "proposal_hash": "106c23cf055bcbb217e7f0d538d2111ebdb998be17418e116a2302c42cf17419",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "reverse",
+      "loc": "f19r.2",
+      "start": 3,
+      "input": [
+       "ПВЛ",
+       "ТПС",
+       "С"
+      ],
+      "n": 440,
+      "tie": true,
+      "proposal_hash": "819794aade93eec206abbc8b591b4de50eaa8bd9bd937945058b7748eb49933e",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "rotated",
+      "loc": "f19r.9",
+      "start": 2,
+      "input": [
+       "СК",
+       "ВРК",
+       "С"
+      ],
+      "n": 220,
+      "tie": false,
+      "proposal_hash": "f0a1376159ea5d827fa5104e7528bdb633b17189c318847f42b3c46d5c26ee2c",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "main",
+      "loc": "f20v.8",
+      "start": 3,
+      "input": [
+       "ПДВ",
+       "БР",
+       "ПС"
+      ],
+      "n": 39,
+      "tie": false,
+      "proposal_hash": "a442bc0e621584517a342287b45424ae1d142765ffd908750c32112d90499203",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "reverse",
+      "loc": "f20v.8",
+      "start": 3,
+      "input": [
+       "ПС",
+       "БР",
+       "ПДВ"
+      ],
+      "n": 39,
+      "tie": true,
+      "proposal_hash": "3d0235d33dfed570af1b9c167f9b736ff355ebcf21f04328f98474de07eb7372",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "main",
+      "loc": "f21r.11",
+      "start": 1,
+      "input": [
+       "ПДВЛ",
+       "ПВЛ",
+       "ПДВЛ"
+      ],
+      "n": 45,
+      "tie": false,
+      "proposal_hash": "908cedead75914a621ca3fc126b6056a47060a0e383b18303a81656885025447",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "reverse",
+      "loc": "f21r.11",
+      "start": 1,
+      "input": [
+       "ПДВЛ",
+       "ПВЛ",
+       "ПДВЛ"
+      ],
+      "n": 45,
+      "tie": false,
+      "proposal_hash": "908cedead75914a621ca3fc126b6056a47060a0e383b18303a81656885025447",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "main",
+      "loc": "f22r.2",
+      "start": 3,
+      "input": [
+       "ПДВЛ",
+       "В",
+       "ТВР"
+      ],
+      "n": 216,
+      "tie": false,
+      "proposal_hash": "c71b7eb19101d247e488f403aec01554933437f44fd861ec746952d345c04dcb",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "reverse",
+      "loc": "f22r.2",
+      "start": 3,
+      "input": [
+       "ТВР",
+       "В",
+       "ПДВЛ"
+      ],
+      "n": 216,
+      "tie": false,
+      "proposal_hash": "0361de51b053f8c26eca9b847021a70098a9c0e12b99f4217ad920b11070a4fa",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "main",
+      "loc": "f23r.5",
+      "start": 6,
+      "input": [
+       "ПВЛ",
+       "БР",
+       "ВЛ"
+      ],
+      "n": 650,
+      "tie": false,
+      "proposal_hash": "b481be300d61e765d43287a228919774f0e9a316eaa9fca6568d6a7cd795d32b",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "reverse",
+      "loc": "f23r.5",
+      "start": 6,
+      "input": [
+       "ВЛ",
+       "БР",
+       "ПВЛ"
+      ],
+      "n": 650,
+      "tie": false,
+      "proposal_hash": "5a14ec79cb9360905e564e801632620a7f50784b932740f47b98257d4e0f8f37",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "main",
+      "loc": "f23r.5",
+      "start": 7,
+      "input": [
+       "БР",
+       "ВЛ",
+       "ВЛ"
+      ],
+      "n": 1300,
+      "tie": false,
+      "proposal_hash": "a6bd79e7d0fea1b7b24a5fe7b39ab967bbe523e5e416790f11f45b88ba9a4381",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "reverse",
+      "loc": "f23r.5",
+      "start": 7,
+      "input": [
+       "ВЛ",
+       "ВЛ",
+       "БР"
+      ],
+      "n": 1300,
+      "tie": false,
+      "proposal_hash": "138f6964c93b7261413822c7c5600c66faa7a52e8f62a669b800d82b8da5b269",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "rotated",
+      "loc": "f23r.5",
+      "start": 7,
+      "input": [
+       "РБ",
+       "ЛВ",
+       "ЛВ"
+      ],
+      "n": 250,
+      "tie": true,
+      "proposal_hash": "bd3bbe149e113075def121d9e3e27ef8eb7c949c668872e39f7974fc2734305f",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "main",
+      "loc": "f23r.5",
+      "start": 8,
+      "input": [
+       "ВЛ",
+       "ВЛ",
+       "КВЛ"
+      ],
+      "n": 100,
+      "tie": false,
+      "proposal_hash": "3dc7708c0da93df9aa4677de53d142abd1cfe3bc3bd3829420a77161636649d9",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "reverse",
+      "loc": "f23r.5",
+      "start": 8,
+      "input": [
+       "КВЛ",
+       "ВЛ",
+       "ВЛ"
+      ],
+      "n": 100,
+      "tie": false,
+      "proposal_hash": "bd0bb8c5aef2ac25e21195711fc6553ae5a6892c4e2f4d4acc632f821f6f3183",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "rotated",
+      "loc": "f23r.5",
+      "start": 8,
+      "input": [
+       "ЛВ",
+       "ЛВ",
+       "ВЛК"
+      ],
+      "n": 500,
+      "tie": false,
+      "proposal_hash": "e6fbb2b1befd13b8c1a6e6e678ae28b1bd1ae62063b90b5c1436d0b6f92cb99d",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     },
+     {
+      "test": "rotated",
+      "loc": "f24r.15",
+      "start": 3,
+      "input": [
+       "ЛВ",
+       "БЛК",
+       "Д"
+      ],
+      "n": 250,
+      "tie": true,
+      "proposal_hash": "d6725ac78e5140cc6c4d30ab7445ff8588fa093a524acff8e14007c9479cbd5b",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     }
+    ]
+   }
+  },
+  "N": {
+   "training": {
+    "docs": 8,
+    "tokens": 2662,
+    "lexicon": 1168,
+    "signature_types": 695,
+    "pair_types": 1602,
+    "triple_types": 1365
+   },
+   "historic": {
+    "docs": 7,
+    "docs_containing_valid_triples": 7,
+    "docs_with_exact": 5,
+    "test_tokens": 1619,
+    "groups": {
+     "all": {
+      "n": 815,
+      "true_forms_in_vocabulary": 59,
+      "preserved_rotations": 4,
+      "main_available": 296,
+      "main_exact": 12,
+      "main_tie": 71,
+      "main_exact_no_tie": 12,
+      "main_one_path": 8,
+      "main_exact_tokens": 340,
+      "mode_exact": 4,
+      "mode_token_exact": 304,
+      "lengths_available": 211,
+      "lengths_exact": 16,
+      "lengths_tie": 53,
+      "lengths_exact_no_tie": 16,
+      "lengths_one_path": 9,
+      "lengths_exact_tokens": 298,
+      "reversed_available": 296,
+      "reversed_exact": 5,
+      "reversed_tie": 99,
+      "reversed_exact_no_tie": 4,
+      "reversed_one_path": 8,
+      "reversed_exact_tokens": 286,
+      "rotated_available": 61,
+      "rotated_exact": 0,
+      "rotated_tie": 12,
+      "rotated_exact_no_tie": 0,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 49
+     },
+     "unseen_sequence": {
+      "n": 796,
+      "true_forms_in_vocabulary": 52,
+      "preserved_rotations": 4,
+      "main_available": 277,
+      "main_exact": 7,
+      "main_tie": 71,
+      "main_exact_no_tie": 7,
+      "main_one_path": 4,
+      "main_exact_tokens": 309,
+      "mode_exact": 4,
+      "mode_token_exact": 284,
+      "lengths_available": 197,
+      "lengths_exact": 11,
+      "lengths_tie": 52,
+      "lengths_exact_no_tie": 11,
+      "lengths_one_path": 9,
+      "lengths_exact_tokens": 270,
+      "reversed_available": 277,
+      "reversed_exact": 5,
+      "reversed_tie": 95,
+      "reversed_exact_no_tie": 4,
+      "reversed_one_path": 4,
+      "reversed_exact_tokens": 267,
+      "rotated_available": 60,
+      "rotated_exact": 0,
+      "rotated_tie": 11,
+      "rotated_exact_no_tie": 0,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 47
+     },
+     "first_signature_only": {
+      "n": 736,
+      "true_forms_in_vocabulary": 56,
+      "preserved_rotations": 4,
+      "main_available": 265,
+      "main_exact": 11,
+      "main_tie": 60,
+      "main_exact_no_tie": 11,
+      "main_one_path": 5,
+      "main_exact_tokens": 302,
+      "mode_exact": 3,
+      "mode_token_exact": 268,
+      "lengths_available": 187,
+      "lengths_exact": 15,
+      "lengths_tie": 46,
+      "lengths_exact_no_tie": 15,
+      "lengths_one_path": 8,
+      "lengths_exact_tokens": 267,
+      "reversed_available": 265,
+      "reversed_exact": 4,
+      "reversed_tie": 85,
+      "reversed_exact_no_tie": 3,
+      "reversed_one_path": 5,
+      "reversed_exact_tokens": 250,
+      "rotated_available": 53,
+      "rotated_exact": 0,
+      "rotated_tie": 10,
+      "rotated_exact_no_tie": 0,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 43
+     },
+     "ud_verb_subject_or_object_unseen": {
+      "n": 68,
+      "true_forms_in_vocabulary": 6,
+      "preserved_rotations": 0,
+      "main_available": 20,
+      "main_exact": 0,
+      "main_tie": 3,
+      "main_exact_no_tie": 0,
+      "main_one_path": 0,
+      "main_exact_tokens": 24,
+      "mode_exact": 1,
+      "mode_token_exact": 21,
+      "lengths_available": 13,
+      "lengths_exact": 0,
+      "lengths_tie": 2,
+      "lengths_exact_no_tie": 0,
+      "lengths_one_path": 0,
+      "lengths_exact_tokens": 17,
+      "reversed_available": 20,
+      "reversed_exact": 1,
+      "reversed_tie": 5,
+      "reversed_exact_no_tie": 0,
+      "reversed_one_path": 0,
+      "reversed_exact_tokens": 18,
+      "rotated_available": 4,
+      "rotated_exact": 0,
+      "rotated_tie": 0,
+      "rotated_exact_no_tie": 0,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 0
+     }
+    },
+    "locators": {
+     "all": {
+      "doc": "gvnp__GVNP_302",
+      "place": "gvnp__GVNP_302-1",
+      "start": 31,
+      "signs": [
+       "В",
+       "Ш",
+       "РК"
+      ],
+      "forms": [
+       "в",
+       "шуи",
+       "рѣкѣ"
+      ],
+      "tags": [
+       [
+        31,
+        "ADP",
+        32,
+        "case"
+       ],
+       [
+        32,
+        "PROPN",
+        38,
+        "nmod"
+       ],
+       [
+        33,
+        "NOUN",
+        32,
+        "appos"
+       ]
+      ]
+     },
+     "first_signature_only": {
+      "doc": "gvnp__GVNP_302",
+      "place": "gvnp__GVNP_302-1",
+      "start": 31,
+      "signs": [
+       "В",
+       "Ш",
+       "РК"
+      ],
+      "forms": [
+       "в",
+       "шуи",
+       "рѣкѣ"
+      ],
+      "tags": [
+       [
+        31,
+        "ADP",
+        32,
+        "case"
+       ],
+       [
+        32,
+        "PROPN",
+        38,
+        "nmod"
+       ],
+       [
+        33,
+        "NOUN",
+        32,
+        "appos"
+       ]
+      ]
+     },
+     "unseen_sequence": {
+      "doc": "gvnp__GVNP_316",
+      "place": "gvnp__GVNP_316-2",
+      "start": 22,
+      "signs": [
+       "Л",
+       "ХТ",
+       "П"
+      ],
+      "forms": [
+       "или",
+       "хто",
+       "по"
+      ],
+      "tags": [
+       [
+        22,
+        "CCONJ",
+        28,
+        "cc"
+       ],
+       [
+        23,
+        "PRON",
+        28,
+        "nsubj"
+       ],
+       [
+        24,
+        "ADP",
+        25,
+        "case"
+       ]
+      ]
+     }
+    },
+    "digest": "f57af33d1f241fe805de9ca9e88a3a22a83cf65711920110d32d47ecccedf1c5",
+    "breakdown": {
+     "gvnp__GVNP_302": {
+      "n": 29,
+      "mapped": 9,
+      "exact": 3
+     },
+     "gvnp__GVNP_316": {
+      "n": 99,
+      "mapped": 26,
+      "exact": 1
+     },
+     "gvnp__GVNP_100": {
+      "n": 48,
+      "mapped": 16,
+      "exact": 0
+     },
+     "gvnp__GVNP_114": {
+      "n": 110,
+      "mapped": 34,
+      "exact": 0
+     },
+     "gvnp__GVNP_060": {
+      "n": 218,
+      "mapped": 83,
+      "exact": 3
+     },
+     "gvnp__GVNP_010": {
+      "n": 256,
+      "mapped": 99,
+      "exact": 4
+     },
+     "gvnp__GVNP_103d": {
+      "n": 55,
+      "mapped": 29,
+      "exact": 1
+     }
+    }
+   },
+   "native": {
+    "groups": {
+     "main": {
+      "n": 462,
+      "available_parts": 90,
+      "all_words": 0,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "main_unseen_sequence": {
+      "n": 462,
+      "available_parts": 90,
+      "all_words": 0,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "reverse": {
+      "n": 462,
+      "available_parts": 90,
+      "all_words": 0,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "reverse_unseen_sequence": {
+      "n": 462,
+      "available_parts": 90,
+      "all_words": 0,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "rotated": {
+      "n": 462,
+      "available_parts": 97,
+      "all_words": 1,
+      "one_path": 0,
+      "score_tie": 1,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "rotated_unseen_sequence": {
+      "n": 462,
+      "available_parts": 97,
+      "all_words": 1,
+      "one_path": 0,
+      "score_tie": 1,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "main_two_fresh": {
+      "n": 57,
+      "available_parts": 4,
+      "all_words": 0,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "reverse_two_fresh": {
+      "n": 57,
+      "available_parts": 4,
+      "all_words": 0,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     },
+     "rotated_two_fresh": {
+      "n": 57,
+      "available_parts": 5,
+      "all_words": 0,
+      "one_path": 0,
+      "score_tie": 0,
+      "in_training": 0,
+      "in_reserve": 0,
+      "next_possible": 0,
+      "next_exact": 0
+     }
+    },
+    "anchors": [
+     {
+      "test": "rotated",
+      "loc": "f23r.5",
+      "start": 8,
+      "input": [
+       "ЛВ",
+       "ЛВ",
+       "ВЛК"
+      ],
+      "n": 27,
+      "tie": true,
+      "proposal_hash": "b43a57d7a40ae9c7e235b3b90105cc5f8e9f12306b8223657637201c35c27b22",
+      "reserve_hits": 0,
+      "next_possible": false,
+      "occurrence": [],
+      "next_match": false
+     }
+    ]
+   }
+  },
+  "U_to_N": {
+   "historic": {
+    "docs": 7,
+    "docs_containing_valid_triples": 7,
+    "docs_with_exact": 5,
+    "test_tokens": 1619,
+    "groups": {
+     "all": {
+      "n": 815,
+      "true_forms_in_vocabulary": 122,
+      "preserved_rotations": 4,
+      "main_available": 478,
+      "main_exact": 9,
+      "main_tie": 61,
+      "main_exact_no_tie": 9,
+      "main_one_path": 0,
+      "main_exact_tokens": 355,
+      "mode_exact": 3,
+      "mode_token_exact": 342,
+      "lengths_available": 387,
+      "lengths_exact": 14,
+      "lengths_tie": 35,
+      "lengths_exact_no_tie": 14,
+      "lengths_one_path": 4,
+      "lengths_exact_tokens": 390,
+      "reversed_available": 478,
+      "reversed_exact": 0,
+      "reversed_tie": 68,
+      "reversed_exact_no_tie": 0,
+      "reversed_one_path": 0,
+      "reversed_exact_tokens": 304,
+      "rotated_available": 111,
+      "rotated_exact": 0,
+      "rotated_tie": 10,
+      "rotated_exact_no_tie": 0,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 50
+     },
+     "unseen_sequence": {
+      "n": 793,
+      "true_forms_in_vocabulary": 104,
+      "preserved_rotations": 4,
+      "main_available": 456,
+      "main_exact": 6,
+      "main_tie": 61,
+      "main_exact_no_tie": 6,
+      "main_one_path": 0,
+      "main_exact_tokens": 328,
+      "mode_exact": 1,
+      "mode_token_exact": 318,
+      "lengths_available": 365,
+      "lengths_exact": 9,
+      "lengths_tie": 35,
+      "lengths_exact_no_tie": 9,
+      "lengths_one_path": 4,
+      "lengths_exact_tokens": 355,
+      "reversed_available": 456,
+      "reversed_exact": 0,
+      "reversed_tie": 67,
+      "reversed_exact_no_tie": 0,
+      "reversed_one_path": 0,
+      "reversed_exact_tokens": 286,
+      "rotated_available": 103,
+      "rotated_exact": 0,
+      "rotated_tie": 10,
+      "rotated_exact_no_tie": 0,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 45
+     },
+     "first_signature_only": {
+      "n": 736,
+      "true_forms_in_vocabulary": 108,
+      "preserved_rotations": 4,
+      "main_available": 431,
+      "main_exact": 7,
+      "main_tie": 60,
+      "main_exact_no_tie": 7,
+      "main_one_path": 0,
+      "main_exact_tokens": 324,
+      "mode_exact": 3,
+      "mode_token_exact": 311,
+      "lengths_available": 346,
+      "lengths_exact": 12,
+      "lengths_tie": 35,
+      "lengths_exact_no_tie": 12,
+      "lengths_one_path": 4,
+      "lengths_exact_tokens": 358,
+      "reversed_available": 431,
+      "reversed_exact": 0,
+      "reversed_tie": 66,
+      "reversed_exact_no_tie": 0,
+      "reversed_one_path": 0,
+      "reversed_exact_tokens": 272,
+      "rotated_available": 99,
+      "rotated_exact": 0,
+      "rotated_tie": 10,
+      "rotated_exact_no_tie": 0,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 44
+     },
+     "ud_verb_subject_or_object_unseen": {
+      "n": 67,
+      "true_forms_in_vocabulary": 9,
+      "preserved_rotations": 0,
+      "main_available": 42,
+      "main_exact": 0,
+      "main_tie": 6,
+      "main_exact_no_tie": 0,
+      "main_one_path": 0,
+      "main_exact_tokens": 28,
+      "mode_exact": 0,
+      "mode_token_exact": 22,
+      "lengths_available": 36,
+      "lengths_exact": 0,
+      "lengths_tie": 4,
+      "lengths_exact_no_tie": 0,
+      "lengths_one_path": 0,
+      "lengths_exact_tokens": 33,
+      "reversed_available": 42,
+      "reversed_exact": 0,
+      "reversed_tie": 9,
+      "reversed_exact_no_tie": 0,
+      "reversed_one_path": 0,
+      "reversed_exact_tokens": 20,
+      "rotated_available": 7,
+      "rotated_exact": 0,
+      "rotated_tie": 0,
+      "rotated_exact_no_tie": 0,
+      "rotated_one_path": 0,
+      "rotated_exact_tokens": 0
+     }
+    },
+    "locators": {
+     "all": {
+      "doc": "gvnp__GVNP_302",
+      "place": "gvnp__GVNP_302-3",
+      "start": 5,
+      "signs": [
+       "Н",
+       "Т",
+       "ЗМЛ"
+      ],
+      "forms": [
+       "на",
+       "тои",
+       "земли"
+      ],
+      "tags": [
+       [
+        5,
+        "ADP",
+        7,
+        "case"
+       ],
+       [
+        6,
+        "DET",
+        7,
+        "det"
+       ],
+       [
+        7,
+        "NOUN",
+        2,
+        "obl"
+       ]
+      ]
+     },
+     "first_signature_only": {
+      "doc": "gvnp__GVNP_302",
+      "place": "gvnp__GVNP_302-3",
+      "start": 5,
+      "signs": [
+       "Н",
+       "Т",
+       "ЗМЛ"
+      ],
+      "forms": [
+       "на",
+       "тои",
+       "земли"
+      ],
+      "tags": [
+       [
+        5,
+        "ADP",
+        7,
+        "case"
+       ],
+       [
+        6,
+        "DET",
+        7,
+        "det"
+       ],
+       [
+        7,
+        "NOUN",
+        2,
+        "obl"
+       ]
+      ]
+     },
+     "unseen_sequence": {
+      "doc": "gvnp__GVNP_316",
+      "place": "gvnp__GVNP_316-2",
+      "start": 23,
+      "signs": [
+       "ХТ",
+       "П",
+       "НМ"
+      ],
+      "forms": [
+       "хто",
+       "по",
+       "немъ"
+      ],
+      "tags": [
+       [
+        23,
+        "PRON",
+        28,
+        "nsubj"
+       ],
+       [
+        24,
+        "ADP",
+        25,
+        "case"
+       ],
+       [
+        25,
+        "PRON",
+        28,
+        "obl"
+       ]
+      ]
+     }
+    },
+    "digest": "173249fe449e2659a8fac2b06b7cc1e63712261a86a3123f488a5106621eafe0",
+    "breakdown": {
+     "gvnp__GVNP_302": {
+      "n": 29,
+      "mapped": 15,
+      "exact": 1
+     },
+     "gvnp__GVNP_316": {
+      "n": 99,
+      "mapped": 43,
+      "exact": 1
+     },
+     "gvnp__GVNP_100": {
+      "n": 48,
+      "mapped": 28,
+      "exact": 0
+     },
+     "gvnp__GVNP_114": {
+      "n": 110,
+      "mapped": 55,
+      "exact": 1
+     },
+     "gvnp__GVNP_060": {
+      "n": 218,
+      "mapped": 103,
+      "exact": 0
+     },
+     "gvnp__GVNP_010": {
+      "n": 256,
+      "mapped": 187,
+      "exact": 2
+     },
+     "gvnp__GVNP_103d": {
+      "n": 55,
+      "mapped": 47,
+      "exact": 4
+     }
+    }
+   }
+  }
+ }
+}

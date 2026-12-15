@@ -1,0 +1,8016 @@
+{
+ "supported": [
+  "Б",
+  "В",
+  "Д",
+  "Ж",
+  "З",
+  "Й",
+  "К",
+  "Л",
+  "Н",
+  "П",
+  "Р",
+  "С",
+  "Т",
+  "Ц",
+  "Щ"
+ ],
+ "absent": [
+  "Г",
+  "М",
+  "Ф",
+  "Х",
+  "Ч",
+  "Ш",
+  "Ґ"
+ ],
+ "studies": {
+  "P": {
+   "summary": {
+    "all": 1692,
+    "all_alphabet": 274,
+    "all_reachable": 273,
+    "unseen": 1574,
+    "alphabet": 248,
+    "reachable": 247,
+    "available": 176,
+    "truth_in_lexicon": 51,
+    "exact": 14,
+    "unique_score_exact": 13,
+    "exact_given_source_lengths": 19,
+    "one_path": 0,
+    "shift_candidates": 26,
+    "seen_elsewhere": 2,
+    "has_fourth": 175,
+    "next_possible": 0,
+    "next_true": 0,
+    "unique_total": 222,
+    "unique_candidates": 153,
+    "M_in_unseen": 900
+   },
+   "first": null,
+   "docs": 25,
+   "docs_with_support": 24,
+   "document_total_candidates": 23,
+   "shared_length_strata": 45,
+   "native": {
+    "all": 462,
+    "available": 3,
+    "unique_total": 462,
+    "unique_candidates": 3,
+    "same_length_support": 151,
+    "available_in_length_support": 3,
+    "shift_matches_in_length_support": 2
+   },
+   "actual_in_shared_strata": 120,
+   "projected": {
+    "available": 101.853175,
+    "exact": 5.033333,
+    "unique_score_exact": 5.033333,
+    "shift_candidates": 0.333333
+   },
+   "gap_percentage_points": -70.60571,
+   "gap_shared_percentage_points": -65.465679,
+   "length_strata": {
+    "1/1/1": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 3,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 3,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 4,
+      "available": 4,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/1/3": {
+     "native": {},
+     "historic": {
+      "reachable": 7,
+      "available": 7,
+      "truth_in_lexicon": 3,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 6,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/1/4": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 3,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/1/5": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/1/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/1": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/2": {
+     "native": {},
+     "historic": {
+      "reachable": 4,
+      "available": 4,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/3": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 2,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 5,
+      "available": 5,
+      "truth_in_lexicon": 2,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/7": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/1": {
+     "native": {},
+     "historic": {
+      "reachable": 10,
+      "available": 6,
+      "truth_in_lexicon": 2,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 2,
+      "seen_elsewhere": 0,
+      "has_fourth": 8,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/2": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 3,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/3": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 3,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/4": {
+     "native": {},
+     "historic": {
+      "reachable": 4,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/6": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "1/4/1": {
+     "native": {},
+     "historic": {
+      "reachable": 6,
+      "available": 4,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 6,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/4/2": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/4/3": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/4/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/5/1": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/5/2": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/5/3": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/6/1": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/6/2": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/6/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/1/1": {
+     "native": {},
+     "historic": {
+      "reachable": 5,
+      "available": 5,
+      "truth_in_lexicon": 3,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 2,
+      "one_path": 0,
+      "shift_candidates": 4,
+      "seen_elsewhere": 0,
+      "has_fourth": 5,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 4,
+      "available": 4,
+      "truth_in_lexicon": 2,
+      "exact": 2,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 2,
+      "one_path": 0,
+      "shift_candidates": 2,
+      "seen_elsewhere": 0,
+      "has_fourth": 4,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/3": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 4,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/4": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/2/1": {
+     "native": {},
+     "historic": {
+      "reachable": 4,
+      "available": 4,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 3,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 1
+     },
+     "historic": {
+      "reachable": 9,
+      "available": 9,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 3,
+      "seen_elsewhere": 0,
+      "has_fourth": 8,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 4,
+      "truth_in_lexicon": 1,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/5": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/2/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/3/1": {
+     "native": {
+      "sample": 2,
+      "candidates": 1
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/3/2": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 2,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/3/3": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/3/4": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/3/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 3,
+      "truth_in_lexicon": 3,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/4/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 3,
+      "truth_in_lexicon": 2,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/4/2": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/4/3": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/4/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/4/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/4/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/5/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/5/5": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/6/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/6/4": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/6/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/7/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/7/4": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/1": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 3,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 6,
+      "available": 5,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 2,
+      "seen_elsewhere": 0,
+      "has_fourth": 5,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 5,
+      "available": 5,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 4,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/4": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/1/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/2/1": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/2": {
+     "native": {
+      "sample": 3,
+      "candidates": 1
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 3,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/4": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/2/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/8": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/3/1": {
+     "native": {},
+     "historic": {
+      "reachable": 7,
+      "available": 5,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 7,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/3/2": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/3/3": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/3/4": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/3/5": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/3/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/4/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 9,
+      "available": 8,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 9,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/4/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/4/3": {
+     "native": {
+      "sample": 8,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 7,
+      "available": 5,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 7,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/4/4": {
+     "native": {
+      "sample": 8,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 2,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/4/5": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/4/6": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/4/7": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/5/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/5/4": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/5/5": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/5/6": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/6/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/6/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/6/4": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/6/5": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/7/4": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/7/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/8/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/1/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 2,
+      "truth_in_lexicon": 2,
+      "exact": 2,
+      "unique_score_exact": 2,
+      "exact_given_source_lengths": 2,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 2,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/5": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/6": {
+     "native": {},
+     "historic": {
+      "reachable": 4,
+      "available": 3,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/2/1": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/2/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/2/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/2/4": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/2/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/2/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/3/1": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/3/2": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/3/3": {
+     "native": {
+      "sample": 10,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/3/4": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 4,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/3/5": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/3/6": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/3/7": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/4/1": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/4/2": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/4/3": {
+     "native": {
+      "sample": 8,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 2,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/4/4": {
+     "native": {
+      "sample": 11,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/4/5": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/4/6": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/4/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/2": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/3": {
+     "native": {
+      "sample": 8,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/4": {
+     "native": {
+      "sample": 11,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/5": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/4": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/7/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/7/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/7/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/8/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/1/1": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/1/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/1/3": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/1/4": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/2/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/2/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/2/3": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/2/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/3/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/3/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/3/3": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/3/4": {
+     "native": {
+      "sample": 7,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/3/5": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/3/6": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/1": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/3": {
+     "native": {
+      "sample": 13,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/4": {
+     "native": {
+      "sample": 17,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/5": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/6": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/9": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/3": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/4": {
+     "native": {
+      "sample": 13,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/5": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/6": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/2": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/3": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/4": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/6": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/7/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/1/5": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "6/2/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/2/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/2/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/2/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/3/2": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/3/3": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/3/4": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "6/3/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/3/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/3": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/4": {
+     "native": {
+      "sample": 7,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/5": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/6": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/5/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/5/3": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/5/4": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/5/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/6/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/6/5": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/6/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/7/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "7/3/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/3/4": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "7/3/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/4/1": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "7/4/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/4/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/4/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/6/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/6/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "8/2/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "8/4/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "8/5/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    }
+   }
+  },
+  "U": {
+   "summary": {
+    "all": 3658,
+    "all_alphabet": 811,
+    "all_reachable": 811,
+    "unseen": 3271,
+    "M_in_unseen": 1780,
+    "alphabet": 692,
+    "reachable": 692,
+    "available": 517,
+    "truth_in_lexicon": 241,
+    "exact": 48,
+    "unique_score_exact": 47,
+    "exact_given_source_lengths": 79,
+    "one_path": 0,
+    "shift_candidates": 127,
+    "seen_elsewhere": 18,
+    "has_fourth": 442,
+    "next_possible": 13,
+    "next_true": 12,
+    "unique_total": 585,
+    "unique_candidates": 433,
+    "grammar": 54,
+    "grammar_exact": 1,
+    "grammar_exact_unambiguous": 1
+   },
+   "first": {
+    "doc": "polotsk__131",
+    "place": "polotsk__131-12",
+    "start": 18,
+    "signs": [
+     "Н",
+     "БЛ",
+     "ЩКТ"
+    ],
+    "forms": [
+     "не",
+     "было",
+     "щкоты"
+    ],
+    "tags": [
+     [
+      18,
+      "PART",
+      19,
+      "advmod"
+     ],
+     [
+      19,
+      "VERB",
+      9,
+      "advcl"
+     ],
+     [
+      20,
+      "NOUN",
+      19,
+      "nsubj"
+     ]
+    ]
+   },
+   "docs": 69,
+   "docs_with_support": 60,
+   "document_total_candidates": 57,
+   "shared_length_strata": 62,
+   "native": {
+    "all": 462,
+    "available": 8,
+    "unique_total": 462,
+    "unique_candidates": 8,
+    "same_length_support": 173,
+    "available_in_length_support": 8,
+    "shift_matches_in_length_support": 6
+   },
+   "actual_in_shared_strata": 282,
+   "projected": {
+    "available": 91.603243,
+    "exact": 9.06672,
+    "unique_score_exact": 8.900053,
+    "shift_candidates": 2.664469
+   },
+   "gap_percentage_points": -72.979381,
+   "gap_shared_percentage_points": -48.325574,
+   "length_strata": {
+    "1/1/1": {
+     "native": {},
+     "historic": {
+      "reachable": 11,
+      "available": 11,
+      "truth_in_lexicon": 11,
+      "exact": 6,
+      "unique_score_exact": 6,
+      "exact_given_source_lengths": 7,
+      "one_path": 0,
+      "shift_candidates": 11,
+      "seen_elsewhere": 5,
+      "has_fourth": 11,
+      "next_possible": 2,
+      "next_true": 2
+     }
+    },
+    "1/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 21,
+      "available": 19,
+      "truth_in_lexicon": 12,
+      "exact": 3,
+      "unique_score_exact": 3,
+      "exact_given_source_lengths": 5,
+      "one_path": 0,
+      "shift_candidates": 17,
+      "seen_elsewhere": 0,
+      "has_fourth": 14,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/1/3": {
+     "native": {},
+     "historic": {
+      "reachable": 10,
+      "available": 7,
+      "truth_in_lexicon": 3,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 2,
+      "seen_elsewhere": 0,
+      "has_fourth": 5,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/1/4": {
+     "native": {},
+     "historic": {
+      "reachable": 11,
+      "available": 10,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 8,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/1/5": {
+     "native": {},
+     "historic": {
+      "reachable": 6,
+      "available": 5,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/1/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/1": {
+     "native": {},
+     "historic": {
+      "reachable": 18,
+      "available": 18,
+      "truth_in_lexicon": 15,
+      "exact": 4,
+      "unique_score_exact": 4,
+      "exact_given_source_lengths": 6,
+      "one_path": 0,
+      "shift_candidates": 11,
+      "seen_elsewhere": 2,
+      "has_fourth": 17,
+      "next_possible": 2,
+      "next_true": 2
+     }
+    },
+    "1/2/2": {
+     "native": {},
+     "historic": {
+      "reachable": 19,
+      "available": 17,
+      "truth_in_lexicon": 11,
+      "exact": 4,
+      "unique_score_exact": 4,
+      "exact_given_source_lengths": 5,
+      "one_path": 0,
+      "shift_candidates": 13,
+      "seen_elsewhere": 0,
+      "has_fourth": 11,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/3": {
+     "native": {},
+     "historic": {
+      "reachable": 28,
+      "available": 28,
+      "truth_in_lexicon": 18,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 3,
+      "seen_elsewhere": 0,
+      "has_fourth": 15,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 32,
+      "available": 31,
+      "truth_in_lexicon": 7,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 2,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 17,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/5": {
+     "native": {},
+     "historic": {
+      "reachable": 4,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/1": {
+     "native": {},
+     "historic": {
+      "reachable": 12,
+      "available": 7,
+      "truth_in_lexicon": 4,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 2,
+      "seen_elsewhere": 0,
+      "has_fourth": 11,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/2": {
+     "native": {},
+     "historic": {
+      "reachable": 11,
+      "available": 10,
+      "truth_in_lexicon": 4,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 5,
+      "seen_elsewhere": 0,
+      "has_fourth": 8,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/3": {
+     "native": {
+      "sample": 3,
+      "candidates": 1
+     },
+     "historic": {
+      "reachable": 10,
+      "available": 9,
+      "truth_in_lexicon": 7,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 3,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 4,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/4": {
+     "native": {},
+     "historic": {
+      "reachable": 13,
+      "available": 13,
+      "truth_in_lexicon": 2,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 5,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/6": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/4/1": {
+     "native": {},
+     "historic": {
+      "reachable": 21,
+      "available": 12,
+      "truth_in_lexicon": 7,
+      "exact": 3,
+      "unique_score_exact": 3,
+      "exact_given_source_lengths": 3,
+      "one_path": 0,
+      "shift_candidates": 2,
+      "seen_elsewhere": 5,
+      "has_fourth": 19,
+      "next_possible": 5,
+      "next_true": 4
+     }
+    },
+    "1/4/2": {
+     "native": {},
+     "historic": {
+      "reachable": 6,
+      "available": 5,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/4/3": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 3,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/4/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/4/5": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/5/1": {
+     "native": {},
+     "historic": {
+      "reachable": 7,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 7,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/5/3": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 2,
+      "truth_in_lexicon": 1,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/5/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/6/1": {
+     "native": {},
+     "historic": {
+      "reachable": 4,
+      "available": 4,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/6/2": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/6/3": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/6/4": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/6/5": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/6/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/7/3": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/1": {
+     "native": {},
+     "historic": {
+      "reachable": 5,
+      "available": 5,
+      "truth_in_lexicon": 5,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 5,
+      "seen_elsewhere": 0,
+      "has_fourth": 4,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 19,
+      "available": 19,
+      "truth_in_lexicon": 14,
+      "exact": 4,
+      "unique_score_exact": 4,
+      "exact_given_source_lengths": 6,
+      "one_path": 0,
+      "shift_candidates": 12,
+      "seen_elsewhere": 2,
+      "has_fourth": 14,
+      "next_possible": 2,
+      "next_true": 2
+     }
+    },
+    "2/1/3": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 18,
+      "available": 15,
+      "truth_in_lexicon": 6,
+      "exact": 1,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 2,
+      "seen_elsewhere": 0,
+      "has_fourth": 7,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/4": {
+     "native": {},
+     "historic": {
+      "reachable": 11,
+      "available": 9,
+      "truth_in_lexicon": 5,
+      "exact": 4,
+      "unique_score_exact": 4,
+      "exact_given_source_lengths": 4,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 4,
+      "has_fourth": 6,
+      "next_possible": 2,
+      "next_true": 2
+     }
+    },
+    "2/1/5": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/2/1": {
+     "native": {},
+     "historic": {
+      "reachable": 5,
+      "available": 4,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 3,
+      "seen_elsewhere": 0,
+      "has_fourth": 5,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 1
+     },
+     "historic": {
+      "reachable": 9,
+      "available": 8,
+      "truth_in_lexicon": 5,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 2,
+      "one_path": 0,
+      "shift_candidates": 3,
+      "seen_elsewhere": 0,
+      "has_fourth": 7,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 1
+     },
+     "historic": {
+      "reachable": 15,
+      "available": 14,
+      "truth_in_lexicon": 6,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 3,
+      "seen_elsewhere": 0,
+      "has_fourth": 8,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 7,
+      "available": 6,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 4,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/5": {
+     "native": {},
+     "historic": {
+      "reachable": 4,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/2/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/3/1": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 13,
+      "available": 10,
+      "truth_in_lexicon": 6,
+      "exact": 2,
+      "unique_score_exact": 2,
+      "exact_given_source_lengths": 2,
+      "one_path": 0,
+      "shift_candidates": 5,
+      "seen_elsewhere": 0,
+      "has_fourth": 10,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/3/2": {
+     "native": {},
+     "historic": {
+      "reachable": 6,
+      "available": 6,
+      "truth_in_lexicon": 4,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 2,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/3/3": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 10,
+      "available": 7,
+      "truth_in_lexicon": 4,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 4,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/3/4": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 6,
+      "available": 2,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/3/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 4,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/3/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/4/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 12,
+      "available": 9,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 12,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/4/2": {
+     "native": {},
+     "historic": {
+      "reachable": 6,
+      "available": 4,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 5,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/4/3": {
+     "native": {},
+     "historic": {
+      "reachable": 7,
+      "available": 6,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 5,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/4/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 3,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/4/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/5/1": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/5/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/6/1": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/6/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/6/4": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/7/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/1/1": {
+     "native": {},
+     "historic": {
+      "reachable": 10,
+      "available": 5,
+      "truth_in_lexicon": 4,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 8,
+      "seen_elsewhere": 0,
+      "has_fourth": 8,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 12,
+      "available": 8,
+      "truth_in_lexicon": 4,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 2,
+      "one_path": 0,
+      "shift_candidates": 3,
+      "seen_elsewhere": 0,
+      "has_fourth": 6,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 10,
+      "available": 9,
+      "truth_in_lexicon": 4,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 2,
+      "seen_elsewhere": 0,
+      "has_fourth": 8,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/4": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 6,
+      "available": 4,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/1": {
+     "native": {},
+     "historic": {
+      "reachable": 13,
+      "available": 13,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 5,
+      "seen_elsewhere": 0,
+      "has_fourth": 12,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/2": {
+     "native": {
+      "sample": 3,
+      "candidates": 3
+     },
+     "historic": {
+      "reachable": 7,
+      "available": 7,
+      "truth_in_lexicon": 4,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 3,
+      "truth_in_lexicon": 3,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 2,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 4,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/4": {
+     "native": {},
+     "historic": {
+      "reachable": 6,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/8": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/3/1": {
+     "native": {},
+     "historic": {
+      "reachable": 13,
+      "available": 6,
+      "truth_in_lexicon": 3,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 13,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/3/2": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 2,
+      "truth_in_lexicon": 2,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 2,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/3/3": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 2,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/3/4": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/3/5": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/3/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/3/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/4/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 5,
+      "available": 4,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 5,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/4/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/4/3": {
+     "native": {
+      "sample": 8,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 2,
+      "truth_in_lexicon": 1,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/4/4": {
+     "native": {
+      "sample": 8,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/4/5": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/4/6": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/4/7": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/5/1": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/5/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/5/4": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/5/5": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/5/6": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/6/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/6/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/6/4": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/6/5": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/7/4": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/7/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/8/3": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/8/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/1/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 2,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 24,
+      "available": 23,
+      "truth_in_lexicon": 13,
+      "exact": 3,
+      "unique_score_exact": 3,
+      "exact_given_source_lengths": 4,
+      "one_path": 0,
+      "shift_candidates": 2,
+      "seen_elsewhere": 0,
+      "has_fourth": 18,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 1
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 4,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/5": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/2/1": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 3,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/2/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 9,
+      "available": 6,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 5,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/2/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 8,
+      "available": 4,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 5,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/2/4": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 2,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/2/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/3/1": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 3,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/3/2": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/3/3": {
+     "native": {
+      "sample": 10,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 5,
+      "available": 4,
+      "truth_in_lexicon": 2,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 2,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/3/4": {
+     "native": {
+      "sample": 9,
+      "candidates": 1
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/3/5": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/3/6": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/3/7": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/4/1": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/4/2": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/4/3": {
+     "native": {
+      "sample": 8,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/4/4": {
+     "native": {
+      "sample": 11,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/4/5": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/4/6": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/4/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/5/2": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/3": {
+     "native": {
+      "sample": 8,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/4": {
+     "native": {
+      "sample": 11,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/5": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/1": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/6/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/3": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/6/4": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/6/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/7/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/7/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/7/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/8/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/1/1": {
+     "native": {},
+     "historic": {
+      "reachable": 5,
+      "available": 4,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 4,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/1/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 6,
+      "available": 3,
+      "truth_in_lexicon": 2,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/1/3": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/1/4": {
+     "native": {},
+     "historic": {
+      "reachable": 4,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/1/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/2/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/2/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/2/3": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/2/4": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/2/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/3/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/3/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/3/3": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 2,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/3/4": {
+     "native": {
+      "sample": 7,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/3/5": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/3/6": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/1": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/3": {
+     "native": {
+      "sample": 13,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/4": {
+     "native": {
+      "sample": 17,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/5": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/6": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/9": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/5/3": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/4": {
+     "native": {
+      "sample": 13,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/5": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/6": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/1": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/6/2": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/3": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/4": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/6": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/7/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/1/1": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "6/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "6/1/3": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "6/1/4": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "6/1/5": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "6/2/2": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "6/2/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/2/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/2/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/2/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/3/2": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "6/3/3": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/3/4": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/3/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/3/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "6/4/3": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/4": {
+     "native": {
+      "sample": 7,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/5": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/6": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/5/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "6/5/3": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "6/5/4": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/5/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/6/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/6/5": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/6/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/7/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "7/3/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/3/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/4/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/4/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/4/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/6/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/6/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "8/2/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "8/4/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "8/5/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    }
+   }
+  },
+  "N": {
+   "summary": {
+    "all": 815,
+    "all_alphabet": 170,
+    "all_reachable": 170,
+    "unseen": 796,
+    "M_in_unseen": 371,
+    "alphabet": 166,
+    "reachable": 166,
+    "available": 67,
+    "truth_in_lexicon": 14,
+    "exact": 1,
+    "unique_score_exact": 1,
+    "exact_given_source_lengths": 3,
+    "one_path": 1,
+    "shift_candidates": 24,
+    "seen_elsewhere": 0,
+    "has_fourth": 109,
+    "next_possible": 0,
+    "next_true": 0,
+    "unique_total": 150,
+    "unique_candidates": 63,
+    "grammar": 23,
+    "grammar_exact": 0,
+    "grammar_exact_unambiguous": 0
+   },
+   "first": null,
+   "docs": 7,
+   "docs_with_support": 7,
+   "document_total_candidates": 7,
+   "shared_length_strata": 28,
+   "native": {
+    "all": 462,
+    "available": 0,
+    "unique_total": 462,
+    "unique_candidates": 0,
+    "same_length_support": 59,
+    "available_in_length_support": 0,
+    "shift_matches_in_length_support": 1
+   },
+   "actual_in_shared_strata": 59,
+   "projected": {
+    "available": 24.4,
+    "exact": 0.0,
+    "unique_score_exact": 0.0,
+    "shift_candidates": 0.375
+   },
+   "gap_percentage_points": -40.361446,
+   "gap_shared_percentage_points": -41.355932,
+   "length_strata": {
+    "1/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 5,
+      "available": 3,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 4,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/1/3": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 2,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/1/4": {
+     "native": {},
+     "historic": {
+      "reachable": 4,
+      "available": 3,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/1/7": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/1": {
+     "native": {},
+     "historic": {
+      "reachable": 8,
+      "available": 4,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 6,
+      "seen_elsewhere": 0,
+      "has_fourth": 7,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/2": {
+     "native": {},
+     "historic": {
+      "reachable": 10,
+      "available": 6,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 6,
+      "seen_elsewhere": 0,
+      "has_fourth": 5,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/3": {
+     "native": {},
+     "historic": {
+      "reachable": 6,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 5,
+      "available": 2,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/2/5": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/1": {
+     "native": {},
+     "historic": {
+      "reachable": 14,
+      "available": 9,
+      "truth_in_lexicon": 3,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 13,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/2": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/3": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/4": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/3/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "1/3/6": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "1/4/1": {
+     "native": {},
+     "historic": {
+      "reachable": 4,
+      "available": 2,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 4,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/4/2": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/4/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/4/5": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/5/1": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "1/6/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "1/7/1": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 1,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/1": {
+     "native": {},
+     "historic": {
+      "reachable": 5,
+      "available": 2,
+      "truth_in_lexicon": 2,
+      "exact": 1,
+      "unique_score_exact": 1,
+      "exact_given_source_lengths": 1,
+      "one_path": 0,
+      "shift_candidates": 4,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/3": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 8,
+      "available": 4,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/4": {
+     "native": {},
+     "historic": {
+      "reachable": 4,
+      "available": 2,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/6": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/1/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/2/1": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 1,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/2/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/2/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/3/1": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/3/2": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/3/3": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/3/4": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/3/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/4/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/4/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/4/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/5/1": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "2/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/5/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/6/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/6/4": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "2/7/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/1/1": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 11,
+      "available": 4,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 8,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 4,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 4,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/4": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/1/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/2/2": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/4": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/2/8": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/3/2": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/3/3": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 1,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/3/4": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/3/5": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/3/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/4/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/4/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/4/3": {
+     "native": {
+      "sample": 8,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/4/4": {
+     "native": {
+      "sample": 8,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/4/5": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/4/6": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/4/7": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/5/1": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/5/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "3/5/4": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/5/5": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/5/6": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/6/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/6/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/6/4": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/6/5": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/7/4": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/7/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "3/8/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/1/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 3,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/2": {
+     "native": {},
+     "historic": {
+      "reachable": 3,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/1/5": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/2/1": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/2/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/2/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/2/4": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/2/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/3/1": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/3/2": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/3/3": {
+     "native": {
+      "sample": 10,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/3/4": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/3/5": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/3/6": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/3/7": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/4/1": {
+     "native": {},
+     "historic": {
+      "reachable": 2,
+      "available": 1,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 2,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "4/4/2": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/4/3": {
+     "native": {
+      "sample": 8,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/4/4": {
+     "native": {
+      "sample": 11,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/4/5": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/4/6": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/4/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/2": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/3": {
+     "native": {
+      "sample": 8,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/4": {
+     "native": {
+      "sample": 11,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/5": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/5/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/4": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/6/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/7/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/7/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/7/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "4/8/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/1/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 3,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/2/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/2/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/2/3": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/2/4": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/2/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/3/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/3/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/3/3": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/3/4": {
+     "native": {
+      "sample": 7,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/3/5": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "5/3/6": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/1": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/3": {
+     "native": {
+      "sample": 13,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/4": {
+     "native": {
+      "sample": 17,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/5": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/6": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/4/9": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/3": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/4": {
+     "native": {
+      "sample": 13,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/5": {
+     "native": {
+      "sample": 9,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/6": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/5/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/2": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/3": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/4": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/6/6": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "5/7/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/1/8": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 0,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "6/2/3": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/2/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/2/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/2/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/3/2": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/3/3": {
+     "native": {
+      "sample": 5,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/3/4": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/3/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/3/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/3": {
+     "native": {
+      "sample": 6,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/4": {
+     "native": {
+      "sample": 7,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/5": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/4/6": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/5/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/5/3": {
+     "native": {
+      "sample": 4,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/5/4": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/5/5": {
+     "native": {
+      "sample": 2,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/6/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/6/5": {
+     "native": {
+      "sample": 3,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/6/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "6/7/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/1/4": {
+     "native": {},
+     "historic": {
+      "reachable": 1,
+      "available": 0,
+      "truth_in_lexicon": 0,
+      "exact": 0,
+      "unique_score_exact": 0,
+      "exact_given_source_lengths": 0,
+      "one_path": 0,
+      "shift_candidates": 0,
+      "seen_elsewhere": 0,
+      "has_fourth": 1,
+      "next_possible": 0,
+      "next_true": 0
+     }
+    },
+    "7/3/1": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/3/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/4/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/4/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/4/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/5/7": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/6/4": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "7/6/5": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "8/2/6": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "8/4/2": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    },
+    "8/5/3": {
+     "native": {
+      "sample": 1,
+      "candidates": 0
+     },
+     "historic": {}
+    }
+   }
+  },
+  "U_to_N": {
+   "summary": {
+    "all": 815,
+    "all_alphabet": 170,
+    "all_reachable": 170,
+    "unseen": 793,
+    "M_in_unseen": 372,
+    "alphabet": 161,
+    "reachable": 161,
+    "available": 105,
+    "truth_in_lexicon": 29,
+    "exact": 2,
+    "unique_score_exact": 2,
+    "exact_given_source_lengths": 5,
+    "one_path": 0,
+    "shift_candidates": 45,
+    "seen_elsewhere": 0,
+    "has_fourth": 106,
+    "next_possible": 0,
+    "next_true": 0,
+    "unique_total": 145,
+    "unique_candidates": 98,
+    "grammar": 22,
+    "grammar_exact": 0,
+    "grammar_exact_unambiguous": 0
+   },
+   "first": null
+  }
+ }
+}
