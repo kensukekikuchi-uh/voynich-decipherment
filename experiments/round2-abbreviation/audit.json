@@ -1,0 +1,6227 @@
+{
+  "alternative_readings": {
+    "alignment": {
+      "IT2a-n.txt": {
+        "failed": [
+          [
+            "f106r.27",
+            "missing_id"
+          ]
+        ],
+        "median_identity_heuristic": 0.9927359071321784,
+        "retained": 242
+      },
+      "RF1b-er.txt": {
+        "failed": [],
+        "median_identity_heuristic": 0.9903846153846154,
+        "retained": 243
+      }
+    },
+    "common": 233,
+    "sets": {
+      "IT2a-n.txt": {
+        "all": {
+          "models": {
+            "end.pair": {
+              "fit": {
+                "key": "okain chear",
+                "num_candidates": 3,
+                "train_edge": 2,
+                "train_interior_exp": 0,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 126,
+                "count": 2,
+                "peak": "okeey raiin",
+                "rate": 0.015873015873015872
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    46,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    47,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 127
+              }
+            },
+            "end.skip1": {
+              "fit": {
+                "key": "ol * chey",
+                "num_candidates": 1,
+                "train_edge": 2,
+                "train_interior_exp": 0,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 126,
+                "count": 1,
+                "peak": "aiidy * otor",
+                "rate": 0.007936507936507936
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    46,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    47,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 127
+              }
+            },
+            "end.word": {
+              "fit": {
+                "key": "okain",
+                "num_candidates": 82,
+                "train_edge": 11,
+                "train_interior_exp": 4.130882375353245,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 126,
+                "count": 14,
+                "peak": "chedy",
+                "rate": 0.1111111111111111
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    46,
+                    2,
+                    0.16666666666666666
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.19230769230769232
+                  ],
+                  "T/5": [
+                    47,
+                    2,
+                    1.8552635960530697
+                  ]
+                },
+                "expected": 2.2142379550274285,
+                "hit_keys": [
+                  "f104v.32",
+                  "f107r.45",
+                  "f107v.11",
+                  "f115v.13"
+                ],
+                "hits": 4,
+                "p": 0.16537861854417593,
+                "test_n": 127
+              }
+            },
+            "start.pair": {
+              "fit": {
+                "key": "shey qokain",
+                "num_candidates": 1,
+                "train_edge": 2,
+                "train_interior_exp": 0.23529411764705882,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 127,
+                "count": 1,
+                "peak": "aiiikhedy shalkaiin",
+                "rate": 0.007874015748031496
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    46,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    47,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 127
+              }
+            },
+            "start.skip1": {
+              "fit": null,
+              "max_observed": {
+                "complete": 127,
+                "count": 1,
+                "peak": "aiiikhedy * kairy",
+                "rate": 0.007874015748031496
+              }
+            },
+            "start.word": {
+              "fit": {
+                "key": "shedy",
+                "num_candidates": 89,
+                "train_edge": 13,
+                "train_interior_exp": 5.792086023367455,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 127,
+                "count": 7,
+                "peak": "chedy",
+                "rate": 0.05511811023622047
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    46,
+                    1,
+                    1.5280844155844155
+                  ],
+                  "T/3": [
+                    34,
+                    2,
+                    0.5915032679738562
+                  ],
+                  "T/5": [
+                    47,
+                    2,
+                    1.7509263354464593
+                  ]
+                },
+                "expected": 3.870514019004731,
+                "hit_keys": [
+                  "f107v.11",
+                  "f112r.42",
+                  "f114r.11",
+                  "f114v.20",
+                  "f115v.41"
+                ],
+                "hits": 5,
+                "p": 0.32976949444577547,
+                "test_n": 127
+              }
+            }
+          },
+          "test": {
+            "mean_length": 33.13385826771653,
+            "median_length": 31,
+            "n15_29": 58,
+            "n30_59": 66,
+            "n60plus": 3,
+            "sections": 127,
+            "unknown": 2,
+            "words": 4208
+          },
+          "train": {
+            "mean_length": 31.21818181818182,
+            "median_length": 30.0,
+            "n15_29": 53,
+            "n30_59": 57,
+            "n60plus": 0,
+            "sections": 110,
+            "unknown": 6,
+            "words": 3434
+          }
+        },
+        "overlap": {
+          "models": {
+            "end.pair": {
+              "fit": {
+                "key": "okain chear",
+                "num_candidates": 3,
+                "train_edge": 2,
+                "train_interior_exp": 0,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 123,
+                "count": 2,
+                "peak": "okeey raiin",
+                "rate": 0.016260162601626018
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    45,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 124
+              }
+            },
+            "end.skip1": {
+              "fit": {
+                "key": "ol * chey",
+                "num_candidates": 1,
+                "train_edge": 2,
+                "train_interior_exp": 0,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 123,
+                "count": 1,
+                "peak": "aiidy * otor",
+                "rate": 0.008130081300813009
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    45,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 124
+              }
+            },
+            "end.word": {
+              "fit": {
+                "key": "okain",
+                "num_candidates": 82,
+                "train_edge": 11,
+                "train_interior_exp": 4.130882375353245,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 123,
+                "count": 14,
+                "peak": "chedy",
+                "rate": 0.11382113821138211
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    2,
+                    0.16666666666666666
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.19230769230769232
+                  ],
+                  "T/5": [
+                    45,
+                    2,
+                    1.8552635960530697
+                  ]
+                },
+                "expected": 2.2142379550274285,
+                "hit_keys": [
+                  "f104v.32",
+                  "f107r.45",
+                  "f107v.11",
+                  "f115v.13"
+                ],
+                "hits": 4,
+                "p": 0.16537861854417593,
+                "test_n": 124
+              }
+            },
+            "start.pair": {
+              "fit": {
+                "key": "shey qokain",
+                "num_candidates": 1,
+                "train_edge": 2,
+                "train_interior_exp": 0.23529411764705882,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 124,
+                "count": 1,
+                "peak": "aiiikhedy shalkaiin",
+                "rate": 0.008064516129032258
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    45,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 124
+              }
+            },
+            "start.skip1": {
+              "fit": null,
+              "max_observed": {
+                "complete": 124,
+                "count": 1,
+                "peak": "aiiikhedy * kairy",
+                "rate": 0.008064516129032258
+              }
+            },
+            "start.word": {
+              "fit": {
+                "key": "shedy",
+                "num_candidates": 89,
+                "train_edge": 13,
+                "train_interior_exp": 5.792086023367455,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 124,
+                "count": 7,
+                "peak": "chedy",
+                "rate": 0.056451612903225805
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    1,
+                    1.5280844155844155
+                  ],
+                  "T/3": [
+                    34,
+                    2,
+                    0.5915032679738562
+                  ],
+                  "T/5": [
+                    45,
+                    2,
+                    1.7509263354464593
+                  ]
+                },
+                "expected": 3.870514019004731,
+                "hit_keys": [
+                  "f107v.11",
+                  "f112r.42",
+                  "f114r.11",
+                  "f114v.20",
+                  "f115v.41"
+                ],
+                "hits": 5,
+                "p": 0.32976949444577547,
+                "test_n": 124
+              }
+            }
+          },
+          "test": {
+            "mean_length": 33.57258064516129,
+            "median_length": 31.0,
+            "n15_29": 55,
+            "n30_59": 66,
+            "n60plus": 3,
+            "sections": 124,
+            "unknown": 2,
+            "words": 4163
+          },
+          "train": {
+            "mean_length": 31.36697247706422,
+            "median_length": 30,
+            "n15_29": 52,
+            "n30_59": 57,
+            "n60plus": 0,
+            "sections": 109,
+            "unknown": 6,
+            "words": 3419
+          }
+        }
+      },
+      "RF1b-er.txt": {
+        "all": {
+          "models": {
+            "end.pair": {
+              "fit": {
+                "key": "qokeedy qokeey",
+                "num_candidates": 3,
+                "train_edge": 2,
+                "train_interior_exp": 0.2222222222222222,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 127,
+                "count": 2,
+                "peak": "okeey raiin",
+                "rate": 0.015748031496062992
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    46,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0975609756097561
+                  ],
+                  "T/5": [
+                    47,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0975609756097561,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 127
+              }
+            },
+            "end.skip1": {
+              "fit": null,
+              "max_observed": {
+                "complete": 127,
+                "count": 1,
+                "peak": "aiidy * otar",
+                "rate": 0.007874015748031496
+              }
+            },
+            "end.word": {
+              "fit": {
+                "key": "okain",
+                "num_candidates": 84,
+                "train_edge": 9,
+                "train_interior_exp": 3.747279791358739,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 127,
+                "count": 14,
+                "peak": "chedy",
+                "rate": 0.11023622047244094
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    46,
+                    2,
+                    0.20833333333333334
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.19230769230769232
+                  ],
+                  "T/5": [
+                    47,
+                    2,
+                    1.5894938580293272
+                  ]
+                },
+                "expected": 1.9901348836703527,
+                "hit_keys": [
+                  "f104v.32",
+                  "f107r.45",
+                  "f107v.11",
+                  "f115v.13"
+                ],
+                "hits": 4,
+                "p": 0.12177920010921395,
+                "test_n": 127
+              }
+            },
+            "start.pair": {
+              "fit": {
+                "key": "okaiin shedy",
+                "num_candidates": 1,
+                "train_edge": 2,
+                "train_interior_exp": 0.16,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 127,
+                "count": 1,
+                "peak": "acphy farsheey",
+                "rate": 0.007874015748031496
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    46,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    47,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 127
+              }
+            },
+            "start.skip1": {
+              "fit": null,
+              "max_observed": {
+                "complete": 127,
+                "count": 1,
+                "peak": "aiickheedy * kairy",
+                "rate": 0.007874015748031496
+              }
+            },
+            "start.word": {
+              "fit": {
+                "key": "shedy",
+                "num_candidates": 81,
+                "train_edge": 13,
+                "train_interior_exp": 5.669489761446283,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 127,
+                "count": 7,
+                "peak": "ar",
+                "rate": 0.05511811023622047
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    46,
+                    1,
+                    1.2574876104287869
+                  ],
+                  "T/3": [
+                    34,
+                    2,
+                    0.5915032679738562
+                  ],
+                  "T/5": [
+                    47,
+                    2,
+                    1.7759889920880634
+                  ]
+                },
+                "expected": 3.6249798704907064,
+                "hit_keys": [
+                  "f107v.11",
+                  "f112r.42",
+                  "f114r.11",
+                  "f114v.20",
+                  "f115v.41"
+                ],
+                "hits": 5,
+                "p": 0.28097912565411726,
+                "test_n": 127
+              }
+            }
+          },
+          "test": {
+            "mean_length": 33.188976377952756,
+            "median_length": 31,
+            "n15_29": 56,
+            "n30_59": 68,
+            "n60plus": 3,
+            "sections": 127,
+            "unknown": 1,
+            "words": 4215
+          },
+          "train": {
+            "mean_length": 31.10909090909091,
+            "median_length": 29.5,
+            "n15_29": 55,
+            "n30_59": 55,
+            "n60plus": 0,
+            "sections": 110,
+            "unknown": 4,
+            "words": 3422
+          }
+        },
+        "overlap": {
+          "models": {
+            "end.pair": {
+              "fit": {
+                "key": "qokeedy qokeey",
+                "num_candidates": 3,
+                "train_edge": 2,
+                "train_interior_exp": 0.2222222222222222,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 124,
+                "count": 2,
+                "peak": "okeey raiin",
+                "rate": 0.016129032258064516
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0975609756097561
+                  ],
+                  "T/5": [
+                    45,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0975609756097561,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 124
+              }
+            },
+            "end.skip1": {
+              "fit": null,
+              "max_observed": {
+                "complete": 124,
+                "count": 1,
+                "peak": "aiidy * otar",
+                "rate": 0.008064516129032258
+              }
+            },
+            "end.word": {
+              "fit": {
+                "key": "okain",
+                "num_candidates": 83,
+                "train_edge": 9,
+                "train_interior_exp": 3.604422648501596,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 124,
+                "count": 14,
+                "peak": "chedy",
+                "rate": 0.11290322580645161
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    2,
+                    0.20833333333333334
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.19230769230769232
+                  ],
+                  "T/5": [
+                    45,
+                    2,
+                    1.5894938580293272
+                  ]
+                },
+                "expected": 1.9901348836703527,
+                "hit_keys": [
+                  "f104v.32",
+                  "f107r.45",
+                  "f107v.11",
+                  "f115v.13"
+                ],
+                "hits": 4,
+                "p": 0.12177920010921395,
+                "test_n": 124
+              }
+            },
+            "start.pair": {
+              "fit": {
+                "key": "okaiin shedy",
+                "num_candidates": 1,
+                "train_edge": 2,
+                "train_interior_exp": 0.16,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 124,
+                "count": 1,
+                "peak": "acphy farsheey",
+                "rate": 0.008064516129032258
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    45,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 124
+              }
+            },
+            "start.skip1": {
+              "fit": null,
+              "max_observed": {
+                "complete": 124,
+                "count": 1,
+                "peak": "aiickheedy * kairy",
+                "rate": 0.008064516129032258
+              }
+            },
+            "start.word": {
+              "fit": {
+                "key": "shedy",
+                "num_candidates": 80,
+                "train_edge": 13,
+                "train_interior_exp": 5.669489761446283,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 124,
+                "count": 7,
+                "peak": "chedy",
+                "rate": 0.056451612903225805
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    1,
+                    1.2574876104287869
+                  ],
+                  "T/3": [
+                    34,
+                    2,
+                    0.5915032679738562
+                  ],
+                  "T/5": [
+                    45,
+                    2,
+                    1.7759889920880634
+                  ]
+                },
+                "expected": 3.6249798704907064,
+                "hit_keys": [
+                  "f107v.11",
+                  "f112r.42",
+                  "f114r.11",
+                  "f114v.20",
+                  "f115v.41"
+                ],
+                "hits": 5,
+                "p": 0.28097912565411726,
+                "test_n": 124
+              }
+            }
+          },
+          "test": {
+            "mean_length": 33.62096774193548,
+            "median_length": 31.0,
+            "n15_29": 53,
+            "n30_59": 68,
+            "n60plus": 3,
+            "sections": 124,
+            "unknown": 1,
+            "words": 4169
+          },
+          "train": {
+            "mean_length": 30.94495412844037,
+            "median_length": 29,
+            "n15_29": 55,
+            "n30_59": 54,
+            "n60plus": 0,
+            "sections": 109,
+            "unknown": 4,
+            "words": 3373
+          }
+        }
+      },
+      "ZL3b-n.txt": {
+        "all": {
+          "models": {
+            "end.pair": {
+              "fit": {
+                "key": "okain chear",
+                "num_candidates": 2,
+                "train_edge": 2,
+                "train_interior_exp": 0,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 120,
+                "count": 2,
+                "peak": "okeey raiin",
+                "rate": 0.016666666666666666
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    45,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 124
+              }
+            },
+            "end.skip1": {
+              "fit": {
+                "key": "chody * ar",
+                "num_candidates": 1,
+                "train_edge": 2,
+                "train_interior_exp": 0,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 120,
+                "count": 1,
+                "peak": "aiidy * otar",
+                "rate": 0.008333333333333333
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    45,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 124
+              }
+            },
+            "end.word": {
+              "fit": {
+                "key": "okain",
+                "num_candidates": 80,
+                "train_edge": 11,
+                "train_interior_exp": 4.219968606925129,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 120,
+                "count": 13,
+                "peak": "chedy",
+                "rate": 0.10833333333333334
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    1,
+                    0.13636363636363635
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.2
+                  ],
+                  "T/5": [
+                    45,
+                    2,
+                    1.9007936507936507
+                  ]
+                },
+                "expected": 2.237157287157287,
+                "hit_keys": [
+                  "f104v.32",
+                  "f107r.45",
+                  "f107v.11"
+                ],
+                "hits": 3,
+                "p": 0.40270696981135284,
+                "test_n": 124
+              }
+            },
+            "start.pair": {
+              "fit": {
+                "key": "okaiin shedy",
+                "num_candidates": 1,
+                "train_edge": 2,
+                "train_interior_exp": 0.16,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 121,
+                "count": 1,
+                "peak": "aiiikheedy shalkaiin",
+                "rate": 0.008264462809917356
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    45,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 124
+              }
+            },
+            "start.skip1": {
+              "fit": {
+                "key": "okeey * lchedy",
+                "num_candidates": 1,
+                "train_edge": 2,
+                "train_interior_exp": 0,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 121,
+                "count": 1,
+                "peak": "aiiikheedy * kairy",
+                "rate": 0.008264462809917356
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    45,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 124
+              }
+            },
+            "start.word": {
+              "fit": {
+                "key": "shedy",
+                "num_candidates": 74,
+                "train_edge": 14,
+                "train_interior_exp": 5.525310185095654,
+                "train_n": 110
+              },
+              "max_observed": {
+                "complete": 121,
+                "count": 6,
+                "peak": "okaiin",
+                "rate": 0.049586776859504134
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    1,
+                    1.2538461538461538
+                  ],
+                  "T/3": [
+                    34,
+                    2,
+                    0.600392156862745
+                  ],
+                  "T/5": [
+                    45,
+                    2,
+                    1.8626326846528085
+                  ]
+                },
+                "expected": 3.7168709953617074,
+                "hit_keys": [
+                  "f107v.11",
+                  "f112r.42",
+                  "f114r.11",
+                  "f114v.20",
+                  "f115v.41"
+                ],
+                "hits": 5,
+                "p": 0.30006372767803446,
+                "test_n": 124
+              }
+            }
+          },
+          "test": {
+            "mean_length": 31.983870967741936,
+            "median_length": 30.0,
+            "n15_29": 60,
+            "n30_59": 62,
+            "n60plus": 2,
+            "sections": 124,
+            "unknown": 25,
+            "words": 3966
+          },
+          "train": {
+            "mean_length": 29.663636363636364,
+            "median_length": 29.0,
+            "n15_29": 62,
+            "n30_59": 48,
+            "n60plus": 0,
+            "sections": 110,
+            "unknown": 24,
+            "words": 3263
+          }
+        },
+        "overlap": {
+          "models": {
+            "end.pair": {
+              "fit": {
+                "key": "okain chear",
+                "num_candidates": 2,
+                "train_edge": 2,
+                "train_interior_exp": 0,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 120,
+                "count": 2,
+                "peak": "okeey raiin",
+                "rate": 0.016666666666666666
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    45,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 124
+              }
+            },
+            "end.skip1": {
+              "fit": {
+                "key": "chody * ar",
+                "num_candidates": 1,
+                "train_edge": 2,
+                "train_interior_exp": 0,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 120,
+                "count": 1,
+                "peak": "aiidy * otar",
+                "rate": 0.008333333333333333
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    45,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 124
+              }
+            },
+            "end.word": {
+              "fit": {
+                "key": "okain",
+                "num_candidates": 80,
+                "train_edge": 11,
+                "train_interior_exp": 4.077111464067987,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 120,
+                "count": 13,
+                "peak": "chedy",
+                "rate": 0.10833333333333334
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    1,
+                    0.13636363636363635
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.2
+                  ],
+                  "T/5": [
+                    45,
+                    2,
+                    1.9007936507936507
+                  ]
+                },
+                "expected": 2.237157287157287,
+                "hit_keys": [
+                  "f104v.32",
+                  "f107r.45",
+                  "f107v.11"
+                ],
+                "hits": 3,
+                "p": 0.40270696981135284,
+                "test_n": 124
+              }
+            },
+            "start.pair": {
+              "fit": {
+                "key": "okaiin shedy",
+                "num_candidates": 1,
+                "train_edge": 2,
+                "train_interior_exp": 0.16,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 121,
+                "count": 1,
+                "peak": "aiiikheedy shalkaiin",
+                "rate": 0.008264462809917356
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    45,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 124
+              }
+            },
+            "start.skip1": {
+              "fit": {
+                "key": "okeey * lchedy",
+                "num_candidates": 1,
+                "train_edge": 2,
+                "train_interior_exp": 0,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 121,
+                "count": 1,
+                "peak": "aiiikheedy * kairy",
+                "rate": 0.008264462809917356
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    0,
+                    0.0
+                  ],
+                  "T/3": [
+                    34,
+                    0,
+                    0.0
+                  ],
+                  "T/5": [
+                    45,
+                    0,
+                    0.0
+                  ]
+                },
+                "expected": 0.0,
+                "hit_keys": [],
+                "hits": 0,
+                "p": 1.0,
+                "test_n": 124
+              }
+            },
+            "start.word": {
+              "fit": {
+                "key": "shedy",
+                "num_candidates": 73,
+                "train_edge": 14,
+                "train_interior_exp": 5.525310185095654,
+                "train_n": 109
+              },
+              "max_observed": {
+                "complete": 121,
+                "count": 6,
+                "peak": "okaiin",
+                "rate": 0.049586776859504134
+              },
+              "test": {
+                "by_group": {
+                  "T/2": [
+                    45,
+                    1,
+                    1.2538461538461538
+                  ],
+                  "T/3": [
+                    34,
+                    2,
+                    0.600392156862745
+                  ],
+                  "T/5": [
+                    45,
+                    2,
+                    1.8626326846528085
+                  ]
+                },
+                "expected": 3.7168709953617074,
+                "hit_keys": [
+                  "f107v.11",
+                  "f112r.42",
+                  "f114r.11",
+                  "f114v.20",
+                  "f115v.41"
+                ],
+                "hits": 5,
+                "p": 0.30006372767803446,
+                "test_n": 124
+              }
+            }
+          },
+          "test": {
+            "mean_length": 31.983870967741936,
+            "median_length": 30.0,
+            "n15_29": 60,
+            "n30_59": 62,
+            "n60plus": 2,
+            "sections": 124,
+            "unknown": 25,
+            "words": 3966
+          },
+          "train": {
+            "mean_length": 29.486238532110093,
+            "median_length": 29,
+            "n15_29": 62,
+            "n30_59": 47,
+            "n60plus": 0,
+            "sections": 109,
+            "unknown": 24,
+            "words": 3214
+          }
+        }
+      }
+    }
+  },
+  "clean_F120": {
+    "changed": 497,
+    "expanded": {
+      "H1": 4.015927707697581,
+      "H2": 3.355292006633796,
+      "H2_boot95": [
+        3.3189222298194787,
+        3.3604364122258974
+      ],
+      "abab_count": 52,
+      "abab_rate": 0.002234444826400825,
+      "abcdabcd_count": 1,
+      "abcdabcd_rate": 5.748778384593274e-05,
+      "alphabet": 22,
+      "global_equal_rate": 0.013429997307596985,
+      "glyphs": 27700,
+      "groups": 40,
+      "lines": 1476,
+      "pairs": 26224,
+      "repeated_4gram_count": 68,
+      "repeated_4gram_rate": 0.002921966311447233,
+      "same_next_count": 1167,
+      "same_next_rate": 0.04450122025625381,
+      "vocab": 1505,
+      "windows4": 23272,
+      "windows8": 17395,
+      "within_line_adjacent_vs_global_equal": 0.0416754731753152,
+      "word_equal": 3,
+      "word_equal_rate": 0.0005597014925373135,
+      "word_pairs": 5360,
+      "words": 6836
+    },
+    "mark": {
+      "H1": 4.087479559196613,
+      "H2": 3.4322132082225947,
+      "H2_boot95": [
+        3.3915149107937874,
+        3.438017735000961
+      ],
+      "abab_count": 48,
+      "abab_rate": 0.002062564455139223,
+      "abcdabcd_count": 1,
+      "abcdabcd_rate": 5.748778384593274e-05,
+      "alphabet": 23,
+      "global_equal_rate": 0.013380986155740748,
+      "glyphs": 27700,
+      "groups": 40,
+      "lines": 1476,
+      "pairedH2diff95": [
+        0.06819717795162933,
+        0.0834907488671554
+      ],
+      "pairs": 26224,
+      "repeated_4gram_count": 63,
+      "repeated_4gram_rate": 0.0027071158473702304,
+      "same_next_count": 1161,
+      "same_next_rate": 0.04427242220866382,
+      "vocab": 1534,
+      "windows4": 23272,
+      "windows8": 17395,
+      "within_line_adjacent_vs_global_equal": 0.041828119842810596,
+      "word_equal": 3,
+      "word_equal_rate": 0.0005597014925373135,
+      "word_pairs": 5360,
+      "words": 6836
+    },
+    "matched": {
+      "VM": {
+        "H1": 3.8877817691878316,
+        "H2": 2.4081443405859053,
+        "abab_count": 43,
+        "abab_rate": 0.005785791173304629,
+        "abcdabcd_count": 19,
+        "abcdabcd_rate": 0.003268536039910545,
+        "alphabet": 22,
+        "glyphs": 8647,
+        "groups": 8,
+        "lines": 405,
+        "pairs": 8242,
+        "repeated_4gram_count": 332,
+        "repeated_4gram_rate": 0.044671689989235736,
+        "same_next_count": 452,
+        "same_next_rate": 0.05484105799563213,
+        "windows4": 7432,
+        "windows8": 5813
+      },
+      "expanded": {
+        "H1": 4.030500315143203,
+        "H2": 3.350812870836349,
+        "abab_count": 16,
+        "abab_rate": 0.002152852529601722,
+        "abcdabcd_count": 0,
+        "abcdabcd_rate": 0.0,
+        "alphabet": 22,
+        "glyphs": 8647,
+        "groups": 38,
+        "lines": 405,
+        "pairs": 8242,
+        "repeated_4gram_count": 32,
+        "repeated_4gram_rate": 0.004305705059203444,
+        "same_next_count": 398,
+        "same_next_rate": 0.04828925018199466,
+        "windows4": 7432,
+        "windows8": 5813
+      },
+      "full_length": 161,
+      "mark": {
+        "H1": 4.082557923882696,
+        "H2": 3.406571265137995,
+        "abab_count": 15,
+        "abab_rate": 0.0020182992465016146,
+        "abcdabcd_count": 0,
+        "abcdabcd_rate": 0.0,
+        "alphabet": 23,
+        "glyphs": 8647,
+        "groups": 38,
+        "lines": 405,
+        "pairs": 8242,
+        "repeated_4gram_count": 32,
+        "repeated_4gram_rate": 0.004305705059203444,
+        "same_next_count": 397,
+        "same_next_rate": 0.04816792040766804,
+        "windows4": 7432,
+        "windows8": 5813
+      },
+      "matching_lines": 405,
+      "omit": {
+        "H1": 4.038940455317106,
+        "H2": 3.384354990902631,
+        "abab_count": 15,
+        "abab_rate": 0.0020182992465016146,
+        "abcdabcd_count": 0,
+        "abcdabcd_rate": 0.0,
+        "alphabet": 22,
+        "glyphs": 8647,
+        "groups": 38,
+        "lines": 405,
+        "pairs": 8242,
+        "repeated_4gram_count": 38,
+        "repeated_4gram_rate": 0.00511302475780409,
+        "same_next_count": 403,
+        "same_next_rate": 0.04889589905362776,
+        "windows4": 7432,
+        "windows8": 5813
+      }
+    },
+    "meta": {
+      "any_macron": 1946,
+      "lexical": 19592,
+      "selected_macron": 1431,
+      "spanning_tokens_skipped": 390,
+      "tokens": 20406
+    },
+    "omit": {
+      "H1": 4.029934418755213,
+      "H2": 3.40646532267468,
+      "H2_boot95": [
+        3.367620821878181,
+        3.4126950945666783
+      ],
+      "abab_count": 51,
+      "abab_rate": 0.002239494137794757,
+      "abcdabcd_count": 1,
+      "abcdabcd_rate": 5.917860101787194e-05,
+      "alphabet": 22,
+      "global_equal_rate": 0.013388305725144604,
+      "glyphs": 27201,
+      "groups": 40,
+      "lines": 1476,
+      "pairedH2diff95": [
+        0.0442049017863565,
+        0.057804853136133205
+      ],
+      "pairs": 25725,
+      "repeated_4gram_count": 61,
+      "repeated_4gram_rate": 0.002678610635401572,
+      "same_next_count": 1169,
+      "same_next_rate": 0.0454421768707483,
+      "vocab": 1522,
+      "windows4": 22773,
+      "windows8": 16898,
+      "within_line_adjacent_vs_global_equal": 0.0418052518390088,
+      "word_equal": 3,
+      "word_equal_rate": 0.0005597014925373135,
+      "word_pairs": 5360,
+      "words": 6836
+    },
+    "readable": {
+      "item": {
+        "count": 131,
+        "first15": 43,
+        "first5": 43,
+        "first_fifth": 46,
+        "last5": 0,
+        "last_fifth": 5,
+        "middle_expected_5": 1.210113768340637,
+        "present": 52
+      },
+      "n": 79,
+      "qty_unit": {
+        "count": 127,
+        "first15": 16,
+        "first5": 7,
+        "first_fifth": 18,
+        "last5": 1,
+        "last_fifth": 4,
+        "middle_expected_5": 5.926685898417154,
+        "present": 31
+      },
+      "take": {
+        "count": 148,
+        "first15": 56,
+        "first5": 22,
+        "first_fifth": 48,
+        "last5": 0,
+        "last_fifth": 4,
+        "middle_expected_5": 8.550557082879235,
+        "present": 68
+      },
+      "take_then_qty_unit_within_15": 29,
+      "unit": {
+        "count": 128,
+        "first15": 16,
+        "first5": 7,
+        "first_fifth": 18,
+        "last5": 1,
+        "last_fifth": 4,
+        "middle_expected_5": 6.885176054680588,
+        "present": 32
+      }
+    },
+    "sections_deword": {
+      "models": {
+        "end.pair": {
+          "fit": {
+            "key": "ist es",
+            "num_candidates": 31,
+            "train_edge": 6,
+            "train_interior_exp": 0.34033208236823337,
+            "train_n": 100
+          },
+          "line_control": {
+            "by_group": {
+              "block12": [
+                4,
+                0,
+                0.0
+              ],
+              "block13": [
+                4,
+                0,
+                0.08333333333333333
+              ],
+              "block18": [
+                4,
+                1,
+                0.0
+              ],
+              "block19": [
+                2,
+                1,
+                0.0
+              ],
+              "block22": [
+                2,
+                0,
+                0.0
+              ],
+              "block27": [
+                8,
+                1,
+                0.07692307692307693
+              ],
+              "block29": [
+                6,
+                0,
+                0.0
+              ],
+              "block30": [
+                7,
+                0,
+                0.0
+              ],
+              "block32": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.16025641025641024,
+            "hit_keys": [
+              "073r:t4473",
+              "080v:t6431",
+              "110r:t10730"
+            ],
+            "hits": 3,
+            "p": 0.005368589743589744,
+            "test_n": 39
+          },
+          "max_observed": {
+            "complete": 79,
+            "count": 5,
+            "peak": "ist es",
+            "rate": 0.06329113924050633
+          },
+          "test": {
+            "by_group": {
+              "block12": [
+                12,
+                1,
+                0.0
+              ],
+              "block13": [
+                6,
+                0,
+                0.012048192771084338
+              ],
+              "block18": [
+                8,
+                1,
+                0.0
+              ],
+              "block19": [
+                10,
+                2,
+                0.0
+              ],
+              "block22": [
+                5,
+                0,
+                0.0
+              ],
+              "block27": [
+                12,
+                1,
+                0.043478260869565216
+              ],
+              "block29": [
+                8,
+                0,
+                0.0
+              ],
+              "block30": [
+                11,
+                0,
+                0.0
+              ],
+              "block32": [
+                4,
+                0,
+                0.002785515320334262
+              ],
+              "block33": [
+                1,
+                0,
+                0.003780718336483932
+              ],
+              "block34": [
+                2,
+                0,
+                0.021841510534373405
+              ]
+            },
+            "expected": 0.08393419783184115,
+            "hit_keys": [
+              "051v:t371",
+              "073r:t4473",
+              "078v:t5993",
+              "080v:t6431",
+              "110r:t10730"
+            ],
+            "hits": 5,
+            "p": 1.8737680759950105e-07,
+            "test_n": 79
+          }
+        },
+        "end.skip1": {
+          "fit": {
+            "key": "so * es",
+            "num_candidates": 20,
+            "train_edge": 9,
+            "train_interior_exp": 0.6246249355113144,
+            "train_n": 100
+          },
+          "line_control": {
+            "by_group": {
+              "block12": [
+                4,
+                0,
+                0.0
+              ],
+              "block13": [
+                4,
+                0,
+                0.08333333333333333
+              ],
+              "block18": [
+                4,
+                1,
+                0.0
+              ],
+              "block19": [
+                2,
+                1,
+                0.14285714285714285
+              ],
+              "block22": [
+                2,
+                1,
+                0.0
+              ],
+              "block27": [
+                8,
+                2,
+                0.24358974358974358
+              ],
+              "block29": [
+                6,
+                0,
+                0.027777777777777776
+              ],
+              "block30": [
+                7,
+                1,
+                0.16666666666666666
+              ],
+              "block32": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.6642246642246642,
+            "hit_keys": [
+              "073r:t4473",
+              "080v:t6431",
+              "089v:t7380",
+              "110r:t10730",
+              "111r:t11009",
+              "122v:t13966"
+            ],
+            "hits": 6,
+            "p": 0.0011464320903096415,
+            "test_n": 39
+          },
+          "max_observed": {
+            "complete": 79,
+            "count": 8,
+            "peak": "so * es",
+            "rate": 0.10126582278481013
+          },
+          "test": {
+            "by_group": {
+              "block12": [
+                12,
+                1,
+                0.04081632653061224
+              ],
+              "block13": [
+                6,
+                0,
+                0.17319277108433734
+              ],
+              "block18": [
+                8,
+                1,
+                0.13191017672215002
+              ],
+              "block19": [
+                10,
+                1,
+                0.1241710958276726
+              ],
+              "block22": [
+                5,
+                2,
+                0.0
+              ],
+              "block27": [
+                12,
+                2,
+                0.14301351331694473
+              ],
+              "block29": [
+                8,
+                0,
+                0.01706791232482932
+              ],
+              "block30": [
+                11,
+                1,
+                0.08306010928961749
+              ],
+              "block32": [
+                4,
+                0,
+                0.05172413793103448
+              ],
+              "block33": [
+                1,
+                0,
+                0.002835538752362949
+              ],
+              "block34": [
+                2,
+                0,
+                0.009404388714733543
+              ]
+            },
+            "expected": 0.7771959704942947,
+            "hit_keys": [
+              "051v:t371",
+              "073r:t4473",
+              "080v:t6431",
+              "089v:t7380",
+              "089v:t7423",
+              "110r:t10730",
+              "111r:t11009",
+              "122v:t13966"
+            ],
+            "hits": 8,
+            "p": 2.5977978404496256e-06,
+            "test_n": 79
+          }
+        },
+        "end.word": {
+          "fit": {
+            "key": "es",
+            "num_candidates": 67,
+            "train_edge": 24,
+            "train_interior_exp": 11.652028009896963,
+            "train_n": 100
+          },
+          "line_control": {
+            "by_group": {
+              "block12": [
+                4,
+                3,
+                0.3333333333333333
+              ],
+              "block13": [
+                4,
+                0,
+                0.7023809523809523
+              ],
+              "block18": [
+                4,
+                2,
+                0.8600431560183882
+              ],
+              "block19": [
+                2,
+                2,
+                0.6607142857142857
+              ],
+              "block22": [
+                2,
+                1,
+                0.5
+              ],
+              "block27": [
+                8,
+                2,
+                1.4094209883683568
+              ],
+              "block29": [
+                6,
+                0,
+                0.5402155887230514
+              ],
+              "block30": [
+                7,
+                2,
+                0.6904761904761905
+              ],
+              "block32": [
+                2,
+                1,
+                0.2857142857142857
+              ]
+            },
+            "expected": 5.9822987807288435,
+            "hit_keys": [
+              "051r:t277",
+              "051v:t339",
+              "052r:t501",
+              "073r:t4473",
+              "074r:t4853",
+              "080r:t6368",
+              "080v:t6431",
+              "089v:t7380",
+              "110r:t10730",
+              "111r:t11009",
+              "122v:t13906",
+              "122v:t13966",
+              "129r:t15688"
+            ],
+            "hits": 13,
+            "p": 0.010763640405436403,
+            "test_n": 39
+          },
+          "max_observed": {
+            "complete": 79,
+            "count": 26,
+            "peak": "vnd",
+            "rate": 0.3291139240506329
+          },
+          "test": {
+            "by_group": {
+              "block12": [
+                12,
+                5,
+                1.719362982347089
+              ],
+              "block13": [
+                6,
+                1,
+                1.307310642718257
+              ],
+              "block18": [
+                8,
+                3,
+                1.8771494726080784
+              ],
+              "block19": [
+                10,
+                3,
+                2.2616911908588344
+              ],
+              "block22": [
+                5,
+                2,
+                1.4569405003380662
+              ],
+              "block27": [
+                12,
+                2,
+                2.01174918690278
+              ],
+              "block29": [
+                8,
+                0,
+                1.1717621082049314
+              ],
+              "block30": [
+                11,
+                2,
+                2.4601531704273367
+              ],
+              "block32": [
+                4,
+                1,
+                0.5335327418115454
+              ],
+              "block33": [
+                1,
+                0,
+                0.011342155009451797
+              ],
+              "block34": [
+                2,
+                0,
+                0.12963475978712546
+              ]
+            },
+            "expected": 14.940628911013496,
+            "hit_keys": [
+              "051r:t243",
+              "051r:t277",
+              "051v:t339",
+              "051v:t371",
+              "052r:t501",
+              "054v:t1119",
+              "073r:t4473",
+              "073v:t4627",
+              "074r:t4853",
+              "078v:t5993",
+              "080r:t6368",
+              "080v:t6431",
+              "089v:t7380",
+              "089v:t7423",
+              "110r:t10730",
+              "111r:t11009",
+              "122v:t13906",
+              "122v:t13966",
+              "129r:t15688"
+            ],
+            "hits": 19,
+            "p": 0.1451592424402052,
+            "test_n": 79
+          }
+        },
+        "start.pair": {
+          "fit": {
+            "key": "wilt du",
+            "num_candidates": 39,
+            "train_edge": 13,
+            "train_interior_exp": 0.05228758169934641,
+            "train_n": 100
+          },
+          "line_control": {
+            "by_group": {
+              "block12": [
+                10,
+                1,
+                0.0
+              ],
+              "block13": [
+                6,
+                0,
+                0.0
+              ],
+              "block18": [
+                8,
+                5,
+                0.0
+              ],
+              "block19": [
+                10,
+                1,
+                0.0
+              ],
+              "block22": [
+                5,
+                1,
+                0.0
+              ],
+              "block27": [
+                11,
+                1,
+                0.0
+              ],
+              "block29": [
+                8,
+                1,
+                0.0
+              ],
+              "block30": [
+                11,
+                1,
+                0.0
+              ],
+              "block32": [
+                4,
+                0,
+                0.0
+              ],
+              "block33": [
+                1,
+                0,
+                0.0
+              ],
+              "block34": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.0,
+            "hit_keys": [
+              "052r:t457",
+              "073r:t4473",
+              "074r:t4853",
+              "074v:t4976",
+              "075v:t5205",
+              "076r:t5342",
+              "079v:t6210",
+              "089r:t7293",
+              "110r:t10730",
+              "117v:t12569",
+              "121v:t13667"
+            ],
+            "hits": 11,
+            "p": 5.607920070001198e-13,
+            "test_n": 76
+          },
+          "max_observed": {
+            "complete": 79,
+            "count": 12,
+            "peak": "wilt du",
+            "rate": 0.1518987341772152
+          },
+          "test": {
+            "by_group": {
+              "block12": [
+                12,
+                2,
+                0.057971014492753624
+              ],
+              "block13": [
+                6,
+                0,
+                0.0
+              ],
+              "block18": [
+                8,
+                5,
+                0.0425531914893617
+              ],
+              "block19": [
+                10,
+                1,
+                0.0
+              ],
+              "block22": [
+                5,
+                1,
+                0.0
+              ],
+              "block27": [
+                12,
+                1,
+                0.0
+              ],
+              "block29": [
+                8,
+                1,
+                0.0
+              ],
+              "block30": [
+                11,
+                1,
+                0.0
+              ],
+              "block32": [
+                4,
+                0,
+                0.0
+              ],
+              "block33": [
+                1,
+                0,
+                0.0
+              ],
+              "block34": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.10052420598211532,
+            "hit_keys": [
+              "050r:t27",
+              "052r:t457",
+              "073r:t4473",
+              "074r:t4853",
+              "074v:t4976",
+              "075v:t5205",
+              "076r:t5342",
+              "079v:t6210",
+              "089r:t7293",
+              "110r:t10730",
+              "117v:t12569",
+              "121v:t13667"
+            ],
+            "hits": 12,
+            "p": 2.1186399386168483e-21,
+            "test_n": 79
+          }
+        },
+        "start.skip1": {
+          "fit": {
+            "key": "wilt * ain",
+            "num_candidates": 23,
+            "train_edge": 10,
+            "train_interior_exp": 0,
+            "train_n": 100
+          },
+          "line_control": {
+            "by_group": {
+              "block12": [
+                10,
+                1,
+                0.0
+              ],
+              "block13": [
+                6,
+                0,
+                0.0
+              ],
+              "block18": [
+                8,
+                2,
+                0.0
+              ],
+              "block19": [
+                10,
+                0,
+                0.0
+              ],
+              "block22": [
+                5,
+                0,
+                0.0
+              ],
+              "block27": [
+                11,
+                1,
+                0.0
+              ],
+              "block29": [
+                8,
+                0,
+                0.0
+              ],
+              "block30": [
+                11,
+                1,
+                0.0
+              ],
+              "block32": [
+                4,
+                0,
+                0.0
+              ],
+              "block33": [
+                1,
+                0,
+                0.0
+              ],
+              "block34": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.0,
+            "hit_keys": [
+              "052r:t457",
+              "073r:t4473",
+              "074r:t4853",
+              "110r:t10730",
+              "121v:t13667"
+            ],
+            "hits": 5,
+            "p": 2.893518518518519e-06,
+            "test_n": 76
+          },
+          "max_observed": {
+            "complete": 79,
+            "count": 6,
+            "peak": "wilt * machen",
+            "rate": 0.0759493670886076
+          },
+          "test": {
+            "by_group": {
+              "block12": [
+                12,
+                1,
+                0.0
+              ],
+              "block13": [
+                6,
+                0,
+                0.0
+              ],
+              "block18": [
+                8,
+                2,
+                0.0
+              ],
+              "block19": [
+                10,
+                0,
+                0.0
+              ],
+              "block22": [
+                5,
+                0,
+                0.0
+              ],
+              "block27": [
+                12,
+                1,
+                0.0
+              ],
+              "block29": [
+                8,
+                0,
+                0.0
+              ],
+              "block30": [
+                11,
+                1,
+                0.0
+              ],
+              "block32": [
+                4,
+                0,
+                0.0
+              ],
+              "block33": [
+                1,
+                0,
+                0.0
+              ],
+              "block34": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.0,
+            "hit_keys": [
+              "052r:t457",
+              "073r:t4473",
+              "074r:t4853",
+              "110r:t10730",
+              "121v:t13667"
+            ],
+            "hits": 5,
+            "p": 2.627207672031534e-10,
+            "test_n": 79
+          }
+        },
+        "start.word": {
+          "fit": {
+            "key": "item",
+            "num_candidates": 49,
+            "train_edge": 48,
+            "train_interior_exp": 2.5760598751838892,
+            "train_n": 100
+          },
+          "line_control": {
+            "by_group": {
+              "block12": [
+                10,
+                7,
+                0.0
+              ],
+              "block13": [
+                6,
+                1,
+                0.0
+              ],
+              "block18": [
+                8,
+                1,
+                0.0
+              ],
+              "block19": [
+                10,
+                4,
+                0.1
+              ],
+              "block22": [
+                5,
+                5,
+                0.0
+              ],
+              "block27": [
+                11,
+                6,
+                0.38011695906432746
+              ],
+              "block29": [
+                8,
+                4,
+                0.1576285240464345
+              ],
+              "block30": [
+                11,
+                4,
+                0.24084249084249082
+              ],
+              "block32": [
+                4,
+                2,
+                0.31322812525820043
+              ],
+              "block33": [
+                1,
+                0,
+                0.028169014084507043
+              ],
+              "block34": [
+                2,
+                0,
+                0.022727272727272728
+              ]
+            },
+            "expected": 1.242712386023233,
+            "hit_keys": [
+              "050v:t146",
+              "051r:t243",
+              "051r:t277",
+              "051v:t339",
+              "052r:t501",
+              "052v:t568",
+              "052v:t641",
+              "054v:t1051",
+              "074v:t4976",
+              "079v:t6210",
+              "080r:t6325",
+              "080r:t6368",
+              "080v:t6431",
+              "089r:t7226",
+              "089r:t7293",
+              "089v:t7348",
+              "089v:t7380",
+              "089v:t7423",
+              "109r:t10350",
+              "110r:t10730",
+              "111r:t10981",
+              "111r:t11009",
+              "111v:t11037",
+              "112r:t11071",
+              "117r:t12429",
+              "117v:t12543",
+              "117v:t12569",
+              "120r:t13421",
+              "122v:t13938",
+              "123r:t14029",
+              "124r:t14368",
+              "124v:t14472",
+              "129r:t15688",
+              "130r:t16110"
+            ],
+            "hits": 34,
+            "p": 8.378474964722122e-20,
+            "test_n": 76
+          },
+          "max_observed": {
+            "complete": 79,
+            "count": 35,
+            "peak": "item",
+            "rate": 0.4430379746835443
+          },
+          "test": {
+            "by_group": {
+              "block12": [
+                12,
+                7,
+                0.07246376811594203
+              ],
+              "block13": [
+                6,
+                1,
+                0.0
+              ],
+              "block18": [
+                8,
+                1,
+                0.0
+              ],
+              "block19": [
+                10,
+                4,
+                0.07352941176470588
+              ],
+              "block22": [
+                5,
+                5,
+                0.0
+              ],
+              "block27": [
+                12,
+                7,
+                0.3070175438596491
+              ],
+              "block29": [
+                8,
+                4,
+                0.1388602541975185
+              ],
+              "block30": [
+                11,
+                4,
+                0.28546193925530566
+              ],
+              "block32": [
+                4,
+                2,
+                0.2825292970826511
+              ],
+              "block33": [
+                1,
+                0,
+                0.01890359168241966
+              ],
+              "block34": [
+                2,
+                0,
+                0.03134796238244514
+              ]
+            },
+            "expected": 1.210113768340637,
+            "hit_keys": [
+              "050v:t146",
+              "051r:t243",
+              "051r:t277",
+              "051v:t339",
+              "052r:t501",
+              "052v:t568",
+              "052v:t641",
+              "054v:t1051",
+              "074v:t4976",
+              "079v:t6210",
+              "080r:t6325",
+              "080r:t6368",
+              "080v:t6431",
+              "089r:t7226",
+              "089r:t7293",
+              "089v:t7348",
+              "089v:t7380",
+              "089v:t7423",
+              "109r:t10350",
+              "110r:t10730",
+              "110v:t10796",
+              "111r:t10981",
+              "111r:t11009",
+              "111v:t11037",
+              "112r:t11071",
+              "117r:t12429",
+              "117v:t12543",
+              "117v:t12569",
+              "120r:t13421",
+              "122v:t13938",
+              "123r:t14029",
+              "124r:t14368",
+              "124v:t14472",
+              "129r:t15688",
+              "130r:t16110"
+            ],
+            "hits": 35,
+            "p": 3.4956342007979924e-37,
+            "test_n": 79
+          }
+        }
+      },
+      "test": {
+        "mean_length": 124.78481012658227,
+        "median_length": 65,
+        "n15_29": 14,
+        "n30_59": 20,
+        "n60plus": 45,
+        "sections": 79,
+        "unknown": 0,
+        "words": 9858
+      },
+      "train": {
+        "mean_length": 73.14,
+        "median_length": 53.0,
+        "n15_29": 13,
+        "n30_59": 44,
+        "n60plus": 43,
+        "sections": 100,
+        "unknown": 0,
+        "words": 7314
+      }
+    },
+    "sections_mark": {
+      "models": {
+        "end.pair": {
+          "fit": {
+            "key": "ist es",
+            "num_candidates": 32,
+            "train_edge": 6,
+            "train_interior_exp": 0.34033208236823337,
+            "train_n": 100
+          },
+          "line_control": {
+            "by_group": {
+              "block12": [
+                4,
+                0,
+                0.0
+              ],
+              "block13": [
+                4,
+                0,
+                0.08333333333333333
+              ],
+              "block18": [
+                4,
+                1,
+                0.0
+              ],
+              "block19": [
+                2,
+                1,
+                0.0
+              ],
+              "block22": [
+                2,
+                0,
+                0.0
+              ],
+              "block27": [
+                8,
+                1,
+                0.07692307692307693
+              ],
+              "block29": [
+                6,
+                0,
+                0.0
+              ],
+              "block30": [
+                7,
+                0,
+                0.0
+              ],
+              "block32": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.16025641025641024,
+            "hit_keys": [
+              "073r:t4473",
+              "080v:t6431",
+              "110r:t10730"
+            ],
+            "hits": 3,
+            "p": 0.005368589743589744,
+            "test_n": 39
+          },
+          "max_observed": {
+            "complete": 79,
+            "count": 5,
+            "peak": "ist es",
+            "rate": 0.06329113924050633
+          },
+          "test": {
+            "by_group": {
+              "block12": [
+                12,
+                1,
+                0.0
+              ],
+              "block13": [
+                6,
+                0,
+                0.012048192771084338
+              ],
+              "block18": [
+                8,
+                1,
+                0.0
+              ],
+              "block19": [
+                10,
+                2,
+                0.0
+              ],
+              "block22": [
+                5,
+                0,
+                0.0
+              ],
+              "block27": [
+                12,
+                1,
+                0.043478260869565216
+              ],
+              "block29": [
+                8,
+                0,
+                0.0
+              ],
+              "block30": [
+                11,
+                0,
+                0.0
+              ],
+              "block32": [
+                4,
+                0,
+                0.002785515320334262
+              ],
+              "block33": [
+                1,
+                0,
+                0.003780718336483932
+              ],
+              "block34": [
+                2,
+                0,
+                0.021841510534373405
+              ]
+            },
+            "expected": 0.08393419783184115,
+            "hit_keys": [
+              "051v:t371",
+              "073r:t4473",
+              "078v:t5993",
+              "080v:t6431",
+              "110r:t10730"
+            ],
+            "hits": 5,
+            "p": 1.8737680759950105e-07,
+            "test_n": 79
+          }
+        },
+        "end.skip1": {
+          "fit": {
+            "key": "so * es",
+            "num_candidates": 18,
+            "train_edge": 9,
+            "train_interior_exp": 0.6246249355113144,
+            "train_n": 100
+          },
+          "line_control": {
+            "by_group": {
+              "block12": [
+                4,
+                0,
+                0.0
+              ],
+              "block13": [
+                4,
+                0,
+                0.08333333333333333
+              ],
+              "block18": [
+                4,
+                1,
+                0.0
+              ],
+              "block19": [
+                2,
+                1,
+                0.14285714285714285
+              ],
+              "block22": [
+                2,
+                1,
+                0.0
+              ],
+              "block27": [
+                8,
+                2,
+                0.24358974358974358
+              ],
+              "block29": [
+                6,
+                0,
+                0.027777777777777776
+              ],
+              "block30": [
+                7,
+                1,
+                0.16666666666666666
+              ],
+              "block32": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.6642246642246642,
+            "hit_keys": [
+              "073r:t4473",
+              "080v:t6431",
+              "089v:t7380",
+              "110r:t10730",
+              "111r:t11009",
+              "122v:t13966"
+            ],
+            "hits": 6,
+            "p": 0.0011464320903096415,
+            "test_n": 39
+          },
+          "max_observed": {
+            "complete": 79,
+            "count": 8,
+            "peak": "so * es",
+            "rate": 0.10126582278481013
+          },
+          "test": {
+            "by_group": {
+              "block12": [
+                12,
+                1,
+                0.04081632653061224
+              ],
+              "block13": [
+                6,
+                0,
+                0.17319277108433734
+              ],
+              "block18": [
+                8,
+                1,
+                0.13191017672215002
+              ],
+              "block19": [
+                10,
+                1,
+                0.1241710958276726
+              ],
+              "block22": [
+                5,
+                2,
+                0.0
+              ],
+              "block27": [
+                12,
+                2,
+                0.14301351331694473
+              ],
+              "block29": [
+                8,
+                0,
+                0.017107438016528927
+              ],
+              "block30": [
+                11,
+                1,
+                0.08306010928961749
+              ],
+              "block32": [
+                4,
+                0,
+                0.05172413793103448
+              ],
+              "block33": [
+                1,
+                0,
+                0.002835538752362949
+              ],
+              "block34": [
+                2,
+                0,
+                0.009404388714733543
+              ]
+            },
+            "expected": 0.7772354961859943,
+            "hit_keys": [
+              "051v:t371",
+              "073r:t4473",
+              "080v:t6431",
+              "089v:t7380",
+              "089v:t7423",
+              "110r:t10730",
+              "111r:t11009",
+              "122v:t13966"
+            ],
+            "hits": 8,
+            "p": 2.5988262931847468e-06,
+            "test_n": 79
+          }
+        },
+        "end.word": {
+          "fit": {
+            "key": "es",
+            "num_candidates": 67,
+            "train_edge": 24,
+            "train_interior_exp": 11.652028009896963,
+            "train_n": 100
+          },
+          "line_control": {
+            "by_group": {
+              "block12": [
+                4,
+                3,
+                0.3333333333333333
+              ],
+              "block13": [
+                4,
+                0,
+                0.7023809523809523
+              ],
+              "block18": [
+                4,
+                2,
+                0.8600431560183882
+              ],
+              "block19": [
+                2,
+                2,
+                0.6607142857142857
+              ],
+              "block22": [
+                2,
+                1,
+                0.5
+              ],
+              "block27": [
+                8,
+                2,
+                1.4094209883683568
+              ],
+              "block29": [
+                6,
+                0,
+                0.5402155887230514
+              ],
+              "block30": [
+                7,
+                2,
+                0.6904761904761905
+              ],
+              "block32": [
+                2,
+                1,
+                0.2857142857142857
+              ]
+            },
+            "expected": 5.9822987807288435,
+            "hit_keys": [
+              "051r:t277",
+              "051v:t339",
+              "052r:t501",
+              "073r:t4473",
+              "074r:t4853",
+              "080r:t6368",
+              "080v:t6431",
+              "089v:t7380",
+              "110r:t10730",
+              "111r:t11009",
+              "122v:t13906",
+              "122v:t13966",
+              "129r:t15688"
+            ],
+            "hits": 13,
+            "p": 0.010763640405436403,
+            "test_n": 39
+          },
+          "max_observed": {
+            "complete": 79,
+            "count": 26,
+            "peak": "und",
+            "rate": 0.3291139240506329
+          },
+          "test": {
+            "by_group": {
+              "block12": [
+                12,
+                5,
+                1.719362982347089
+              ],
+              "block13": [
+                6,
+                1,
+                1.307310642718257
+              ],
+              "block18": [
+                8,
+                3,
+                1.8771494726080784
+              ],
+              "block19": [
+                10,
+                3,
+                2.2616911908588344
+              ],
+              "block22": [
+                5,
+                2,
+                1.4569405003380662
+              ],
+              "block27": [
+                12,
+                2,
+                2.01174918690278
+              ],
+              "block29": [
+                8,
+                0,
+                1.1726448486528893
+              ],
+              "block30": [
+                11,
+                2,
+                2.4601531704273367
+              ],
+              "block32": [
+                4,
+                1,
+                0.5335327418115454
+              ],
+              "block33": [
+                1,
+                0,
+                0.011342155009451797
+              ],
+              "block34": [
+                2,
+                0,
+                0.12963475978712546
+              ]
+            },
+            "expected": 14.941511651461454,
+            "hit_keys": [
+              "051r:t243",
+              "051r:t277",
+              "051v:t339",
+              "051v:t371",
+              "052r:t501",
+              "054v:t1119",
+              "073r:t4473",
+              "073v:t4627",
+              "074r:t4853",
+              "078v:t5993",
+              "080r:t6368",
+              "080v:t6431",
+              "089v:t7380",
+              "089v:t7423",
+              "110r:t10730",
+              "111r:t11009",
+              "122v:t13906",
+              "122v:t13966",
+              "129r:t15688"
+            ],
+            "hits": 19,
+            "p": 0.14522440940717793,
+            "test_n": 79
+          }
+        },
+        "start.pair": {
+          "fit": {
+            "key": "uilt du",
+            "num_candidates": 38,
+            "train_edge": 14,
+            "train_interior_exp": 0.05228758169934641,
+            "train_n": 100
+          },
+          "line_control": {
+            "by_group": {
+              "block12": [
+                10,
+                1,
+                0.0
+              ],
+              "block13": [
+                6,
+                0,
+                0.0
+              ],
+              "block18": [
+                8,
+                5,
+                0.0
+              ],
+              "block19": [
+                10,
+                1,
+                0.0
+              ],
+              "block22": [
+                5,
+                1,
+                0.0
+              ],
+              "block27": [
+                11,
+                1,
+                0.0
+              ],
+              "block29": [
+                8,
+                1,
+                0.0
+              ],
+              "block30": [
+                11,
+                1,
+                0.0
+              ],
+              "block32": [
+                4,
+                0,
+                0.0
+              ],
+              "block33": [
+                1,
+                0,
+                0.0
+              ],
+              "block34": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.0,
+            "hit_keys": [
+              "052r:t457",
+              "073r:t4473",
+              "074r:t4853",
+              "074v:t4976",
+              "075v:t5205",
+              "076r:t5342",
+              "079v:t6210",
+              "089r:t7293",
+              "110r:t10730",
+              "117v:t12569",
+              "121v:t13667"
+            ],
+            "hits": 11,
+            "p": 5.607920070001198e-13,
+            "test_n": 76
+          },
+          "max_observed": {
+            "complete": 79,
+            "count": 12,
+            "peak": "uilt du",
+            "rate": 0.1518987341772152
+          },
+          "test": {
+            "by_group": {
+              "block12": [
+                12,
+                2,
+                0.057971014492753624
+              ],
+              "block13": [
+                6,
+                0,
+                0.0
+              ],
+              "block18": [
+                8,
+                5,
+                0.0425531914893617
+              ],
+              "block19": [
+                10,
+                1,
+                0.0
+              ],
+              "block22": [
+                5,
+                1,
+                0.0
+              ],
+              "block27": [
+                12,
+                1,
+                0.0
+              ],
+              "block29": [
+                8,
+                1,
+                0.0
+              ],
+              "block30": [
+                11,
+                1,
+                0.0
+              ],
+              "block32": [
+                4,
+                0,
+                0.0
+              ],
+              "block33": [
+                1,
+                0,
+                0.0
+              ],
+              "block34": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.10052420598211532,
+            "hit_keys": [
+              "050r:t27",
+              "052r:t457",
+              "073r:t4473",
+              "074r:t4853",
+              "074v:t4976",
+              "075v:t5205",
+              "076r:t5342",
+              "079v:t6210",
+              "089r:t7293",
+              "110r:t10730",
+              "117v:t12569",
+              "121v:t13667"
+            ],
+            "hits": 12,
+            "p": 2.1186399386168483e-21,
+            "test_n": 79
+          }
+        },
+        "start.skip1": {
+          "fit": {
+            "key": "uilt * ain",
+            "num_candidates": 24,
+            "train_edge": 11,
+            "train_interior_exp": 0,
+            "train_n": 100
+          },
+          "line_control": {
+            "by_group": {
+              "block12": [
+                10,
+                1,
+                0.0
+              ],
+              "block13": [
+                6,
+                0,
+                0.0
+              ],
+              "block18": [
+                8,
+                2,
+                0.0
+              ],
+              "block19": [
+                10,
+                0,
+                0.0
+              ],
+              "block22": [
+                5,
+                0,
+                0.0
+              ],
+              "block27": [
+                11,
+                1,
+                0.0
+              ],
+              "block29": [
+                8,
+                0,
+                0.0
+              ],
+              "block30": [
+                11,
+                1,
+                0.0
+              ],
+              "block32": [
+                4,
+                0,
+                0.0
+              ],
+              "block33": [
+                1,
+                0,
+                0.0
+              ],
+              "block34": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.0,
+            "hit_keys": [
+              "052r:t457",
+              "073r:t4473",
+              "074r:t4853",
+              "110r:t10730",
+              "121v:t13667"
+            ],
+            "hits": 5,
+            "p": 2.893518518518519e-06,
+            "test_n": 76
+          },
+          "max_observed": {
+            "complete": 79,
+            "count": 5,
+            "peak": "die * also",
+            "rate": 0.06329113924050633
+          },
+          "test": {
+            "by_group": {
+              "block12": [
+                12,
+                1,
+                0.0
+              ],
+              "block13": [
+                6,
+                0,
+                0.0
+              ],
+              "block18": [
+                8,
+                2,
+                0.0
+              ],
+              "block19": [
+                10,
+                0,
+                0.0
+              ],
+              "block22": [
+                5,
+                0,
+                0.0
+              ],
+              "block27": [
+                12,
+                1,
+                0.0
+              ],
+              "block29": [
+                8,
+                0,
+                0.0
+              ],
+              "block30": [
+                11,
+                1,
+                0.0
+              ],
+              "block32": [
+                4,
+                0,
+                0.0
+              ],
+              "block33": [
+                1,
+                0,
+                0.0
+              ],
+              "block34": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.0,
+            "hit_keys": [
+              "052r:t457",
+              "073r:t4473",
+              "074r:t4853",
+              "110r:t10730",
+              "121v:t13667"
+            ],
+            "hits": 5,
+            "p": 2.627207672031534e-10,
+            "test_n": 79
+          }
+        },
+        "start.word": {
+          "fit": {
+            "key": "item",
+            "num_candidates": 48,
+            "train_edge": 47,
+            "train_interior_exp": 0,
+            "train_n": 100
+          },
+          "line_control": {
+            "by_group": {
+              "block12": [
+                10,
+                7,
+                0.0
+              ],
+              "block13": [
+                6,
+                1,
+                0.0
+              ],
+              "block18": [
+                8,
+                2,
+                0.0
+              ],
+              "block19": [
+                10,
+                8,
+                0.0
+              ],
+              "block22": [
+                5,
+                5,
+                0.0
+              ],
+              "block27": [
+                11,
+                7,
+                0.0
+              ],
+              "block29": [
+                8,
+                3,
+                0.0
+              ],
+              "block30": [
+                11,
+                2,
+                0.0
+              ],
+              "block32": [
+                4,
+                1,
+                0.0
+              ],
+              "block33": [
+                1,
+                0,
+                0.0
+              ],
+              "block34": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.0,
+            "hit_keys": [
+              "050v:t146",
+              "051r:t243",
+              "051r:t277",
+              "051v:t339",
+              "052r:t501",
+              "052v:t568",
+              "052v:t641",
+              "054v:t1051",
+              "074r:t4770",
+              "074v:t4976",
+              "077r:t5561",
+              "077v:t5747",
+              "078r:t5907",
+              "078v:t5993",
+              "079v:t6210",
+              "080r:t6325",
+              "080r:t6368",
+              "080v:t6431",
+              "089r:t7226",
+              "089r:t7293",
+              "089v:t7348",
+              "089v:t7380",
+              "089v:t7423",
+              "109r:t10350",
+              "109v:t10495",
+              "110r:t10730",
+              "110v:t10839",
+              "111r:t10981",
+              "111r:t11009",
+              "112r:t11071",
+              "117v:t12543",
+              "117v:t12569",
+              "120r:t13421",
+              "123r:t14029",
+              "124r:t14368",
+              "130r:t16110"
+            ],
+            "hits": 36,
+            "p": 1.6043682529961098e-31,
+            "test_n": 76
+          },
+          "max_observed": {
+            "complete": 79,
+            "count": 37,
+            "peak": "item",
+            "rate": 0.46835443037974683
+          },
+          "test": {
+            "by_group": {
+              "block12": [
+                12,
+                7,
+                0.0
+              ],
+              "block13": [
+                6,
+                1,
+                0.0
+              ],
+              "block18": [
+                8,
+                2,
+                0.0
+              ],
+              "block19": [
+                10,
+                8,
+                0.0
+              ],
+              "block22": [
+                5,
+                5,
+                0.0
+              ],
+              "block27": [
+                12,
+                8,
+                0.0
+              ],
+              "block29": [
+                8,
+                3,
+                0.0
+              ],
+              "block30": [
+                11,
+                2,
+                0.0
+              ],
+              "block32": [
+                4,
+                1,
+                0.0
+              ],
+              "block33": [
+                1,
+                0,
+                0.0
+              ],
+              "block34": [
+                2,
+                0,
+                0.0
+              ]
+            },
+            "expected": 0.0,
+            "hit_keys": [
+              "050v:t146",
+              "051r:t243",
+              "051r:t277",
+              "051v:t339",
+              "052r:t501",
+              "052v:t568",
+              "052v:t641",
+              "054v:t1051",
+              "074r:t4770",
+              "074v:t4976",
+              "077r:t5561",
+              "077v:t5747",
+              "078r:t5907",
+              "078v:t5993",
+              "079v:t6210",
+              "080r:t6325",
+              "080r:t6368",
+              "080v:t6431",
+              "089r:t7226",
+              "089r:t7293",
+              "089v:t7348",
+              "089v:t7380",
+              "089v:t7423",
+              "109r:t10350",
+              "109v:t10495",
+              "110r:t10730",
+              "110v:t10796",
+              "110v:t10839",
+              "111r:t10981",
+              "111r:t11009",
+              "112r:t11071",
+              "117v:t12543",
+              "117v:t12569",
+              "120r:t13421",
+              "123r:t14029",
+              "124r:t14368",
+              "130r:t16110"
+            ],
+            "hits": 37,
+            "p": 2.5373668138544705e-59,
+            "test_n": 79
+          }
+        }
+      },
+      "test": {
+        "mean_length": 124.77215189873418,
+        "median_length": 65,
+        "n15_29": 14,
+        "n30_59": 20,
+        "n60plus": 45,
+        "sections": 79,
+        "unknown": 0,
+        "words": 9857
+      },
+      "train": {
+        "mean_length": 73.14,
+        "median_length": 53.0,
+        "n15_29": 13,
+        "n30_59": 44,
+        "n60plus": 43,
+        "sections": 100,
+        "unknown": 0,
+        "words": 7314
+      }
+    }
+  },
+  "illustrative_power": {
+    "end.pair": {
+      "N": 120,
+      "illustrative_binomial_cdf": {
+        "0.1": 0.0003309379159926677,
+        "0.2": 1.1208419476288196e-09
+      },
+      "maximum": 2
+    },
+    "end.skip1": {
+      "N": 120,
+      "illustrative_binomial_cdf": {
+        "0.1": 4.6285859591312736e-05,
+        "0.2": 7.280482006598932e-11
+      },
+      "maximum": 1
+    },
+    "end.word": {
+      "N": 120,
+      "illustrative_binomial_cdf": {
+        "0.1": 0.6873434404119418,
+        "0.2": 0.005585830183327777
+      },
+      "maximum": 13
+    },
+    "start.pair": {
+      "N": 121,
+      "illustrative_binomial_cdf": {
+        "0.1": 4.198019823398133e-05,
+        "0.2": 5.871356456934623e-11
+      },
+      "maximum": 1
+    },
+    "start.skip1": {
+      "N": 121,
+      "illustrative_binomial_cdf": {
+        "0.1": 4.198019823398133e-05,
+        "0.2": 5.871356456934623e-11
+      },
+      "maximum": 1
+    },
+    "start.word": {
+      "N": 121,
+      "illustrative_binomial_cdf": {
+        "0.1": 0.03601630977686541,
+        "0.2": 2.1993907257694182e-06
+      },
+      "maximum": 6
+    }
+  },
+  "line_first": {
+    "Add9308": {
+      "all_onsets": {
+        "a": [
+          11,
+          24.561544488230968
+        ],
+        "b": [
+          1,
+          3.60714712353939
+        ],
+        "c": [
+          9,
+          2.2155219913720368
+        ],
+        "d": [
+          1,
+          3.185135802329485
+        ],
+        "f": [
+          2,
+          3.1296127930532753
+        ],
+        "g": [
+          0,
+          2.612145459105405
+        ],
+        "h": [
+          5,
+          7.13871447661329
+        ],
+        "m": [
+          5,
+          4.018244554290039
+        ],
+        "o": [
+          2,
+          7.141813479292676
+        ],
+        "p": [
+          2,
+          4.805986669550728
+        ],
+        "r": [
+          0,
+          1.9266854133497087
+        ],
+        "s": [
+          20,
+          8.559219745352861
+        ],
+        "t": [
+          29,
+          6.679881896212977
+        ],
+        "w": [
+          3,
+          8.803216977287015
+        ],
+        "þ": [
+          19,
+          10.137257669197844
+        ]
+      },
+      "test": {
+        "by_group": {
+          "block0": [
+            16,
+            4,
+            1.456060606060606
+          ],
+          "block1": [
+            23,
+            2,
+            1.5450396825396826
+          ],
+          "block13": [
+            9,
+            2,
+            0.891513575087429
+          ],
+          "block15": [
+            2,
+            0,
+            0.0
+          ],
+          "block18": [
+            4,
+            0,
+            0.14444052674341953
+          ],
+          "block19": [
+            3,
+            1,
+            0.10042865890998162
+          ],
+          "block2": [
+            13,
+            5,
+            0.7
+          ],
+          "block20": [
+            4,
+            1,
+            0.029411764705882353
+          ],
+          "block4": [
+            12,
+            3,
+            0.5185964912280702
+          ],
+          "block5": [
+            6,
+            2,
+            0.3834211682037769
+          ],
+          "block6": [
+            10,
+            5,
+            0.42790346907993965
+          ],
+          "block8": [
+            14,
+            4,
+            0.4830659536541889
+          ]
+        },
+        "expected": 6.679881896212977,
+        "hit_keys": [
+          "2v:42:318",
+          "2v:47:355",
+          "3r:61:470",
+          "4r:93:725",
+          "5r:114:893",
+          "5v:135:1071",
+          "10r:282:2187",
+          "10v:291:2254",
+          "10v:297:2301",
+          "10v:303:2340",
+          "11r:318:2459",
+          "17v:523:4021",
+          "17v:527:4049",
+          "18r:546:4186",
+          "21v:649:5007",
+          "24r:734:5675",
+          "25r:766:5932",
+          "26r:796:6160",
+          "26r:801:6195",
+          "26v:813:6287",
+          "28r:865:6728",
+          "33r:1037:8168",
+          "35r:1086:8565",
+          "35r:1088:8588",
+          "36r:1130:8932",
+          "54v:1734:13685",
+          "56r:1788:14116",
+          "77r:2463:19495",
+          "83v:2672:21231"
+        ],
+        "hits": 29,
+        "p": 8.200303164418938e-09,
+        "test_n": 116
+      },
+      "train": {
+        "key": "t",
+        "num_candidates": 13,
+        "train_edge": 31,
+        "train_interior_exp": 7.399149405383224,
+        "train_n": 123
+      }
+    },
+    "F120_clean": {
+      "all_onsets": {
+        "a": [
+          5,
+          6.300572325748967
+        ],
+        "d": [
+          11,
+          12.908580250249528
+        ],
+        "e": [
+          0,
+          3.8625408595816153
+        ],
+        "g": [
+          0,
+          3.532761816429348
+        ],
+        "i": [
+          35,
+          2.9290531927445236
+        ],
+        "j": [
+          8,
+          1.0469371214727252
+        ],
+        "k": [
+          0,
+          0.6289611980700464
+        ],
+        "l": [
+          0,
+          2.2562230722541115
+        ],
+        "m": [
+          0,
+          3.4338080067150547
+        ],
+        "n": [
+          2,
+          3.501315781327462
+        ],
+        "p": [
+          0,
+          0.401247777563567
+        ],
+        "r": [
+          0,
+          0.8072766748817115
+        ],
+        "s": [
+          0,
+          8.161707478758451
+        ],
+        "u": [
+          1,
+          0.722809928659456
+        ],
+        "w": [
+          14,
+          4.265722460020526
+        ],
+        "y": [
+          0,
+          0.6766917293233082
+        ],
+        "z": [
+          1,
+          2.0994593194272464
+        ]
+      },
+      "test": {
+        "by_group": {
+          "block12": [
+            12,
+            7,
+            0.45
+          ],
+          "block13": [
+            6,
+            1,
+            0.28703703703703703
+          ],
+          "block18": [
+            8,
+            1,
+            0.2722222222222222
+          ],
+          "block19": [
+            10,
+            4,
+            0.3500115021854152
+          ],
+          "block22": [
+            5,
+            5,
+            0.14285714285714285
+          ],
+          "block27": [
+            12,
+            7,
+            0.5397759103641456
+          ],
+          "block29": [
+            8,
+            4,
+            0.3246183640920483
+          ],
+          "block30": [
+            11,
+            4,
+            0.23376623376623376
+          ],
+          "block32": [
+            4,
+            2,
+            0.2019035532994924
+          ],
+          "block33": [
+            1,
+            0,
+            0.06164383561643835
+          ],
+          "block34": [
+            2,
+            0,
+            0.06521739130434782
+          ]
+        },
+        "expected": 2.9290531927445236,
+        "hit_keys": [
+          "050v:t146",
+          "051r:t243",
+          "051r:t277",
+          "051v:t339",
+          "052r:t501",
+          "052v:t568",
+          "052v:t641",
+          "054v:t1051",
+          "074v:t4976",
+          "079v:t6210",
+          "080r:t6325",
+          "080r:t6368",
+          "080v:t6431",
+          "089r:t7226",
+          "089r:t7293",
+          "089v:t7348",
+          "089v:t7380",
+          "089v:t7423",
+          "109r:t10350",
+          "110r:t10730",
+          "110v:t10796",
+          "111r:t10981",
+          "111r:t11009",
+          "111v:t11037",
+          "112r:t11071",
+          "117r:t12429",
+          "117v:t12543",
+          "117v:t12569",
+          "120r:t13421",
+          "122v:t13938",
+          "123r:t14029",
+          "124r:t14368",
+          "124v:t14472",
+          "129r:t15688",
+          "130r:t16110"
+        ],
+        "hits": 35,
+        "p": 3.0083845270346538e-18,
+        "test_n": 79
+      },
+      "train": {
+        "key": "i",
+        "num_candidates": 11,
+        "train_edge": 48,
+        "train_interior_exp": 5.302336928726115,
+        "train_n": 100
+      }
+    },
+    "F120_mark": {
+      "all_onsets": {
+        "a": [
+          5,
+          6.300572325748967
+        ],
+        "c": [
+          0,
+          1.2159029631635394
+        ],
+        "d": [
+          11,
+          12.908580250249528
+        ],
+        "e": [
+          0,
+          3.8625408595816153
+        ],
+        "g": [
+          0,
+          3.532761816429348
+        ],
+        "i": [
+          43,
+          3.9759903142172486
+        ],
+        "l": [
+          0,
+          2.2562230722541115
+        ],
+        "m": [
+          0,
+          3.4338080067150547
+        ],
+        "n": [
+          2,
+          3.501315781327462
+        ],
+        "p": [
+          0,
+          0.1787749287749288
+        ],
+        "r": [
+          0,
+          0.8300039476089842
+        ],
+        "s": [
+          0,
+          8.161707478758451
+        ],
+        "u": [
+          15,
+          15.576065584023736
+        ],
+        "y": [
+          0,
+          0.6766917293233082
+        ],
+        "z": [
+          1,
+          2.0994593194272464
+        ]
+      },
+      "test": {
+        "by_group": {
+          "block12": [
+            12,
+            7,
+            0.55
+          ],
+          "block13": [
+            6,
+            1,
+            0.32407407407407407
+          ],
+          "block18": [
+            8,
+            2,
+            0.4729399255715045
+          ],
+          "block19": [
+            10,
+            8,
+            0.7000115021854152
+          ],
+          "block22": [
+            5,
+            5,
+            0.14285714285714285
+          ],
+          "block27": [
+            12,
+            9,
+            0.7950280112044817
+          ],
+          "block29": [
+            8,
+            4,
+            0.4058213716108453
+          ],
+          "block30": [
+            11,
+            5,
+            0.2564935064935065
+          ],
+          "block32": [
+            4,
+            2,
+            0.2019035532994924
+          ],
+          "block33": [
+            1,
+            0,
+            0.06164383561643835
+          ],
+          "block34": [
+            2,
+            0,
+            0.06521739130434782
+          ]
+        },
+        "expected": 3.9759903142172486,
+        "hit_keys": [
+          "050v:t146",
+          "051r:t243",
+          "051r:t277",
+          "051v:t339",
+          "052r:t501",
+          "052v:t568",
+          "052v:t641",
+          "054v:t1051",
+          "074r:t4770",
+          "074v:t4976",
+          "077r:t5561",
+          "077v:t5747",
+          "078r:t5907",
+          "078v:t5993",
+          "079v:t6210",
+          "080r:t6325",
+          "080r:t6368",
+          "080v:t6431",
+          "089r:t7226",
+          "089r:t7293",
+          "089v:t7348",
+          "089v:t7380",
+          "089v:t7423",
+          "109r:t10350",
+          "109v:t10495",
+          "110r:t10730",
+          "110v:t10796",
+          "110v:t10839",
+          "111r:t10981",
+          "111r:t11009",
+          "111v:t11037",
+          "112r:t11071",
+          "117r:t12429",
+          "117v:t12543",
+          "117v:t12569",
+          "120r:t13421",
+          "122r:t13867",
+          "122v:t13938",
+          "123r:t14029",
+          "124r:t14368",
+          "124v:t14472",
+          "129r:t15688",
+          "130r:t16110"
+        ],
+        "hits": 43,
+        "p": 1.0684889728245767e-23,
+        "test_n": 79
+      },
+      "train": {
+        "key": "i",
+        "num_candidates": 10,
+        "train_edge": 56,
+        "train_interior_exp": 5.813748653472349,
+        "train_n": 100
+      }
+    },
+    "Q20": {
+      "all_onsets": {
+        "d": [
+          3,
+          23.9
+        ],
+        "f": [
+          4,
+          0.0
+        ],
+        "k": [
+          10,
+          1.5
+        ],
+        "o": [
+          2,
+          22.866666666666667
+        ],
+        "p": [
+          58,
+          1.1666666666666665
+        ],
+        "q": [
+          1,
+          6.1499999999999995
+        ],
+        "s": [
+          3,
+          20.75
+        ],
+        "t": [
+          37,
+          5.083333333333333
+        ],
+        "y": [
+          3,
+          31.099999999999998
+        ]
+      },
+      "test": {
+        "by_group": {
+          "T/2": [
+            44,
+            17,
+            0.0
+          ],
+          "T/3": [
+            33,
+            15,
+            0.0
+          ],
+          "T/5": [
+            45,
+            26,
+            1.1666666666666665
+          ]
+        },
+        "expected": 1.1666666666666665,
+        "hit_keys": [
+          "f104r.27",
+          "f104r.34",
+          "f104r.36",
+          "f104r.39",
+          "f104v.1",
+          "f104v.19",
+          "f104v.27",
+          "f104v.32",
+          "f104v.35",
+          "f104v.37",
+          "f105r.24",
+          "f105r.26",
+          "f105r.28",
+          "f105v.18",
+          "f105v.20",
+          "f105v.32",
+          "f107r.1",
+          "f107r.18",
+          "f107r.24",
+          "f107r.27",
+          "f107r.30",
+          "f107r.34",
+          "f107r.38",
+          "f107r.42",
+          "f107r.45",
+          "f107v.8",
+          "f107v.16",
+          "f107v.20",
+          "f107v.35",
+          "f107v.37",
+          "f107v.43",
+          "f112r.15",
+          "f112r.19",
+          "f112r.27",
+          "f112r.37",
+          "f112r.39",
+          "f112r.42",
+          "f112v.7",
+          "f112v.15",
+          "f112v.20",
+          "f112v.27",
+          "f112v.42",
+          "f114r.19",
+          "f114r.28",
+          "f114r.35",
+          "f114r.42",
+          "f114v.1",
+          "f114v.8",
+          "f114v.23",
+          "f114v.26",
+          "f114v.29",
+          "f115r.19",
+          "f115r.22",
+          "f115r.35",
+          "f115v.6",
+          "f115v.13",
+          "f115v.18",
+          "f115v.31"
+        ],
+        "hits": 58,
+        "p": 9.000376901375628e-26,
+        "test_n": 122
+      },
+      "train": {
+        "key": "p",
+        "num_candidates": 7,
+        "train_edge": 67,
+        "train_interior_exp": 0,
+        "train_n": 109
+      }
+    },
+    "otherB": {
+      "all_onsets": {
+        "k": [
+          2,
+          0.2
+        ],
+        "o": [
+          1,
+          5.961309523809524
+        ],
+        "p": [
+          52,
+          1.693452380952381
+        ],
+        "q": [
+          4,
+          14.819877344877344
+        ],
+        "t": [
+          22,
+          9.165710678210678
+        ]
+      },
+      "test": {
+        "by_group": {
+          "F/1": [
+            5,
+            4,
+            0.2
+          ],
+          "F/3": [
+            10,
+            5,
+            0.0
+          ],
+          "H/1": [
+            10,
+            5,
+            0.0
+          ],
+          "M/2": [
+            16,
+            10,
+            0.3333333333333333
+          ],
+          "M/4": [
+            6,
+            4,
+            0.20476190476190476
+          ],
+          "M/5": [
+            26,
+            22,
+            0.7053571428571428
+          ],
+          "Q/2": [
+            11,
+            2,
+            0.25
+          ]
+        },
+        "expected": 1.693452380952381,
+        "hit_keys": [
+          "f41r.1",
+          "f41v.2",
+          "f43r.7",
+          "f43r.10",
+          "f43v.1",
+          "f46r.1",
+          "f46r.11",
+          "f48v.1",
+          "f48v.7",
+          "f57r.1",
+          "f66r.50",
+          "f66r.63",
+          "f66r.67",
+          "f66v.9",
+          "f76r.1",
+          "f76r.39",
+          "f76r.44",
+          "f76v.1",
+          "f76v.16",
+          "f76v.25",
+          "f79r.7",
+          "f79r.13",
+          "f79r.21",
+          "f79r.26",
+          "f79r.31",
+          "f79r.35",
+          "f79r.39",
+          "f79v.1",
+          "f79v.12",
+          "f79v.28",
+          "f79v.33",
+          "f79v.37",
+          "f80r.11",
+          "f80r.28",
+          "f80r.47",
+          "f80v.1",
+          "f80v.7",
+          "f80v.19",
+          "f80v.23",
+          "f80v.27",
+          "f80v.30",
+          "f80v.38",
+          "f81r.1",
+          "f81r.16",
+          "f81v.1",
+          "f81v.10",
+          "f83r.9",
+          "f83r.18",
+          "f83v.1",
+          "f83v.11",
+          "f94v.8",
+          "f95v1.11"
+        ],
+        "hits": 52,
+        "p": 8.440824428624497e-36,
+        "test_n": 84
+      },
+      "train": {
+        "key": "p",
+        "num_candidates": 5,
+        "train_edge": 41,
+        "train_interior_exp": 2.1864468864468862,
+        "train_n": 69
+      }
+    }
+  },
+  "no_spaces": {
+    "Add9308": {
+      "end.4": {
+        "max_observed": {
+          "complete": 116,
+          "count": 19,
+          "peak": "beho",
+          "rate": 0.16379310344827586
+        },
+        "test": {
+          "by_group": {
+            "block0": [
+              16,
+              2,
+              0.045576407506702415
+            ],
+            "block1": [
+              23,
+              3,
+              0.5757344413187246
+            ],
+            "block13": [
+              9,
+              4,
+              0.0413625304136253
+            ],
+            "block15": [
+              2,
+              0,
+              0.0
+            ],
+            "block18": [
+              4,
+              0,
+              0.01440677966101695
+            ],
+            "block19": [
+              3,
+              0,
+              0.0
+            ],
+            "block2": [
+              13,
+              3,
+              0.008928571428571428
+            ],
+            "block20": [
+              4,
+              1,
+              0.0
+            ],
+            "block4": [
+              12,
+              1,
+              0.0
+            ],
+            "block5": [
+              6,
+              1,
+              0.0
+            ],
+            "block6": [
+              10,
+              1,
+              0.0
+            ],
+            "block8": [
+              14,
+              3,
+              0.03990610328638498
+            ]
+          },
+          "expected": 0.7259148336150257,
+          "hit_keys": [
+            "1v:3:18",
+            "3v:75:584",
+            "5r:114:893",
+            "5v:143:1138",
+            "7v:195:1556",
+            "9r:256:2000",
+            "10r:285:2208",
+            "11r:310:2397",
+            "20v:623:4811",
+            "21v:649:5007",
+            "28r:865:6728",
+            "33v:1043:8213",
+            "34r:1058:8339",
+            "36v:1138:8981",
+            "53r:1692:13345",
+            "53v:1705:13453",
+            "54r:1722:13593",
+            "55r:1757:13860",
+            "83r:2656:21082"
+          ],
+          "hits": 19,
+          "p": 1.3807371732850566e-32,
+          "test_n": 116
+        },
+        "train": {
+          "key": "beho",
+          "num_candidates": 301,
+          "train_edge": 13,
+          "train_interior_exp": 0.21024968231605667,
+          "train_n": 122
+        }
+      },
+      "end.8": {
+        "max_observed": {
+          "complete": 116,
+          "count": 7,
+          "peak": "dþouscha",
+          "rate": 0.0603448275862069
+        },
+        "test": {
+          "by_group": {
+            "block0": [
+              16,
+              0,
+              0.0
+            ],
+            "block1": [
+              23,
+              0,
+              0.0
+            ],
+            "block13": [
+              9,
+              0,
+              0.0
+            ],
+            "block15": [
+              2,
+              0,
+              0.0
+            ],
+            "block18": [
+              4,
+              0,
+              0.0
+            ],
+            "block19": [
+              3,
+              0,
+              0.0
+            ],
+            "block2": [
+              13,
+              0,
+              0.0
+            ],
+            "block20": [
+              4,
+              0,
+              0.0
+            ],
+            "block4": [
+              12,
+              0,
+              0.01694915254237288
+            ],
+            "block5": [
+              6,
+              0,
+              0.0
+            ],
+            "block6": [
+              10,
+              0,
+              0.0
+            ],
+            "block8": [
+              14,
+              0,
+              0.0
+            ]
+          },
+          "expected": 0.01694915254237288,
+          "hit_keys": [],
+          "hits": 0,
+          "p": 1.0,
+          "test_n": 116
+        },
+        "train": {
+          "key": "ateuenho",
+          "num_candidates": 115,
+          "train_edge": 7,
+          "train_interior_exp": 0.07774830807722644,
+          "train_n": 122
+        }
+      },
+      "start.4": {
+        "max_observed": {
+          "complete": 115,
+          "count": 12,
+          "peak": "ache",
+          "rate": 0.10434782608695652
+        },
+        "test": {
+          "by_group": {
+            "block0": [
+              16,
+              0,
+              0.0
+            ],
+            "block1": [
+              23,
+              0,
+              0.0
+            ],
+            "block13": [
+              9,
+              1,
+              0.0
+            ],
+            "block15": [
+              2,
+              0,
+              0.0
+            ],
+            "block18": [
+              4,
+              3,
+              0.05923046261567793
+            ],
+            "block19": [
+              3,
+              1,
+              0.00397196261682243
+            ],
+            "block2": [
+              13,
+              1,
+              0.0
+            ],
+            "block20": [
+              4,
+              0,
+              0.018558951965065504
+            ],
+            "block4": [
+              12,
+              1,
+              0.0
+            ],
+            "block5": [
+              6,
+              1,
+              0.02412280701754386
+            ],
+            "block6": [
+              10,
+              1,
+              0.0
+            ],
+            "block8": [
+              14,
+              1,
+              0.14814814814814814
+            ]
+          },
+          "expected": 0.25403233236325784,
+          "hit_keys": [
+            "11r:318:2459",
+            "18r:546:4186",
+            "24r:734:5675",
+            "26r:796:6160",
+            "36v:1143:9025",
+            "56r:1788:14116",
+            "73r:2323:18410",
+            "74r:2366:18750",
+            "75v:2408:19078",
+            "78v:2512:19900"
+          ],
+          "hits": 10,
+          "p": 6.923819405720031e-19,
+          "test_n": 116
+        },
+        "train": {
+          "key": "make",
+          "num_candidates": 294,
+          "train_edge": 12,
+          "train_interior_exp": 0.09037603432546076,
+          "train_n": 122
+        }
+      },
+      "start.8": {
+        "max_observed": {
+          "complete": 115,
+          "count": 5,
+          "peak": "charmfor",
+          "rate": 0.043478260869565216
+        },
+        "test": {
+          "by_group": {
+            "block0": [
+              16,
+              0,
+              0.0
+            ],
+            "block1": [
+              23,
+              0,
+              0.0
+            ],
+            "block13": [
+              9,
+              0,
+              0.0
+            ],
+            "block15": [
+              2,
+              2,
+              0.0
+            ],
+            "block18": [
+              4,
+              0,
+              0.0
+            ],
+            "block19": [
+              3,
+              0,
+              0.0
+            ],
+            "block2": [
+              13,
+              0,
+              0.0
+            ],
+            "block20": [
+              4,
+              0,
+              0.0
+            ],
+            "block4": [
+              12,
+              0,
+              0.0
+            ],
+            "block5": [
+              6,
+              1,
+              0.0
+            ],
+            "block6": [
+              10,
+              1,
+              0.0
+            ],
+            "block8": [
+              14,
+              1,
+              0.0
+            ]
+          },
+          "expected": 0.0,
+          "hit_keys": [
+            "22v:682:5258",
+            "25r:779:6037",
+            "36r:1121:8857",
+            "61r:1949:15372",
+            "62r:1973:15527"
+          ],
+          "hits": 5,
+          "p": 8.284127001433071e-14,
+          "test_n": 116
+        },
+        "train": {
+          "key": "charmfor",
+          "num_candidates": 64,
+          "train_edge": 5,
+          "train_interior_exp": 0,
+          "train_n": 122
+        }
+      }
+    },
+    "F120_clean": {
+      "end.4": {
+        "max_observed": {
+          "complete": 79,
+          "count": 12,
+          "peak": "guot",
+          "rate": 0.1518987341772152
+        },
+        "test": {
+          "by_group": {
+            "block12": [
+              12,
+              1,
+              0.2506638289246985
+            ],
+            "block13": [
+              6,
+              2,
+              0.16831683168316833
+            ],
+            "block18": [
+              8,
+              3,
+              0.12587642912056893
+            ],
+            "block19": [
+              10,
+              3,
+              0.1346609997061018
+            ],
+            "block22": [
+              5,
+              1,
+              0.0
+            ],
+            "block27": [
+              12,
+              0,
+              0.13178127187206823
+            ],
+            "block29": [
+              8,
+              1,
+              0.0428084302614574
+            ],
+            "block30": [
+              11,
+              1,
+              0.10315808815085326
+            ],
+            "block32": [
+              4,
+              0,
+              0.008280565026790063
+            ],
+            "block33": [
+              1,
+              0,
+              0.0073370738023306
+            ],
+            "block34": [
+              2,
+              0,
+              0.0
+            ]
+          },
+          "expected": 0.9728835185480371,
+          "hit_keys": [
+            "052v:t641",
+            "053r:t672",
+            "053r:t772",
+            "074r:t4853",
+            "074v:t4976",
+            "076r:t5342",
+            "078v:t5993",
+            "080r:t6368",
+            "080v:t6431",
+            "089r:t7226",
+            "119v:t13125",
+            "121v:t13667"
+          ],
+          "hits": 12,
+          "p": 7.695037446174877e-12,
+          "test_n": 79
+        },
+        "train": {
+          "key": "guot",
+          "num_candidates": 267,
+          "train_edge": 14,
+          "train_interior_exp": 1.9151955928742663,
+          "train_n": 100
+        }
+      },
+      "end.8": {
+        "max_observed": {
+          "complete": 79,
+          "count": 4,
+          "peak": "schonvnd",
+          "rate": 0.05063291139240506
+        },
+        "test": {
+          "by_group": {
+            "block12": [
+              12,
+              0,
+              0.0
+            ],
+            "block13": [
+              6,
+              0,
+              0.0
+            ],
+            "block18": [
+              8,
+              1,
+              0.0
+            ],
+            "block19": [
+              10,
+              1,
+              0.0
+            ],
+            "block22": [
+              5,
+              0,
+              0.0
+            ],
+            "block27": [
+              12,
+              1,
+              0.034666666666666665
+            ],
+            "block29": [
+              8,
+              0,
+              0.0
+            ],
+            "block30": [
+              11,
+              0,
+              0.0
+            ],
+            "block32": [
+              4,
+              0,
+              0.0
+            ],
+            "block33": [
+              1,
+              0,
+              0.0
+            ],
+            "block34": [
+              2,
+              0,
+              0.0
+            ]
+          },
+          "expected": 0.034666666666666665,
+          "hit_keys": [
+            "073r:t4473",
+            "078v:t5993",
+            "110r:t10730"
+          ],
+          "hits": 3,
+          "p": 1.3397388083126263e-06,
+          "test_n": 79
+        },
+        "train": {
+          "key": "esgerech",
+          "num_candidates": 61,
+          "train_edge": 5,
+          "train_interior_exp": 0.04156926594734747,
+          "train_n": 100
+        }
+      },
+      "start.4": {
+        "max_observed": {
+          "complete": 79,
+          "count": 35,
+          "peak": "item",
+          "rate": 0.4430379746835443
+        },
+        "test": {
+          "by_group": {
+            "block12": [
+              12,
+              7,
+              0.06538461538461539
+            ],
+            "block13": [
+              6,
+              1,
+              0.0
+            ],
+            "block18": [
+              8,
+              1,
+              0.0
+            ],
+            "block19": [
+              10,
+              4,
+              0.04857142857142857
+            ],
+            "block22": [
+              5,
+              5,
+              0.0
+            ],
+            "block27": [
+              12,
+              7,
+              0.23083448388832986
+            ],
+            "block29": [
+              8,
+              4,
+              0.10998541002451731
+            ],
+            "block30": [
+              11,
+              4,
+              0.2296894515780809
+            ],
+            "block32": [
+              4,
+              2,
+              0.21505774896659224
+            ],
+            "block33": [
+              1,
+              0,
+              0.0146741476046612
+            ],
+            "block34": [
+              2,
+              0,
+              0.023809523809523808
+            ]
+          },
+          "expected": 0.9380068098277493,
+          "hit_keys": [
+            "050v:t146",
+            "051r:t243",
+            "051r:t277",
+            "051v:t339",
+            "052r:t501",
+            "052v:t568",
+            "052v:t641",
+            "054v:t1051",
+            "074v:t4976",
+            "079v:t6210",
+            "080r:t6325",
+            "080r:t6368",
+            "080v:t6431",
+            "089r:t7226",
+            "089r:t7293",
+            "089v:t7348",
+            "089v:t7380",
+            "089v:t7423",
+            "109r:t10350",
+            "110r:t10730",
+            "110v:t10796",
+            "111r:t10981",
+            "111r:t11009",
+            "111v:t11037",
+            "112r:t11071",
+            "117r:t12429",
+            "117v:t12543",
+            "117v:t12569",
+            "120r:t13421",
+            "122v:t13938",
+            "123r:t14029",
+            "124r:t14368",
+            "124v:t14472",
+            "129r:t15688",
+            "130r:t16110"
+          ],
+          "hits": 35,
+          "p": 1.4972010851484314e-52,
+          "test_n": 79
+        },
+        "train": {
+          "key": "item",
+          "num_candidates": 231,
+          "train_edge": 47,
+          "train_interior_exp": 2.13208061400512,
+          "train_n": 100
+        }
+      },
+      "start.8": {
+        "max_observed": {
+          "complete": 79,
+          "count": 6,
+          "peak": "achenain",
+          "rate": 0.0759493670886076
+        },
+        "test": {
+          "by_group": {
+            "block12": [
+              12,
+              1,
+              0.0
+            ],
+            "block13": [
+              6,
+              0,
+              0.0
+            ],
+            "block18": [
+              8,
+              2,
+              0.0
+            ],
+            "block19": [
+              10,
+              0,
+              0.0
+            ],
+            "block22": [
+              5,
+              0,
+              0.0
+            ],
+            "block27": [
+              12,
+              1,
+              0.0
+            ],
+            "block29": [
+              8,
+              0,
+              0.0
+            ],
+            "block30": [
+              11,
+              1,
+              0.0
+            ],
+            "block32": [
+              4,
+              0,
+              0.0
+            ],
+            "block33": [
+              1,
+              0,
+              0.0
+            ],
+            "block34": [
+              2,
+              0,
+              0.0
+            ]
+          },
+          "expected": 0.0,
+          "hit_keys": [
+            "052r:t457",
+            "073r:t4473",
+            "074r:t4853",
+            "110r:t10730",
+            "121v:t13667"
+          ],
+          "hits": 5,
+          "p": 1.6038719972567332e-13,
+          "test_n": 79
+        },
+        "train": {
+          "key": "iltduain",
+          "num_candidates": 95,
+          "train_edge": 10,
+          "train_interior_exp": 0,
+          "train_n": 100
+        }
+      }
+    },
+    "F120_mark": {
+      "end.4": {
+        "max_observed": {
+          "complete": 79,
+          "count": 12,
+          "peak": "guot",
+          "rate": 0.1518987341772152
+        },
+        "test": {
+          "by_group": {
+            "block12": [
+              12,
+              1,
+              0.2505459452827874
+            ],
+            "block13": [
+              6,
+              2,
+              0.1827956989247312
+            ],
+            "block18": [
+              8,
+              3,
+              0.11956868780330761
+            ],
+            "block19": [
+              10,
+              3,
+              0.13784556319970856
+            ],
+            "block22": [
+              5,
+              1,
+              0.0
+            ],
+            "block27": [
+              12,
+              0,
+              0.1347342730941667
+            ],
+            "block29": [
+              8,
+              1,
+              0.04284330382425706
+            ],
+            "block30": [
+              11,
+              1,
+              0.10406988286678578
+            ],
+            "block32": [
+              4,
+              0,
+              0.008400592983034097
+            ],
+            "block33": [
+              1,
+              0,
+              0.007402569126932288
+            ],
+            "block34": [
+              2,
+              0,
+              0.0
+            ]
+          },
+          "expected": 0.9882065171057106,
+          "hit_keys": [
+            "052v:t641",
+            "053r:t672",
+            "053r:t772",
+            "074r:t4853",
+            "074v:t4976",
+            "076r:t5342",
+            "078v:t5993",
+            "080r:t6368",
+            "080v:t6431",
+            "089r:t7226",
+            "119v:t13125",
+            "121v:t13667"
+          ],
+          "hits": 12,
+          "p": 8.752705557609033e-12,
+          "test_n": 79
+        },
+        "train": {
+          "key": "guot",
+          "num_candidates": 255,
+          "train_edge": 14,
+          "train_interior_exp": 1.952856825192755,
+          "train_n": 100
+        }
+      },
+      "end.8": {
+        "max_observed": {
+          "complete": 79,
+          "count": 4,
+          "peak": "schonund",
+          "rate": 0.05063291139240506
+        },
+        "test": {
+          "by_group": {
+            "block12": [
+              12,
+              0,
+              0.0
+            ],
+            "block13": [
+              6,
+              0,
+              0.0
+            ],
+            "block18": [
+              8,
+              1,
+              0.0
+            ],
+            "block19": [
+              10,
+              1,
+              0.0
+            ],
+            "block22": [
+              5,
+              0,
+              0.0
+            ],
+            "block27": [
+              12,
+              1,
+              0.03581267217630854
+            ],
+            "block29": [
+              8,
+              0,
+              0.0
+            ],
+            "block30": [
+              11,
+              0,
+              0.0
+            ],
+            "block32": [
+              4,
+              0,
+              0.0
+            ],
+            "block33": [
+              1,
+              0,
+              0.0
+            ],
+            "block34": [
+              2,
+              0,
+              0.0
+            ]
+          },
+          "expected": 0.03581267217630854,
+          "hit_keys": [
+            "073r:t4473",
+            "078v:t5993",
+            "110r:t10730"
+          ],
+          "hits": 3,
+          "p": 1.4520363357572657e-06,
+          "test_n": 79
+        },
+        "train": {
+          "key": "esgerech",
+          "num_candidates": 58,
+          "train_edge": 5,
+          "train_interior_exp": 0.041808093488941586,
+          "train_n": 100
+        }
+      },
+      "start.4": {
+        "max_observed": {
+          "complete": 79,
+          "count": 37,
+          "peak": "item",
+          "rate": 0.46835443037974683
+        },
+        "test": {
+          "by_group": {
+            "block12": [
+              12,
+              7,
+              0.0
+            ],
+            "block13": [
+              6,
+              1,
+              0.0
+            ],
+            "block18": [
+              8,
+              2,
+              0.0
+            ],
+            "block19": [
+              10,
+              8,
+              0.0
+            ],
+            "block22": [
+              5,
+              5,
+              0.0
+            ],
+            "block27": [
+              12,
+              8,
+              0.0
+            ],
+            "block29": [
+              8,
+              3,
+              0.0
+            ],
+            "block30": [
+              11,
+              2,
+              0.0
+            ],
+            "block32": [
+              4,
+              1,
+              0.0
+            ],
+            "block33": [
+              1,
+              0,
+              0.0
+            ],
+            "block34": [
+              2,
+              0,
+              0.0
+            ]
+          },
+          "expected": 0.0,
+          "hit_keys": [
+            "050v:t146",
+            "051r:t243",
+            "051r:t277",
+            "051v:t339",
+            "052r:t501",
+            "052v:t568",
+            "052v:t641",
+            "054v:t1051",
+            "074r:t4770",
+            "074v:t4976",
+            "077r:t5561",
+            "077v:t5747",
+            "078r:t5907",
+            "078v:t5993",
+            "079v:t6210",
+            "080r:t6325",
+            "080r:t6368",
+            "080v:t6431",
+            "089r:t7226",
+            "089r:t7293",
+            "089v:t7348",
+            "089v:t7380",
+            "089v:t7423",
+            "109r:t10350",
+            "109v:t10495",
+            "110r:t10730",
+            "110v:t10796",
+            "110v:t10839",
+            "111r:t10981",
+            "111r:t11009",
+            "112r:t11071",
+            "117v:t12543",
+            "117v:t12569",
+            "120r:t13421",
+            "123r:t14029",
+            "124r:t14368",
+            "130r:t16110"
+          ],
+          "hits": 37,
+          "p": 1.1039372670164185e-82,
+          "test_n": 79
+        },
+        "train": {
+          "key": "item",
+          "num_candidates": 225,
+          "train_edge": 47,
+          "train_interior_exp": 0.045454545454545456,
+          "train_n": 100
+        }
+      },
+      "start.8": {
+        "max_observed": {
+          "complete": 79,
+          "count": 5,
+          "peak": "achn~ain",
+          "rate": 0.06329113924050633
+        },
+        "test": {
+          "by_group": {
+            "block12": [
+              12,
+              1,
+              0.0
+            ],
+            "block13": [
+              6,
+              0,
+              0.0
+            ],
+            "block18": [
+              8,
+              2,
+              0.0
+            ],
+            "block19": [
+              10,
+              0,
+              0.0
+            ],
+            "block22": [
+              5,
+              0,
+              0.0
+            ],
+            "block27": [
+              12,
+              1,
+              0.0
+            ],
+            "block29": [
+              8,
+              0,
+              0.0
+            ],
+            "block30": [
+              11,
+              1,
+              0.0
+            ],
+            "block32": [
+              4,
+              0,
+              0.0
+            ],
+            "block33": [
+              1,
+              0,
+              0.0
+            ],
+            "block34": [
+              2,
+              0,
+              0.0
+            ]
+          },
+          "expected": 0.0,
+          "hit_keys": [
+            "052r:t457",
+            "073r:t4473",
+            "074r:t4853",
+            "110r:t10730",
+            "121v:t13667"
+          ],
+          "hits": 5,
+          "p": 1.7558101466022657e-13,
+          "test_n": 79
+        },
+        "train": {
+          "key": "iltduain",
+          "num_candidates": 100,
+          "train_edge": 11,
+          "train_interior_exp": 0,
+          "train_n": 100
+        }
+      }
+    },
+    "Q20": {
+      "end.4": {
+        "max_observed": {
+          "complete": 122,
+          "count": 47,
+          "peak": "aiin",
+          "rate": 0.38524590163934425
+        },
+        "test": {
+          "by_group": {
+            "T/2": [
+              45,
+              14,
+              14.654515571391087
+            ],
+            "T/3": [
+              34,
+              16,
+              16.73391049160825
+            ],
+            "T/5": [
+              45,
+              18,
+              21.815241631938427
+            ]
+          },
+          "expected": 53.203667694937764,
+          "hit_keys": [
+            "f104r.12",
+            "f104r.19",
+            "f104r.30",
+            "f104r.43",
+            "f104v.15",
+            "f104v.22",
+            "f104v.27",
+            "f104v.35",
+            "f104v.37",
+            "f105v.20",
+            "f105v.23",
+            "f105v.25",
+            "f105v.29",
+            "f107r.1",
+            "f107r.8",
+            "f107r.21",
+            "f107r.24",
+            "f107r.34",
+            "f107r.42",
+            "f107v.1",
+            "f107v.8",
+            "f107v.16",
+            "f107v.20",
+            "f107v.25",
+            "f107v.32",
+            "f107v.37",
+            "f112r.11",
+            "f112r.39",
+            "f112v.1",
+            "f112v.11",
+            "f112v.45",
+            "f114r.4",
+            "f114r.8",
+            "f114r.11",
+            "f114r.14",
+            "f114r.22",
+            "f114r.35",
+            "f114v.6",
+            "f114v.23",
+            "f114v.26",
+            "f114v.29",
+            "f114v.33",
+            "f114v.36",
+            "f115r.10",
+            "f115r.19",
+            "f115r.29",
+            "f115v.34",
+            "f115v.41"
+          ],
+          "hits": 48,
+          "p": 0.8745569183764128,
+          "test_n": 124
+        },
+        "train": {
+          "key": "aiin",
+          "num_candidates": 301,
+          "train_edge": 45,
+          "train_interior_exp": 32.15818590814364,
+          "train_n": 110
+        }
+      },
+      "end.8": {
+        "max_observed": {
+          "complete": 122,
+          "count": 3,
+          "peak": "aiincheo",
+          "rate": 0.02459016393442623
+        },
+        "test": {
+          "by_group": {
+            "T/2": [
+              45,
+              1,
+              0.0
+            ],
+            "T/3": [
+              34,
+              0,
+              0.15420087429363472
+            ],
+            "T/5": [
+              45,
+              0,
+              0.08125
+            ]
+          },
+          "expected": 0.2354508742936347,
+          "hit_keys": [
+            "f115v.8"
+          ],
+          "hits": 1,
+          "p": 0.2251159299214219,
+          "test_n": 124
+        },
+        "train": {
+          "key": "alchedyo",
+          "num_candidates": 60,
+          "train_edge": 3,
+          "train_interior_exp": 0,
+          "train_n": 110
+        }
+      },
+      "start.4": {
+        "max_observed": {
+          "complete": 121,
+          "count": 31,
+          "peak": "ched",
+          "rate": 0.256198347107438
+        },
+        "test": {
+          "by_group": {
+            "T/2": [
+              45,
+              7,
+              2.3796348213306264
+            ],
+            "T/3": [
+              34,
+              10,
+              2.2125449420641434
+            ],
+            "T/5": [
+              45,
+              2,
+              2.07115150424526
+            ]
+          },
+          "expected": 6.6633312676400305,
+          "hit_keys": [
+            "f104r.27",
+            "f104v.1",
+            "f104v.19",
+            "f104v.32",
+            "f105r.24",
+            "f105r.28",
+            "f112v.7",
+            "f112v.39",
+            "f114r.1",
+            "f114r.4",
+            "f114r.28",
+            "f114r.35",
+            "f114v.8",
+            "f114v.23",
+            "f114v.26",
+            "f114v.29",
+            "f115r.19",
+            "f115v.13",
+            "f115v.31"
+          ],
+          "hits": 19,
+          "p": 3.378030362539244e-06,
+          "test_n": 124
+        },
+        "train": {
+          "key": "pche",
+          "num_candidates": 306,
+          "train_edge": 22,
+          "train_interior_exp": 9.345340265485419,
+          "train_n": 110
+        }
+      },
+      "start.8": {
+        "max_observed": {
+          "complete": 121,
+          "count": 7,
+          "peak": "tchedyqo",
+          "rate": 0.05785123966942149
+        },
+        "test": {
+          "by_group": {
+            "T/2": [
+              45,
+              0,
+              0.11926605504587157
+            ],
+            "T/3": [
+              34,
+              0,
+              0.0
+            ],
+            "T/5": [
+              45,
+              0,
+              0.058823529411764705
+            ]
+          },
+          "expected": 0.17808958445763629,
+          "hit_keys": [],
+          "hits": 0,
+          "p": 1.0,
+          "test_n": 124
+        },
+        "train": {
+          "key": "eyqokain",
+          "num_candidates": 59,
+          "train_edge": 5,
+          "train_interior_exp": 0.7473794479324507,
+          "train_n": 110
+        }
+      }
+    },
+    "otherB": {
+      "end.4": {
+        "max_observed": {
+          "complete": 86,
+          "count": 26,
+          "peak": "hedy",
+          "rate": 0.3023255813953488
+        },
+        "test": {
+          "by_group": {
+            "F/1": [
+              5,
+              0,
+              0.5516392722007815
+            ],
+            "F/3": [
+              10,
+              3,
+              2.5067577706667743
+            ],
+            "H/1": [
+              10,
+              4,
+              1.585223312435843
+            ],
+            "M/2": [
+              16,
+              6,
+              4.166344767374412
+            ],
+            "M/4": [
+              8,
+              2,
+              1.5912659035166277
+            ],
+            "M/5": [
+              27,
+              4,
+              5.142827878949428
+            ],
+            "Q/2": [
+              12,
+              7,
+              4.619391701621354
+            ]
+          },
+          "expected": 20.16345060676522,
+          "hit_keys": [
+            "f43r.10",
+            "f43v.6",
+            "f43v.10",
+            "f57r.1",
+            "f66r.50",
+            "f66r.57",
+            "f66v.9",
+            "f76r.44",
+            "f76v.25",
+            "f76v.37",
+            "f78r.3",
+            "f78r.28",
+            "f79r.7",
+            "f80r.11",
+            "f80v.1",
+            "f80v.14",
+            "f83r.9",
+            "f83r.18",
+            "f83v.1",
+            "f94v.5",
+            "f94v.8",
+            "f95r1.1",
+            "f95r2.5",
+            "f95v1.1",
+            "f95v1.9",
+            "f95v1.11"
+          ],
+          "hits": 26,
+          "p": 0.06863075035216328,
+          "test_n": 88
+        },
+        "train": {
+          "key": "aiin",
+          "num_candidates": 205,
+          "train_edge": 33,
+          "train_interior_exp": 23.90255468265733,
+          "train_n": 72
+        }
+      },
+      "end.8": {
+        "max_observed": {
+          "complete": 86,
+          "count": 3,
+          "peak": "edyqokai",
+          "rate": 0.03488372093023256
+        },
+        "test": {
+          "by_group": {
+            "F/1": [
+              5,
+              0,
+              0.0
+            ],
+            "F/3": [
+              10,
+              0,
+              0.0
+            ],
+            "H/1": [
+              10,
+              0,
+              0.0
+            ],
+            "M/2": [
+              16,
+              1,
+              0.03472851830483329
+            ],
+            "M/4": [
+              8,
+              0,
+              0.037900874635568516
+            ],
+            "M/5": [
+              27,
+              0,
+              0.0
+            ],
+            "Q/2": [
+              12,
+              1,
+              0.05220883534136546
+            ]
+          },
+          "expected": 0.12483822828176727,
+          "hit_keys": [
+            "f83v.1",
+            "f95v1.11"
+          ],
+          "hits": 2,
+          "p": 0.006907301721751518,
+          "test_n": 88
+        },
+        "train": {
+          "key": "inokaiin",
+          "num_candidates": 29,
+          "train_edge": 3,
+          "train_interior_exp": 0.997435390774809,
+          "train_n": 72
+        }
+      },
+      "start.4": {
+        "max_observed": {
+          "complete": 82,
+          "count": 25,
+          "peak": "hedy",
+          "rate": 0.3048780487804878
+        },
+        "test": {
+          "by_group": {
+            "F/1": [
+              5,
+              3,
+              0.3034285344252657
+            ],
+            "F/3": [
+              10,
+              1,
+              0.23872847011144885
+            ],
+            "H/1": [
+              10,
+              1,
+              0.19214874187422343
+            ],
+            "M/2": [
+              16,
+              4,
+              0.6303969276442479
+            ],
+            "M/4": [
+              8,
+              2,
+              0.23773163848654558
+            ],
+            "M/5": [
+              27,
+              6,
+              0.44324340482946395
+            ],
+            "Q/2": [
+              12,
+              1,
+              0.0
+            ]
+          },
+          "expected": 2.0456777173711953,
+          "hit_keys": [
+            "f41v.2",
+            "f46r.1",
+            "f48v.1",
+            "f48v.7",
+            "f66r.50",
+            "f76r.39",
+            "f76v.1",
+            "f78r.3",
+            "f78v.20",
+            "f79r.21",
+            "f79v.28",
+            "f80r.28",
+            "f80r.34",
+            "f80r.40",
+            "f80v.1",
+            "f83r.1",
+            "f83v.11",
+            "f94v.8"
+          ],
+          "hits": 18,
+          "p": 2.9186771801103244e-14,
+          "test_n": 88
+        },
+        "train": {
+          "key": "pche",
+          "num_candidates": 196,
+          "train_edge": 15,
+          "train_interior_exp": 1.5799163797911764,
+          "train_n": 72
+        }
+      },
+      "start.8": {
+        "max_observed": {
+          "complete": 82,
+          "count": 5,
+          "peak": "chedyqok",
+          "rate": 0.06097560975609756
+        },
+        "test": {
+          "by_group": {
+            "F/1": [
+              5,
+              0,
+              0.0
+            ],
+            "F/3": [
+              10,
+              0,
+              0.4042191952544958
+            ],
+            "H/1": [
+              10,
+              0,
+              0.24786306630172802
+            ],
+            "M/2": [
+              16,
+              0,
+              0.11190062279532145
+            ],
+            "M/4": [
+              8,
+              0,
+              0.017105263157894738
+            ],
+            "M/5": [
+              27,
+              0,
+              0.2655549765502866
+            ],
+            "Q/2": [
+              12,
+              1,
+              0.0
+            ]
+          },
+          "expected": 1.0466431240597265,
+          "hit_keys": [
+            "f94v.8"
+          ],
+          "hits": 1,
+          "p": 0.6705219976155251,
+          "test_n": 88
+        },
+        "train": {
+          "key": "daiinshe",
+          "num_candidates": 30,
+          "train_edge": 3,
+          "train_interior_exp": 0.4065249432257435,
+          "train_n": 72
+        }
+      }
+    }
+  }
+}
