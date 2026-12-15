@@ -1,0 +1,178 @@
+{
+  "positive_known_labels": {
+    "named_entries": 2,
+    "correct_further_readable_instances": 2,
+    "unambiguous_unique_box_instances": 1,
+    "distinct_raw_lanes": 4,
+    "manual_raw_count": [
+      14,
+      16,
+      14,
+      13
+    ],
+    "derived_parity_distinct_four_rows": [
+      2,
+      2,
+      2,
+      1
+    ]
+  },
+  "f70r1": {
+    "physical_bays": 58,
+    "physically_bounded_groups_of_four_bays": 0,
+    "unambiguous_nonempty_bays": 29,
+    "no_observed_points_even_in_optional_read": 29,
+    "no_possible_alternation_break": true,
+    "total_definite": 58,
+    "total_definite_plus_optional": 69,
+    "per_bay_definite_count_histogram": {
+      "0": 29,
+      "1": 4,
+      "2": 21,
+      "3": 4
+    },
+    "per_bay_high_count_histogram": {
+      "0": 29,
+      "2": 19,
+      "3": 9,
+      "4": 1
+    },
+    "bays_with_four_possible_nonempty_radial_levels_upper_candidates": [
+      14
+    ],
+    "bays_with_four_definite_nonempty_radial_levels": 0,
+    "continuous_adjacent_bays_no_free_delete_four_count_pos": 0,
+    "continuous_adjacent_bays_no_free_delete_orientations_and_starts": 116,
+    "diagnostic_to_quantify_unsupported_skip_blank_operation": {
+      "consecutive_nonempty_bay_offsets_including_both_directions": 58,
+      "passes_with_1_or_2_certainly_all_four": 10,
+      "passes_with_1_or_2_knowable_all_four": 32,
+      "raw_parity_passes_by_construction": 58,
+      "raw_parity_distinct_codes_using_definite_counts_only": [
+        "1112",
+        "1122",
+        "1221",
+        "1222",
+        "2111",
+        "2112",
+        "2122",
+        "2211",
+        "2212",
+        "2221",
+        "2222"
+      ],
+      "raw_parity_distinct_codes_any_admitted_ambiguities": [
+        "1111",
+        "1112",
+        "1121",
+        "1122",
+        "1211",
+        "1212",
+        "1221",
+        "1222",
+        "2111",
+        "2112",
+        "2121",
+        "2122",
+        "2211",
+        "2212",
+        "2221",
+        "2222"
+      ],
+      "nonempty_bays_excluded_when_using_maximum_nonoverlap_four_chunks": 1
+    },
+    "coarse_tip_wedges_not_physically_closed": [
+      {
+        "from_deg": 13,
+        "to_deg": 65,
+        "bay_centers": 9,
+        "nonempty_bay_centers": 4
+      },
+      {
+        "from_deg": 65,
+        "to_deg": 137,
+        "bay_centers": 11,
+        "nonempty_bay_centers": 6
+      },
+      {
+        "from_deg": 137,
+        "to_deg": 193,
+        "bay_centers": 9,
+        "nonempty_bay_centers": 4
+      },
+      {
+        "from_deg": 193,
+        "to_deg": 253,
+        "bay_centers": 9,
+        "nonempty_bay_centers": 5
+      },
+      {
+        "from_deg": 253,
+        "to_deg": 308,
+        "bay_centers": 8,
+        "nonempty_bay_centers": 4
+      },
+      {
+        "from_deg": 308,
+        "to_deg": 13,
+        "bay_centers": 12,
+        "nonempty_bay_centers": 6
+      }
+    ]
+  },
+  "held_f68v1": {
+    "geometry_native_strict_selected_wedges": 16,
+    "plain_dot_groups": 0,
+    "astral_star_counts_in_order": [
+      7,
+      7,
+      8,
+      9,
+      9,
+      8,
+      7,
+      8
+    ],
+    "total_large_stars": 63,
+    "stars_over_upper_cardinality_of_8": 2,
+    "suitable_four_ruled_or_clearly_spaced_levels": 0
+  },
+  "negative_Trinity_f029v_Sortes": {
+    "wheels": 2,
+    "wheel_wedges": [
+      12,
+      12
+    ],
+    "physically_distinct_four_tier_groups": 0
+  },
+  "postcount_same_leaf_published_consistency_check": {
+    "submitted_nonblank_values": 29,
+    "sum_printed_list": 63,
+    "sum_printed_list_with_uncertainty_implied_by_text": [
+      62,
+      66
+    ],
+    "prose_total": 92,
+    "one_extra_per_nonempty_bay_equals_prose_total": true,
+    "the_two_physically_adjoining_candidate_start_positions_counterclockwise": [
+      [
+        48,
+        -1,
+        20
+      ],
+      [
+        50,
+        -1,
+        16
+      ]
+    ],
+    "best_fit_among_all_offsets_reversal_diagnostic_matches": 28,
+    "best_fit_among_all_offsets_reversal_some_inspection_coordinate_ids": [
+      {
+        "starting_bay": 48,
+        "step": 1,
+        "matching_intervals": 28
+      }
+    ]
+  }
+}

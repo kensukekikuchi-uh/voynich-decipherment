@@ -1,0 +1,34 @@
+{
+ "trinity_f039v_reference": {
+   "role":"On explicit numbered body entries 1 and 2, the name follows construction equivalent to 'is called', with a red connection to the red-outlined figure. Record early French diplomatic forms provisionally, conventional normalized English below. The source gives eight total dots for the first and four for the second.",
+   "mappings":[{"no":1,"label_reading":"puple / poeple","gloss":"people","displayed_rows":[2,2,2,2],"box_1500px_xyxy":[1080,947,1215,1112]},{"no":2,"label_reading":"chemyn / chemin","gloss":"way/path","displayed_rows":[1,1,1,1],"box_1500px_xyxy":[1090,1000,1238,1131]}],
+   "list_note":"There are 16 visibly numbered entries. Several pairs have same aggregate point count but different order (for example fortuna maior and fortuna minor entries 3–4 differ visibly). Later names not required or filled from modern lists. The independently demonstrated pair does not depend on advanced language reconstruction or guessing figure names from the number alone.",
+   "coordinate_note":"Boxes are generous guide polygons from the complete 1500-wide image; reading row numbers within crops, not coordinate fitting."
+ },
+ "trinity_f034v_transfer": {
+   "role":"Earlier separate page of same treatise and writer/witness, independent occurrence not independent manuscript. Distinct in-line labels/circumstances, not recopying rows 1/2 of the numbered list. Learn mappings from f39v, predict exact ordered rows. Circumstance 'chemin' sits next to two separately red-boxed figures; valid geometry predicts a correct candidate among two, not unique identification from adjacency alone. 'poeple' directly precedes its own box.",
+   "checks":[{"label":"chemin","observed":[1,1,1,1],"number_of_neighboring_boxes":2,"other_box_reading_possible":[2,1,1,1],"note":"Expected single-point column is the right box of the two; the left has more than four points, visual lower tiers partly merged. The faint boxed boundary and each cavity are not counted as rows."},{"label":"poeple","observed":[2,2,2,2],"number_of_neighboring_boxes":1,"note":"Two vertical chains of four circles, including distinct elongated connecting tracks in ink."}]
+ },
+ "trinity_f033v_raw": {
+   "role":"Upper main red ruled row rectangle, under its isolated top-row demonstration arch spill. Read first four following clearly ruled lines carrying outside remnants before comparing to target. Brown connected pairs are counted as two, not a single symbol. Leftovers outside ruled recap vary 2/2/2/1, nonempty inside pairs. No positional equation to a particular right-hand box claimed.",
+   "manual_arch_pairs_read":[6,7,6,6],
+   "manual_leftover_points_read":[2,2,2,1],
+   "reference":"The actual training example groups and crosses out pairs in ruled lines; raw dot quantity alone does not disprove a 4-row training figure. Unlike the direct reduced forms, raw lines contain distinct arcs and a separate leftover region."
+ },
+ "f68v1_held_out": {
+   "role":"Outer donut slot between center ray petal tips and surrounding inner text rail. Geometry fixed with pale rays: 16 wedge compartments, alternating 8 star-bearing, 8 text-bearing; central small margin stars and inner face excluded.",
+   "view_order":"start at star-only wedge immediately above the center; next wedges clockwise",
+   "fast_audit_wedge_names":["N","NE","E","SE","S","SW","W","NW"],
+   "star_center_counts":[7,7,8,9,9,8,7,8],
+   "raw_apparent_groups":8,
+   "isolated_definite_plain_dot_groups":0,
+   "groups_with_four_ruled_or_clearly_spaced_levels":0,
+   "notes":"8 larger stars at E include one inner-star near the scalloped inner rail but on the outer wedge side. Counts from center/rays; radiating shape remains visibly distinct. NW and SW each have 8. No independent horizontal/radial 4-row subdivisions. Search that bins individual centers by floating cut points not a test. No confidence these star clusters share a function with the f70r1 dot bays."
+ },
+ "trinity_f029v_non_geomancy": {
+   "role":"Same volume earlier text known as the Sortes de St. Trinitate. Upper Latin headwords are the wheel of spices, lower fish. Explicit categories occur in wedges, so can distinguish a labeled table from dotted band by function, not just decoration resemblance. Means a different textual work, not 'no divination'.",
+   "geometry":"Two red/brown ink wheels, each a 12-wedge compartmental layout. Intricate ink inscriptions in 2–3 rings define each outer sector. A fine series of red dots outside the outer circle used as fringe, visibly strongest on upper outer arcs of first and nearer side sectors of lower. Does not give four separate rows; some isolated ticks vary in clarity, not all sectors preserve all fringe dots.",
+   "wheel_panel_counts":[12,12],
+   "four_tier_physically_distinct_marker_groups":0
+ }
+}
