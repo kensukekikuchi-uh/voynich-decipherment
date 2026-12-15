@@ -1,0 +1,867 @@
+{
+  "arithmetic": {
+    "2.1": [
+      {
+        "literal_value": 3.990761569515321e-10,
+        "mod_final_factor_only": 3.990761569515321e-10,
+        "mod_global": 3.990761569515321e-10,
+        "n": 13
+      },
+      {
+        "literal_value": 3.819687315372208e-102,
+        "mod_final_factor_only": 3.819687315372208e-102,
+        "mod_global": 3.819687315372208e-102,
+        "n": 137.0776
+      }
+    ],
+    "2.1 input decimal 814*0.1684": "137.0776",
+    "3.1 proof bounds factors": {
+      "alpha_for_nonnegative_n_NIST_CODATA_2022": "0.0072973525643",
+      "inverse_alpha_for_nonnegative_n_NIST_CODATA_2022": "137.035999177",
+      "n_ge_9_factor": 0.8610289846348463,
+      "n_lt_9_base": 0.2643827030823246,
+      "nonnegative_n_equality": "n=0 for the printed formula"
+    },
+    "3.2 ratios": {
+      "102.777": "0.75",
+      "137.036": "1",
+      "205.554": "1.5",
+      "68.518": "0.5"
+    },
+    "3.4 printed_Hz_counts": {
+      "102.777": 4,
+      "122.531": 1,
+      "137.036": 10,
+      "154.166": 1,
+      "205.554": 4
+    },
+    "3.4 rows_above_even_alpha_inverse_swap_allow_0.0005_rounding": 5
+  },
+  "body_preview_hash_lock_rows": 20,
+  "editions": {
+    "IT": {
+      "P0_firsts": {
+        "f77v": [
+          "f77v.6",
+          "f77v.7"
+        ],
+        "f78v": [
+          "f78v.1",
+          "f78v.2"
+        ],
+        "f79r": [
+          "f79r.1",
+          "f79r.2"
+        ],
+        "numbered": [
+          "f78r.3",
+          "f78r.4"
+        ],
+        "ordinal": [
+          "f78r.3",
+          "f78r.4"
+        ]
+      },
+      "broad": {
+        "split": {
+          "daiin_P0": 809,
+          "daiin_all": 863,
+          "line10_flat": [
+            [
+              "f78r.22",
+              true
+            ]
+          ],
+          "line17_exact": [
+            [
+              "f89r2.8",
+              [
+                2
+              ]
+            ]
+          ],
+          "line17_flat": [
+            [
+              "f89r2.8",
+              true
+            ]
+          ],
+          "line1_flat": [],
+          "line20_drop_ordinal": [
+            3
+          ],
+          "line8_exact_count": {
+            "P0": 15,
+            "all": 16
+          }
+        },
+        "strict": {
+          "daiin_P0": 809,
+          "daiin_all": 863,
+          "line10_flat": [
+            [
+              "f78r.22",
+              true
+            ]
+          ],
+          "line17_exact": [
+            [
+              "f89r2.8",
+              [
+                2
+              ]
+            ]
+          ],
+          "line17_flat": [
+            [
+              "f89r2.8",
+              true
+            ]
+          ],
+          "line1_flat": [],
+          "line20_drop_ordinal": [
+            3
+          ],
+          "line8_exact_count": {
+            "P0": 15,
+            "all": 16
+          }
+        }
+      },
+      "headers": {
+        "f78r.1": "@Lt",
+        "f78r.2": "@Lt",
+        "f78r.22": "+P0",
+        "f78r.3": "@P0"
+      },
+      "modes": {
+        "split": {
+          "f77v": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f78v": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f79r": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "numbered": {
+            "all_readable_in_some_variant": 18,
+            "assigned": 18,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "ordinal": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          }
+        },
+        "strict": {
+          "f77v": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f78v": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f79r": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "numbered": {
+            "all_readable_in_some_variant": 18,
+            "assigned": 18,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "ordinal": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          }
+        },
+        "variants": {
+          "f77v": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f78v": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f79r": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "numbered": {
+            "all_readable_in_some_variant": 18,
+            "assigned": 18,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "ordinal": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          }
+        }
+      },
+      "rows_counts": {
+        "P0": 3884,
+        "all": 5215
+      }
+    },
+    "RF": {
+      "P0_firsts": {
+        "f77v": [
+          "f77v.6",
+          "f77v.7"
+        ],
+        "f78v": [
+          "f78v.1",
+          "f78v.2"
+        ],
+        "f79r": [
+          "f79r.1",
+          "f79r.2"
+        ],
+        "numbered": [
+          "f78r.3",
+          "f78r.4"
+        ],
+        "ordinal": [
+          "f78r.3",
+          "f78r.4"
+        ]
+      },
+      "broad": {
+        "split": {
+          "daiin_P0": 671,
+          "daiin_all": 719,
+          "line10_flat": [
+            [
+              "f78r.22",
+              true
+            ]
+          ],
+          "line17_exact": [],
+          "line17_flat": [
+            [
+              "f89r2.8",
+              true
+            ]
+          ],
+          "line1_flat": [],
+          "line20_drop_ordinal": [
+            3
+          ],
+          "line8_exact_count": {
+            "P0": 7,
+            "all": 8
+          }
+        },
+        "strict": {
+          "daiin_P0": 663,
+          "daiin_all": 709,
+          "line10_flat": [
+            [
+              "f78r.22",
+              true
+            ]
+          ],
+          "line17_exact": [],
+          "line17_flat": [
+            [
+              "f89r2.8",
+              true
+            ]
+          ],
+          "line1_flat": [],
+          "line20_drop_ordinal": [
+            3
+          ],
+          "line8_exact_count": {
+            "P0": 7,
+            "all": 8
+          }
+        }
+      },
+      "headers": {
+        "f78r.1": "@Lt",
+        "f78r.2": "@Lt",
+        "f78r.22": "+P0",
+        "f78r.3": "@P0"
+      },
+      "modes": {
+        "split": {
+          "f77v": {
+            "all_readable_in_some_variant": 3,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f78v": {
+            "all_readable_in_some_variant": 4,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f79r": {
+            "all_readable_in_some_variant": 8,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "numbered": {
+            "all_readable_in_some_variant": 2,
+            "assigned": 18,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "ordinal": {
+            "all_readable_in_some_variant": 3,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          }
+        },
+        "strict": {
+          "f77v": {
+            "all_readable_in_some_variant": 3,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f78v": {
+            "all_readable_in_some_variant": 3,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f79r": {
+            "all_readable_in_some_variant": 6,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "numbered": {
+            "all_readable_in_some_variant": 2,
+            "assigned": 18,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "ordinal": {
+            "all_readable_in_some_variant": 3,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          }
+        },
+        "variants": {
+          "f77v": {
+            "all_readable_in_some_variant": 3,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f78v": {
+            "all_readable_in_some_variant": 4,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f79r": {
+            "all_readable_in_some_variant": 8,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "numbered": {
+            "all_readable_in_some_variant": 2,
+            "assigned": 18,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "ordinal": {
+            "all_readable_in_some_variant": 3,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          }
+        }
+      },
+      "rows_counts": {
+        "P0": 3885,
+        "all": 5385
+      }
+    },
+    "VT": {
+      "P0_firsts": {
+        "f77v": [
+          "f77v.6",
+          "f77v.7"
+        ],
+        "f78v": [
+          "f78v.1",
+          "f78v.2"
+        ],
+        "f79r": [
+          "f79r.1",
+          "f79r.2"
+        ],
+        "numbered": [
+          "f78r.3",
+          "f78r.4"
+        ],
+        "ordinal": [
+          "f78r.3",
+          "f78r.4"
+        ]
+      },
+      "broad": {
+        "split": {
+          "daiin_P0": 810,
+          "daiin_all": 864,
+          "line10_flat": [
+            [
+              "f78r.22",
+              true
+            ]
+          ],
+          "line17_exact": [
+            [
+              "f89r2.8",
+              [
+                2
+              ]
+            ]
+          ],
+          "line17_flat": [
+            [
+              "f89r2.8",
+              true
+            ]
+          ],
+          "line1_flat": [],
+          "line20_drop_ordinal": [
+            3
+          ],
+          "line8_exact_count": {
+            "P0": 15,
+            "all": 16
+          }
+        },
+        "strict": {
+          "daiin_P0": 810,
+          "daiin_all": 864,
+          "line10_flat": [
+            [
+              "f78r.22",
+              true
+            ]
+          ],
+          "line17_exact": [
+            [
+              "f89r2.8",
+              [
+                2
+              ]
+            ]
+          ],
+          "line17_flat": [
+            [
+              "f89r2.8",
+              true
+            ]
+          ],
+          "line1_flat": [],
+          "line20_drop_ordinal": [
+            3
+          ],
+          "line8_exact_count": {
+            "P0": 15,
+            "all": 16
+          }
+        }
+      },
+      "headers": {
+        "f78r.1": "@Lt",
+        "f78r.2": "@Lt",
+        "f78r.22": "+P0",
+        "f78r.3": "@P0"
+      },
+      "modes": {
+        "split": {
+          "f77v": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f78v": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f79r": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "numbered": {
+            "all_readable_in_some_variant": 18,
+            "assigned": 18,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "ordinal": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          }
+        },
+        "strict": {
+          "f77v": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f78v": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f79r": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "numbered": {
+            "all_readable_in_some_variant": 18,
+            "assigned": 18,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "ordinal": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          }
+        },
+        "variants": {
+          "f77v": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f78v": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f79r": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "numbered": {
+            "all_readable_in_some_variant": 18,
+            "assigned": 18,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "ordinal": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          }
+        }
+      },
+      "rows_counts": {
+        "P0": 3884,
+        "all": 5207
+      }
+    },
+    "ZL": {
+      "P0_firsts": {
+        "f77v": [
+          "f77v.6",
+          "f77v.7"
+        ],
+        "f78v": [
+          "f78v.1",
+          "f78v.2"
+        ],
+        "f79r": [
+          "f79r.1",
+          "f79r.2"
+        ],
+        "numbered": [
+          "f78r.3",
+          "f78r.4"
+        ],
+        "ordinal": [
+          "f78r.3",
+          "f78r.4"
+        ]
+      },
+      "broad": {
+        "split": {
+          "daiin_P0": 791,
+          "daiin_all": 847,
+          "line10_flat": [
+            [
+              "f78r.22",
+              true
+            ]
+          ],
+          "line17_exact": [],
+          "line17_flat": [
+            [
+              "f89r2.8",
+              true
+            ]
+          ],
+          "line1_flat": [],
+          "line20_drop_ordinal": [
+            3
+          ],
+          "line8_exact_count": {
+            "P0": 10,
+            "all": 11
+          }
+        },
+        "strict": {
+          "daiin_P0": 735,
+          "daiin_all": 783,
+          "line10_flat": [
+            [
+              "f78r.22",
+              true
+            ]
+          ],
+          "line17_exact": [],
+          "line17_flat": [
+            [
+              "f89r2.8",
+              true
+            ]
+          ],
+          "line1_flat": [],
+          "line20_drop_ordinal": [
+            3
+          ],
+          "line8_exact_count": {
+            "P0": 10,
+            "all": 11
+          }
+        }
+      },
+      "headers": {
+        "f78r.1": "@Lt",
+        "f78r.2": "@Lt",
+        "f78r.22": "+P0",
+        "f78r.3": "@P0"
+      },
+      "modes": {
+        "split": {
+          "f77v": {
+            "all_readable_in_some_variant": 18,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f78v": {
+            "all_readable_in_some_variant": 17,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f79r": {
+            "all_readable_in_some_variant": 18,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "numbered": {
+            "all_readable_in_some_variant": 13,
+            "assigned": 18,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "ordinal": {
+            "all_readable_in_some_variant": 15,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          }
+        },
+        "strict": {
+          "f77v": {
+            "all_readable_in_some_variant": 8,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f78v": {
+            "all_readable_in_some_variant": 7,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f79r": {
+            "all_readable_in_some_variant": 7,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "numbered": {
+            "all_readable_in_some_variant": 8,
+            "assigned": 18,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "ordinal": {
+            "all_readable_in_some_variant": 10,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          }
+        },
+        "variants": {
+          "f77v": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f78v": {
+            "all_readable_in_some_variant": 18,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "f79r": {
+            "all_readable_in_some_variant": 20,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "numbered": {
+            "all_readable_in_some_variant": 16,
+            "assigned": 18,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          },
+          "ordinal": {
+            "all_readable_in_some_variant": 18,
+            "assigned": 20,
+            "flat": [],
+            "full": [],
+            "wordwise": []
+          }
+        }
+      },
+      "rows_counts": {
+        "P0": 3885,
+        "all": 5385
+      }
+    }
+  }
+}
