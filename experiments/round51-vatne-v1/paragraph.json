@@ -1,0 +1,372 @@
+{
+ "authorEVAsha": "995db6d3b191c05f5efbac4be2bdb16e9e216b4284d27224341c27069b08e2ad",
+ "authorLatinsha": "f899b1042b3eb48fb6751a4f79f10ba2587e7882ced641b0b1aa1fe705e19a42",
+ "blocks": {
+  "1": {
+   "alternatives": {
+    "paths": 1,
+    "values": {
+     "15_p": [
+      "p"
+     ],
+     "28_p": [
+      "b"
+     ],
+     "32_p": [
+      "b"
+     ],
+     "8_p": [
+      "p"
+     ]
+    }
+   },
+   "literal": false,
+   "mismatch": [
+    {
+     "key": "p",
+     "pred": "p",
+     "seen": "b",
+     "xi": 28,
+     "yi": 25
+    },
+    {
+     "key": "p",
+     "pred": "p",
+     "seen": "b",
+     "xi": 32,
+     "yi": 28
+    }
+   ],
+   "source": 35,
+   "target": 30
+  },
+  "2": {
+   "alternatives": {
+    "paths": 1,
+    "values": {}
+   },
+   "literal": true,
+   "mismatch": [],
+   "source": 30,
+   "target": 25
+  },
+  "3": {
+   "alternatives": {
+    "paths": 0,
+    "values": {}
+   },
+   "literal": false,
+   "mismatch": [
+    {
+     "key": "ckh",
+     "pred": "t",
+     "seen": "k",
+     "xi": 8,
+     "yi": 6
+    },
+    {
+     "key": "cph",
+     "pred": "p",
+     "seen": "b",
+     "xi": 21,
+     "yi": 16
+    }
+   ],
+   "source": 27,
+   "target": 21
+  },
+  "4": {
+   "alternatives": {
+    "paths": 1,
+    "values": {}
+   },
+   "literal": true,
+   "mismatch": [],
+   "source": 26,
+   "target": 23
+  },
+  "5": {
+   "alternatives": {
+    "paths": 1,
+    "values": {
+     "6_cth": [
+      "kl"
+     ]
+    }
+   },
+   "literal": true,
+   "mismatch": [],
+   "source": 28,
+   "target": 23
+  },
+  "6": {
+   "alternatives": {
+    "paths": 1,
+    "values": {
+     "14_cth": [
+      "kl"
+     ]
+    }
+   },
+   "literal": true,
+   "mismatch": [],
+   "source": 30,
+   "target": 27
+  }
+ },
+ "editions": {
+  "IT": {
+   "consonants": {
+    "paths": 0,
+    "values": {}
+   },
+   "p23": {
+    "paths": 0,
+    "values": {}
+   },
+   "publishedVsLatin": [
+    {
+     "key": "p",
+     "pred": "p",
+     "seen": "b",
+     "xi": 28,
+     "yi": 25
+    },
+    {
+     "key": "p",
+     "pred": "p",
+     "seen": "b",
+     "xi": 32,
+     "yi": 28
+    },
+    {
+     "key": "cph",
+     "pred": "p",
+     "seen": "b",
+     "xi": 86,
+     "yi": 71
+    },
+    {
+     "key": "k",
+     "pred": "t",
+     "seen": "k",
+     "xi": 155,
+     "yi": 130
+    }
+   ],
+   "roman": {
+    "paths": 0,
+    "values": {}
+   },
+   "xi": [
+    [
+     74,
+     "k",
+     "t"
+    ],
+    [
+     155,
+     "t",
+     "k"
+    ]
+   ]
+  },
+  "RF": {
+   "consonants": {
+    "paths": 2048,
+    "values": {
+     "124_cth": [
+      "kl"
+     ],
+     "15_p": [
+      "p"
+     ],
+     "160_cth": [
+      "kl"
+     ],
+     "28_p": [
+      "b"
+     ],
+     "32_p": [
+      "b"
+     ],
+     "73_cth": [
+      "kl"
+     ],
+     "86_cph": [
+      "bl"
+     ],
+     "8_p": [
+      "p"
+     ]
+    }
+   },
+   "p23": {
+    "paths": 0,
+    "values": {}
+   },
+   "publishedVsLatin": [
+    {
+     "key": "p",
+     "pred": "p",
+     "seen": "b",
+     "xi": 28,
+     "yi": 25
+    },
+    {
+     "key": "p",
+     "pred": "p",
+     "seen": "b",
+     "xi": 32,
+     "yi": 28
+    },
+    {
+     "key": "cph",
+     "pred": "p",
+     "seen": "b",
+     "xi": 86,
+     "yi": 71
+    }
+   ],
+   "roman": {
+    "paths": 1,
+    "values": {
+     "124_cth": [
+      "kl"
+     ],
+     "15_p": [
+      "p"
+     ],
+     "160_cth": [
+      "kl"
+     ],
+     "28_p": [
+      "b"
+     ],
+     "32_p": [
+      "b"
+     ],
+     "73_cth": [
+      "kl"
+     ],
+     "86_cph": [
+      "bl"
+     ],
+     "8_p": [
+      "p"
+     ]
+    }
+   },
+   "xi": [
+    [
+     74,
+     "k",
+     "t"
+    ]
+   ]
+  },
+  "ZL": {
+   "consonants": {
+    "paths": 0,
+    "values": {}
+   },
+   "p23": {
+    "paths": 0,
+    "values": {}
+   },
+   "publishedVsLatin": [
+    {
+     "key": "p",
+     "pred": "p",
+     "seen": "b",
+     "xi": 28,
+     "yi": 25
+    },
+    {
+     "key": "p",
+     "pred": "p",
+     "seen": "b",
+     "xi": 32,
+     "yi": 28
+    },
+    {
+     "key": "cph",
+     "pred": "p",
+     "seen": "b",
+     "xi": 86,
+     "yi": 71
+    },
+    {
+     "key": "k",
+     "pred": "t",
+     "seen": "k",
+     "xi": 155,
+     "yi": 130
+    }
+   ],
+   "roman": {
+    "paths": 0,
+    "values": {}
+   },
+   "xi": [
+    [
+     74,
+     "k",
+     "t"
+    ],
+    [
+     155,
+     "t",
+     "k"
+    ]
+   ]
+  },
+  "print": {
+   "consonants": {
+    "paths": 0,
+    "values": {}
+   },
+   "p23": {
+    "paths": 0,
+    "values": {}
+   },
+   "publishedVsLatin": [
+    {
+     "key": "p",
+     "pred": "p",
+     "seen": "b",
+     "xi": 28,
+     "yi": 25
+    },
+    {
+     "key": "p",
+     "pred": "p",
+     "seen": "b",
+     "xi": 32,
+     "yi": 28
+    },
+    {
+     "key": "ckh",
+     "pred": "t",
+     "seen": "k",
+     "xi": 73,
+     "yi": 61
+    },
+    {
+     "key": "cph",
+     "pred": "p",
+     "seen": "b",
+     "xi": 86,
+     "yi": 71
+    }
+   ],
+   "roman": {
+    "paths": 0,
+    "values": {}
+   },
+   "xi": []
+  }
+ },
+ "eva_chars": 176,
+ "latin_chars": 149
+}
