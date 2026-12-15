@@ -1,0 +1,7 @@
+Image protocol. The two separate assistant readers were given only these instructions and the two image paths:
+"Independently inspect only demo.png then trial.png, no lookup. Demo three examples each of lk,ok,ot, no lt examples on that page; infer fourth by combining. Classify at red external tick preceding character as l (small body with crossing/tail below) vs o (round) and at blue tick gallows as k one high loop vs t two. Use ? for uncertain, cropped, overwritten, unrelated; classify both independently of likely cluster, image only, no quota. Return one 2-character call for each of 64 in row-major order, eight rows of eight, ?? allowed. AI reading, not independent human reading. Preserve uncertainties, no filling from later data."
+No blind reader was shown the expected order. Both used the same class exemplars, the same images, the same model family and had common prior study of MS408. This is a check of visible shape, not independent dating, not a human palaeographical transcription, not validation of the rest of each word. Their approximate confidence notes:
+R1: 15 and 52 look like two high loops despite a soft/missing tie; weak low preceding mark on 51.
+R2: 15 and 52 show faint leftward loops; 25 and 26 have a line interfering from above but no visible second loop.
+IDs in the files are row-major, upper-left 01 through lower-right 64; each two-character pair is a direct initial call, not reconciled after revealing the labels. Trial order in registered.json is stable. Unknown letters count as errors.
+

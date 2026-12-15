@@ -1,0 +1,5080 @@
+{
+ "IT": {
+  "B2": {
+   "all": {
+    "AUC": 0.5163934426229508,
+    "N": 882,
+    "U2": 1260,
+    "byLeaf": [
+     5,
+     3,
+     2
+    ],
+    "cells": 156,
+    "closestBounds": [
+     1145,
+     1280
+    ],
+    "conditionalVariance": 228.27777777777777,
+    "counts": [
+     190,
+     27,
+     1173,
+     411
+    ],
+    "examples": {
+     "aligned": [
+      "f75v.3.9",
+      "lkar",
+      "f75v.48.10",
+      "otar"
+     ],
+     "exceptional": [
+      "f75r.33.7",
+      "ltedy",
+      "f75r.44.3",
+      "okedy"
+     ]
+    },
+    "inputN": 1801,
+    "leafFlip": 0.140625,
+    "leaveOneLeaf": [
+     0.5063045586808923,
+     0.51998001998002
+    ],
+    "leaves": {
+     "f75": {
+      "N": 88,
+      "U2": 85,
+      "nCells": 15,
+      "pairs": 86
+     },
+     "f76": {
+      "N": 121,
+      "U2": 216,
+      "nCells": 19,
+      "pairs": 189
+     },
+     "f77": {
+      "N": 108,
+      "U2": 219,
+      "nCells": 11,
+      "pairs": 219
+     },
+     "f78": {
+      "N": 61,
+      "U2": 71,
+      "nCells": 11,
+      "pairs": 71
+     },
+     "f79": {
+      "N": 111,
+      "U2": 134,
+      "nCells": 25,
+      "pairs": 130
+     },
+     "f80": {
+      "N": 131,
+      "U2": 204,
+      "nCells": 23,
+      "pairs": 197
+     },
+     "f81": {
+      "N": 36,
+      "U2": 24,
+      "nCells": 11,
+      "pairs": 27
+     },
+     "f82": {
+      "N": 99,
+      "U2": 128,
+      "nCells": 20,
+      "pairs": 125
+     },
+     "f83": {
+      "N": 61,
+      "U2": 62,
+      "nCells": 11,
+      "pairs": 59
+     },
+     "f84": {
+      "N": 66,
+      "U2": 117,
+      "nCells": 10,
+      "pairs": 117
+     }
+    },
+    "n1": 607,
+    "pairs": 1220,
+    "power": {
+     "1": 0.009498839510255404,
+     "10": 0.39436251408926515,
+     "3": 0.0742275051743802
+    },
+    "sameFrameLosses": 9,
+    "sameFrameWins": 49,
+    "threshold": 39,
+    "twoSidedP": 0.007688110772258148,
+    "variableAUC": 0.6219512195121951,
+    "variableCells": 16,
+    "z": 2.6474524781374464
+   },
+   "first": {
+    "AUC": 0.8888888888888888,
+    "N": 18,
+    "U2": 16,
+    "byLeaf": [
+     5,
+     0,
+     1
+    ],
+    "cells": 9,
+    "closestBounds": [
+     0,
+     18
+    ],
+    "conditionalVariance": 9.0,
+    "counts": [
+     142,
+     22,
+     300,
+     145
+    ],
+    "examples": {
+     "aligned": [
+      "f76r.33.2",
+      "lkey",
+      "f76r.5.6",
+      "otey"
+     ],
+     "exceptional": [
+      "f81v.20.7",
+      "ltedy",
+      "f81v.3.4",
+      "okedy"
+     ]
+    },
+    "inputN": 609,
+    "leafFlip": 0.125,
+    "leaveOneLeaf": [
+     0.8571428571428571,
+     1.0
+    ],
+    "leaves": {
+     "f76": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f79": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f80": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f81": {
+      "N": 2,
+      "U2": 0,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f82": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f83": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 9,
+    "pairs": 9,
+    "power": {
+     "1": 0.00390625,
+     "10": 0.42409761879658264,
+     "3": 0.07508850097656253
+    },
+    "sameFrameLosses": 1,
+    "sameFrameWins": 8,
+    "threshold": 8,
+    "twoSidedP": 0.0390625,
+    "variableAUC": 0.8888888888888888,
+    "variableCells": 9,
+    "z": 2.3333333333333335
+   }
+  },
+  "H1": {
+   "all": {
+    "AUC": 0.5,
+    "N": 4,
+    "U2": 3,
+    "cells": 1,
+    "closestBounds": [
+     3,
+     3
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     2,
+     0,
+     101,
+     64
+    ],
+    "examples": {},
+    "inputN": 167,
+    "leaves": {
+     "f38": {
+      "N": 4,
+      "U2": 3,
+      "nCells": 1,
+      "pairs": 3
+     }
+    },
+    "n1": 1,
+    "pairs": 3,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     2,
+     0,
+     89,
+     56
+    ],
+    "examples": {},
+    "inputN": 147,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H2_B_DG": {
+   "all": {
+    "AUC": 0.5,
+    "N": 62,
+    "U2": 41,
+    "byLeaf": [
+     0,
+     9,
+     0
+    ],
+    "cells": 23,
+    "closestBounds": [
+     41,
+     41
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     25,
+     4,
+     268,
+     88
+    ],
+    "examples": {},
+    "inputN": 385,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f26": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f31": {
+      "N": 5,
+      "U2": 3,
+      "nCells": 2,
+      "pairs": 3
+     },
+     "f33": {
+      "N": 6,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 4
+     },
+     "f34": {
+      "N": 9,
+      "U2": 6,
+      "nCells": 3,
+      "pairs": 6
+     },
+     "f39": {
+      "N": 7,
+      "U2": 4,
+      "nCells": 3,
+      "pairs": 4
+     },
+     "f43": {
+      "N": 9,
+      "U2": 5,
+      "nCells": 4,
+      "pairs": 5
+     },
+     "f46": {
+      "N": 6,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 4
+     },
+     "f50": {
+      "N": 10,
+      "U2": 9,
+      "nCells": 3,
+      "pairs": 9
+     },
+     "f55": {
+      "N": 8,
+      "U2": 5,
+      "nCells": 3,
+      "pairs": 5
+     }
+    },
+    "n1": 34,
+    "pairs": 41,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     25,
+     4,
+     180,
+     62
+    ],
+    "examples": {},
+    "inputN": 271,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H2_N": {
+   "all": {
+    "AUC": 0.553030303030303,
+    "N": 124,
+    "U2": 219,
+    "byLeaf": [
+     1,
+     1,
+     0
+    ],
+    "cells": 25,
+    "closestBounds": [
+     174,
+     219
+    ],
+    "conditionalVariance": 144.0,
+    "counts": [
+     60,
+     6,
+     106,
+     96
+    ],
+    "examples": {
+     "aligned": [
+      "f86v6.18.9",
+      "lkar",
+      "f86v6.9.7",
+      "otar"
+     ]
+    },
+    "inputN": 268,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5632530120481928
+    ],
+    "leaves": {
+     "f85": {
+      "N": 33,
+      "U2": 32,
+      "nCells": 9,
+      "pairs": 32
+     },
+     "f86": {
+      "N": 91,
+      "U2": 187,
+      "nCells": 16,
+      "pairs": 166
+     }
+    },
+    "n1": 59,
+    "pairs": 198,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 21,
+    "threshold": 25,
+    "twoSidedP": 0.2,
+    "variableAUC": 0.6875,
+    "variableCells": 1,
+    "z": 1.75
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     41,
+     4,
+     43,
+     36
+    ],
+    "examples": {},
+    "inputN": 124,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H2_f115r": {
+   "all": {
+    "AUC": 0.5,
+    "N": 8,
+    "U2": 4,
+    "cells": 4,
+    "closestBounds": [
+     4,
+     4
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     2,
+     1,
+     15,
+     10
+    ],
+    "examples": {},
+    "inputN": 28,
+    "leaves": {
+     "f115": {
+      "N": 8,
+      "U2": 4,
+      "nCells": 4,
+      "pairs": 4
+     }
+    },
+    "n1": 4,
+    "pairs": 4,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     2,
+     1,
+     12,
+     6
+    ],
+    "examples": {},
+    "inputN": 21,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H3_B_Q": {
+   "all": {
+    "AUC": 0.5,
+    "N": 28,
+    "U2": 17,
+    "byLeaf": [
+     0,
+     2,
+     0
+    ],
+    "cells": 11,
+    "closestBounds": [
+     17,
+     17
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     12,
+     1,
+     60,
+     36
+    ],
+    "examples": {},
+    "inputN": 109,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f94": {
+      "N": 5,
+      "U2": 3,
+      "nCells": 2,
+      "pairs": 3
+     },
+     "f95": {
+      "N": 23,
+      "U2": 14,
+      "nCells": 9,
+      "pairs": 14
+     }
+    },
+    "n1": 16,
+    "pairs": 17,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     12,
+     1,
+     40,
+     23
+    ],
+    "examples": {},
+    "inputN": 76,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H5_B_FH": {
+   "all": {
+    "AUC": 0.5,
+    "N": 14,
+    "U2": 12,
+    "byLeaf": [
+     0,
+     2,
+     0
+    ],
+    "cells": 5,
+    "closestBounds": [
+     12,
+     12
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     8,
+     0,
+     63,
+     36
+    ],
+    "examples": {},
+    "inputN": 107,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f48": {
+      "N": 12,
+      "U2": 11,
+      "nCells": 4,
+      "pairs": 11
+     },
+     "f66": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 6,
+    "pairs": 12,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     8,
+     0,
+     44,
+     27
+    ],
+    "examples": {},
+    "inputN": 79,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "S3": {
+   "all": {
+    "AUC": 0.6083009079118028,
+    "N": 1372,
+    "U2": 2814,
+    "byLeaf": [
+     11,
+     1,
+     0
+    ],
+    "cells": 278,
+    "closestBounds": [
+     1610,
+     2837
+    ],
+    "conditionalVariance": 3991.6189039613864,
+    "counts": [
+     478,
+     23,
+     1616,
+     944
+    ],
+    "examples": {
+     "aligned": [
+      "f103r.2.11",
+      "lkeey",
+      "f103r.11.2",
+      "oteey"
+     ],
+     "exceptional": [
+      "f103v.44.10",
+      "lteedy",
+      "f103v.3.10",
+      "okeedy"
+     ]
+    },
+    "inputN": 3061,
+    "leafFlip": 0.0009765625,
+    "leaveOneLeaf": [
+     0.5852534562211982,
+     0.6132177681473456
+    ],
+    "leaves": {
+     "f103": {
+      "N": 145,
+      "U2": 177,
+      "nCells": 35,
+      "pairs": 162
+     },
+     "f104": {
+      "N": 79,
+      "U2": 94,
+      "nCells": 23,
+      "pairs": 73
+     },
+     "f105": {
+      "N": 57,
+      "U2": 153,
+      "nCells": 13,
+      "pairs": 114
+     },
+     "f106": {
+      "N": 75,
+      "U2": 85,
+      "nCells": 20,
+      "pairs": 76
+     },
+     "f107": {
+      "N": 160,
+      "U2": 275,
+      "nCells": 29,
+      "pairs": 221
+     },
+     "f108": {
+      "N": 220,
+      "U2": 550,
+      "nCells": 34,
+      "pairs": 467
+     },
+     "f111": {
+      "N": 202,
+      "U2": 782,
+      "nCells": 27,
+      "pairs": 577
+     },
+     "f112": {
+      "N": 117,
+      "U2": 166,
+      "nCells": 29,
+      "pairs": 150
+     },
+     "f113": {
+      "N": 128,
+      "U2": 279,
+      "nCells": 27,
+      "pairs": 242
+     },
+     "f114": {
+      "N": 65,
+      "U2": 77,
+      "nCells": 16,
+      "pairs": 77
+     },
+     "f115": {
+      "N": 31,
+      "U2": 29,
+      "nCells": 9,
+      "pairs": 24
+     },
+     "f116": {
+      "N": 93,
+      "U2": 147,
+      "nCells": 16,
+      "pairs": 130
+     }
+    },
+    "n1": 831,
+    "pairs": 2313,
+    "power": {
+     "1": 0.009733026687732047,
+     "10": 0.9815789064257542,
+     "3": 0.39703536754660396
+    },
+    "sameFrameLosses": 10,
+    "sameFrameWins": 511,
+    "threshold": 163,
+    "twoSidedP": 1.3799678487497882e-16,
+    "variableAUC": 0.6862453531598512,
+    "variableCells": 88,
+    "z": 7.929817465163746
+   },
+   "first": {
+    "AUC": 0.9523809523809523,
+    "N": 84,
+    "U2": 80,
+    "byLeaf": [
+     11,
+     0,
+     0
+    ],
+    "cells": 42,
+    "closestBounds": [
+     0,
+     84
+    ],
+    "conditionalVariance": 42.0,
+    "counts": [
+     352,
+     18,
+     572,
+     400
+    ],
+    "examples": {
+     "aligned": [
+      "f103r.9.6",
+      "lkaiin",
+      "f103r.10.9",
+      "otaiin"
+     ],
+     "exceptional": [
+      "f108v.1.6",
+      "ltal",
+      "f108v.5.3",
+      "okal"
+     ]
+    },
+    "inputN": 1342,
+    "leafFlip": 0.0009765625,
+    "leaveOneLeaf": [
+     0.9411764705882353,
+     0.9722222222222222
+    ],
+    "leaves": {
+     "f103": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f104": {
+      "N": 12,
+      "U2": 12,
+      "nCells": 6,
+      "pairs": 6
+     },
+     "f105": {
+      "N": 6,
+      "U2": 6,
+      "nCells": 3,
+      "pairs": 3
+     },
+     "f106": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f107": {
+      "N": 6,
+      "U2": 6,
+      "nCells": 3,
+      "pairs": 3
+     },
+     "f108": {
+      "N": 14,
+      "U2": 12,
+      "nCells": 7,
+      "pairs": 7
+     },
+     "f111": {
+      "N": 16,
+      "U2": 16,
+      "nCells": 8,
+      "pairs": 8
+     },
+     "f112": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f113": {
+      "N": 12,
+      "U2": 10,
+      "nCells": 6,
+      "pairs": 6
+     },
+     "f115": {
+      "N": 8,
+      "U2": 8,
+      "nCells": 4,
+      "pairs": 4
+     },
+     "f116": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 42,
+    "pairs": 42,
+    "power": {
+     "1": 0.007915897334896727,
+     "10": 0.9999415899658086,
+     "3": 0.7664101412419557
+    },
+    "sameFrameLosses": 2,
+    "sameFrameWins": 40,
+    "threshold": 17,
+    "twoSidedP": 4.1109160520136356e-10,
+    "variableAUC": 0.9523809523809523,
+    "variableCells": 42,
+    "z": 5.863527298559492
+   }
+  },
+  "S3_A_58": {
+   "all": {
+    "AUC": 0.5,
+    "N": 67,
+    "U2": 87,
+    "cells": 16,
+    "closestBounds": [
+     87,
+     87
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     12,
+     5,
+     120,
+     54
+    ],
+    "examples": {},
+    "inputN": 191,
+    "leaves": {
+     "f58": {
+      "N": 67,
+      "U2": 87,
+      "nCells": 16,
+      "pairs": 87
+     }
+    },
+    "n1": 38,
+    "pairs": 87,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     12,
+     5,
+     55,
+     32
+    ],
+    "examples": {},
+    "inputN": 104,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "fit": {
+   "all": {
+    "AUC": 0.5,
+    "N": 8,
+    "U2": 4,
+    "byLeaf": [
+     0,
+     4,
+     0
+    ],
+    "cells": 4,
+    "closestBounds": [
+     4,
+     4
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     0,
+     1,
+     103,
+     71
+    ],
+    "examples": {},
+    "inputN": 175,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f13": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f17": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f6": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f8": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 4,
+    "pairs": 4,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     0,
+     1,
+     92,
+     62
+    ],
+    "examples": {},
+    "inputN": 155,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  }
+ },
+ "RF": {
+  "B2": {
+   "all": {
+    "AUC": 0.5178571428571429,
+    "N": 710,
+    "U2": 928,
+    "byLeaf": [
+     6,
+     4,
+     0
+    ],
+    "cells": 140,
+    "closestBounds": [
+     844,
+     940
+    ],
+    "conditionalVariance": 137.85714285714283,
+    "counts": [
+     175,
+     25,
+     1015,
+     352
+    ],
+    "examples": {
+     "aligned": [
+      "f75v.3.9",
+      "lkar",
+      "f75v.48.10",
+      "otar"
+     ],
+     "exceptional": [
+      "f75r.33.7",
+      "ltedy",
+      "f75r.45.4",
+      "okedy"
+     ]
+    },
+    "inputN": 1567,
+    "leafFlip": 0.03125,
+    "leaveOneLeaf": [
+     0.5084306095979247,
+     0.5227272727272727
+    ],
+    "leaves": {
+     "f75": {
+      "N": 57,
+      "U2": 57,
+      "nCells": 12,
+      "pairs": 57
+     },
+     "f76": {
+      "N": 107,
+      "U2": 144,
+      "nCells": 19,
+      "pairs": 125
+     },
+     "f77": {
+      "N": 95,
+      "U2": 192,
+      "nCells": 12,
+      "pairs": 192
+     },
+     "f78": {
+      "N": 40,
+      "U2": 34,
+      "nCells": 10,
+      "pairs": 34
+     },
+     "f79": {
+      "N": 94,
+      "U2": 116,
+      "nCells": 21,
+      "pairs": 112
+     },
+     "f80": {
+      "N": 119,
+      "U2": 176,
+      "nCells": 21,
+      "pairs": 171
+     },
+     "f81": {
+      "N": 23,
+      "U2": 14,
+      "nCells": 9,
+      "pairs": 14
+     },
+     "f82": {
+      "N": 74,
+      "U2": 91,
+      "nCells": 16,
+      "pairs": 89
+     },
+     "f83": {
+      "N": 62,
+      "U2": 63,
+      "nCells": 11,
+      "pairs": 62
+     },
+     "f84": {
+      "N": 39,
+      "U2": 41,
+      "nCells": 9,
+      "pairs": 40
+     }
+    },
+    "n1": 483,
+    "pairs": 896,
+    "power": {
+     "1": 0.00782971014339929,
+     "10": 0.3131982414288445,
+     "3": 0.05324441592027464
+    },
+    "sameFrameLosses": 4,
+    "sameFrameWins": 36,
+    "threshold": 31,
+    "twoSidedP": 0.005860745836032825,
+    "variableAUC": 0.6495327102803738,
+    "variableCells": 15,
+    "z": 2.7254319427590556
+   },
+   "first": {
+    "AUC": 0.875,
+    "N": 16,
+    "U2": 14,
+    "byLeaf": [
+     5,
+     0,
+     1
+    ],
+    "cells": 8,
+    "closestBounds": [
+     0,
+     16
+    ],
+    "conditionalVariance": 8.0,
+    "counts": [
+     137,
+     21,
+     296,
+     127
+    ],
+    "examples": {
+     "aligned": [
+      "f76r.33.2",
+      "lkey",
+      "f76r.5.7",
+      "otey"
+     ],
+     "exceptional": [
+      "f75r.33.7",
+      "ltedy",
+      "f75r.45.4",
+      "okedy"
+     ]
+    },
+    "inputN": 581,
+    "leafFlip": 0.15625,
+    "leaveOneLeaf": [
+     0.8333333333333334,
+     1.0
+    ],
+    "leaves": {
+     "f75": {
+      "N": 2,
+      "U2": 0,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f76": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f79": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f80": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f82": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f83": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 8,
+    "pairs": 8,
+    "power": {
+     "1": 0.0078125,
+     "10": 0.46650738487480736,
+     "3": 0.10012817382812501
+    },
+    "sameFrameLosses": 1,
+    "sameFrameWins": 7,
+    "threshold": 7,
+    "twoSidedP": 0.0703125,
+    "variableAUC": 0.875,
+    "variableCells": 8,
+    "z": 2.1213203435596424
+   }
+  },
+  "H1": {
+   "all": {
+    "AUC": 0.5,
+    "N": 3,
+    "U2": 2,
+    "cells": 1,
+    "closestBounds": [
+     2,
+     2
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     5,
+     0,
+     96,
+     62
+    ],
+    "examples": {},
+    "inputN": 163,
+    "leaves": {
+     "f38": {
+      "N": 3,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 2
+     }
+    },
+    "n1": 1,
+    "pairs": 2,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     5,
+     0,
+     84,
+     55
+    ],
+    "examples": {},
+    "inputN": 144,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H2_B_DG": {
+   "all": {
+    "AUC": 0.5,
+    "N": 39,
+    "U2": 26,
+    "byLeaf": [
+     0,
+     8,
+     0
+    ],
+    "cells": 14,
+    "closestBounds": [
+     26,
+     26
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     18,
+     3,
+     221,
+     60
+    ],
+    "examples": {},
+    "inputN": 302,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f26": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 1,
+      "pairs": 4
+     },
+     "f31": {
+      "N": 3,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 2
+     },
+     "f33": {
+      "N": 9,
+      "U2": 6,
+      "nCells": 3,
+      "pairs": 6
+     },
+     "f34": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f39": {
+      "N": 3,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 2
+     },
+     "f43": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f50": {
+      "N": 8,
+      "U2": 5,
+      "nCells": 3,
+      "pairs": 5
+     },
+     "f55": {
+      "N": 8,
+      "U2": 5,
+      "nCells": 3,
+      "pairs": 5
+     }
+    },
+    "n1": 24,
+    "pairs": 26,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     18,
+     3,
+     155,
+     46
+    ],
+    "examples": {},
+    "inputN": 222,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H2_N": {
+   "all": {
+    "AUC": 0.5548780487804879,
+    "N": 107,
+    "U2": 182,
+    "byLeaf": [
+     1,
+     1,
+     0
+    ],
+    "cells": 22,
+    "closestBounds": [
+     140,
+     182
+    ],
+    "conditionalVariance": 121.84615384615384,
+    "counts": [
+     56,
+     4,
+     91,
+     90
+    ],
+    "examples": {
+     "aligned": [
+      "f86v6.18.9",
+      "lkar",
+      "f86v6.9.7",
+      "otar"
+     ]
+    },
+    "inputN": 241,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5642857142857143
+    ],
+    "leaves": {
+     "f85": {
+      "N": 27,
+      "U2": 24,
+      "nCells": 9,
+      "pairs": 24
+     },
+     "f86": {
+      "N": 80,
+      "U2": 158,
+      "nCells": 13,
+      "pairs": 140
+     }
+    },
+    "n1": 52,
+    "pairs": 164,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 18,
+    "threshold": 25,
+    "twoSidedP": 0.2087912087912088,
+    "variableAUC": 0.6875,
+    "variableCells": 1,
+    "z": 1.630671919513827
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     39,
+     3,
+     35,
+     36
+    ],
+    "examples": {},
+    "inputN": 113,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H2_f115r": {
+   "all": {
+    "AUC": 0.5,
+    "N": 8,
+    "U2": 4,
+    "cells": 4,
+    "closestBounds": [
+     4,
+     4
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     1,
+     0,
+     14,
+     8
+    ],
+    "examples": {},
+    "inputN": 23,
+    "leaves": {
+     "f115": {
+      "N": 8,
+      "U2": 4,
+      "nCells": 4,
+      "pairs": 4
+     }
+    },
+    "n1": 4,
+    "pairs": 4,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     1,
+     0,
+     12,
+     4
+    ],
+    "examples": {},
+    "inputN": 17,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H3_B_Q": {
+   "all": {
+    "AUC": 0.5,
+    "N": 25,
+    "U2": 15,
+    "byLeaf": [
+     0,
+     2,
+     0
+    ],
+    "cells": 10,
+    "closestBounds": [
+     15,
+     15
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     10,
+     1,
+     53,
+     32
+    ],
+    "examples": {},
+    "inputN": 96,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f94": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f95": {
+      "N": 23,
+      "U2": 14,
+      "nCells": 9,
+      "pairs": 14
+     }
+    },
+    "n1": 15,
+    "pairs": 15,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     10,
+     1,
+     37,
+     21
+    ],
+    "examples": {},
+    "inputN": 69,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H5_B_FH": {
+   "all": {
+    "AUC": 0.5,
+    "N": 16,
+    "U2": 12,
+    "byLeaf": [
+     0,
+     3,
+     0
+    ],
+    "cells": 4,
+    "closestBounds": [
+     12,
+     12
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     8,
+     0,
+     54,
+     33
+    ],
+    "examples": {},
+    "inputN": 95,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f41": {
+      "N": 7,
+      "U2": 6,
+      "nCells": 1,
+      "pairs": 6
+     },
+     "f48": {
+      "N": 7,
+      "U2": 5,
+      "nCells": 2,
+      "pairs": 5
+     },
+     "f66": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 9,
+    "pairs": 12,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     8,
+     0,
+     40,
+     24
+    ],
+    "examples": {},
+    "inputN": 72,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "S3": {
+   "all": {
+    "AUC": 0.6073825503355704,
+    "N": 1166,
+    "U2": 2172,
+    "byLeaf": [
+     12,
+     0,
+     0
+    ],
+    "cells": 240,
+    "closestBounds": [
+     1262,
+     2197
+    ],
+    "conditionalVariance": 2541.2994459280567,
+    "counts": [
+     407,
+     17,
+     1377,
+     855
+    ],
+    "examples": {
+     "aligned": [
+      "f103r.2.11",
+      "lkeey",
+      "f103r.12.4",
+      "oteey"
+     ],
+     "exceptional": [
+      "f103v.44.10",
+      "lteedy",
+      "f103v.3.10",
+      "okeedy"
+     ]
+    },
+    "inputN": 2656,
+    "leafFlip": 0.00048828125,
+    "leaveOneLeaf": [
+     0.588023088023088,
+     0.6122262773722628
+    ],
+    "leaves": {
+     "f103": {
+      "N": 137,
+      "U2": 159,
+      "nCells": 31,
+      "pairs": 144
+     },
+     "f104": {
+      "N": 80,
+      "U2": 97,
+      "nCells": 20,
+      "pairs": 76
+     },
+     "f105": {
+      "N": 48,
+      "U2": 119,
+      "nCells": 11,
+      "pairs": 95
+     },
+     "f106": {
+      "N": 66,
+      "U2": 63,
+      "nCells": 18,
+      "pairs": 59
+     },
+     "f107": {
+      "N": 147,
+      "U2": 250,
+      "nCells": 28,
+      "pairs": 202
+     },
+     "f108": {
+      "N": 166,
+      "U2": 341,
+      "nCells": 29,
+      "pairs": 288
+     },
+     "f111": {
+      "N": 159,
+      "U2": 542,
+      "nCells": 23,
+      "pairs": 402
+     },
+     "f112": {
+      "N": 72,
+      "U2": 93,
+      "nCells": 18,
+      "pairs": 85
+     },
+     "f113": {
+      "N": 124,
+      "U2": 283,
+      "nCells": 26,
+      "pairs": 235
+     },
+     "f114": {
+      "N": 51,
+      "U2": 67,
+      "nCells": 12,
+      "pairs": 66
+     },
+     "f115": {
+      "N": 35,
+      "U2": 30,
+      "nCells": 11,
+      "pairs": 25
+     },
+     "f116": {
+      "N": 81,
+      "U2": 128,
+      "nCells": 13,
+      "pairs": 111
+     }
+    },
+    "n1": 708,
+    "pairs": 1788,
+    "power": {
+     "1": 0.009747458606696329,
+     "10": 0.9742665849853069,
+     "3": 0.37534608106403183
+    },
+    "sameFrameLosses": 11,
+    "sameFrameWins": 395,
+    "threshold": 130,
+    "twoSidedP": 1.8155776413950127e-16,
+    "variableAUC": 0.6847930702598652,
+    "variableCells": 79,
+    "z": 7.61733934611061
+   },
+   "first": {
+    "AUC": 0.918918918918919,
+    "N": 74,
+    "U2": 68,
+    "byLeaf": [
+     12,
+     0,
+     0
+    ],
+    "cells": 37,
+    "closestBounds": [
+     0,
+     74
+    ],
+    "conditionalVariance": 37.0,
+    "counts": [
+     310,
+     13,
+     494,
+     380
+    ],
+    "examples": {
+     "aligned": [
+      "f103v.45.5",
+      "lkain",
+      "f103v.15.10",
+      "otain"
+     ],
+     "exceptional": [
+      "f107r.6.6",
+      "lteey",
+      "f107r.3.7",
+      "okeey"
+     ]
+    },
+    "inputN": 1197,
+    "leafFlip": 0.00048828125,
+    "leaveOneLeaf": [
+     0.90625,
+     0.9393939393939394
+    ],
+    "leaves": {
+     "f103": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f104": {
+      "N": 10,
+      "U2": 10,
+      "nCells": 5,
+      "pairs": 5
+     },
+     "f105": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f106": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f107": {
+      "N": 8,
+      "U2": 6,
+      "nCells": 4,
+      "pairs": 4
+     },
+     "f108": {
+      "N": 12,
+      "U2": 10,
+      "nCells": 6,
+      "pairs": 6
+     },
+     "f111": {
+      "N": 10,
+      "U2": 10,
+      "nCells": 5,
+      "pairs": 5
+     },
+     "f112": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f113": {
+      "N": 10,
+      "U2": 8,
+      "nCells": 5,
+      "pairs": 5
+     },
+     "f114": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f115": {
+      "N": 8,
+      "U2": 8,
+      "nCells": 4,
+      "pairs": 4
+     },
+     "f116": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 37,
+    "pairs": 37,
+    "power": {
+     "1": 0.007632078602910042,
+     "10": 0.9996814913265059,
+     "3": 0.6909326321892709
+    },
+    "sameFrameLosses": 3,
+    "sameFrameWins": 34,
+    "threshold": 16,
+    "twoSidedP": 1.233129296451807e-07,
+    "variableAUC": 0.918918918918919,
+    "variableCells": 37,
+    "z": 5.0963686064660765
+   }
+  },
+  "S3_A_58": {
+   "all": {
+    "AUC": 0.5,
+    "N": 66,
+    "U2": 86,
+    "cells": 14,
+    "closestBounds": [
+     86,
+     86
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     11,
+     4,
+     113,
+     53
+    ],
+    "examples": {},
+    "inputN": 181,
+    "leaves": {
+     "f58": {
+      "N": 66,
+      "U2": 86,
+      "nCells": 14,
+      "pairs": 86
+     }
+    },
+    "n1": 42,
+    "pairs": 86,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     11,
+     4,
+     49,
+     31
+    ],
+    "examples": {},
+    "inputN": 95,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "fit": {
+   "all": {
+    "AUC": 0.5,
+    "N": 8,
+    "U2": 4,
+    "byLeaf": [
+     0,
+     4,
+     0
+    ],
+    "cells": 4,
+    "closestBounds": [
+     4,
+     4
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     0,
+     1,
+     98,
+     69
+    ],
+    "examples": {},
+    "inputN": 168,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f1": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f13": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f6": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f8": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 4,
+    "pairs": 4,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     0,
+     1,
+     86,
+     61
+    ],
+    "examples": {},
+    "inputN": 148,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  }
+ },
+ "ZL": {
+  "B2": {
+   "all": {
+    "AUC": 0.5138146167557932,
+    "N": 846,
+    "U2": 1153,
+    "byLeaf": [
+     5,
+     3,
+     2
+    ],
+    "cells": 148,
+    "closestBounds": [
+     1063,
+     1172
+    ],
+    "conditionalVariance": 175.33333333333331,
+    "counts": [
+     176,
+     29,
+     1140,
+     390
+    ],
+    "examples": {
+     "aligned": [
+      "f75v.3.9",
+      "lkar",
+      "f75v.48.10",
+      "otar"
+     ],
+     "exceptional": [
+      "f75r.33.7",
+      "ltedy",
+      "f75r.44.3",
+      "okedy"
+     ]
+    },
+    "inputN": 1735,
+    "leafFlip": 0.140625,
+    "leaveOneLeaf": [
+     0.5063224446786091,
+     0.5169029443838604
+    ],
+    "leaves": {
+     "f75": {
+      "N": 90,
+      "U2": 81,
+      "nCells": 15,
+      "pairs": 82
+     },
+     "f76": {
+      "N": 114,
+      "U2": 192,
+      "nCells": 17,
+      "pairs": 173
+     },
+     "f77": {
+      "N": 100,
+      "U2": 205,
+      "nCells": 10,
+      "pairs": 205
+     },
+     "f78": {
+      "N": 58,
+      "U2": 62,
+      "nCells": 12,
+      "pairs": 62
+     },
+     "f79": {
+      "N": 100,
+      "U2": 115,
+      "nCells": 22,
+      "pairs": 111
+     },
+     "f80": {
+      "N": 124,
+      "U2": 185,
+      "nCells": 21,
+      "pairs": 178
+     },
+     "f81": {
+      "N": 31,
+      "U2": 21,
+      "nCells": 9,
+      "pairs": 24
+     },
+     "f82": {
+      "N": 91,
+      "U2": 117,
+      "nCells": 18,
+      "pairs": 115
+     },
+     "f83": {
+      "N": 70,
+      "U2": 70,
+      "nCells": 12,
+      "pairs": 67
+     },
+     "f84": {
+      "N": 68,
+      "U2": 105,
+      "nCells": 12,
+      "pairs": 105
+     }
+    },
+    "n1": 587,
+    "pairs": 1122,
+    "power": {
+     "1": 0.009661252911119377,
+     "10": 0.3493304466585076,
+     "3": 0.06732912788494916
+    },
+    "sameFrameLosses": 9,
+    "sameFrameWins": 40,
+    "threshold": 34,
+    "twoSidedP": 0.01964844953148808,
+    "variableAUC": 0.6076388888888888,
+    "variableCells": 15,
+    "z": 2.3411511256550472
+   },
+   "first": {
+    "AUC": 0.7777777777777778,
+    "N": 18,
+    "U2": 14,
+    "byLeaf": [
+     5,
+     0,
+     2
+    ],
+    "cells": 9,
+    "closestBounds": [
+     0,
+     18
+    ],
+    "conditionalVariance": 9.0,
+    "counts": [
+     133,
+     22,
+     299,
+     142
+    ],
+    "examples": {
+     "aligned": [
+      "f76r.33.2",
+      "lkey",
+      "f76r.5.6",
+      "otey"
+     ],
+     "exceptional": [
+      "f75r.33.7",
+      "ltedy",
+      "f75r.44.3",
+      "okedy"
+     ]
+    },
+    "inputN": 596,
+    "leafFlip": 0.28125,
+    "leaveOneLeaf": [
+     0.7142857142857143,
+     0.875
+    ],
+    "leaves": {
+     "f75": {
+      "N": 2,
+      "U2": 0,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f76": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f79": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f80": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f81": {
+      "N": 2,
+      "U2": 0,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f82": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f83": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 9,
+    "pairs": 9,
+    "power": {
+     "1": 0.00390625,
+     "10": 0.42409761879658264,
+     "3": 0.07508850097656253
+    },
+    "sameFrameLosses": 2,
+    "sameFrameWins": 7,
+    "threshold": 8,
+    "twoSidedP": 0.1796875,
+    "variableAUC": 0.7777777777777778,
+    "variableCells": 9,
+    "z": 1.6666666666666667
+   }
+  },
+  "H1": {
+   "all": {
+    "AUC": 0.5,
+    "N": 4,
+    "U2": 3,
+    "cells": 1,
+    "closestBounds": [
+     3,
+     3
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     3,
+     0,
+     94,
+     54
+    ],
+    "examples": {},
+    "inputN": 151,
+    "leaves": {
+     "f38": {
+      "N": 4,
+      "U2": 3,
+      "nCells": 1,
+      "pairs": 3
+     }
+    },
+    "n1": 1,
+    "pairs": 3,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     3,
+     0,
+     84,
+     45
+    ],
+    "examples": {},
+    "inputN": 132,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H2_B_DG": {
+   "all": {
+    "AUC": 0.5,
+    "N": 68,
+    "U2": 45,
+    "byLeaf": [
+     0,
+     9,
+     0
+    ],
+    "cells": 25,
+    "closestBounds": [
+     45,
+     45
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     21,
+     3,
+     257,
+     80
+    ],
+    "examples": {},
+    "inputN": 361,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f26": {
+      "N": 5,
+      "U2": 6,
+      "nCells": 1,
+      "pairs": 6
+     },
+     "f31": {
+      "N": 5,
+      "U2": 3,
+      "nCells": 2,
+      "pairs": 3
+     },
+     "f33": {
+      "N": 9,
+      "U2": 6,
+      "nCells": 3,
+      "pairs": 6
+     },
+     "f34": {
+      "N": 8,
+      "U2": 5,
+      "nCells": 3,
+      "pairs": 5
+     },
+     "f39": {
+      "N": 5,
+      "U2": 3,
+      "nCells": 2,
+      "pairs": 3
+     },
+     "f43": {
+      "N": 13,
+      "U2": 7,
+      "nCells": 6,
+      "pairs": 7
+     },
+     "f46": {
+      "N": 6,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 4
+     },
+     "f50": {
+      "N": 9,
+      "U2": 6,
+      "nCells": 3,
+      "pairs": 6
+     },
+     "f55": {
+      "N": 8,
+      "U2": 5,
+      "nCells": 3,
+      "pairs": 5
+     }
+    },
+    "n1": 39,
+    "pairs": 45,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     21,
+     3,
+     169,
+     55
+    ],
+    "examples": {},
+    "inputN": 248,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H2_N": {
+   "all": {
+    "AUC": 0.5526315789473685,
+    "N": 119,
+    "U2": 189,
+    "byLeaf": [
+     1,
+     1,
+     0
+    ],
+    "cells": 25,
+    "closestBounds": [
+     150,
+     189
+    ],
+    "conditionalVariance": 105.0,
+    "counts": [
+     53,
+     6,
+     101,
+     93
+    ],
+    "examples": {
+     "aligned": [
+      "f86v6.18.8",
+      "lkar",
+      "f86v6.9.7",
+      "otar"
+     ]
+    },
+    "inputN": 253,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5656934306569343
+    ],
+    "leaves": {
+     "f85": {
+      "N": 36,
+      "U2": 34,
+      "nCells": 10,
+      "pairs": 34
+     },
+     "f86": {
+      "N": 83,
+      "U2": 155,
+      "nCells": 15,
+      "pairs": 137
+     }
+    },
+    "n1": 58,
+    "pairs": 171,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 18,
+    "threshold": 22,
+    "twoSidedP": 0.19230769230769232,
+    "variableAUC": 0.7142857142857143,
+    "variableCells": 1,
+    "z": 1.7566201313073597
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     36,
+     5,
+     39,
+     36
+    ],
+    "examples": {},
+    "inputN": 116,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H2_f115r": {
+   "all": {
+    "AUC": 0.5,
+    "N": 8,
+    "U2": 4,
+    "cells": 4,
+    "closestBounds": [
+     4,
+     4
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     2,
+     0,
+     14,
+     10
+    ],
+    "examples": {},
+    "inputN": 26,
+    "leaves": {
+     "f115": {
+      "N": 8,
+      "U2": 4,
+      "nCells": 4,
+      "pairs": 4
+     }
+    },
+    "n1": 4,
+    "pairs": 4,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     2,
+     0,
+     11,
+     6
+    ],
+    "examples": {},
+    "inputN": 19,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H3_B_Q": {
+   "all": {
+    "AUC": 0.5,
+    "N": 30,
+    "U2": 18,
+    "byLeaf": [
+     0,
+     2,
+     0
+    ],
+    "cells": 12,
+    "closestBounds": [
+     18,
+     18
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     14,
+     0,
+     59,
+     35
+    ],
+    "examples": {},
+    "inputN": 108,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f94": {
+      "N": 4,
+      "U2": 2,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f95": {
+      "N": 26,
+      "U2": 16,
+      "nCells": 10,
+      "pairs": 16
+     }
+    },
+    "n1": 18,
+    "pairs": 18,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     14,
+     0,
+     40,
+     24
+    ],
+    "examples": {},
+    "inputN": 78,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "H5_B_FH": {
+   "all": {
+    "AUC": 0.5,
+    "N": 11,
+    "U2": 6,
+    "byLeaf": [
+     0,
+     2,
+     0
+    ],
+    "cells": 5,
+    "closestBounds": [
+     6,
+     6
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     10,
+     0,
+     62,
+     34
+    ],
+    "examples": {},
+    "inputN": 106,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f48": {
+      "N": 9,
+      "U2": 5,
+      "nCells": 4,
+      "pairs": 5
+     },
+     "f66": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 5,
+    "pairs": 6,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     10,
+     0,
+     45,
+     26
+    ],
+    "examples": {},
+    "inputN": 81,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "S3": {
+   "all": {
+    "AUC": 0.596646942800789,
+    "N": 1249,
+    "U2": 2420,
+    "byLeaf": [
+     12,
+     0,
+     0
+    ],
+    "cells": 258,
+    "closestBounds": [
+     1427,
+     2442
+    ],
+    "conditionalVariance": 3141.924897324897,
+    "counts": [
+     404,
+     21,
+     1535,
+     878
+    ],
+    "examples": {
+     "aligned": [
+      "f103r.2.11",
+      "lkeey",
+      "f103r.11.2",
+      "oteey"
+     ],
+     "exceptional": [
+      "f103v.44.10",
+      "lteedy",
+      "f103v.3.10",
+      "okeedy"
+     ]
+    },
+    "inputN": 2838,
+    "leafFlip": 0.00048828125,
+    "leaveOneLeaf": [
+     0.5773229369720598,
+     0.6014492753623188
+    ],
+    "leaves": {
+     "f103": {
+      "N": 139,
+      "U2": 159,
+      "nCells": 35,
+      "pairs": 142
+     },
+     "f104": {
+      "N": 74,
+      "U2": 83,
+      "nCells": 19,
+      "pairs": 67
+     },
+     "f105": {
+      "N": 56,
+      "U2": 128,
+      "nCells": 14,
+      "pairs": 102
+     },
+     "f106": {
+      "N": 69,
+      "U2": 66,
+      "nCells": 19,
+      "pairs": 62
+     },
+     "f107": {
+      "N": 148,
+      "U2": 234,
+      "nCells": 29,
+      "pairs": 194
+     },
+     "f108": {
+      "N": 202,
+      "U2": 511,
+      "nCells": 32,
+      "pairs": 441
+     },
+     "f111": {
+      "N": 176,
+      "U2": 643,
+      "nCells": 22,
+      "pairs": 489
+     },
+     "f112": {
+      "N": 98,
+      "U2": 122,
+      "nCells": 24,
+      "pairs": 110
+     },
+     "f113": {
+      "N": 116,
+      "U2": 251,
+      "nCells": 24,
+      "pairs": 222
+     },
+     "f114": {
+      "N": 51,
+      "U2": 58,
+      "nCells": 14,
+      "pairs": 57
+     },
+     "f115": {
+      "N": 40,
+      "U2": 34,
+      "nCells": 13,
+      "pairs": 28
+     },
+     "f116": {
+      "N": 80,
+      "U2": 131,
+      "nCells": 13,
+      "pairs": 114
+     }
+    },
+    "n1": 757,
+    "pairs": 2028,
+    "power": {
+     "1": 0.00999077113853746,
+     "10": 0.9542182023270891,
+     "3": 0.32559024858539193
+    },
+    "sameFrameLosses": 8,
+    "sameFrameWins": 400,
+    "threshold": 144,
+    "twoSidedP": 4.4514090748499325e-13,
+    "variableAUC": 0.6739130434782609,
+    "variableCells": 78,
+    "z": 6.993396746634588
+   },
+   "first": {
+    "AUC": 0.9354838709677419,
+    "N": 62,
+    "U2": 58,
+    "byLeaf": [
+     11,
+     1,
+     0
+    ],
+    "cells": 31,
+    "closestBounds": [
+     0,
+     62
+    ],
+    "conditionalVariance": 31.0,
+    "counts": [
+     301,
+     17,
+     553,
+     368
+    ],
+    "examples": {
+     "aligned": [
+      "f103v.45.4",
+      "lkain",
+      "f103v.15.9",
+      "otain"
+     ],
+     "exceptional": [
+      "f108v.1.6",
+      "ltal",
+      "f108v.5.3",
+      "okal"
+     ]
+    },
+    "inputN": 1239,
+    "leafFlip": 0.0009765625,
+    "leaveOneLeaf": [
+     0.9230769230769231,
+     0.9655172413793104
+    ],
+    "leaves": {
+     "f103": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f104": {
+      "N": 6,
+      "U2": 6,
+      "nCells": 3,
+      "pairs": 3
+     },
+     "f105": {
+      "N": 6,
+      "U2": 6,
+      "nCells": 3,
+      "pairs": 3
+     },
+     "f106": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f107": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f108": {
+      "N": 14,
+      "U2": 12,
+      "nCells": 7,
+      "pairs": 7
+     },
+     "f111": {
+      "N": 6,
+      "U2": 6,
+      "nCells": 3,
+      "pairs": 3
+     },
+     "f112": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f113": {
+      "N": 4,
+      "U2": 2,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f114": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f115": {
+      "N": 10,
+      "U2": 10,
+      "nCells": 5,
+      "pairs": 5
+     },
+     "f116": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 31,
+    "pairs": 31,
+    "power": {
+     "1": 0.003326892852783203,
+     "10": 0.9945560002486125,
+     "3": 0.4727310459417628
+    },
+    "sameFrameLosses": 2,
+    "sameFrameWins": 29,
+    "threshold": 16,
+    "twoSidedP": 4.628673195838928e-07,
+    "variableAUC": 0.9354838709677419,
+    "variableCells": 31,
+    "z": 4.849343154722923
+   }
+  },
+  "S3_A_58": {
+   "all": {
+    "AUC": 0.5,
+    "N": 56,
+    "U2": 72,
+    "cells": 13,
+    "closestBounds": [
+     72,
+     72
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     11,
+     4,
+     114,
+     48
+    ],
+    "examples": {},
+    "inputN": 177,
+    "leaves": {
+     "f58": {
+      "N": 56,
+      "U2": 72,
+      "nCells": 13,
+      "pairs": 72
+     }
+    },
+    "n1": 37,
+    "pairs": 72,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     11,
+     4,
+     51,
+     31
+    ],
+    "examples": {},
+    "inputN": 97,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  },
+  "fit": {
+   "all": {
+    "AUC": 0.5,
+    "N": 8,
+    "U2": 4,
+    "byLeaf": [
+     0,
+     4,
+     0
+    ],
+    "cells": 4,
+    "closestBounds": [
+     4,
+     4
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     0,
+     1,
+     96,
+     61
+    ],
+    "examples": {},
+    "inputN": 158,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f1": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f13": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f6": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f8": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 4,
+    "pairs": 4,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     0,
+     1,
+     85,
+     54
+    ],
+    "examples": {},
+    "inputN": 140,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   }
+  }
+ },
+ "shared": {
+  "B2": {
+   "all": {
+    "AUC": 0.5204081632653061,
+    "N": 439,
+    "U2": 459,
+    "byLeaf": [
+     4,
+     6,
+     0
+    ],
+    "cells": 97,
+    "closestBounds": [
+     419,
+     463
+    ],
+    "conditionalVariance": 47.99999999999999,
+    "counts": [
+     110,
+     21,
+     767,
+     250
+    ],
+    "examples": {
+     "aligned": [
+      "f75v.3.9",
+      "lkar",
+      "f75v.48.10",
+      "otar"
+     ],
+     "exceptional": [
+      "f75r.33.7",
+      "ltedy",
+      "f75r.45.4",
+      "okedy"
+     ]
+    },
+    "inputN": 1148,
+    "leafFlip": 0.125,
+    "leaveOneLeaf": [
+     0.5096153846153846,
+     0.524390243902439
+    ],
+    "leaves": {
+     "f75": {
+      "N": 32,
+      "U2": 26,
+      "nCells": 7,
+      "pairs": 26
+     },
+     "f76": {
+      "N": 70,
+      "U2": 88,
+      "nCells": 14,
+      "pairs": 77
+     },
+     "f77": {
+      "N": 59,
+      "U2": 72,
+      "nCells": 9,
+      "pairs": 72
+     },
+     "f78": {
+      "N": 20,
+      "U2": 15,
+      "nCells": 6,
+      "pairs": 15
+     },
+     "f79": {
+      "N": 59,
+      "U2": 71,
+      "nCells": 13,
+      "pairs": 68
+     },
+     "f80": {
+      "N": 59,
+      "U2": 58,
+      "nCells": 13,
+      "pairs": 56
+     },
+     "f81": {
+      "N": 15,
+      "U2": 9,
+      "nCells": 6,
+      "pairs": 9
+     },
+     "f82": {
+      "N": 59,
+      "U2": 61,
+      "nCells": 15,
+      "pairs": 59
+     },
+     "f83": {
+      "N": 43,
+      "U2": 37,
+      "nCells": 9,
+      "pairs": 37
+     },
+     "f84": {
+      "N": 23,
+      "U2": 22,
+      "nCells": 5,
+      "pairs": 22
+     }
+    },
+    "n1": 296,
+    "pairs": 441,
+    "power": {
+     "1": 0.007651748971193414,
+     "10": 0.25225666138810227,
+     "3": 0.050147801224438855
+    },
+    "sameFrameLosses": 1,
+    "sameFrameWins": 19,
+    "threshold": 18,
+    "twoSidedP": 0.007651748971193415,
+    "variableAUC": 0.6875,
+    "variableCells": 10,
+    "z": 2.598076211353316
+   },
+   "first": {
+    "AUC": 0.8571428571428571,
+    "N": 14,
+    "U2": 12,
+    "byLeaf": [
+     4,
+     0,
+     1
+    ],
+    "cells": 7,
+    "closestBounds": [
+     0,
+     14
+    ],
+    "conditionalVariance": 7.0,
+    "counts": [
+     91,
+     18,
+     243,
+     113
+    ],
+    "examples": {
+     "aligned": [
+      "f76r.48.3",
+      "lkeedy",
+      "f76r.11.3",
+      "oteedy"
+     ],
+     "exceptional": [
+      "f75r.33.7",
+      "ltedy",
+      "f75r.45.4",
+      "okedy"
+     ]
+    },
+    "inputN": 465,
+    "leafFlip": 0.3125,
+    "leaveOneLeaf": [
+     0.75,
+     1.0
+    ],
+    "leaves": {
+     "f75": {
+      "N": 2,
+      "U2": 0,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f76": {
+      "N": 6,
+      "U2": 6,
+      "nCells": 3,
+      "pairs": 3
+     },
+     "f79": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f80": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f82": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 7,
+    "pairs": 7,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 1,
+    "sameFrameWins": 6,
+    "threshold": 8,
+    "twoSidedP": 0.125,
+    "variableAUC": 0.8571428571428571,
+    "variableCells": 7,
+    "z": 1.889822365046136
+   },
+   "lt": [
+    [
+     "f75r.3.7",
+     "ltain"
+    ],
+    [
+     "f75r.33.7",
+     "ltedy"
+    ],
+    [
+     "f77r.38.7",
+     "ltaiin"
+    ],
+    [
+     "f77v.31.7",
+     "oltedy"
+    ],
+    [
+     "f78v.27.10",
+     "oltar"
+    ],
+    [
+     "f78v.30.8",
+     "oltal"
+    ],
+    [
+     "f79r.26.2",
+     "olteedy"
+    ],
+    [
+     "f80r.15.9",
+     "cheoltain"
+    ],
+    [
+     "f80r.16.9",
+     "saltar"
+    ],
+    [
+     "f80r.21.10",
+     "oltain"
+    ],
+    [
+     "f80r.37.6",
+     "ltalor"
+    ],
+    [
+     "f80r.45.7",
+     "lteey"
+    ],
+    [
+     "f80v.8.1",
+     "olteedy"
+    ],
+    [
+     "f80v.23.1",
+     "polteshol"
+    ],
+    [
+     "f80v.27.7",
+     "oltaiin"
+    ],
+    [
+     "f80v.35.2",
+     "oltain"
+    ],
+    [
+     "f81r.11.4",
+     "oltedy"
+    ],
+    [
+     "f81v.15.9",
+     "ltary"
+    ],
+    [
+     "f82r.17.6",
+     "lteedy"
+    ],
+    [
+     "f82v.36.7",
+     "daltedy"
+    ],
+    [
+     "f83v.19.2",
+     "qolteedy"
+    ]
+   ]
+  },
+  "H1": {
+   "all": {
+    "AUC": 0.5,
+    "N": 3,
+    "U2": 2,
+    "cells": 1,
+    "closestBounds": [
+     2,
+     2
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     2,
+     0,
+     68,
+     45
+    ],
+    "examples": {},
+    "inputN": 115,
+    "leaves": {
+     "f38": {
+      "N": 3,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 2
+     }
+    },
+    "n1": 1,
+    "pairs": 2,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     2,
+     0,
+     61,
+     40
+    ],
+    "examples": {},
+    "inputN": 103,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "lt": []
+  },
+  "H2_B_DG": {
+   "all": {
+    "AUC": 0.5,
+    "N": 22,
+    "U2": 13,
+    "byLeaf": [
+     0,
+     7,
+     0
+    ],
+    "cells": 9,
+    "closestBounds": [
+     13,
+     13
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     13,
+     3,
+     150,
+     38
+    ],
+    "examples": {},
+    "inputN": 204,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f26": {
+      "N": 3,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 2
+     },
+     "f31": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f33": {
+      "N": 3,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 2
+     },
+     "f34": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f43": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f50": {
+      "N": 5,
+      "U2": 3,
+      "nCells": 2,
+      "pairs": 3
+     },
+     "f55": {
+      "N": 5,
+      "U2": 3,
+      "nCells": 2,
+      "pairs": 3
+     }
+    },
+    "n1": 12,
+    "pairs": 13,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     13,
+     3,
+     108,
+     30
+    ],
+    "examples": {},
+    "inputN": 154,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "lt": [
+    [
+     "f33v.7.4",
+     "oltedy"
+    ],
+    [
+     "f34r.2.7",
+     "oltey"
+    ],
+    [
+     "f43v.1.2",
+     "dalteoshy"
+    ]
+   ]
+  },
+  "H2_N": {
+   "all": {
+    "AUC": 0.5588235294117647,
+    "N": 61,
+    "U2": 76,
+    "byLeaf": [
+     1,
+     1,
+     0
+    ],
+    "cells": 15,
+    "closestBounds": [
+     60,
+     76
+    ],
+    "conditionalVariance": 27.428571428571427,
+    "counts": [
+     27,
+     2,
+     60,
+     59
+    ],
+    "examples": {
+     "aligned": [
+      "f86v6.27.2",
+      "lkar",
+      "f86v6.9.7",
+      "otar"
+     ]
+    },
+    "inputN": 148,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5689655172413793
+    ],
+    "leaves": {
+     "f85": {
+      "N": 16,
+      "U2": 10,
+      "nCells": 6,
+      "pairs": 10
+     },
+     "f86": {
+      "N": 45,
+      "U2": 66,
+      "nCells": 9,
+      "pairs": 58
+     }
+    },
+    "n1": 28,
+    "pairs": 68,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 8,
+    "threshold": 9,
+    "twoSidedP": 0.42857142857142855,
+    "variableAUC": 0.75,
+    "variableCells": 1,
+    "z": 1.5275252316519468
+   },
+   "first": {
+    "AUC": 1.0,
+    "N": 2,
+    "U2": 2,
+    "cells": 1,
+    "closestBounds": [
+     0,
+     2
+    ],
+    "conditionalVariance": 1.0,
+    "counts": [
+     21,
+     1,
+     27,
+     24
+    ],
+    "examples": {
+     "aligned": [
+      "f86v6.27.2",
+      "lkar",
+      "f86v6.9.7",
+      "otar"
+     ]
+    },
+    "inputN": 73,
+    "leaves": {
+     "f86": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 1,
+    "pairs": 1,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 1,
+    "threshold": 2,
+    "twoSidedP": 1.0,
+    "variableAUC": 1.0,
+    "variableCells": 1,
+    "z": 1.0
+   },
+   "lt": [
+    [
+     "f86v6.21.4",
+     "olteody"
+    ],
+    [
+     "f86v5.36.7",
+     "oltal"
+    ]
+   ]
+  },
+  "H2_f115r": {
+   "all": {
+    "AUC": 0.5,
+    "N": 6,
+    "U2": 3,
+    "cells": 3,
+    "closestBounds": [
+     3,
+     3
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     1,
+     0,
+     9,
+     6
+    ],
+    "examples": {},
+    "inputN": 16,
+    "leaves": {
+     "f115": {
+      "N": 6,
+      "U2": 3,
+      "nCells": 3,
+      "pairs": 3
+     }
+    },
+    "n1": 3,
+    "pairs": 3,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     1,
+     0,
+     7,
+     3
+    ],
+    "examples": {},
+    "inputN": 11,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "lt": []
+  },
+  "H3_B_Q": {
+   "all": {
+    "AUC": 0.5,
+    "N": 8,
+    "U2": 5,
+    "byLeaf": [
+     0,
+     2,
+     0
+    ],
+    "cells": 3,
+    "closestBounds": [
+     5,
+     5
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     6,
+     0,
+     34,
+     15
+    ],
+    "examples": {},
+    "inputN": 55,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f94": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f95": {
+      "N": 6,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 4
+     }
+    },
+    "n1": 5,
+    "pairs": 5,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     6,
+     0,
+     28,
+     13
+    ],
+    "examples": {},
+    "inputN": 47,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "lt": []
+  },
+  "H5_B_FH": {
+   "all": {
+    "AUC": 0.5,
+    "N": 4,
+    "U2": 2,
+    "cells": 2,
+    "closestBounds": [
+     2,
+     2
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     5,
+     0,
+     32,
+     18
+    ],
+    "examples": {},
+    "inputN": 55,
+    "leaves": {
+     "f48": {
+      "N": 4,
+      "U2": 2,
+      "nCells": 2,
+      "pairs": 2
+     }
+    },
+    "n1": 2,
+    "pairs": 2,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     5,
+     0,
+     27,
+     14
+    ],
+    "examples": {},
+    "inputN": 46,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "lt": []
+  },
+  "S3": {
+   "all": {
+    "AUC": 0.6024915062287656,
+    "N": 646,
+    "U2": 1064,
+    "byLeaf": [
+     10,
+     2,
+     0
+    ],
+    "cells": 146,
+    "closestBounds": [
+     614,
+     1072
+    ],
+    "conditionalVariance": 968.6187459599224,
+    "counts": [
+     265,
+     10,
+     991,
+     515
+    ],
+    "examples": {
+     "aligned": [
+      "f103r.2.11",
+      "lkeey",
+      "f103r.12.4",
+      "oteey"
+     ],
+     "exceptional": [
+      "f103v.44.10",
+      "lteedy",
+      "f103v.3.10",
+      "okeedy"
+     ]
+    },
+    "inputN": 1781,
+    "leafFlip": 0.001953125,
+    "leaveOneLeaf": [
+     0.5780346820809249,
+     0.6088534107402032
+    ],
+    "leaves": {
+     "f103": {
+      "N": 76,
+      "U2": 65,
+      "nCells": 22,
+      "pairs": 62
+     },
+     "f104": {
+      "N": 46,
+      "U2": 53,
+      "nCells": 11,
+      "pairs": 43
+     },
+     "f105": {
+      "N": 36,
+      "U2": 83,
+      "nCells": 9,
+      "pairs": 65
+     },
+     "f106": {
+      "N": 24,
+      "U2": 22,
+      "nCells": 8,
+      "pairs": 18
+     },
+     "f107": {
+      "N": 67,
+      "U2": 92,
+      "nCells": 16,
+      "pairs": 76
+     },
+     "f108": {
+      "N": 120,
+      "U2": 225,
+      "nCells": 22,
+      "pairs": 194
+     },
+     "f111": {
+      "N": 78,
+      "U2": 264,
+      "nCells": 11,
+      "pairs": 191
+     },
+     "f112": {
+      "N": 37,
+      "U2": 39,
+      "nCells": 9,
+      "pairs": 34
+     },
+     "f113": {
+      "N": 61,
+      "U2": 109,
+      "nCells": 16,
+      "pairs": 97
+     },
+     "f114": {
+      "N": 30,
+      "U2": 30,
+      "nCells": 8,
+      "pairs": 30
+     },
+     "f115": {
+      "N": 11,
+      "U2": 9,
+      "nCells": 3,
+      "pairs": 9
+     },
+     "f116": {
+      "N": 60,
+      "U2": 73,
+      "nCells": 11,
+      "pairs": 64
+     }
+    },
+    "n1": 389,
+    "pairs": 883,
+    "power": {
+     "1": 0.00907568114573917,
+     "10": 0.7916541815489067,
+     "3": 0.18473266060147855
+    },
+    "sameFrameLosses": 3,
+    "sameFrameWins": 184,
+    "threshold": 81,
+    "twoSidedP": 1.3501351625603196e-09,
+    "variableAUC": 0.6858316221765913,
+    "variableCells": 42,
+    "z": 5.815701933631948
+   },
+   "first": {
+    "AUC": 0.85,
+    "N": 40,
+    "U2": 34,
+    "byLeaf": [
+     9,
+     1,
+     0
+    ],
+    "cells": 20,
+    "closestBounds": [
+     0,
+     40
+    ],
+    "conditionalVariance": 20.0,
+    "counts": [
+     202,
+     9,
+     399,
+     241
+    ],
+    "examples": {
+     "aligned": [
+      "f103r.9.6",
+      "lkaiin",
+      "f103r.10.9",
+      "otaiin"
+     ],
+     "exceptional": [
+      "f103v.44.10",
+      "lteedy",
+      "f103v.3.10",
+      "okeedy"
+     ]
+    },
+    "inputN": 851,
+    "leafFlip": 0.00390625,
+    "leaveOneLeaf": [
+     0.8333333333333334,
+     0.8888888888888888
+    ],
+    "leaves": {
+     "f103": {
+      "N": 6,
+      "U2": 4,
+      "nCells": 3,
+      "pairs": 3
+     },
+     "f104": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f105": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f106": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f107": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f108": {
+      "N": 10,
+      "U2": 8,
+      "nCells": 5,
+      "pairs": 5
+     },
+     "f111": {
+      "N": 4,
+      "U2": 4,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f112": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f113": {
+      "N": 4,
+      "U2": 2,
+      "nCells": 2,
+      "pairs": 2
+     },
+     "f116": {
+      "N": 2,
+      "U2": 2,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 20,
+    "pairs": 20,
+    "power": {
+     "1": 0.0025768280029296875,
+     "10": 0.8978075132658296,
+     "3": 0.22515607726927564
+    },
+    "sameFrameLosses": 3,
+    "sameFrameWins": 17,
+    "threshold": 13,
+    "twoSidedP": 0.0025768280029296875,
+    "variableAUC": 0.85,
+    "variableCells": 20,
+    "z": 3.1304951684997055
+   },
+   "lt": [
+    [
+     "f103v.44.10",
+     "lteedy"
+    ],
+    [
+     "f104v.12.12",
+     "oltedy"
+    ],
+    [
+     "f106r.19.7",
+     "ltal"
+    ],
+    [
+     "f107v.8.8",
+     "ltedy"
+    ],
+    [
+     "f107v.29.9",
+     "ltam"
+    ],
+    [
+     "f108v.1.6",
+     "ltal"
+    ],
+    [
+     "f111r.44.9",
+     "lteeal"
+    ],
+    [
+     "f113v.8.3",
+     "choltar"
+    ],
+    [
+     "f113v.36.9",
+     "lteam"
+    ],
+    [
+     "f113v.49.9",
+     "ltal"
+    ]
+   ]
+  },
+  "S3_A_58": {
+   "all": {
+    "AUC": 0.5,
+    "N": 39,
+    "U2": 41,
+    "cells": 11,
+    "closestBounds": [
+     41,
+     41
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     10,
+     3,
+     71,
+     35
+    ],
+    "examples": {},
+    "inputN": 119,
+    "leaves": {
+     "f58": {
+      "N": 39,
+      "U2": 41,
+      "nCells": 11,
+      "pairs": 41
+     }
+    },
+    "n1": 22,
+    "pairs": 41,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     10,
+     3,
+     34,
+     24
+    ],
+    "examples": {},
+    "inputN": 71,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "lt": [
+    [
+     "f58r.6.8",
+     "choltam"
+    ],
+    [
+     "f58r.7.5",
+     "sholteol"
+    ],
+    [
+     "f58r.27.3",
+     "chaltar"
+    ]
+   ]
+  },
+  "fit": {
+   "all": {
+    "AUC": 0.5,
+    "N": 6,
+    "U2": 3,
+    "byLeaf": [
+     0,
+     3,
+     0
+    ],
+    "cells": 3,
+    "closestBounds": [
+     3,
+     3
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     0,
+     1,
+     75,
+     42
+    ],
+    "examples": {},
+    "inputN": 118,
+    "leafFlip": 1.0,
+    "leaveOneLeaf": [
+     0.5,
+     0.5
+    ],
+    "leaves": {
+     "f13": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f6": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     },
+     "f8": {
+      "N": 2,
+      "U2": 1,
+      "nCells": 1,
+      "pairs": 1
+     }
+    },
+    "n1": 3,
+    "pairs": 3,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "first": {
+    "AUC": null,
+    "N": 0,
+    "U2": 0,
+    "cells": 0,
+    "closestBounds": [
+     0,
+     0
+    ],
+    "conditionalVariance": 0.0,
+    "counts": [
+     0,
+     1,
+     67,
+     36
+    ],
+    "examples": {},
+    "inputN": 104,
+    "leaves": {},
+    "n1": 0,
+    "pairs": 0,
+    "power": {
+     "1": 0.0,
+     "10": 0.0,
+     "3": 0.0
+    },
+    "sameFrameLosses": 0,
+    "sameFrameWins": 0,
+    "threshold": 1,
+    "twoSidedP": 1.0,
+    "variableAUC": null,
+    "variableCells": 0,
+    "z": null
+   },
+   "lt": [
+    [
+     "f17v.9.4",
+     "choltaiin"
+    ]
+   ]
+  }
+ }
+}
