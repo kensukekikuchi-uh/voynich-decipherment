@@ -1,0 +1,3 @@
+# Extra predicted derivative prior to local inspection
+
+Ovid Metamorphoses VII, Medea: aeno / aëno after calido in the botanical transformation episode, to be checked from the witness and not from memory. If aēnum is `lol`, the ordinary dative/ablative alternative aēnō (direct h-omission, n = [M], ō = [Ō]) predicts `lain`. Contrast annō with optional [M]=nn. Inspect the distribution of this single transfer among all named labels and paragraph text under the same rules. No further omitted consonants. Even exact pairings would require an independent object and agreement; a proceeding e.g. Latin adjective used already in §4 may be checked, never fitted to the manuscript after reading. The proposed alternatives are our own.
