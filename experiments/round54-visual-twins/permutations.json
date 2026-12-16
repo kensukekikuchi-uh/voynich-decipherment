@@ -1,0 +1,697 @@
+{
+  "cross_checks": {
+    "small_matrix_cases": 24,
+    "synthetic_self": {
+      "at_least": 1,
+      "equal": 1,
+      "interval_width_units_1e38": 12,
+      "maximum": "154.62614073851989",
+      "maximum_df": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "minimum": "0.00000000000000",
+      "n_max": 1,
+      "n_max_by_n_correct_registers": {
+        "12": 1
+      },
+      "observed": "154.62614073851989",
+      "observed_df": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "representative_max": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "strict_above": 0,
+      "total": 479001600
+    }
+  },
+  "rows": [
+    {
+      "hit_both": {
+        "count": 479001600,
+        "witness": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "hit_both_incorrect": {
+        "count": 100511168,
+        "witness": [
+          2,
+          1,
+          4,
+          3,
+          6,
+          5,
+          8,
+          7,
+          10,
+          9,
+          12,
+          11
+        ]
+      },
+      "hit_exact": {
+        "count": 479001600,
+        "witness": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "hit_full_folio": {
+        "count": 479001600,
+        "witness": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "hit_stems": {
+        "count": 479001600,
+        "witness": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "preserve_class": false,
+      "rare": {
+        "at_least": 145381704,
+        "equal": 904,
+        "interval_width_units_1e38": 34,
+        "maximum": "180.83953306266008",
+        "maximum_df": [
+          2,
+          2,
+          7,
+          7,
+          9,
+          10,
+          11,
+          12,
+          12,
+          20,
+          20,
+          26,
+          28,
+          32,
+          33,
+          33,
+          33,
+          34,
+          37,
+          37,
+          37,
+          37,
+          38,
+          38,
+          39,
+          39
+        ],
+        "minimum": "2.69209463627026",
+        "n_max": 8,
+        "n_max_by_n_correct_registers": {
+          "1": 8
+        },
+        "observed": "62.15212109838459",
+        "observed_df": [
+          7,
+          7,
+          10,
+          20,
+          20,
+          30,
+          33,
+          38,
+          44,
+          44
+        ],
+        "representative_max": [
+          5,
+          8,
+          9,
+          1,
+          2,
+          10,
+          11,
+          4,
+          3,
+          7,
+          6,
+          12
+        ],
+        "strict_above": 145380800,
+        "total": 479001600
+      },
+      "shared_stems": {
+        "at_least": 65696144,
+        "equal": 14136256,
+        "maximum": 155,
+        "minimum": 99,
+        "n_max": 8,
+        "n_max_by_n_correct_registers": {
+          "2": 8
+        },
+        "observed": 133,
+        "representative_max": [
+          10,
+          5,
+          6,
+          2,
+          1,
+          4,
+          7,
+          12,
+          11,
+          9,
+          3,
+          8
+        ],
+        "strict_above": 51559888,
+        "total": 479001600
+      },
+      "shared_terms": {
+        "at_least": 166324424,
+        "equal": 25457792,
+        "maximum": 104,
+        "minimum": 47,
+        "n_max": 8,
+        "n_max_by_n_correct_registers": {
+          "2": 8
+        },
+        "observed": 75,
+        "representative_max": [
+          2,
+          1,
+          6,
+          9,
+          8,
+          10,
+          5,
+          11,
+          3,
+          7,
+          4,
+          12
+        ],
+        "strict_above": 140866632,
+        "total": 479001600
+      },
+      "slot_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "hit_both": {
+        "count": 39916800,
+        "witness": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "hit_both_incorrect": {
+        "count": 7917280,
+        "witness": [
+          2,
+          1,
+          4,
+          3,
+          6,
+          5,
+          9,
+          8,
+          11,
+          12,
+          10
+        ]
+      },
+      "hit_exact": {
+        "count": 39916800,
+        "witness": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "hit_full_folio": {
+        "count": 39916800,
+        "witness": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "hit_stems": {
+        "count": 39916800,
+        "witness": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "preserve_class": false,
+      "rare": {
+        "at_least": 21910720,
+        "equal": 904,
+        "interval_width_units_1e38": 29,
+        "maximum": "156.93135260896498",
+        "maximum_df": [
+          2,
+          2,
+          3,
+          9,
+          11,
+          11,
+          12,
+          19,
+          22,
+          28,
+          32,
+          33,
+          33,
+          34,
+          36,
+          37,
+          37,
+          38,
+          38,
+          39,
+          39,
+          45
+        ],
+        "minimum": "5.38418927254053",
+        "n_max": 8,
+        "n_max_by_n_correct_registers": {
+          "0": 8
+        },
+        "observed": "43.26073332503075",
+        "observed_df": [
+          7,
+          10,
+          20,
+          20,
+          33,
+          38,
+          44
+        ],
+        "representative_max": [
+          8,
+          11,
+          9,
+          1,
+          2,
+          10,
+          4,
+          3,
+          12,
+          6,
+          5
+        ],
+        "strict_above": 21909816,
+        "total": 39916800
+      },
+      "shared_stems": {
+        "at_least": 22606360,
+        "equal": 3298040,
+        "maximum": 129,
+        "minimum": 87,
+        "n_max": 8,
+        "n_max_by_n_correct_registers": {
+          "1": 8
+        },
+        "observed": 107,
+        "representative_max": [
+          10,
+          5,
+          1,
+          2,
+          6,
+          4,
+          12,
+          11,
+          9,
+          3,
+          8
+        ],
+        "strict_above": 19308320,
+        "total": 39916800
+      },
+      "shared_terms": {
+        "at_least": 32048248,
+        "equal": 2577456,
+        "maximum": 86,
+        "minimum": 42,
+        "n_max": 8,
+        "n_max_by_n_correct_registers": {
+          "1": 8
+        },
+        "observed": 59,
+        "representative_max": [
+          2,
+          1,
+          6,
+          9,
+          5,
+          10,
+          11,
+          3,
+          12,
+          4,
+          8
+        ],
+        "strict_above": 29470792,
+        "total": 39916800
+      },
+      "slot_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "hit_both": {
+        "count": 725760,
+        "witness": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "hit_both_incorrect": {
+        "count": 61792,
+        "witness": [
+          2,
+          1,
+          4,
+          3,
+          6,
+          5,
+          11,
+          10,
+          9,
+          12,
+          8
+        ]
+      },
+      "hit_exact": {
+        "count": 725760,
+        "witness": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "hit_full_folio": {
+        "count": 725760,
+        "witness": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "hit_stems": {
+        "count": 725760,
+        "witness": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "preserve_class": true,
+      "rare": {
+        "at_least": 159440,
+        "equal": 256,
+        "interval_width_units_1e38": 29,
+        "maximum": "71.79003994367619",
+        "maximum_df": [
+          7,
+          10,
+          18,
+          20,
+          20,
+          27,
+          28,
+          33,
+          34,
+          37,
+          38,
+          38,
+          39,
+          44
+        ],
+        "minimum": "10.62579713980180",
+        "n_max": 16,
+        "n_max_by_n_correct_registers": {
+          "3": 16
+        },
+        "observed": "43.26073332503075",
+        "observed_df": [
+          7,
+          10,
+          20,
+          20,
+          33,
+          38,
+          44
+        ],
+        "representative_max": [
+          5,
+          8,
+          1,
+          11,
+          2,
+          3,
+          4,
+          9,
+          10,
+          6,
+          12
+        ],
+        "strict_above": 159184,
+        "total": 725760
+      },
+      "shared_stems": {
+        "at_least": 694688,
+        "equal": 28240,
+        "maximum": 125,
+        "minimum": 99,
+        "n_max": 8,
+        "n_max_by_n_correct_registers": {
+          "1": 8
+        },
+        "observed": 107,
+        "representative_max": [
+          11,
+          5,
+          1,
+          2,
+          6,
+          4,
+          12,
+          10,
+          9,
+          3,
+          8
+        ],
+        "strict_above": 666448,
+        "total": 725760
+      },
+      "shared_terms": {
+        "at_least": 605000,
+        "equal": 50808,
+        "maximum": 75,
+        "minimum": 47,
+        "n_max": 40,
+        "n_max_by_n_correct_registers": {
+          "3": 24,
+          "4": 8,
+          "5": 8
+        },
+        "observed": 59,
+        "representative_max": [
+          2,
+          6,
+          8,
+          1,
+          4,
+          5,
+          11,
+          9,
+          10,
+          3,
+          12
+        ],
+        "strict_above": 554192,
+        "total": 725760
+      },
+      "slot_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ]
+}
