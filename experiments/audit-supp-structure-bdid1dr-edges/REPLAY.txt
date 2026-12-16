@@ -1,0 +1,10 @@
+Independent R75 audit replay (text only). Use R75 for the frozen original folder, I for its public inputs (hashes in R75/SOURCES.tsv), R for the IVT root with the original paths, and A for this audit. Python 3.12 and lxml tested. No source corpus, facsimile, or user data have been copied into the packet.
+  (cd "$R75" && sha256sum -c SHA256SUMS)
+  (cd "$A" && sha256sum -c SHA256SUMS)
+  python -B "$A/independent.py" "$R75" "$I" "$R" | cmp "$A/independent.json" -
+Optional original replay into a new directory (never point output at the original):
+  T=$(mktemp -d)
+  python -B "$R75/study.py" --zl "$R/ZL3b-n.txt" --it "$R/calendar/IT2a-n.txt" --rf "$R/calendar/RF1b-er.txt" --ovid "$I/ovid.xml" --plines "$I/pprimary.html" --out "$T"
+  for tab in "$R75"/tables/*.tsv; do cmp "$tab" "$T/$(basename "$tab")"; done
+For image checks use the original EDGE-LOCK.tsv and VISUAL.tsv. I sources are fixed by SHA; recreating the underlying author HTTP page at different dates may not retrieve the same bytes. It is not a valid replay to silently substitute them.
+
