@@ -1,0 +1,12 @@
+# A model of the two candidate hinges, not a historical proof
+
+Using the numbering in Zandbergen's Quire 9 physical description, put the interior-facing surface on a flattened sheet:
+
+    left outer  f67v2 | A | f67v1  || K ||  f68r1 | B | f68r2 | C | f68r3  right outer
+    opposite:   f68v3 | C | f68v2  | B |    f68v1 || K || f67r1 | A | f67r2
+
+The rows run in opposite *physical* directions, as if the unfolded sheet is turned over. B, C mean regular fold boundaries, not every shallow shoulder. The extra line within f68r3/v3 can also be seen and was controlled, not promoted to an extra leaf. K is the present hinge/guard; A is the fold sampled independently on 67r and 67v. The moving of K to A makes a 1-panel side and a folded side with the remaining four panels rather than the present 2+3 panel arrangement. A pale strip/attachment shown in the current Q9 is separate from the five material writing panels.
+
+The old-configuration claim only needs a **possible folding**: fold back the material on the multi-panel side, attach at A while retaining the same inside/outside face of the bifolium, and let the reverse face of the original A-adjoining panel be the outside/end after the turn (f67r1). In that arrangement the mark is on what can become a last-facing verso with the attachment towards its right. The present catalogue recto/verso labels do not switch in this descriptive package; “verso” in the alternative is a page role, not a change to image identification. This shows why the alternative hinge is geometrically attractive; the order in which wings fold over/down or are read is not forced by the marks. A left-first reading or original layout must not be inferred.
+
+Controls f70v1 and f72v1 on Q10 and Q11 have corresponding bottom-right quire marks. With the fixed crease and approximate outside mark extent, f67r1's lower mark is roughly 210 native pixels from A, over 2,000 from K (different shadows, not a physical measurement in mm). Ordinal shapes and historical dates are not assigned by comparison to that distance. Same-location foils remain: an order planned but not executed, post-construction moving of a paper leaf without it being sewn here, later holes made for another operation. Foliation 67/68 shows numbering relative to the present folded configuration according to the descriptive source; neither the putative erased numeral nor timing the older writing against any cut is tested.
