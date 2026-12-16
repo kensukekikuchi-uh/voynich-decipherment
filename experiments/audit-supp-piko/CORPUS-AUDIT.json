@@ -1,0 +1,604 @@
+{
+  "cases": {
+    "allraw": {
+      "candidate_input_sha": "7873cbdb79773707647f7774e47c609a15c9963891ec4726ac7201451b068463",
+      "complete_total": 1124000727777607680000,
+      "independent_witness_score": 12,
+      "locator_input": {
+        "dropped": [
+          190,
+          191,
+          309,
+          310,
+          340,
+          341
+        ],
+        "dropped_without_witness": 6,
+        "n_possible": 303,
+        "selected": 560,
+        "witnesses": 94261
+      },
+      "optimal_keys": 362880,
+      "original_R49": {
+        "pair_denominator": 566,
+        "pair_hits": [
+          [
+            25,
+            5,
+            5
+          ],
+          [
+            26,
+            11,
+            6
+          ]
+        ],
+        "triple_num_den": [
+          0,
+          494
+        ],
+        "word_count": 638
+      },
+      "original_R50": {
+        "pair_denominator": 566,
+        "pair_hits": [
+          [
+            28,
+            5,
+            5
+          ],
+          [
+            28,
+            25,
+            1
+          ],
+          [
+            27,
+            11,
+            6
+          ]
+        ],
+        "triple_num_den": [
+          0,
+          494
+        ],
+        "word_count": 638
+      },
+      "overlap_hit_starts": 2,
+      "positive_same_word_lengths": [
+        178,
+        560
+      ],
+      "positive_whole_rows": {
+        "first": 242,
+        "max": 282,
+        "min": 195,
+        "numerator_566_twopairs": 566,
+        "starting_spans": 384
+      },
+      "visited_nodes": 6267252
+    },
+    "allrev": {
+      "candidate_input_sha": "424d2424277237b4fa631ff0290eb8e18dac881b465b0d98f29d784a7a0f447e",
+      "complete_total": 1124000727777607680000,
+      "independent_witness_score": 11,
+      "locator_input": {
+        "dropped": [
+          193,
+          306,
+          307,
+          343,
+          344
+        ],
+        "dropped_without_witness": 5,
+        "n_possible": 310,
+        "selected": 561,
+        "witnesses": 95956
+      },
+      "optimal_keys": 3643920,
+      "original_R49": {
+        "pair_denominator": 566,
+        "pair_hits": [],
+        "triple_num_den": [
+          0,
+          494
+        ],
+        "word_count": 638
+      },
+      "original_R50": {
+        "pair_denominator": 566,
+        "pair_hits": [],
+        "triple_num_den": [
+          0,
+          494
+        ],
+        "word_count": 638
+      },
+      "overlap_hit_starts": 0,
+      "positive_same_word_lengths": [
+        180,
+        561
+      ],
+      "positive_whole_rows": {
+        "first": 242,
+        "max": 282,
+        "min": 195,
+        "numerator_566_twopairs": 566,
+        "starting_spans": 384
+      },
+      "visited_nodes": 12785700
+    },
+    "cleanraw": {
+      "candidate_input_sha": "c02b4ecaab5ffe881d16987062b5b6667c9566a7fc82015cb3acb7cb2d48935a",
+      "complete_total": 1124000727777607680000,
+      "independent_witness_score": 10,
+      "locator_input": {
+        "dropped": [
+          190,
+          191,
+          309,
+          310,
+          340,
+          341
+        ],
+        "dropped_without_witness": 6,
+        "n_possible": 303,
+        "selected": 560,
+        "witnesses": 87317
+      },
+      "optimal_keys": 1577520,
+      "original_R49": {
+        "pair_denominator": 566,
+        "pair_hits": [],
+        "triple_num_den": [
+          0,
+          494
+        ],
+        "word_count": 638
+      },
+      "original_R50": {
+        "pair_denominator": 566,
+        "pair_hits": [],
+        "triple_num_den": [
+          0,
+          494
+        ],
+        "word_count": 638
+      },
+      "overlap_hit_starts": 0,
+      "positive_same_word_lengths": [
+        171,
+        560
+      ],
+      "positive_whole_rows": {
+        "first": 270,
+        "max": 291,
+        "min": 175,
+        "numerator_566_twopairs": 566,
+        "starting_spans": 1971
+      },
+      "visited_nodes": 9759307
+    },
+    "cleanrev": {
+      "candidate_input_sha": "d61ed1d622fb7879c1ab535367756ed93d63862463c1aff937cecaf5e5a2e57e",
+      "complete_total": 1124000727777607680000,
+      "independent_witness_score": 10,
+      "locator_input": {
+        "dropped": [
+          193,
+          306,
+          307,
+          343,
+          344
+        ],
+        "dropped_without_witness": 5,
+        "n_possible": 306,
+        "selected": 561,
+        "witnesses": 89034
+      },
+      "optimal_keys": 862560,
+      "original_R49": {
+        "pair_denominator": 566,
+        "pair_hits": [],
+        "triple_num_den": [
+          0,
+          494
+        ],
+        "word_count": 638
+      },
+      "original_R50": {
+        "pair_denominator": 566,
+        "pair_hits": [],
+        "triple_num_den": [
+          0,
+          494
+        ],
+        "word_count": 638
+      },
+      "overlap_hit_starts": 0,
+      "positive_same_word_lengths": [
+        168,
+        561
+      ],
+      "positive_whole_rows": {
+        "first": 270,
+        "max": 291,
+        "min": 175,
+        "numerator_566_twopairs": 566,
+        "starting_spans": 1971
+      },
+      "visited_nodes": 13060793
+    }
+  },
+  "files": {
+    "Deuteronomy": [
+      "f446e6bd849a08d9feee4710e37522fe6c727122e4721d85eb2302451c8f8693",
+      34
+    ],
+    "Exodus": [
+      "156fca158d3ba0a21e434af6dd40bad639d5068477aac179dfacd26ab2bfd985",
+      40
+    ],
+    "Genesis": [
+      "6f5ef06d085dd775cbe172adcdb80ec1df65016e666fd6ac5de0cf8691c7dc58",
+      49
+    ],
+    "Leviticus": [
+      "e3bfdb6a20316a7736045bec7fabf92b5b2d10521bea22f575b9258fbb9d9f77",
+      27
+    ],
+    "Numbers": [
+      "cf0f582c9b91d636492ac839383a59516238d7e25e382acb3af4972c4c571c52",
+      36
+    ]
+  },
+  "held_words": 62697,
+  "location_witnesses": {
+    "ב יג": [
+      [
+        "Genesis",
+        1,
+        4,
+        1,
+        60,
+        [
+          2
+        ],
+        [
+          2
+        ],
+        true
+      ],
+      [
+        "Genesis",
+        1,
+        4,
+        1,
+        144,
+        [
+          6
+        ],
+        [
+          6
+        ],
+        true
+      ],
+      [
+        "Genesis",
+        12,
+        1,
+        1,
+        56,
+        [
+          4
+        ],
+        [
+          4
+        ],
+        true
+      ],
+      [
+        "Genesis",
+        12,
+        6,
+        1,
+        130,
+        [
+          3
+        ],
+        [
+          3
+        ],
+        true
+      ],
+      [
+        "Genesis",
+        12,
+        6,
+        1,
+        148,
+        [
+          4
+        ],
+        [
+          4
+        ],
+        true
+      ],
+      [
+        "Genesis",
+        21,
+        33,
+        1,
+        48,
+        [
+          1
+        ],
+        [
+          1
+        ],
+        true
+      ],
+      [
+        "Genesis",
+        24,
+        64,
+        2,
+        192,
+        [
+          11
+        ],
+        [
+          11
+        ],
+        true
+      ],
+      [
+        "Genesis",
+        35,
+        16,
+        1,
+        83,
+        [
+          5
+        ],
+        [
+          5
+        ],
+        true
+      ],
+      [
+        "Genesis",
+        37,
+        2,
+        2,
+        371,
+        [
+          5
+        ],
+        [
+          5
+        ],
+        true
+      ],
+      [
+        "Genesis",
+        48,
+        9,
+        1,
+        62,
+        [
+          1
+        ],
+        [
+          1
+        ],
+        true
+      ],
+      [
+        "Genesis",
+        48,
+        22,
+        3,
+        133,
+        [
+          3
+        ],
+        [
+          3
+        ],
+        true
+      ],
+      [
+        "Genesis",
+        49,
+        10,
+        1,
+        273,
+        [
+          6
+        ],
+        [
+          6
+        ],
+        true
+      ],
+      [
+        "Exodus",
+        3,
+        5,
+        2,
+        67,
+        [
+          2
+        ],
+        [
+          2
+        ],
+        true
+      ],
+      [
+        "Leviticus",
+        2,
+        13,
+        1,
+        79,
+        [
+          4
+        ],
+        [
+          4
+        ],
+        true
+      ],
+      [
+        "Leviticus",
+        2,
+        13,
+        1,
+        188,
+        [
+          6
+        ],
+        [
+          6
+        ],
+        true
+      ],
+      [
+        "Leviticus",
+        19,
+        14,
+        1,
+        50,
+        [
+          3
+        ],
+        [
+          3
+        ],
+        true
+      ],
+      [
+        "Numbers",
+        2,
+        2,
+        1,
+        258,
+        [
+          9
+        ],
+        [
+          9
+        ],
+        true
+      ],
+      [
+        "Numbers",
+        32,
+        42,
+        1,
+        79,
+        [
+          5
+        ],
+        [
+          5
+        ],
+        true
+      ]
+    ],
+    "כח יח": [
+      [
+        "Genesis",
+        32,
+        21,
+        1,
+        12,
+        [
+          1
+        ],
+        [
+          1
+        ],
+        true
+      ],
+      [
+        "Exodus",
+        12,
+        21,
+        2,
+        259,
+        [
+          12
+        ],
+        [
+          12
+        ],
+        true
+      ],
+      [
+        "Exodus",
+        25,
+        1,
+        1,
+        492,
+        [
+          20
+        ],
+        [
+          20
+        ],
+        true
+      ],
+      [
+        "Exodus",
+        25,
+        21,
+        1,
+        248,
+        [
+          8
+        ],
+        [
+          8
+        ],
+        true
+      ],
+      [
+        "Leviticus",
+        23,
+        7,
+        1,
+        817,
+        [
+          23
+        ],
+        [
+          23
+        ],
+        true
+      ]
+    ],
+    "לח יח": [
+      [
+        "Leviticus",
+        20,
+        17,
+        1,
+        144,
+        [
+          9
+        ],
+        [
+          9
+        ],
+        true
+      ]
+    ]
+  },
+  "training_words": {
+    "all": 311915,
+    "clean": 278009
+  }
+}
