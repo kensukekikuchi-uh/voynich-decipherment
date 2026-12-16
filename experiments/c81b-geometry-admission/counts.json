@@ -1,0 +1,142 @@
+{
+  "scope": "Frozen positional ceilings only; no photograph, ink measurement or candidate-level comparison.",
+  "metrics": [
+    "pairs_or_groups",
+    "faces",
+    "paper_proxies_QB",
+    "quire_proxies_Q"
+  ],
+  "W": {
+    "design_floor": {
+      "pairs_or_groups": 100,
+      "quire_proxies_Q": 12
+    },
+    "legacy_replay": {
+      "pairs": 1598,
+      "changed_fourgrams": 12552,
+      "SHA256": "653837e50370d04417604454b4b9acf6f60b23cc9d958f1e213b5d668c7ffc80",
+      "C75_row_SHA256": "5fb8c8be4c08c7f161c9f1b4c72577711bb122f6cc45db71ca0064ea0080c3b4"
+    },
+    "explicit_figure_break_pairs": 174,
+    "tiers": {
+      "transcription": {
+        "counts": [
+          1424,
+          91,
+          23,
+          13
+        ],
+        "meets_count_and_Q_floor": true,
+        "position_SHA256": {
+          "Structure": "d6404eb7e9948654e77ab096f35bf8c3b7cbda67dc222052b0cd7fda52ea6e0e",
+          "Text": "079621680cf26951724eaabf504fc9af5f7d0cb61fd2c7a24d86fb3e558e5096"
+        }
+      },
+      "address": {
+        "counts": [
+          1017,
+          82,
+          23,
+          13
+        ],
+        "meets_count_and_Q_floor": true,
+        "position_SHA256": {
+          "Structure": "a2c896a9dcacc965c0de938b8eeed3cee36cead9e34f019ab397afeb43864ab5",
+          "Text": "59a2c96d41440fd567dfbcc7ac14ff40f67349a05bdc58a5ad8a2f99c0bc67be"
+        }
+      },
+      "size": {
+        "counts": [
+          696,
+          77,
+          22,
+          13
+        ],
+        "meets_count_and_Q_floor": true,
+        "position_SHA256": {
+          "Structure": "358bbce78f6a7cba1f919e53322c3dbe6f5d9ea643503a8d966c66e57cbcdadb",
+          "Text": "b084180dbe9d62cae987d6bf112af37e931035651fe8336782fb6430b555e96a"
+        }
+      },
+      "interior": {
+        "counts": [
+          55,
+          25,
+          9,
+          7
+        ],
+        "meets_count_and_Q_floor": false,
+        "position_SHA256": {
+          "Structure": "e9b9d79391a4bd61f5acfafc82a56a677b40da36dcd224a39cc8a155b3733db1",
+          "Text": "431dedb4dc56c30d7cd012fdb442b9f44e300f7267617cafa2ad8fa182093ae1"
+        }
+      }
+    }
+  },
+  "T": {
+    "design_floor": {
+      "pairs_or_groups": 30,
+      "quire_proxies_Q": 8
+    },
+    "source_denominators": {
+      "all_occurrences": 11805,
+      "cross_locus_face_pair_groups": 152,
+      "locus_only_face_pair_groups": 11459,
+      "raw_face_pair_groups": 11611
+    },
+    "tiers": {
+      "transcription": {
+        "counts": [
+          152,
+          36,
+          16,
+          9
+        ],
+        "meets_count_and_Q_floor": true,
+        "position_SHA256": {
+          "Structure": "cdf82e13b1c69b26fcb20847b3b9664751b1dff635939b6d1e17daf00d3f5c87",
+          "Text": "f5e4efd06bd018601f9ffd637503fd96bfe02012f1f1b90fdcf161990c7aea3b"
+        }
+      },
+      "address": {
+        "counts": [
+          111,
+          33,
+          16,
+          9
+        ],
+        "meets_count_and_Q_floor": true,
+        "position_SHA256": {
+          "Structure": "c1061070dc349b6c5aaac56cc21f5b87c076015ec0a2f0da11c8dd2269bd650f",
+          "Text": "2007e7334f10e1c1a375d279a3e3735eec58ebf1f4b2461b365103ef7f774988"
+        }
+      },
+      "size": {
+        "counts": [
+          87,
+          23,
+          11,
+          6
+        ],
+        "meets_count_and_Q_floor": false,
+        "position_SHA256": {
+          "Structure": "ec6b2c9cb1cfa6ae5857a15f49696e0d2a88f8c6279236736bd375dd3d4a7186",
+          "Text": "2039d40648b29f66a091da9383aef113ad079898085ab1e3f87b064cc769505f"
+        }
+      },
+      "interior": {
+        "counts": [
+          64,
+          19,
+          9,
+          5
+        ],
+        "meets_count_and_Q_floor": false,
+        "position_SHA256": {
+          "Structure": "c2169fd2ee523439e7c2d18c617d9719ef845a346eded0941870f2f11702ccf3",
+          "Text": "6d64bdda51899bdec6510af7cf2db11041a4c5fc3fb4e02246d64fd2d698f572"
+        }
+      }
+    }
+  }
+}
