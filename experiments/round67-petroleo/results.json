@@ -1,0 +1,2531 @@
+{
+  "regex": {
+    "pchdain": "[aeio]*[bfp][aeio]*(?:x|xs|c|g|k|q|t|th|dz|ts)[aeio]*r{1,2}[aeio]*l{1,2}[aeio]*o[aeio]*",
+    "pchdol": "[aeio]*[bfp][aeio]*(?:x|xs|c|g|k|q|t|th|dz|ts)[aeio]*r{1,2}[aeio]*l{1,2}[aeio]*[uvbyo][aeio]*(?:gn|mn|mm|nn|m|n)[aeio]*",
+    "opchdain": "[aeio]*[uvbyo][aeio]*[bfp][aeio]*(?:x|xs|c|g|k|q|t|th|dz|ts)[aeio]*r{1,2}[aeio]*l{1,2}[aeio]*o[aeio]*",
+    "opchdol": "[aeio]*[uvbyo][aeio]*[bfp][aeio]*(?:x|xs|c|g|k|q|t|th|dz|ts)[aeio]*r{1,2}[aeio]*l{1,2}[aeio]*[uvbyo][aeio]*(?:gn|mn|mm|nn|m|n)[aeio]*",
+    "dar": "[aeio]*l{1,2}[aeio]*ar{1,2}[aeio]*"
+  },
+  "test_cases": {
+    "petroleo": [
+      "pchdain"
+    ],
+    "petrolo": [
+      "pchdain"
+    ],
+    "petroleum": [
+      "pchdol"
+    ],
+    "petrolum": [
+      "pchdol"
+    ],
+    "pigrello": [
+      "pchdain"
+    ],
+    "pigrellum": [
+      "pchdol"
+    ],
+    "hilaria": [
+      "dar"
+    ],
+    "halare": [
+      "dar"
+    ],
+    "exhilarat": [],
+    "exhilarando": []
+  },
+  "article_dar": {
+    "f37r": "hālāre",
+    "f115r": "hilaria"
+  },
+  "WW2016": {
+    "regular_heads": {
+      "N": 19622,
+      "ADJ": 9158,
+      "V": 7791
+    },
+    "direct": {
+      "petroleo": [
+        [
+          30362,
+          144,
+          [
+            "N",
+            "2",
+            "0",
+            "DAT",
+            "S",
+            "X"
+          ]
+        ],
+        [
+          30362,
+          145,
+          [
+            "N",
+            "2",
+            "0",
+            "ABL",
+            "S",
+            "X"
+          ]
+        ]
+      ],
+      "petrolo": [],
+      "petroleum": [
+        [
+          30362,
+          154,
+          [
+            "N",
+            "2",
+            "0",
+            "GEN",
+            "P",
+            "X"
+          ]
+        ],
+        [
+          30362,
+          167,
+          [
+            "N",
+            "2",
+            "2",
+            "NOM",
+            "S",
+            "N"
+          ]
+        ],
+        [
+          30362,
+          169,
+          [
+            "N",
+            "2",
+            "2",
+            "VOC",
+            "S",
+            "N"
+          ]
+        ],
+        [
+          30362,
+          171,
+          [
+            "N",
+            "2",
+            "2",
+            "ACC",
+            "S",
+            "N"
+          ]
+        ]
+      ],
+      "petrolum": [],
+      "pigrello": [],
+      "pigrellum": [],
+      "hilaria": [
+        [
+          22201,
+          847,
+          [
+            "ADJ",
+            "3",
+            "0",
+            "NOM",
+            "P",
+            "N",
+            "POS"
+          ]
+        ],
+        [
+          22201,
+          850,
+          [
+            "ADJ",
+            "3",
+            "0",
+            "ACC",
+            "P",
+            "N",
+            "POS"
+          ]
+        ],
+        [
+          22201,
+          852,
+          [
+            "ADJ",
+            "3",
+            "0",
+            "VOC",
+            "P",
+            "N",
+            "POS"
+          ]
+        ],
+        [
+          22203,
+          173,
+          [
+            "N",
+            "2",
+            "0",
+            "NOM",
+            "P",
+            "N"
+          ]
+        ],
+        [
+          22203,
+          174,
+          [
+            "N",
+            "2",
+            "0",
+            "VOC",
+            "P",
+            "N"
+          ]
+        ],
+        [
+          22203,
+          175,
+          [
+            "N",
+            "2",
+            "0",
+            "ACC",
+            "P",
+            "N"
+          ]
+        ]
+      ],
+      "halare": [
+        [
+          21905,
+          972,
+          [
+            "V",
+            "1",
+            "1",
+            "PRES",
+            "PASSIVE",
+            "IND",
+            "2",
+            "S"
+          ]
+        ],
+        [
+          21905,
+          1070,
+          [
+            "V",
+            "1",
+            "1",
+            "PRES",
+            "PASSIVE",
+            "IMP",
+            "2",
+            "S"
+          ]
+        ],
+        [
+          21905,
+          1080,
+          [
+            "V",
+            "1",
+            "1",
+            "PRES",
+            "ACTIVE",
+            "INF",
+            "0",
+            "X"
+          ]
+        ]
+      ],
+      "exhilarat": [
+        [
+          19796,
+          919,
+          [
+            "V",
+            "1",
+            "1",
+            "PRES",
+            "ACTIVE",
+            "IND",
+            "3",
+            "S"
+          ]
+        ]
+      ],
+      "exhilarando": []
+    },
+    "envelope": {
+      "pchdain": {
+        "30362": [
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleo",
+            "inflection": 144,
+            "ending": [
+              "N",
+              "2",
+              "0",
+              "DAT",
+              "S",
+              "X"
+            ]
+          },
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleo",
+            "inflection": 145,
+            "ending": [
+              "N",
+              "2",
+              "0",
+              "ABL",
+              "S",
+              "X"
+            ]
+          }
+        ]
+      },
+      "pchdol": {
+        "30362": [
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleum",
+            "inflection": 154,
+            "ending": [
+              "N",
+              "2",
+              "0",
+              "GEN",
+              "P",
+              "X"
+            ]
+          },
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleum",
+            "inflection": 167,
+            "ending": [
+              "N",
+              "2",
+              "2",
+              "NOM",
+              "S",
+              "N"
+            ]
+          },
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleom",
+            "inflection": 168,
+            "ending": [
+              "N",
+              "2",
+              "2",
+              "NOM",
+              "S",
+              "N"
+            ]
+          },
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleum",
+            "inflection": 169,
+            "ending": [
+              "N",
+              "2",
+              "2",
+              "VOC",
+              "S",
+              "N"
+            ]
+          },
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleum",
+            "inflection": 171,
+            "ending": [
+              "N",
+              "2",
+              "2",
+              "ACC",
+              "S",
+              "N"
+            ]
+          }
+        ]
+      },
+      "opchdain": {},
+      "opchdol": {}
+    },
+    "common_head_ids": {
+      "pchd": [
+        30362
+      ],
+      "opchd": [],
+      "literal_mix": []
+    },
+    "dar_competitors": {
+      "alar": [
+        2415,
+        2416
+      ],
+      "alare": [
+        2415,
+        2416,
+        2428,
+        2432
+      ],
+      "alari": [
+        2428,
+        2429,
+        2432
+      ],
+      "alaria": [
+        2428,
+        2430
+      ],
+      "alariae": [
+        2430
+      ],
+      "alarie": [
+        2429,
+        2430
+      ],
+      "alarii": [
+        2429,
+        2430
+      ],
+      "alario": [
+        2429,
+        2430
+      ],
+      "aleare": [
+        2506
+      ],
+      "aleari": [
+        2506
+      ],
+      "alearia": [
+        2506,
+        2507
+      ],
+      "aleariae": [
+        2507
+      ],
+      "alearie": [
+        2507
+      ],
+      "alearii": [
+        2507
+      ],
+      "aleario": [
+        2507
+      ],
+      "halare": [
+        21905
+      ],
+      "halari": [
+        21905
+      ],
+      "hilara": [
+        22199,
+        22200
+      ],
+      "hilarae": [
+        22200
+      ],
+      "hilare": [
+        22200,
+        22201
+      ],
+      "hilari": [
+        22200,
+        22201,
+        22204
+      ],
+      "hilaria": [
+        22201,
+        22203
+      ],
+      "hilarii": [
+        22203,
+        22204
+      ],
+      "hilario": [
+        22203,
+        22204
+      ],
+      "hilaro": [
+        22199,
+        22200
+      ],
+      "lar": [
+        25314
+      ],
+      "lare": [
+        25312,
+        25313,
+        25314
+      ],
+      "lari": [
+        25312,
+        25313,
+        25314
+      ],
+      "laro": [
+        25312,
+        25313
+      ],
+      "laroe": [
+        25313
+      ],
+      "olear": [
+        28638
+      ],
+      "oleare": [
+        28638
+      ],
+      "olearia": [
+        28644
+      ],
+      "oleariae": [
+        28644
+      ],
+      "olearie": [
+        28643,
+        28644
+      ],
+      "olearii": [
+        28643,
+        28644
+      ],
+      "oleario": [
+        28643,
+        28644
+      ]
+    }
+  },
+  "comparison": {
+    "regular_heads": {
+      "N": 19619,
+      "ADJ": 9159,
+      "V": 7791
+    },
+    "direct": {
+      "petroleo": [
+        [
+          30362,
+          144,
+          [
+            "N",
+            "2",
+            "0",
+            "DAT",
+            "S",
+            "X"
+          ]
+        ],
+        [
+          30362,
+          145,
+          [
+            "N",
+            "2",
+            "0",
+            "ABL",
+            "S",
+            "X"
+          ]
+        ]
+      ],
+      "petrolo": [],
+      "petroleum": [
+        [
+          30362,
+          154,
+          [
+            "N",
+            "2",
+            "0",
+            "GEN",
+            "P",
+            "X"
+          ]
+        ],
+        [
+          30362,
+          167,
+          [
+            "N",
+            "2",
+            "2",
+            "NOM",
+            "S",
+            "N"
+          ]
+        ],
+        [
+          30362,
+          169,
+          [
+            "N",
+            "2",
+            "2",
+            "VOC",
+            "S",
+            "N"
+          ]
+        ],
+        [
+          30362,
+          171,
+          [
+            "N",
+            "2",
+            "2",
+            "ACC",
+            "S",
+            "N"
+          ]
+        ]
+      ],
+      "petrolum": [],
+      "pigrello": [],
+      "pigrellum": [],
+      "hilaria": [
+        [
+          22201,
+          868,
+          [
+            "ADJ",
+            "3",
+            "0",
+            "NOM",
+            "P",
+            "N",
+            "POS"
+          ]
+        ],
+        [
+          22201,
+          871,
+          [
+            "ADJ",
+            "3",
+            "0",
+            "ACC",
+            "P",
+            "N",
+            "POS"
+          ]
+        ],
+        [
+          22201,
+          873,
+          [
+            "ADJ",
+            "3",
+            "0",
+            "VOC",
+            "P",
+            "N",
+            "POS"
+          ]
+        ],
+        [
+          22203,
+          173,
+          [
+            "N",
+            "2",
+            "0",
+            "NOM",
+            "P",
+            "N"
+          ]
+        ],
+        [
+          22203,
+          174,
+          [
+            "N",
+            "2",
+            "0",
+            "VOC",
+            "P",
+            "N"
+          ]
+        ],
+        [
+          22203,
+          175,
+          [
+            "N",
+            "2",
+            "0",
+            "ACC",
+            "P",
+            "N"
+          ]
+        ]
+      ],
+      "halare": [
+        [
+          21905,
+          993,
+          [
+            "V",
+            "1",
+            "1",
+            "PRES",
+            "PASSIVE",
+            "IND",
+            "2",
+            "S"
+          ]
+        ],
+        [
+          21905,
+          1091,
+          [
+            "V",
+            "1",
+            "1",
+            "PRES",
+            "PASSIVE",
+            "IMP",
+            "2",
+            "S"
+          ]
+        ],
+        [
+          21905,
+          1101,
+          [
+            "V",
+            "1",
+            "1",
+            "PRES",
+            "ACTIVE",
+            "INF",
+            "0",
+            "X"
+          ]
+        ]
+      ],
+      "exhilarat": [
+        [
+          19795,
+          940,
+          [
+            "V",
+            "1",
+            "1",
+            "PRES",
+            "ACTIVE",
+            "IND",
+            "3",
+            "S"
+          ]
+        ]
+      ],
+      "exhilarando": []
+    },
+    "envelope": {
+      "pchdain": {
+        "30362": [
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleo",
+            "inflection": 144,
+            "ending": [
+              "N",
+              "2",
+              "0",
+              "DAT",
+              "S",
+              "X"
+            ]
+          },
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleo",
+            "inflection": 145,
+            "ending": [
+              "N",
+              "2",
+              "0",
+              "ABL",
+              "S",
+              "X"
+            ]
+          }
+        ]
+      },
+      "pchdol": {
+        "30362": [
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleum",
+            "inflection": 154,
+            "ending": [
+              "N",
+              "2",
+              "0",
+              "GEN",
+              "P",
+              "X"
+            ]
+          },
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleum",
+            "inflection": 167,
+            "ending": [
+              "N",
+              "2",
+              "2",
+              "NOM",
+              "S",
+              "N"
+            ]
+          },
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleom",
+            "inflection": 168,
+            "ending": [
+              "N",
+              "2",
+              "2",
+              "NOM",
+              "S",
+              "N"
+            ]
+          },
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleum",
+            "inflection": 169,
+            "ending": [
+              "N",
+              "2",
+              "2",
+              "VOC",
+              "S",
+              "N"
+            ]
+          },
+          {
+            "stems": [
+              "petrole",
+              "petrole"
+            ],
+            "pos": [
+              "N",
+              "2",
+              "2",
+              "N"
+            ],
+            "word": "petroleum",
+            "inflection": 171,
+            "ending": [
+              "N",
+              "2",
+              "2",
+              "ACC",
+              "S",
+              "N"
+            ]
+          }
+        ]
+      },
+      "opchdain": {},
+      "opchdol": {}
+    },
+    "common_head_ids": {
+      "pchd": [
+        30362
+      ],
+      "opchd": [],
+      "literal_mix": []
+    },
+    "dar_competitors": {
+      "alar": [
+        2415,
+        2416
+      ],
+      "alare": [
+        2415,
+        2416,
+        2428,
+        2432
+      ],
+      "alari": [
+        2428,
+        2429,
+        2432
+      ],
+      "alaria": [
+        2428,
+        2430
+      ],
+      "alariae": [
+        2430
+      ],
+      "alarie": [
+        2429,
+        2430
+      ],
+      "alarii": [
+        2429,
+        2430
+      ],
+      "alario": [
+        2429,
+        2430
+      ],
+      "aleare": [
+        2506
+      ],
+      "aleari": [
+        2506
+      ],
+      "alearia": [
+        2506,
+        2507
+      ],
+      "aleariae": [
+        2507
+      ],
+      "alearie": [
+        2507
+      ],
+      "alearii": [
+        2507
+      ],
+      "aleario": [
+        2507
+      ],
+      "halare": [
+        21905
+      ],
+      "halari": [
+        21905
+      ],
+      "hilara": [
+        22199,
+        22200
+      ],
+      "hilarae": [
+        22200
+      ],
+      "hilare": [
+        22200,
+        22201
+      ],
+      "hilari": [
+        22200,
+        22201,
+        22204
+      ],
+      "hilaria": [
+        22201,
+        22203
+      ],
+      "hilarii": [
+        22203,
+        22204
+      ],
+      "hilario": [
+        22203,
+        22204
+      ],
+      "hilaro": [
+        22199,
+        22200
+      ],
+      "lar": [
+        25314
+      ],
+      "lare": [
+        25312,
+        25313,
+        25314
+      ],
+      "lari": [
+        25312,
+        25313,
+        25314
+      ],
+      "laro": [
+        25312,
+        25313
+      ],
+      "laroe": [
+        25313
+      ],
+      "olear": [
+        28638
+      ],
+      "oleare": [
+        28638
+      ],
+      "olearia": [
+        28644
+      ],
+      "oleariae": [
+        28644
+      ],
+      "olearie": [
+        28643,
+        28644
+      ],
+      "olearii": [
+        28643,
+        28644
+      ],
+      "oleario": [
+        28643,
+        28644
+      ]
+    }
+  },
+  "ell": {
+    "native_ell": [
+      [
+        723,
+        "N 2 N 1 1 F x 0"
+      ],
+      [
+        726,
+        "N 2 N 2 1 M x 0"
+      ],
+      [
+        729,
+        "N 2 N 2 2 N x 0"
+      ]
+    ],
+    "adjective_counterfactual": [
+      [
+        534,
+        "ADJ 1 1 DAT S M POS",
+        "pigrello"
+      ],
+      [
+        535,
+        "ADJ 1 0 ACC S M POS",
+        "pigrellum"
+      ],
+      [
+        536,
+        "ADJ 1 0 ABL S M POS",
+        "pigrello"
+      ],
+      [
+        558,
+        "ADJ 1 1 NOM S N POS",
+        "pigrellum"
+      ],
+      [
+        560,
+        "ADJ 1 1 DAT S N POS",
+        "pigrello"
+      ],
+      [
+        561,
+        "ADJ 1 1 ACC S N POS",
+        "pigrellum"
+      ],
+      [
+        562,
+        "ADJ 1 0 ABL S N POS",
+        "pigrello"
+      ],
+      [
+        563,
+        "ADJ 1 1 VOC S N POS",
+        "pigrellum"
+      ],
+      [
+        662,
+        "ADJ 1 2 DAT S M POS",
+        "pigrello"
+      ],
+      [
+        668,
+        "ADJ 1 2 NOM S N POS",
+        "pigrellum"
+      ],
+      [
+        670,
+        "ADJ 1 2 DAT S N POS",
+        "pigrello"
+      ],
+      [
+        671,
+        "ADJ 1 2 ACC S N POS",
+        "pigrellum"
+      ],
+      [
+        672,
+        "ADJ 1 2 VOC S N POS",
+        "pigrellum"
+      ]
+    ],
+    "word_30362_codes": [
+      "G:post15",
+      "E:uncommon",
+      "K:Calepinus Novus"
+    ]
+  },
+  "source": {
+    "balnea": {
+      "B1t.html": {
+        "n": 75,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B2t.html": {
+        "n": 75,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B3t.html": {
+        "n": 77,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B4t.html": {
+        "n": 74,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B5t.html": {
+        "n": 69,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B6t.html": {
+        "n": 74,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B7t.html": {
+        "n": 70,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B8t.html": {
+        "n": 72,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B9t.html": {
+        "n": 68,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B10t.html": {
+        "n": 67,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B11t.html": {
+        "n": 68,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B12t.html": {
+        "n": 72,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B13t.html": {
+        "n": 79,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B14t.html": {
+        "n": 75,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B15t.html": {
+        "n": 73,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B16t.html": {
+        "n": 67,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B17t.html": {
+        "n": 74,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B18t.html": {
+        "n": 71,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B19t.html": {
+        "n": 77,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B20t.html": {
+        "n": 85,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B21t.html": {
+        "n": 77,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B22t.html": {
+        "n": 76,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B23t.html": {
+        "n": 75,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B24t.html": {
+        "n": 73,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B25t.html": {
+        "n": 74,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B26t.html": {
+        "n": 77,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B27t.html": {
+        "n": 73,
+        "hits": [
+          [
+            9,
+            "olivum."
+          ],
+          [
+            34,
+            "Exhilarat"
+          ],
+          [
+            69,
+            "oleum"
+          ]
+        ],
+        "titles_with_hits": [
+          "Petrus de Ebulo, De Balneis Puteolanis, XXV Petroleo, Olivum"
+        ]
+      },
+      "B28t.html": {
+        "n": 71,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B30t.html": {
+        "n": 76,
+        "hits": [],
+        "titles_with_hits": []
+      },
+      "B35t.html": {
+        "n": 72,
+        "hits": [],
+        "titles_with_hits": []
+      }
+    },
+    "balnea_body_total": 2206,
+    "tractatus_modern_only": [
+      [
+        "1083",
+        "de"
+      ],
+      [
+        "1083",
+        "in"
+      ],
+      [
+        "1083",
+        "in"
+      ]
+    ],
+    "locator": [
+      {
+        "id": "42:0",
+        "token": "opchdain",
+        "x_px": "840.811938571818",
+        "y_px": "1920.2884752230837",
+        "angle_deg": "10"
+      },
+      {
+        "id": "42:1",
+        "token": "otdar",
+        "x_px": "877.4136811873948",
+        "y_px": "1752.671209349306",
+        "angle_deg": "-77.7"
+      },
+      {
+        "id": "42:2",
+        "token": "shed",
+        "x_px": "889.9958361122722",
+        "y_px": "1707.4999687029451",
+        "angle_deg": "-76.7"
+      }
+    ]
+  },
+  "transcription": {
+    "m47fixzl.txt": {
+      "strong": {
+        "loci": 5385,
+        "rosette_alias_loci": {
+          "fRos": 160
+        },
+        "hits": {
+          "pchdain": [],
+          "pchdol": [
+            [
+              "f43v.6",
+              "P0",
+              7,
+              "2",
+              "within",
+              [
+                "otey",
+                "dalorain"
+              ]
+            ],
+            [
+              "f114v.1",
+              "P0",
+              1,
+              "3",
+              "within",
+              [
+                "dar",
+                "chedain"
+              ]
+            ]
+          ],
+          "opchdain": [
+            [
+              "fRos.120",
+              "L0",
+              1,
+              "4",
+              "none",
+              []
+            ],
+            [
+              "f115r.40",
+              "P0",
+              9,
+              "3",
+              "next_line",
+              [
+                "dar",
+                "olchy"
+              ]
+            ]
+          ],
+          "opchdol": []
+        }
+      },
+      "weak_split": {
+        "loci": 5385,
+        "rosette_alias_loci": {
+          "fRos": 160
+        },
+        "hits": {
+          "pchdain": [],
+          "pchdol": [
+            [
+              "f43v.6",
+              "P0",
+              7,
+              "2",
+              "within",
+              [
+                "otey",
+                "dalorain"
+              ]
+            ],
+            [
+              "f114v.1",
+              "P0",
+              1,
+              "3",
+              "within",
+              [
+                "dar",
+                "chedain"
+              ]
+            ]
+          ],
+          "opchdain": [
+            [
+              "fRos.120",
+              "L0",
+              1,
+              "4",
+              "none",
+              []
+            ],
+            [
+              "f115r.40",
+              "P0",
+              10,
+              "3",
+              "next_line",
+              [
+                "dar",
+                "olchy"
+              ]
+            ]
+          ],
+          "opchdol": []
+        }
+      }
+    },
+    "IT2a-n.txt": {
+      "strong": {
+        "loci": 5215,
+        "rosette_alias_loci": {},
+        "hits": {
+          "pchdain": [],
+          "pchdol": [
+            [
+              "f43v.6",
+              "P0",
+              7,
+              "2",
+              "within",
+              [
+                "otey",
+                "dalorain"
+              ]
+            ],
+            [
+              "f114v.1",
+              "P0",
+              1,
+              "3",
+              "within",
+              [
+                "dar",
+                "chedain"
+              ]
+            ]
+          ],
+          "opchdain": [
+            [
+              "f115r.40",
+              "P0",
+              10,
+              "3",
+              "next_line",
+              [
+                "dar",
+                "olchy"
+              ]
+            ]
+          ],
+          "opchdol": []
+        }
+      },
+      "weak_split": {
+        "loci": 5215,
+        "rosette_alias_loci": {},
+        "hits": {
+          "pchdain": [],
+          "pchdol": [
+            [
+              "f43v.6",
+              "P0",
+              7,
+              "2",
+              "within",
+              [
+                "otey",
+                "dalorain"
+              ]
+            ],
+            [
+              "f114v.1",
+              "P0",
+              1,
+              "3",
+              "within",
+              [
+                "dar",
+                "chedain"
+              ]
+            ]
+          ],
+          "opchdain": [
+            [
+              "f115r.40",
+              "P0",
+              10,
+              "3",
+              "next_line",
+              [
+                "dar",
+                "olchy"
+              ]
+            ]
+          ],
+          "opchdol": []
+        }
+      }
+    },
+    "VT0e-n.txt": {
+      "strong": {
+        "loci": 5207,
+        "rosette_alias_loci": {},
+        "hits": {
+          "pchdain": [],
+          "pchdol": [
+            [
+              "f43v.6",
+              "P0",
+              7,
+              "2",
+              "within",
+              [
+                "otey",
+                "dalorain"
+              ]
+            ],
+            [
+              "f114v.1",
+              "P0",
+              1,
+              "3",
+              "within",
+              [
+                "dar",
+                "chedain"
+              ]
+            ]
+          ],
+          "opchdain": [
+            [
+              "f115r.40",
+              "P0",
+              10,
+              "3",
+              "next_line",
+              [
+                "dar",
+                "olchy"
+              ]
+            ]
+          ],
+          "opchdol": []
+        }
+      },
+      "weak_split": {
+        "loci": 5207,
+        "rosette_alias_loci": {},
+        "hits": {
+          "pchdain": [],
+          "pchdol": [
+            [
+              "f43v.6",
+              "P0",
+              7,
+              "2",
+              "within",
+              [
+                "otey",
+                "dalorain"
+              ]
+            ],
+            [
+              "f114v.1",
+              "P0",
+              1,
+              "3",
+              "within",
+              [
+                "dar",
+                "chedain"
+              ]
+            ]
+          ],
+          "opchdain": [
+            [
+              "f115r.40",
+              "P0",
+              10,
+              "3",
+              "next_line",
+              [
+                "dar",
+                "olchy"
+              ]
+            ]
+          ],
+          "opchdol": []
+        }
+      }
+    },
+    "RF1b-e.txt": {
+      "strong": {
+        "loci": 5385,
+        "rosette_alias_loci": {
+          "fRos": 160
+        },
+        "hits": {
+          "pchdain": [],
+          "pchdol": [
+            [
+              "f43v.6",
+              "P0",
+              7,
+              "2",
+              "within",
+              [
+                "otey",
+                "dalorain"
+              ]
+            ],
+            [
+              "f114v.1",
+              "P0",
+              1,
+              "3",
+              "within",
+              [
+                "dar",
+                "chedain"
+              ]
+            ]
+          ],
+          "opchdain": [
+            [
+              "fRos.120",
+              "L0",
+              1,
+              "4",
+              "none",
+              []
+            ],
+            [
+              "f115r.40",
+              "P0",
+              10,
+              "3",
+              "next_line",
+              [
+                "dar",
+                "olchy"
+              ]
+            ]
+          ],
+          "opchdol": []
+        }
+      },
+      "weak_split": {
+        "loci": 5385,
+        "rosette_alias_loci": {
+          "fRos": 160
+        },
+        "hits": {
+          "pchdain": [],
+          "pchdol": [
+            [
+              "f43v.6",
+              "P0",
+              7,
+              "2",
+              "within",
+              [
+                "otey",
+                "dalorain"
+              ]
+            ],
+            [
+              "f114v.1",
+              "P0",
+              1,
+              "3",
+              "within",
+              [
+                "dar",
+                "chedain"
+              ]
+            ]
+          ],
+          "opchdain": [
+            [
+              "fRos.120",
+              "L0",
+              1,
+              "4",
+              "none",
+              []
+            ],
+            [
+              "f115r.40",
+              "P0",
+              10,
+              "3",
+              "next_line",
+              [
+                "dar",
+                "olchy"
+              ]
+            ]
+          ],
+          "opchdol": []
+        }
+      }
+    },
+    "RF1b-er.txt": {
+      "strong": {
+        "loci": 5385,
+        "rosette_alias_loci": {
+          "fRos": 160
+        },
+        "hits": {
+          "pchdain": [],
+          "pchdol": [
+            [
+              "f43v.6",
+              "P0",
+              7,
+              "2",
+              "within",
+              [
+                "otey",
+                "dalorain"
+              ]
+            ],
+            [
+              "f114v.1",
+              "P0",
+              1,
+              "3",
+              "within",
+              [
+                "dar",
+                "chedain"
+              ]
+            ]
+          ],
+          "opchdain": [
+            [
+              "fRos.120",
+              "L0",
+              1,
+              "4",
+              "none",
+              []
+            ],
+            [
+              "f115r.40",
+              "P0",
+              10,
+              "3",
+              "next_line",
+              [
+                "dar",
+                "olchy"
+              ]
+            ]
+          ],
+          "opchdol": []
+        }
+      },
+      "weak_split": {
+        "loci": 5385,
+        "rosette_alias_loci": {
+          "fRos": 160
+        },
+        "hits": {
+          "pchdain": [],
+          "pchdol": [
+            [
+              "f43v.6",
+              "P0",
+              7,
+              "2",
+              "within",
+              [
+                "otey",
+                "dalorain"
+              ]
+            ],
+            [
+              "f114v.1",
+              "P0",
+              1,
+              "3",
+              "within",
+              [
+                "dar",
+                "chedain"
+              ]
+            ]
+          ],
+          "opchdain": [
+            [
+              "fRos.120",
+              "L0",
+              1,
+              "4",
+              "none",
+              []
+            ],
+            [
+              "f115r.40",
+              "P0",
+              10,
+              "3",
+              "next_line",
+              [
+                "dar",
+                "olchy"
+              ]
+            ]
+          ],
+          "opchdol": []
+        }
+      }
+    },
+    "text16e6.evt.gz": {
+      "strong": {
+        "loci": 5214,
+        "rosette_alias_loci": {},
+        "hits": {
+          "pchdain": [],
+          "pchdol": [
+            [
+              "f43v.P.6",
+              "P0",
+              7,
+              "?",
+              "within",
+              [
+                "otey",
+                "dalorain"
+              ]
+            ],
+            [
+              "f114v.P.1",
+              "P0",
+              1,
+              "?",
+              "within",
+              [
+                "dar",
+                "chedain"
+              ]
+            ]
+          ],
+          "opchdain": [
+            [
+              "f115r.P.39",
+              "P0",
+              10,
+              "?",
+              "next_line",
+              [
+                "dar",
+                "olchy"
+              ]
+            ]
+          ],
+          "opchdol": []
+        }
+      },
+      "weak_split": {
+        "loci": 5214,
+        "rosette_alias_loci": {},
+        "hits": {
+          "pchdain": [],
+          "pchdol": [
+            [
+              "f43v.P.6",
+              "P0",
+              7,
+              "?",
+              "within",
+              [
+                "otey",
+                "dalorain"
+              ]
+            ],
+            [
+              "f114v.P.1",
+              "P0",
+              1,
+              "?",
+              "within",
+              [
+                "dar",
+                "chedain"
+              ]
+            ]
+          ],
+          "opchdain": [
+            [
+              "f115r.P.39",
+              "P0",
+              10,
+              "?",
+              "next_line",
+              [
+                "dar",
+                "olchy"
+              ]
+            ]
+          ],
+          "opchdol": []
+        }
+      }
+    }
+  },
+  "controls": {
+    "strong": {
+      "all_stems": [
+        "che",
+        "ched",
+        "cth",
+        "kch",
+        "lch",
+        "ld",
+        "lk",
+        "lkeed",
+        "pch",
+        "pchd",
+        "qok",
+        "tar",
+        "tched",
+        "te"
+      ],
+      "scorable_stems": [
+        "che",
+        "ched",
+        "cth",
+        "kch",
+        "lch",
+        "ld",
+        "lk",
+        "lkeed",
+        "pch",
+        "pchd",
+        "qok",
+        "tar",
+        "tched",
+        "te"
+      ],
+      "successor_dar": {
+        "all": [
+          201,
+          23599
+        ],
+        "Q20": [
+          30,
+          8069
+        ]
+      },
+      "pair_stats": {
+        "all": {
+          "pairs": 427,
+          "same": 2,
+          "dar": 1
+        },
+        "different_face": {
+          "pairs": 419,
+          "same": 2,
+          "dar": 1
+        },
+        "same_hand": {
+          "pairs": 164,
+          "same": 2,
+          "dar": 1
+        },
+        "both_Q20": {
+          "pairs": 15,
+          "same": 1,
+          "dar": 1
+        },
+        "inside_next": {
+          "pairs": 9,
+          "same": 1,
+          "dar": 1
+        },
+        "v_to_next_r": {
+          "pairs": 1,
+          "same": 1,
+          "dar": 1
+        }
+      },
+      "distinct_stem_stats": {
+        "all": {
+          "eligible": 14,
+          "same": 2,
+          "dar": 1
+        },
+        "different_face": {
+          "eligible": 13,
+          "same": 2,
+          "dar": 1
+        },
+        "same_hand": {
+          "eligible": 12,
+          "same": 2,
+          "dar": 1
+        },
+        "both_Q20": {
+          "eligible": 8,
+          "same": 1,
+          "dar": 1
+        },
+        "inside_next": {
+          "eligible": 4,
+          "same": 1,
+          "dar": 1
+        },
+        "v_to_next_r": {
+          "eligible": 1,
+          "same": 1,
+          "dar": 1
+        }
+      },
+      "shared_pairs": [
+        [
+          "pchd",
+          [
+            "dar",
+            "f114v.1",
+            1,
+            "3",
+            "inside",
+            "T"
+          ],
+          [
+            "dar",
+            "f115r.40",
+            9,
+            "3",
+            "next",
+            "T"
+          ]
+        ],
+        [
+          "qok",
+          [
+            "chey",
+            "f77r.9",
+            2,
+            "2",
+            "inside",
+            "M"
+          ],
+          [
+            "chey",
+            "f75r.21",
+            1,
+            "2",
+            "inside",
+            "M"
+          ]
+        ]
+      ]
+    },
+    "no_wrap": {
+      "all_stems": [
+        "che",
+        "ched",
+        "cth",
+        "kch",
+        "lch",
+        "ld",
+        "lk",
+        "lkeed",
+        "pch",
+        "pchd",
+        "qok",
+        "tar",
+        "tched",
+        "te"
+      ],
+      "scorable_stems": [
+        "che",
+        "ched",
+        "cth",
+        "kch",
+        "lch",
+        "ld",
+        "lk",
+        "lkeed",
+        "pch",
+        "qok",
+        "tar",
+        "tched",
+        "te"
+      ],
+      "successor_dar": {
+        "all": [
+          176,
+          21399
+        ],
+        "Q20": [
+          23,
+          7506
+        ]
+      },
+      "pair_stats": {
+        "all": {
+          "pairs": 408,
+          "same": 1
+        },
+        "different_face": {
+          "pairs": 400,
+          "same": 1
+        },
+        "same_hand": {
+          "pairs": 156,
+          "same": 1
+        },
+        "both_Q20": {
+          "pairs": 14
+        }
+      },
+      "distinct_stem_stats": {
+        "all": {
+          "eligible": 13,
+          "same": 1
+        },
+        "different_face": {
+          "eligible": 12,
+          "same": 1
+        },
+        "same_hand": {
+          "eligible": 11,
+          "same": 1
+        },
+        "both_Q20": {
+          "eligible": 7
+        }
+      },
+      "shared_pairs": [
+        [
+          "qok",
+          [
+            "chey",
+            "f77r.9",
+            2,
+            "2",
+            "inside",
+            "M"
+          ],
+          [
+            "chey",
+            "f75r.21",
+            1,
+            "2",
+            "inside",
+            "M"
+          ]
+        ]
+      ]
+    },
+    "no_paragraph_start": {
+      "all_stems": [
+        "che",
+        "ched",
+        "cth",
+        "kch",
+        "lch",
+        "ld",
+        "lk",
+        "lkeed",
+        "pch",
+        "pchd",
+        "qok",
+        "tar",
+        "te"
+      ],
+      "scorable_stems": [
+        "che",
+        "ched",
+        "cth",
+        "kch",
+        "lch",
+        "ld",
+        "lk",
+        "lkeed",
+        "pch",
+        "pchd",
+        "qok",
+        "tar",
+        "te"
+      ],
+      "successor_dar": {
+        "all": [
+          197,
+          23058
+        ],
+        "Q20": [
+          28,
+          7847
+        ]
+      },
+      "pair_stats": {
+        "all": {
+          "pairs": 421,
+          "same": 1
+        },
+        "different_face": {
+          "pairs": 414,
+          "same": 1
+        },
+        "same_hand": {
+          "pairs": 160,
+          "same": 1
+        },
+        "both_Q20": {
+          "pairs": 13
+        },
+        "inside_next": {
+          "pairs": 8
+        }
+      },
+      "distinct_stem_stats": {
+        "all": {
+          "eligible": 13,
+          "same": 1
+        },
+        "different_face": {
+          "eligible": 13,
+          "same": 1
+        },
+        "same_hand": {
+          "eligible": 10,
+          "same": 1
+        },
+        "both_Q20": {
+          "eligible": 6
+        },
+        "inside_next": {
+          "eligible": 4
+        }
+      },
+      "shared_pairs": [
+        [
+          "qok",
+          [
+            "chey",
+            "f77r.9",
+            2,
+            "2",
+            "inside",
+            "M"
+          ],
+          [
+            "chey",
+            "f75r.21",
+            1,
+            "2",
+            "inside",
+            "M"
+          ]
+        ]
+      ]
+    },
+    "weak_split": {
+      "all_stems": [
+        "che",
+        "ched",
+        "cth",
+        "kal",
+        "kch",
+        "lch",
+        "ld",
+        "lk",
+        "lkeed",
+        "pch",
+        "pchd",
+        "qok",
+        "tar",
+        "tched",
+        "te"
+      ],
+      "scorable_stems": [
+        "che",
+        "ched",
+        "cth",
+        "kal",
+        "kch",
+        "lch",
+        "ld",
+        "lk",
+        "lkeed",
+        "pch",
+        "pchd",
+        "qok",
+        "tar",
+        "tched",
+        "te"
+      ],
+      "successor_dar": {
+        "all": [
+          242,
+          29357
+        ],
+        "Q20": [
+          42,
+          10094
+        ]
+      },
+      "pair_stats": {
+        "all": {
+          "pairs": 536,
+          "same": 2,
+          "dar": 1
+        },
+        "different_face": {
+          "pairs": 527,
+          "same": 2,
+          "dar": 1
+        },
+        "same_hand": {
+          "pairs": 202,
+          "same": 2,
+          "dar": 1
+        },
+        "both_Q20": {
+          "pairs": 21,
+          "same": 1,
+          "dar": 1
+        },
+        "inside_next": {
+          "pairs": 11,
+          "same": 1,
+          "dar": 1
+        },
+        "v_to_next_r": {
+          "pairs": 1,
+          "same": 1,
+          "dar": 1
+        }
+      },
+      "distinct_stem_stats": {
+        "all": {
+          "eligible": 15,
+          "same": 2,
+          "dar": 1
+        },
+        "different_face": {
+          "eligible": 14,
+          "same": 2,
+          "dar": 1
+        },
+        "same_hand": {
+          "eligible": 13,
+          "same": 2,
+          "dar": 1
+        },
+        "both_Q20": {
+          "eligible": 9,
+          "same": 1,
+          "dar": 1
+        },
+        "inside_next": {
+          "eligible": 4,
+          "same": 1,
+          "dar": 1
+        },
+        "v_to_next_r": {
+          "eligible": 1,
+          "same": 1,
+          "dar": 1
+        }
+      },
+      "shared_pairs": [
+        [
+          "pchd",
+          [
+            "dar",
+            "f114v.1",
+            1,
+            "3",
+            "inside",
+            "T"
+          ],
+          [
+            "dar",
+            "f115r.40",
+            10,
+            "3",
+            "next",
+            "T"
+          ]
+        ],
+        [
+          "qok",
+          [
+            "chey",
+            "f77r.9",
+            3,
+            "2",
+            "inside",
+            "M"
+          ],
+          [
+            "chey",
+            "f75r.21",
+            1,
+            "2",
+            "inside",
+            "M"
+          ]
+        ]
+      ]
+    }
+  }
+}
