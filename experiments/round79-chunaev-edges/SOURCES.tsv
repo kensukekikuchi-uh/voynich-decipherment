@@ -1,0 +1,17 @@
+role	expected_file_or_scope	source	retained_sha256_or_locator
+research_primary	Methods §§3.4, 4.5, 5.7, 6.5, 9 and Table J.6	https://arxiv.org/html/2612.21159v1	version 1 (13 Dec 2026)
+publication_results	Readme, recipe source, not fresh EM evaluated here	https://gitlab.com/aipetr/markov_rule_mining/-/raw/main/reproduction/fixed199/README.md	Table 6 reported line-edge responsibilities; exact rules specified in paper.
+publication_parameters	Archived explicit source parameters	https://gitlab.com/aipetr/markov_rule_mining/-/raw/main/reproduction/fixed199/recipe.json	Base revision df470466a825701139350479f44262e6f817c8cd plus publication run changes, separate from this test.
+ZL	ZL3b-n.txt	https://www.voynich.nu/data/ZL3b-n.txt	bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+IT	calendar/IT2a-n.txt	https://www.voynich.nu/data/IT2a-n.txt	7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+RF	calendar/RF1b-er.txt	https://www.voynich.nu/data/RF1b-er.txt	eb857a1f353b18983fbc25b954e1bbce227a26d99cefabfda9206ff9b57644d2
+Naibbe	naibbe.txt	https://github.com/greshko/naibbe-cipher/blob/5145f526b52741a6dca14201147f687e62c7162e/encrypted/nathist_output_ciphertext.txt	9cdf2de12f371ac7efdb2e78713f229ada508286c1717758184238a59cd64326
+Naibbe_antecedent	respaced.txt	https://github.com/greshko/naibbe-cipher/blob/5145f526b52741a6dca14201147f687e62c7162e/respaced_plaintext/nathist_pre_encryption_respaced_plaintext.txt	4979b6826c75dd47b90d6c95ac212a34cd3735b1151ca2a524e9d13b4112e93b
+Pliny	pliny.txt	https://github.com/greshko/naibbe-cipher/blob/5145f526b52741a6dca14201147f687e62c7162e/input/examples/nathist_book16.txt	957909f4982f7ff723dfaaf456678f0a131b844a5c2a8130d8ec75a8740397db
+Naibbe_description	Michael A. Greshko, Cryptologia	https://doi.org/10.1080/01611194.2025.2566408	Known published substitution comparator; exact one-for-one lexical calibration rejected by the alignment safeguard.
+Timm	timm.txt	https://github.com/TorstenTimm/SelfCitationTextgenerator/blob/master/executable/generate/generated_text.txt	1e954a17b157e83f04ea21353ba877f70084b828b812fab3944347ac2888dc11
+photo_locations	Allen Glyph Map, public archive	https://simoneresearch.com/research/voynich/explorer/data/	d0b9bf0b7b12f2a62848a83b0c0127555a6d0f0e4b20728249f2d51c1908b02e
+photo_original	Beinecke MS 408, recto / verso IIIF	Yale item ID and pinned crops in PHOTO-LOCATIONS.json	Primary images from Yale separate from auto-placement.
+photo_anonymous	sheet1.png	locally regenerated no new parchment	5825f2cdbba3fc75c29cea3f336550d1ca560a3c155035d7332caec9f0059708
+photo_anonymous	sheet2.png	locally regenerated no new parchment	167b96297c798c309d015d4ec58d0dca189c52614d1932e4e1c9000e0b0829b0
+runtime	CPython 3.12.16	Numpy 2.3.5	matters for the seeded permutation version; no third-party mining/EM code executed.
