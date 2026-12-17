@@ -1,0 +1,17 @@
+'use strict'
+const fs=require('node:fs'),path=require('node:path')
+const check=(v)=>{if(!v)throw Error('record mismatch')}
+check.equal=(u,v)=>check(u===v)
+check.notEqual=(u,v)=>check(u!==v)
+check.deepEqual=(u,v)=>check(JSON.stringify(u)===JSON.stringify(v))
+const s=fs.readFileSync(path.join(__dirname,'expected.jsonl'),'utf8')
+check.equal(require('node:crypto').createHash('sha256').update(s).digest('hex'),'e9c01913c53846143a740f582ce642a7bde5829a99c2eb9fb2ca2431b984d9af')
+const [entry,ref,adj,adv,sig]=JSON.parse(s)
+check(entry[2].includes(ref[0]))
+check.equal(ref[3],'see:'+entry[0])
+check.equal(ref[1],entry[1]);check.equal(adv[1],entry[1]);check.notEqual(adj[1],adv[1])
+check.notEqual(entry[3],adv[3])
+check.deepEqual([entry[4],adj[4],adv[4]],[1,1,0]);check.equal(sig[0],'Athis')
+check.notEqual('gâs'.normalize('NFC'),ref[0].normalize('NFC'))
+check.equal('gâs'.normalize('NFD').replace(/\p{M}/gu,''),ref[0].normalize('NFD').replace(/\p{M}/gu,''))
+console.log('PASS: distinct entries; diacritic stripping is not canonical equivalence')
