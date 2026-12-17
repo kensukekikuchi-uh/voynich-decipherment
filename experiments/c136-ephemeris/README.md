@@ -1,0 +1,24 @@
+# C136-E2 | Four astronomical checks of events associated with f27r
+
+**All four published calendar dates are consistent with their named Mars–Sun angles to within 0.5° under a different astronomical theory.** This does not show that the manuscript specifies the dates. The four examples were already identified. No glyph, illustration, calendar gate, window search, independent source of the years, or semantic interpretation was inferred here.
+
+Source: J. G. Molina, [Prospective Harmonic Transfer Report](https://voynichmanuscriptdecoded.com/research/f27r_Prospective_Harmonic_Transfer_Report.pdf), 11 September 2026, tables 1–2. Its check uses Swiss Ephemeris / Moshier apparent longitudes. This is a second computation of the angular criterion, not a decimal-place replication. All four dates are civil **Julian**, at 00:00 UT. A hit is an absolute error no greater than 0.5° relative to 60°, 90°, 120° or 180° in folded longitude difference, not 3-D sky separation.
+
+|Frozen date and target|Published error, °|Geometric, °|Approximate apparent, °|Qualifying days / consecutive starts|Strictly better days|
+|---|---:|---:|---:|---:|---:|
+|1390-03-21, 60°|0.054917526|0.052125|0.053457|4 / 239|0|
+|1390-09-11, 120°|0.038226756|0.041439|0.036500|5 / 242|0|
+|1410-04-11, 90°|0.035879797|0.036092|0.038531|1 / 44|0|
+|1435-06-15, 120°|0.065682701|0.066818|0.071169|8 / 266|0|
+
+The first window is **constructed** as the 239 consecutive days ending 1390-04-15 from the count and end note, not verified as the original mask. The other spans are 1390-07-20 to 1391-03-18, 1410-03-03 to 1410-04-15, 1435-01-03 to 1435-09-25 (inclusive). The window comparison uses the apparent approximation. None of the days had strictly smaller error than the named event; this does not count ties or certify unique optima. The 1410 window contains only one qualifying day. Neither relative rarity across shifted masks nor prospective prediction is measured here.
+
+## Independent method and scope
+This numerical example credits **IMCCE, Observatoire de Paris**, [VSOP87 data and author README](https://ftp.imcce.fr/pub/ephem/planets/vsop87/), [conditions](https://www.imcce.fr/mentions-legales), Bretagnon & Francou (1988), [A&A 202, 309–315](https://articles.adsabs.harvard.edu/pdf/1988A%26A...202..309B). No institutional software, raw data, coefficient rows or reference coordinates are redistributed. All summation and validation code here was written independently.
+
+Compute full barycentric Cartesian VSOP87E positions in the dynamical J2000 ecliptic frame, using all orders 0 through 5. Convert UT to approximate TT using the [NASA GSFC historical ΔT polynomial](https://eclipse.gsfc.nasa.gov/SEcat5/deltatpoly.html), 500–1600 interval, at the monthly midpoint. Assume TDB≈TT. Compare simultaneous Earth-relative directions, then approximate apparent directions by three iterations of the emission epoch using 499.004783836 s/au, followed by adding the reception-time Earth velocity divided by c to the unit direction (central ±0.01-day derivative). These are not the complete corrections in an apparent-of-date routine: no moving ecliptic, nutation, gravitational deflection or attempt to duplicate Moshier conventions. Unrounded values decide the threshold; differences from the published orbs are under 0.006° in this approximation.
+
+## Replay
+Run `python3 -I -B ephemeris.py INPUT_DIR` here with Python 3.10+ and the user's own authorized local copies of `vsop87.chk`, `VSOP87E.ear`, `VSOP87E.mar`, `VSOP87E.sun`. No downloading or writing. Exact byte sizes and hashes are checked in the program, as are all 54 header blocks and term numbers. The first receipt stopped before coefficient retrieval: the catalog describes 2000 lines for the reference file; those bytes split into 2001 physical lines. The follow-up therefore fixed the byte digest and checked the ten epochs for each of the three bodies instead. This did not change the dates, rounding or tolerances. Both implementations agreed on 90 coordinate comparisons against the standard solutions within 1e−8 au (observed maximum below 5e−11 au), independently sealed the same four output rows, and checked calendar anchors and artificial angles. The common JSON file is compact ASCII plus one LF, SHA-256 b107cc4e83553a8e5c6407a09d2f9928e8435b190e707a24a95eed2ecd4996fe. The reference calculation was also repeated in memory with the same input bytes; the literal end-user filesystem command has not been tested against a separately stored coefficient collection.
+
+Each row: [geometric error in microdegrees, approximate apparent error in microdegrees, geometric flag, apparent flag, window days, hit days, counts for 60/90/120/180 respectively, smallest error in microdegrees, days with strictly smaller error]. No phase-shift count from C136-W is used as a window denominator here.
