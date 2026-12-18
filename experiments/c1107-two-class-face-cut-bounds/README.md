@@ -1,0 +1,25 @@
+# C1107–C1111: one-face error correction is constrained by two different cuts of the illustration-class graph
+
+Use `experiments/c926-class-feature-loss/{README.md,expected.jsonl}` (SHA-256 `6718b8e323bd9bfdcfbc6aefc084d0f38cab92c8401fc065955b160dde3a4672`, `77d0b6eb053046fc67d3438bb9dc5e0d91995f5b9133d3c0c8db3306bedd4390`) and `experiments/c1100-face-error-contrast-vs-additivity/{README.md,expected.jsonl}` (SHA-256 `0b4ddf61fffd456956ae845cdc337d5d5f4db3296ede825e48427587a16cb27d`, `58632a7914b440cca1fa601c39d0eb33b7c34c9070ff6f45ab8532bfce30db65`). C1100–C1106 deliberately assumed exact identical per-face values within each noiseless class-cell group, not merely equal expectations under natural variability. Here apply that same conditional additive model to the full connected part of the archived two-class mixed-cell graph. Its mixed cells are BT, CT and HP, and two parallel H/T supports. Illustration class S is disconnected. No recorded feature, scored group count, actual error or manuscript word is available here.
+
+## C1107: weighted cuts characterize the individual-face fault unit
+
+Give each two-class mixed-cell edge capacity equal to the smaller number of scored faces of its two classes. For two class effects u and v, the minimum number of face values that two additive predictions must differ at in order to have different u–v contrasts is exactly the capacity of a minimum edge cut separating those classes.
+
+To see the lower bound, compare the two class-effect vectors and isolate the classes whose effect shifts by the same amount as u's. Since the u–v contrast changed, v is outside that set. Across each cut edge the two class shifts differ, so the cell intercept cannot keep both group values unchanged. At least the smaller group's face count changes. For sufficiency, choose a minimizing cut, shift every class on one side by one nonzero amount and leave the others fixed. Within each crossing cell adjust its intercept to keep the larger group fixed; in all other mixed or single-class cells keep all face values fixed. The changed count equals the cut capacity. This proof needs the archive's independent cell intercepts and exactly two classes per mixed cell. It does not apply with an arbitrary statistical variance model, or with whole-quire errors instead of individual faces.
+
+## C1108–C1109: different robust contrasts would compete for the same six T faces
+
+Distance at least three is required to uniformly recover a contrast under one arbitrary unknown face replacement in the model. For B–T this distance is the sole BT edge's capacity. Achieving three needs at least three T faces in BT. With six class-T faces in total and at least one T face in each of CT and the two HT supports, this forces a single T face in each HT cell. Hence the parallel HT capacities sum to at most two, and H–T is not robust. Conversely, a sum of at least three in HT needs at least three T faces there; CT still needs one, so BT can have no more than two. **B–T and H–T cannot both be protected against one unknown face error** under any permitted allocation, even though either alone can be protected in an anonymous completion.
+
+B–H incorporates both the BT and parallel-HT cuts. Its distance is the smaller of those cut capacities, so it is always at most two; B–P adds the HP bridge and cannot improve it. Every contrast from C to a different connected class is cut by CT, whose capacity is at most two because the entire C class contains just two faces. For class S versus any other class the cut is empty and the contrast is not identified even without errors. These statements are narrow structural nonidentifiability results, not claims that any actual feature value is wrong.
+
+## C1110–C1111: what more scoring could and could not fix in the same registered cells
+
+If the design is changed only by adding well-registered scored faces **within these same cells**, B–T and H–T both robust would require at least seven class-T faces: three for BT, one for CT, and three split over the HT supports. Protecting all five connected classes' contrasts would require BT, CT and HP each to have capacity at least three and the HT capacities to sum to at least three. This requires at least nine scored T faces and three C faces, at least three and one more than the eligible totals currently reported, respectively. These are necessary class-specific amounts for that constrained augmentation, not a claim those faces exist or an authorization to add material. H/B/P counterparts and frozen valid-feature groups would also have to support the capacities; creating different mixed cells changes the graph and is not covered by these counts.
+
+The noisy-face model assumes exact repeated group values and additive means. The resulting count bounds neither identify an illustration class from text nor produce a manuscript glyph or meaning, and the actual group counts remain unobserved.
+
+`node replay.cjs | diff - expected.jsonl`
+
+The replay uses fixed anonymous class totals and synthetic allowable capacities, checking cuts directly. It does not open images, old source files or source-dependent replays.
