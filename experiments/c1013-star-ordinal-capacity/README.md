@@ -1,0 +1,33 @@
+# C1013–C1018: distinct star labels versus a fixed code for restarted ordinal numbers
+
+The only input is the existing V whole-label aggregate in `experiments/c287-seven-star-label/README.md` (SHA-256 `e6f070a495c9572878dd556d06559a20a753fc6eb21c461fc3416fe1d3b91b0f`) and `expected.jsonl` (SHA-256 `31266ac4a4cf40fb66cd6b0d89038ae9ae4d543cba6926ddd6be6db55d2d7057`). This is an exact capacity test of an explicit ordinal hypothesis. Nothing is reopened or extracted from the original manuscript.
+
+## C1013–C1014: keep the comparison labels and the hypothesized ranks distinct
+
+The archived three panels are on one physical leaf. The individual-star comparison scope is 29, 24 and 10 numbered positions, excluding the separate group and curve. The admitted V counts are 26, 19 and 7, respectively: **52 full recorded label spellings, all distinct**. The remaining 11 positions have no admitted V label here and are not treated as exceptions. Numbering in the archival record is an address, not evidence that those writings express numbers.
+
+Test the following narrow account: each whole recorded label is essentially the fixed spelling of its individual's **ordinal within its own panel**, the local ordinal range restarts at one in every panel, and each position has a distinct ordinal within its panel. The assignment of an ordinal to a physical position is otherwise unconstrained. A reference ordinal receives one deterministic spelling, reused across panels. The question is how many admitted labels could agree with a shared code if the unobserved local ordering were chosen as favorably as possible.
+
+The three admitted ordinal sets must have sizes 26, 19 and 7 in nested ranges of sizes 29, 24 and 10. As anonymous sets, their pairwise intersections are 16–19 for r1/r2, 4–7 for r1/r3, and 2–7 for r2/r3. The three lower endpoints cannot all occur together: attaining both long-panel pair minima puts all three missing long-panel ranks in the middle-short intersection, so that intersection cannot be just two. Their three-way intersection can be zero to seven overall. The tighter joint range depends on the union: when the union contains 26, 27, 28 or 29 ranks, the three-way intersection is respectively 2–7, 1–7, 0–7 or 0–7. To see this, write s for the number of union ranks outside r1. At least two r2/r3 ranks coincide, and at most s of those fall outside r1, so the three-way count is at least max(0,2-s). For sharpness at any allowed three-way count t, give r2 and r3 an intersection of size max(2,t), put max(2,t)-t of r1’s three omissions into that intersection, and the remaining needed outside-r1 union ranks into r2 outside r3. Place the other r1 omissions above r2’s range. This realizes every listed pair of union and triple counts. In particular, the number of cross-panel equal-ordinal but different-spelling pairs is 52 minus union size plus three-way count, and ranges from 23 to 33.
+
+## C1015: one global spelling per ordinal, or two?
+
+At most one of the distinct observed labels can fit each reused ordinal under one fixed spelling. For a particular anonymous roster of admitted ranks, choosing one observed spelling per used index attains this optimistic best. The count of used indices is between 26 and 29. Both endpoints are possible: r1 already has 26, the other two sets can stay within it, or r2 can fill all three ranks r1 lacks. Therefore the restarted one-spelling model would require at least **23 exceptions among the 52 admitted labels**, even in its best anonymous assignment, and the minimum number of exceptions within a particular rank roster could range from 23 to 26.
+
+If instead the model allows **two** spellings per ordinal, no exception is necessary at ranks used once or twice, and exactly one exception is necessary at each rank used in all three panels. Thus the anonymous minimum may be anywhere from **zero to seven**; uniqueness alone cannot rule out this enlarged model. These endpoints cannot be combined freely with a one-spelling cost from a different union size. Allowing more spellings does not confirm a numeral or discover an actual encoded value.
+
+## C1016: unknown starts weaken the negative, but need a large offset range
+
+Allow each panel to have a potentially different integer start, with the difference between the largest and smallest starts at most D. Translate the smallest to zero. The union of the three available intervals has at most 29+D values; as all 52 observed spellings differ, no more than 29+D can fit the single-spelling model. The resulting minimum possible exceptions are at least max(0,23-D), and the new anonymous calculation attains that bound for every D.
+
+One way to see the integer calculation is to create 26, 19 and 7 identical eligibility slots, respectively, for the three panels and match them to distinct integer values in each panel’s interval. For a fixed triple of intervals, the maximum matching is the minimum over panel subsets S of the number of slots outside S plus the size of the interval union inside S. This is the bipartite matching deficiency bound: among any chosen panels, taking all their equally eligible slots maximizes their shortfall. The replay enumerates all relative integer starts up to each tested D. At D=23, the 24-place panel may start at 0, the 10-place panel at 17, and the 29-place panel at 23. Use disjoint admitted ranks 0–18, 19–25 and 26–51, respectively, each within its panel range. At width 23 the ten normalized start triples that can retain all labels are (23,0,s) for s=16 to 19, or (23,m,0) for m=2 to 7, in long/middle/short order. Filling 52 ranks within width 23 requires the longest interval to end at rank 51, explaining its start at 23. Larger allowed widths can reuse a feasible assignment. Thus allowing starts to differ by less than 23 does not fully rescue a one-spelling model, and permitting that width is enough in this permissive rank-only test.
+
+## C1017–C1018: what this does and does not distinguish
+
+All intervals, rank rosters and spellings assigned to indices here are abstract; no actual ordinal or word is recovered. The exclusion applies to the entire recorded label as a deterministic spelling of a restarted numerical index across the three panels. It does not reject an index with an extra prefix or suffix, different conventions between panels, continuous numbering, a name, or a numeric code embedded in only part of the writing. Shared one-star meaning is also not established. No original image, word, digit or line reading is used.
+
+## Replay
+
+`node replay.cjs | diff - expected.jsonl`
+
+The source-free replay only uses the admitted/distinct aggregate and anonymous rank capacities.
