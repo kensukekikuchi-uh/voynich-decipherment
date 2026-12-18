@@ -1,0 +1,25 @@
+# C1083–C1088: dictionary overlap does not supply independent confirmation of a held name
+
+Static inputs: archived `experiments/c371-word-list-and-wrong-anchor/{README.md,expected.jsonl}` (SHA-256 `047b1a882d073c48dd181ac44ac604e1bda3d17790f710b33df2222fc764f3cd`, `6453437fbe750ee2852cc129d4babe0ef400ced451d26f8980b476e2b6117e8e`) and C1076–C1082 at `experiments/c1076-unique-false-dictionary-matches/{README.md,expected.jsonl}` (SHA-256 `1e4c89272df87610e2d225df43823ecc204886c12cdc36ef79825b08aed912f9`, `f6b1166606a85d4ee78077c0340481f23f71e1f8901c2f2652c79cab5e868da2`). C477 and C1076–C1082 verify per-query candidate inclusion across the clean, known-erasure and unmarked-error conditions of the same fixed known-Latin control. This uses only the anonymous outcomes from one digital edition and the verified set constraints. C478 already supplied the clean union comparator as an oracle that adds only the known true answer to D2. That clean candidate set is exactly the same as the union here, since clean D1 returns only the title in each query. Its prior fixed metadata and aggregate in `experiments/c475-layout-options-and-hybrid/{README.md,expected.jsonl}` have SHA-256 `6e7b5ea13b2d25d70c8c5293e64e872cca4c2cf112704d575118b93be8fb1186` and `8f166d22574e45e3adb73822314de9e8a33b1d06e8ff260d5c0c749187c58871`. This is not a new clean score. No original Latin or manuscript input was opened.
+
+## C1083–C1084: clean cases, union and intersection
+
+For each of 45 held queries, D1 (all chapter headings) and D2 (other chapters' ordinary body words) use the **same** E test on different vocabularies. D1 is guaranteed to contain the known target. D2 includes it in only ten cases. In clean E, D1 returns only the correct word in every query. Therefore the clean intersection returns ten known true singletons and no result on 35 queries. In the clean union there is a correct answer in all 45, because D1 supplies it. The two true-with-rivals and four wrong-only D2 cases give six union sets with rivals; the other 39 have the correct word only. Neither dictionary combination gets a second contextual, palaeographic or semantic observation. D1's advantage depends on its guaranteed truth coverage.
+
+## C1085: a false singleton could appear in an intersection after noise
+
+Across the two noise modes D1 has exactly the same candidate set on every query, including a single false candidate edge. D2's sole additional edge from erasure to unmarked error points outside the D1 heading vocabulary, so it cannot enter either intersection. Hence both noisy intersections are identical per query. They contain the ten available correct answers.
+
+Any common wrong edge would have to be the sole D1 false edge. No clean false D2 edge is a D1 heading, and the erasure sets do not change at the ten D2 queries with a true word; thus a common false candidate could occur only at one of the four wrong-only D2 queries whose correct word is unavailable. That would be a wrong **singleton** in the noisy intersection. The anonymous totals establish exactly ten correct singletons and either zero or one wrong singleton, with no ambiguity alongside any true answer. The shared false edge's existence is not determined by the aggregate. An answer repeated between dictionaries and repair settings is therefore not authenticated by the repetition.
+
+## C1086–C1087: union ambiguity changes under different allowable joins
+
+Each noisy union retains the correct answer in every query, from D1. D2 has six queries with false rivals under erasure and seven under unmarked error. The single unknown-mode extra false edge is in a D2 query that previously had no rival. If the D1 false edge is already at an erasure D2 false-active query, the union counts with rivals are (6,7) for erasure and unmarked error. If D1's false edge occurs at the newly affected D2 query, the counts are (7,7). If at some other unaffected D2 query, the counts are (7,8). These are possible paired count outcomes, not observed query joins. If epsilon is the zero-or-one common false edge in the noisy intersection, the total noisy union false-edge counts are exactly 13 minus epsilon under erasure and 14 minus epsilon under unmarked error, by inclusion-exclusion. The erroneous singleton in an intersection, if present, can only occur in the first scenario, because its false D2 edge is already in the erasure set. The replay shows that these alternatives can be made with anonymous sets and the exact recorded edge totals; it does not infer which holds in the archived study.
+
+## C1088: scope
+
+Neither using two dictionaries from the same edition nor repeating a nested repair produces an independent true target. The rest of the evidence is conditional on this control's given first four headings, planted transform and stored true answers, not original language, manuscript content or a verified new reading.
+
+`node replay.cjs | diff - expected.jsonl`
+
+The replay embeds the fixed anonymous margins and constructs artificial candidate sets to check the possible joins. It never runs the old source or includes real words, query identifiers or transcriptions.
