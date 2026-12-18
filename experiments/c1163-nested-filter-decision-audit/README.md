@@ -1,0 +1,25 @@
+# C1163–C1168: tightening an exact filter reduces rivals without independently validating its singletons
+
+Inputs: `experiments/c371-word-list-and-wrong-anchor/{README.md,expected.jsonl}` (SHA-256 `047b1a882d073c48dd181ac44ac604e1bda3d17790f710b33df2222fc764f3cd`, `6453437fbe750ee2852cc129d4babe0ef400ced451d26f8980b476e2b6117e8e`), with the old replay read **statically** for G/E procedure (SHA-256 `b9645afa2234d7b7687ccbe590c39cd951f04441631bd6e9fe3666cc71954f00`), and `experiments/c1076-unique-false-dictionary-matches/{README.md,expected.jsonl}` (SHA-256 `1e4c89272df87610e2d225df43823ecc204886c12cdc36ef79825b08aed912f9`, `f6b1166606a85d4ee78077c0340481f23f71e1f8901c2f2652c79cab5e868da2`). This is the same known-Latin digital edition with the same planted transformation and 45 next-heading queries. The archived G rule checks necessary length and count inequalities, while E imposes the full exact per-class count profile on the same candidate words. The old implementation accepts E only when G also passes, so these are per-query **nested candidate sets**. This is different from the C477 repair-direction comparison and C478 oracle dictionary augmentation.
+
+## C1163–C1164: count queries separately from candidate edges
+
+In D1, the chapter-name dictionary guarantees the true heading. All nine originally rival-bearing G queries become unique correct under E, with other query sets unchanged. In D2 (body words from outside the target chapter) the true heading is in scope for only ten queries. Tightening the filter keeps the true heading in all ten, changes four of six true-with-rivals into unique correct, and turns 18 of the 22 wrong-only responses into empty. It does not correct those 18. The other two true-with-rivals and four wrong-only nonempty sets might or might not shrink. Therefore the recorded change concerns **22 to 28 query sets**, not the 1,688 removed false query-word edges (1,698 down to ten). The 13 originally empty sets remain empty. The archived counts do not identify specific candidate changes.
+
+## C1165: a tighter filter can create a wrong singleton
+
+Among D2 responses under E, C1076 already established one to three wrong singleton answers. E cannot add any wrong candidate, but pruning competing wrong candidates can make a formerly ambiguous wrong-only result uniquely wrong. The aggregate permits zero to three such newly singleton outcomes. More specifically, if c candidate sets changed and s E-wrong singletons existed, then between max(0,c−28+s) and min(s,c−22) of them were newly singleton. Of the six optional set changes beyond the 22 forced ones, a changed E-wrong-singleton case must have had additional competitors in G; the other 6−s optional cases supply the remaining changes. These are anonymous bounds, not recovered query identities or observed ranking outcomes.
+
+## C1166–C1167: sampling an edge is not sampling an answer
+
+Consider a **hypothetical** selection policy: pick a nonempty query uniformly, then pick one returned candidate for that query uniformly. Correct answers are known only for this planted control. Eight D2 E queries have the true word uniquely; the two true-with-rivals share three wrong candidates, necessarily one and two. The policy's expected correctness on nonempty queries is therefore (8+1/2+1/3)/14 = **53/84**. Uniformly sampling an accepted query-word edge instead gives 10/20 = 1/2, and counting every set that contains the true answer gives 10/14. None of these quantities is the measured success rate of a predictor or a probability of a correct manuscript reading.
+
+Under unmarked error the D2 E result instead has seven true-only queries and three true-with-rivals sharing four wrong candidates (1,1,2), for **25/42** under the same uniform-per-query policy. Known erasure leaves this expected correctness unchanged from clean E, even though it adds false edges on true-unavailable queries. Under clean G, four true-only queries and six true-with-rivals share 358 wrong candidates. Convexity of 1/(1+x) for positive integer x gives the smallest sum when counts are as equal as possible (60,60,60,60,59,59) and the largest when concentrated as much as allowed by the available margins (353,1,1,1,1,1). With 32 nonempty queries, this gives the anonymous limits **7501/58560 to 1151/5664**. The extreme allocations need not occur in the actual dictionary; they provide appropriate outer bounds. The E filter has not increased true candidate inclusion: in both clean modes it is 10 of all 45.
+
+## C1168: an independent truth gate is still needed
+
+A unique candidate is not a reference-coverage certificate. For a future empirical evaluation, lock the reference scope and record independently which true answers are in scope before comparing scoring rules. No target with unknown truth can turn this known-edition calibration into a deciphered manuscript word.
+
+`node replay.cjs | diff - expected.jsonl`
+
+The replay uses anonymous archived margins and synthetic integer partitions only. It does not run the original analysis or read source text or manuscript material.
