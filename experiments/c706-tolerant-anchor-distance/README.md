@@ -1,0 +1,26 @@
+# C706–C708: tolerant word-bag answers need more separation than exact answers
+
+This extends the earlier exact-bag result, using C402's two unresolved character classes and C575–C578's conditional two-folio selection. The four original exact true bags are hypothetical and kept fixed; no source word, true bag or key is known. All worked bag examples are artificial.
+
+```sh
+sha256sum -c SHA256SUMS
+node replay.cjs ../c402-anchor-identifiability/expected.jsonl ../c575-folio-erasure/expected.jsonl | diff - expected.jsonl
+```
+
+## C706: one or more unknown letter substitutions inside each otherwise usable answer
+
+Assume each anchor profile class has a fixed target image set and any permutation within that set is an admissible key. In each additional independently supplied word bag, at most e substitutions may occur; length stays fixed, order is ignored and the alphabet is common. The distance between two bags is half their L1 count difference. Their two radius-e sets of possible received bags intersect exactly when their distance is at most 2e: the forward implication is the triangle inequality; the reverse follows by taking a midpoint on a shortest sequence of substitutions.
+
+If two keys differ only by a transposition of letters in one class, in each word their predicted bags have distance equal to the absolute count difference of those two source letters. For any two distinct keys with the same image sets, a moved letter in their relative permutation gives a target coordinate whose count difference is the difference for some same-class pair. Half the total absolute count difference is at least that coordinate difference, by equal length and cancellation of total positive and negative differences. The key pair differs in every such separating word for that moved pair. Thus it is necessary and sufficient, to distinguish every key under the stated noise model, that every within-class source pair has an additional word with count difference greater than 2e.
+
+Add up to s arbitrary erasures at known positions, and up to b unknown word slots that may instead yield an arbitrary wrong bag. A word for which the two keys have distance greater than 2e can be accepted within the letter budget by at most one of them. Two keys can then share an admissible received record exactly if the number of these words is at most s+2b: erase up to s of them, and divide the remaining far words into two groups of up to b, reporting one key's bag on each group's positions, with a permissible midpoint on the others. Therefore every same-class pair must exceed the 2e count-gap threshold on at least s+2b+1 distinct registered slots. For fixed known erased positions, apply the threshold on the retained set and omit s from the bound. The case e=0 reduces to the earlier exact answer criterion. A smaller key family that does not admit all the witness swaps can have different necessary conditions.
+
+## C707: spare target letters change what must be observed
+
+If the allowed target palette for a class is larger than its source set and all injections into that palette are admitted, one source can move to a target letter unused by the former key. The exact bag distance for that one move is its source count. Include the same threshold against zero for each source letter in such a class, in addition to the two-letter differences. Classes have disjoint designated target palettes. If two image sets differ, the contribution of one used-versus-unused target proves the required lower bound, and if the image sets match the permutation argument still applies. This is separate from a letter that is simply absent in one extra word. The replay checks permutation and injection cases and constructs ambiguous noisy observations when the threshold fails.
+
+## C708: what changes for the old conditional f68 two-word plan?
+
+The only exactly distinguishing two-word set in the eligible conditional f68 pool is one A-only type and one B-all-three type, with class sizes two and three. A robust two-word set would also have to be exactly distinguishing, so no different pair becomes an option when each independent answer may contain one unknown letter substitution. In the original pair the A word must now have a count gap of at least three; the B word must have all three pairwise gaps at least three. The smallest three nonnegative integer counts that can do this are 0, 3, 6, totalling nine occurrences just in the three-symbol class (and at least three occurrences in the two-symbol class on its A word). Thus the B word needs length at least nine, not counting any added requirement for other symbols. Length alone is not sufficient. In a single hypothetical word separating both A and B, the two classes need at least twelve total occurrences. For comparison, a robust B word can separate exactly one pair, unlike the nonzero-count-gap masks in the zero-error analysis.
+
+The archived masks and support populations do not give the lengths or the exact count gaps of the actual eligible types. Neither the robust success nor its failure has been established. The additional letter budget is not the old arbitrary wrong-whole-bag case. No manuscript spelling, meaning, material or true answer is established by this calculation.
