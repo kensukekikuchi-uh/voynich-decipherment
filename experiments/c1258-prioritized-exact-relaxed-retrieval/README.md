@@ -1,0 +1,27 @@
+# C1258–C1264: an exact-first selective rule retains five correct known-index decisions
+
+Static inputs only: C247–C248 `experiments/c247-known-herb-names/README.md` and `expected.jsonl` (SHA-256 `dd8f09cf309dcd25625d2da73e5d98e769059a5dd44613587c8a7e6e402f5f68` and `cd8f206a248fcc96d7e6c7c9019834bd12966cc605feda1fdacbe521eb234c60`) and C600 in `experiments/c598-order-recovery-is-not-unique/README.md` (SHA-256 `11a6a2caa9dd238c9342c8c31f08248cb7d63b82a5a6b04904dd02c89edc67ac`). The chapter titles and bodies are from one normalized known Latin edition; all candidate bodies, including the correct one, were already indexed. E is exact normalized matching and S is the archived ending-relaxed matching, with E's candidate set contained in S's for each of the 77 indexed queries. No original source data or old replay is used.
+
+## C1258–C1259: a deterministic priority rule on the existing results
+
+The S-only selective rule answers a query exactly when S gives one candidate. The exact-first rule answers E's single candidate whenever there is one; it abstains when E gives multiple candidates; if E is empty, it answers S's single candidate when present. Because E is nested in S, whenever the S-only rule answers, exact-first also answers the same candidate. Exact-first answers additional queries whenever E provides one candidate and S opens additional alternatives. This need not mean the exact candidate is correct.
+
+E has 32 uniquely correct queries and S has 42. The archived transition already reports five initially unique correct queries that lose uniqueness. Among the queries that become newly unique and correct in S, no E candidate could have survived as a wrong index, so all 15 additions come from E-empty queried chapters. Exact-first retains each of the 32 E unique correct outputs and adds the 15 disjoint S-only correct choices. It therefore answers 47 queries correctly in this fixed reference, exactly five more than S-only. This is an inference from complete transition margins, not a per-label reconstruction. By query-index parity the numbers are 26 correct for odd queries and 21 for even queries, versus 24 and 18 for S-only. The two slices still use the same complete reference index.
+
+## C1260–C1261: bound additional errors rather than assuming exact means true
+
+The two E wrong-only queries lie in the odd slice and share at most three wrong candidate edges, so one or two of them is an E wrong singleton. S has three wrong-only queries, at most three of which are wrong singletons. Therefore exact-first gives one to five wrong responses, and adds zero to two wrong responses compared with S-only. A newly wrong response from exact-first is always a wrong E singleton that S would leave ambiguous, not a reassigned S choice.
+
+The small enumeration in this replay checks error-count possibilities compatible with the published anonymous candidate-set transitions and pair totals. Pick the exact wrong-only row sizes, then choose which of those two rows gains a correct candidate under S, and track which of the old and new wrong-only S rows have exactly one candidate. Other-only transitions follow C600, with the two old wrong-only rows both odd and one even newly wrong-only. Every tested projected count is possible under those aggregate restrictions by filling surplus wrong candidate edges into a row already known to be correct-and-other in the corresponding parity slice, without altering any singleton decisions. The same old E edges remain in S. This is a construction of anonymous row-degree counts; actual candidate indices and real false responses are not enumerated from the text.
+
+## C1262–C1263: five more correct answers do not guarantee higher precision among responses
+
+Let w be S-only's unknown number of wrong responses and a be the newly added wrong responses under exact-first. Among answered queries their precisions are 42/(42+w) and 47/(47+w+a). If a is positive, exact-first precision is strictly lower, since 5w≤15 and 42a≥42. If a is zero, all new decisions are correct. In this benchmark w then must be positive, because exact-first retains at least one E wrong singleton and none of its wrong responses is new. Thus exact-first precision would strictly improve in that case. The archive does not say which case occurs. The five extra correct indexed responses are established from the margins, whereas the false-response and precision outcomes are not. The even-query slice cannot add a wrong singleton because both wrong-only exact queries are odd; its answered precision cannot decline under the staged policy.
+
+For a separately designed additional fallback, the seven S-empty queries provide a small fixed test stratum: they are also E-empty by nesting. An exclusive-trigram rule considered only on those queries can add at most seven correct outputs, with no observed performance here. Do not suppose it disambiguates every S-multiple query, or pool this proposed third step with the already determined exact-first count.
+
+## C1264: limits
+
+The known labels refer to indexed chapters within one edition, not a true folio order or an object label in the manuscript. Wrong index need not mean unrelated topic. The rules index the true body, and the outcome is an aggregate inference on already inspected margins, not a prospective withheld text, cross-edition transfer, a masked test or a manuscript reading.
+
+`node replay.cjs | diff - expected.jsonl`
