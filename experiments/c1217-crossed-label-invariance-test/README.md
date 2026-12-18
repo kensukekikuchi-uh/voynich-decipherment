@@ -1,0 +1,27 @@
+# C1217–C1223: a crossed test of two pure label-invariance hypotheses
+
+Prospective method, no manuscript measurement. Use registered label positions, not every pairwise comparison as a distinct trial. Each position must independently have an object class, a documented operation class, and an observed attachment between the label and the instance, with label identity hidden from the role classifier. Unavailable object/operation truth or ambiguous physical attachment is not a label error. The authorized archive has no complete empirical roster of this kind. The known Latin heading and expansion controls are not object–operation crossings.
+
+## C1217–C1218: freeze the narrow hypotheses
+
+Test two pure assignment families. The object-only family assigns one stable label identity to each object class and different identities to distinct object classes. Operation-only does the corresponding assignment for operation classes. Both use the same frozen label equivalence and a sufficiently large common identity alphabet. Identity names are not specified by the test. Two instances with the same object but different operations force different equal/not-equal predictions; two instances sharing operation but not object force the opposite. If the partitions coincide throughout the recorded roster, these hypotheses cannot be separated by more labels from those same assignments.
+
+Let the contingency matrix count the eligible positions for every object–operation pair. If an object class and an operation class happen to receive the same label identity, they induce one matched pair of classes. Injectivity on each side makes the set of such pairs a matching. Conversely the optimal matching can share unique identities on its matched classes and use distinct remaining labels. Therefore the smallest Hamming distance between a complete identity vector permitted by one family and a vector permitted by the other is N minus a maximum-weight bipartite matching of the contingency matrix. The weights measure observed positions, not alignment scores.
+
+## C1219–C1220: selection must allow uncertainty
+
+With up to s erased label identities and up to e arbitrary label substitutions among the rest, uniform discrimination between the two families is possible exactly when their full-vector distance exceeds s+2e. An erasure removes at most one mismatch; the remaining mismatch positions cannot be accounted for by up to e edits per model if the bound holds. If it fails, choose two closest allowed vectors, erase enough differing positions, and split the remaining edits between them to build an observation consistent with both. With a known fixed missing set, recompute the distance for the observed positions and require it to exceed 2e for a blanket guarantee. This is a statement about registered label identities, not corruption of the independently known classes.
+
+For actual scoring on observed sites, take each model's contingency between its classes and the observed label identities. Minimum edit count is observed N minus the maximum matching weight. Return a preferred family only when exactly one count is within e; if both are, leave undecided; if neither is, report that both narrow families fail under the chosen rules and budget. No rule returns a semantic name. An artificial four-position crossing has object vector 0011 and operation vector 0101, at distance two: their intermediate observation 0001 is one alteration from either, so one arbitrary wrong label can make even a complete crossing inconclusive.
+
+## C1221–C1222: complete crossing and balanced sampling cost different amounts
+
+Write t=s+2e+1 for the required distance. Without design restrictions, one object under many distinct operations reaches N−1, so the mathematical minimum is t+1 positions. Requiring at least two observed classes on both axes forces a matching of at least two positions. It permits a minimum of t+2 positions, achieved by one object across N−1 separate operations and an additional object observed under one of those operations. Neither design is a full crossing.
+
+For a complete two-by-two crossing, the positive counts a,b,c,d give matching weights a+d and b+c, so the distance is their minimum. At total N, balance these sums as evenly as possible to attain floor(N/2), with every cell nonempty for N≥4; the least N is max(4,2t). If both axis marginals must also balance, a=d and b=c; the best distance is then 2 floor(N/4) for even N≥4, so the least N is 4 ceil(t/2). With one arbitrary wrong label and no erasures, these require six and eight positions, respectively. These are minimum opportunity counts under the declared simple models, not empirical confidence or evidence of an instruction.
+
+## C1223: applicability and failure modes
+
+The roles must be established outside the text or proposed meanings, and from trustworthy registered units. Observing a shape near a diagram does not independently establish an operation; even a true change in the object could confound class and operation if the roster does not separate them. Synonyms, homographs, inflection, multiword instructions or copying variation can violate either narrow model without determining what any word means. If independent subjects, documented operations and registered label attachments are unavailable, do not score. This replay constructs only artificial counts and identity symbols. It does not inspect or convey a manuscript spelling, image, source data or verified reading.
+
+`node replay.cjs | diff - expected.jsonl`
