@@ -1,0 +1,24 @@
+# C799–C800: why adding context cannot train the old transcription normalizer by itself
+
+Use the previous C366/C367 body-to-label transfer, its method code read statically, and the C792/C794 joint audit. Neither training nor evaluation words are reopened. Original outputs are reference transcriptions, not independent ink readings or meanings.
+
+## C799: the refinements that could resolve a contradiction cannot meet the old support floor on the same data
+
+There were seven nonidentity training observations, each a different directed alternative under a key consisting of the source character and its role (single, first, last or interior). Each had support from just one numbered training record. Refining that key by adding any context keeps each possible nonidentity destination's observations in a subset of an old alternative's observations. It cannot increase their distinct number count. No newly defined alternative therefore reaches C366's original minimum of three different training numbers without extra observations. This applies to adding a feature to that key, not to changed training data, joint sequence transformations or a new learning objective.
+
+Among the old held discrepancies, four occurrences have an available reverse training alternative which the reverse rule does not choose, owing to a tie with another alternative for the same source character and role. Thus at least one reverse training key has two distinct observed nonidentity destinations. No deterministic one-character rule on the old key, or a coarsening of it, can fit both alternatives; changing the tie-breaking order cannot remove the contradiction. If the four held occurrences identify t distinct such reverse keys, where the previous aggregate admits only 1–3, at least t of the seven changed training observations have to disagree with any such deterministic reverse rule. The key identities are unobserved. Coarsening the role categories and keeping the source character fixed can improve the support of an alternative, but at most two alternatives in either direction can reach support of three distinct rows, because each consumes three of the seven changed observations. The 75% and unique-mode requirements can reduce this further. The separate C362 doubled-letter examples are not spare support: those pairs differ in length after normalization and involve the historical F representation, whereas this training scope is equal-length H/V.
+
+## C800: distinguish new supporting occurrences from new numbered rows
+
+For one refined key, let g be the number of old training occurrences and s its count for the proposed new letter (zero or one). If k additional occurrences all favor that letter, the original frequency gate requires 4(k+s) at least 3(g+k). At least 3−s of the new supporters must also come from fresh distinct numbered rows *for that alternative*. The exact minimum number of supporting occurrences under the best-case assumption that enough of them are on different eligible numbers is max(3−s, 3g−4s). Passing the 75% requirement with at least three supporters also implies a unique mode. For example, if the new key already contains the one observed substitution plus two adverse occurrences (g=3, s=1), five new supporting occurrences are needed. If there is only one such occurrence per number they require five distinct supporting numbers, but the row-support floor itself requires two. In general a previously seen refined alternative needs at least two additional supporting rows; one with no such observation needs at least three. These are best-case requirements and not promises about naturally available examples.
+
+If two competing old destinations are separated into two new keys, and the original occurrence remains visible once under each key, they need at least four additional supporting occurrences to meet the distinct-row floor. Those four can occupy as few as two new numbered records only if both alternatives are supported at each of those two records. Merely adding multiple versions of the same occurrence within a number cannot clear the gate. No source offering such new independently grounded evaluation examples is identified here, and no complete word or reading follows.
+
+## Replay
+
+```bash
+sha256sum -c SHA256SUMS
+node replay.cjs ../c366-transcription-rule-transfer/expected.jsonl ../c366-transcription-rule-transfer/replay.cjs ../c792-transfer-joint-errors/expected.jsonl | diff - expected.jsonl
+```
+
+The earlier replay is hashed as static evidence for the key and gates, rather than executed. The proof counts only fixed existing aggregates; the displayed future support values are arithmetic examples, not performed training or adjudication. The wrapper ran through in-memory file, hash and stdout adapters. Independently verified manuscript readings remain zero.
