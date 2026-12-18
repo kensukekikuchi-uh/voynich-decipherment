@@ -1,0 +1,28 @@
+# C1720–C1725: exchange-group volume guarantees a hard assignment even for two streams
+
+Anonymous source only: C957–C963 manifest 8f45e153881957569a17436afba894ee519bfd2630fed8a5409d9c6e333bedd9 for twelve separate (n,p) witness counts; C1702–C1707 manifest 8403a82d155ebe60455617118c526526736e8e9ba3b1d2f7e11553df76a6ce09 for the two-stream deletion rule. The C111 witness lower bound used in those counts comes from independent permutations within mutually disjoint exchange groups. Any fixed matched pairs not in a group count as size-one groups; the unmatched IT-V slot is not counted. No actual group sizes, row/reference order, or verified item assignments are used here. This structural certificate is separate from the unrestricted permutation count in C1714.
+
+C1720. For group sizes m_i with sum n, write P=product of m_i! and t_s=sum max(0,m_i−s), for a positive capacity s≤n. The largest possible P with fixed n and t_s is
+`(s+t_s)! times (s!)^floor((n−s−t_s)/s) times ((n−s−t_s) mod s)!`.
+For two groups larger than s, replacing sizes a,b by a+b−s and s preserves n and t_s and does not decrease the factorial product: (a+b−s)!/b! is a product of a−s numbers each at least the corresponding factor of a!/s!. Repeat until at most one group exceeds s. Then, to maximize the remaining capped product, move entries from a smaller uncapped group into a larger group below the cap, which never lowers the factorial product. This fills groups of size s and at most one remainder. For t_s=0 use the same packing directly. Conversely the consolidated partition attains the stated capacity. Hence P≥2^p forces t_s at least the smallest t for which this capacity reaches 2^p. This bound uses only the anonymous volume, not a guess about the real group sizes.
+
+C1721. For a fixed linear row/reference order and a fixed common direction, consider the orbit member that assigns each exchange group in reverse reference order to its rows. It exists simultaneously by independence of the disjoint permutations. In that member the rows of each group form one decreasing chain. Each increasing stream can retain at most one anchor from it, so fitting the assignment to at most two streams requires removing at least t_2 rows. Removing one row only contributes to its own group; the bounds add. This is an existence claim about some stored-orbit candidate, not a claim about the true assignment or a randomly sampled candidate.
+
+C1722. If the independently registered reference orientation is fixed but its circular start is free, then changing the cut breaks a decreasing chain into at most two decreasing chains. Two increasing streams can retain at most four from the reversed group at any cut, so the same construction forces at least t_4 rows removed. This comparison does not move the beginning of the row list.
+
+C1723. If one of the two reference orientations can be chosen globally, a single fully reversed group is not sufficient. Instead divide each group's rows and references into halves whose sizes differ by at most one, assigning one half in increasing and the other in decreasing reference order. For a linear reference comparison put a=2; for a free reference cut put a=4. For the two possible orientations the respective within-group removal lower bounds are floor(max(0,m_i−2a)/2) and ceil(max(0,m_i−2a)/2): reversing which half is assigned forward swaps the two bounds. Balance the odd extra units across the two orientations as evenly as possible by selecting these half directions in advance for each odd excess group. Thus one fixed member requires at least floor(t_(2a)/2) removals in either allowed orientation, including every reference cut in the circular case. Apply the anonymous t_4 and t_8 capacity lower bounds respectively. The assignments are made once for the fixed registered row order, not adapted to each proposed direction or cut. Both streams must share the same tested orientation; independently mixing increasing and decreasing streams is a different model.
+
+C1724. Result: lower bound on the **minimum removals needed by at least one candidate** (main / independent witnesses). “Linear, either” offers either reference direction with fixed starts; “cyclic” only frees the reference cut. These columns describe different models with potentially different witnessing assignments.
+
+| Orbit | Linear fixed | Cyclic fixed direction | Linear either | Cyclic either |
+| --- | --- | --- | --- | --- |
+| V ZL | 130 / 78 | 105 / 42 | 52 / 21 | 32 / 0 |
+| V IT | 126 / 75 | 102 / 39 | 51 / 19 | 30 / 0 |
+| V RF | 134 / 76 | 111 / 40 | 55 / 20 | 36 / 0 |
+| U ZL | 150 / 83 | 130 / 50 | 65 / 25 | 48 / 0 |
+| U IT | 136 / 77 | 113 / 41 | 56 / 20 | 37 / 0 |
+| U RF | 137 / 76 | 114 / 40 | 57 / 20 | 37 / 0 |
+
+A zero gives no exclusion from this certificate. Nothing is counted across multiple witnesses or mistaken for a measured physical order. When unsupplied starts and reference ordering are chosen to favor a different model, these figures do not infer which order is correct.
+
+C1725. The computed capacity is an upper bound on factorial product at given excess: directly substituting the witness power of two gives guaranteed lower bounds even with unknown exact group sizes. Exact anonymous group sizes could sharpen these results; they have not been confirmed in the available relay. The order condition itself requires separately verified identities and ranks. This replay enumerates small invented group-size partitions to check the capacity bound by an independent finite procedure and reads no old program or manuscript data. Run node replay.cjs and compare stdout to expected.jsonl.
